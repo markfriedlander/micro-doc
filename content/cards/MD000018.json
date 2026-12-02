@@ -1,0 +1,85 @@
+{
+  "id": "MD000018",
+  "subject": {
+    "title": "Apollo 11 Moon landing",
+    "canon_ref": "canon.txt:258 Apollo 11 Moon Landing (1969)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1969",
+    "kind": "event",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A landing site chosen in flight",
+  "body": "On Apollo 11’s descent to the Moon, Neil Armstrong saw that Eagle was headed toward a boulder-strewn area. He took manual control and steered onward to find a safer spot. The first human landing on the Moon depended, in those last moments, on a pilot choosing where to put down.",
+  "closing": "Picture looking ahead for one clear patch of ground.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-11-30",
+      "supports": "Armstrong manually flew Eagle past boulders",
+      "quote": "Armstrong improvises, manually piloting the ship past an area littered with boulders."
+    },
+    {
+      "title": "Apollo 11 Mission",
+      "publisher": "Lunar and Planetary Institute",
+      "url": "https://www.lpi.usra.edu/lunar/missions/apollo/apollo_11/",
+      "accessed": "2026-11-30",
+      "supports": "Armstrong flew beyond the crater to safer ground",
+      "quote": "Armstrong took manual control and flew to a safe landing spot beyond the crater."
+    },
+    {
+      "title": "Apollo 11 Mission",
+      "publisher": "Lunar and Planetary Institute",
+      "url": "https://www.lpi.usra.edu/lunar/missions/apollo/apollo_11/",
+      "accessed": "2026-11-30",
+      "supports": "Apollo 11’s goal was the first human Moon landing",
+      "quote": "the goal of performing the first human landing on the Moon"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000018.jpg",
+    "render": "original",
+    "description": "Buzz Aldrin on the lunar surface during Apollo 11, NASA photograph AS11-40-5903",
+    "creator": "Neil Armstrong / NASA",
+    "source_page": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/a11_h_40_5903.html",
+    "file_url": "https://nssdc.gsfc.nasa.gov/imgcat/higher_res/apollo/as11_40_5903.jpg",
+    "license": "Public domain (NASA mission photograph)",
+    "credit": "Neil Armstrong / NASA — Buzz Aldrin on the lunar surface during Apollo 11, NASA photograph AS11-40-5903",
+    "sha256": "c79b8789590e967eb79d5e745820f30c56da6113577be2f78481374d32e4ab16",
+    "notes": "Downscaled to a 2,000 px long edge.",
+    "accessed": "2026-11-30",
+    "modifications": "Not recorded by writer (batch-0001); compare file with file_url if needed",
+    "restrictions": null,
+    "bytes": 831405,
+    "width": 1906,
+    "height": 2000
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-11-30",
+    "review": "content/reviews/MD000018.json",
+    "revision_notes": null
+  },
+  "drawing": {
+    "file": "MD000018-drawing.svg",
+    "description": "A descent path aimed at a cluster of boulders, then bending away to a lone lunar lander set down on clear ground."
+  },
+  "revision": 2
+}

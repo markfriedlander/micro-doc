@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 96H182" stroke-width="1"/>
+    <path d="M60 101q4-2 8 0M98 102q4-2 8 0M132 101q4-2 8 0" stroke-width="0.8"/>
+    <path d="M26 90H48L44 96H30Z"/>
+    <path d="M37 90V82" stroke-width="1"/>
+    <path d="M155 96C157 89 158 84 159 80C153 79 147 75 145 70C151 72 156 74 160 76C164 74 169 72 175 70C173 75 167 79 161 80C162 84 163 89 165 96"/>
+    <path d="M50 86C62 66 70 42 58 36C46 30 48 60 72 58C94 56 84 24 102 24C118 24 114 52 98 50C84 48 100 28 122 36C142 44 128 68 144 76" stroke-dasharray="2 3" stroke-width="1.2"/>
+    <path d="M140 73l4 3-5 1" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">DETOURS</text>
+</svg>

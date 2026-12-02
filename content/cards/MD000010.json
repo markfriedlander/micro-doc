@@ -1,0 +1,85 @@
+{
+  "id": "MD000010",
+  "subject": {
+    "title": "Moby-Dick",
+    "canon_ref": "canon.txt:403 Melville – Moby-Dick"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1851",
+    "kind": "published",
+    "start": 1851,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A book bigger than its chase",
+  "body": "Herman Melville’s *Moby-Dick* was a commercial failure in its first American edition. A Melville revival in the 1920s brought critical reassessment, and the book is now read as a classic roomy enough for both Ahab’s whale hunt and long philosophical digressions. The chase supplies the urgency. The detours supply the scale.",
+  "closing": "Give the book permission to wander.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Moby-Dick, or The Plurality of the Whale",
+      "publisher": "Dartmouth Libraries",
+      "url": "https://www.library.dartmouth.edu/exhibits/moby-dick",
+      "accessed": "2026-11-30",
+      "supports": "The American first edition sold poorly",
+      "quote": "The first American edition, published with Melville’s final copy edits, was also a commercial failure."
+    },
+    {
+      "title": "NHPRC News, August 2024",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/nhprc/newsletter/august2024",
+      "accessed": "2026-11-30",
+      "supports": "The critical revival came in the 1920s",
+      "quote": "A \"Melville Revival\" in the 1920s brought about a critical reassessment of his work."
+    },
+    {
+      "title": "Moby-Dick, or The Plurality of the Whale",
+      "publisher": "Dartmouth Libraries",
+      "url": "https://www.library.dartmouth.edu/exhibits/moby-dick",
+      "accessed": "2026-11-30",
+      "supports": "The novel includes philosophical digressions alongside the whale chase",
+      "quote": "the novel’s philosophical digressions"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000010.jpg",
+    "render": "original",
+    "description": "Title page of the first American edition of Moby-Dick, Harper & Brothers, 1851",
+    "creator": "Herman Melville (author); Harper & Brothers (printer and publisher)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMoby-Dick_FE_title_page.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Moby-Dick_FE_title_page.jpg",
+    "license": "Public domain (Wikimedia Commons)",
+    "credit": "Herman Melville (author); Harper & Brothers (printer and publisher) — Title page of the first American edition of Moby-Dick, Harper & Brothers, 1851",
+    "sha256": "749c3a8da0c3d0eead281c36f6e9cc7f50f10a1a418ae5966e8b930594be5251",
+    "notes": null,
+    "accessed": "2026-11-30",
+    "modifications": "Not recorded by writer (batch-0001); compare file with file_url if needed",
+    "restrictions": null,
+    "bytes": 105155,
+    "width": 840,
+    "height": 1380
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-11-30",
+    "review": "content/reviews/MD000010.json",
+    "revision_notes": "Fact-check fix: revival brought critical reassessment (NHPRC wording)."
+  },
+  "drawing": {
+    "file": "MD000010-drawing.svg",
+    "description": "A whaleboat and a whale's fluke on one horizon, joined by a dotted path that loops and wanders through big digressions before it arrives."
+  },
+  "revision": 2
+}

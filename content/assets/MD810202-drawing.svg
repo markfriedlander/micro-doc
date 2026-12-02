@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="38" r="5"/>
+    <path d="M24 29v-3M24 47v3M15 38h-3M33 38h3M18 32l-2-2M30 44l2 2M30 32l2-2M18 44l-2 2" stroke-width="1"/>
+    <path d="M44 50L52 30C62 40 72 46 84 50L92 30C102 40 112 46 124 50L132 30C142 40 152 46 164 50L172 30"/>
+    <circle cx="24" cy="74" r="2.5"/>
+    <path d="M44 80L47 72C50 76 53 78 57 80L60 72C63 76 66 78 70 80L73 72C76 76 79 78 83 80L86 72C89 76 92 78 96 80L99 72C102 76 105 78 109 80L112 72C115 76 118 78 122 80L125 72C128 76 131 78 135 80L138 72C141 76 144 78 148 80L151 72C154 76 157 78 161 80L164 72" stroke-width="1.2"/>
+    <path d="M20 100H180" stroke-width="1"/>
+    <path d="M20 100v-6M40 100v-3M60 100v-6M80 100v-3M100 100v-6M120 100v-3M140 100v-6M160 100v-3M180 100v-6" stroke-width="1"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SLOWER IS BRIGHTER</text>
+</svg>

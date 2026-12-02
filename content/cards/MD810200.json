@@ -1,0 +1,95 @@
+{
+  "id": "MD810200",
+  "subject": {
+    "title": "Earthrise",
+    "canon_ref": "commissioned:space:2026-11-30"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "1968",
+    "kind": "created",
+    "start": 1968,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Earth above a borrowed horizon",
+  "body": "On Christmas Eve 1968, Bill Anders photographed Earth from Apollo 8 as the spacecraft orbited the Moon. In *Earthrise*, the grey lunar foreground makes the blue and white planet look almost improbably bright. It is a landscape photograph in which home is the distant object.",
+  "closing": "Let your eye go to the Moon first.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Apollo 8's Iconic Earthrise",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/",
+      "accessed": "2026-11-30",
+      "supports": "Bill Anders took the photograph aboard Apollo 8 as it circled the Moon",
+      "quote": "Taken aboard Apollo 8 by Bill Anders, this iconic picture shows Earth peeking out from beyond the lunar surface as the first crewed spacecraft circumnavigated the Moon."
+    },
+    {
+      "title": "Apollo 8's Iconic Earthrise",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/",
+      "accessed": "2026-11-30",
+      "supports": "Taken on December 24, 1968 (Christmas Eve)",
+      "quote": "The crew took the photo around 10:40 a.m. Houston time on the morning of Dec. 24, and that would make it 15:40 GMT on the same day."
+    },
+    {
+      "title": "'Earthrise' Picture—How Apollo 8's Famed 1968 Photo Was Made",
+      "publisher": "TIME",
+      "url": "https://time.com/5479821/earthrise-picture-history-apollo-8/",
+      "accessed": "2026-11-30",
+      "supports": "Taken as the spacecraft orbited the Moon on Christmas Eve 1968",
+      "quote": "As the spacecraft orbited the moon on Christmas Eve 1968, precisely 50 years ago, he and Lovell and Borman got their first view"
+    },
+    {
+      "title": "'Earthrise' Picture—How Apollo 8's Famed 1968 Photo Was Made",
+      "publisher": "TIME",
+      "url": "https://time.com/5479821/earthrise-picture-history-apollo-8/",
+      "accessed": "2026-11-30",
+      "supports": "The blue and white Earth seen above the lunar landscape",
+      "quote": "the blue-white ball of glass that was home to everything they knew"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD810200.jpg",
+    "render": "original",
+    "description": "Earthrise (NASA frame AS08-14-2383): Earth above the lunar horizon, photographed by Bill Anders from Apollo 8 in lunar orbit, December 24, 1968. Rotated so the lunar horizon runs along the bottom, as the photograph is usually shown.",
+    "creator": "William (Bill) Anders, NASA",
+    "source_page": "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/",
+    "file_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/AS08-14-2383_2-1.jpg",
+    "license": "Public domain (NASA imagery is generally not subject to copyright in the United States)",
+    "credit": "NASA/Bill Anders",
+    "accessed": "2026-11-30",
+    "modifications": "Rotated 90° clockwise from the 4400×4600 'Highest-Resolution' scan so the lunar horizon is at the bottom; downscaled to 2000 px long edge with sips (JPEG quality 85); no crop",
+    "restrictions": "NASA media guidelines: do not imply NASA endorsement; NASA insignia not to be used.",
+    "sha256": "ec5ea15ee0057ff7a78b2524c99ba73adecd447267911fb815b1f3da9e7f9a83",
+    "width": 2000,
+    "height": 1913,
+    "bytes": 615864,
+    "notes": "Codex's file was the same NASA frame rotated the same way; rebuilt here from the NASA original so the provenance is reproducible."
+  },
+  "revision": 2,
+  "status": "approved",
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli (commission prompt, no repo access)",
+    "model": "GPT-6"
+  },
+  "notes": "Imported from the commissioned Space pack (installed on device as revision 1). Studio pass required: verbatim quotes, full image provenance, fact-check, drawing.",
+  "drawing": {
+    "file": "MD810200-drawing.svg",
+    "description": "A curved lunar horizon with a few shallow craters, and above it a small half-shadowed Earth framed by viewfinder corner marks, labelled HOME, FAR OFF."
+  },
+  "fix_notes": "Studio pass (Claude, cross-vendor fact-check): all claims confirmed against NASA Science and TIME; sources rebuilt with publishers, verbatim quotes and access dates. Body wording 'pale' changed to 'grey'. Image rebuilt from NASA's highest-resolution AS08-14-2383 scan with full provenance (same frame and rotation as before). Date block completed. House-style drawing added.",
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-12-01",
+    "review": "content/reports/space-studio-progress.jsonl",
+    "revision_notes": "Studio pass (Claude, cross-vendor fact-check): all claims confirmed against NASA Science and TIME; sources rebuilt with publishers, verbatim quotes and access dates. Body wording 'pale' changed to 'grey'. Image rebuilt from NASA's highest-resolution AS08-14-2383 scan with full provenance (same frame and rotation as before). Date block completed. House-style drawing added."
+  }
+}

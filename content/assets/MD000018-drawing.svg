@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 24C48 40 64 62 72 82" stroke-dasharray="3 3"/>
+    <path d="M72 82L80 98" stroke-width="1" stroke-dasharray="1 3"/>
+    <path d="M76 92l8 8m0-8-8 8" stroke-width="1"/>
+    <path d="M72 82C82 66 120 62 150 80" stroke-dasharray="3 3"/>
+    <path d="M18 100H184"/>
+    <path d="M60 100a5 5 0 0 1 10 0M70 100a3 3 0 0 1 6 0M86 100a6 6 0 0 1 12 0M98 100a3.5 3.5 0 0 1 7 0M54 100a2.5 2.5 0 0 1 5 0"/>
+    <path d="M146 82h10l2 6h-14z"/>
+    <path d="M147 88l-4 11M157 88l4 11M140 99h6M158 99h6M151 82v-3" />
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE CLEAR PATCH</text>
+</svg>

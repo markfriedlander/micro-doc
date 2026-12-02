@@ -1,0 +1,70 @@
+{
+  "id": "MD000038",
+  "subject": {
+    "title": "Mona Lisa — Leonardo da Vinci",
+    "canon_ref": "canon.txt:769"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": null,
+  "headline": "Where the smile goes soft",
+  "body": "In the *Mona Lisa*, Leonardo da Vinci used glazes to ease the transitions from light to shadow, a technique called sfumato. At the corners of the mouth, the smile seems to dissolve into the cheeks. There’s just enough softness to make the expression feel as if it might change.",
+  "closing": "Try following the smile all the way to either corner.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "From the Mona Lisa to the Wedding Feast at Cana",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+      "supports": "Leonardo used glazes to soften contours",
+      "quote": "Leonardo da Vinci’s sfumato technique, based on the use of glazes to create a ‘smoky’ effect with subtle contours and contrasts.",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Sublimation and Secularisation: Leonardo’s Mona Lisa",
+      "publisher": "Alexander Nagel / NYU Institute of Fine Arts",
+      "url": "https://www.ifa.nyu.edu/assets/pdfs/faculty/nagel_PDFs/Prado_Portraits_small.pdf#page=5",
+      "supports": "Describes how the corners of the mouth sit under the cheek",
+      "quote": "the corners of the mouth tucked under the flesh of the cheek.",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "render": "original",
+    "description": "Faithful reproduction of the Mona Lisa",
+    "creator": "Leonardo da Vinci",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALeonardo_da_Vinci_-_Mona_Lisa.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Leonardo_da_Vinci_-_Mona_Lisa.jpg",
+    "license": "Public domain",
+    "credit": "Leonardo da Vinci via Wikimedia Commons. Public domain.",
+    "accessed": "2026-11-30",
+    "modifications": "Resampled to a 2000 px long edge and encoded as JPEG; no crop",
+    "restrictions": null,
+    "notes": null,
+    "file": "MD000038.jpg",
+    "sha256": "10513f0a4c66cc7ef043cc44382fa09799165e12498a31b0992c67a38176afc4",
+    "bytes": 690777,
+    "width": 1338,
+    "height": 2000
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-12-01",
+    "review": "content/reviews/MD000038.json",
+    "revision_notes": null
+  },
+  "drawing": {
+    "file": "MD000038-drawing.svg",
+    "description": "A single smile line, solid at the centre, breaking into ever finer dashes and dots as it reaches each corner."
+  },
+  "revision": 2
+}

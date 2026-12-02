@@ -1,0 +1,22 @@
+# macOS / Xcode
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.build/
+.swiftpm/
+app/build/
+
+# Built seed library (python3 tools/build_library.py makes it)
+app/MicroDoc/Library/
+packs/
+
+# Local tooling config and secrets: never commit
+tools/.antenna_config.json
+tools/.device
+.codex-logs/
+.env
+*.p12
+*.p8
+*.mobileprovision
+__pycache__/

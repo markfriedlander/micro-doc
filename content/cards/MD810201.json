@@ -1,0 +1,111 @@
+{
+  "id": "MD810201",
+  "subject": {
+    "title": "Voyager Golden Record",
+    "canon_ref": "commissioned:space:2026-11-30"
+  },
+  "kind": "work",
+  "category": "Design",
+  "date": {
+    "display": "1977",
+    "kind": "created",
+    "start": 1977,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "How to say hello to no one yet",
+  "body": "Launched in 1977, each Voyager spacecraft carries a copy of the Golden Record, a gold-plated copper disc. Alongside music and natural sounds are spoken greetings in 55 languages. The record makes an odd kind of portrait of Earth, assembled from choices about what a stranger should hear first.",
+  "closing": "What sound would you put first?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Golden Record Overview",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+      "accessed": "2026-11-30",
+      "supports": "Both Voyagers, launched in 1977, carry the record",
+      "quote": "Launched in 1977, both Voyager spacecraft carry a unique 'time capsule' along with them into interstellar space."
+    },
+    {
+      "title": "Golden Record Overview",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+      "accessed": "2026-11-30",
+      "supports": "A gold-plated copper disc",
+      "quote": "The Voyager message is carried by a phonograph record, a 12-inch gold-plated copper disk containing sounds and images selected to portray the diversity of life and culture on Earth."
+    },
+    {
+      "title": "Golden Record Overview",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+      "accessed": "2026-11-30",
+      "supports": "Music, natural sounds and spoken greetings in 55 languages",
+      "quote": "The record features images and a variety of natural sounds, such thunder, birds, musical selections from different cultures and eras, and spoken greetings in 55 languages."
+    },
+    {
+      "title": "What Is on Voyager’s Golden Record?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/",
+      "accessed": "2026-11-30",
+      "supports": "Greetings in 55 languages, sounds and music",
+      "quote": "The Golden Record consists of 115 analog-encoded photographs, greetings in 55 languages, a 12-minute montage of sounds on Earth and 90 minutes of music."
+    },
+    {
+      "title": "What Is on Voyager’s Golden Record?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/",
+      "accessed": "2026-11-30",
+      "supports": "The contents were a matter of selection and choice (interpretation of the record as a portrait built from choices)",
+      "quote": "There are a thousand worthy pieces of music in the world for every one that is on the record,"
+    },
+    {
+      "title": "Voyager Golden Record",
+      "publisher": "United Nations (UN Photo)",
+      "url": "https://media.un.org/photo/en/collections/united-nations-history/voyager-golden-record",
+      "accessed": "2026-11-30",
+      "supports": "Assembled to portray life on Earth; greetings in 55 languages",
+      "quote": "The record features spoken greetings in 55 different languages and contains samples of other human sounds like laughter, music and nature sounds such as animal calls and weather patterns."
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD810201.jpg",
+    "render": "original",
+    "description": "The engraved gold-coloured aluminium protective cover of the Voyager Golden Record, showing instructions for playing the record and a map locating the Sun among pulsars (NASA GPN-2000-001978).",
+    "creator": "NASA/JPL",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+    "license": "Public domain (NASA work, per Wikimedia Commons file page)",
+    "credit": "NASA/JPL",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled from the 2215×2215 Commons original to 2000 px with sips (JPEG quality 85); no crop",
+    "restrictions": "NASA media guidelines: do not imply NASA endorsement.",
+    "sha256": "dcae15da427acdec93c426fc2d1b82553db710164bf12f75d0e37366726fcdd7",
+    "width": 2000,
+    "height": 2000,
+    "bytes": 1432472,
+    "notes": "The picture shows the record's protective cover, not the disc itself; the description says so."
+  },
+  "revision": 2,
+  "status": "approved",
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli (commission prompt, no repo access)",
+    "model": "GPT-6"
+  },
+  "notes": "Imported from the commissioned Space pack (installed on device as revision 1). Studio pass required: verbatim quotes, full image provenance, fact-check, drawing.",
+  "drawing": {
+    "file": "MD810201-drawing.svg",
+    "description": "A record with grooves and a tonearm, and a dotted path leading away to a faint, dashed circle among a few stars, labelled TO WHOM IT MAY CONCERN."
+  },
+  "fix_notes": "Studio pass (Claude, cross-vendor fact-check): claims confirmed against NASA Science, Smithsonian Magazine and UN Photo. Harvard Bok Center source dropped (HTTP 403, could not be verified). Tense corrected: 'In 1977 ... carried' became 'Launched in 1977 ... carries' (the record is still aboard). Verbatim quotes added. Image verified as the record's protective cover (identical to the Commons original); description and provenance completed. Drawing added.",
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-12-01",
+    "review": "content/reports/space-studio-progress.jsonl",
+    "revision_notes": "Studio pass (Claude, cross-vendor fact-check): claims confirmed against NASA Science, Smithsonian Magazine and UN Photo. Harvard Bok Center source dropped (HTTP 403, could not be verified). Tense corrected: 'In 1977 ... carried' became 'Launched in 1977 ... carries' (the record is still aboard). Verbatim quotes added. Image verified as the record's protective cover (identical to the Commons original); description and provenance completed. Drawing added."
+  }
+}

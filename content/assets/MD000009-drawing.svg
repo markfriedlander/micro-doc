@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 94C28 72 44 46 74 41C95 38 108 49 104 61C101 69 90 69 90 61C90 56 95 54 98 57"/>
+    <path d="M36 94C44 76 58 62 76 58" stroke-width="1"/>
+    <path d="M44 88Q53 93 62 88M66 90Q75 95 84 90M88 88Q97 93 106 88"/>
+    <path d="M18 96H182" stroke-width="1"/>
+    <path d="M112 96q5-6 10 0M126 96q5-7 10 0"/>
+    <path d="M140 96L150 82H153L163 96"/>
+    <path d="M146.5 87l2.5 2 2.5-2 2.5 2 2.5-2" stroke-width="1"/>
+    <path d="M166 96q5-7 10 0"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FIND THE MOUNTAIN</text>
+</svg>

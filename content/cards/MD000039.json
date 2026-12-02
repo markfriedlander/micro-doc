@@ -1,0 +1,85 @@
+{
+  "id": "MD000039",
+  "subject": {
+    "title": "The Night Watch — Rembrandt",
+    "canon_ref": "canon.txt:775"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "1642",
+    "kind": "painted",
+    "start": 1642,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A portrait about to march",
+  "body": "In Rembrandt’s *The Night Watch*, a captain gives the order to march and his guardsmen start getting into formation. Light singles out the captain’s hand as he gestures. The group portrait feels like a moment you have walked in on, with the company about to pass you by.",
+  "closing": "Start with the captain’s hand and see where your eye goes.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Night Watch",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544?tab=data",
+      "supports": "The captain gives an order and the guards form up",
+      "quote": "The captain, dressed in black, is telling his lieutenant to start the company marching. The guardsmen are getting into formation.",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "The Night Watch",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544?tab=data",
+      "supports": "Light picks out the captain's gesture",
+      "quote": "the captain’s gesturing hand",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Pride of Place",
+      "publisher": "National Gallery of Art",
+      "url": "https://www.nga.gov/sites/default/files/2025-07/citizens.pdf#page=13",
+      "supports": "Rembrandt's group portrait places the captain in the center",
+      "quote": "Frans Banning Kok is the central figure in Rembrandt’s famous group portrait",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000039.jpg",
+    "render": "original",
+    "description": "The Night Watch, Rembrandt van Rijn, 1642, Rijksmuseum SK-C-5",
+    "creator": "Rembrandt van Rijn; digital reproduction from Rijksmuseum",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg/1280px-The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+    "license": "Public domain (Wikimedia Commons)",
+    "credit": "Rembrandt van Rijn / Rijksmuseum",
+    "accessed": "2026-11-30",
+    "modifications": "None",
+    "restrictions": null,
+    "notes": null,
+    "sha256": "5efe06bbbc6cc6abb093e3528ec86aba411d46fe2ed72f7727a1052a363a6cad",
+    "bytes": 314081,
+    "width": 1280,
+    "height": 1041
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-12-01",
+    "review": "content/reviews/MD000039.json",
+    "revision_notes": null
+  },
+  "drawing": {
+    "file": "MD000039-drawing.svg",
+    "description": "A captain with a broad hat steps forward, his outstretched hand ringed by light, as guardsmen and slanting pikes gather behind him."
+  },
+  "revision": 2
+}

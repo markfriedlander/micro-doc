@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Micro Doc · Privacy</title>
+<link rel="icon" href="assets/microdoc-icon-512.png">
+<style>
+  :root { --bg:#eeece1; --text:#222222; --muted:#64645e; --accent:#7a6a4f; --rule:#aaa89e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121212; --text:#efede5; --muted:#a5a39d; --accent:#cbbd9e; --rule:#444444; } }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { background:var(--bg); color:var(--text); font-family:-apple-system,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif; font-size:18px; line-height:1.65; -webkit-font-smoothing:antialiased; }
+  main { max-width:680px; margin:0 auto; padding:3.5rem 1.25rem 3rem; }
+  .brand { display:flex; align-items:center; gap:1rem; margin-bottom:2.2rem; }
+  .brand img { width:64px; height:64px; border-radius:15px; display:block; }
+  .app-name { font-size:0.95rem; color:var(--muted); }
+  .page-title, h2 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; }
+  .page-title { font-size:2rem; line-height:1.2; }
+  h2 { font-size:1.3rem; margin:2rem 0 0.5rem; }
+  .doc p { margin-bottom:1rem; }
+  code, pre { font-family:ui-monospace,Menlo,monospace; font-size:0.85em; }
+  pre { background:rgba(127,127,127,0.1); border-radius:8px; padding:0.8rem 1rem; overflow-x:auto; margin-bottom:1rem; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  footer { margin-top:3rem; text-align:center; font-size:0.9rem; color:var(--muted); line-height:1.9; }
+  footer .sep { color:var(--rule); padding:0 0.4rem; }
+</style>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <a href="index.html"><img src="assets/microdoc-icon-512.png" alt="Micro Doc icon"></a>
+      <div><p class="app-name"><a href="index.html">Micro Doc</a></p><h1 class="page-title">Privacy</h1></div>
+    </header>
+    <div class="doc">
+      <p>Micro Doc does not collect or share any personal data. It has no accounts, no analytics, no advertising identifiers and no servers operated by the developer, and it needs no network connection to read.</p>
+      <p><strong>What stays on your phone.</strong> The cards you have installed and what you have read, with the dates you read them. Both live in the app's own storage on your device and go nowhere else.</p>
+      <p><strong>When something can leave.</strong> Only when you tap a link. <em>Source</em> opens the card's source page in an in-app browser, and <em>Listen</em> or <em>Watch</em> opens Apple Music or YouTube. Those are ordinary visits to those sites, under their own privacy policies.</p>
+      <p><strong>Packs.</strong> A pack you import arrives as a file you chose, by AirDrop or the share sheet, and is checked and installed on the device. <em>Commission a pack</em> only copies a prompt to your clipboard; where you paste it is up to you.</p>
+      <p><strong>The antenna.</strong> Debug builds that you compile yourself include a small local HTTP control surface for development, protected by a token generated on the device. It is not part of a release build.</p>
+      <p>Micro Doc is open source. If you would rather read the code than take any of this on faith, it is at <a href="https://github.com/markfriedlander/micro-doc">github.com/markfriedlander/micro-doc</a>.</p>
+    </div>
+    <footer>
+      <a href="privacy.html">Privacy</a><span class="sep">·</span><a href="support.html">Support</a><span class="sep">·</span><a href="https://github.com/markfriedlander/micro-doc">Source</a><span class="sep">·</span><a href="index.html">Home</a><span class="sep">·</span>© 2026 <a href="https://markfriedlander.github.io/">Mark Friedlander</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "id": "MD000220",
+  "subject": {
+    "title": "Magna Carta Signed (1215)",
+    "canon_ref": "canon.txt:989"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1215",
+    "kind": "event",
+    "start": 1215,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A limit written down",
+  "body": "At Runnymede in 1215, King John sealed Magna Carta. One clause said a free man could be imprisoned only through lawful judgment or the law of the land. The phrase free man marks the promise’s limits. The lasting idea is that even a king’s power to imprison can be made to answer to a rule.",
+  "closing": "Read the promise slowly, including whom it names.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Magna Carta",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+      "supports": "John and the barons sealed the agreement in June 1215 at Runnymede.",
+      "quote": "King John and the barons famously sealed their agreement, later known as ‘Magna Carta’, at Runnymede on 15 June 1215.",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Magna Carta and Parliament",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/globalassets/documents/magna-carta-and-parliament-booklet.pdf#page=5",
+      "supports": "Clause 39 applies to free men and requires lawful judgment or the law of the land.",
+      "quote": "except by the lawful judgement of his equals or by the law of the land.",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000220.jpg",
+    "render": "original",
+    "description": "One of the four surviving 1215 Magna Carta exemplifications, British Library Cotton MS Augustus II.106.",
+    "creator": "King John and the barons (charter); British Library (digitization)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/3840px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
+    "license": "Public domain (Wikimedia Commons)",
+    "credit": "British Library, Cotton MS Augustus II.106, via Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Original file download stalled. Downscaled the source’s 3840 px rendition to a 2000 px long edge with sips. No crop or retouching.",
+    "restrictions": null,
+    "notes": null,
+    "sha256": "e2a09aa3ea33d1229c98d42d52e49ce7c194700942b9f8afc7c14b18bf7a02d5",
+    "bytes": 1408153,
+    "width": 2000,
+    "height": 1333
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000220-drawing.svg",
+    "description": "A charter with a round seal suspended from it."
+  },
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-12-01",
+    "review": "content/reviews/MD000220.json",
+    "revision_notes": null
+  },
+  "revision": 2
+}

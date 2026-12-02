@@ -1,0 +1,77 @@
+{
+  "id": "MD000009",
+  "subject": {
+    "title": "The Great Wave off Kanagawa",
+    "canon_ref": "canon.txt:781 The Great Wave off Kanagawa — Hokusai"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "c. 1831",
+    "kind": "created",
+    "start": 1831,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "A mountain beneath a wave",
+  "body": "In Hokusai’s *Great Wave off Kanagawa*, three boats lie low beneath the curling water. Mount Fuji, far behind them, is small enough to look like another crest. The British Museum estimates that thousands of impressions were printed in the Edo period, letting the same view travel far beyond any one owner.",
+  "closing": "Find the mountain before you look back at the foam.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Under the Wave off Kanagawa",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/45434",
+      "accessed": "2026-11-30",
+      "supports": "Hokusai’s woodblock print depicts boats and distant Fuji; see the digitized impression",
+      "quote": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji"
+    },
+    {
+      "title": "Hokusai: The Great Picture Book of Everything — Large Print Guide",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf#page=123",
+      "accessed": "2026-11-30",
+      "supports": "Thousands of impressions were printed during the Edo period",
+      "quote": "Somewhere between 5,000 and 15,000 copies of Hokusai’s famous print Under the Wave off Kanagawa (1831), popularly called ‘The Great Wave’, were printed during the Edo period (1615–1868)."
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000009.jpg",
+    "render": "original",
+    "description": "Hokusai’s color woodblock print, The Great Wave, Met accession JP1847",
+    "creator": "Katsushika Hokusai",
+    "source_page": "https://www.metmuseum.org/art/collection/search/45434",
+    "file_url": "https://images.metmuseum.org/CRDImages/as/original/DP130155.jpg",
+    "license": "Public domain; Met Open Access (CC0)",
+    "credit": "Katsushika Hokusai — Hokusai’s color woodblock print, The Great Wave, Met accession JP1847",
+    "sha256": "7bf4559f6a92fa858e5cce7abf2727510ee3aad4222198bf2385051df2cb722d",
+    "notes": "Downscaled to a 2,000 px long edge.",
+    "accessed": "2026-11-30",
+    "modifications": "Not recorded by writer (batch-0001); compare file with file_url if needed",
+    "restrictions": null,
+    "bytes": 966414,
+    "width": 2000,
+    "height": 1344
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-11-30",
+    "review": "content/reviews/MD000009.json",
+    "revision_notes": null
+  },
+  "drawing": {
+    "file": "MD000009-drawing.svg",
+    "description": "A curling wave over three low boats, with a small snow-capped mountain hiding among the little crests on the horizon."
+  },
+  "revision": 2
+}

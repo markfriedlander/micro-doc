@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Build a .microdoc expansion pack from approved cards.
+
+  python3 tools/build_pack.py --title "Batch 2" --cards MD000028-MD000077 [--version 1] [--out packs/published]
+  python3 tools/build_pack.py --title "Everything" --all
+
+A .microdoc file is a ZIP (stored, not compressed: images are already compressed)
+containing:
+  manifest.json   schema, pack_id (UUID, stable per title), pack_version, title, created_at,
+                  producer, counts, and SHA-256 + byte length of every other file
+  cards.json      the cards (reader fields only; evidence stays in the repo)
+  assets/<file>   one image per card (SVG diagrams rasterised to PNG masks)
+
+Only status 'approved' or 'reference' cards are packed; the validator must pass.
+The same pack (same id + version) always has the same content; re-importing it is a no-op.
+"""
+import argparse, datetime, hashlib, json, os, subprocess, sys, uuid, zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CARDS, ASSETS = os.path.join(ROOT, "content/cards"), os.path.join(ROOT, "content/assets")
+KEEP = ("id", "subject", "kind", "category", "date", "headline", "body", "closing", "spoiler",
+        "evidence_label", "sources", "experience", "image", "drawing")
+SCHEMA = "microdoc-pack-1"
+NAMESPACE = uuid.UUID("6f1c6a52-2d0e-4c5b-9a7e-6d1f3b0c8e21")   # pack_id = uuid5(NAMESPACE, title)
+
+
+def id_range(spec):
+    a, b = spec.split("-")
+    w = len(a) - 2
+    return {f"MD{n:0{w}d}" for n in range(int(a[2:]), int(b[2:]) + 1)}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--title", required=True)
+    ap.add_argument("--cards", help="ID range like MD000028-MD000077 (comma-separate several)")
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--version", type=int, default=1)
+    ap.add_argument("--out", default=os.path.join(ROOT, "packs/published"))
+    a = ap.parse_args()
+
+    if subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools/validate_cards.py"), CARDS, "--status", "approved,reference"],
+                      capture_output=True).returncode != 0:
+        sys.exit("validator reports errors; fix them first")
+    wanted = None
+    if a.cards:
+        wanted = set().union(*(id_range(s) for s in a.cards.split(",")))
+    cards, files = [], {}
+    reg_path = os.path.join(ROOT, "content/registry/published.json")
+    registry = json.load(open(reg_path)) if os.path.isfile(reg_path) else {}
+    for f in sorted(os.listdir(CARDS)):
+        if not f.endswith(".json"): continue
+        c = json.load(open(os.path.join(CARDS, f), encoding="utf-8"))
+        if wanted is not None and c["id"] not in wanted: continue
+        if not a.all and wanted is None: continue
+        if c.get("status") not in ("approved", "reference"):
+            print(f"skip {c['id']} (status {c.get('status')})"); continue
+        card = {k: c.get(k) for k in KEEP}
+        img = dict(card["image"] or {})
+        src = img.get("file")
+        if src and img.get("status") in ("obtained", "diagram"):
+            if src.endswith(".svg"):
+                png = src[:-4] + ".png"
+                tmp = os.path.join("/tmp" if not os.environ.get("TMPDIR") else os.environ["TMPDIR"], png)
+                subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), os.path.join(ASSETS, src), tmp],
+                               check=True, capture_output=True)
+                files[f"assets/{png}"] = open(tmp, "rb").read()
+                img["file"] = png
+            else:
+                files[f"assets/{src}"] = open(os.path.join(ASSETS, src), "rb").read()
+        card["image"] = {k: img.get(k) for k in ("status", "file", "render", "description", "credit", "license")}
+        dr = c.get("drawing")
+        if dr and dr.get("file", "").endswith(".svg") and os.path.isfile(os.path.join(ASSETS, dr["file"])):
+            png = dr["file"][:-4] + ".png"
+            tmp = os.path.join(os.environ.get("TMPDIR", "/tmp"), png)
+            subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), os.path.join(ASSETS, dr["file"]), tmp],
+                           check=True, capture_output=True)
+            files[f"assets/{png}"] = open(tmp, "rb").read()
+            card["drawing"] = {"file": png, "description": dr.get("description")}
+        else:
+            card["drawing"] = None
+        card["sources"] = [{"title": s.get("title"), "url": s["url"]} for s in (c.get("sources") or [])]
+        # Registry: a card whose packed content changed since it was last published
+        # gets revision + 1 (written back to the card file), so importers see an
+        # explicit revision rather than a conflict. Same content keeps its revision.
+        body = {k: v for k, v in card.items() if k != "revision"}
+        h = hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+        prev = registry.get(c["id"])
+        rev = c.get("revision", 1)
+        if prev and prev["hash"] != h:
+            rev = max(rev, prev["revision"] + 1)
+        elif prev:
+            rev = prev["revision"]
+        if rev != c.get("revision", 1):
+            c["revision"] = rev
+            json.dump(c, open(os.path.join(CARDS, f), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+        registry[c["id"]] = {"hash": h, "revision": rev}
+        card["revision"] = rev
+        cards.append(card)
+    if not cards:
+        sys.exit("no approved cards selected")
+    files["cards.json"] = json.dumps({"cards": cards}, ensure_ascii=False, indent=1).encode("utf-8")
+    manifest = {
+        "schema": SCHEMA,
+        "pack_id": str(uuid.uuid5(NAMESPACE, a.title)),
+        "pack_version": a.version,
+        "title": a.title,
+        "created_at": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
+        "producer": "microdoc tools/build_pack.py",
+        "counts": {"cards": len(cards), "assets": sum(1 for k in files if k.startswith("assets/"))},
+        "files": {k: {"sha256": hashlib.sha256(v).hexdigest(), "bytes": len(v)} for k, v in sorted(files.items())},
+    }
+    os.makedirs(a.out, exist_ok=True)
+    slug = "".join(ch if ch.isalnum() else "-" for ch in a.title.lower()).strip("-")
+    out = os.path.join(a.out, f"{slug}-v{a.version}.microdoc")
+    with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_STORED) as z:
+        z.writestr("manifest.json", json.dumps(manifest, indent=1))
+        for k, v in sorted(files.items()):
+            z.writestr(k, v)
+    os.makedirs(os.path.dirname(reg_path), exist_ok=True)
+    json.dump(registry, open(reg_path, "w"), indent=1, sort_keys=True)
+    print(f"{out}: {len(cards)} cards, {manifest['counts']['assets']} assets, {os.path.getsize(out)//1024} KB, pack_id {manifest['pack_id']}")
+
+
+if __name__ == "__main__":
+    main()

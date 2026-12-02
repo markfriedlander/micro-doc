@@ -1,0 +1,70 @@
+{
+  "id": "MD000228",
+  "subject": {
+    "title": "Epicurus — Letter to Menoeceus",
+    "canon_ref": "canon.txt:1092"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": null,
+  "headline": "A fear that belongs to now",
+  "body": "In the *Letter to Menoeceus*, Epicurus argues that death cannot be an experience we have, because experience ends with life. He hopes this thought will loosen the longing to live forever. The letter turns our attention back to the time when we can actually feel what life is like.",
+  "closing": "What would you do with an evening freed from that worry?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Letter to Menoeceus",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html",
+      "supports": "Epicurus argues that death is the end of awareness.",
+      "quote": "good and evil imply awareness, and death is the privation of all awareness",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Epicurus",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epicurus/",
+      "supports": "The living person and their death do not coexist.",
+      "quote": "while we exist, our death is not, and when our death occurs, we do not exist",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000228.jpg",
+    "render": "original",
+    "description": "Roman marble head of Epicurus, a copy of a Greek portrait, in the Metropolitan Museum of Art.",
+    "creator": "Unknown Roman sculptor",
+    "source_page": "https://www.metmuseum.org/art/collection/search/248475",
+    "file_url": "https://images.metmuseum.org/CRDImages/gr/original/DP333053.jpg",
+    "license": "CC0 (Met Open Access)",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1911, 11.90",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
+    "restrictions": null,
+    "notes": null,
+    "sha256": "5c203b17cdbc6e99af7056dd3c36bda67ca5ea6d7b3be794c8dd0297293e4095",
+    "bytes": 326114,
+    "width": 1500,
+    "height": 2000
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000228-drawing.svg",
+    "description": "A sun above the lived portion of a timeline."
+  },
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-12-01",
+    "review": "content/reviews/MD000228.json",
+    "revision_notes": null
+  },
+  "revision": 2
+}

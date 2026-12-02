@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Micro Doc · Support</title>
+<link rel="icon" href="assets/microdoc-icon-512.png">
+<style>
+  :root { --bg:#eeece1; --text:#222222; --muted:#64645e; --accent:#7a6a4f; --rule:#aaa89e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121212; --text:#efede5; --muted:#a5a39d; --accent:#cbbd9e; --rule:#444444; } }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { background:var(--bg); color:var(--text); font-family:-apple-system,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif; font-size:18px; line-height:1.65; -webkit-font-smoothing:antialiased; }
+  main { max-width:680px; margin:0 auto; padding:3.5rem 1.25rem 3rem; }
+  .brand { display:flex; align-items:center; gap:1rem; margin-bottom:2.2rem; }
+  .brand img { width:64px; height:64px; border-radius:15px; display:block; }
+  .app-name { font-size:0.95rem; color:var(--muted); }
+  .page-title, h2 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; }
+  .page-title { font-size:2rem; line-height:1.2; }
+  h2 { font-size:1.3rem; margin:2rem 0 0.5rem; }
+  .doc p { margin-bottom:1rem; }
+  code, pre { font-family:ui-monospace,Menlo,monospace; font-size:0.85em; }
+  pre { background:rgba(127,127,127,0.1); border-radius:8px; padding:0.8rem 1rem; overflow-x:auto; margin-bottom:1rem; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  footer { margin-top:3rem; text-align:center; font-size:0.9rem; color:var(--muted); line-height:1.9; }
+  footer .sep { color:var(--rule); padding:0 0.4rem; }
+</style>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <a href="index.html"><img src="assets/microdoc-icon-512.png" alt="Micro Doc icon"></a>
+      <div><p class="app-name"><a href="index.html">Micro Doc</a></p><h1 class="page-title">Support</h1></div>
+    </header>
+    <div class="doc">
+      <p>Micro Doc is not on the App Store. You build it yourself, which takes a Mac with Xcode and an iPhone on iOS 18 or later.</p>
+      <h2>Build it</h2>
+      <p>Clone the repository, build the sample library, then open the project in Xcode:</p>
+<pre>git clone https://github.com/markfriedlander/micro-doc.git
+cd micro-doc
+python3 tools/build_library.py
+open app/MicroDoc.xcodeproj</pre>
+      <p>In Xcode, choose your own team under Signing &amp; Capabilities, change the bundle identifier to one of yours, pick your iPhone and press Run. The twelve sample cards install on first launch.</p>
+      <h2>More cards</h2>
+      <p>Open My Canon and tap <em>Commission a pack</em>. It copies a self-contained prompt; paste it into an AI agent that can browse the web and make files, and it returns a <code>.microdoc</code> pack. AirDrop the pack to your phone, then use Share → Micro Doc to add it. The repository's <code>authoring/</code> folder has the full rulebook and the runbook for making packs at the studio's standard, cross-checked by a second AI.</p>
+      <h2>How it works</h2>
+      <p>The app explains itself in My Canon → How Micro Doc works. That guide is the source of truth for how it behaves.</p>
+      <h2>Questions and bugs</h2>
+      <p>Open an issue on <a href="https://github.com/markfriedlander/micro-doc/issues">GitHub</a>. Other ways to reach Mark are on <a href="https://markfriedlander.github.io/">his page</a>.</p>
+    </div>
+    <footer>
+      <a href="privacy.html">Privacy</a><span class="sep">·</span><a href="support.html">Support</a><span class="sep">·</span><a href="https://github.com/markfriedlander/micro-doc">Source</a><span class="sep">·</span><a href="index.html">Home</a><span class="sep">·</span>© 2026 <a href="https://markfriedlander.github.io/">Mark Friedlander</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,71 @@
+{
+  "id": "MD000219",
+  "subject": {
+    "title": "Victoria Falls — Zambia/Zimbabwe",
+    "canon_ref": "canon.txt:928"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": null,
+  "headline": "The smoke that thunders",
+  "body": "At Victoria Falls, the Zambezi drops between Zambia and Zimbabwe and sends spray back into the air. Mosi-oa-Tunya means the smoke that thunders. It is a name that lets you picture a place before you see it: a cloud rising while the water that made it is still falling.",
+  "closing": "Look up from where the water disappears.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Mosi-oa-Tunya / Victoria Falls",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://web.archive.org/web/2024/https://whc.unesco.org/en/list/509",
+      "accessed": "2026-11-30",
+      "supports": "The Zambezi plunges down gorges and raises a mist visible from far away.",
+      "quote": "The Zambezi River, which is more than 2 km wide at this point, plunges noisily down a series of basalt gorges and raises an iridescent mist that can be seen more than 20 km away."
+    },
+    {
+      "title": "Victoria Falls",
+      "publisher": "Zambia Tourism",
+      "url": "https://www.zambiatourism.com/destinations/waterfalls/victoria-falls/",
+      "accessed": "2026-11-30",
+      "supports": "Zambezi border between Zambia and Zimbabwe; local name means the Smoke that Thunders for spray and noise.",
+      "quote": "It was described by the Kololo tribe living in the area as ‘Mosi-oa-Tunya’ – ‘The Smoke that Thunders’ for the immense spray and incredible noise caused by the rushing water."
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000219.jpg",
+    "render": "original",
+    "description": "Aerial photograph of Victoria Falls, showing the Zambezi’s braided channels above the falls.",
+    "creator": "lumoplank",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Victoria_Falls_-_VicFalls3456.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Victoria_Falls_-_VicFalls3456.jpg",
+    "license": "CC0 1.0",
+    "credit": "lumoplank / Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
+    "restrictions": null,
+    "notes": null,
+    "sha256": "4bfd6909a94bd1b186307772a3d2b8422411386664915059dd0eef49d112e661",
+    "bytes": 720080,
+    "width": 2000,
+    "height": 1333
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000219-drawing.svg",
+    "description": "Water bends over a lip as mist rises beside it."
+  },
+  "fix_notes": "Replaced the unreachable first source with the UNESCO World Heritage page (verified via archive.org); Zambia Tourism kept for the name and border.",
+  "coordinator": {
+    "approved_by": "claude-code (opus 5.5)",
+    "date": "2026-12-01",
+    "review": "content/reviews/MD000219.json",
+    "revision_notes": "Replaced the unreachable first source with the UNESCO World Heritage page (verified via archive.org); Zambia Tourism kept for the name and border."
+  },
+  "revision": 2
+}
