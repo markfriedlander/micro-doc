@@ -16,7 +16,7 @@ Stdlib only.
 """
 import fcntl, os, random, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 
-UA = "MicroDocPersonalLibrary/1.0 (private, non-commercial reading app; polite single-request fetcher)"
+UA = "MicroDoc/1.0 (+https://markfriedlander.github.io/micro-doc/; non-commercial reading app; polite single-request fetcher)"
 STATE = os.path.join(tempfile.gettempdir(), "microdoc-fetch")
 os.makedirs(STATE, exist_ok=True)
 
