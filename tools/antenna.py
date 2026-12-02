@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Talk to Micro Doc's antenna (DEBUG builds) over WiFi.
+"""Talk to MicroDoc's antenna (DEBUG builds) over WiFi.
 
   python3 tools/antenna.py state
   python3 tools/antenna.py shot out.png            # screenshot

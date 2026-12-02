@@ -2,7 +2,7 @@
 Version 0.1 · 2026-11-30. **Every card writer and fact-checker reads this, Claude or OpenAI alike.** Background is in `docs/CONTENT_STRATEGY.md`; the voice comes from the five reference cards in `content/cards/MD0001.json` … `MD0005.json`. Read all five before writing anything.
 
 ## 1. What a card is
-A Micro Doc card is one complete, beautiful, accurate idea that fits on a single phone screen. Think of the best page of a great bathroom book, written by someone who has actually read the sources. It contains:
+A MicroDoc card is one complete, beautiful, accurate idea that fits on a single phone screen. Think of the best page of a great bathroom book, written by someone who has actually read the sources. It contains:
 
 | Field | Rule |
 |---|---|

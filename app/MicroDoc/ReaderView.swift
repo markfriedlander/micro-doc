@@ -98,7 +98,7 @@ struct EndPage: View {
                 .font(Typeface.body).foregroundStyle(p.body)
             Spacer()
             Rectangle().fill(p.hairline).frame(height: 1)
-            Text("MICRO DOC").font(Typeface.label).tracking(1).foregroundStyle(p.secondary)
+            Text("MICRODOC").font(Typeface.label).tracking(1).foregroundStyle(p.secondary)
                 .frame(minHeight: 32)
         }
         .padding(.horizontal, 24).padding(.top, 12).padding(.bottom, 8)

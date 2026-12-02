@@ -13,7 +13,7 @@ enum BrowseTarget: Hashable, Identifiable {
     case era(Int)            // century start, e.g. 1900, or -400 for 400s BCE
     case pack(String)        // installed pack key "<uuid>@<version>"
     case packs               // the list of installed packs
-    case guide               // How Micro Doc works
+    case guide               // How MicroDoc works
 
     var id: String {
         switch self {
@@ -117,7 +117,7 @@ struct BrowseView: View {
             .font(Typeface.label).foregroundStyle(p.secondary).padding(.top, 20)
 
         Button { path.append(.guide) } label: {
-            row(p) { Text("How Micro Doc works"); Spacer(); Text("›").foregroundStyle(p.secondary) }
+            row(p) { Text("How MicroDoc works"); Spacer(); Text("›").foregroundStyle(p.secondary) }
                 .contentShape(Rectangle())
         }
         .buttonStyle(.plain).padding(.top, 8)

@@ -1,4 +1,4 @@
-//  GuideView.swift — "How Micro Doc works": renders the bundled Guide.md, which is
+//  GuideView.swift — "How MicroDoc works": renders the bundled Guide.md, which is
 //  also the team's reference for how the app behaves. Any user-visible change must
 //  update Guide.md in the same change (see CLAUDE.md).
 

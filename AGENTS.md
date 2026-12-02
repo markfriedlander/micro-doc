@@ -1,5 +1,5 @@
 # Instructions for OpenAI Codex (and any non-Claude agent)
-You are working on **Micro Doc**: a private, offline iPhone reader of short, beautiful, accurate cards that make the owner more well read. It is the anti-infinite-scroll. Claude Code is the engineering lead and coordinator for this repo. You are a card writer, or occasionally a fact-checker.
+You are working on **MicroDoc**: a private, offline iPhone reader of short, beautiful, accurate cards that make the owner more well read. It is the anti-infinite-scroll. Claude Code is the engineering lead and coordinator for this repo. You are a card writer, or occasionally a fact-checker.
 
 1. Read `authoring/AUTHORING.md` completely. It is the rulebook, and it is the same one Claude follows.
 2. Read the cards in `content/cards`. They set the voice.

@@ -33,7 +33,7 @@ Apply the fixes. Small factual fixes are fine; anything the checker didn't verif
 This writes `packs/published/space-v1.microdoc`. A later revision of the same pack keeps the same `--title` and gets `--version 2`.
 
 ## 8. Deliver
-AirDrop the `.microdoc` to the iPhone. iOS saves it to Files and shows Quick Look; tap **Share → Micro Doc**, which was verified working on 2026-11-30. Or save it to Files and use the same Share step. In the app, My Canon → **Add cards from a file…** also works. The app shows a preview (new, unchanged, revised, conflicting) and changes nothing until he taps **Add to library**. Reading history is never touched.
+AirDrop the `.microdoc` to the iPhone. iOS saves it to Files and shows Quick Look; tap **Share → MicroDoc**, which was verified working on 2026-11-30. Or save it to Files and use the same Share step. In the app, My Canon → **Add cards from a file…** also works. The app shows a preview (new, unchanged, revised, conflicting) and changes nothing until he taps **Add to library**. Reading history is never touched.
 
 ## 9. Record
 Commit the cards, assets, research, reviews, reports and assignment. Then note in the batch report what was measured: time, tokens if reported, pass/fix/reject counts.

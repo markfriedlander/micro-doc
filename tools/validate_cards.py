@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate Micro Doc card files against authoring/AUTHORING.md.
+"""Validate MicroDoc card files against authoring/AUTHORING.md.
 
 Usage: python3 tools/validate_cards.py content/cards [--batch content/assignments/batch-0001.json]
 Exit code 0 = no errors (warnings allowed), 1 = errors.

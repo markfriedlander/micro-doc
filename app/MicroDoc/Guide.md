@@ -1,6 +1,6 @@
-# How Micro Doc works
+# How MicroDoc works
 
-Micro Doc is a private library of short cards that make you more well read. Each card is one idea, small enough to finish in a moment. Everything is on your phone and works offline.
+MicroDoc is a private library of short cards that make you more well read. Each card is one idea, small enough to finish in a moment. Everything is on your phone and works offline.
 
 ## Reading
 - **Swipe left** for the next card, **swipe right** for the previous one. That's your path through the library.
@@ -14,7 +14,7 @@ Micro Doc is a private library of short cards that make you more well read. Each
 - **Image**: tap it to see it full screen. Pinch to zoom, double-tap for 2×, swipe down or tap Done to close. The credit and licence are shown underneath.
 - **Source** (bottom right): opens the card's best source inside the app. Use the Safari button there to open it fully.
 - **Listen** or **Watch** (when present): opens the album, song or clip in Apple Music or YouTube.
-- **MICRO DOC / 001** (bottom left): opens My Canon.
+- **MICRODOC / 001** (bottom left): opens My Canon.
 - **Press and hold the headline** to mark this card read or unread.
 - If a card is a little long for your text size, the text below the headline **scrolls**, with soft fades at the edges. The headline and image stay put.
 
@@ -39,7 +39,7 @@ Micro Doc is a private library of short cards that make you more well read. Each
 
 ## Packs
 - New cards arrive as a **`.microdoc` file**, a sealed bundle of cards and images with a checksum on every file.
-- **To add one:** AirDrop it to the phone, then in the Quick Look screen tap **Share → Micro Doc**. Or save it to Files and use My Canon → Add cards from a file….
+- **To add one:** AirDrop it to the phone, then in the Quick Look screen tap **Share → MicroDoc**. Or save it to Files and use My Canon → Add cards from a file….
 - The app shows a **preview** (new cards, ones you already have, revised ones, conflicts) and changes nothing until you tap **Add to library**.
 - **Re-adding a pack is harmless.** It just says it's already installed.
 - **Damaged or unsafe files are refused** with a plain reason, and nothing changes.

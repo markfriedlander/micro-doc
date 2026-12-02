@@ -1,8 +1,8 @@
-# Micro Doc
+# MicroDoc
 
 *One thing worth knowing. Then it stops.*
 
-Micro Doc is an offline iPhone reader of short, accurate cards, one subject to a card, for becoming better read in idle moments rather than scrolling. This repository holds the app, the whole card pipeline (validator, pack builder, image fetcher, drawing linter), the authoring rulebook, a twelve-card sample library and the DEBUG-only antenna. It is not on the App Store, so you build it yourself in Xcode for iOS 18 or later.
+MicroDoc is an offline iPhone reader of short, accurate cards, one subject to a card, for becoming better read in idle moments rather than scrolling. This repository holds the app, the whole card pipeline (validator, pack builder, image fetcher, drawing linter), the authoring rulebook, a twelve-card sample library and the DEBUG-only antenna. It is not on the App Store, so you build it yourself in Xcode for iOS 18 or later.
 
 **Website:** https://markfriedlander.github.io/micro-doc/
 
@@ -10,7 +10,7 @@ Micro Doc is an offline iPhone reader of short, accurate cards, one subject to a
 
 One card, one subject: a film, an album, a painting, a discovery, a moment in history, an idea, a practice. Each card has a headline, a few sentences, a closing line, a real photograph and an original house-style line drawing. One switch sets the whole library to Photographs or Drawings. There are no streaks, points, notifications, feed, accounts or analytics, and no network is needed to read. A read card is marked *seen*, never *learned*, and anything can be marked unread again.
 
-Micro Doc was built by its owner for himself. The full library stays private because many of its images are used under fair use; the sample library here uses only public-domain images and our own drawings.
+MicroDoc was built by its owner for himself. The full library stays private because many of its images are used under fair use; the sample library here uses only public-domain images and our own drawings.
 
 ## Build it
 
@@ -43,7 +43,7 @@ python3 tools/validate_cards.py content/cards
 python3 tools/build_pack.py --title "My Pack" --all --version 1 --out packs/published
 ```
 
-In the app, **My Canon → Commission a pack** copies a self-contained prompt for any capable AI agent; it returns a pack you add with AirDrop and Share → Micro Doc.
+In the app, **My Canon → Commission a pack** copies a self-contained prompt for any capable AI agent; it returns a pack you add with AirDrop and Share → MicroDoc.
 
 ## How the studio makes cards
 

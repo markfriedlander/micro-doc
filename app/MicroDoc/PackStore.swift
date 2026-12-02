@@ -30,7 +30,7 @@ enum PackError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .unreadable: return "The file couldn't be read."
-        case .notZip: return "This isn't a Micro Doc pack (not a valid archive)."
+        case .notZip: return "This isn't a MicroDoc pack (not a valid archive)."
         case .unsupported(let s): return "Unsupported pack: \(s)."
         case .unsafePath(let p): return "The pack contains an unsafe file path (\(p)), so it was refused."
         case .missing(let f): return "The pack is incomplete: \(f) is missing."

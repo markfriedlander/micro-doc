@@ -150,7 +150,7 @@ struct CardView: View {
 
     private func footer(_ p: Palette) -> some View {
         HStack(spacing: 20) {
-            Button("MICRO DOC / \(card.number)") { model.browse = .canon }
+            Button("MICRODOC / \(card.number)") { model.browse = .canon }
                 .accessibilityLabel("My Canon")
             Spacer()
             if let x = card.primaryExperience, let url = URL(string: x.url) {
@@ -269,7 +269,7 @@ struct ImageViewer: View {
                 .accessibilityLabel(card.image.description ?? card.subject.title)
             }
             if model.pictureMode == .drawings, let d = card.drawing {
-                Text([d.description, "Drawing for Micro Doc"].compactMap { $0 }.joined(separator: " · "))
+                Text([d.description, "Drawing for MicroDoc"].compactMap { $0 }.joined(separator: " · "))
                     .font(Typeface.label).foregroundStyle(p.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(.horizontal, 24).padding(.bottom, 12)

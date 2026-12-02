@@ -1,4 +1,4 @@
-//  LocalAPIServer.swift — The Antenna. Lets Claude Code drive Micro Doc over WiFi,
+//  LocalAPIServer.swift — The Antenna. Lets Claude Code drive MicroDoc over WiFi,
 //  doing anything a human can do in the app, and inspect anything the app shows.
 //
 //  Lineage: the Keychain / NWListener / HTTP-parsing machinery is Posey's, by way of

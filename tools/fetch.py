@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Polite downloader shared by every Micro Doc agent (Claude or Codex).
+"""Polite downloader shared by every MicroDoc agent (Claude or Codex).
 
   python3 tools/fetch.py <url> <output-file>        # download a file (e.g. an image)
   python3 tools/fetch.py <url> -                    # print a page to stdout

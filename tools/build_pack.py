@@ -33,6 +33,7 @@ def id_range(spec):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--title", required=True)
+    ap.add_argument("--id-title", help="derive pack_id from this older title (keeps a renamed pack the same pack)")
     ap.add_argument("--cards", help="ID range like MD000028-MD000077 (comma-separate several)")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--version", type=int, default=1)
@@ -102,7 +103,7 @@ def main():
     files["cards.json"] = json.dumps({"cards": cards}, ensure_ascii=False, indent=1).encode("utf-8")
     manifest = {
         "schema": SCHEMA,
-        "pack_id": str(uuid.uuid5(NAMESPACE, a.title)),
+        "pack_id": str(uuid.uuid5(NAMESPACE, a.id_title or a.title)),
         "pack_version": a.version,
         "title": a.title,
         "created_at": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),

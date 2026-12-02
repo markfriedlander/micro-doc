@@ -1,4 +1,4 @@
-//  MicroDocApp.swift — Micro Doc
+//  MicroDocApp.swift — MicroDoc
 //  The anti-infinite scroll: a private, offline canon of short, beautiful cards.
 //
 //  MASTER LEGO INDEX (single gapless sequence across files)

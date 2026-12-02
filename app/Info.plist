@@ -6,7 +6,7 @@
 	<array>
 		<dict>
 			<key>CFBundleTypeName</key>
-			<string>Micro Doc Pack</string>
+			<string>MicroDoc Pack</string>
 			<key>CFBundleTypeRole</key>
 			<string>Viewer</string>
 			<key>LSHandlerRank</key>
@@ -23,7 +23,7 @@
 			<key>UTTypeIdentifier</key>
 			<string>com.markfriedlander.microdoc.pack</string>
 			<key>UTTypeDescription</key>
-			<string>Micro Doc Pack</string>
+			<string>MicroDoc Pack</string>
 			<key>UTTypeConformsTo</key>
 			<array>
 				<string>public.data</string>

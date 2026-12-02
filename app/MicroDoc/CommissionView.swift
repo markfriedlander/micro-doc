@@ -28,9 +28,9 @@ enum CommissionPrompt {
             .joined(separator: "\n")
         let first = String(format: "MD%06d", idStart), last = String(format: "MD%06d", idStart + count - 1)
         return """
-        # Commission: a Micro Doc pack of \(count) cards on "\(topic)"
+        # Commission: a MicroDoc pack of \(count) cards on "\(topic)"
 
-        You are writing for Micro Doc, my private iPhone reading app: short, beautiful, accurate cards that make me more well read. Think of the best page of a great bathroom book, written by someone who actually read the sources. Please research, write, fact-check and package \(count) cards, and give me back ONE downloadable file named `\(slug(topic))-v1.microdoc`. You need web access and the ability to run Python and create files. If you don't have both, tell me instead of guessing.
+        You are writing for MicroDoc, my private iPhone reading app: short, beautiful, accurate cards that make me more well read. Think of the best page of a great bathroom book, written by someone who actually read the sources. Please research, write, fact-check and package \(count) cards, and give me back ONE downloadable file named `\(slug(topic))-v1.microdoc`. You need web access and the ability to run Python and create files. If you don't have both, tell me instead of guessing.
 
         ## 1. The card
         - headline: evocative and accurate, ≤ 36 characters
@@ -81,7 +81,7 @@ enum CommissionPrompt {
             assert not f or ("assets/" + f) in files, f"missing image for {c['id']}"
         manifest = {"schema": "microdoc-pack-1", "pack_id": "\(packID.uuidString.lowercased())", "pack_version": 1,
                     "title": "\(topic.replacingOccurrences(of: "\"", with: "'"))", "created_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                    "producer": "commissioned via Micro Doc prompt (\(today))",
+                    "producer": "commissioned via MicroDoc prompt (\(today))",
                     "counts": {"cards": len(cards), "assets": len(files) - 1},
                     "files": {k: {"sha256": hashlib.sha256(v).hexdigest(), "bytes": len(v)} for k, v in files.items()}}
         with zipfile.ZipFile("\(slug(topic))-v1.microdoc", "w", zipfile.ZIP_STORED) as z:
