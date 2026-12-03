@@ -1,0 +1,493 @@
+{
+  "id": "MD0004",
+  "subject": {
+    "title": "The Republic",
+    "canon_ref": "canon.txt:104 Plato – The Republic"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "c. 380–360 BCE",
+    "kind": "created",
+    "start": -380,
+    "end": -360,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "headline": "Prisoners in a cave take shadows for the world.",
+  "turn": "Plato’s Socrates adds: “Like ourselves.”",
+  "body": "In Book VII of the *Republic*, Plato pictures prisoners chained from childhood, watching shadows on a wall. One is freed and dragged, in pain, up into sunlight. That climb is his picture of education: not putting sight into the soul, but turning it toward what is real.",
+  "story": [
+    {
+      "label": "The cave",
+      "text": "An underground cave. Prisoners sit chained by the legs and neck from childhood, able to look only at the wall ahead.\n\nBehind them a fire burns. Between fire and prisoners runs a low wall, like a puppet-show screen. People walk behind it carrying statues and figures of animals, and the fire casts the figures’ shadows on the wall.\n\nThe prisoners name the shadows. They think they see the things.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD0004-b1.svg",
+        "description": "The cave in section: three seated prisoners face the back wall; behind them a low wall, and a carrier holding a small animal figure above it; further back, a fire on the rising path, its light throwing the figure's larger shadow onto the wall; the exit and the sun at upper right. Label: SHADOWS OF IMAGES."
+      }
+    },
+    {
+      "label": "The climb",
+      "text": "Now one prisoner is freed and made to turn and look at the light. The glare hurts. At first he thinks the shadows were truer than the objects he is shown.\n\nHe is dragged up a steep, rough path into daylight, dazzled. He learns slowly: shadows first, then reflections in water, then things themselves, then the night sky. Last of all, the sun.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD0004-b2.svg",
+        "description": "Five steps rising left to right, one stage of the freed prisoner's seeing on each: a tree's solid shadow, its dashed reflection under water, the tree itself in outline, a crescent moon with stars, and the sun at the top. Label: SHADOWS TO SUN."
+      }
+    },
+    {
+      "label": "The return",
+      "text": "Back below, his eyes are full of darkness. He looks ridiculous in the prisoners’ contest of judging shadows, and they say he went up and came back without his eyes.\n\nWould they kill anyone who tried to free them? “They certainly would,” Glaucon agrees. The translator Paul Shorey calls this “an obvious allusion to the fate of Socrates,” executed by Athens in 399 BCE."
+    },
+    {
+      "label": "Plato’s key",
+      "text": "Socrates decodes it himself. The cave is the world we see; its fire is our sun. The climb is the soul rising into the world of thought, home of the Forms: the perfect, unchanging originals, like Beauty itself, that things we see only imitate.\n\nHighest of all is the Form of the Good, the sun of that world. It is seen last, he says, and only with effort."
+    },
+    {
+      "label": "Turning the soul",
+      "text": "So what is education? Not what some teachers claim, Socrates says: putting knowledge into a soul, “like sight into blind eyes.”\n\nThe power to learn is already there. It is just facing the wrong way. As an eye can turn to the light only if the whole body turns, the whole soul must be turned around. Education is the art of that turning."
+    },
+    {
+      "label": "A modern reading",
+      "text": "Here is one way to feel it now, and it is a modern reading, not Plato’s. Picture someone who knows a war, a politician or a stranger only through a screen.\n\nUnseen people chose every image. He gets good at predicting what comes next, and is praised for it, as Plato’s prisoners honour whoever best predicts the shadows. He has never turned around."
+    },
+    {
+      "label": "The objection",
+      "text": "One objection is political. In Plato’s ideal city, those who have seen the Good go back down to rule, and the ruled get no alternative. Its rulers even tell citizens a “noble lie.”\n\nKarl Popper called the *Republic* totalitarian. Defenders dispute how far. The worry stays: if only the freed can see, who checks the one who says he has seen the sun?"
+    },
+    {
+      "label": "Why it lasts",
+      "text": "“The suggestiveness of the image has been endless,” Shorey writes. Francis Bacon drew on it for his “idols of the cave,” the illusions each of us lives inside. Sir Thomas Browne wrote, “We yet discourse in Plato’s den.” In 1604 Jan Saenredam engraved it: the print on the cover.\n\nPerhaps it lasts because every age brings new shadows."
+    }
+  ],
+  "meaning": "Plato’s point is that understanding is less about taking more in than about turning: the whole self, slowly and with pain, from easy images toward what is real. And in the cave, those still chained mock the one who returns.",
+  "closing": "Why does Plato make the freed prisoner suffer, instead of letting him walk into the light?",
+  "related": [
+    {
+      "id": "MD000159",
+      "why": "Plato’s other ascent: the Symposium’s ladder from one beautiful body to Beauty itself"
+    },
+    {
+      "id": "MD000062",
+      "why": "Descartes asks the cave’s question again: what if everything you see deceives you?"
+    },
+    {
+      "id": "MD000261",
+      "why": "Raphael’s Plato points up, toward the world outside the cave"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "Turn and The cave: the prisoners see only shadows on the wall; Socrates answers 'Like ourselves'",
+      "quote": "Like ourselves, I replied; and they see only their own shadows, or the shadows of one another, which the fire throws on the opposite wall of the cave?"
+    },
+    {
+      "title": "Plato, Republic, Book 7, section 514a (Shorey translation)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D514a",
+      "accessed": "2026-12-03",
+      "supports": "Body: the cave is Plato's picture of education",
+      "quote": "compare our nature in respect of education and its lack to such an experience as this."
+    },
+    {
+      "title": "Plato: The Republic",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/republic/",
+      "accessed": "2026-12-03",
+      "supports": "Body and Plato's key: the cave is in Book VII, the third of three pictures, and represents education toward the Forms",
+      "quote": "Book VII Socrates continues his discussion of the philosopher and the Forms with a third analogy, the analogy of the cave (514a-517c). This represents the philosopher’s education from ignorance to knowledge of the Forms."
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The cave: chained by legs and neck from childhood, able to look only ahead",
+      "quote": "here they have been from their childhood, and have their legs and necks chained so that they cannot move, and can only see before them"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The cave: a fire burns behind and above them",
+      "quote": "Above and behind them a fire is blazing at a distance"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The cave: a low wall like a puppet-show screen",
+      "quote": "a low wall built along the way, like the screen which marionette players have in front of them, over which they show the puppets."
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The cave: people behind the wall carry statues and figures of animals",
+      "quote": "men passing along the wall carrying all sorts of vessels, and statues and figures of animals made of wood and stone"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The cave: they name the shadows and take them for the things",
+      "quote": "would they not suppose that they were naming what was actually before them?"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The climb: freed, made to turn and look at the light; the glare hurts",
+      "quote": "compelled suddenly to stand up and turn his neck round and walk and look towards the light, he will suffer sharp pains; the glare will distress him"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The climb: at first he thinks the shadows truer than the objects shown",
+      "quote": "Will he not fancy that the shadows which he formerly saw are truer than the objects which are now shown to him?"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The climb: dragged up a steep, rough path",
+      "quote": "he is reluctantly dragged up a steep and rugged ascent"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The climb: dazzled in the light",
+      "quote": "When he approaches the light his eyes will be dazzled"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The climb: shadows, then reflections in water, then the things, then the night sky",
+      "quote": "first he will see the shadows best, next the reflections of men and other objects in the water, and then the objects themselves; then he will gaze upon the light of the moon and the stars"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The climb: last of all, the sun itself",
+      "quote": "he will be able to see the sun, and not mere reflections of him in the water"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The return: back below, his eyes are full of darkness",
+      "quote": "his eyes full of darkness?"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The return: the prisoners' contest of judging shadows",
+      "quote": "he had to compete in measuring the shadows with the prisoners who had never moved out of the den"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "The return: he looks ridiculous; they say he came back without his eyes",
+      "quote": "would he not be ridiculous? Men would say of him that up he went and down he came without his eyes"
+    },
+    {
+      "title": "Plato, Republic, Book 7, section 517a (Shorey translation)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D517a",
+      "accessed": "2026-12-03",
+      "supports": "The return: they would kill anyone who tried to free them and lead them up",
+      "quote": "to kill the man who tried to release them and lead them up, would they not kill him"
+    },
+    {
+      "title": "Plato, Republic, Book 7, section 517a (Shorey translation)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D517a",
+      "accessed": "2026-12-03",
+      "supports": "The return: Glaucon agrees, 'They certainly would'",
+      "quote": "“They certainly would,” he said."
+    },
+    {
+      "title": "Plato, Republic, Book 7, section 517a (Shorey translation)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D517a",
+      "accessed": "2026-12-03",
+      "supports": "The return: the one agreeing is Glaucon",
+      "quote": "This image then, dear Glaucon, we must apply as a whole to all that has been said"
+    },
+    {
+      "title": "Plato, Republic, Book 7, section 517a (Shorey translation)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D517a",
+      "accessed": "2026-12-03",
+      "supports": "The return: Shorey's note calls it 'an obvious allusion to the fate of Socrates'",
+      "quote": "An obvious allusion to the fate of Socrates."
+    },
+    {
+      "title": "Plato",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/plato/",
+      "accessed": "2026-12-03",
+      "supports": "The return: Socrates was put to death in 399 BCE",
+      "quote": "Diogenes says that Plato was twenty-eight when Socrates was put to death (in 399)"
+    },
+    {
+      "title": "Socrates",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "accessed": "2026-12-03",
+      "supports": "The return: Socrates was tried and executed (by Athens)",
+      "quote": "Plato was about twenty-five when Socrates was tried and executed"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "Plato's key: Socrates decodes the image: cave = world of sight, fire = sun, climb = soul's ascent to the world of thought",
+      "quote": "the prison-house is the world of sight, the light of the fire is the sun, and you will not misapprehend me if you interpret the journey upwards to be the ascent of the soul into the intellectual world"
+    },
+    {
+      "title": "Plato",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/plato/",
+      "accessed": "2026-12-03",
+      "supports": "Plato's key: the Forms are the perfect, unchanging originals that things we see imitate",
+      "quote": "the world we know through the senses is only an imitation of the pure, eternal, and unchanging world of the Forms."
+    },
+    {
+      "title": "Plato",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/plato/",
+      "accessed": "2026-12-03",
+      "supports": "Plato's key: Beauty itself as an example of a Form",
+      "quote": "real beauty is the Form of Beauty, what Plato calls Beauty Itself"
+    },
+    {
+      "title": "Plato: The Republic",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/republic/",
+      "accessed": "2026-12-03",
+      "supports": "Plato's key: the sun stands for the Form of the Good, which is higher even than being",
+      "quote": "Socrates attempts to explain what the Form of the Good is through the analogy of the sun (507c-509d). As the sun illuminates objects so the eye can see them, the Form of the Good renders the objects of knowledge knowable"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "Plato's key: the Good is seen last, and only with effort",
+      "quote": "in the world of knowledge the idea of good appears last of all, and is seen only with an effort"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "Turning the soul: teachers who claim to put knowledge in, 'like sight into blind eyes'",
+      "quote": "certain professors of education must be wrong when they say that they can put a knowledge into the soul which was not there before, like sight into blind eyes."
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "Turning the soul: the power to learn is already in the soul",
+      "quote": "the power and capacity of learning exists in the soul already"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "Turning the soul: as the eye turns only with the whole body, the whole soul must be turned",
+      "quote": "just as the eye was unable to turn from darkness to light without the whole body, so too the instrument of knowledge can only by the movement of the whole soul be turned"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "Turning the soul: sight exists but faces the wrong way",
+      "quote": "not implanting the faculty of sight, for that exists already, but has been turned in the wrong direction"
+    },
+    {
+      "title": "Plato, Republic, Book 7, section 518d (Shorey translation)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D518d",
+      "accessed": "2026-12-03",
+      "supports": "Turning the soul: education as the art of turning ('conversion') the soul",
+      "quote": "an art of the speediest and most effective shifting or conversion of the soul, not an art of producing vision in it"
+    },
+    {
+      "title": "Plato: The Republic",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/republic/",
+      "accessed": "2026-12-03",
+      "supports": "Turning the soul and Meaning: true education is the turning around of the soul",
+      "quote": "True education is the turning around of the soul from shadows and visible objects to true understanding of the Forms (518c-d)."
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "A modern reading: the prisoners honour whoever is quickest with the shadows",
+      "quote": "conferring honours among themselves on those who were quickest to observe the passing shadows and to remark which of them went before, and which followed after"
+    },
+    {
+      "title": "The Republic by Plato (Jowett translation), Book VII",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "accessed": "2026-12-03",
+      "supports": "A modern reading: those honoured are best at predicting what comes next",
+      "quote": "who were therefore best able to draw conclusions as to the future"
+    },
+    {
+      "title": "Plato: The Republic",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/republic/",
+      "accessed": "2026-12-03",
+      "supports": "The objection: those who have seen the Forms are made to go back down and rule",
+      "quote": "they must be forced to return to the cave (the city) and rule it."
+    },
+    {
+      "title": "Plato’s Ethics and Politics in The Republic",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+      "accessed": "2026-12-03",
+      "supports": "The objection: the ruled get no alternative",
+      "quote": "totalitarian regimes concentrate political power in one bloc and offer the ruled no alternative. The ideal city of Plato’s Republic is plainly totalitarian in this respect."
+    },
+    {
+      "title": "Plato’s Ethics and Politics in The Republic",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+      "accessed": "2026-12-03",
+      "supports": "The objection: the rulers tell citizens a 'noble lie'",
+      "quote": "a “noble lie” to convince citizens of their unequal standing and deep tie to the city (414b–415d)"
+    },
+    {
+      "title": "Plato’s Ethics and Politics in The Republic",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+      "accessed": "2026-12-03",
+      "supports": "The objection: the fiercest debate is Karl Popper's charge of totalitarianism",
+      "quote": "Some of the most heated discussions of the politics of Plato’s Republic have surrounded the charge of totalitarianism famously advanced by Karl Popper"
+    },
+    {
+      "title": "Plato’s Ethics and Politics in The Republic",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+      "accessed": "2026-12-03",
+      "supports": "The objection: defenders dispute how far the charge holds",
+      "quote": "But it is not obvious that the rulers of Kallipolis have inherently totalitarian and objectionable aims"
+    },
+    {
+      "title": "Plato’s Ethics and Politics in The Republic",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+      "accessed": "2026-12-03",
+      "supports": "The objection: the worry about checks on those who claim to know",
+      "quote": "We might reject Plato’s apparent optimism about the trustworthiness of philosopher-rulers and insist on greater checks upon political power"
+    },
+    {
+      "title": "Plato, Republic, Book 7, section 514a (Shorey translation)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D514a",
+      "accessed": "2026-12-03",
+      "supports": "Why it lasts: Shorey, 'The suggestiveness of the image has been endless'",
+      "quote": "The suggestiveness of the image has been endless."
+    },
+    {
+      "title": "Plato, Republic, Book 7, section 514a (Shorey translation)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D514a",
+      "accessed": "2026-12-03",
+      "supports": "Why it lasts: the source of Bacon's idols; Sir Thomas Browne's 'We yet discourse in Plato's den'",
+      "quote": "It is the source of Bacon's “idols of the den.” Sir Thomas Browne writes in Urne-Buriall: “We yet discourse in Plato's den and are but embryo philosophers.”"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-03",
+      "supports": "Why it lasts: Francis Bacon's idols of the cave are the illusions each person lives inside",
+      "quote": "These were the illusions of the individual man. Everyone was living as it were in their cave, and their education and circumstances affected how they perceived things."
+    },
+    {
+      "title": "File:Jan Pietersz Saenredam after Cornelis Cornelisz van Haarlem, Plato's Cave, 1604, NGA 62542.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Jan_Pietersz_Saenredam_after_Cornelis_Cornelisz_van_Haarlem,_Plato%27s_Cave,_1604,_NGA_62542.jpg",
+      "accessed": "2026-12-03",
+      "supports": "Why it lasts: Jan Saenredam's 1604 engraving of Plato's Cave (the cover image)",
+      "quote": "Jan Pietersz Saenredam after Cornelis Cornelisz van Haarlem, Plato's Cave, 1604, engraving on laid paper"
+    },
+    {
+      "title": "Plato",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/plato/",
+      "accessed": "2026-12-03",
+      "supports": "date: the Republic (Books II–X) belongs to the middle period, c. 380–360 BCE",
+      "quote": "Middle (c. 380-360 B.C.E.) Phaedo, Republic Bks. II-X, Symposium"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD0004.jpg",
+    "render": "original",
+    "description": "Plato's Cave, Jan Pietersz Saenredam after Cornelis van Haarlem, 1604 engraving, National Gallery of Art 1983.61.1",
+    "creator": "Jan Pietersz Saenredam after Cornelis Cornelisz van Haarlem",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Pietersz_Saenredam_after_Cornelis_Cornelisz_van_Haarlem,_Plato%27s_Cave,_1604,_NGA_62542.jpg",
+    "file_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Pietersz%20Saenredam%20after%20Cornelis%20Cornelisz%20van%20Haarlem%2C%20Plato%27s%20Cave%2C%201604%2C%20NGA%2062542.jpg",
+    "license": "CC0 (NGA Open Access)",
+    "credit": "National Gallery of Art, Washington, Ailsa Mellon Bruce Fund",
+    "notes": null,
+    "sha256": "d8fccaf5be20483c68219dfc98d29955e2118a6a2148a875afb540c081242397",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to 2000 px long edge with sips (JPEG quality 85); no crop or retouching",
+    "restrictions": null,
+    "bytes": 1781318,
+    "width": 2000,
+    "height": 1499
+  },
+  "drawing": {
+    "file": "MD0004-drawing.svg",
+    "description": "A cave in section: a seated prisoner facing the back wall and his firelit shadow, with steps rising toward the sun at the mouth."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "format": 2,
+  "notes": "v2 deep-card sample (FORMAT_V2 draft 0.1). Cover image and drawing carried over from the v1 reference card; beat drawings MD0004-b1.svg and MD0004-b2.svg are new. Research notes: content/v2/research/MD0004.md.",
+  "revision": 4
+}

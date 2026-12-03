@@ -27,7 +27,12 @@ extension Color {
 enum Typeface {
     // Editorial serif display (Georgia, as in the approved proof) + system text body.
     // All sizes scale with Dynamic Type via relativeTo:.
-    static let headline = Font.custom("Georgia-Bold", size: 31, relativeTo: .largeTitle)
+    // The cover line: headline (bold) then the turn (italic), one size. 27 pt holds a
+    // 60-character headline plus a 70-character turn comfortably (FORMAT_V2).
+    static let headlineName = "Georgia-Bold", turnName = "Georgia-Italic", headlineSize: CGFloat = 27
+    static let headline = Font.custom(headlineName, size: headlineSize, relativeTo: .largeTitle)
+    static let turn     = Font.custom(turnName, size: headlineSize, relativeTo: .largeTitle)
+    static let meaning  = Font.custom("Georgia-Italic", size: 19, relativeTo: .body)
     static let closing  = Font.custom("Georgia-Italic", size: 16, relativeTo: .callout)
     static let body     = Font.system(.body)        // 17 pt at the default size; scales
     static let label    = Font.system(.caption2)    // 11 pt at the default size; scales

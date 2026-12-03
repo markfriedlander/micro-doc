@@ -14,27 +14,327 @@
     "approximate": true,
     "era": "CE"
   },
-  "headline": "A mountain beneath a wave",
-  "body": "In Hokusai’s *Great Wave off Kanagawa*, three boats lie low beneath the curling water. Mount Fuji, far behind them, is small enough to look like another crest. The British Museum estimates that thousands of impressions were printed in the Edo period, letting the same view travel far beyond any one owner.",
-  "closing": "Find the mountain before you look back at the foam.",
+  "headline": "Hokusai had been drawing waves for over thirty years.",
+  "turn": "At seventy-five, he wrote that he was only getting started.",
+  "body": "*The Great Wave off Kanagawa*, a woodblock print of about 1831, is probably the most famous work by a Japanese artist. Hokusai made it at about seventy, after decades of drawing waves, some over boats. In 1834 he wrote that nothing before seventy counted; at 110, every stroke would live.",
+  "story": [
+    {
+      "label": "Early waves",
+      "text": "Hokusai was drawing waves by 1797, in his late thirties: breakers on the beach at Enoshima.\n\nThen, early in the 1800s, he tried something bolder. In *Honmoku off the Coast of Kanagawa*, now at the Sumida Hokusai Museum, a sailing boat runs beneath a towering crest, the same coast and the same idea.\n\nThe wave was there. The Prussian blue came later.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000009-b1.jpg",
+        "description": "Hokusai’s earlier print Honmoku off the Coast of Kanagawa (early Bunka era, 1804–18): a sailing boat beneath a towering crest. The Sumida Hokusai Museum’s impression, photographed in the gallery.",
+        "creator": "Katsushika Hokusai (print); photograph by Sailko",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai,_honmoku_al_largo_della_costa_di_kanagawa,_1804-07_ca.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Katsushika_Hokusai%2C_honmoku_al_largo_della_costa_di_kanagawa%2C_1804-07_ca.jpg",
+        "license": "Photograph CC BY 3.0 (Sailko, via Wikimedia Commons); the print itself is public domain",
+        "credit": "Katsushika Hokusai, Honmoku off the Coast of Kanagawa, Sumida Hokusai Museum. Photo: Sailko, CC BY 3.0, via Wikimedia Commons",
+        "accessed": "2026-12-03",
+        "modifications": "Downscaled from 4056×2686 to a 2,000 px long edge with sips; no crop (the gallery frame edge is visible).",
+        "restrictions": "Attribution required if redistributed (CC BY 3.0)",
+        "sha256": "0d3301fe7b1b0f5a55549ec3a7ddf943377691a9363be22acefdb4b594d89d4e",
+        "width": 2000,
+        "height": 1324,
+        "bytes": 710311,
+        "notes": "Date from the Sumida Hokusai Museum's Life of Hokusai page; the Commons file name says 'ca. 1804-07'. Cartouche matches the Sumida title."
+      }
+    },
+    {
+      "label": "A new blue",
+      "text": "New Year, 1831. The publisher Eijudo advertises a print series, *Thirty-six Views of Mount Fuji*, featuring a pigment newly on the market: imported Prussian blue.\n\nOlder blues faded fast in light. The Met found that the printers mixed it with indigo and printed some areas twice. The deepest blue, in the hollow of the wave, sits lowest in the paper, a step you can almost feel."
+    },
+    {
+      "label": "Find the mountain",
+      "text": "The series is about Mount Fuji. In this print the mountain is easy to miss.\n\nThe Met says Hokusai played with perspective to make Japan’s grandest peak a small triangle in the hollow of the wave. He lowered the horizon so the wave towers. Beneath it, fishermen cower in three boats that carried fish to Edo’s markets each morning.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000009-b3.svg",
+        "description": "A curling wave over three low boats, with a small snow-capped mountain hiding among the little crests on the horizon."
+      }
+    },
+    {
+      "label": "Thousands of copies",
+      "text": "There was never one Great Wave. Hokusai’s drawing was pasted onto a woodblock and cut away by the carver’s chisel, so it does not survive.\n\nThe British Museum puts the number printed in the Edo period at 5,000 to 15,000, all by hand. The blocks wore: in one mid-1800s impression, a gap shows where a fine ridge of wood broke.\n\nHokusai, meanwhile, was not finished."
+    },
+    {
+      "label": "At seventy-five",
+      "text": "In 1834, at seventy-five, calling himself the old man mad about drawing, he added a postscript to *One Hundred Views of Mount Fuji*.\n\nUntil seventy, he wrote, “nothing I drew was worthy of notice.” At seventy-three he was “somewhat able” to grasp how birds and fish are built. He hoped for more at eighty, ninety, a hundred. At 110, “every dot and every stroke will be as though alive.”"
+    },
+    {
+      "label": "Five more years",
+      "text": "He kept going. Scrolls from his last years are signed with his age and stamped with a red seal reading “hundred.”\n\nHe died in Edo on 10 May 1849, aged eighty-nine, in a humble rented home with his daughter Ōi. His last words, as one account records them: “If heaven will afford me five more years of life, then I’ll manage to become a true artist.”"
+    }
+  ],
+  "meaning": "The Great Wave can look like one stroke of genius. Hokusai’s own record suggests something slower: more than thirty years of waves before it, and, as he saw it, a long climb still ahead. Read that way, the Wave is a step, not the summit.",
+  "closing": "Why would the man who made the Great Wave still ask for five more years?",
+  "related": [],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
     {
-      "title": "Under the Wave off Kanagawa",
+      "title": "The Old Man, Mount Fuji and the Sea",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/",
+      "accessed": "2026-12-03",
+      "supports": "Headline and Early waves: the Great Wave grew out of decades of earlier wave designs",
+      "quote": "The genesis of The great wave can be found in these early experiments"
+    },
+    {
+      "title": "The Old Man, Mount Fuji and the Sea",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/",
+      "accessed": "2026-12-03",
+      "supports": "Early waves: a 1797 view of waves breaking on the beach at Enoshima",
+      "quote": "It is likely that Hokusai saw View of Shichirigahama for in 1797 he produced an album of comic verse (kyōka) titled The willow branch (Yanagi no ito) that included Springtime in Enoshima"
+    },
+    {
+      "title": "The Old Man, Mount Fuji and the Sea",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/",
+      "accessed": "2026-12-03",
+      "supports": "Early waves: the 1797 Enoshima view shows waves breaking on the beach",
+      "quote": "In both works the foreground view of figures on the beach where waves are breaking is separated from the background by the use of a high viewpoint"
+    },
+    {
+      "title": "The Old Man, Mount Fuji and the Sea",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/",
+      "accessed": "2026-12-03",
+      "supports": "Body and Early waves: in the early 1800s, boats about to be engulfed by giant waves",
+      "quote": "In two other occidental print series from the early 1800s Hokusai employed the prominent foreground element to give looming presence to a wave (fig. 5)."
+    },
+    {
+      "title": "The Life of Hokusai",
+      "publisher": "Sumida Hokusai Museum",
+      "url": "https://hokusai-museum.jp/modules/Page/pages/view/402?lang=en",
+      "accessed": "2026-12-03",
+      "supports": "Early waves: Honmoku off the Coast of Kanagawa, at the Sumida Hokusai Museum, early Bunka era (1804–18); the boat under the crest is visible in the beat picture",
+      "quote": "Honmoku off the Coast of Kanagawa　Nishiki-e, aiban　23.3×35.3　ca. early in the Bunka era, 1804-18"
+    },
+    {
+      "title": "The Old Man, Mount Fuji and the Sea",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/",
+      "accessed": "2026-12-03",
+      "supports": "A new blue: earlier blues faded; Prussian blue's wide tonal range",
+      "quote": "Prior to this period the only available blue pigments for printmaking were organic colourants that rapidly faded once exposed to light."
+    },
+    {
+      "title": "The Great Wave: Anatomy of an Icon (archived copy)",
       "publisher": "The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/art/collection/search/45434",
-      "accessed": "2026-11-30",
-      "supports": "Hokusai’s woodblock print depicts boats and distant Fuji; see the digitized impression",
-      "quote": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji"
+      "url": "https://web.archive.org/web/20260613084639/https://www.metmuseum.org/essays/hokusai-great-wave",
+      "accessed": "2026-12-03",
+      "supports": "A new blue: Eijudo advertised the series for New Year 1831, featuring Prussian blue, newly available",
+      "quote": "Just in time for the New Year's festivities of 1831, the Eijudo printing firm advertised Thirty-six Views of Mount Fuji, a series of prints of Japan's most sacred mountain"
+    },
+    {
+      "title": "The Great Wave: Anatomy of an Icon (archived copy)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/20260613084639/https://www.metmuseum.org/essays/hokusai-great-wave",
+      "accessed": "2026-12-03",
+      "supports": "A new blue: printers mixed Prussian blue with indigo and printed one on top of the other",
+      "quote": "Instead, they mixed the two together to create a bold outline, and printed one pigment on top of the other to darken the bright Prussian blue"
+    },
+    {
+      "title": "The Great Wave: Anatomy of an Icon (archived copy)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/20260613084639/https://www.metmuseum.org/essays/hokusai-great-wave",
+      "accessed": "2026-12-03",
+      "supports": "A new blue: the twice-printed deep blue sits lowest in the paper",
+      "quote": "revealing that the white paper (at upper right) sits higher than the medium blue (depicted in green), which has been printed once. The medium blue in turn sits higher than the deep blue, which has been printed twice"
+    },
+    {
+      "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave (archived copy of the Met collection page)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/20260808231133/https://www.metmuseum.org/art/collection/search/45434",
+      "accessed": "2026-12-03",
+      "supports": "Body and cover: Hokusai 1760–1849; print ca. 1830–32, so made at about seventy",
+      "quote": "Artist: Katsushika Hokusai (Japanese, Tokyo (Edo) 1760–1849 Tokyo (Edo)) Period: Edo period (1615–1868) Date: ca. 1830–32"
+    },
+    {
+      "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave (archived copy of the Met collection page)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/20260808231133/https://www.metmuseum.org/art/collection/search/45434",
+      "accessed": "2026-12-03",
+      "supports": "Find the mountain: perspective makes Fuji a small triangle in the hollow of the wave; imported Prussian blue",
+      "quote": "Hokusai cleverly played with perspective to make Japan’s grandest mountain appear as a small triangular mound within the hollow of the cresting wave."
+    },
+    {
+      "title": "Hokusai: Artwork Labels (large print)",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/wp-content/uploads/2016/09/Hokusai_LargePrintLabel_170720.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Find the mountain: the lowered horizon",
+      "quote": "The horizon has been lowered to emphasise the height of the monstrous towering wave which stands in tense juxtaposition over the graceful lines of a diminutive Mt Fuji."
+    },
+    {
+      "title": "Hokusai: Artwork Labels (large print)",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/wp-content/uploads/2016/09/Hokusai_LargePrintLabel_170720.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Find the mountain: the boats carried fish to Edo's markets each morning",
+      "quote": "Every morning these boats, named oshiokuribune, transported fish to markets in Edo Bay from villages on the Bōsō Peninsula."
     },
     {
       "title": "Hokusai: The Great Picture Book of Everything — Large Print Guide",
       "publisher": "British Museum",
-      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf#page=123",
-      "accessed": "2026-11-30",
-      "supports": "Thousands of impressions were printed during the Edo period",
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Body: probably the most famous work by a Japanese artist; a colour woodblock print",
+      "quote": "is probably the most famous work by a Japanese artist. It is a colour woodblock print"
+    },
+    {
+      "title": "Hokusai: The Great Picture Book of Everything — Large Print Guide",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Thousands of copies: the drawing was pasted to the block and cut away, so it does not survive",
+      "quote": "The design is on thin, high-quality Mino paper (usu-Minoshi), which is pasted to the block. The chisel removes areas of wood between the lines."
+    },
+    {
+      "title": "Hokusai: The Great Picture Book of Everything — Large Print Guide",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Thousands of copies: the original drawing is sacrificed in making the block",
+      "quote": "The artist’s original drawing is sacrificed to the process of making the woodblock."
+    },
+    {
+      "title": "Hokusai: The Great Picture Book of Everything — Large Print Guide",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Thousands of copies: 5,000 to 15,000 printed by hand in the Edo period",
       "quote": "Somewhere between 5,000 and 15,000 copies of Hokusai’s famous print Under the Wave off Kanagawa (1831), popularly called ‘The Great Wave’, were printed during the Edo period (1615–1868)."
+    },
+    {
+      "title": "Hokusai: The Great Picture Book of Everything — Large Print Guide",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Thousands of copies: a mid-1800s impression shows a gap where a ridge of the worn block broke",
+      "quote": "The gap in the wave line on the right suggests that this impression was made in the mid-1800s. This gap was caused by a break in the corresponding fine ridge of the woodblock, most likely due to heavy use."
+    },
+    {
+      "title": "Hokusai: The Great Picture Book of Everything — Large Print Guide",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Find the mountain: fishermen cower in three skiffs; Fuji low in the hollow of the wave",
+      "quote": "Fishermen cower in three skiffs as a giant storm-wave bears down on them. Mt Fuji can be seen low in the hollow of the wave."
+    },
+    {
+      "title": "Hokusai: The Great Picture Book of Everything — Large Print Guide",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-09/Hokusai_The_Great_Picture_Book_of_Everything_Large_Print_Guide.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Thousands of copies: printed by hand, so no two alike",
+      "quote": "They were produced by hand, so no two were identical, and relatively few have survived."
+    },
+    {
+      "title": "The Great Wave: Anatomy of an Icon (archived copy)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/20260613084639/https://www.metmuseum.org/essays/hokusai-great-wave",
+      "accessed": "2026-12-03",
+      "supports": "A new blue: a step at each colour that a viewer can almost feel",
+      "quote": "A viewer holding the print would perceive—almost subliminally—a step at each color, adding real, three-dimensional depth."
+    },
+    {
+      "title": "The Great Wave: Anatomy of an Icon (archived copy)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/20260613084639/https://www.metmuseum.org/essays/hokusai-great-wave",
+      "accessed": "2026-12-03",
+      "supports": "Thousands of copies: Hokusai is the only one of its makers whose name we know",
+      "quote": "Hokusai was only one of the artists involved in its creation, although he is the only one whose name we know."
+    },
+    {
+      "title": "Hokusai: old master (archived copy)",
+      "publisher": "British Museum",
+      "url": "https://web.archive.org/web/20260220120212/https://www.britishmuseum.org/blog/hokusai-old-master",
+      "accessed": "2026-12-03",
+      "supports": "Turn and At seventy-five: the 1834 postscript, written at 75; nothing before 70 worthy of notice",
+      "quote": "In 1834, when he was 75, he famously stated the following in a postscript to volume one of his extraordinary illustrated book One Hundred Views of Mt Fuji"
+    },
+    {
+      "title": "Hokusai: old master (archived copy)",
+      "publisher": "British Museum",
+      "url": "https://web.archive.org/web/20260220120212/https://www.britishmuseum.org/blog/hokusai-old-master",
+      "accessed": "2026-12-03",
+      "supports": "At seventy-five: the postscript's words (Henry D. Smith II translation)",
+      "quote": "...until the age of 70, nothing I drew was worthy of notice. At 73 years I was somewhat able to fathom the growth of plants and trees, and the structure of birds, animals, insects and fish."
+    },
+    {
+      "title": "Hokusai: old master (archived copy)",
+      "publisher": "British Museum",
+      "url": "https://web.archive.org/web/20260220120212/https://www.britishmuseum.org/blog/hokusai-old-master",
+      "accessed": "2026-12-03",
+      "supports": "At seventy-five and body: at 100 a divine state; at 110 every stroke alive",
+      "quote": "so that at 100 years I will have achieved a divine state in my art, and at 110, every dot and every stroke will be as though alive."
+    },
+    {
+      "title": "Hokusai: old master (archived copy)",
+      "publisher": "British Museum",
+      "url": "https://web.archive.org/web/20260220120212/https://www.britishmuseum.org/blog/hokusai-old-master",
+      "accessed": "2026-12-03",
+      "supports": "Turn: he believed the older he got, the greater his art would become",
+      "quote": "Hokusai's fervent belief was that the older he got the greater his art would become."
+    },
+    {
+      "title": "Hokusai: Artwork Labels (large print)",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/wp-content/uploads/2016/09/Hokusai_LargePrintLabel_170720.pdf",
+      "accessed": "2026-12-03",
+      "supports": "At seventy-five: self-described 'Old man mad about drawing'",
+      "quote": "The self-described ‘Old man mad about drawing’ was known by at least thirty names during his lifetime"
+    },
+    {
+      "title": "The Old Man, Mount Fuji and the Sea",
+      "publisher": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/",
+      "accessed": "2026-12-03",
+      "supports": "At seventy-five: he called himself the old man mad about painting at seventy-five",
+      "quote": "At the age of seventy-five the Japanese artist Katsushika Hokusai (1760–1849) defiantly referred to himself as ‘the old man mad about painting’ (gakyō-rōjin)"
+    },
+    {
+      "title": "Hokusai: old master (archived copy)",
+      "publisher": "British Museum",
+      "url": "https://web.archive.org/web/20260220120212/https://www.britishmuseum.org/blog/hokusai-old-master",
+      "accessed": "2026-12-03",
+      "supports": "Five more years: late paintings signed with his age, with a red seal reading 'hundred'",
+      "quote": "Each scroll is signed with his age and bears a large red painting seal with a white character reading 'hundred'. Hokusai was literally willing himself to live ever longer."
+    },
+    {
+      "title": "Hokusai: old master (archived copy)",
+      "publisher": "British Museum",
+      "url": "https://web.archive.org/web/20260220120212/https://www.britishmuseum.org/blog/hokusai-old-master",
+      "accessed": "2026-12-03",
+      "supports": "Five more years: died in Edo on 10 May 1849, aged 89 by Western reckoning",
+      "quote": "This was equivalent to 10 May 1849 in London. He was 90 years old by traditional reckoning."
+    },
+    {
+      "title": "Hokusai: old master (archived copy)",
+      "publisher": "British Museum",
+      "url": "https://web.archive.org/web/20260220120212/https://www.britishmuseum.org/blog/hokusai-old-master",
+      "accessed": "2026-12-03",
+      "supports": "Five more years: a humble rented home, with his daughter Ōi",
+      "quote": "The aged artist was then living in a humble rented dwelling in the precincts of Henjōin temple, Shōden-chō, Asakusa, together with and supported by his daughter Eijo"
+    },
+    {
+      "title": "Hokusai: old master (archived copy)",
+      "publisher": "British Museum",
+      "url": "https://web.archive.org/web/20260220120212/https://www.britishmuseum.org/blog/hokusai-old-master",
+      "accessed": "2026-12-03",
+      "supports": "Five more years: his last recorded words",
+      "quote": "'If heaven will afford me five more years of life, then I'll manage to become a true artist.'"
+    },
+    {
+      "title": "The Life of Hokusai",
+      "publisher": "Sumida Hokusai Museum",
+      "url": "https://hokusai-museum.jp/modules/Page/pages/view/402?lang=en",
+      "accessed": "2026-12-03",
+      "supports": "Five more years: in spring 1849, ill, he still longed to become a true painter",
+      "quote": "In spring of 1849, Hokusai fell ill, and, although he still longed to become a true painter, he finally saw the end of his life at the age of 90."
     }
   ],
   "experience": [],
@@ -57,21 +357,16 @@
     "width": 2000,
     "height": 1344
   },
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli",
-    "model": "GPT-6"
-  },
-  "status": "approved",
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-11-30",
-    "review": "content/reviews/MD000009.json",
-    "revision_notes": null
-  },
   "drawing": {
     "file": "MD000009-drawing.svg",
-    "description": "A curling wave over three low boats, with a small snow-capped mountain hiding among the little crests on the horizon."
+    "description": "Three waves growing from left to right on one sea line: a small breaker, a crest over a little boat, then the great curl with a tiny Mount Fuji in its hollow. The sea line runs on as dots, unfinished."
   },
-  "revision": 2
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "format": 2,
+  "revision": 4
 }

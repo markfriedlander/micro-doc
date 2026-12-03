@@ -182,6 +182,11 @@ enum PackStore {
                 if byID[c.id] == nil { order.append(c.id); byID[c.id] = c }
                 else if accepted.contains(c.id) { byID[c.id] = c }
                 if let f = c.image.file, byID[c.id] == c { images[f] = dir.appendingPathComponent("assets/\(f)") }
+                if byID[c.id] == c {        // story pictures (deep cards)
+                    for b in c.story ?? [] {
+                        if let f = b.picture?.file { images[f] = dir.appendingPathComponent("assets/\(f)") }
+                    }
+                }
                 if let d = c.drawing?.file, byID[c.id] == c { images[d] = dir.appendingPathComponent("assets/\(d)") }
             }
         }
@@ -251,6 +256,9 @@ enum PackStore {
             guard !c.headline.isEmpty, !c.body.isEmpty else { throw PackError.invalidCard(c.id, "empty text") }
             if let f = c.image.file, !files.contains("assets/\(f)") { throw PackError.invalidCard(c.id, "image \(f) missing") }
             if let d = c.drawing?.file, !files.contains("assets/\(d)") { throw PackError.invalidCard(c.id, "drawing \(d) missing") }
+            for b in c.story ?? [] {
+                if let f = b.picture?.file, !files.contains("assets/\(f)") { throw PackError.invalidCard(c.id, "story picture \(f) missing") }
+            }
             for s in c.sources where !s.url.hasPrefix("https://") { throw PackError.invalidCard(c.id, "source must be https") }
             for x in c.experience {
                 guard ["apple_music", "youtube", "web"].contains(x.type), x.url.hasPrefix("https://") else {

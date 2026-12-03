@@ -94,6 +94,9 @@ struct BrowseView: View {
         Text("My Canon.").font(Typeface.endTitle).foregroundStyle(p.headline).padding(.top, 8).padding(.bottom, 16)
         row(p) { Text("\(s.cardsRead) \(s.cardsRead == 1 ? "card" : "cards") read") ; Spacer(); Text("of \(s.cards)").foregroundStyle(p.secondary) }
         row(p) { Text("\(s.subjectsExplored) \(s.subjectsExplored == 1 ? "subject" : "subjects") explored"); Spacer(); Text("of \(s.subjects)").foregroundStyle(p.secondary) }
+        if s.cardsSeen > 0 {
+            row(p) { Text("\(s.cardsSeen) seen but not finished"); Spacer() }
+        }
 
         sectionLabel("By category", p)
         ForEach(s.categories, id: \.name) { c in
@@ -113,7 +116,7 @@ struct BrowseView: View {
             sectionLabel("Recently read", p)
             ForEach(s.recent) { card in cardRow(card, p) }
         }
-        Text("Read means seen: a card counts once it has been on screen for a few seconds.")
+        Text("Read means you reached the end: the last page of a subject's story, or a few seconds on a one-page card. Seen means you saw its first page.")
             .font(Typeface.label).foregroundStyle(p.secondary).padding(.top, 20)
 
         Button { path.append(.guide) } label: {
@@ -123,7 +126,7 @@ struct BrowseView: View {
         .buttonStyle(.plain).padding(.top, 8)
 
         sectionLabel("Library", p)
-        let packs = PackStore.installed()
+        let packs = Set(PackStore.installed().map(\.packID))     // each pack once, however many versions
         Button { path.append(.packs) } label: {
             row(p) {
                 Text("\(model.cards.count) cards from \(packs.count) \(packs.count == 1 ? "pack" : "packs")")
@@ -142,6 +145,17 @@ struct BrowseView: View {
         Text(model.pictureMode == .drawings
              ? "House-style drawings where a card has one (\(model.drawingCount) of \(model.cards.count) so far); the photograph otherwise."
              : "The real thing: artworks, covers, places and people.")
+            .font(Typeface.label).foregroundStyle(p.secondary)
+        sectionLabel("Sources", p)
+        Toggle(isOn: Binding(get: { model.sourcesInReader }, set: { model.sourcesInReader = $0 })) {
+            Text("Open in Reader when possible").foregroundStyle(p.body)
+        }
+        .tint(p.secondary).padding(.vertical, 6)
+        Toggle(isOn: Binding(get: { model.sourcesDark }, set: { model.sourcesDark = $0 })) {
+            Text("Match dark mode when possible").foregroundStyle(p.body)
+        }
+        .tint(p.secondary).padding(.vertical, 6)
+        Text("Turn either off if a source page looks wrong (missing pictures, odd colours). In Reader you can also leave it for one page with Safari's own button.")
             .font(Typeface.label).foregroundStyle(p.secondary)
         sectionLabel("Add to your library", p)
         Button { pickingFile = true } label: {

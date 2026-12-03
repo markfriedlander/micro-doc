@@ -1,18 +1,60 @@
 # Authoring rulebook (vendor-neutral)
-Version 0.1 · 2026-11-30. **Every card writer and fact-checker reads this, Claude or OpenAI alike.** Background is in `docs/CONTENT_STRATEGY.md`; the voice comes from the five reference cards in `content/cards/MD0001.json` … `MD0005.json`. Read all five before writing anything.
+Version 0.2 · 2026-12-03 (deep cards; was 0.1 · 2026-11-30). **Every card writer and fact-checker reads this, Claude or OpenAI alike.** Background is in `docs/CONTENT_STRATEGY.md`; the voice comes from the approved cards, and above all the four deep cards that set the new standard: `content/cards/MD000009.json` (the Great Wave), `MD000018.json` (Apollo 11), `MD000292.json` (Eagle) and `MD0004.json` (Plato's cave). Read all four before writing anything. The evidence behind the format is in `docs/research/MEMORY_BRIEF.md`.
 
-## 1. What a card is
-A MicroDoc card is one complete, beautiful, accurate idea that fits on a single phone screen. Think of the best page of a great bathroom book, written by someone who has actually read the sources. It contains:
+## 1. What a subject is (deep cards, format 2)
+Every new subject is a **deep card** (`"format": 2`). The reader **swipes up** for the next subject and **sideways** into its story. The **cover** must be complete on its own: a reader who only ever sees covers still gets the one thing worth knowing. The story is for when he's curious. Pages **reflow like an e-book** at larger text sizes, so write each beat as one page at the default size and never rely on where a line breaks. The model he pointed to is an Instagram carousel (Dig Into Culture), and the research says a first read sticks best when it does the following:
+- opens with a question whose answer is the main point
+- puts the gist first
+- gives one idea per page
+- tells a story where there is one
+- uses concrete instances
+- has pictures that explain
+- cuts charming asides
+- closes with a *why* or *how*
 
-| Field | Rule |
-|---|---|
-| `headline` | Evocative and accurate, **≤ 36 characters**. It doesn't have to name the subject; the metadata does. ("Alone together", "Living with nature".) |
-| `body` | **3–4 sentences, about 35–55 words ideal** (the owner reads at the XXXL text size; longer bodies shrink the image). Range (hard limits: 30–70 words, ≤ 420 characters).** Name the actual subject. Concrete specifics: names, dates, what to notice. Explain *why it deserves a place in a well-read person's mind*, not just what it is. `*Italics*` for titles only. |
-| `closing` | One short line, **≤ 90 characters**: a thought, an invitation, something to notice or a question. Italicised by the app. Don't wrap it in asterisks. |
-| `category` | Exactly one of: `Music, Film, Television, Literature, Art, Architecture, Design, Science, Technology, History, Philosophy, Religion, Places, Nature, Society, Living Well, Leadership` |
-| `date.display` | What the header shows: "1942", "c. 380 BCE", "1440s", "1936–39". Omit it (null) if no date is meaningful (e.g. a country, a practice). |
+| Part | Field | Rule |
+|---|---|---|
+| Cover line | `headline` | The first beat: a plain, concrete statement or scene. **≤ 60 characters.** It may name the subject. |
+| The turn | `turn` | Optional second beat, shown in italics after the headline: the twist, the tension or the question the subject answers. **≤ 70 characters.** Its answer must be the main point, not a side detail. |
+| Cover gist | `body` | **25–50 words.** The one thing worth knowing, complete on its own. Name the actual subject. `*Italics*` for titles only. |
+| Story | `story` | **0–8 beats** in order, each `{"label", "text", "picture"?}`. |
+| Meaning | `meaning` | Optional final page: what it adds up to, **≤ 45 words**. Interpretation is framed as interpretation. |
+| Closing | `closing` | One line, **≤ 90 characters**, not wrapped in asterisks. For a subject with a story, prefer a *why* or *how* question to turn over. For a work, "Start with: …" is welcome when it's the most useful thing to say. |
+| Links | `related` | Optional `[{"id", "why"}]`: other subjects in its constellation (below). |
+| Category | `category` | Exactly one of: `Music, Film, Television, Literature, Art, Architecture, Design, Science, Technology, History, Philosophy, Religion, Places, Nature, Society, Living Well, Leadership` |
+| Date | `date.display` | What the header shows: "1942", "c. 380 BCE", "1440s", "1936–39". Null if no date is meaningful (e.g. a country, a practice). |
 
-**What a card is for (the owner's words, 2026-12-01):** cards should hold his attention by being *aesthetically pleasing, calming and memorable*. **A card that reads well and sticks beats a short one.** Never compress a card until it's less compelling or less memorable to save a line. The app scrolls gracefully when a card runs a little long, so length guidance is a target, not a cage.
+**Beats**
+- **One idea per beat.** If you can't give it a 1–3 word `label` ("The pigment", "Late impressions"), it's two ideas or none.
+- **`text`: 30–70 words**, in one to three short paragraphs separated by a blank line (`\n\n`). Short sentences.
+- **End on a small pull where it's natural** ("There was a problem. He could not find one in Japan."). Never a fake cliffhanger.
+- **Name the source in the sentence when it adds trust:** "The British Museum says…", "Analysis at the Met found…". Every factual claim in every beat still maps to a `sources` entry with a verbatim quote (§3). In `supports`, name the beat label.
+- **Coherence beats charm.** A lovely aside that isn't the point costs memory for the point. Cut it or make it the point.
+- **One concrete instance per claim** on the same page. **One distinctive detail per subject that *is* the point.** Vary openings so subjects don't blur into one rhythm.
+- **Scene-setting in the present tense is fine** ("Edo, now Tokyo, around 1831."). Tell events in order.
+
+**How much depth.** Depth is earned, never padded.
+- A subject with nothing more to tell stays a cover (0 beats).
+- Most get **3–6 beats**; the richest up to 8.
+- Typical arcs:
+  - `work`: the making, how it was made, what to notice, how it was received, why it lasts
+  - `moment` / `discovery`: the situation, the stakes, what happened, the hinge, what changed
+  - `idea`: the question, the idea, one worked example, the strongest objection, why it endures
+  - `person`: a life told through one decisive choice
+  - `practice`: the claim, a worked example, the honest evidence, how to try it
+  - `place`: what makes it singular, how it came to be, what to look for
+
+**Constellations (weaving).**
+- Some subjects anchor a **constellation**: a hub plus satellites, each a full subject of its own (Apollo 11 → Eagle, Armstrong, Tranquility Base…).
+- Satellites stand alone, list each other in `related`, and may link in the text with `[Neil Armstrong](MD000293)`; the app makes it tappable.
+- Link only subjects that exist or are assigned in the same batch.
+- The reading order deals members days apart, so each revives the others.
+
+**Returning cards.** A subject the reader has finished may return as its drawing and title with "What do you remember?". Write so the drawing and the cover gist are what he'd hope to keep: they are the recall cue and the answer.
+
+**What a card is for (the owner's words, 2026-12-01):** cards should hold his attention by being *aesthetically pleasing, calming and memorable*. **A card that reads well and sticks beats a short one.**
+
+**Older cards** (no `format`, or `"format": 1`) are single screens with a ≤ 36-character headline and a 30–70-word body. They still validate and ship, and will gain stories over time. Don't write new ones.
 
 **Voice:** vivid, compact, specific and thoughtful, never an encyclopedia summary or trivia. Keep fact and interpretation separate ("the figures *seem* emotionally distant"). No hype words (iconic, legendary, groundbreaking, masterpiece) unless the card earns them. No exclamation marks. No "In this card…". Original sentences, never paraphrased from a single source.
 
@@ -62,11 +104,16 @@ Every card should have a purposeful image. The rules, in order:
 
 Save images as `content/assets/<CARD_ID>.<jpg|png|svg>`, using **the largest original the source offers**, ideally ≥ 1000 px on the long edge, and ≤ 2400 px (downscale with `sips -Z 2000`). **Never upscale.** A smaller honest original beats a blurry enlargement. If only a small file exists, use it and say so in `modifications`. Record the provenance fields in §6 and the SHA-256 (`shasum -a 256`). **Personal-use policy:** copyrighted images (album covers, photos) are acceptable for this private library. Record the rights honestly regardless.
 
+**Story pictures (deep cards).** A beat may carry one picture when seeing it carries that beat's idea (a second impression of a print, a landing-site map, a diagram of the cave), at most two or three per subject:
+- `"picture": {"kind": "drawing", "file": "<ID>-b<N>.svg", "description": "…"}`: a new house-style drawing (§5a), or
+- `"picture": {"kind": "image", "file": "<ID>-b<N>.jpg", "description", "creator", "source_page", "file_url", "license", "credit", "accessed", "modifications", "restrictions", "sha256", "width", "height", "bytes"}`: a real image with the same provenance as the cover. `tools/image_meta.py` only fills the cover's block, so compute these fields yourself.
+
 ## 5a. The drawing (every card, alongside its image)
 The owner is trying a library-wide **Drawings** mode, so every card also gets an original house-style drawing, even when it has a real photograph. Save it as `content/assets/<ID>-drawing.svg` and add `"drawing": {"file": "<ID>-drawing.svg", "description": "<what it shows>"}` to the card.
 - **The style** (study `content/assets/MD0002.svg`, `MD000014.svg`, `MD000022.svg`, `MD000024.svg`): monochrome line art, `stroke="currentColor"`, `fill="none"` (small solid accents may use `fill="currentColor"`), stroke-width about 1.5–2 on a ~200×150 viewBox, generous empty space, and at most one small uppercase label, `font-family="monospace"` (exactly that: other font lists render as sans-serif in our converter), about 7 pt, letter-spaced. Calm, precise, a little witty. No colour, gradients, photos, embedded images, scripts or external references.
 - **The subject**: an *interpretation* that captures the card's idea, not a copy of the artwork. For *Nighthawks*: the diner's long window as a lit rectangle on a dark corner, three tiny figures. For an album: a motif from its sound or story. For a country: a defining shape or symbol. For a practice: the mechanism as a diagram.
 - It must never pass as the real work. It's a drawing *about* it.
+- **Pictures must explain, not decorate.** Draw the subject's central idea (the structure, the moment, the gesture, the mechanism), not a generic emblem.
 
 ## 6. File format
 One JSON file per card: `content/cards/<ID>.json` (UTF-8, 2-space indent). Use only the IDs assigned to your batch.
@@ -78,9 +125,14 @@ One JSON file per card: `content/cards/<ID>.json` (UTF-8, 2-space indent). Use o
   "kind": "work",
   "category": "Television",
   "date": { "display": "1959", "kind": "premiered", "start": 1959, "end": null, "approximate": false, "era": "CE" },
+  "format": 2,
   "headline": "…",
+  "turn": "…",
   "body": "…",
+  "story": [ { "label": "…", "text": "…\n\n…" }, { "label": "…", "text": "…", "picture": { "kind": "drawing", "file": "MD000006-b2.svg", "description": "…" } } ],
+  "meaning": "…",
   "closing": "…",
+  "related": [ { "id": "MD000007", "why": "…" } ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
@@ -137,7 +189,7 @@ Do not edit cards outside your batch, the reference cards, `docs/`, or `tools/`.
 ## 8. Fact-checking (a different agent from the writer)
 The fact-checker sees only the card file and its sources, and never trusts the writer. For each card:
 1. Open every source URL and confirm the `quote` really appears on it and really supports the claim.
-2. Check every factual statement in the body, headline and closing. Flag anything unsupported, wrong, overstated or interpretation dressed up as fact.
+2. Check every factual statement in the headline, turn, body, **every story beat** (by its label), meaning and closing, and every story picture. Flag anything unsupported, wrong, overstated or interpretation dressed up as fact.
 3. Check the experience links and the image's identity.
 4. Record the outcome in `content/reviews/<ID>.json` as `{id, reviewer:{vendor,agent,model}, independence:"cross_vendor"|"same_vendor", result:"pass"|"fix"|"reject", findings:[…], checked_sources:[…], date}`.
 

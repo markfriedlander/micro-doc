@@ -14,35 +14,381 @@
     "approximate": false,
     "era": "CE"
   },
-  "headline": "A landing site chosen in flight",
-  "body": "On Apollo 11’s descent to the Moon, Neil Armstrong saw that Eagle was headed toward a boulder-strewn area. He took manual control and steered onward to find a safer spot. The first human landing on the Moon depended, in those last moments, on a pilot choosing where to put down.",
-  "closing": "Picture looking ahead for one clear patch of ground.",
+  "headline": "July 20, 1969: the first crewed Moon landing.",
+  "turn": "In its final minutes, the pilot was still choosing where to land.",
+  "body": "The computer was flashing alarms and steering Eagle toward a crater ringed with boulders. Neil Armstrong took manual control, flew on to smooth ground and landed at 4:17 p.m. EDT, with the fuel countdown running. Then he radioed: “Houston, Tranquility Base here. The Eagle has landed.”",
+  "story": [
+    {
+      "label": "The descent",
+      "text": "Kennedy had set the goal: a man on the Moon before the decade was out. Now it is July 20, 1969, with five months to spare.\n\nMichael Collins stays in orbit in Columbia. Neil Armstrong and Buzz Aldrin take [Eagle](MD000292) down toward the Sea of Tranquility, a burn of about twelve minutes. Five minutes in, Armstrong calls out: “Program alarm.”"
+    },
+    {
+      "label": "The alarms",
+      "text": "It is a 1202, a code the crew had never seen in simulations. The computer is being flooded with data it doesn’t need.\n\nIn Houston, Steve Bales, the 26-year-old guidance expert, judges that it can still land: the software was built to set low-priority work aside and keep flying. “We’re Go on that alarm.” A 1201 comes later. Same answer."
+    },
+    {
+      "label": "West Crater",
+      "text": "Then Armstrong sees where the computer is taking them: a crater 165 meters wide, ringed with boulders up to three meters across. He can’t stop short of it.\n\nSo he takes manual control and flies on, over the boulder field. The Smithsonian says he guided Eagle to a safer spot 500 meters farther west. The detour stretches the burn by 36 seconds."
+    },
+    {
+      "label": "The fuel",
+      "text": "At 100 feet Aldrin calls out the low-fuel light: five percent. It had come on seconds earlier, starting a 94-second countdown to “Bingo,” after which the rule is land within 20 seconds or abort.\n\nCharlie Duke in Houston calls “60 seconds,” then “30 seconds.” Armstrong’s heart rate reaches 150. The margin was a little wider than it sounded: sloshing fuel had tripped the sensor early."
+    },
+    {
+      "label": "Tranquility Base",
+      "text": "Aldrin: “Contact light.” A probe hanging below a footpad has touched the Moon. It is 4:17 p.m. EDT.\n\nArmstrong switches to a new call sign: “Houston, Tranquility Base here. The Eagle has landed.” Duke trips over the new name, then answers: “You got a bunch of guys about to turn blue. We’re breathing again.”"
+    },
+    {
+      "label": "The step",
+      "text": "At 10:56 p.m. EDT, Armstrong climbs down the ladder while more than half a billion people watch on television. “That’s one small step for a man, one giant leap for mankind.”\n\nHe and Aldrin spend about two and a half hours outside, collecting samples and taking photographs. On July 24 the crew splashes down off Hawaii. Kennedy’s goal has been met."
+    }
+  ],
+  "meaning": "It’s tempting to see the landing as a triumph of machines, and it was one. But its last minutes also turned on people: controllers in Houston who knew the computer could fly through its alarms, and a pilot choosing where to land.",
+  "closing": "Why could Houston clear the alarms, while only Armstrong could choose the spot?",
+  "related": [
+    {
+      "id": "MD000292",
+      "why": "the lunar module that carried Armstrong and Aldrin down"
+    },
+    {
+      "id": "MD810200",
+      "why": "Earthrise, taken on Apollo 8, the first crewed flight around the Moon"
+    },
+    {
+      "id": "MD000293",
+      "why": "the commander who flew Eagle down"
+    },
+    {
+      "id": "MD000294",
+      "why": "the lunar module pilot beside him"
+    },
+    {
+      "id": "MD000295",
+      "why": "the pilot who waited in orbit"
+    },
+    {
+      "id": "MD000296",
+      "why": "the rocket that launched them"
+    },
+    {
+      "id": "MD000297",
+      "why": "where they landed"
+    },
+    {
+      "id": "MD000298",
+      "why": "the computer behind the alarms"
+    },
+    {
+      "id": "MD000299",
+      "why": "the race that set the deadline"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
     {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The descent; The alarms; West Crater; The fuel; Tranquility Base: the landing as it happened, minute by minute (transcript and commentary)",
+      "quote": "102:45:58 Armstrong (onboard): Engine arm is off. (Pause) (Now on voice-activated comm) Houston, Tranquility Base here. The Eagle has landed."
+    },
+    {
       "title": "July 20, 1969: One Giant Leap For Mankind",
       "publisher": "NASA",
       "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
-      "accessed": "2026-11-30",
-      "supports": "Armstrong manually flew Eagle past boulders",
-      "quote": "Armstrong improvises, manually piloting the ship past an area littered with boulders."
+      "accessed": "2026-12-03",
+      "supports": "The descent: Kennedy's goal of a man on the Moon before the decade was out",
+      "quote": "President Kennedy’s challenge to put a man on the moon before the decade is out."
     },
     {
-      "title": "Apollo 11 Mission",
-      "publisher": "Lunar and Planetary Institute",
-      "url": "https://www.lpi.usra.edu/lunar/missions/apollo/apollo_11/",
-      "accessed": "2026-11-30",
-      "supports": "Armstrong flew beyond the crater to safer ground",
-      "quote": "Armstrong took manual control and flew to a safe landing spot beyond the crater."
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-12-03",
+      "supports": "The descent: Collins stays in orbit in Columbia while Armstrong and Aldrin take Eagle down",
+      "quote": "Armstrong and Aldrin climb into the lunar module Eagle and begin the descent, while Collins orbits in the command module Columbia."
     },
     {
-      "title": "Apollo 11 Mission",
-      "publisher": "Lunar and Planetary Institute",
-      "url": "https://www.lpi.usra.edu/lunar/missions/apollo/apollo_11/",
-      "accessed": "2026-11-30",
-      "supports": "Apollo 11’s goal was the first human Moon landing",
-      "quote": "the goal of performing the first human landing on the Moon"
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-12-03",
+      "supports": "Headline/body/The descent: the landing site in the Sea of Tranquility; Armstrong flew by hand past boulders; computer alarms",
+      "quote": "When it comes time to set Eagle down in the Sea of Tranquility, Armstrong improvises, manually piloting the ship past an area littered with boulders. During the final seconds of descent, Eagle’s computer is sounding alarms."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The descent: the powered descent began at 102:33:07 and lasted about twelve and a half minutes",
+      "quote": "In reality, PDI was at 102:33:07 with the landing at 102:45:41. The burn lasted 12 minutes 34 seconds, 36 seconds longer than planned"
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The descent: about five minutes in, Armstrong calls 'Program alarm' (102:38:26)",
+      "quote": "102:38:26 Armstrong: (With the slightest touch of urgency) Program Alarm."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The alarms: a 1202, from data overflow, never seen in simulations",
+      "quote": "The 1202 program alarm is being produced by data overflow in the computer. It is not an alarm that they had seen during simulations"
+    },
+    {
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-12-03",
+      "supports": "The alarms: the computer was trying to do too many things at once",
+      "quote": "It turns out to be a simple case of the computer trying to do too many things at once"
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The alarms: Steve Bales, Houston's guidance expert, judged the landing not jeopardized",
+      "quote": "In Houston, Steve Bales, the control room's expert in the LM guidance systems, has determined that the landing will not be jeopardized by the overflow."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The alarms: the computer was flooded with data it didn't need (rendezvous radar data)",
+      "quote": "The overflow consists of an unexpected flow of data concerning rendezvous radar pointing."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The alarms: the software was built to set aside low-priority data and keep doing the important work",
+      "quote": "The computer has been programmed to recognize this data as being of secondary importance and will ignore it while it does more important computations."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The alarms / meaning: Bales was 26",
+      "quote": "I don't doubt that Steve was a 'young expert' (he was 26)"
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The alarms: Houston's 'We're Go on that alarm'",
+      "quote": "102:38:53 Duke: Roger. We got you...(With some urgency in his voice) We're Go on that alarm."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The alarms: a later 1201 alarm got the same answer",
+      "quote": "102:42:25 Duke: Roger. 1201 alarm. (Pause) We're Go. Same type. We're Go."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "West Crater / body: Armstrong saw the computer was taking them just short of a rocky crater ringed by boulders",
+      "quote": "indicating we were landing just short (and slightly north) of a large rocky crater surrounded with the large boulder field"
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "West Crater picture: the small crater beside the landing spot is Little West, about 60 meters east of it",
+      "quote": "The crater Neil mentions is about 60 meters east of the spot where he will land and is known as Little West Crater"
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "West Crater / body: the computer was taking them toward a rocky crater ringed by a boulder field, and he could not stop short of it",
+      "quote": "it became obvious that I could not stop short enough to find a safe landing area."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "West Crater: the crater is about 165 meters across",
+      "quote": "West Crater has a diameter of about 165 meters."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "West Crater: boulders up to two to three meters",
+      "quote": "the boulder field surrounding West Crater contains rocks up to 2 to 3 meters in size, big enough to cause the LM some real problems."
+    },
+    {
+      "title": "A New Moon Rises: Exploration",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/exhibitions/lroc/online/exploration.cfm",
+      "accessed": "2026-12-03",
+      "supports": "West Crater / body: Eagle was heading for West crater's rocky rim; Armstrong guided it to a safer spot 500 meters farther west",
+      "quote": "Although the Eagle was off course and heading for the rocky rim of West crater (the large crater in the photo), Armstrong intervened and guided the lander to a safer spot 500 meters (1,640 feet) farther west."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "West Crater: Armstrong's own description of the smooth spot he chose",
+      "quote": "the one chosen was a relatively smooth area between some sizable craters and a ray-type boulder field."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "West Crater: the detour lengthened the burn by 36 seconds",
+      "quote": "36 seconds longer than planned, with virtually all the difference due to Neil's decision to fly beyond the boulder field."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The fuel: at 100 feet the low-fuel light, five percent",
+      "quote": "102:44:45 Aldrin: 100 feet, 3 1/2 down, 9 forward. Five percent (fuel remaining). Quantity light."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The fuel: a 94-second countdown to 'Bingo', land within 20 seconds or abort",
+      "quote": "This event started a 94-second countdown to a 'Bingo' fuel call which meant 'land in 20 seconds or abort.'"
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The fuel: Charlie Duke's '60 seconds' call",
+      "quote": "102:45:02 Duke: 60 seconds (of fuel left before the 'Bingo' call)."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The fuel: Duke's '30 seconds' call, counting to Bingo, not to empty",
+      "quote": "102:45:31 Duke: 30 seconds (until the 'Bingo' call)."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The fuel: Armstrong's heart rate of 150 at touchdown",
+      "quote": "Neil's heart rate at touch down was 150 beats per minute, the highest of any of the Commanders."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The fuel: sloshing propellant tripped the low-level sensor early",
+      "quote": "will cause the propellant low-level sensor to latch nearly 30 seconds early."
+    },
+    {
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-12-03",
+      "supports": "Body / Tranquility Base: landed at 4:17 p.m. EDT; 'The Eagle has landed'",
+      "quote": "When the lunar module lands at 4:17 p.m EDT, only 30 seconds of fuel remain. Armstrong radios “Houston, Tranquility Base here. The Eagle has landed.”"
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "Tranquility Base: 'Contact light' when a probe below a footpad touched",
+      "quote": "At least one of the probes hanging from three of the footpads has touched the surface."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "Tranquility Base: Aldrin's 'Contact light'",
+      "quote": "102:45:40 Aldrin: Contact Light."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "The fuel / Tranquility Base: Houston's voice was Charlie Duke",
+      "quote": "It is easy to understand how Charlie got momentarily tongue-tied when Neil reported the landing"
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "Tranquility Base: Duke tongue-tied over the new call sign",
+      "quote": "the sudden change in call sign from \"Eagle\" to \"Tranquility\"."
+    },
+    {
+      "title": "The First Lunar Landing",
+      "publisher": "Apollo Lunar Surface Journal (NASA history project)",
+      "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+      "accessed": "2026-12-03",
+      "supports": "Tranquility Base: Duke's reply",
+      "quote": "You got a bunch of guys about to turn blue. We're breathing again. Thanks a lot."
+    },
+    {
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-12-03",
+      "supports": "The step: 10:56 p.m. EDT, more than half a billion watching",
+      "quote": "At 10:56 p.m. EDT Armstrong is ready to plant the first human foot on another world. With more than half a billion people watching on television, he climbs down the ladder"
+    },
+    {
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-12-03",
+      "supports": "The step: the words",
+      "quote": "“That’s one small step for a man, one giant leap for mankind.”"
+    },
+    {
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-12-03",
+      "supports": "The step: two and a half hours outside, samples and photographs",
+      "quote": "They explore the surface for two and a half hours, collecting samples and taking photographs."
+    },
+    {
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "accessed": "2026-12-03",
+      "supports": "The step: splashdown off Hawaii July 24; Kennedy's challenge met",
+      "quote": "The crew splashes down off Hawaii on July 24. Kennedy’s challenge has been met."
     }
   ],
   "experience": [],
@@ -65,21 +411,16 @@
     "width": 1906,
     "height": 2000
   },
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli",
-    "model": "GPT-6"
-  },
-  "status": "approved",
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-11-30",
-    "review": "content/reviews/MD000018.json",
-    "revision_notes": null
-  },
   "drawing": {
     "file": "MD000018-drawing.svg",
     "description": "A descent path aimed at a cluster of boulders, then bending away to a lone lunar lander set down on clear ground."
   },
-  "revision": 2
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "format": 2,
+  "revision": 5
 }

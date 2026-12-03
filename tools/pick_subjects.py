@@ -2,6 +2,12 @@
 """Pick the next batch of unused canon subjects, spread across the whole canon.
 
   python3 tools/pick_subjects.py batch-0006 --vendor openai [--scale 1.0]
+  python3 tools/pick_subjects.py batch-0007 --constellation "Apollo 11" --hub MD000018 \
+      --subjects "Neil Armstrong|person|History; Saturn V|work|Technology; ..."
+
+Constellation mode (AUTHORING §1): one hub subject that already exists, plus new
+satellites, each a full subject. Every member is told the others' IDs, so they can
+link with `related` and [Name](MDxxxxxx) without retelling each other's stories.
 
 Skips any canon line already used (by canon_ref) or whose normalised title matches an
 existing card. Maps canon sections to categories/kinds. Assigns the next free IDs.
@@ -52,7 +58,13 @@ def catkind(u, s, t):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("batch"); ap.add_argument("--vendor", default="openai")
     ap.add_argument("--scale", type=float, default=1.0)
+    ap.add_argument("--constellation", help="name of the constellation (with --hub and --subjects)")
+    ap.add_argument("--hub", help="existing hub card ID")
+    ap.add_argument("--subjects", help='"Title|kind|Category; Title|kind|Category; ..."')
+    ap.add_argument("--existing", default="", help="comma-separated IDs of satellites that already exist")
     a = ap.parse_args()
+    if a.constellation:
+        return constellation(a)
     lines = open(os.path.join(ROOT, "content/canon.txt"), encoding="utf-8").read().splitlines()
     used, usedn, maxid = set(), set(), 0
     for f in glob.glob(os.path.join(ROOT, "content/cards/*.json")) + glob.glob(os.path.join(ROOT, "content/assignments/*.json")):
@@ -100,6 +112,43 @@ def main():
            "assigned_to": {"vendor": a.vendor}, "purpose": "Canon coverage.", "id_range": [cards[0]["id"], cards[-1]["id"]], "cards": cards}
     json.dump(out, open(os.path.join(ROOT, f"content/assignments/{a.batch}.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     print(len(cards), cards[0]["id"], "..", cards[-1]["id"]); print("; ".join(c["subject"][:36] for c in cards))
+
+
+def next_free_id():
+    best = 0
+    for f in glob.glob(os.path.join(ROOT, "content/cards/*.json")) + glob.glob(os.path.join(ROOT, "content/assignments/*.json")):
+        d = json.load(open(f, encoding="utf-8"))
+        for c in d.get("cards", [d]):
+            m = re.match(r"MD(\d{6})$", c.get("id", ""))
+            if m and int(m.group(1)) < 500000: best = max(best, int(m.group(1)))
+    return best + 1
+
+
+def constellation(a):
+    hub = json.load(open(os.path.join(ROOT, f"content/cards/{a.hub}.json"), encoding="utf-8"))
+    members = []
+    nxt = next_free_id()
+    for item in [x.strip() for x in a.subjects.split(";") if x.strip()]:
+        title, kind, cat = [p.strip() for p in item.split("|")]
+        members.append({"id": f"MD{nxt:06d}", "subject": title, "kind": kind, "category": cat,
+                        "canon_ref": f"commissioned:{re.sub(r'[^a-z0-9]+', '-', a.constellation.lower()).strip('-')}-constellation:"
+                                     + __import__("datetime").date.today().isoformat()})
+        nxt += 1
+    existing = [json.load(open(os.path.join(ROOT, f"content/cards/{i.strip()}.json"), encoding="utf-8"))
+                for i in a.existing.split(",") if i.strip()]
+    roster = [{"id": a.hub, "subject": hub["subject"]["title"], "role": "hub (exists)"}] + \
+             [{"id": e["id"], "subject": e["subject"]["title"], "role": "satellite (exists)"} for e in existing] + \
+             [{"id": m["id"], "subject": m["subject"], "role": "satellite"} for m in members]
+    for m in members:
+        m["angle"] = (f"A satellite in the {a.constellation} constellation: stand alone, about {m['subject']}. "
+                      f"Link the hub and siblings where natural with related and [Name](ID) links; never retell their stories in detail.")
+        m["related"] = [{"id": r["id"], "subject": r["subject"]} for r in roster if r["id"] != m["id"]]
+    out = {"batch_id": a.batch, "created": __import__("datetime").date.today().isoformat(),
+           "assigned_to": {"vendor": a.vendor}, "purpose": f"Constellation: {a.constellation}",
+           "constellation": {"name": a.constellation, "hub": a.hub, "members": roster},
+           "id_range": [members[0]["id"], members[-1]["id"]], "cards": members}
+    json.dump(out, open(os.path.join(ROOT, f"content/assignments/{a.batch}.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    print(len(members), members[0]["id"], "..", members[-1]["id"]); print("; ".join(m["subject"] for m in members))
 
 
 if __name__ == "__main__":

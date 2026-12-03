@@ -1,130 +1,184 @@
-//  CardView.swift — one card, one screen. Structure per DESIGN_SYSTEM.md:
-//  category/year → image → headline → body → italic thought → rule → footer.
-//  Header, image, headline and footer stay put. If a card is ever a little too
-//  long, only the body + closing scroll, fading softly into the paper at the edges.
+//  CardView.swift — one subject: a cover, then (for deep cards) story pages to the
+//  right and an ending page. Swipe sideways through the pages; swipe up for the next
+//  subject (ReaderView). Pages come from the Paginator, which reflows the text for
+//  the current text size, so a page never scrolls. Structure per DESIGN_SYSTEM.md:
+//  category/year → picture → headline → text → italic thought → rule → footer.
 
 import SwiftUI
 
-// ==== LEGO START: 7 Card View (Header, Image, Headline, Body, Footer) ====
+// ==== LEGO START: 7 Subject View (Cover, Story Pages, Ending, Header, Footer) ====
 
 struct CardView: View {
     let card: Card
+    /// The window's safe area (the vertical pager ignores it; pages pad themselves).
+    let safeArea: EdgeInsets
     @Environment(AppModel.self) private var model
     @Environment(\.colorScheme) private var scheme
-    @Environment(\.openURL) private var openURL
     @Environment(\.dynamicTypeSize) private var typeSize
-
-    /// The image gives up to two modest steps before the text area scrolls. All
-    /// variants are measured in ONE layout pass (ViewThatFits), so the reader never
-    /// sees the card adjust itself (the earlier step-by-step approach flickered).
-    private static let imageShares: [CGFloat] = [0.36, 0.29, 0.25]
-    @State private var scroll = ScrollMetrics()
+    @Environment(\.legibilityWeight) private var legibility
+    /// The sideways pager's own position, handed to the model once a swipe settles
+    /// (same reason as the vertical pager in ReaderView).
+    @State private var position: Int?
+    @State private var scrollIdle = true
 
     var body: some View {
         let p = Palette.of(scheme)
         GeometryReader { geo in
-            ViewThatFits(in: .vertical) {
-                ForEach(Self.imageShares, id: \.self) { share in
-                    layout(p, geo.size, imageShare: share, scrolling: false)
-                        .onAppear {
-                            model.overflowingCards.remove(card.id)
-                            model.overflowPoints[card.id] = nil
-                        }
-                }
-                layout(p, geo.size, imageShare: Self.imageShares.last!, scrolling: true)
-                    .frame(height: geo.size.height)
-            }
-        }
-        .padding(.horizontal, 24)
-        .padding(.top, 12)
-        .padding(.bottom, 8)
-        .background(p.background)
-    }
-
-    private func layout(_ p: Palette, _ size: CGSize, imageShare: CGFloat, scrolling: Bool) -> some View {
-        VStack(alignment: .leading, spacing: 14) {
-            header(p)
-
-            CardImage(card: card, palette: p)
-                .frame(maxWidth: .infinity)
-                .frame(height: min(size.width * 0.75, size.height * imageShare))
-                .contentShape(Rectangle())
-                .onTapGesture { if CardImage.source(card, mode: model.pictureMode) != nil { model.enlargedImageCardID = card.id } }
-                .accessibilityAddTraits(card.image.file != nil ? .isButton : [])
-                .accessibilityHint(card.image.file != nil ? "Shows the image full screen" : "")
-
-            Text(card.headline)
-                .font(Typeface.headline).foregroundStyle(p.headline)
-                .lineSpacing(1).fixedSize(horizontal: false, vertical: true)
-                .accessibilityAddTraits(.isHeader)
-                .contextMenu {
-                    if model.reading.read[card.id] != nil {
-                        Button("Mark as unread") { model.setRead([card.id], false) }
-                    } else {
-                        Button("Mark as read") { model.setRead([card.id], true) }
+            let inner = CGSize(width: geo.size.width, height: geo.size.height - safeArea.top - safeArea.bottom)
+            let m = PageMetrics(size: inner, typeSize: typeSize, bold: legibility == .bold)
+            let pages = Paginator.pages(for: card, metrics: m)
+            ScrollView(.horizontal) {
+                LazyHStack(spacing: 0) {
+                    ForEach(pages) { page in
+                        PageView(card: card, page: page, count: pages.count, metrics: m, safeArea: safeArea)
+                            .frame(width: geo.size.width, height: geo.size.height)
                     }
                 }
-
-            if scrolling {
-                scrollingText(p)
-            } else {
-                textStack(p)
-                Spacer(minLength: 8)
+                .scrollTargetLayout()
             }
+            .scrollTargetBehavior(.paging)
+            .scrollIndicators(.hidden)
+            .scrollPosition(id: $position)
+            .onScrollPhaseChange { _, phase in
+                scrollIdle = phase == .idle
+                if scrollIdle, let n = position { model.setSubPage(card.id, n) }
+            }
+            .onChange(of: position) { _, n in
+                if scrollIdle, let n { model.setSubPage(card.id, n) }
+            }
+            .onChange(of: model.subPages[card.id] ?? 0, initial: true) { _, n in
+                if (position ?? 0) != n { position = n }      // antenna / reset to cover
+            }
+            .onAppear { model.pageCounts[card.id] = pages.count }
+            .onChange(of: pages.count) { _, n in model.pageCounts[card.id] = n }
+        }
+        .background(p.background)
+    }
+}
 
+/// One screen of a subject.
+struct PageView: View {
+    let card: Card
+    let page: SubjectPage
+    let count: Int
+    let metrics: PageMetrics
+    let safeArea: EdgeInsets
+    @Environment(AppModel.self) private var model
+    @Environment(\.colorScheme) private var scheme
+    @Environment(\.openURL) private var openURL
+
+    var body: some View {
+        let p = Palette.of(scheme)
+        VStack(alignment: .leading, spacing: 0) {
+            header(p)
+            if page.kind == .cover {
+                // The cover reads top-down: picture, cover line, the gist.
+                CardImage(card: card, palette: p)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: metrics.pictureHeight(share: Paginator.coverShare(for: card, metrics: metrics)))
+                    .contentShape(Rectangle())
+                    .onTapGesture { if CardImage.source(card, mode: model.pictureMode) != nil { model.enlargedBeat = nil; model.enlargedImageCardID = card.id } }
+                    .accessibilityAddTraits(card.image.file != nil ? .isButton : [])
+                    .accessibilityHint(card.image.file != nil ? "Shows the image full screen" : "")
+                    .padding(.top, PageMetrics.gap)
+                coverLine(p).padding(.top, PageMetrics.gap)
+                text(p).padding(.top, PageMetrics.gap)
+                Spacer(minLength: PageMetrics.gap)
+            } else {
+                // Story pages: the words sit centred between header and footer, with air.
+                Spacer(minLength: PageMetrics.airMin)
+                VStack(alignment: .leading, spacing: PageMetrics.gap) {
+                    if page.kind == .beat, let label = page.label {
+                        Text(label.uppercased()).font(Typeface.label).tracking(1.5).foregroundStyle(p.secondary)
+                    }
+                    if let pic = page.picture, let bi = page.beatIndex {
+                        BeatPicture(picture: pic, palette: p)
+                            .frame(maxWidth: .infinity)
+                            .frame(height: metrics.pictureHeight(share: PageMetrics.beatPictureShare))
+                            .contentShape(Rectangle())
+                            .onTapGesture { model.enlargedBeat = bi; model.enlargedImageCardID = card.id }
+                    }
+                    text(p)
+                }
+                Spacer(minLength: PageMetrics.airMin)
+            }
             VStack(spacing: 10) {
                 Rectangle().fill(p.hairline).frame(height: 1)
                 footer(p)
             }
+            .onGeometryChange(for: CGFloat.self) { $0.frame(in: .named("page")).maxY } action: { maxY in
+                // Instrument: points of footer pushed past the page (should always be 0).
+                let over = Int(max(0, maxY - (metrics.size.height + safeArea.top - PageMetrics.bottomPad)))
+                model.pageOverflow["\(card.id)#\(page.index)"] = over > 0 ? over : nil
+            }
         }
+        .padding(.horizontal, PageMetrics.hPad)
+        .padding(.top, safeArea.top + PageMetrics.topPad)
+        .padding(.bottom, safeArea.bottom + PageMetrics.bottomPad)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .coordinateSpace(.named("page"))
+        .environment(\.openURL, OpenURLAction { url in
+            let s = url.absoluteString
+            if s.range(of: #"^MD\d{4,6}$"#, options: .regularExpression) != nil {
+                model.jump(to: s); return .handled
+            }
+            return .systemAction
+        })
     }
 
-    // MARK: Text (body + closing)
+    // MARK: Text
 
-    private func textStack(_ p: Palette) -> some View {
+    /// Headline (bold) and turn (italic) as one line of thought. Press and hold to
+    /// mark the subject read or unread.
+    private func coverLine(_ p: Palette) -> some View {
+        var line = AttributedString(Paginator.plain(card.headline))
+        line.font = Typeface.headline
+        if let t = card.turn, !t.isEmpty {
+            var turn = AttributedString(" " + Paginator.plain(t))
+            turn.font = Typeface.turn
+            line += turn
+        }
+        return Text(line)
+            .foregroundStyle(p.headline)
+            .lineSpacing(1).fixedSize(horizontal: false, vertical: true)
+            .accessibilityAddTraits(.isHeader)
+            .contextMenu {
+                if model.reading.read[card.id] != nil {
+                    Button("Mark as unread") { model.setRead([card.id], false) }
+                } else {
+                    Button("Mark as read") { model.setRead([card.id], true) }
+                }
+            }
+    }
+
+    private func text(_ p: Palette) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            Text(Self.markdown(card.body))
-                .font(Typeface.body).foregroundStyle(p.body)
-                .lineSpacing(7).fixedSize(horizontal: false, vertical: true)
-            Text(card.closing)
-                .font(Typeface.closing).foregroundStyle(p.body)
-                .lineSpacing(3).fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 24)          // room to breathe before the closing thought
+            if !page.text.isEmpty {
+                let f = Fonts(metrics)
+                VStack(alignment: .leading, spacing: Fonts.paraGap(page.isMeaning ? f.meaning : f.body)) {
+                    ForEach(Array(page.text.components(separatedBy: "\n\n").enumerated()), id: \.offset) { _, para in
+                        Text(Self.markdown(para, palette: p, known: model.cardIDs))
+                            .font(page.isMeaning ? Typeface.meaning : Typeface.body)
+                            .foregroundStyle(p.body)
+                            .lineSpacing(page.isMeaning ? 5 : PageMetrics.bodyLineSpacing)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                }
+            }
+            if let closing = page.closing {
+                Text(closing)
+                    .font(Typeface.closing).foregroundStyle(p.body)
+                    .lineSpacing(3).fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, page.text.isEmpty ? 0 : PageMetrics.closingGap)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
 
-    /// Only for cards a little too long: the text scrolls under soft edge fades.
-    private func scrollingText(_ p: Palette) -> some View {
-        ScrollView(.vertical) {
-            textStack(p).padding(.bottom, 10)
-        }
-        .scrollIndicators(.hidden)
-        .onScrollGeometryChange(for: ScrollMetrics.self) { g in
-            ScrollMetrics(offset: g.contentOffset.y, content: g.contentSize.height, visible: g.containerSize.height)
-        } action: { _, m in
-            scroll = m
-            model.overflowingCards.insert(card.id)        // instrument: this card scrolls at this size
-            model.overflowPoints[card.id] = Int(max(0, m.content - m.visible))
-        }
-        .mask(fadeMask)
-        .frame(maxHeight: .infinity, alignment: .top)
-    }
+    // MARK: Header and footer
 
-    /// Soft fades at whichever edge has more text beyond it (no animation on
-    /// appearance, so nothing seems to "draw in").
-    private var fadeMask: some View {
-        let fade: CGFloat = 26
-        return VStack(spacing: 0) {
-            LinearGradient(colors: [.clear, .black], startPoint: .top, endPoint: .bottom)
-                .frame(height: scroll.offset > 1 ? fade : 0)
-            Rectangle().fill(.black)
-            LinearGradient(colors: [.black, .clear], startPoint: .top, endPoint: .bottom)
-                .frame(height: (scroll.content == 0 || scroll.moreBelow) ? fade : 0)
-        }
-    }
-
-    /// Category and year are doors: tap either to browse. BACK appears after a jump.
+    /// Category and year are doors: tap either to browse. BACK appears after a jump;
+    /// the page count appears when a subject has more than one page.
     private func header(_ p: Palette) -> some View {
         HStack(spacing: 0) {
             Button(card.category.uppercased()) { model.browse = .category(card.category) }
@@ -138,13 +192,19 @@ struct CardView: View {
                     Text(d.uppercased())
                 }
             }
-            Spacer()
+            Spacer(minLength: 12)
             if !model.returnStack.isEmpty {
                 Button("‹ BACK") { model.back() }.accessibilityLabel("Back to previous card")
+                    .padding(.trailing, count > 1 ? 14 : 0)
+            }
+            if count > 1 {
+                Text("\(page.index + 1) / \(count)")
+                    .accessibilityLabel("Page \(page.index + 1) of \(count)")
             }
         }
         .font(Typeface.label).tracking(1).foregroundStyle(p.secondary)
         .buttonStyle(.plain)
+        .lineLimit(1)
         .frame(minHeight: 28)
     }
 
@@ -158,30 +218,61 @@ struct CardView: View {
                     .accessibilityLabel(x.label ?? "Open link")
             }
             if card.sourceURL != nil {
-                Button("Source") { _ = model.openSource() }
+                Button("Source") { _ = model.openSource(card) }
             }
         }
         .font(Typeface.label).tracking(1).textCase(.uppercase)
         .foregroundStyle(p.secondary)
         .buttonStyle(.plain)
+        .lineLimit(1)
         .frame(minHeight: 32)   // comfortable tap target without visual chrome
     }
 
-    /// Body text allows *italics* for titles only.
+    /// Inline markdown: *italics* for titles, and [links](MD000123) to other subjects
+    /// (underlined, in the text colour; a link to a subject you don't have is dropped).
+    static func markdown(_ s: String, palette p: Palette, known: Set<String>) -> AttributedString {
+        guard var a = try? AttributedString(markdown: s, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace))
+        else { return AttributedString(s) }
+        for run in a.runs {
+            guard let url = run.link else { continue }
+            if known.contains(url.absoluteString) {
+                a[run.range].underlineStyle = .single
+                a[run.range].foregroundColor = p.body
+            } else {
+                a[run.range].link = nil
+            }
+        }
+        return a
+    }
+}
+
+extension CardView {
+    /// Plain inline markdown (*italics*), for the Guide and other simple text.
     static func markdown(_ s: String) -> AttributedString {
         (try? AttributedString(markdown: s, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace)))
             ?? AttributedString(s)
     }
 }
 
-struct ScrollMetrics: Equatable {
-    var offset: CGFloat = 0, content: CGFloat = 0, visible: CGFloat = 0
-    var overflows: Bool { content > visible + 4 }   // ignore sub-line rounding
-    var moreAbove: Bool { overflows && offset > 1 }
-    var moreBelow: Bool { overflows && offset + visible < content - 1 }
+/// A beat's own picture: drawings take the theme's ink; photographs keep their colour.
+struct BeatPicture: View {
+    let picture: Card.Picture
+    let palette: Palette
+    var body: some View {
+        if let ui = Library.image(named: picture.file) {
+            if picture.isDrawing {
+                Image(uiImage: ui).renderingMode(.template).resizable().scaledToFit()
+                    .foregroundStyle(palette.headline)
+                    .accessibilityLabel(picture.description ?? "Drawing")
+            } else {
+                Image(uiImage: ui).resizable().scaledToFit()
+                    .accessibilityLabel(picture.description ?? "Picture")
+            }
+        }
+    }
 }
 
-// ==== LEGO END: 7 Card View (Header, Image, Headline, Body, Footer) ====
+// ==== LEGO END: 7 Subject View (Cover, Story Pages, Ending, Header, Footer) ====
 
 // ==== LEGO START: 8 Card Image (Original, Template Diagram, Missing Slot, Full Screen) ====
 
@@ -235,11 +326,21 @@ struct ImageViewer: View {
     @State private var offset: CGSize = .zero
     @State private var lastOffset: CGSize = .zero
 
+    /// A story page's own picture, when that's what was tapped.
+    private var beatPicture: Card.Picture? {
+        guard let bi = model.enlargedBeat, let story = card.story, story.indices.contains(bi) else { return nil }
+        return story[bi].picture
+    }
+    private var shown: (file: String, template: Bool, label: String?)? {
+        if let pic = beatPicture { return (pic.file, pic.isDrawing, pic.description) }
+        return CardImage.source(card, mode: model.pictureMode)
+    }
+
     var body: some View {
         let p = Palette.of(scheme)
         ZStack(alignment: .bottom) {
             p.background.ignoresSafeArea()
-            if let src = CardImage.source(card, mode: model.pictureMode), let ui = Library.image(named: src.file) {
+            if let src = shown, let ui = Library.image(named: src.file) {
                 Group {
                     if src.template {
                         Image(uiImage: ui).renderingMode(.template).resizable().scaledToFit().foregroundStyle(p.headline)
@@ -258,7 +359,7 @@ struct ImageViewer: View {
                                                        height: lastOffset.height + v.translation.height) }
                     }
                     .onEnded { v in
-                        if scale > 1 { lastOffset = offset } else if v.translation.height > 120 { model.enlargedImageCardID = nil }
+                        if scale > 1 { lastOffset = offset } else if v.translation.height > 120 { model.closeImage() }
                     })
                 .onTapGesture(count: 2) {
                     withAnimation(.easeOut(duration: 0.25)) {
@@ -268,7 +369,16 @@ struct ImageViewer: View {
                 }
                 .accessibilityLabel(card.image.description ?? card.subject.title)
             }
-            if model.pictureMode == .drawings, let d = card.drawing {
+            if let pic = beatPicture {
+                VStack(alignment: .leading, spacing: 4) {
+                    if let d = pic.description { Text(pic.isDrawing ? d + " · Drawing for MicroDoc" : d).foregroundStyle(p.body) }
+                    let credit = [pic.credit, pic.license].compactMap { $0 }.joined(separator: " · ")
+                    if !credit.isEmpty { Text(credit).foregroundStyle(p.secondary) }
+                }
+                .font(Typeface.label)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 24).padding(.bottom, 12)
+            } else if model.pictureMode == .drawings, let d = card.drawing {
                 Text([d.description, "Drawing for MicroDoc"].compactMap { $0 }.joined(separator: " · "))
                     .font(Typeface.label).foregroundStyle(p.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -287,7 +397,7 @@ struct ImageViewer: View {
             }
         }
         .overlay(alignment: .topTrailing) {
-            Button("Done") { model.enlargedImageCardID = nil }
+            Button("Done") { model.closeImage() }
                 .font(Typeface.label).tracking(1).textCase(.uppercase)
                 .foregroundStyle(p.secondary).buttonStyle(.plain)
                 .padding(.horizontal, 24).padding(.top, 12).frame(minHeight: 44)

@@ -11,9 +11,11 @@
 //    GET  /state                       current page, card, appearance, overflow, counts
 //    GET  /cards                       every card: id, headline, category, read
 //    GET  /reading                     the full reading state (read marks, last card)
-//    GET  /layout                      cards that overflowed one screen, text size, scheme
+//    GET  /layout                      pages whose footer was pushed off (should be none), text size, scheme
 //    GET  /screenshot                  PNG of the key window (base64)
-//    POST /next  /prev                 swipe forward / back
+//    POST /next  /prev                 swipe up / down (next / previous subject)
+//    POST /right /left                 swipe sideways within a subject (deeper / back out)
+//    GET  /pages                       the current subject's pages as laid out now (kind, label, text)
 //    POST /goto?id=MD0003              jump to a card
 //    POST /open?target=source|experience   tap Source / Listen-Watch
 //    POST /close                       close the source browser
@@ -34,6 +36,10 @@
 //    POST /import/cancel                      tap Cancel
 //    GET  /commission?topic=space&count=10    the prompt Copy would put on the clipboard
 //    POST /pictures?mode=photos|drawings       the Pictures setting
+//    POST /sources?reader=0|1&dark=0|1         the Sources settings (Reader view, match dark mode)
+//    GET  /recall                              subjects due to come back, and this session's count
+//    POST /recall?id=MD0003                    slip a returning subject in right after this one (testing)
+//    POST /recall/reveal                       tap the veil on the current returning subject
 //    GET  /guide                              the Guide text bundled in this build (sha256 + markdown)
 //    POST /mark?read=0|1&ids=MD1,MD2 | &category=Art | &era=1900 | &pack=<uuid@v> | &all=1
 
@@ -248,13 +254,29 @@ extension LocalAPIServer {
             return (200, String(data: data, encoding: .utf8) ?? "{}")
         case ("GET", "/layout"):
             return (200, json([
-                "overflowing": Array(m.overflowingCards).sorted(),
-                "overflowPoints": m.overflowPoints,
+                "pageOverflow": m.pageOverflow,
                 "dynamicType": m.dynamicTypeOverride.map { "\($0)" } ?? "system",
                 "colorScheme": m.effectiveColorScheme == .dark ? "dark" : "light",
                 "screen": screenInfo()
             ]))
         case ("GET", "/screenshot"): return screenshot()
+        case ("POST", "/right"):     m.right(); return (200, json(state(m)))
+        case ("POST", "/left"):      m.left(); return (200, json(state(m)))
+        case ("GET", "/pages"):
+            guard let c = m.currentCard else { return (409, #"{"error":"at the end page"}"#) }
+            let scene = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first
+            let win = scene?.windows.first { $0.isKeyWindow }
+            let ins = win?.safeAreaInsets ?? .zero
+            let b = win?.bounds.size ?? .zero
+            let ts = m.dynamicTypeOverride ?? DynamicTypeSize(UIApplication.shared.preferredContentSizeCategory) ?? .large
+            let metrics = PageMetrics(size: CGSize(width: b.width, height: b.height - ins.top - ins.bottom),
+                                      typeSize: ts, bold: UIAccessibility.isBoldTextEnabled)
+            let pages = Paginator.pages(for: c, metrics: metrics)
+            return (200, json(["id": c.id, "count": pages.count, "current": m.currentSubPage,
+                               "pages": pages.map { pg in
+                                   ["index": pg.index, "kind": "\(pg.kind)", "label": pg.label ?? NSNull(),
+                                    "picture": pg.picture?.file ?? NSNull(), "text": pg.text,
+                                    "closing": pg.closing ?? NSNull()] as [String: Any] }]))
         case ("POST", "/next"):      m.next(); return (200, json(state(m)))
         case ("POST", "/prev"):      m.previous(); return (200, json(state(m)))
         case ("POST", "/goto"):
@@ -288,11 +310,12 @@ extension LocalAPIServer {
             if s == "system" { m.dynamicTypeOverride = nil }
             else if let v = sizes[s] { m.dynamicTypeOverride = v }
             else { return (400, json(["error": "unknown size", "valid": ["system"] + sizes.keys.sorted()])) }
-            m.overflowingCards.removeAll()
+            m.pageOverflow.removeAll()
             return (200, json(state(m)))
         case ("POST", "/image"):
-            if req.query["show"] == "0" { m.enlargedImageCardID = nil; return (200, json(state(m))) }
-            guard let c = m.currentCard, c.image.file != nil else { return (409, #"{"error":"card has no image"}"#) }
+            if req.query["show"] == "0" { m.closeImage(); return (200, json(state(m))) }
+            guard let c = m.currentCard, c.image.file != nil || c.drawing != nil else { return (409, #"{"error":"card has no image"}"#) }
+            m.enlargedBeat = req.query["beat"].flatMap(Int.init)      // ?beat=N: a story page's own picture
             m.enlargedImageCardID = c.id; return (200, json(state(m)))
         case ("POST", "/reading/reset"): m.resetReading(); return (200, json(state(m)))
         case ("POST", "/browse"):
@@ -333,6 +356,21 @@ extension LocalAPIServer {
         case ("GET", "/guide"):
             let g = Guide.markdown
             return (200, json(["sha256": Hash.sha256(Data(g.utf8)), "markdown": g]))
+        case ("GET", "/recall"):
+            return (200, json(["due": m.dueRecalls().map(\.id),
+                               "waiting": m.deck.filter(\.isRecall).map(\.card.id),
+                               "revealed": Array(m.revealedRecalls).sorted(),
+                               "history": (m.reading.recall ?? [:]).mapValues { ["step": $0.step] }]))
+        case ("POST", "/recall"):
+            guard let id = req.query["id"], let c = m.cards.first(where: { $0.id == id }) else { return (404, #"{"error":"unknown card id"}"#) }
+            m.insertRecall(c, at: m.page + 1); return (200, json(state(m)))
+        case ("POST", "/recall/reveal"):
+            guard let item = m.currentItem, item.isRecall else { return (409, #"{"error":"not on a returning subject"}"#) }
+            m.revealRecall(item.card); return (200, json(state(m)))
+        case ("POST", "/sources"):
+            if let r = req.query["reader"] { m.sourcesInReader = r == "1" }
+            if let d = req.query["dark"] { m.sourcesDark = d == "1" }
+            return (200, json(state(m)))
         case ("POST", "/pictures"):
             guard let mode = req.query["mode"].flatMap(PictureMode.init) else { return (400, #"{"error":"mode=photos|drawings"}"#) }
             m.pictureMode = mode; return (200, json(["pictures": mode.rawValue, "drawings": m.drawingCount]))
@@ -359,13 +397,16 @@ extension LocalAPIServer {
 
     private func state(_ m: AppModel) -> [String: Any] {
         var s: [String: Any] = [
-            "app": "MicroDoc", "page": m.page, "pageCount": m.cards.count + 1,
+            "app": "MicroDoc", "page": m.page, "pageCount": m.deck.count + 1,
             "atEnd": m.isAtEnd, "cardCount": m.cards.count, "readCount": m.readCount,
             "appearance": m.appearance.rawValue,
             "colorScheme": m.effectiveColorScheme == .dark ? "dark" : "light",
             "dynamicType": m.dynamicTypeOverride.map { "\($0)" } ?? "system",
             "browserOpen": m.browserURL != nil,
             "imageViewerOpen": m.enlargedImageCardID != nil,
+            "subPage": m.currentSubPage, "subPageCount": m.currentPageCount,
+            "isRecall": m.currentItem?.isRecall ?? false,
+            "sourcesInReader": m.sourcesInReader, "sourcesDark": m.sourcesDark,
             "browse": m.browse?.id ?? NSNull(),
             "returnStack": m.returnStack,
             "order": m.cards.prefix(12).map { "\($0.category)" },
@@ -373,8 +414,9 @@ extension LocalAPIServer {
         ]
         if let c = m.currentCard {
             s["card"] = ["id": c.id, "headline": c.headline, "category": c.category,
-                         "overflowing": m.overflowingCards.contains(c.id),
+                         "format": c.format ?? 1, "turn": c.turn ?? NSNull(),
                          "read": m.reading.read[c.id] != nil,
+                         "seen": m.reading.seen?[c.id] != nil,
                          "source": c.sourceURL?.absoluteString ?? NSNull(),
                          "experience": c.primaryExperience?.url ?? NSNull()] as [String: Any]
         }

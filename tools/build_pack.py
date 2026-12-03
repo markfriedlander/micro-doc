@@ -20,6 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARDS, ASSETS = os.path.join(ROOT, "content/cards"), os.path.join(ROOT, "content/assets")
 KEEP = ("id", "subject", "kind", "category", "date", "headline", "body", "closing", "spoiler",
         "evidence_label", "sources", "experience", "image", "drawing")
+V2 = ("turn", "story", "meaning", "related", "format")   # deep-card fields (docs/FORMAT_V2.md); packed only when present
 SCHEMA = "microdoc-pack-1"
 NAMESPACE = uuid.UUID("6f1c6a52-2d0e-4c5b-9a7e-6d1f3b0c8e21")   # pack_id = uuid5(NAMESPACE, title)
 
@@ -37,6 +38,8 @@ def main():
     ap.add_argument("--cards", help="ID range like MD000028-MD000077 (comma-separate several)")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--version", type=int, default=1)
+    ap.add_argument("--drafts", help="TEST BUILDS ONLY: a cards dir (e.g. content/v2/cards) whose cards replace or add to the "
+                                     "library even if not yet approved; its assets dir is searched first")
     ap.add_argument("--out", default=os.path.join(ROOT, "packs/published"))
     a = ap.parse_args()
 
@@ -49,12 +52,22 @@ def main():
     cards, files = [], {}
     reg_path = os.path.join(ROOT, "content/registry/published.json")
     registry = json.load(open(reg_path)) if os.path.isfile(reg_path) else {}
-    for f in sorted(os.listdir(CARDS)):
-        if not f.endswith(".json"): continue
-        c = json.load(open(os.path.join(CARDS, f), encoding="utf-8"))
+    entries = [(CARDS, f) for f in sorted(os.listdir(CARDS)) if f.endswith(".json")]
+    draft_dir = os.path.abspath(a.drafts) if a.drafts else None
+    if draft_dir:
+        drafts = [f for f in sorted(os.listdir(draft_dir)) if f.endswith(".json")]
+        entries = [e for e in entries if e[1] not in drafts] + [(draft_dir, f) for f in drafts]
+        print(f"TEST BUILD: {len(drafts)} draft cards from {os.path.relpath(draft_dir, ROOT)}")
+    for cdir, f in entries:
+        is_draft = cdir == draft_dir
+        adir = os.path.join(os.path.dirname(cdir), "assets")
+        def asset(name, adir=adir):
+            p1 = os.path.join(adir, name)
+            return p1 if os.path.isfile(p1) else os.path.join(ASSETS, name)
+        c = json.load(open(os.path.join(cdir, f), encoding="utf-8"))
         if wanted is not None and c["id"] not in wanted: continue
         if not a.all and wanted is None: continue
-        if c.get("status") not in ("approved", "reference"):
+        if c.get("status") not in ("approved", "reference") and not is_draft:
             print(f"skip {c['id']} (status {c.get('status')})"); continue
         card = {k: c.get(k) for k in KEEP}
         img = dict(card["image"] or {})
@@ -63,23 +76,45 @@ def main():
             if src.endswith(".svg"):
                 png = src[:-4] + ".png"
                 tmp = os.path.join("/tmp" if not os.environ.get("TMPDIR") else os.environ["TMPDIR"], png)
-                subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), os.path.join(ASSETS, src), tmp],
+                subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), asset(src), tmp],
                                check=True, capture_output=True)
                 files[f"assets/{png}"] = open(tmp, "rb").read()
                 img["file"] = png
             else:
-                files[f"assets/{src}"] = open(os.path.join(ASSETS, src), "rb").read()
+                files[f"assets/{src}"] = open(asset(src), "rb").read()
         card["image"] = {k: img.get(k) for k in ("status", "file", "render", "description", "credit", "license")}
         dr = c.get("drawing")
-        if dr and dr.get("file", "").endswith(".svg") and os.path.isfile(os.path.join(ASSETS, dr["file"])):
+        if dr and dr.get("file", "").endswith(".svg") and os.path.isfile(asset(dr["file"])):
             png = dr["file"][:-4] + ".png"
             tmp = os.path.join(os.environ.get("TMPDIR", "/tmp"), png)
-            subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), os.path.join(ASSETS, dr["file"]), tmp],
+            subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), asset(dr["file"]), tmp],
                            check=True, capture_output=True)
             files[f"assets/{png}"] = open(tmp, "rb").read()
             card["drawing"] = {"file": png, "description": dr.get("description")}
         else:
             card["drawing"] = None
+        for k in V2:
+            if c.get(k) is not None: card[k] = c[k]
+        if card.get("story"):
+            beats = []
+            for b in card["story"]:
+                b = {"label": b["label"], "text": b["text"], **({"picture": dict(b["picture"])} if b.get("picture") else {})}
+                pic = b.get("picture")
+                if pic:
+                    pf = pic["file"]
+                    if pf.endswith(".svg"):
+                        png = pf[:-4] + ".png"
+                        tmp = os.path.join(os.environ.get("TMPDIR", "/tmp"), png)
+                        subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), asset(pf), tmp],
+                                       check=True, capture_output=True)
+                        files[f"assets/{png}"] = open(tmp, "rb").read()
+                        pf = png
+                    else:
+                        files[f"assets/{pf}"] = open(asset(pf), "rb").read()
+                    b["picture"] = {"kind": pic.get("kind", "image"), "file": pf, "description": pic.get("description"),
+                                    "credit": pic.get("credit"), "license": pic.get("license")}
+                beats.append(b)
+            card["story"] = beats
         card["sources"] = [{"title": s.get("title"), "url": s["url"]} for s in (c.get("sources") or [])]
         # Registry: a card whose packed content changed since it was last published
         # gets revision + 1 (written back to the card file), so importers see an
@@ -94,7 +129,7 @@ def main():
             rev = prev["revision"]
         if rev != c.get("revision", 1):
             c["revision"] = rev
-            json.dump(c, open(os.path.join(CARDS, f), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+            json.dump(c, open(os.path.join(cdir, f), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
         registry[c["id"]] = {"hash": h, "revision": rev}
         card["revision"] = rev
         cards.append(card)

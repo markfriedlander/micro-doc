@@ -36,6 +36,27 @@ struct Card: Codable, Identifiable, Hashable {
     struct Drawing: Codable, Hashable { let file: String; let description: String? }
     let drawing: Drawing?
 
+    // Deep cards (format 2, docs/FORMAT_V2.md). All optional, so v1 cards decode unchanged.
+    struct Picture: Codable, Hashable {
+        let kind: String              // drawing | image
+        let file: String
+        let description: String?
+        let credit: String?
+        let license: String?
+        var isDrawing: Bool { kind == "drawing" }
+    }
+    struct Beat: Codable, Hashable { let label: String; let text: String; let picture: Picture? }
+    struct Related: Codable, Hashable { let id: String; let why: String? }
+    /// The second beat of the cover line: the twist, the tension or the question.
+    let turn: String?
+    /// The story pages (right = deeper), in order.
+    let story: [Beat]?
+    /// What it adds up to, shown with the closing on the final page.
+    let meaning: String?
+    let related: [Related]?
+    let format: Int?
+    var isDeep: Bool { !(story ?? []).isEmpty || meaning != nil }
+
     /// "CATEGORY / DATE", or just the category when no date is meaningful.
     var headerLine: String {
         if let d = date?.display, !d.isEmpty { return "\(category) / \(d)".uppercased() }

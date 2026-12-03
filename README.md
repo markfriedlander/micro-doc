@@ -2,7 +2,7 @@
 
 *One thing worth knowing. Then it stops.*
 
-MicroDoc is an offline iPhone reader of short, accurate cards, one subject to a card, for becoming better read in idle moments rather than scrolling. This repository holds the app, the whole card pipeline (validator, pack builder, image fetcher, drawing linter), the authoring rulebook, a twelve-card sample library and the DEBUG-only antenna. It is not on the App Store, so you build it yourself in Xcode for iOS 18 or later.
+MicroDoc is an offline iPhone reader of short, accurate cards, one subject to a card, for becoming better read in idle moments rather than scrolling. This repository holds the app, the whole card pipeline (validator, pack builder, image fetcher, drawing linter), the authoring rulebook, a fourteen-card sample library and the DEBUG-only antenna. It is not on the App Store, so you build it yourself in Xcode for iOS 18 or later.
 
 **Website:** https://markfriedlander.github.io/micro-doc/
 

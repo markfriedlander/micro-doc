@@ -1,0 +1,494 @@
+{
+  "id": "MD000292",
+  "subject": {
+    "title": "Eagle, the Apollo 11 lunar module",
+    "canon_ref": "commissioned:apollo-constellation:2026-12-03"
+  },
+  "kind": "work",
+  "category": "Technology",
+  "date": {
+    "display": "1969",
+    "kind": "event",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Eagle was built to fly only where there is no air.",
+  "turn": "So every pound it didn't need came off. Even the seats.",
+  "body": "Apollo 11's lunar module never had to survive Earth's atmosphere, so Grumman built it for the Moon alone: two stages, no seats, a skin as thin as 0.012 inch. Its lower half, the launch pad for its upper half, is still at Tranquility Base.",
+  "story": [
+    {
+      "label": "One job each",
+      "text": "July 1962. NASA chooses its route to the Moon: lunar-orbit rendezvous. A mother ship waits in lunar orbit while a second craft goes down to the surface and comes back up.\n\nNASA's own study found it almost $1.5 billion cheaper and months sooner. Grumman's Thomas Kelly named another gain: the command module could be built for re-entry, the lander \"for operations in space and on the moon.\"",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000292-b1.svg",
+        "description": "Lunar-orbit rendezvous: the mother ship waits on a dashed orbit around the Moon while the lander drops to the surface and climbs back up to meet it."
+      }
+    },
+    {
+      "label": "The Navy's planemaker",
+      "text": "Grumman, on Long Island, meant Navy carrier planes. It had bid for every major NASA contract and won almost nothing.\n\nBut in a joint study, by chance, its share had been lunar-orbit rendezvous, and it kept working on a lander. In November 1962 NASA chose Grumman's design. Kelly later called the negotiations \"an example of ignorance in action.\" Neither side yet knew how big the job was."
+    },
+    {
+      "label": "The weight war",
+      "text": "By 1965 the lander was gaining weight. One engineer warned it might get too heavy to do its job.\n\nWith the design 95 percent complete, Kelly led a team back through the approved drawings. By the end of 1965 Grumman had cut 1,100 kilograms; gold foil blankets in place of rigid heat shields saved 50. \"If we could get an ounce off, we were happy,\" a Grumman veteran recalled."
+    },
+    {
+      "label": "Thin as foil",
+      "text": "The price of all that dieting was fragility. In places its aluminum skin was 0.012 inch thick, about a third of a millimeter. NASA's history says the lander became so fragile that assembling it demanded great care.\n\nThe Smithsonian says many visitors think its lander looks made of foil. That lightness was the point: a heavier lander would need more fuel to climb back to orbit."
+    },
+    {
+      "label": "Flying standing up",
+      "text": "There were no seats. Chairs were too heavy and the flights were short, so the crew flew standing, held by restraints, faces close to two small triangular windows. Pete Conrad called it the \"trolley car configuration.\"\n\nRusty Schweickart, who flew Apollo 9's lander, called it a \"gawky looking bird, but a wonderful flying machine.\""
+    },
+    {
+      "label": "Leaving the Moon",
+      "text": "After [the landing](MD000018), Eagle sat at Tranquility Base for 21 hours 36 minutes. Then its upper half fired and rose straight up off the lower half, its launch platform.\n\nRid of its lower half and much of its fuel, it was, in NASA's history, \"a sporty machine\"; it took skill to keep \"the skittish bird from dancing about.\" Michael Collins photographed it closing on Columbia, Earth above the horizon.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000292-b6.jpg",
+        "render": "original",
+        "description": "Eagle's ascent stage, with Armstrong and Aldrin aboard, approaching Columbia for docking in lunar orbit on 21 July 1969; Earth rises above the lunar horizon. NASA photograph AS11-44-6642.",
+        "creator": "Michael Collins / NASA",
+        "source_page": "https://images.nasa.gov/details/as11-44-6642",
+        "file_url": "https://images-assets.nasa.gov/image/as11-44-6642/as11-44-6642~orig.jpg",
+        "license": "Public domain (NASA mission photograph)",
+        "credit": "Michael Collins / NASA (AS11-44-6642)",
+        "accessed": "2026-12-03",
+        "modifications": "downscaled from 3000x2896 to 2000 px long edge with sips; no crop",
+        "restrictions": null,
+        "sha256": "81689568888fcdf19766e0d27bdd14484653b0e5ee0fa27f55e5441a1c70a591",
+        "width": 2000,
+        "height": 1930,
+        "bytes": 395292,
+        "notes": "Photographer confirmed on NSSDC's catalog page for AS11-44-6642."
+      }
+    },
+    {
+      "label": "Where it is now",
+      "text": "Eagle's lower half is still at Tranquility Base, with the plaque the crew read aloud fixed behind its ladder. Kelly once pointed out that six descent stages on the Moon carry a \"Made in Bethpage, New York\" nameplate.\n\nThe upper half was cast off into lunar orbit on July 22. NASA assumed it crashed within months. Nobody knows. In 2021 one researcher's simulations suggested it may still be circling."
+    }
+  ],
+  "meaning": "Eagle looks flimsy because it was built to fly in vacuum, not air. Splitting the trip let each machine do one job, and the lander’s job was to be light. Its fragility was the price of that lightness.",
+  "closing": "Why did leaving half of Eagle on the Moon make the trip possible?",
+  "related": [
+    {
+      "id": "MD000018",
+      "why": "the landing Eagle made"
+    },
+    {
+      "id": "MD000293",
+      "why": "its commander on Apollo 11"
+    },
+    {
+      "id": "MD000294",
+      "why": "its lunar module pilot"
+    },
+    {
+      "id": "MD000295",
+      "why": "who waited for it in Columbia"
+    },
+    {
+      "id": "MD000298",
+      "why": "the computer that flew its descent"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Lunar Module LM-2",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/lunar-module-2/nasm_A19711598000",
+      "accessed": "2026-12-03",
+      "supports": "Cover: Grumman designed a two-stage lander for lunar orbit to surface and back",
+      "quote": "The Apollo Lunar Module (LM) was a two-stage vehicle designed by Grumman to ferry two astronauts from lunar orbit to the lunar surface and back."
+    },
+    {
+      "title": "Six Stories from Developing the Lunar Module",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/six-stories-developing-lunar-module",
+      "accessed": "2026-12-03",
+      "supports": "Headline and cover: it was never designed to re-enter Earth's atmosphere",
+      "quote": "The Lunar Module was never designed to renter Earth’s atmosphere."
+    },
+    {
+      "title": "The Lunar Module",
+      "publisher": "Cradle of Aviation Museum",
+      "url": "https://www.cradleofaviation.org/history/history/lunar-module.html",
+      "accessed": "2026-12-03",
+      "supports": "Headline: built to operate only in the vacuum of space",
+      "quote": "To this day, it is the only crewed transport vehicle designed to function solely in the vacuum of space."
+    },
+    {
+      "title": "Apollo 11 Lunar Module / EASEP",
+      "publisher": "NASA Space Science Data Coordinated Archive",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059C",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Flying standing up: there were no seats",
+      "quote": "There were no seats in the LM."
+    },
+    {
+      "title": "Apollo 11 Lunar Module / EASEP",
+      "publisher": "NASA Space Science Data Coordinated Archive",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059C",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Where it is now: the descent stage was the ascent stage's launch platform and stayed on the Moon",
+      "quote": "The descent stage served as a platform for launching the ascent stage and was left behind on the Moon."
+    },
+    {
+      "title": "Correction",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://www.csmonitor.com/2001/0618/p23s4.html",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Thin as foil: the aluminum skin was 0.012 inch thick (about 0.3 mm)",
+      "quote": "The aluminum-alloy \"skin\" of the Lunar Excursion Module was 0.012 in. thick."
+    },
+    {
+      "title": "Why the Lunar Module Looked So Much Like a Moon Bug",
+      "publisher": "Space.com",
+      "url": "https://www.space.com/apollo-program-lunar-module-design-explained.html",
+      "accessed": "2026-12-03",
+      "supports": "Thin as foil: in places the skin was very thin",
+      "quote": "In places, the \"skin\" of the lunar module thinned to only a few layers, since a pressurized spacecraft made for space wouldn't need a lot of protection."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 3-7, Casting the Die",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20221207104620/https://history.nasa.gov/SP-4205/ch3-7.html",
+      "accessed": "2026-12-03",
+      "supports": "One job each: NASA announced lunar-orbit rendezvous in July 1962",
+      "quote": "NASA announced selection of the lunar-orbit-rendezvous landing technique at an 11 July 1962 press conference."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 3-7, Casting the Die",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20221207104620/https://history.nasa.gov/SP-4205/ch3-7.html",
+      "accessed": "2026-12-03",
+      "supports": "One job each: almost $1.5 billion cheaper and months sooner",
+      "quote": "It appeared that lunar-orbit rendezvous should cost almost $1.5 billion less than either earth-orbit rendezvous or direct flight ($9.2 billion versus $10.6 billion) and would permit lunar landings six to eight months sooner."
+    },
+    {
+      "title": "Why the Lunar Module Looked So Much Like a Moon Bug",
+      "publisher": "Space.com",
+      "url": "https://www.space.com/apollo-program-lunar-module-design-explained.html",
+      "accessed": "2026-12-03",
+      "supports": "One job each: one vehicle stays in orbit while the other lands and returns",
+      "quote": "One would stay in orbit while the other would land on the surface and return to orbit again."
+    },
+    {
+      "title": "The Lunar Module",
+      "publisher": "Cradle of Aviation Museum",
+      "url": "https://www.cradleofaviation.org/history/history/lunar-module.html",
+      "accessed": "2026-12-03",
+      "supports": "One job each: Kelly on specializing each spacecraft",
+      "quote": "the Command Module could be specialized for re-entry which was a very demanding environment [and] the Lunar Module was able to be specialized for operations in space and on the moon."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 4-7, NASA-Grumman Negotiations",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122055130/https://history.nasa.gov/SP-4205/ch4-7.html",
+      "accessed": "2026-12-03",
+      "supports": "The Navy's planemaker: Grumman meant carrier aircraft",
+      "quote": "For almost three decades the words Grumman and carrier-based aircraft had been virtually synonymous."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 4-7, NASA-Grumman Negotiations",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122055130/https://history.nasa.gov/SP-4205/ch4-7.html",
+      "accessed": "2026-12-03",
+      "supports": "The Navy's planemaker: bid for every major NASA contract and won almost nothing",
+      "quote": "The company had competed for every major NASA contract and, except for the unmanned Orbiting Astronomical Observatory satellite, had never finished in the money."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 4-7, NASA-Grumman Negotiations",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122055130/https://history.nasa.gov/SP-4205/ch4-7.html",
+      "accessed": "2026-12-03",
+      "supports": "The Navy's planemaker: by chance Grumman drew lunar-orbit rendezvous in the joint study",
+      "quote": "At the outset of work on the contract bid, each of the companies had studied a different mode. By chance, Grumman had drawn lunar-orbit rendezvous."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 4-7, NASA-Grumman Negotiations",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122055130/https://history.nasa.gov/SP-4205/ch4-7.html",
+      "accessed": "2026-12-03",
+      "supports": "The Navy's planemaker: it kept working on the separate vehicle",
+      "quote": "Gavin turned full attention to lunar rendezvous and to the separate vehicle that would be needed."
+    },
+    {
+      "title": "The Lunar Module",
+      "publisher": "Cradle of Aviation Museum",
+      "url": "https://www.cradleofaviation.org/history/history/lunar-module.html",
+      "accessed": "2026-12-03",
+      "supports": "The Navy's planemaker: NASA chose Grumman's design in November 1962",
+      "quote": "On November 7, 1962, NASA announced that the Grumman-proposed engineering concept had been chosen as the winning design."
+    },
+    {
+      "title": "The Lunar Module",
+      "publisher": "Cradle of Aviation Museum",
+      "url": "https://www.cradleofaviation.org/history/history/lunar-module.html",
+      "accessed": "2026-12-03",
+      "supports": "The Navy's planemaker: Grumman on Long Island",
+      "quote": "Built on Long Island by Long Islanders, as all LMs were"
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 4-7, NASA-Grumman Negotiations",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122055130/https://history.nasa.gov/SP-4205/ch4-7.html",
+      "accessed": "2026-12-03",
+      "supports": "The Navy's planemaker: Kelly's 'ignorance in action'; neither side knew the size of the job",
+      "quote": "It was, in Kelly's words, \"an example of ignorance in action, . . . at least on our part.\" Neither side fully appreciated the size of the development they were undertaking."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 7-3, Lunar Module Refinement",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122053224/https://history.nasa.gov/SP-4205/ch7-3.html",
+      "accessed": "2026-12-03",
+      "supports": "The weight war: by 1965 the lander was putting on weight",
+      "quote": "The lander had gained even more weight during the early months of the year than the command and service modules."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 7-3, Lunar Module Refinement",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122053224/https://history.nasa.gov/SP-4205/ch7-3.html",
+      "accessed": "2026-12-03",
+      "supports": "The weight war: the warning that it might get too heavy",
+      "quote": "Caldwell Johnson wrote Shea in August that the lander might get too heavy to do its job."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 7-3, Lunar Module Refinement",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122053224/https://history.nasa.gov/SP-4205/ch7-3.html",
+      "accessed": "2026-12-03",
+      "supports": "The weight war: Kelly led the team; design 95 percent complete; approved drawings",
+      "quote": "When the SWIP campaign started, the engineering design was 95 percent complete. So designers pored over already approved drawings, looking for ways to lighten the craft."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 7-3, Lunar Module Refinement",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122053224/https://history.nasa.gov/SP-4205/ch7-3.html",
+      "accessed": "2026-12-03",
+      "supports": "The weight war: Kelly led the SWIP team",
+      "quote": "Grumman project engineer Thomas J. Kelly led a SWIP team of a dozen experts"
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 7-3, Lunar Module Refinement",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122053224/https://history.nasa.gov/SP-4205/ch7-3.html",
+      "accessed": "2026-12-03",
+      "supports": "The weight war: 1,100 kilograms cut by the end of 1965",
+      "quote": "By the end of 1965, Scrape and SWIP had pruned away 1,100 kilograms, providing a comfortable margin below the control weight limit."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 7-3, Lunar Module Refinement",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122053224/https://history.nasa.gov/SP-4205/ch7-3.html",
+      "accessed": "2026-12-03",
+      "supports": "The weight war: foil blankets instead of rigid heat shields saved 50 kg",
+      "quote": "the substitution of aluminum-mylar foil thermal blankets for rigid heatshields. The gold wrapping characteristic of the lander's exterior saved 50 kilograms."
+    },
+    {
+      "title": "Why the Lunar Module Looked So Much Like a Moon Bug",
+      "publisher": "Space.com",
+      "url": "https://www.space.com/apollo-program-lunar-module-design-explained.html",
+      "accessed": "2026-12-03",
+      "supports": "The weight war: 'If we could get an ounce off, we were happy' (Grumman's Dick Dunne)",
+      "quote": "\"If we could get an ounce off, we were happy,\" he told Space.com."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 7-3, Lunar Module Refinement",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20220122053224/https://history.nasa.gov/SP-4205/ch7-3.html",
+      "accessed": "2026-12-03",
+      "supports": "Thin as foil: so fragile that assembly demanded great care",
+      "quote": "Many of these weight-reducing changes made the lander so difficult to fabricate, so fragile and vulnerable to damage, that it demanded great care and skill by assembly and checkout technicians."
+    },
+    {
+      "title": "Six Stories from Developing the Lunar Module",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/six-stories-developing-lunar-module",
+      "accessed": "2026-12-03",
+      "supports": "Thin as foil: visitors think it looks like foil; a heavier lander would need more fuel to return to orbit",
+      "quote": "Many visitors look at the LM-2 and think it looks fragile, as if it were made of only a thin sheet of foil. But this lightweight design is what made the LM as effective as it was"
+    },
+    {
+      "title": "Six Stories from Developing the Lunar Module",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/six-stories-developing-lunar-module",
+      "accessed": "2026-12-03",
+      "supports": "Thin as foil: a heavier lander would need more fuel to climb back to orbit",
+      "quote": "a heavier LM would require more fuel to return to orbit."
+    },
+    {
+      "title": "Apollo Lunar Module LM-13 (ASME Historic Mechanical Engineering Landmark #218 brochure)",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/218-Apollo-Lunar-Module-LM-13.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Flying standing up: seats too heavy, short flights, crew stood",
+      "quote": "With weight constraints always in mind, it quickly became apparent that conventional seats would be too heavy."
+    },
+    {
+      "title": "Apollo Lunar Module LM-13 (ASME Historic Mechanical Engineering Landmark #218 brochure)",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/218-Apollo-Lunar-Module-LM-13.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Flying standing up: short flights, so the crew flew standing",
+      "quote": "The time spent in flight was to be short and the gravitational loads minimal. With these considerations in mind, it was decided to have the crew fly the Lunar Module from a standing position."
+    },
+    {
+      "title": "Apollo Lunar Module LM-13 (ASME Historic Mechanical Engineering Landmark #218 brochure)",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/218-Apollo-Lunar-Module-LM-13.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Flying standing up: close to two small triangular windows",
+      "quote": "two smaller, triangular windows (canted downward and inward) replaced the four-window design, yet provided the astronauts with the same field of view because they stood rather than sat."
+    },
+    {
+      "title": "Apollo Lunar Module LM-13 (ASME Historic Mechanical Engineering Landmark #218 brochure)",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/218-Apollo-Lunar-Module-LM-13.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Flying standing up: held by restraints (cutaway legend)",
+      "quote": "Commander’s Support & Restraint Reel"
+    },
+    {
+      "title": "Apollo Lunar Module LM-13 (ASME Historic Mechanical Engineering Landmark #218 brochure)",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/218-Apollo-Lunar-Module-LM-13.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Flying standing up: Conrad's 'trolley car configuration'",
+      "quote": "Astronaut Charles Conrad, who would later command the Apollo 12 mission, called the upright option the \"trolley car configuration.\""
+    },
+    {
+      "title": "Six Stories from Developing the Lunar Module",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/six-stories-developing-lunar-module",
+      "accessed": "2026-12-03",
+      "supports": "Flying standing up: Schweickart (Apollo 9 LM pilot) on LM-3",
+      "quote": "Schweickart said the LM-3 was a, “gawky looking bird, but a wonderful flying machine.”"
+    },
+    {
+      "title": "Six Stories from Developing the Lunar Module",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/six-stories-developing-lunar-module",
+      "accessed": "2026-12-03",
+      "supports": "Flying standing up: Schweickart was the Apollo 9 lunar module pilot",
+      "quote": "Rusty Schweickart, the Lunar Module pilot for the Apollo 9 mission"
+    },
+    {
+      "title": "Apollo 11 Lunar Module / EASEP",
+      "publisher": "NASA Space Science Data Coordinated Archive",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059C",
+      "accessed": "2026-12-03",
+      "supports": "Leaving the Moon: 21 hours 36 minutes on the surface",
+      "quote": "The LM lifted off from the Moon at 17:54:01 UT on 21 July after 21 hours, 36 minutes on the lunar surface."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 14-6, Return from Tranquility",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20210418034421/https://history.nasa.gov/SP-4205/ch14-6.html",
+      "accessed": "2026-12-03",
+      "supports": "Leaving the Moon: rose straight up off the descent stage, its launch platform",
+      "quote": "The Eagle lifted off the moon exactly on time, soaring straight up for 10 seconds to clear its launch platform (the descent stage) and the surrounding ground obstacles."
+    },
+    {
+      "title": "Chariots for Apollo: A History of Manned Lunar Spacecraft (NASA SP-4205), ch. 14-6, Return from Tranquility",
+      "publisher": "NASA History Office (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/20210418034421/https://history.nasa.gov/SP-4205/ch14-6.html",
+      "accessed": "2026-12-03",
+      "supports": "Leaving the Moon: 'a sporty machine'; 'the skittish bird from dancing about'",
+      "quote": "the Eagle was a sporty machine once it was rid of its descent stage and much of its ascent engine fuel, and it took skill to keep the skittish bird from dancing about."
+    },
+    {
+      "title": "The Apollo 11 lunar module, the Moon, and the Earth (AS11-44-6642)",
+      "publisher": "NASA Space Science Data Coordinated Archive",
+      "url": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/a11_h_44_6642.html",
+      "accessed": "2026-12-03",
+      "supports": "Leaving the Moon: Collins photographed Eagle returning to dock with Columbia, Earth over the horizon",
+      "quote": "Command module pilot Michael Collins took this picture just before docking"
+    },
+    {
+      "title": "Apollo 11 Lunar Module / EASEP",
+      "publisher": "NASA Space Science Data Coordinated Archive",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059C",
+      "accessed": "2026-12-03",
+      "supports": "Where it is now: the plaque the crew read aloud, behind the ladder",
+      "quote": "The astronauts then unveiled the plaque mounted on a strut behind the ladder and read the inscription aloud"
+    },
+    {
+      "title": "The Lunar Module",
+      "publisher": "Cradle of Aviation Museum",
+      "url": "https://www.cradleofaviation.org/history/history/lunar-module.html",
+      "accessed": "2026-12-03",
+      "supports": "Where it is now: Kelly on six descent stages with a 'Made in Bethpage, New York' nameplate",
+      "quote": "Remember, there are six descent stages today sitting on the moon... with a \"Made in Bethpage, New York\" nameplate on them."
+    },
+    {
+      "title": "Apollo 11 Lunar Module / EASEP",
+      "publisher": "NASA Space Science Data Coordinated Archive",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059C",
+      "accessed": "2026-12-03",
+      "supports": "Where it is now: cast off into lunar orbit on 22 July",
+      "quote": "the LM was jettisoned into lunar orbit at 00:01:01 UT on 22 July."
+    },
+    {
+      "title": "Apollo 11 Lunar Module / EASEP",
+      "publisher": "NASA Space Science Data Coordinated Archive",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059C",
+      "accessed": "2026-12-03",
+      "supports": "Where it is now: fate unknown; NASA assumed it crashed within months",
+      "quote": "The fate of the LM is not known, but it is assumed that it crashed into the lunar surface sometime within the following 1 to 4 months."
+    },
+    {
+      "title": "Long-term Orbit Stability of the Apollo 11 Eagle Lunar Module Ascent Stage (James Meador, 2021)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2105.10088",
+      "accessed": "2026-12-03",
+      "supports": "Where it is now: 2021 simulations suggest it may still be in lunar orbit",
+      "quote": "Numerical analysis described here provides evidence that this object might have remained in lunar orbit to the present day."
+    },
+    {
+      "title": "Part of the Apollo 11 Spacecraft May Still Be Orbiting the Moon",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/part-apollo-11-may-still-be-orbiting-moon-180978352/",
+      "accessed": "2026-12-03",
+      "supports": "Where it is now: nobody knows its fate",
+      "quote": "The exact fate of the Eagle is still unknown, mainly because NASA does not track its spacecraft after a mission is over."
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000292.jpg",
+    "render": "original",
+    "description": "Eagle in landing configuration, legs extended and gold foil showing, photographed in lunar orbit from the command module Columbia shortly after separation, 20 July 1969. NASA photograph AS11-44-6581.",
+    "creator": "NASA (photographed from Columbia, where Michael Collins was alone aboard)",
+    "source_page": "https://images.nasa.gov/details/as11-44-6581",
+    "file_url": "https://images-assets.nasa.gov/image/as11-44-6581/as11-44-6581~orig.jpg",
+    "license": "Public domain (NASA mission photograph)",
+    "credit": "NASA, Apollo 11 photograph AS11-44-6581",
+    "accessed": "2026-12-03",
+    "modifications": "downscaled from 4066x4066 to 2000 px with sips; no crop",
+    "restrictions": null,
+    "sha256": "6b6387f8625ee7fd9866c4b302b293756c4bc5ba4c01ccb8b7e431fe61fed8a4",
+    "width": 2000,
+    "height": 2000,
+    "bytes": 603792,
+    "notes": "NASA's caption says it was photographed from the CSM; Collins was the only crewman aboard, but the caption does not name the photographer."
+  },
+  "drawing": {
+    "file": "MD000292-drawing.svg",
+    "description": "Eagle's upper half lifting off on a short plume of exhaust, while its lower half, legs splayed, stays on the ground below. Labelled HALF STAYS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "format": 2,
+  "revision": 3
+}

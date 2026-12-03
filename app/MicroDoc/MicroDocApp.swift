@@ -15,7 +15,7 @@
 //  Theme.swift
 //    6  Theme (Paper / Dark Palette, Type)
 //  CardView.swift
-//    7  Card View (Header, Image, Headline, Body, Footer)
+//    7  Subject View (Cover, Story Pages, Ending, Header, Footer)
 //    8  Card Image (Original, Template Diagram, Missing Slot, Full Screen)
 //  ReaderView.swift
 //    9  Reader (Pager, End Page, Sheets)
@@ -31,6 +31,10 @@
 //   18  Commission a Pack (Prompt Builder, Sheet)
 //  GuideView.swift
 //   19  Guide (Bundled Guide.md, Simple Renderer)
+//  Pages.swift
+//   20  Paginator (Reflowing Pages)
+//  RecallView.swift
+//   21  What Do You Remember (Returning Subjects)
 //  Antenna/LocalAPIServer.swift   (DEBUG only)
 //   11  The Antenna (Class, Token, Address)
 //   12  HTTP Plumbing (Parse, Respond)

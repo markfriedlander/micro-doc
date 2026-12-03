@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
   <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M22 94C28 72 44 46 74 41C95 38 108 49 104 61C101 69 90 69 90 61C90 56 95 54 98 57"/>
-    <path d="M36 94C44 76 58 62 76 58" stroke-width="1"/>
-    <path d="M44 88Q53 93 62 88M66 90Q75 95 84 90M88 88Q97 93 106 88"/>
-    <path d="M18 96H182" stroke-width="1"/>
-    <path d="M112 96q5-6 10 0M126 96q5-7 10 0"/>
-    <path d="M140 96L150 82H153L163 96"/>
-    <path d="M146.5 87l2.5 2 2.5-2 2.5 2 2.5-2" stroke-width="1"/>
-    <path d="M166 96q5-7 10 0"/>
+    <path d="M14 100H176"/>
+    <path d="M178 100H194" stroke-width="1" stroke-dasharray="1.5 3.5"/>
+    <path d="M22 100C25 92 31 88 37 88C42 88 45 91 43 94C42 95.5 40 95 40.5 93.5"/>
+    <path d="M58 100C61 86 70 74 83 73C92 72.5 96 79 92 83C89 86 85 84 86.5 81.5"/>
+    <path d="M70 98.5h12l-1.5 2h-9z" stroke-width="1"/>
+    <path d="M108 100C111 76 126 52 151 48C168 45.5 178 55 173 64C170 69.5 162 68 163 62.5C163.5 60 166 59 168 60.5"/>
+    <path d="M118 100C123 84 134 72 149 68" stroke-width="1"/>
+    <path d="M140 100L148 91.5L156 100"/>
+    <path d="M145 94.5l1.5 1.2 1.5-1.2 1.5 1.2 1.5-1.2" stroke-width="1"/>
   </g>
-  <text x="100" y="123" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FIND THE MOUNTAIN</text>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">A LIFETIME OF WAVES</text>
 </svg>

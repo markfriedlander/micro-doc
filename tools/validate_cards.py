@@ -41,11 +41,35 @@ def check(path, assets_dir, allowed_ids):
     subj = c.get("subject") or {}
     if not subj.get("title"): E("subject.title required")
     h, b, cl = c.get("headline") or "", c.get("body") or "", c.get("closing") or ""
-    if not h or len(h) > 36: E(f"headline must be 1–36 chars (is {len(h)})")
+    v2 = c.get("format") == 2
     bw = words(b)
-    if not (30 <= bw <= 70): E(f"body must be 30–70 words (is {bw})")
-    if len(b) > 420: E(f"body must be ≤ 420 chars (is {len(b)})")
-    if bw > 55: W(f"body is {bw} words; fine if it earns it; never trim at the cost of being compelling")
+    if v2:   # deep cards: docs/FORMAT_V2.md
+        if not h or len(h) > 60: E(f"headline must be 1–60 chars (is {len(h)})")
+        t = c.get("turn")
+        if t is not None and (not t or len(t) > 70): E(f"turn must be 1–70 chars (is {len(t or '')})")
+        if not (25 <= bw <= 50): E(f"cover body must be 25–50 words (is {bw})")
+        story = c.get("story") or []
+        if not isinstance(story, list) or len(story) > 8: E("story must be a list of at most 8 beats")
+        for i, beat in enumerate(story if isinstance(story, list) else []):
+            if not (beat.get("label") or "").strip(): E(f"beat {i+1} needs a label")
+            tw = words(beat.get("text"))
+            if not (30 <= tw <= 70): E(f"beat {i+1} ({beat.get('label')}) must be 30–70 words (is {tw})")
+            pic = beat.get("picture")
+            if pic:
+                pf = pic.get("file") or ""
+                if not os.path.isfile(os.path.join(assets_dir, pf)): E(f"beat {i+1} picture {pf!r} missing")
+                if pic.get("kind") not in ("drawing", "image"): E(f"beat {i+1} picture kind must be drawing or image")
+                if pic.get("kind") == "image" and not (pic.get("license") and pic.get("credit")):
+                    E(f"beat {i+1} image needs license and credit")
+        mw = words(c.get("meaning"))
+        if c.get("meaning") is not None and mw > 45: E(f"meaning must be ≤ 45 words (is {mw})")
+        for r in c.get("related") or []:
+            if not ID_RE.match(r.get("id", "")): E(f"related id {r.get('id')!r} is not a card id")
+    else:
+        if not h or len(h) > 36: E(f"headline must be 1–36 chars (is {len(h)})")
+        if not (30 <= bw <= 70): E(f"body must be 30–70 words (is {bw})")
+        if len(b) > 420: E(f"body must be ≤ 420 chars (is {len(b)})")
+        if bw > 55: W(f"body is {bw} words; fine if it earns it; never trim at the cost of being compelling")
     if not cl or len(cl) > 90: E(f"closing must be 1–90 chars (is {len(cl)})")
     if cl.startswith("*"): E("closing must not be wrapped in asterisks")
     for field, text in (("headline", h), ("body", b), ("closing", cl)):

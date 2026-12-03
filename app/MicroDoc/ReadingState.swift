@@ -9,15 +9,27 @@ struct ReadingState: Codable {
     struct Mark: Codable { var firstRead: Date; var lastRead: Date; var views: Int }
 
     var schema = "microdoc-reading-0.1"
-    var read: [String: Mark] = [:]      // card ID → read mark ("seen", never "learned")
+    var read: [String: Mark] = [:]      // card ID → read mark (reached the end; never "learned")
     var lastCardID: String?
     /// Seed for the varied reading order; fixed once so the order is stable between launches.
     var orderSeed: UInt64?
     /// Marks you cleared ("mark unread"), kept so reading history is never lost.
     var cleared: [String: [Mark]]? = nil
+    /// Subjects whose first page you saw but whose story you didn't finish (deep cards).
+    /// "Read" (above) means you reached the last page.
+    var seen: [String: Date]? = nil
+    /// "What do you remember?": how many times each finished subject has come back,
+    /// and when last. No score is kept, ever; only when to ask again.
+    struct Recall: Codable { var step: Int; var last: Date }
+    var recall: [String: Recall]? = nil
+    /// Gaps before a finished subject returns: days, then weeks, then months
+    /// (docs/research/MEMORY_BRIEF.md; even gaps work about as well as growing ones).
+    static let recallGapsDays: [Double] = [3, 10, 30, 90, 270]
 
     /// A card counts as read once it has been on screen this long before you move on.
     static let readAfterSeconds: TimeInterval = 8
+    /// A subject counts as seen once its first page has been on screen this long.
+    static let seenAfterSeconds: TimeInterval = 3
 
     static var fileURL: URL {
         let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
@@ -39,12 +51,20 @@ struct ReadingState: Codable {
         }
     }
 
+    mutating func markSeen(_ id: String, at date: Date = Date()) {
+        guard read[id] == nil else { return }
+        var s = seen ?? [:]; if s[id] == nil { s[id] = date }; seen = s
+    }
+
     mutating func markUnread(_ id: String) {
+        seen?[id] = nil
+        recall?[id] = nil          // unread again: its returns start over when you next finish it
         guard let m = read.removeValue(forKey: id) else { return }
         var c = cleared ?? [:]; c[id, default: []].append(m); cleared = c
     }
 
     mutating func markRead(_ id: String, at date: Date = Date()) {
+        seen?[id] = nil
         if var m = read[id] {
             m.lastRead = date; m.views += 1; read[id] = m
         } else {
