@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 28h120M40 52h120M40 76h120M40 100h120M40 28v72M64 28v24M88 28v24M112 28v24M136 28v24M160 28v72M52 52v24M76 52v24M124 52v24M148 52v24M64 76v24M88 76v24M112 76v24M136 76v24" stroke-width="0.8"/>
+    <rect x="88" y="52" width="24" height="24" rx="1.5" stroke-width="1.8"/>
+    <path d="M93 58h14" stroke-width="0.9"/>
+    <path d="M91 63h18M94 67h12M92 71h16" stroke-width="0.7"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HIER WOHNTE</text>
+</svg>

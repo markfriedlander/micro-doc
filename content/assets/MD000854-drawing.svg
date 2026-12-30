@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112H102V106H118V100H134V94H150V88H166V82H188"/>
+    <path d="M26 112V24M34 112V24M26 44L16 34M34 54L44 42M30 24V14"/>
+    <path stroke-width="1" d="M12 36C6 30 10 20 18 20C20 10 36 8 40 18C50 18 54 30 47 40"/>
+    <path d="M172 82V30M178 82V30M172 48L163 40M178 42L187 34"/>
+    <path stroke-width="1" d="M160 42C153 36 157 26 164 26C166 15 182 14 186 23C194 24 196 34 189 38"/>
+    <circle cx="70" cy="42" r="5.500"/>
+    <path d="M62 37.500H78M65 37V30.500H75V37"/>
+    <path d="M70 48C64 49 62 54 62 60V88H78V60C78 54 76 49 70 48ZM66 88L63 111H67M74 88L77 111H81"/>
+    <path d="M77 56L83 74L88 83M63 56L58 74L60 80"/>
+    <circle cx="94" cy="73" r="4.200"/>
+    <path d="M94 78C90 79 89 82 89 85V98H99V85C99 82 98 79 94 78ZM91.500 98V111H94M96.500 98V111H99.500M99 84L103 92"/>
+  </g>
+  <text x="101" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="1.500">AS IMPORTANT AS NEWTON</text>
+</svg>

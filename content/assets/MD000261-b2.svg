@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 110V60A80 40 0 0 1 180 60V110"/>
+    <path d="M50 101V70A50 25 0 0 1 150 70V101" stroke-width="1.2"/>
+    <path d="M72 94V77A28 14 0 0 1 128 77V94" stroke-width="1"/>
+    <path d="M12 110H188"/>
+    <path d="M20 110L100 86M180 110L100 86M20 60L100 86M180 60L100 86" stroke-width="0.7" stroke-dasharray="1.5 3"/>
+    <circle cx="93" cy="81" r="1.6" stroke-width="1"/>
+    <path d="M93 83V90M93 90L91.5 95M93 90L94.5 95M93 85L92 77.5" stroke-width="1"/>
+    <circle cx="107" cy="81" r="1.6" stroke-width="1"/>
+    <path d="M107 83V90M107 90L105.5 95M107 90L108.5 95M107 85L113.5 86.5" stroke-width="1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">VANISHING POINT</text>
+</svg>

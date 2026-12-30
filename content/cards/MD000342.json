@@ -1,0 +1,255 @@
+{
+  "id": "MD000342",
+  "subject": {
+    "title": "Strawberry Fields Forever — The Beatles (1967)",
+    "canon_ref": "canon.txt:674 7.\tStrawberry Fields Forever — The Beatles (1967)"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1967",
+    "kind": "released",
+    "start": 1967,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "John Lennon couldn’t choose between two recordings.",
+  "turn": "They were in different keys and tempos. How do you join them?",
+  "body": "*Strawberry Fields Forever* (1967) is named for a Salvation Army children’s home near Lennon’s childhood home in Liverpool; as a boy he played in its gardens. The record you hear is two separate recordings of the song, joined a minute in.",
+  "story": [
+    {
+      "label": "Two versions",
+      "text": "Abbey Road, 24 November 1966. Lennon plays the band his new song on acoustic guitar. The early takes are lightly scored; the first is almost skeletal.\n\nLennon wants more. George Martin writes for cellos and trumpets. The remake comes out frantic, heavy and fast. Lennon can’t decide between the ethereal version and the stomping one. Join the beginning of the first version, he says, to the end of the second."
+    },
+    {
+      "label": "The join",
+      "text": "Martin saw two problems: the takes were in different keys and different tempos. Lennon told him he could fix it.\n\nHis idea: speed one up and slow the other down until the pitches matched, and hope the tempos came close enough not to be noticed. He made the cut, he wrote, “exactly 60 seconds into the song.” The single was issued that way: two recordings.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000342-b2.svg",
+        "description": "Schematic, not a real waveform: a light wave with wide spacing and a heavy wave with tight spacing; one is sped up and the other slowed down, so below they run at the same spacing, joined at a dashed line. Labelled 60 SECONDS IN."
+      }
+    }
+  ],
+  "closing": "Listen at one minute in: can you hear one recording turn into the other?",
+  "related": [
+    {
+      "id": "MD000114",
+      "why": "George Martin changing tape speed again, this time for a piano break."
+    },
+    {
+      "id": "MD000341",
+      "why": "Another song made from separate pieces: The Chain was assembled from parts by all five of Fleetwood Mac."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Classic Tracks: Strawberry Fields Forever (Mix)",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever"
+    },
+    {
+      "kind": "read",
+      "title": "Is Strawberry Fields a real place? (Strawberry Field, The Salvation Army)",
+      "url": "https://www.strawberryfield.salvationarmy.org.uk/blog/strawberry-fields-real-place"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Is Strawberry Fields a real place?",
+      "publisher": "Strawberry Field, The Salvation Army",
+      "url": "https://www.strawberryfield.salvationarmy.org.uk/blog/strawberry-fields-real-place",
+      "accessed": "2026-12-19",
+      "supports": "Body: Strawberry Field was a Salvation Army children's home"
+    },
+    {
+      "title": "Is Strawberry Fields a real place?",
+      "publisher": "Strawberry Field, The Salvation Army",
+      "url": "https://www.strawberryfield.salvationarmy.org.uk/blog/strawberry-fields-real-place",
+      "accessed": "2026-12-19",
+      "supports": "Body: near Lennon's childhood home"
+    },
+    {
+      "title": "What did The Beatles mean by ‘Strawberry Fields Forever’?",
+      "publisher": "Strawberry Field, The Salvation Army",
+      "url": "https://www.strawberryfield.salvationarmy.org.uk/blog/what-strawberry-fields-forever-really-means",
+      "accessed": "2026-12-19",
+      "supports": "Body: as a boy Lennon played in its gardens; Woolton, Liverpool"
+    },
+    {
+      "title": "What did The Beatles mean by ‘Strawberry Fields Forever’?",
+      "publisher": "Strawberry Field, The Salvation Army",
+      "url": "https://www.strawberryfield.salvationarmy.org.uk/blog/what-strawberry-fields-forever-really-means",
+      "accessed": "2026-12-19",
+      "supports": "Body: as a boy Lennon played in its gardens"
+    },
+    {
+      "title": "What did The Beatles mean by ‘Strawberry Fields Forever’?",
+      "publisher": "Strawberry Field, The Salvation Army",
+      "url": "https://www.strawberryfield.salvationarmy.org.uk/blog/what-strawberry-fields-forever-really-means",
+      "accessed": "2026-12-19",
+      "supports": "Date: released in 1967 as a double A-side with Penny Lane"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "Headline, turn and body: the song is built from two separate recordings"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: take one was skeletal"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: Martin wrote for cellos and trumpets"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: the remake was frantic, heavy and fast"
+    },
+    {
+      "title": "Revisiting Beatles’ Rare, Revelatory ‘Strawberry Fields Forever’ Early Take",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/revisiting-beatles-rare-revelatory-strawberry-fields-forever-early-take-117412/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and Two versions: Lennon couldn't decide between the ethereal and the stomping version; told Martin to combine them"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: join the beginning of the first to the end of the second"
+    },
+    {
+      "title": "Revisiting Beatles’ Rare, Revelatory ‘Strawberry Fields Forever’ Early Take",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/revisiting-beatles-rare-revelatory-strawberry-fields-forever-early-take-117412/",
+      "accessed": "2026-12-19",
+      "supports": "Turn and The join: different keys and different tempos"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "The join: Lennon said Martin could fix it"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "The join: speed up one, slow the other to match pitch; hope the tempos are close enough"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "Body and The join: the cut was made exactly 60 seconds into the song"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "The join: 'two recordings'"
+    },
+    {
+      "title": "Revisiting Beatles’ Rare, Revelatory ‘Strawberry Fields Forever’ Early Take",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/revisiting-beatles-rare-revelatory-strawberry-fields-forever-early-take-117412/",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: writing began in Spain in September 1966"
+    },
+    {
+      "title": "Revisiting Beatles’ Rare, Revelatory ‘Strawberry Fields Forever’ Early Take",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/revisiting-beatles-rare-revelatory-strawberry-fields-forever-early-take-117412/",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: the session at Abbey Road's Studio Two on 24 November (1966)"
+    },
+    {
+      "title": "Revisiting Beatles’ Rare, Revelatory ‘Strawberry Fields Forever’ Early Take",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/revisiting-beatles-rare-revelatory-strawberry-fields-forever-early-take-117412/",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: Lennon premiered it on acoustic guitar"
+    },
+    {
+      "title": "Revisiting Beatles’ Rare, Revelatory ‘Strawberry Fields Forever’ Early Take",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/revisiting-beatles-rare-revelatory-strawberry-fields-forever-early-take-117412/",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: a later arrangement was much heavier"
+    },
+    {
+      "title": "Revisiting Beatles’ Rare, Revelatory ‘Strawberry Fields Forever’ Early Take",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/revisiting-beatles-rare-revelatory-strawberry-fields-forever-early-take-117412/",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: Lennon wasn't satisfied with the early take"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: the date, 24 November 1966"
+    },
+    {
+      "title": "Classic Tracks: The Beatles’ “Strawberry Fields Forever”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-the-beatles-strawberry-fields-forever",
+      "accessed": "2026-12-19",
+      "supports": "Two versions: Lennon liked the beginning of the earlier, less scored version and the remake"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/strawberry-fields-forever/1441163490?i=1441163771&uo=4",
+      "label": "Play on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The picture sleeve of the 1967 single Penny Lane / Strawberry Fields Forever.",
+    "credit": "Parlophone / Capitol Records; sleeve shown on English Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/File:Pennystrawps.jpg"
+  },
+  "drawing": {
+    "file": "MD000342-drawing.svg",
+    "description": "A pair of wrought-iron gates between two stone pillars, with trees beyond: the entrance to Strawberry Field."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="38" cy="36" r="13"/>
+    <path d="M38 16v-7M38 63v-7M18 36h-7M24 22l-5-5M24 50l-5 5M52 22l5-5M58 36h7"/>
+    <path d="M52 44l46 26M48 50l46 27"/>
+    <path d="M98 70l13 13-17-6"/>
+    <path d="M52 44l-4 6"/>
+    <path d="M108 80l3 3-4-1" fill="currentColor"/>
+    <path d="M92 56l92 0v76H92z"/>
+    <path d="M112 84h52v36h-52zM112 96h52M112 108h52M125 84v36M138 84v36M151 84v36"/>
+  </g>
+  <text x="44" y="124" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NO HANDS</text>
+</svg>

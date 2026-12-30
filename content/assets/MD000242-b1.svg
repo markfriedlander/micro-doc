@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 128Q108 108 150 78Q168 62 146 46Q118 32 52 40"/>
+    <path d="M18 110Q98 94 130 72Q142 62 128 56Q106 48 52 54"/>
+    <path d="M156 92l8 6M162 82l9 4M166 70l10 1M164 58l9-4M156 48l7-7" stroke-width="1"/>
+    <path d="M114 72Q125 69 137 72Q140 76 137 80L114 80Q111 76 114 72Z"/>
+    <path d="M115 73L108 63L102 66L104 69L109 67"/>
+    <path d="M117 80l-1 8M121 80l1 8M132 80l-1 8M136 80l1 8M138 73q5 3 3 9" stroke-width="1.2"/>
+    <circle cx="125" cy="61" r="3"/><path d="M125 64v7M125 67l-6 2" stroke-width="1.2"/>
+    <path d="M98 58Q86 50 70 48" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M74 45l-4 3 4 3" stroke-width="1"/>
+  </g>
+  <text x="100" y="146" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE HORSE KNEW</text>
+</svg>

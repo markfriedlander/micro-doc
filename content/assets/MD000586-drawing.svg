@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 118H34V18h132v100h-22" stroke-width="2"/>
+    <path d="M128 118v14a16 14 0 0 0 16-14" stroke-width="0.8"/>
+    <path d="M100 47v40M72 67h56M100 18v5M34 67h5M166 67h-5M100 118v-5"/>
+    <path d="M56 15v6M78 15v6M122 15v6M144 15v6" stroke-width="1"/>
+    <path d="M62 104C44 98 44 82 45 67C46 40 62 30 100 29C138 30 154 42 155 67C154 86 136 102 100 104C70 104 52 92 53 67C54 46 70 37 100 36C132 37 147 48 147 67C146 82 130 95 100 96C84 96 74 92 68 84" stroke-width="1.1" stroke-dasharray="2.4 3.2"/>
+    <circle cx="68" cy="83" r="2.6" fill="currentColor" stroke="none"/>
+    <path d="M149 92h14v21h-14z" stroke-width="1"/>
+    <path d="M153 96h6a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V97a1 1 0 0 1 1-1zM154 98.500h1.500" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">30 DAYS</text>
+</svg>

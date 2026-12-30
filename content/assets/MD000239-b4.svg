@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="66" r="56"/>
+    <path d="M60 104q10 7 22 10l1-6 4 1 2-7 4 6q8 2 15 1l1-7h3l1 7q11-1 20-6l-3-5 5-2 3 4q5-3 9-8"/>
+    <path d="M84 108v-8h4v9M119 106v-7l2-3 2 3v7" stroke-width="1"/>
+    <path d="M52 40q8-12 20-19l3 6-4 3 5 3q-6 4-10 10l-5-3z" stroke-width="1.2"/>
+    <path d="M128 18q14 6 22 18l-6 3-2-3-4 4q-4-6-10-10z" stroke-width="1.2"/>
+    <path d="M63 31l5 5M140 27l-3 6" stroke-width="1"/>
+    <circle cx="100" cy="66" r="6"/>
+    <path d="M100 54v-4M100 78v4M88 66h-4M112 66h4M91.5 57.5l-3-3M108.5 74.5l3 3M108.5 57.5l3-3M91.5 74.5l-3 3" stroke-width="1"/>
+    <ellipse cx="100" cy="66" rx="16" ry="5" stroke-width="0.8" stroke-dasharray="2 2"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE WORLD ON THE INSIDE</text>
+</svg>

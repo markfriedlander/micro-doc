@@ -1,0 +1,297 @@
+{
+  "id": "MD000651",
+  "subject": {
+    "title": "Simone de Beauvoir — The Second Sex",
+    "canon_ref": "canon.txt:1133 Simone de Beauvoir — The Second Sex"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1949",
+    "kind": "published",
+    "start": 1949,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Being a woman “hasn’t really mattered,” Beauvoir said.",
+  "turn": "Then she took a closer look.",
+  "body": "*The Second Sex* (1949) began with Simone de Beauvoir’s plan to write about herself. Asking what being a woman had meant to her, she found a world that treats man as the human being and woman as the exception. Nobody is born into that part, she argued. It is learned.",
+  "story": [
+    {
+      "label": "The question",
+      "text": "Paris, 1946. Beauvoir, thirty-eight, wants to write about herself. First, a formality: what has being a woman meant to me? “In my case,” she tells Jean-Paul Sartre, “it hasn’t really mattered.”\n\nYou weren’t raised like a boy, he says; take a closer look. She does. “It was a revelation,” she wrote later. She set the confession aside and went to the library to study the myths about women."
+    },
+    {
+      "label": "The Other",
+      "text": "A man, she noticed, never begins by presenting himself as a man. It goes without saying. A woman who wants to define herself must start with “I am a woman.”\n\nShe compares it to an upright line. Once one line counts as straight, every other is a slant. Man is taken as the measure of the human: “He is the Subject, he is the Absolute – she is the Other.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000651-b2.svg",
+        "description": "An upright line with a plumb weight, and beside it a leaning line, the angle between them marked with a small arc. Labelled THE MEASURE."
+      }
+    },
+    {
+      "label": "Becoming",
+      "text": "“One is not born, but rather becomes, a woman.” Babies of both sexes start out alike, she argues, exploring with eyes and hands. Then the boy is pushed toward independence. The girl is encouraged to please, to turn herself into a “living doll.”\n\nWatching her mother keep house, the girl sees her own future: “she is twelve years old, and her story is already written in the heavens.”"
+    },
+    {
+      "label": "Not only victims",
+      "text": "The part has its comforts. Playing the Other can bring approval, and spare a person hard choices. So women, Beauvoir says, often help to keep it going. She opens her second volume with a line of Sartre’s: “Half victims, half accomplices, like everyone else.”\n\nHer test is not whether women are happy but whether they are free. A right on paper isn’t enough. Using it takes health, education and money."
+    },
+    {
+      "label": "Whose story?",
+      "text": "The first volume sold 22,000 copies in a week. The Vatican put the book on its Index of forbidden works. Many readers would say it changed their lives.\n\nOne lasting objection turns her own method on her. Scholars note that she generalizes from a white, bourgeois point of view. In a book about who gets to stand for everyone, that is a serious charge."
+    }
+  ],
+  "closing": "What about you “hasn’t really mattered”? Take a closer look.",
+  "related": [
+    {
+      "id": "MD000610",
+      "why": "The friend who told her to look again, on how free any of us can be."
+    },
+    {
+      "id": "MD000162",
+      "why": "Hegel’s idea that a self needs another self, which Beauvoir put to new use."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Headline and The question: what she told Sartre"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "The question: June 1946, aged thirty-eight"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Body and The question: a confession, and the question it began with"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Turn and The question: Sartre’s reply"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Body and The question: the revelation"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Body and The question: she gave up the confession"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "The question: the library"
+    },
+    {
+      "title": "The Second Sex: Introduction (translated by H. M. Parshley)",
+      "publisher": "Simone de Beauvoir, via marxists.org",
+      "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
+      "accessed": "2026-12-27",
+      "supports": "The Other: how a man and a woman begin"
+    },
+    {
+      "title": "The Second Sex: Introduction (translated by H. M. Parshley)",
+      "publisher": "Simone de Beauvoir, via marxists.org",
+      "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
+      "accessed": "2026-12-27",
+      "supports": "The Other: a man never has to say it"
+    },
+    {
+      "title": "The Second Sex: Introduction (translated by H. M. Parshley)",
+      "publisher": "Simone de Beauvoir, via marxists.org",
+      "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
+      "accessed": "2026-12-27",
+      "supports": "Body and The Other: the upright line"
+    },
+    {
+      "title": "The Second Sex: Introduction (translated by H. M. Parshley)",
+      "publisher": "Simone de Beauvoir, via marxists.org",
+      "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
+      "accessed": "2026-12-27",
+      "supports": "The Other: Subject and Other"
+    },
+    {
+      "title": "Simone de Beauvoir",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/simone-de-beauvoir/",
+      "accessed": "2026-12-27",
+      "supports": "Becoming: the famous sentence"
+    },
+    {
+      "title": "Simone de Beauvoir",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/simone-de-beauvoir/",
+      "accessed": "2026-12-27",
+      "supports": "Body: made, not born"
+    },
+    {
+      "title": "Repeating Her Autonomy: Beauvoir, Kierkegaard, and Women’s Liberation, by Dana Rognlie",
+      "publisher": "Hypatia, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/63E15C10121BACF12BB7334EB1C0E26D/core-reader",
+      "accessed": "2026-12-27",
+      "supports": "Becoming: both sexes begin alike"
+    },
+    {
+      "title": "Repeating Her Autonomy: Beauvoir, Kierkegaard, and Women’s Liberation, by Dana Rognlie",
+      "publisher": "Hypatia, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/63E15C10121BACF12BB7334EB1C0E26D/core-reader",
+      "accessed": "2026-12-27",
+      "supports": "Becoming: the boy toward independence, the girl a living doll"
+    },
+    {
+      "title": "Repeating Her Autonomy: Beauvoir, Kierkegaard, and Women’s Liberation, by Dana Rognlie",
+      "publisher": "Hypatia, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/63E15C10121BACF12BB7334EB1C0E26D/core-reader",
+      "accessed": "2026-12-27",
+      "supports": "Becoming: the living doll"
+    },
+    {
+      "title": "Repeating Her Autonomy: Beauvoir, Kierkegaard, and Women’s Liberation, by Dana Rognlie",
+      "publisher": "Hypatia, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/63E15C10121BACF12BB7334EB1C0E26D/core-reader",
+      "accessed": "2026-12-27",
+      "supports": "Becoming: twelve years old"
+    },
+    {
+      "title": "Simone de Beauvoir",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "accessed": "2026-12-27",
+      "supports": "Not only victims: the approval it brings"
+    },
+    {
+      "title": "Simone de Beauvoir",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "accessed": "2026-12-27",
+      "supports": "Not only victims: spared hard choices"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Not only victims: Sartre’s line opens volume two"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Not only victims: freedom, not happiness"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Not only victims: health, education and money"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Whose story?: sales"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Whose story?: the Index"
+    },
+    {
+      "title": "The Adulteress Wife, by Toril Moi",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife",
+      "accessed": "2026-12-27",
+      "supports": "Whose story?: readers"
+    },
+    {
+      "title": "Simone de Beauvoir",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "accessed": "2026-12-27",
+      "supports": "Whose story?: the objection"
+    },
+    {
+      "title": "Simone de Beauvoir",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "accessed": "2026-12-27",
+      "supports": "Body: 1949"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The introduction to The Second Sex, in full (marxists.org)",
+      "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Toril Moi on the book and its two English translations (London Review of Books)",
+      "url": "https://www.lrb.co.uk/v32/n03/toril-moi/the-adulteress-wife"
+    },
+    {
+      "kind": "read",
+      "title": "Simone de Beauvoir (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/beauvoir/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000651.jpg",
+    "render": "original",
+    "description": "Simone de Beauvoir, in a headscarf and carrying her own bags, comes down the steps of an airliner in Brazil in 1960. Jean-Paul Sartre follows a few steps behind.",
+    "creator": "Unknown photographer, Correio da Manhã newspaper",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jean-paul_Sartre_e_Simone_de_Beauvoir_desembarcam_no_Brasil.tif",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jean-paul_Sartre_e_Simone_de_Beauvoir_desembarcam_no_Brasil.tif/lossy-page1-1920px-Jean-paul_Sartre_e_Simone_de_Beauvoir_desembarcam_no_Brasil.tif.jpg",
+    "license": "Public domain (per Wikimedia Commons file page)",
+    "credit": "Correio da Manhã collection, Arquivo Nacional (Brazil), via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Commons’ 1920-pixel-wide JPEG rendering of the original TIFF, downscaled with sips to 2400 px on the long edge; no crop",
+    "restrictions": null,
+    "sha256": "b5aad1f2da1b0de7dab83e093a17e68e1420893bef1940b8726bc3d1c2962d2f",
+    "width": 1585,
+    "height": 2400,
+    "bytes": 660691
+  },
+  "drawing": {
+    "file": "MD000651-drawing.svg",
+    "description": "A girl looks up at the night sky. The stars above her are already joined by dotted lines into the shape of a house. Labelled ALREADY WRITTEN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

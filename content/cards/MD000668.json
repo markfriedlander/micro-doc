@@ -1,0 +1,326 @@
+{
+  "id": "MD000668",
+  "subject": {
+    "title": "Thomas Young – Double-slit Experiment",
+    "canon_ref": "canon.txt:187"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1803",
+    "kind": "event",
+    "start": 1803,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Thomas Young split a sunbeam with a slip of card.",
+  "turn": "Adding light to light, he got darkness.",
+  "body": "We remember it as the double-slit experiment. But the proof Thomas Young read to the Royal Society in 1803 used a strip of card less than a millimetre wide. Light passing its two sides drew stripes inside its shadow. Block one side and they vanished. Light was behaving like waves.",
+  "story": [
+    {
+      "label": "The slip of card",
+      "text": "Young let sunlight in through a needle hole at his window and set a slip of card in the beam, “about one-thirtieth of an inch in breadth.”\n\nIts shadow was not plain. Fine stripes ran through it, and the middle was always white. Then he screened off the light on one side. The stripes in the shadow disappeared at once, though light still came round the other."
+    },
+    {
+      "label": "Two stones",
+      "text": "How can taking light away remove the dark? Throw two equal stones into a pond at the same instant, Young wrote. Where the rise of one set of ripples fills the dip of the other, the water stays smooth. In between, it churns.\n\nLight did the same, he argued: where two portions met out of step, they cancelled. He drew this figure for water, then pointed to it for light.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000668-b2.jpg",
+        "render": "original",
+        "description": "Young’s figure of two sets of circular waves spreading from points A and B and crossing. Along the lines toward C, D, E and F they cancel, and the water stays nearly smooth.",
+        "creator": "From Thomas Young’s Lectures; engraved by Joseph Skelton",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Young_Diffraction.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Young_Diffraction.png",
+        "license": "Public domain",
+        "credit": "Thomas Young, A Course of Lectures (1807), plate XX, fig. 267. Public domain, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Converted from PNG to JPEG with sips; no crop. The Commons file isolates the figure from its plate.",
+        "restrictions": null,
+        "sha256": "20893c6001069041bcfb113db194e30ac8084f7e11abe5773e9a2a0dac3addba",
+        "width": 1988,
+        "height": 882,
+        "bytes": 1033883
+      }
+    },
+    {
+      "label": "Two slits",
+      "text": "The slits arrive in Young’s lectures of 1807, as “the simplest case”: a beam falling on a screen with “two very small holes or slits.” Widen them until only the strip between is left, and that strip’s shadow holds the same stripes. It is the card again.\n\nDid he try it? He writes that experiments bore the theory out, but not that he set up two slits. It isn’t clear.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000668-b3.jpg",
+        "render": "original",
+        "description": "Young’s hand-coloured picture of green light entering through two small openings at the top and spreading into light and dark stripes, shown again in a strip along the bottom.",
+        "creator": "From Thomas Young’s Lectures; engraved by Joseph Skelton",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Young-Thomas-Lectures1807-Plate_XXX.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Young-Thomas-Lectures1807-Plate_XXX.jpg",
+        "license": "Public domain",
+        "credit": "Thomas Young, A Course of Lectures (1807), plate XXX, fig. 442. Public domain, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Cropped to fig. 442 from the 1471 × 1772 plate; not enlarged.",
+        "restrictions": null,
+        "sha256": "f44b5532120567e46ab0d2c895b27085596608cd140c779c0f0b721eab30d339",
+        "width": 485,
+        "height": 367,
+        "bytes": 67222
+      }
+    },
+    {
+      "label": "One at a time",
+      "text": "In 1909 G. I. Taylor photographed the shadow of a needle, dimming the light until it was like a candle just over a mile away. The longest exposure: about three months. The stripes were as sharp as ever.\n\nIn 1989 Akira Tonomura’s team at Hitachi used electrons, with one in the apparatus at a time. As they accumulated, the stripes appeared. So what was each one meeting, to be cancelled?"
+    }
+  ],
+  "meaning": "Young said anyone could repeat his test whenever the sun shines. It showed light behaving as a wave. Light also behaves as a particle, and what that means, one optics writer admits, “we still to this day don’t really know.”",
+  "closing": "How can a place be dark because light reaches it from both sides?",
+  "related": [
+    {
+      "id": "MD000486",
+      "why": "The wave theory before Young: Huygens’s waves, which had no regular rhythm."
+    },
+    {
+      "id": "MD000155",
+      "why": "Quantum mechanics, the theory that now explains such puzzles, reached by two roads at once."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Young’s 1803 lecture in his own words: the card is on its first page",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107135/"
+    },
+    {
+      "kind": "read",
+      "title": "The double-slit experiment: from Young to single electrons (Physics World)",
+      "url": "https://physicsworld.com/a/the-double-slit-experiment/"
+    },
+    {
+      "kind": "watch",
+      "title": "The Original Double Slit Experiment (Veritasium)",
+      "url": "https://www.youtube.com/watch?v=Iuv6hY6zsd0"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Bakerian Lecture: Experiments and Calculations Relative to Physical Optics (Thomas Young, read 24 November 1803)",
+      "publisher": "Philosophical Transactions of the Royal Society, 1804 (transcription, Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107135/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, Body and The slip of card: the card in the sunbeam, a thirtieth of an inch (0.85 mm) wide"
+    },
+    {
+      "title": "The Bakerian Lecture: Experiments and Calculations Relative to Physical Optics (Thomas Young, read 24 November 1803)",
+      "publisher": "Philosophical Transactions of the Royal Society, 1804 (transcription, Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107135/",
+      "accessed": "2026-12-27",
+      "supports": "Body and Date: read to the Royal Society, 24 November 1803"
+    },
+    {
+      "title": "The Bakerian Lecture: Experiments and Calculations Relative to Physical Optics (Thomas Young, read 24 November 1803)",
+      "publisher": "Philosophical Transactions of the Royal Society, 1804 (transcription, Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107135/",
+      "accessed": "2026-12-27",
+      "supports": "The slip of card: the needle hole at the window"
+    },
+    {
+      "title": "The Bakerian Lecture: Experiments and Calculations Relative to Physical Optics (Thomas Young, read 24 November 1803)",
+      "publisher": "Philosophical Transactions of the Royal Society, 1804 (transcription, Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107135/",
+      "accessed": "2026-12-27",
+      "supports": "Body and The slip of card: stripes inside the shadow, the middle always white"
+    },
+    {
+      "title": "The Bakerian Lecture: Experiments and Calculations Relative to Physical Optics (Thomas Young, read 24 November 1803)",
+      "publisher": "Philosophical Transactions of the Royal Society, 1804 (transcription, Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107135/",
+      "accessed": "2026-12-27",
+      "supports": "Body and The slip of card: made by the light from both sides together"
+    },
+    {
+      "title": "The Bakerian Lecture: Experiments and Calculations Relative to Physical Optics (Thomas Young, read 24 November 1803)",
+      "publisher": "Philosophical Transactions of the Royal Society, 1804 (transcription, Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107135/",
+      "accessed": "2026-12-27",
+      "supports": "Body and The slip of card: one side screened, the stripes vanish"
+    },
+    {
+      "title": "Thomas Young’s Wave Experiments",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments",
+      "accessed": "2026-12-27",
+      "supports": "Body and Meaning: light behaving like waves"
+    },
+    {
+      "title": "Thomas Young’s Wave Experiments",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments",
+      "accessed": "2026-12-27",
+      "supports": "Body: remembered as the double-slit experiment"
+    },
+    {
+      "title": "A Course of Lectures on Natural Philosophy and the Mechanical Arts, vol. 1 (Thomas Young, 1807)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/lecturescourseof01younrich/lecturescourseof01younrich_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two stones: the pond, and one series filling the other’s dips"
+    },
+    {
+      "title": "A Course of Lectures on Natural Philosophy and the Mechanical Arts, vol. 1 (Thomas Young, 1807)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/lecturescourseof01younrich/lecturescourseof01younrich_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two stones: smooth and agitated water"
+    },
+    {
+      "title": "A Course of Lectures on Natural Philosophy and the Mechanical Arts, vol. 1 (Thomas Young, 1807)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/lecturescourseof01younrich/lecturescourseof01younrich_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Turn and Two stones: waves destroying each other’s effects, applied to light, with the same figure (plate XX, fig. 267)"
+    },
+    {
+      "title": "A Course of Lectures on Natural Philosophy and the Mechanical Arts, vol. 1 (Thomas Young, 1807)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/lecturescourseof01younrich/lecturescourseof01younrich_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two stones: the step from water and sound to light and colour, pointing to the same figure"
+    },
+    {
+      "title": "A Course of Lectures on Natural Philosophy and the Mechanical Arts, vol. 1 (Thomas Young, 1807)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/lecturescourseof01younrich/lecturescourseof01younrich_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Turn and Two stones: dark where the paths differ by half a wave, one and a half, and so on"
+    },
+    {
+      "title": "A Course of Lectures on Natural Philosophy and the Mechanical Arts, vol. 1 (Thomas Young, 1807)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/lecturescourseof01younrich/lecturescourseof01younrich_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two slits: the simplest case, two very small holes or slits"
+    },
+    {
+      "title": "A Course of Lectures on Natural Philosophy and the Mechanical Arts, vol. 1 (Thomas Young, 1807)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/lecturescourseof01younrich/lecturescourseof01younrich_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two slits: widened until only the strip between is left, the same fringes"
+    },
+    {
+      "title": "A Course of Lectures on Natural Philosophy and the Mechanical Arts, vol. 1 (Thomas Young, 1807)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/lecturescourseof01younrich/lecturescourseof01younrich_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two slits: experiments, he writes, bore the theory out"
+    },
+    {
+      "title": "Scientist of the Day: Thomas Young",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/thomas-young/",
+      "accessed": "2026-12-27",
+      "supports": "Two slits: whether Young ever did it"
+    },
+    {
+      "title": "Scientist of the Day: Thomas Young",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/thomas-young/",
+      "accessed": "2026-12-27",
+      "supports": "Two slits: the lectures were printed in 1807"
+    },
+    {
+      "title": "Interference fringes with feeble light (G. I. Taylor, read 25 January 1909)",
+      "publisher": "Proceedings of the Cambridge Philosophical Society, vol. 15 (Internet Archive)",
+      "url": "https://archive.org/stream/proceedingsofcam15190810camb/proceedingsofcam15190810camb_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "One at a time: the shadow of a needle"
+    },
+    {
+      "title": "Interference fringes with feeble light (G. I. Taylor, read 25 January 1909)",
+      "publisher": "Proceedings of the Cambridge Philosophical Society, vol. 15 (Internet Archive)",
+      "url": "https://archive.org/stream/proceedingsofcam15190810camb/proceedingsofcam15190810camb_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "One at a time: like a candle just over a mile away"
+    },
+    {
+      "title": "Interference fringes with feeble light (G. I. Taylor, read 25 January 1909)",
+      "publisher": "Proceedings of the Cambridge Philosophical Society, vol. 15 (Internet Archive)",
+      "url": "https://archive.org/stream/proceedingsofcam15190810camb/proceedingsofcam15190810camb_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "One at a time: about three months, the stripes as sharp as ever"
+    },
+    {
+      "title": "The double-slit experiment",
+      "publisher": "Physics World (IOP Publishing)",
+      "url": "https://physicsworld.com/a/the-double-slit-experiment/",
+      "accessed": "2026-12-27",
+      "supports": "One at a time: Tonomura at Hitachi, 1989, one electron at a time"
+    },
+    {
+      "title": "The double-slit experiment",
+      "publisher": "Physics World (IOP Publishing)",
+      "url": "https://physicsworld.com/a/the-double-slit-experiment/",
+      "accessed": "2026-12-27",
+      "supports": "One at a time: the stripes build up"
+    },
+    {
+      "title": "The Bakerian Lecture: Experiments and Calculations Relative to Physical Optics (Thomas Young, read 24 November 1803)",
+      "publisher": "Philosophical Transactions of the Royal Society, 1804 (transcription, Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107135/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: anyone could repeat it when the sun shines"
+    },
+    {
+      "title": "Thomas Young’s Wave Experiments",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: light has properties of both waves and particles"
+    },
+    {
+      "title": "Taylor sees the (feeble) light (1909)",
+      "publisher": "Skulls in the Stars (a blog on the history of optics)",
+      "url": "https://skullsinthestars.com/2018/08/25/taylor-sees-the-feeble-light-1909/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: what it means is still not known"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Related (MD000486): Huygens’s waves had no regular spacing"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000668.jpg",
+    "render": "original",
+    "description": "Plate XXX of Young’s Course of Lectures (1807), hand-coloured: figures of the eye and of coloured fringes and rings. Fig. 442, at upper right, shows green light from two small openings spreading into light and dark stripes.",
+    "creator": "From Thomas Young’s Lectures; engraved by Joseph Skelton",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Young-Thomas-Lectures1807-Plate_XXX.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Young-Thomas-Lectures1807-Plate_XXX.jpg",
+    "license": "Public domain",
+    "credit": "Thomas Young, A Course of Lectures on Natural Philosophy (1807), plate XXX. Public domain, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "None; original file as downloaded.",
+    "restrictions": null,
+    "sha256": "aa32bebbef6856c248f3a739dff23274a3b0341cbf53dc0318c1d75b32e59dd1",
+    "width": 1471,
+    "height": 1772,
+    "bytes": 591509
+  },
+  "drawing": {
+    "file": "MD000668-drawing.svg",
+    "description": "Schematic, not to scale: sunlight passes a pinhole and spreads toward a small upright strip of card. Dashed lines from the strip’s two edges cross on their way to a wall panel, where dark stripes appear with a gap of light in the middle. Label: A SLIP OF CARD."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

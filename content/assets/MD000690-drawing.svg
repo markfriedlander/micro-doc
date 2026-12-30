@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 24V74M116 24V74"/>
+    <path d="M64 28H116V44H64Z"/>
+    <path d="M58 62H70M110 62H122"/>
+    <path d="M62 74H118V79H62Z"/>
+    <path d="M66 79L112 118M114 79L68 118"/>
+    <path d="M62 118H76M104 118H118"/>
+    <path d="M84 28C84 19 98 19 98 28V54" />
+    <circle cx="98" cy="58" r="4" fill="currentColor"/>
+    <path d="M84 28V46M84 46C79 49 76 54 77 60M84 46C89 49 92 54 91 60"/>
+    <path d="M77 60L79 63M91 60L89 63" stroke-width="2.5"/>
+    <path d="M134 112L156 104L164 116L142 124Z"/>
+    <path d="M142 113L154 108.5M144 117L158 112" stroke-width="1"/>
+    <path d="M156 122L174 118L178 126L160 130Z" stroke-width="1"/>
+    <path d="M136 98C138 92 142 88 147 86M150 97C152 93 155 90 159 89" stroke-width="1" stroke-dasharray="1.5 3"/>
+  </g>
+  <text x="90" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">READING FOR THE PART</text>
+</svg>

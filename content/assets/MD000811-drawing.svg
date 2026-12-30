@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 122C15 108 24 102 37 99C39 95 39 91 37 87C28 82 24 73 25 62C26 45 38 35 52 36C65 37 72 45 72 55C72 58 71 60 72 63L78 72C78 74 76 75 73 75L73 80C74 81 74 82 73 83L74 86C74 92 70 94 60 93C58 97 59 100 62 102C72 105 78 111 80 122"/>
+<path d="M62 60C65 58 68 58 70 60" stroke-width="1.2"/>
+<circle cx="67" cy="62" r="1.500" fill="currentColor" stroke="none"/>
+<path d="M76 62H118" stroke-width="1" stroke-dasharray="1.500 4"/>
+<g stroke-dasharray="3 4" stroke-width="1.100">
+<path d="M186 122C185 108 176 102 163 99C161 95 161 91 163 87C172 82 176 73 175 62C174 45 162 35 148 36C137 37 130 42 128.500 49M127 77C126 86 127 94 140 93C142 97 141 100 138 102C128 105 122 111 120 122"/>
+</g>
+<rect x="137" y="50" width="26" height="24" rx="2"/>
+<path d="M137 55L129 52V72L137 69"/>
+<ellipse cx="127.500" cy="62" rx="3.500" ry="10"/>
+<ellipse cx="127.500" cy="62" rx="1.300" ry="4.500" stroke-width="1"/>
+<circle cx="150" cy="62" r="5" stroke-width="1"/>
+</g>
+<text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHERE SHE STANDS</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 10c-3 14-6 30-7 48-1 14 0 24-2 36M110 10c6 16 9 34 9 50 0 14 3 24 5 34"/>
+    <path d="M49 94c5 3 9 1 13-1 4 3 9 3 13 0 5 3 9 3 13 0"/>
+    <path d="M113 94c4 2 8 2 11 0"/>
+    <path d="M70 10c10 22 14 48 5 82M84 10c10 20 17 48 12 76M98 10c8 22 14 50 14 82" stroke-width="1"/>
+    <path d="M62 20c3 22 2 46-1 70" stroke-width="1"/>
+    <path d="M87 97c0-2.5 4-2.5 4 0 0-3 4.5-3 4.5 0 0-3.5 5-3.5 5 0 0-4 5.5-4 5.5 0 0-5 7-5 7 0"/>
+    <path d="M89 93c4-7 17-8 23 0" stroke-width="1.2"/>
+    <path d="M42 97h80l-5 7 6 5-7 6 4 7H42z"/>
+    <path d="M129 97h34v25h-36l-4-7 7-6-6-5z" stroke-dasharray="3 3"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 2.5">
+    <path d="M136 104h20M136 109.5h22M136 115h16"/>
+  </g>
+  <text x="101" y="139" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">MADE BY</text>
+</svg>

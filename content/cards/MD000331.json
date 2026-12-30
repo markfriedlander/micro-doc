@@ -1,0 +1,346 @@
+{
+  "id": "MD000331",
+  "subject": {
+    "title": "Archimedes – Principles of Buoyancy & Levers",
+    "canon_ref": "canon.txt:162 Archimedes – Principles of Buoyancy & Levers"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "c. 287–212 BCE",
+    "kind": "lived",
+    "start": -287,
+    "end": -212,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "A sunken stone weighs less by the water it pushes aside.",
+  "turn": "Could that rule expose a goldsmith who cheated a king?",
+  "body": "Archimedes of Syracuse proved it in the third century BCE: a solid weighed in water is lighter by the weight of the water it displaces. The bath and “Eureka” come later, from the Roman writer Vitruvius. Worked through, the rule can expose a gold crown mixed with silver.",
+  "story": [
+    {
+      "label": "His rule",
+      "text": "Archimedes, a native of Syracuse, Sicily, lived from about 287 to 212 BCE. In his treatise *On Floating Bodies* he proves the rule with geometry.\n\nProposition 7: a solid heavier than a fluid sinks, and “when weighed in the fluid,” it is “lighter than its true weight by the weight of the fluid displaced.” Proposition 5 gives the other half: a floating body settles until it displaces its own weight."
+    },
+    {
+      "label": "The story",
+      "text": "The crown and the bath come from Vitruvius, a Roman architect writing in the first century BCE, a century or more after Archimedes died. King Hiero, he says, heard that the maker of a gold crown had kept back some gold and mixed in silver.\n\nArchimedes, stepping into a bath, saw the water run out, leapt up and ran home naked, shouting “Eureka”: I have found it.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000331-b2.jpg",
+        "description": "A 16th-century German woodcut of the story: Archimedes in a wooden tub, the king’s crown on the floor beside him, under the heading “Augenscheinliche Figur der geschwinden erfindung Archimedis.” An illustration made long after his death, not a record.",
+        "creator": "Unknown woodcut artist; image from the Deutsche Fotothek (SLUB Dresden)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0001216_Mechanik_%5E_Kraft_%5E_Auftrieb_%5E_Gewicht.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Fotothek_df_tg_0001216_Mechanik_%5E_Kraft_%5E_Auftrieb_%5E_Gewicht.jpg",
+        "license": "Public domain (as tagged on Wikimedia Commons; Commons dates it 1575)",
+        "credit": "Deutsche Fotothek, public domain, via Wikimedia Commons",
+        "accessed": "2026-12-17",
+        "modifications": "Cropped 22 px from the bottom with Python PIL to remove the archive’s caption strip; not resized (800 px wide original).",
+        "restrictions": null,
+        "sha256": "5621d09361e38efbcd5d477461cd3334045ef270a664ee116032e5d08af4d948",
+        "width": 800,
+        "height": 683,
+        "bytes": 320057
+      }
+    },
+    {
+      "label": "Vitruvius’s test",
+      "text": "Even Vitruvius hedges: Archimedes “is said” to have made two lumps, one gold and one silver, each the crown’s weight. He lowered each into a brim-full vase and measured the overflow. The crown spilled more than the gold, so Vitruvius concluded it held silver.\n\nIt is a test of volume. As Chris Rorres points out, it does not use Archimedes’ law of buoyancy at all."
+    },
+    {
+      "label": "The numbers",
+      "text": "Rorres works an example. Take a 1,000-gram wreath in which a cheat has swapped 300 grams of gold for silver. Gold is 19.3 grams per cubic centimetre, silver 10.5.\n\nA kilogram of pure gold fills 51.8 cubic centimetres; the cheat’s wreath fills 64.8. In a vase 20 centimetres across, that 13-cubic-centimetre gap raises the water just 0.41 millimetres. Too small to observe accurately.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000331-b4.svg",
+        "description": "Two wide bowls, one holding the wreath and one an equal weight of gold, each filled part-way, not to the brim. The water levels look the same; a magnifier shows them a hair apart, the rise Rorres calculates for a wide vase. Labelled 0.41 MM."
+      }
+    },
+    {
+      "label": "The balance",
+      "text": "In 1586 the 22-year-old Galileo called the overflow method “a crude thing, far from scientific precision.” Rorres gives a simple balance test: hang the wreath against an equal weight of gold, then lower both into water.\n\nEach loses the water it displaces. The wreath now reads 935.2 grams on the balance, the gold 948.2. The beam tips 13 grams, which ancient scales, Rorres says, could easily detect."
+    }
+  ],
+  "meaning": "The principle turns a hidden difference in volume into a difference the balance can read. Thirteen cubic centimetres of water, lost in a wide vase, become a 13-gram imbalance on a balance. Whether or not Archimedes tested a crown, his rule could catch the cheat.",
+  "closing": "Why is a small difference in volume easier to weigh than to see?",
+  "related": [
+    {
+      "id": "MD000329",
+      "why": "Vitruvius again: his optical explanation for temple curves, long applied to the Parthenon, is now doubted too."
+    },
+    {
+      "id": "MD000277",
+      "why": "The same Galileo who, at 22, doubted Vitruvius’s account of Archimedes, and later stood trial."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "Turn, Cover, The story and The numbers: Vitruvius’s crown story and a worked example; the best page for a curious reader"
+    },
+    {
+      "title": "Archimedes (287 BC – 212 BC), biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "accessed": "2026-12-17",
+      "supports": "Cover and His rule: Archimedes of Syracuse, 287–212 BC"
+    },
+    {
+      "title": "Archimedes (287 BC – 212 BC), biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "accessed": "2026-12-17",
+      "supports": "His rule: a native of Syracuse, Sicily"
+    },
+    {
+      "title": "The Golden Crown: Sources (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/Vitruvius.html",
+      "accessed": "2026-12-17",
+      "supports": "His rule: 287 BC is the best estimate of his birth year (hence ‘about’)"
+    },
+    {
+      "title": "Archimedes (287 BC – 212 BC), biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "accessed": "2026-12-17",
+      "supports": "His rule: On Floating Bodies contains Archimedes’ principle"
+    },
+    {
+      "title": "The Works of Archimedes, ed. T. L. Heath (1897): On Floating Bodies, Book I",
+      "publisher": "Internet Archive (full text)",
+      "url": "https://archive.org/stream/worksofarchimede00arch/worksofarchimede00arch_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "Headline, Cover and His rule: Proposition 7"
+    },
+    {
+      "title": "The Works of Archimedes, ed. T. L. Heath (1897): On Floating Bodies, Book I",
+      "publisher": "Internet Archive (full text)",
+      "url": "https://archive.org/stream/worksofarchimede00arch/worksofarchimede00arch_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "His rule: Proposition 5, a floating solid displaces its own weight"
+    },
+    {
+      "title": "Galileo’s Balance: La Bilancetta, with English translation (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/bilancetta.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover and His rule: the principle demonstrated by Archimedes (Galileo)"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book IX, Introduction (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+      "accessed": "2026-12-17",
+      "supports": "The story: Hiero’s crown; a report that gold was taken and silver added"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book IX, Introduction (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The story: the bath, the overflow, running home naked"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book IX, Introduction (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+      "accessed": "2026-12-17",
+      "supports": "The story: leapt out and returned home naked"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book IX, Introduction (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The story: ‘Eureka’, I have found it"
+    },
+    {
+      "title": "Archimedes (287 BC – 212 BC), biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "accessed": "2026-12-17",
+      "supports": "The story: Archimedes died in 212 BC (Vitruvius wrote in the first century BC: a century or more later)"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book IX, Introduction (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+      "accessed": "2026-12-17",
+      "supports": "Vitruvius’s test: ‘he is said to have taken two masses’ of gold and silver equal to the crown"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book IX, Introduction (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+      "accessed": "2026-12-17",
+      "supports": "Vitruvius’s test: the vase filled to the brim"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book IX, Introduction (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html",
+      "accessed": "2026-12-17",
+      "supports": "Vitruvius’s test: the crown spilled more than the gold"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "Vitruvius’s test: the method does not use the law of buoyancy"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The numbers: a 1000-gram wreath, container 20 cm across"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The numbers: gold density and the volume of 1000 g of gold"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The numbers: 300 g of silver substituted; silver density; wreath volume 64.8"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The numbers: the wreath’s volume, 64.8 cubic centimetres"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The numbers and Meaning: 13.0 cubic centimetres difference; 0.41 mm rise"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The numbers: 0.41 millimetres, too small to observe"
+    },
+    {
+      "title": "Galileo’s Balance: La Bilancetta, with English translation (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/bilancetta.html",
+      "accessed": "2026-12-17",
+      "supports": "The balance: Galileo, 1586, aged 22, sceptical of Vitruvius"
+    },
+    {
+      "title": "Galileo’s Balance: La Bilancetta, with English translation (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/bilancetta.html",
+      "accessed": "2026-12-17",
+      "supports": "The balance: Galileo’s ‘a crude thing, far from scientific precision’"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The balance: hang the wreath against equal gold, immerse both"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The balance: apparent masses 935.2 g and 948.2 g"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The balance: pure gold’s apparent mass 948.2 g"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "The balance and Meaning: a 13-gram imbalance that ancient scales could easily detect"
+    },
+    {
+      "title": "The Golden Crown: Introduction (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/CrownIntro.html",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: the scale turns the volume difference into a weight difference"
+    },
+    {
+      "title": "Galileo’s Balance: La Bilancetta, with English translation (Chris Rorres)",
+      "publisher": "Archimedes Home Page, NYU (Courant Institute)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/bilancetta.html",
+      "accessed": "2026-12-17",
+      "supports": "Related: Galileo (1564–1642), the same man"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Vitruvius’s crown story in full (LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html"
+    },
+    {
+      "kind": "read",
+      "title": "Galileo’s Little Balance, in Italian and English (Chris Rorres)",
+      "url": "https://www.math.nyu.edu/~crorres/Archimedes/Crown/bilancetta.html"
+    }
+  ],
+  "image": {
+    "status": "diagram",
+    "file": "MD000331.svg",
+    "render": "template",
+    "description": "Original diagram: the worked example. A wreath and an equal weight of gold hang from a balance; lowered into water, the bulkier wreath loses more weight and the beam tips toward the gold.",
+    "creator": "MicroDoc (original)",
+    "license": "Original work",
+    "credit": null,
+    "source_page": null,
+    "file_url": null,
+    "accessed": "2026-12-17",
+    "modifications": "None",
+    "restrictions": null,
+    "sha256": "57206ec3ce5db495dc779ca1ac5a08212b2b964fac799970ffa8f43231e9ae32",
+    "width": 200.0,
+    "height": 150.0,
+    "bytes": 952
+  },
+  "drawing": {
+    "file": "MD000331-drawing.svg",
+    "description": "A stone hanging in a tank of water, and beside it a block of water the same size sitting on a scale pan: the weight the stone loses. Labelled THE WATER IT MOVES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

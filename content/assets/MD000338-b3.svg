@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 22C80 16 104 16 120 22L132 38 144 54 156 58 146 74C138 92 126 108 112 124 104 130 96 126 92 114 88 96 86 82 76 72 64 66 48 64 42 52 38 42 46 28 58 22Z"/>
+    <path d="M140 32C150 46 162 58 160 70 150 96 132 120 112 134 98 142 86 132 82 116 78 98 74 86 62 80 46 74 32 64 32 46 34 30 44 18 60 12 80 8 106 8 126 12" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M86 132l-5 2 2-5" stroke-width="1"/>
+    <path d="M122 9l5 3-5 3" stroke-width="1"/>
+    <circle cx="102" cy="96" r="5"/>
+    <path d="M102 87v-2M102 107v-2M93 96h-2M113 96h-2" stroke-width="1"/>
+  </g>
+  <text x="100" y="146" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">AROUND LIBYA</text>
+</svg>

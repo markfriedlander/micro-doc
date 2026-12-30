@@ -1,0 +1,297 @@
+{
+  "id": "MD000384",
+  "subject": {
+    "title": "Islamic Golden Age – Algebra (al-Khwarizmi)",
+    "canon_ref": "canon.txt:166 Islamic Golden Age – Algebra (al-Khwarizmi)"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "early 9th century",
+    "kind": "created",
+    "start": 813,
+    "end": 833,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A book of algebra written without a single symbol.",
+  "turn": "How do you solve for x when there is no x?",
+  "body": "A scholar at Baghdad’s House of Wisdom, al-Khwarizmi wrote a book whose title includes *al-jabr*, the source of our word algebra. It has no symbols at all: its equations are written in words and its rules proved with drawn squares, for problems of inheritance, trade and measuring land.",
+  "story": [
+    {
+      "label": "House of Wisdom",
+      "text": "Baghdad, after 813. The caliph al-Mamun, a great patron of learning, makes an academy called the House of Wisdom preeminent. Greek science is translated there. Al-Khwarizmi is a member, and dedicates his algebra to the caliph.\n\nHis aim is practical: what people “constantly require in cases of inheritance, legacies, partition, law-suits, and trade,” and in measuring land and digging canals."
+    },
+    {
+      "label": "Completion",
+      "text": "He works with three kinds of thing: numbers, roots (the unknown) and squares. Every problem is first reduced to one of six standard forms.\n\nTwo moves do it. Al-jabr, “completion,” removes a subtracted term: a square equal to forty roots less four squares becomes five squares equal to forty roots. Al-muqabala, “balancing,” cancels like terms on both sides."
+    },
+    {
+      "label": "All in words",
+      "text": "A problem reads: “one square, and ten roots of the same, amount to thirty-nine dirhems.”\n\nThe recipe, in words: halve the roots, five. Multiply it by itself, twenty-five. Add thirty-nine: sixty-four. Its root is eight. Subtract the five, and three is left, “the root of the square which you sought for.” The square is nine."
+    },
+    {
+      "label": "The picture",
+      "text": "Then he proves it with a figure. Draw a square for the unknown square. Along each side lay a strip two and a half wide: four strips, the ten roots. Square and strips together make thirty-nine.\n\nFour corners are missing, each two and a half by two and a half. Fill them in, adding twenty-five, and the great square is sixty-four, eight on a side.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000384-b4.svg",
+        "description": "A small square in the centre with a strip along each of its four sides, and the four corner squares, added to complete a larger square, drawn dashed."
+      }
+    },
+    {
+      "label": "How original?",
+      "text": "Historians disagree on how new this was. Roshdi Rashed finds it “impossible to overstress the originality” of the book; G. J. Toomer, judging all his science, called it “at best mediocre” but “uncommonly influential.”\n\nSolomon Gandz argued he deserves the name father of algebra more than Diophantus, as the first to teach it in an elementary form and for its own sake. In 12th-century Latin, his title became our word."
+    }
+  ],
+  "closing": "Could you solve a square and ten roots equal to thirty-nine, using only a drawing?",
+  "related": [
+    {
+      "id": "MD000177",
+      "why": "Historians debate whether al-Khwarizmi’s drawn proofs owe something to Book II of the Elements, translated into Arabic by a colleague at the House of Wisdom."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "Body and How original?: the title gives the word algebra; considered the first book on algebra"
+    },
+    {
+      "title": "al-Khwārizmī",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/al-Khwarizmi",
+      "accessed": "2026-12-19",
+      "supports": "Body: worked at the House of Wisdom in Baghdad under al-Ma’mun"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "Body and All in words: done entirely in words, with no symbols"
+    },
+    {
+      "title": "al-Khwārizmī",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/al-Khwarizmi",
+      "accessed": "2026-12-19",
+      "supports": "Body: rules with demonstrations based on geometric arguments; inheritance problems"
+    },
+    {
+      "title": "al-Khwārizmī",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/al-Khwarizmi",
+      "accessed": "2026-12-19",
+      "supports": "Body: sections on inheritance under Islamic law"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "House of Wisdom: al-Mamun caliph at Baghdad after 813"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "House of Wisdom: Greek science translated there"
+    },
+    {
+      "title": "Al-Khwārizmī (G. J. Toomer, Complete Dictionary of Scientific Biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Khwarizmi.pdf",
+      "accessed": "2026-12-21",
+      "supports": "House of Wisdom: al-Khwarizmi a member; the academy’s preeminence owed to al-Mamun, a great patron of learning (its founder uncertain)"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "House of Wisdom: dedicated the algebra to the caliph"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "House of Wisdom: his stated purpose (Rosen’s translation)"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "House of Wisdom: measuring land and digging canals"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "Completion: three kinds, roots, squares and simple numbers"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "Completion: six standard forms"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "Completion: the six cases"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "Completion: al-jabr means completion and removes negative terms"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "Completion: his own example, x² = 40x − 4x² becoming 5x² = 40x (shown in symbols on the page)"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "Completion: al-muqabala means balancing"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "All in words: the problem in his words"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "All in words: halve the roots, square, add, take the root"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "All in words: subtract five, three remains; the square is nine"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "The picture: a strip two and a half wide on each side"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "The picture: corners missing; adding twenty-five completes it"
+    },
+    {
+      "title": "The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen (London, 1831)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/algebraofmohamme00khuwrich/algebraofmohamme00khuwrich_djvu.txt",
+      "accessed": "2026-12-19",
+      "supports": "The picture: the whole makes sixty-four, eight on a side"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "How original?: Rashed on originality"
+    },
+    {
+      "title": "Al-Khwārizmī (G. J. Toomer, Complete Dictionary of Scientific Biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Khwarizmi.pdf",
+      "accessed": "2026-12-21",
+      "supports": "How original?: Toomer’s verdict on his science as a whole"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "How original?: Gandz on father of algebra"
+    },
+    {
+      "title": "al-Khwārizmī",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/al-Khwarizmi",
+      "accessed": "2026-12-19",
+      "supports": "How original?: translated into Latin in the 12th century, from which the term algebra derives"
+    },
+    {
+      "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "accessed": "2026-12-19",
+      "supports": "Related (Euclid): Toomer on Book II of the Elements; al-Hajjaj, a colleague, translated it"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Al-Khwarizmi (MacTutor, University of St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+    },
+    {
+      "kind": "read",
+      "title": "The Algebra of Mohammed ben Musa, Rosen’s 1831 translation (Internet Archive)",
+      "url": "https://archive.org/details/algebraofmohamme00khuwrich"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000384.jpg",
+    "render": "original",
+    "description": "Two pages of an Arabic manuscript of al-Khwarizmi’s algebra, with geometric solutions to two quadratic equations drawn as squares in red and black ink. Bodleian Libraries, MS. Huntington 214.",
+    "creator": "Muḥammad ibn Mūsā al-Khwārizmī (text); unknown copyist; image by the Bodleian Libraries",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bodleian_MS._Huntington_214_roll332_frame36.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Bodleian_MS._Huntington_214_roll332_frame36.jpg",
+    "license": "Public domain",
+    "credit": "Bodleian Libraries, MS. Huntington 214; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None; kept at the original 1000 × 722 px, the size offered.",
+    "restrictions": null,
+    "sha256": "0a26ad675e1be3abcc29aec56117dd325f3d3966abdee1eea37a31df7c5a7176",
+    "width": 1000,
+    "height": 722,
+    "bytes": 346387
+  },
+  "drawing": {
+    "file": "MD000384-drawing.svg",
+    "description": "A balance beam with a square and ten thin bars on one pan and a stack of coins on the other, the beam level."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

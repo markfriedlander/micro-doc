@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 34H126V22H146V34H146V118H36Z"/>
+    <path d="M126 34H146" stroke-width="0.9" stroke-dasharray="2 2.5"/>
+    <path d="M62 62H120M70 68H112" stroke-width="1"/>
+    <path d="M62 92H78"/>
+    <path d="M104 92H120"/>
+    <path d="M112 100V84"/>
+    <g transform="translate(112 84) rotate(38)">
+      <path d="M0 0L-3.600 -10L3.600 -10Z"/>
+      <path d="M-1.400 -3.900L0 0L1.400 -3.900Z" fill="currentColor"/>
+      <path d="M-3.600 -10C-4.600 -20 -2.900 -27 -4 -36C-4.800 -44 -3 -52 -3.900 -60C-4.500 -66 -3.600 -70 -3.400 -74L3.400 -74C4.200 -67 3 -61 3.800 -54C4.600 -46 3.200 -39 4 -31C4.500 -23 3.200 -17 3.600 -10"/>
+      <path d="M-3.500 -69L3.700 -69" stroke-width="1"/>
+      <path d="M0 -12C-0.700 -30 0.800 -48 0 -66" stroke-width="0.800"/>
+    </g>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE NAME, TWO ANSWERS</text>
+</svg>

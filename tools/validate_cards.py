@@ -2,6 +2,8 @@
 """Validate MicroDoc card files against authoring/AUTHORING.md.
 
 Usage: python3 tools/validate_cards.py content/cards [--batch content/assignments/batch-0001.json]
+  --no-quotes   the cards were published without the words quoted from their sources (the public
+                library: title, link and what each source supports are kept)
 Exit code 0 = no errors (warnings allowed), 1 = errors.
 Stdlib only, so any agent (Claude, Codex, ...) can run it.
 """
@@ -14,9 +16,27 @@ KINDS = {"work", "idea", "discovery", "place", "person", "moment", "practice", "
 EVIDENCE = {"well_supported", "mixed", "contested", "failed_replication", "philosophy_not_science", "anecdotal"}
 STATUSES = {"reference", "drafted", "fact_checked", "rejected", "approved"}
 EXPERIENCE_HOSTS = {"apple_music": ("music.apple.com",), "youtube": ("www.youtube.com", "youtube.com", "youtu.be")}
-IMG_STATUS = {"obtained", "diagram", "missing"}
+IMG_STATUS = {"obtained", "diagram", "missing", "linked"}   # linked: we link to it, not keep it (2026-12-07)
+LINK_KINDS = {"read", "watch", "listen", "see"}
+FREE = ("public domain", "cc0", "cc by", "cc-by", "pd-", "no known copyright", "no restrictions", "copyrighted free use")
+NO_QUOTES = "--no-quotes" in sys.argv
 ID_RE = re.compile(r"^MD\d{4,6}$")
 HYPE = re.compile(r"\b(iconic|legendary|groundbreaking|masterpiece|game-chang\w*)\b", re.I)
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# One card per subject (owner ruling 2026-12-19). A card merged into another is retired: its ID is never
+# used again and nothing may link to it. Canon lines that repeat a subject already covered are listed in
+# skipped-duplicates.json; no card may be written for them.
+_ret = os.path.join(ROOT, "content/registry/retired.json")
+RETIRED = json.load(open(_ret, encoding="utf-8")) if os.path.isfile(_ret) else {}
+_skip = os.path.join(ROOT, "content/assignments/skipped-duplicates.json")
+SKIPPED_LINES = {int(m.group(1)): x.get("duplicate_of", "") for x in
+                 (json.load(open(_skip, encoding="utf-8"))["cards"] if os.path.isfile(_skip) else [])
+                 for m in [re.match(r"canon\.txt:(\d+)", x.get("canon_ref", ""))] if m}
+
+
+def canon_line(c):
+    m = re.match(r"canon\.txt:(\d+)", ((c.get("subject") or {}).get("canon_ref") or "") if isinstance(c.get("subject"), dict) else "")
+    return int(m.group(1)) if m else None
 
 
 def words(s):
@@ -32,6 +52,11 @@ def check(path, assets_dir, allowed_ids):
         return [f"invalid JSON: {e}"], []
     cid = c.get("id", "")
     if not ID_RE.match(cid): E(f"bad id {cid!r}")
+    if cid in RETIRED: E(f"{cid} is retired (merged into {RETIRED[cid]['merged_into']}); never reuse it")
+    linked = {r.get("id") for r in c.get("related") or []} | set(re.findall(r"\]\((MD\d{4,6})\)", json.dumps(c, ensure_ascii=False)))
+    for x in sorted(linked & set(RETIRED)): E(f"links to retired card {x}; link {RETIRED[x]['merged_into']} instead")
+    ln = canon_line(c)
+    if ln in SKIPPED_LINES: E(f"canon.txt:{ln} is a known duplicate subject ({SKIPPED_LINES[ln]}); see skipped-duplicates.json")
     if os.path.basename(path) != f"{cid}.json": E("file name must be <id>.json")
     if allowed_ids is not None and cid not in allowed_ids: E(f"{cid} is not in the assigned batch")
     ref = c.get("status") == "reference"
@@ -59,6 +84,8 @@ def check(path, assets_dir, allowed_ids):
                 pf = pic.get("file") or ""
                 if not os.path.isfile(os.path.join(assets_dir, pf)): E(f"beat {i+1} picture {pf!r} missing")
                 if pic.get("kind") not in ("drawing", "image"): E(f"beat {i+1} picture kind must be drawing or image")
+                # VoiceOver reads this aloud (docs/ACCESSIBILITY_CHECKLIST.md).
+                if len((pic.get("description") or "").strip()) < 10: E(f"beat {i+1} picture needs a description (VoiceOver reads it)")
                 if pic.get("kind") == "image" and not (pic.get("license") and pic.get("credit")):
                     E(f"beat {i+1} image needs license and credit")
         mw = words(c.get("meaning"))
@@ -91,9 +118,15 @@ def check(path, assets_dir, allowed_ids):
         u = s.get("url") or ""
         if not u.startswith("https://"): E(f"source {i}: url must be https")
         if not ref:
-            for k in ("title", "accessed", "supports", "quote"):
+            for k in ("title", "accessed", "supports") + (() if NO_QUOTES else ("quote",)):
                 if not s.get(k): E(f"source {i}: {k} required")
             if s.get("quote") and words(s["quote"]) > 40: E(f"source {i}: quote must be ≤ 40 words")
+    # A BCE date is stored as a negative year (2026-12-21: seven cards had it positive, so the app filed them under CE).
+    _dt = c.get("date") or {}; _disp, _y = _dt.get("display") or "", _dt.get("start")
+    if isinstance(_y, int):
+        _bce = re.search(r"\bBCE?\b", _disp) and not re.search(r"\b(CE|AD)\b", re.split(r"[–—-]|\bto\b", _disp)[0])
+        if _bce and _y > 0: E(f"date.start must be negative for a BCE date ({_disp}, start {_y})")
+        if _y < 0 and not re.search(r"\bBCE?\b", _disp): E(f"date.start is negative but the date isn't BCE ({_disp})")
     # experience
     for i, x in enumerate(c.get("experience") or []):
         t, u = x.get("type"), x.get("url") or ""
@@ -140,7 +173,25 @@ def check(path, assets_dir, allowed_ids):
             if img.get("accessed") and not re.match(r"^\d{4}-\d{2}-\d{2}$", img["accessed"]): E("image.accessed must be YYYY-MM-DD")
     elif st == "missing" and not img.get("notes"):
         E("image.notes must explain why the image is missing")
+    elif st == "linked":
+        if img.get("file"): E("a linked image keeps no file (file must be null)")
+        if not (img.get("link") or "").startswith("https://"): E("image.link (https) required for linked images")
+        if not img.get("description"): E("image.description required for linked images")
+    if st == "obtained" and c.get("status") in ("drafted", "fact_checked"):
+        lic = (img.get("license") or "").lower()
+        if not any(k in lic for k in FREE) or "personal" in lic:
+            E("only freely licensed images may be kept (public domain, CC0, CC BY); link to others with status \"linked\" (AUTHORING §5)")
+    for k in c.get("constellations") or []:
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", k.get("id") or ""): E("constellations: id must be a lowercase slug like apollo-11")
+        if not (k.get("name") or "").strip() or len(k["name"]) > 40: E("constellations: name required, at most 40 characters")
+        if "hub" in k and not isinstance(k["hub"], bool): E("constellations: hub must be true or false")
+    for l in c.get("links") or []:
+        if l.get("kind") not in LINK_KINDS: E(f"links: kind must be one of {sorted(LINK_KINDS)}")
+        if not (l.get("url") or "").startswith("https://"): E("links: url must be https")
     dr = c.get("drawing")
+    if dr and len((dr.get("description") or "").strip()) < 10: E("drawing needs a description (VoiceOver reads it)")
+    if (c.get("image") or {}).get("status") in ("obtained", "diagram") and not (c["image"].get("description") or "").strip():
+        E("image.description required (VoiceOver reads it)")
     if dr:
         f = dr.get("file") or ""
         p2 = os.path.join(assets_dir, f)
@@ -172,11 +223,23 @@ def main():
         files = [f for f in files if f[:-5] in allowed]
     total_e = 0
     seen = set()
+    # Two cards on one canon line are the same subject: compare against the whole library, not just this folder.
+    lines_used = {}
+    for d in {os.path.abspath(cards_dir), os.path.join(ROOT, "content/cards"), os.path.join(ROOT, "content/v2/cards")}:
+        for g in (sorted(os.listdir(d)) if os.path.isdir(d) else []):
+            if not g.endswith(".json"): continue
+            try: ln = canon_line(json.load(open(os.path.join(d, g), encoding="utf-8")))
+            except Exception: continue
+            if ln: lines_used.setdefault(ln, set()).add(g[:-5])
     for f in files:
         e, w = check(os.path.join(cards_dir, f), assets_dir, allowed)
         cid = f[:-5]
         if cid in seen: e.append("duplicate id")
         seen.add(cid)
+        try: ln = canon_line(json.load(open(os.path.join(cards_dir, f), encoding="utf-8")))
+        except Exception: ln = None
+        others = sorted(lines_used.get(ln, set()) - {cid}) if ln else []
+        if others: e.append(f"same canon line (canon.txt:{ln}) as {', '.join(others)}: one card per subject")
         total_e += len(e)
         status = "OK " if not e else "ERR"
         print(f"{status} {f}" + ("" if not (e or w) else ""))

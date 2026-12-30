@@ -1,0 +1,369 @@
+{
+  "id": "MD000023",
+  "subject": {
+    "title": "Man’s Search for Meaning",
+    "canon_ref": "canon.txt:267 Man’s Search for Meaning — Viktor E. Frankl"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1946",
+    "kind": "published",
+    "start": 1946,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A sick prisoner rebuilds a lost book on stolen scraps.",
+  "turn": "What can't be taken from a person?",
+  "body": "Viktor Frankl, a Viennese psychiatrist, survived Theresienstadt, Auschwitz and two Dachau subcamps. In *Man’s Search for Meaning* (1946) he argues that when everything else is taken, one freedom remains: to choose your attitude to what happens. Meaning, he holds, can be found even in suffering.",
+  "story": [
+    {
+      "label": "The camps",
+      "text": "September 1942. Viktor Frankl, a Jewish psychiatrist in Vienna, is deported with his wife Tilly and his parents to Theresienstadt. His father dies there.\n\nIn 1944 they are sent on to Auschwitz. His mother is murdered on arrival; Tilly is moved to Bergen-Belsen, where she dies. After a few days Frankl is sent to Kaufering, then Türkheim, subcamps of Dachau."
+    },
+    {
+      "label": "Slips of paper",
+      "text": "He had carried a book manuscript, *The Doctor and the Soul*, in a pocket sewn into his overcoat's lining. At Auschwitz he lost it with his clothes.\n\nIn Türkheim he came down with typhoid fever. To stay awake through the dangerous nights, he worked at rebuilding the book, on slips of paper stolen from the camp office. U.S. troops freed the camp on April 27, 1945.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000023-b2.svg",
+        "description": "Scattered slips of paper covered in handwriting, and one blank slip with a pencil on it: Frankl's rebuilding of his manuscript in Türkheim. Label: SLIPS OF PAPER."
+      }
+    },
+    {
+      "label": "The last freedom",
+      "text": "In Vienna he dictated the camp memoir in nine days. The English edition (1959) came to include a sketch of his logotherapy: our main drive is not pleasure, as Freud held, but the search for meaning.\n\nHe tests it against the camps. His conclusion: “Everything can be taken from a man but one thing: the last of the human freedoms—to choose one’s attitude in any given set of circumstances.”"
+    },
+    {
+      "label": "Something expected",
+      "text": "Frankl recalls two hopeless prisoners, sure there was nothing more to expect from life. Life, he tried to show them, still expected something from them.\n\nIn his telling, one had a young child living abroad; the other, a scientist, had a series of books to finish. Whoever knows the “why” of his existence, Frankl writes, “will be able to bear almost any ‘how.’”"
+    },
+    {
+      "label": "The objection",
+      "text": "Holocaust scholars have pushed back. Lawrence Langer called it “a very partial view”: it leaves out that for thousands in the camps, death “may have seemed more ‘worth’ dying than life worth living.” Timothy Pytell argues that Frankl’s version made the Holocaust seem survivable.\n\nFrankl himself writes, early in the book: “the best of us did not return.”"
+    },
+    {
+      "label": "Why it lasts",
+      "text": "A 1991 survey of Book-of-the-Month Club subscribers, run with the Library of Congress's Center for the Book, asked which book had made the biggest difference in their lives. This one was among those named. Its publisher, Beacon Press, says it has sold over 16 million copies in 50-plus languages.\n\nPerhaps readers return for its one stubborn claim: whatever else is lost, the response to it can still be chosen."
+    }
+  ],
+  "meaning": "Frankl’s claim is not that meaning guarantees survival; the best, he wrote, did not return. It is that where nothing else can be chosen, the response is still one’s own, and life may still be asking something of us.",
+  "closing": "What, in your life right now, is still expecting something from you?",
+  "related": [
+    {
+      "id": "MD000226",
+      "why": "Freud, to whom the teenage Frankl sent a paper that then appeared in a psychoanalytic journal, and whose pleasure principle Frankl answered with meaning"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "stoicism",
+      "name": "Stoicism and Its Heirs"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Viktor Frankl Institut: a year-by-year biography",
+      "url": "https://www.viktorfrankl.org/biography.html"
+    },
+    {
+      "kind": "read",
+      "title": "The Atlantic: There's More to Life Than Being Happy",
+      "url": "https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/"
+    },
+    {
+      "kind": "see",
+      "title": "The book at Beacon Press",
+      "url": "https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "philosophy_not_science",
+  "sources": [
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "The camps: arrested in September 1942 and deported with Tilly and his parents to Theresienstadt (Terezin)"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "The camps: his father dies in Theresienstadt"
+    },
+    {
+      "title": "Teachers’ Guide: Man’s Search for Meaning",
+      "publisher": "Beacon Press",
+      "url": "https://www.beacon.org/Assets/ClientPages/MansSearchForMeaningtg.aspx",
+      "accessed": "2026-12-17",
+      "supports": "The camps: arrested because he was Jewish, September 1942"
+    },
+    {
+      "title": "Viktor Frankl | Biography, Books, Theory, & Facts",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/biography/Viktor-Frankl",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The camps: psychiatrist"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "The camps: mother murdered on arrival at Auschwitz; Tilly moved to Bergen-Belsen; after a few days Frankl transferred"
+    },
+    {
+      "title": "Viktor Frankl | Biography, Books, Theory, & Facts",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/biography/Viktor-Frankl",
+      "accessed": "2026-12-17",
+      "supports": "The camps: in 1944 the surviving Frankls were taken to Auschwitz"
+    },
+    {
+      "title": "Viktor Frankl | Biography, Books, Theory, & Facts",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/biography/Viktor-Frankl",
+      "accessed": "2026-12-17",
+      "supports": "The camps: Tilly died in Bergen-Belsen"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The camps: Kaufering and Türkheim, subcamps of Dachau"
+    },
+    {
+      "title": "Teachers’ Guide: Man’s Search for Meaning",
+      "publisher": "Beacon Press",
+      "url": "https://www.beacon.org/Assets/ClientPages/MansSearchForMeaningtg.aspx",
+      "accessed": "2026-12-17",
+      "supports": "Slips of paper: the manuscript The Doctor and the Soul sewn into his overcoat"
+    },
+    {
+      "title": "Teachers’ Guide: Man’s Search for Meaning",
+      "publisher": "Beacon Press",
+      "url": "https://www.beacon.org/Assets/ClientPages/MansSearchForMeaningtg.aspx",
+      "accessed": "2026-12-17",
+      "supports": "Slips of paper: at Auschwitz he lost it with his clothes"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "Slips of paper: forced to throw away the manuscript at Auschwitz-Birkenau"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "Slips of paper: typhoid fever at Türkheim; kept awake at night by reconstructing the manuscript"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "Headline and Slips of paper: on slips of paper stolen from the camp office"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "Slips of paper: liberated by U.S. troops on April 27 (1945)"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "The last freedom: the camp memoir, dictated in nine days; later published in English as Man's Search for Meaning"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-27",
+      "supports": "The last freedom: first English edition, 1959"
+    },
+    {
+      "title": "Viktor Frankl’s Search for Meaning: Introduction (Timothy Pytell)",
+      "publisher": "Berghahn Books",
+      "url": "https://www.berghahnbooks.com/downloads/intros/PytellViktor_intro.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The last freedom: a short account of logotherapy added to the book as a postscript"
+    },
+    {
+      "title": "Man's Search for Meaning",
+      "publisher": "Beacon Press",
+      "url": "https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx",
+      "accessed": "2026-12-17",
+      "supports": "Cover: first published in 1946"
+    },
+    {
+      "title": "Man's Search for Meaning",
+      "publisher": "Beacon Press",
+      "url": "https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx",
+      "accessed": "2026-12-17",
+      "supports": "The last freedom: logotherapy holds the primary drive is meaning, not pleasure as Freud maintained"
+    },
+    {
+      "title": "Teachers’ Guide: Man’s Search for Meaning",
+      "publisher": "Beacon Press",
+      "url": "https://www.beacon.org/Assets/ClientPages/MansSearchForMeaningtg.aspx",
+      "accessed": "2026-12-17",
+      "supports": "The last freedom: the camps as the test of his theory"
+    },
+    {
+      "title": "About Logotherapy",
+      "publisher": "Viktor Frankl Institute of Logotherapy",
+      "url": "https://www.viktorfranklinstitute.org/about-logotherapy/",
+      "accessed": "2026-12-17",
+      "supports": "Cover, turn and The last freedom: the last of the human freedoms"
+    },
+    {
+      "title": "There's More to Life Than Being Happy (Emily Esfahani Smith)",
+      "publisher": "The Atlantic",
+      "url": "https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/",
+      "accessed": "2026-12-17",
+      "supports": "Cover: meaning even in suffering"
+    },
+    {
+      "title": "There's More to Life Than Being Happy (Emily Esfahani Smith)",
+      "publisher": "The Atlantic",
+      "url": "https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/",
+      "accessed": "2026-12-17",
+      "supports": "Something expected: two hopeless, suicidal inmates who expected nothing more from life"
+    },
+    {
+      "title": "There's More to Life Than Being Happy (Emily Esfahani Smith)",
+      "publisher": "The Atlantic",
+      "url": "https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/",
+      "accessed": "2026-12-17",
+      "supports": "Something expected: life was still expecting something from them"
+    },
+    {
+      "title": "There's More to Life Than Being Happy (Emily Esfahani Smith)",
+      "publisher": "The Atlantic",
+      "url": "https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/",
+      "accessed": "2026-12-17",
+      "supports": "Something expected: a young child abroad; a scientist's books"
+    },
+    {
+      "title": "There's More to Life Than Being Happy (Emily Esfahani Smith)",
+      "publisher": "The Atlantic",
+      "url": "https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/",
+      "accessed": "2026-12-17",
+      "supports": "Something expected: the why and the how"
+    },
+    {
+      "title": "Viktor Frankl’s Search for Meaning: Introduction (Timothy Pytell)",
+      "publisher": "Berghahn Books",
+      "url": "https://www.berghahnbooks.com/downloads/intros/PytellViktor_intro.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Pytell on Holocaust experts' ire"
+    },
+    {
+      "title": "Viktor Frankl’s Search for Meaning: Introduction (Timothy Pytell)",
+      "publisher": "Berghahn Books",
+      "url": "https://www.berghahnbooks.com/downloads/intros/PytellViktor_intro.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Langer's 'a very partial view'"
+    },
+    {
+      "title": "Viktor Frankl’s Search for Meaning: Introduction (Timothy Pytell)",
+      "publisher": "Berghahn Books",
+      "url": "https://www.berghahnbooks.com/downloads/intros/PytellViktor_intro.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Langer on death seeming more 'worth' dying"
+    },
+    {
+      "title": "Viktor Frankl’s Search for Meaning: Introduction (Timothy Pytell)",
+      "publisher": "Berghahn Books",
+      "url": "https://www.berghahnbooks.com/downloads/intros/PytellViktor_intro.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Frankl's version made the Holocaust seem survivable"
+    },
+    {
+      "title": "Teachers’ Guide: Man’s Search for Meaning",
+      "publisher": "Beacon Press",
+      "url": "https://www.beacon.org/Assets/ClientPages/MansSearchForMeaningtg.aspx",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Frankl writes early in the book (p. 4) 'the best of us did not return'"
+    },
+    {
+      "title": "Book Is Rated Most Influential",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-12-02-ca-746-story.html",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: survey for the Book-of-the-Month Club and the Library of Congress Center for the Book"
+    },
+    {
+      "title": "Book Is Rated Most Influential",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-12-02-ca-746-story.html",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: mailed to a random sample of 5,000 subscribers"
+    },
+    {
+      "title": "Book Is Rated Most Influential",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-12-02-ca-746-story.html",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: the question was the book that made the biggest difference; Frankl's is among those named"
+    },
+    {
+      "title": "Man's Search for Meaning",
+      "publisher": "Beacon Press",
+      "url": "https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: over 16 million copies, more than 50 languages"
+    },
+    {
+      "title": "Viktor Frankl – Biography",
+      "publisher": "Viktor Frankl Institut, Vienna",
+      "url": "https://www.viktorfrankl.org/biography.html",
+      "accessed": "2026-12-17",
+      "supports": "Related: teenage correspondence with Freud; a manuscript he sent was published in the International Journal of Psychoanalysis"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx",
+    "description": "The Beacon Press edition of Man's Search for Meaning (cover shown on the publisher's page).",
+    "credit": "Beacon Press",
+    "creator": null,
+    "source_page": "https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx",
+    "file_url": null,
+    "accessed": "2026-12-17",
+    "modifications": null,
+    "restrictions": null,
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000023-drawing.svg",
+    "description": "A closed box, and from it a line that forks into two open arrows: within fixed circumstances, a choice of response. Label: ATTITUDE. (Carried over from the earlier card's diagram, line weight raised to the house 1.5.)"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 5
+}

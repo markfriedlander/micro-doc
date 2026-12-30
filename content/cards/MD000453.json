@@ -1,0 +1,173 @@
+{
+  "id": "MD000453",
+  "subject": {
+    "title": "Adam Smith — The Wealth of Nations",
+    "canon_ref": "canon.txt:1118 Adam Smith — The Wealth of Nations"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1776",
+    "kind": "published",
+    "start": 1776,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Ten workers, about 48,000 pins a day.",
+  "turn": "The same book warns what that work does to the worker.",
+  "body": "*The Wealth of Nations*, first published in 1776, opens with pins. Split into about eighteen steps, ten men’s work yields upwards of 48,000 a day. Adam Smith praised this division of labour as a source of wealth. Later, in Book V, he warned what it costs.",
+  "story": [
+    {
+      "label": "The pin shop",
+      "text": "One man draws out the wire, another straightens it, a third cuts it, a fourth points it, a fifth grinds the top for the head. Smith counts about eighteen operations.\n\nHe says he saw a small shop of ten poor men, short of machinery, making about twelve pounds of pins a day: some 4,800 each. Working alone, untrained, each could not have made twenty, perhaps not one.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000453-b1.svg",
+        "description": "A length of wire turning into a pin in five stations, left to right: drawn out, straightened, cut, pointed, headed, each station marked by a small tick. Labelled ONE PIN, MANY HANDS."
+      }
+    },
+    {
+      "label": "The other side",
+      "text": "Book V changes key. “The understandings of the greater part of men,” Smith writes, “are necessarily formed by their ordinary employments.” A man who spends his life on a few simple operations has no occasion to exert his mind, and “generally becomes as stupid and ignorant as it is possible for a human creature to become.”\n\nUnless, he adds, “government takes some pains to prevent it.”"
+    },
+    {
+      "label": "Little schools",
+      "text": "His remedy was cheap schooling: a little school in every parish, its master paid partly by the public but not wholly, or “he would soon learn to neglect his business.” In Scotland, he noted, parish schools had taught almost all the common people to read.\n\nOne writer at AdamSmithWorks, a Liberty Fund site, reads the passage as a plea for some level of public education."
+    }
+  ],
+  "meaning": null,
+  "closing": "Can the work that makes a nation rich also make its workers smaller?",
+  "related": [],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Ambivalent Mr Smith (AdamSmithWorks)",
+      "url": "https://adamsmithworks.org/speakings/the-ambivalent-mr-smith"
+    },
+    {
+      "kind": "read",
+      "title": "The Wealth of Nations, the full text (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/3300"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Ambivalent Mr Smith",
+      "publisher": "AdamSmithWorks (Liberty Fund)",
+      "url": "https://adamsmithworks.org/speakings/the-ambivalent-mr-smith",
+      "accessed": "2026-12-19",
+      "supports": "Body: the pin factory opens the argument in Book I; Smith praises the division of labour"
+    },
+    {
+      "title": "The Ambivalent Mr Smith",
+      "publisher": "AdamSmithWorks (Liberty Fund)",
+      "url": "https://adamsmithworks.org/speakings/the-ambivalent-mr-smith",
+      "accessed": "2026-12-19",
+      "supports": "Turn, body and The other side: in Book V the praise turns to ambivalence"
+    },
+    {
+      "title": "The Ambivalent Mr Smith",
+      "publisher": "AdamSmithWorks (Liberty Fund)",
+      "url": "https://adamsmithworks.org/speakings/the-ambivalent-mr-smith",
+      "accessed": "2026-12-19",
+      "supports": "The other side: understandings formed by ordinary employments"
+    },
+    {
+      "title": "The Ambivalent Mr Smith",
+      "publisher": "AdamSmithWorks (Liberty Fund)",
+      "url": "https://adamsmithworks.org/speakings/the-ambivalent-mr-smith",
+      "accessed": "2026-12-19",
+      "supports": "The other side: “as stupid and ignorant as it is possible for a human creature to become”"
+    },
+    {
+      "title": "The Ambivalent Mr Smith",
+      "publisher": "AdamSmithWorks (Liberty Fund)",
+      "url": "https://adamsmithworks.org/speakings/the-ambivalent-mr-smith",
+      "accessed": "2026-12-19",
+      "supports": "Little schools: one reader takes it as a plea for some public education"
+    },
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Library of Economics and Liberty (Econlib)",
+      "url": "https://www.econlib.org/library/Smith/smWN.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and date: first published in 1776"
+    },
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3300/pg3300.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and The pin shop: the operations, about eighteen in all"
+    },
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3300/pg3300.txt",
+      "accessed": "2026-12-19",
+      "supports": "The pin shop: he had seen a small shop of ten poor men, short of machinery, making about twelve pounds of pins a day"
+    },
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3300/pg3300.txt",
+      "accessed": "2026-12-19",
+      "supports": "Headline, body and The pin shop: upwards of 48,000 a day, 4,800 each; alone, not twenty, perhaps not one"
+    },
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3300/pg3300.txt",
+      "accessed": "2026-12-19",
+      "supports": "The other side: a life spent on a few simple operations gives no occasion to exert the understanding"
+    },
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3300/pg3300.txt",
+      "accessed": "2026-12-19",
+      "supports": "The other side: unless government takes some pains to prevent it"
+    },
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3300/pg3300.txt",
+      "accessed": "2026-12-19",
+      "supports": "Little schools: a little school in every parish, the master partly paid by the public; Scotland’s parish schools"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000453.jpg",
+    "render": "original",
+    "description": "Title page of the second volume of the first edition of An Inquiry into the Nature and Causes of the Wealth of Nations, by Adam Smith, printed in London for W. Strahan and T. Cadell, MDCCLXXVI (1776).",
+    "creator": "Adam Smith (author); printed for W. Strahan and T. Cadell, London, 1776",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Wealth_of_Nations_title.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Wealth_of_Nations_title.jpg",
+    "license": "Public domain (published 1776)",
+    "credit": "Title page, The Wealth of Nations, 1776, via Wikimedia Commons (public domain)",
+    "accessed": "2026-12-19",
+    "modifications": "None. Only a small original (375 × 537) is offered; kept at its own size.",
+    "restrictions": null,
+    "sha256": "bb80a6ceded3aa8c593c7285fb4daef954ae1a3a8e94c53c0273af1d8935bee7",
+    "width": 375,
+    "height": 537,
+    "bytes": 38243
+  },
+  "drawing": {
+    "file": "MD000453-drawing.svg",
+    "description": "A heap of pins beside the outline of a human head in profile: the output of the pin shop, and the mind of the worker who makes it. Labelled PINS AND MINDS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 46H188M12 52H188"/>
+<path d="M12 52V126H188V52" />
+<path d="M12 64H74M126 64H164M178 64H188"/>
+<ellipse cx="100" cy="64" rx="17" ry="3.500"/>
+<path d="M74 64a26 6 0 0 1 52 0a26 6 0 0 1-52 0" stroke-width="1"/>
+<path d="M62 64a38 9 0 0 1 76 0" stroke-width="0.800"/>
+<g transform="rotate(-24 100 96)">
+<ellipse cx="100" cy="96" rx="13" ry="22"/><ellipse cx="100" cy="96" rx="10" ry="17" stroke-width="0.800"/><ellipse cx="100" cy="96" rx="7.500" ry="12.800" stroke-width="0.800"/><path d="M95 96a5 8.500 0 1 0 10 0a5 8.500 0 1 0-10 0ZM98.600 96a1.400 2.400 0 1 1 2.800 0a1.400 2.400 0 1 1-2.800 0Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+</g>
+<path d="M88 76c-2-2 1-4-1-6M113 78c2-2-1-4 1-6" stroke-width="1"/>
+<circle cx="92" cy="71" r="1"/><circle cx="108" cy="73" r="1.300"/>
+<path d="M164 92V34a5 5 0 0 1 5-5M178 92V34a5 5 0 0 1 5-5M164 72H178M164 82H178M164 92H178"/>
+</g>
+<text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">DEEP END</text>
+</svg>

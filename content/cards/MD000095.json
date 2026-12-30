@@ -1,0 +1,235 @@
+{
+  "id": "MD000095",
+  "subject": {
+    "title": "Thomas Mann – The Magic Mountain",
+    "canon_ref": "canon.txt:424"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1924",
+    "kind": "published",
+    "start": 1924,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A three-week visit, seven years long",
+  "turn": "Thomas Mann was told to stay, too.",
+  "body": "Hans Castorp goes to a Davos sanatorium for three weeks to visit his sick cousin, and stays seven years. Thomas Mann had visited his own wife there in 1912. He meant *The Magic Mountain* as a short novella, but it grew to nearly 1,000 pages by its 1924 publication.",
+  "story": [
+    {
+      "label": "A spot",
+      "text": "May 1912. Thomas Mann comes to Davos to see his wife, Katia, whose lung complaint is taken for early tuberculosis. He catches a cold. The sanatorium’s director examines him, finds a “moist spot” on his lung and advises a six-month cure.\n\nMann asks his doctor in Munich. The reply: “You would be the first one to be examined in Davos who did not have some spot or other.” Come home."
+    },
+    {
+      "label": "Castorp’s turn",
+      "text": "Mann goes home. Then he writes about someone who doesn’t.\n\nHans Castorp comes for three weeks. He catches a cold too, and the director advises him to stay a while. Castorp says yes.\n\nOn his mountain, patients carry small copies of their X-rays in a pocket. They’re “a sort of membership card,” one of them says.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000095-b2.svg",
+        "description": "A breast pocket labelled MEMBER, with a small chest X-ray tucked in it like a card: ribs, spine and one dark spot."
+      }
+    },
+    {
+      "label": "Katia’s X-rays",
+      "text": "Katia Mann kept hers. Decades later she sent a lung specialist, Christian Virchow, three small X-rays taken during her cure in 1912. He compared them with newer ones and found no trace of tuberculosis.\n\nThe tuberculosis that brought Mann up the mountain, it seems, had never been there."
+    }
+  ],
+  "closing": "Would you have taken the doctor’s advice, or the next train home?",
+  "constellations": [
+    {
+      "id": "modernist-novel",
+      "name": "The Modernist Novel"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The siren song of illness: how the novel began (The New York Review of Books)",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "“The Magic Mountain” was published 100 years ago (interview with historian Arne Karsten)",
+      "publisher": "University of Wuppertal",
+      "url": "https://www.uni-wuppertal.de/en/transfer/science-communication/jahr100wissen-/-100-years-ago/2024/the-magic-mountain/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: three weeks in Davos to visit his sick cousin"
+    },
+    {
+      "title": "“The Magic Mountain” was published 100 years ago (interview with historian Arne Karsten)",
+      "publisher": "University of Wuppertal",
+      "url": "https://www.uni-wuppertal.de/en/transfer/science-communication/jahr100wissen-/-100-years-ago/2024/the-magic-mountain/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover: seven years"
+    },
+    {
+      "title": "“The Magic Mountain” was published 100 years ago (interview with historian Arne Karsten)",
+      "publisher": "University of Wuppertal",
+      "url": "https://www.uni-wuppertal.de/en/transfer/science-communication/jahr100wissen-/-100-years-ago/2024/the-magic-mountain/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: meant as a short novella"
+    },
+    {
+      "title": "“The Magic Mountain” was published 100 years ago (interview with historian Arne Karsten)",
+      "publisher": "University of Wuppertal",
+      "url": "https://www.uni-wuppertal.de/en/transfer/science-communication/jahr100wissen-/-100-years-ago/2024/the-magic-mountain/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: nearly 1,000 pages"
+    },
+    {
+      "title": "“The Magic Mountain” was published 100 years ago (interview with historian Arne Karsten)",
+      "publisher": "University of Wuppertal",
+      "url": "https://www.uni-wuppertal.de/en/transfer/science-communication/jahr100wissen-/-100-years-ago/2024/the-magic-mountain/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: published in 1924"
+    },
+    {
+      "title": "Thomas Mann: The Magic Mountain",
+      "publisher": "Davos Klosters (destination site)",
+      "url": "https://davos.ch/en/information/portrait-image/storybook/thomas-mann-the-magic-mountain",
+      "accessed": "2026-12-27",
+      "supports": "Cover; A spot: Mann visited his wife in Davos in 1912"
+    },
+    {
+      "title": "The Siren Song of Illness, by Adam Kirsch",
+      "publisher": "The New York Review of Books",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/",
+      "accessed": "2026-12-27",
+      "supports": "A spot: May 1912, a cold"
+    },
+    {
+      "title": "The Siren Song of Illness, by Adam Kirsch",
+      "publisher": "The New York Review of Books",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/",
+      "accessed": "2026-12-27",
+      "supports": "A spot: the director examines him"
+    },
+    {
+      "title": "Davos und der Zauberberg, by Johannes Ritter (in German)",
+      "publisher": "Frankfurter Allgemeine Sonntagszeitung, 25 August 2024 (copy at Waldhotel Davos)",
+      "url": "https://waldhotel-davos.ch/assets/PDFs/Davos-und-der-Zauberberg-FAZ.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A spot: Katia's diagnosis, taken for early tuberculosis"
+    },
+    {
+      "title": "Davos und der Zauberberg, by Johannes Ritter (in German)",
+      "publisher": "Frankfurter Allgemeine Sonntagszeitung, 25 August 2024 (copy at Waldhotel Davos)",
+      "url": "https://waldhotel-davos.ch/assets/PDFs/Davos-und-der-Zauberberg-FAZ.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn; A spot: a “moist spot,” and six months advised (ein halbes Jahr)"
+    },
+    {
+      "title": "The Siren Song of Illness, by Adam Kirsch",
+      "publisher": "The New York Review of Books",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/",
+      "accessed": "2026-12-27",
+      "supports": "A spot: his doctor's reply"
+    },
+    {
+      "title": "Davos und der Zauberberg, by Johannes Ritter (in German)",
+      "publisher": "Frankfurter Allgemeine Sonntagszeitung, 25 August 2024 (copy at Waldhotel Davos)",
+      "url": "https://waldhotel-davos.ch/assets/PDFs/Davos-und-der-Zauberberg-FAZ.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A spot: he had written to his own doctor in Munich"
+    },
+    {
+      "title": "The Siren Song of Illness, by Adam Kirsch",
+      "publisher": "The New York Review of Books",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/",
+      "accessed": "2026-12-27",
+      "supports": "Castorp’s turn: Mann went home"
+    },
+    {
+      "title": "The Siren Song of Illness, by Adam Kirsch",
+      "publisher": "The New York Review of Books",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/",
+      "accessed": "2026-12-27",
+      "supports": "Castorp’s turn: Castorp catches a cold and is advised to stay"
+    },
+    {
+      "title": "The Siren Song of Illness, by Adam Kirsch",
+      "publisher": "The New York Review of Books",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/",
+      "accessed": "2026-12-27",
+      "supports": "Castorp’s turn: he says yes"
+    },
+    {
+      "title": "The Magic of X-ray Vision, by Gretchen Case",
+      "publisher": "AMA Journal of Ethics",
+      "url": "https://journalofethics.ama-assn.org/article/magic-x-ray-vision/2007-11",
+      "accessed": "2026-12-27",
+      "supports": "Castorp’s turn; drawing: X-rays carried in the pocket"
+    },
+    {
+      "title": "The Magic of X-ray Vision, by Gretchen Case",
+      "publisher": "AMA Journal of Ethics",
+      "url": "https://journalofethics.ama-assn.org/article/magic-x-ray-vision/2007-11",
+      "accessed": "2026-12-27",
+      "supports": "Castorp’s turn; drawing: the membership card"
+    },
+    {
+      "title": "Davos und der Zauberberg, by Johannes Ritter (in German)",
+      "publisher": "Frankfurter Allgemeine Sonntagszeitung, 25 August 2024 (copy at Waldhotel Davos)",
+      "url": "https://waldhotel-davos.ch/assets/PDFs/Davos-und-der-Zauberberg-FAZ.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Katia’s X-rays: three small X-rays from 1912 sent to Virchow"
+    },
+    {
+      "title": "Davos und der Zauberberg, by Johannes Ritter (in German)",
+      "publisher": "Frankfurter Allgemeine Sonntagszeitung, 25 August 2024 (copy at Waldhotel Davos)",
+      "url": "https://waldhotel-davos.ch/assets/PDFs/Davos-und-der-Zauberberg-FAZ.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Katia’s X-rays: compared with newer pictures, no trace of tuberculosis"
+    },
+    {
+      "title": "The Siren Song of Illness, by Adam Kirsch",
+      "publisher": "The New York Review of Books",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/",
+      "accessed": "2026-12-27",
+      "supports": "Katia’s X-rays: no sign she ever had it"
+    },
+    {
+      "title": "The Siren Song of Illness, by Adam Kirsch",
+      "publisher": "The New York Review of Books",
+      "url": "https://nybooks.com/articles/2026/06/25/the-siren-song-of-illness-master-of-contradictions-jensen/",
+      "accessed": "2026-12-27",
+      "supports": "Katia’s X-rays: the novel and the misdiagnosis"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000095.jpg",
+    "render": "original",
+    "description": "Portrait of Thomas Mann, Nobel laureate in Literature 1929",
+    "creator": "Nobel Foundation",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Thomas_Mann_1929.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Thomas_Mann_1929.jpg",
+    "license": "Public domain (per Commons file page)",
+    "credit": "Nobel Foundation, via Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "No modifications; original is only 464x696 px used as-is at original size",
+    "restrictions": null,
+    "sha256": "5a91010044b340fd3d1d527398d231780b3a12b9dd12b7400f9a0a393e4cfc01",
+    "bytes": 100187,
+    "width": 464,
+    "height": 696
+  },
+  "drawing": {
+    "file": "MD000095-drawing.svg",
+    "description": "A mountain slope with a recliner on a balcony and a clock whose hands have gone slack"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="38.5" cy="65" r="15.5"/><circle cx="38.5" cy="65" r="3.5"/><circle cx="38.5" cy="65" r="0.8" fill="currentColor" stroke="none"/><g stroke-width="0.8"><circle cx="38.5" cy="65" r="12"/><circle cx="38.5" cy="65" r="8.6"/></g>
+    <circle cx="82.5" cy="65" r="15.5"/><circle cx="82.5" cy="65" r="3.5"/><circle cx="82.5" cy="65" r="0.8" fill="currentColor" stroke="none"/><g stroke-width="0.8"><circle cx="82.5" cy="65" r="12"/><circle cx="82.5" cy="65" r="8.6"/></g>
+    <path d="M57 62h7M61.500 59.500l3 2.500-3 2.500M64 69h-7M59.500 66.500l-3 2.500 3 2.500"/>
+    <path d="M101 65h11M108.500 62l4 3-4 3"/>
+    <rect x="116" y="38" width="48.500" height="63.500" rx="2.500"/>
+    <rect x="121" y="43.500" width="37.500" height="52.500" rx="1.500"/>
+    <circle cx="139.700" cy="69" r="11.500"/><circle cx="139.700" cy="69" r="2.400"/>
+    <path d="M142.1 69.0L151.2 69.0M140.9 71.1L145.4 79.0M138.5 71.1L133.9 79.0M137.3 69.0L128.2 69.0M138.5 66.9L133.9 59.0M140.9 66.9L145.4 59.0"/>
+    <path d="M155.500 50h6.500v9.500h-6.500zM155.500 82h6.500v9.500h-6.500z"/>
+  </g>
+  <text x="100" y="133" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">DETROIT TO BERLIN</text>
+</svg>

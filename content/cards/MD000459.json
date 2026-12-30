@@ -1,0 +1,283 @@
+{
+  "id": "MD000459",
+  "subject": {
+    "title": "Montaigne – Essays",
+    "canon_ref": "canon.txt:388"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1580",
+    "kind": "published",
+    "start": 1580,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Montaigne kept writing his book in its margins.",
+  "turn": "Why add to a book rather than correct it?",
+  "body": "In 1571 Michel de Montaigne retired to the library in his tower, and there the *Essays* took shape, first published in 1580. Their subject was himself: “myself am the matter of my book.” He kept adding to them until he died in 1592.",
+  "story": [
+    {
+      "label": "Trials",
+      "text": "He called them *Essais*, and he meant the word. “Could my soul once take footing,” he wrote, “I would not essay but resolve: but it is always learning and making trial.”\n\nHe put his judgment on trial, the Stanford Encyclopedia of Philosophy says, on whatever subject. And the self he was testing kept moving. “I do not paint its being,” he wrote. “I paint its passage.”"
+    },
+    {
+      "label": "I add",
+      "text": "“I add, but I correct not,” he wrote. The *Essays* grew in layers: two books in 1580, a third in the 1588 edition.\n\nThen he kept going in his own copy of 1588, now called the Bordeaux Copy, until his death. His additions “literally invade” its margins, says the University of Chicago’s Montaigne Studies: about a third more text. Not that he never corrected. There are cuts and corrections too."
+    },
+    {
+      "label": "Because it was he",
+      "text": "His friend Étienne de La Boétie died in 1563, and the loss stayed with him. Pressed to say why he loved him, Montaigne writes in “Of Friendship,” he could only answer: “because it was he, because it was I.”\n\nIn the Bordeaux Copy, that answer is written by hand in the margin. A close look at the ink, the Montaigne Project reports, shows it was penned at two different sittings.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000459-b3.jpg",
+        "description": "Detail of the same Bordeaux Copy page: beside the printed text, Montaigne’s handwritten addition in the right margin, “qu’en respondant: par ce que c’estoit luy, par ce que c’estoit moy”.",
+        "creator": "Michel de Montaigne (annotations) on a copy of the 1588 Paris edition; digitized by Gallica (Bibliothèque nationale de France)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Montaigne_Essais_Manuscript.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Montaigne_Essais_Manuscript.jpg",
+        "license": "Public domain (PD-old-100-expired, per the Wikimedia Commons file page)",
+        "credit": "Montaigne’s Bordeaux Copy of the Essais, detail. Public domain, via Gallica and Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "Cropped to the upper right of the page (1570 × 1450 px from the 4270 × 5600 original), then downscaled to 1400 px with sips.",
+        "restrictions": null,
+        "sha256": "264a07fef86105a3cd7f95461886b184a17a8b093f0099d84faa12bd5398bdfc",
+        "width": 1400,
+        "height": 1293,
+        "bytes": 504577
+      }
+    }
+  ],
+  "meaning": "He gave his reasons. He had a mind “to represent the progress of my humours,” each piece seen “as it came from the forge.” And changing might lose something, he feared: “I very much doubt whether I am grown an inch the wiser.”",
+  "closing": "Which of your own views would you add to, rather than correct?",
+  "related": [
+    {
+      "id": "MD000022",
+      "why": "Another book of self-examination, centuries earlier: a Roman emperor’s notes to himself."
+    },
+    {
+      "id": "MD000187",
+      "why": "Emerson’s Essays, a later book in the form whose name Montaigne gave it."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Michel de Montaigne (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/montaigne/"
+    },
+    {
+      "kind": "read",
+      "title": "The Bordeaux Copy (Montaigne Studies, University of Chicago)",
+      "url": "https://montaignestudies.uchicago.edu/h/bordeaux_copy"
+    },
+    {
+      "kind": "read",
+      "title": "The Essays, in Charles Cotton’s translation (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Michel de Montaigne",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "accessed": "2026-12-19",
+      "supports": "Body and I add: three main editions, 1580 with two books, 1588, 1595"
+    },
+    {
+      "title": "Michel de Montaigne",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "accessed": "2026-12-19",
+      "supports": "Trials: he set his judgment to trial on whatever subject"
+    },
+    {
+      "title": "Michel de Montaigne",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "accessed": "2026-12-19",
+      "supports": "I add: he preferred to add rather than correct"
+    },
+    {
+      "title": "Michel de Montaigne",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "accessed": "2026-12-19",
+      "supports": "Because it was he: La Boétie's death in 1563"
+    },
+    {
+      "title": "Michel de Montaigne",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "accessed": "2026-12-19",
+      "supports": "Related: 'Essay' an original name for this kind of work"
+    },
+    {
+      "title": "‘The full sight of all my bookes’ (exhibition: ‘My booke and my selfe’: Michel de Montaigne 1533–1592)",
+      "publisher": "Cambridge University Library",
+      "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Montaigne/c67.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: retired in 1571, the year after 1570; library in a tower where the Essais took shape"
+    },
+    {
+      "title": "‘The full sight of all my bookes’ (exhibition: ‘My booke and my selfe’: Michel de Montaigne 1533–1592)",
+      "publisher": "Cambridge University Library",
+      "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Montaigne/c67.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: the library in a tower; the Essais took shape there"
+    },
+    {
+      "title": "‘The full sight of all my bookes’ (exhibition: ‘My booke and my selfe’: Michel de Montaigne 1533–1592)",
+      "publisher": "Cambridge University Library",
+      "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Montaigne/c67.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: where the Essais took shape"
+    },
+    {
+      "title": "The Bordeaux Copy",
+      "publisher": "Montaigne Studies, University of Chicago",
+      "url": "https://montaignestudies.uchicago.edu/h/bordeaux_copy",
+      "accessed": "2026-12-19",
+      "supports": "I add: the Bordeaux Copy is a copy of the 1588 edition annotated in his hand"
+    },
+    {
+      "title": "The Bordeaux Copy",
+      "publisher": "Montaigne Studies, University of Chicago",
+      "url": "https://montaignestudies.uchicago.edu/h/bordeaux_copy",
+      "accessed": "2026-12-19",
+      "supports": "Body and I add: additions written from 1588 until his death on 13 September 1592 invade the margins"
+    },
+    {
+      "title": "The Bordeaux Copy",
+      "publisher": "Montaigne Studies, University of Chicago",
+      "url": "https://montaignestudies.uchicago.edu/h/bordeaux_copy",
+      "accessed": "2026-12-19",
+      "supports": "I add: about a third more text than the printed 1588 edition"
+    },
+    {
+      "title": "The Bordeaux Copy",
+      "publisher": "Montaigne Studies, University of Chicago",
+      "url": "https://montaignestudies.uchicago.edu/h/bordeaux_copy",
+      "accessed": "2026-12-19",
+      "supports": "I add: suppressions and corrections too"
+    },
+    {
+      "title": "“Par ce que c’etait luy, par ce que c’etait moy” (The Montaigne Project)",
+      "publisher": "University of Chicago (Fathom, 2002)",
+      "url": "https://ecuip.lib.uchicago.edu/diglib/fathom/777777122610/3056_parceque_lg.html",
+      "accessed": "2026-12-19",
+      "supports": "Because it was he: the line in the Bordeaux copy penned at two different sittings"
+    },
+    {
+      "title": "Exhibition captions (‘My booke and my selfe’: Michel de Montaigne 1533–1592)",
+      "publisher": "Cambridge University Library",
+      "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Montaigne/labels.html",
+      "accessed": "2026-12-19",
+      "supports": "Because it was he: La Boétie's death had a lasting effect"
+    },
+    {
+      "title": "Exhibition captions (‘My booke and my selfe’: Michel de Montaigne 1533–1592)",
+      "publisher": "Cambridge University Library",
+      "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Montaigne/labels.html",
+      "accessed": "2026-12-19",
+      "supports": "I add: the third book first printed in the 1588 edition"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body: 'myself am the matter of my book'"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Trials: 'I would not essay but resolve'"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Trials: 'I do not paint its being, I paint its passage'"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: he wanted to show the progress of his humours, each piece as it came from the forge (II.37)"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: he feared to lose by changing (III.9)"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: he doubted he had grown wiser (III.9)"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "I add: 'I add, but I correct not'"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Because it was he: 'because it was he, because it was I'"
+    },
+    {
+      "title": "The Essays of Montaigne, Complete, translated by Charles Cotton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Because it was he: the essay 'Of Friendship'"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000459.jpg",
+    "render": "original",
+    "description": "A page of the Bordeaux Copy, Montaigne’s own copy of the 1588 Essais, from the essay on friendship, with his handwritten additions and corrections in the margins and between the lines.",
+    "creator": "Michel de Montaigne (annotations) on a copy of the 1588 Paris edition; digitized by Gallica (Bibliothèque nationale de France)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Montaigne_Essais_Manuscript.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Montaigne_Essais_Manuscript.jpg",
+    "license": "Public domain (PD-old-100-expired, per the Wikimedia Commons file page)",
+    "credit": "Montaigne’s Bordeaux Copy of the Essais. Public domain, via Gallica and Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 4270 × 5600 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "c15ab862561bb74767a3b3e2d086a8ee38b4cee18e12cd8fb28ca27d16d10f69",
+    "width": 1525,
+    "height": 2000,
+    "bytes": 1338695
+  },
+  "drawing": {
+    "file": "MD000459-drawing.svg",
+    "description": "A printed page whose margins, right, left and below, fill with lines of small handwriting, with strokes linking them into the text. Labelled I ADD."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

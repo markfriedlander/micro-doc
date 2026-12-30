@@ -1,0 +1,246 @@
+{
+  "id": "MD000173",
+  "subject": {
+    "title": "Creation of U.S. Environmental Protection Agency (1970)",
+    "canon_ref": "canon.txt:1269"
+  },
+  "kind": "moment",
+  "category": "Nature",
+  "date": {
+    "display": "1970",
+    "kind": "founded",
+    "start": 1970,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Put pollution under one roof",
+  "turn": "When a river caught fire, who was in charge of it?",
+  "body": "The U.S. Environmental Protection Agency opened in December 1970. President Richard Nixon had argued that federal work on pollution was split up by air, water and land, though a single source could foul all three. His plan gathered programs from several departments into one agency.",
+  "story": [
+    {
+      "label": "The wrong picture",
+      "text": "Cleveland, Sunday, June 22, 1969. Oil and debris on the Cuyahoga River catch fire, probably from a passing train’s flare. It’s out in under half an hour. As far as anyone knows, nobody photographed the flames.\n\nWeeks later *Time* magazine showed the nation a burning river. The photo came from a much bigger fire there in 1952. The Cuyahoga had burned more than ten times in a century."
+    },
+    {
+      "label": "No jurisdiction",
+      "text": "The day after the fire, Mayor Carl Stokes led reporters along the river. His utilities director, Ben Stefanski, blamed the state for permitting industries to dump in it: “We have no jurisdiction over what is dumped in there.”\n\nThe state blamed the city’s failing sewers. The city said the state hadn’t matched its sewer funds. Bickering, a local paper wrote, “will not improve the quality of the filthy stream.”"
+    },
+    {
+      "label": "One source",
+      "text": "July 1970. Nixon tells Congress that Washington’s own environmental work has “grown up piecemeal.” One source may put smoke in the air, solid waste on the land and chemicals in a river. Clean the smoke, and you may have more waste to bury.\n\nCongressman John Dingell wanted something broader, a full cabinet department. Two congressional panels backed Nixon’s plan, and the agency opened on December 2."
+    }
+  ],
+  "meaning": "Some call the fire the EPA’s beginning. The National Park Service says the real story is more complex: change was already in motion. What the river does show is how easily a mess can belong to everyone and no one.",
+  "closing": "If everyone’s waste is in the river, whose river is it?",
+  "related": [
+    {
+      "id": "MD000021",
+      "why": "The EPA’s own history says Rachel Carson’s book set off a public outcry for government action."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "environmental-movement",
+      "name": "The Environmental Movement"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "TIME on the fire, and the photo it got wrong",
+      "url": "https://time.com/3921976/cuyahoga-fire/"
+    },
+    {
+      "kind": "read",
+      "title": "Mayor Stokes’s pollution tour (National Park Service)",
+      "url": "https://www.nps.gov/articles/carl-stokes-and-the-river-fire.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The 1969 Cuyahoga River Fire",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/story-of-the-fire.htm",
+      "accessed": "2026-12-28",
+      "supports": "The wrong picture: cause and length of the fire"
+    },
+    {
+      "title": "The 1969 Cuyahoga River Fire",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/story-of-the-fire.htm",
+      "accessed": "2026-12-28",
+      "supports": "The wrong picture: debris and oil on the water"
+    },
+    {
+      "title": "Carl B. Stokes and the 1969 River Fire",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/carl-stokes-and-the-river-fire.htm",
+      "accessed": "2026-12-28",
+      "supports": "The wrong picture: June 22, 1969, Cleveland"
+    },
+    {
+      "title": "The 1969 Cuyahoga River Fire",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/story-of-the-fire.htm",
+      "accessed": "2026-12-28",
+      "supports": "The wrong picture: it had burned more than ten times in a century"
+    },
+    {
+      "title": "Fact-Checking Five Myths of the 1969 Fire on the Cuyahoga River",
+      "publisher": "Ideastream Public Media",
+      "url": "https://www.ideastream.org/news/fact-checking-five-myths-of-the-1969-fire-on-the-cuyahoga-river",
+      "accessed": "2026-12-28",
+      "supports": "The wrong picture: no one is known to have photographed the fire itself"
+    },
+    {
+      "title": "The Burning River That Sparked a Revolution",
+      "publisher": "TIME",
+      "url": "https://time.com/3921976/cuyahoga-fire/",
+      "accessed": "2026-12-28",
+      "supports": "The wrong picture: what Time showed was a much bigger fire there in 1952"
+    },
+    {
+      "title": "Perceptions of the Burning River, by David and Richard Stradling (Environmental History, July 2008)",
+      "publisher": "Florida International University (course copy)",
+      "url": "https://faculty.fiu.edu/~revellk/pad2011/stradling.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The wrong picture: one photograph, taken seventeen years earlier"
+    },
+    {
+      "title": "The 1969 Cuyahoga River Fire",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/story-of-the-fire.htm",
+      "accessed": "2026-12-28",
+      "supports": "The wrong picture: Time’s story came on August 1, 1969"
+    },
+    {
+      "title": "Carl B. Stokes and the 1969 River Fire",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/carl-stokes-and-the-river-fire.htm",
+      "accessed": "2026-12-28",
+      "supports": "No jurisdiction: Stokes’s press tour the next day"
+    },
+    {
+      "title": "Perceptions of the Burning River, by David and Richard Stradling (Environmental History, July 2008)",
+      "publisher": "Florida International University (course copy)",
+      "url": "https://faculty.fiu.edu/~revellk/pad2011/stradling.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Turn and No jurisdiction: the state permitted the dumping; the city had no jurisdiction"
+    },
+    {
+      "title": "Perceptions of the Burning River, by David and Richard Stradling (Environmental History, July 2008)",
+      "publisher": "Florida International University (course copy)",
+      "url": "https://faculty.fiu.edu/~revellk/pad2011/stradling.pdf",
+      "accessed": "2026-12-28",
+      "supports": "No jurisdiction: the state blamed the city’s sewers"
+    },
+    {
+      "title": "Perceptions of the Burning River, by David and Richard Stradling (Environmental History, July 2008)",
+      "publisher": "Florida International University (course copy)",
+      "url": "https://faculty.fiu.edu/~revellk/pad2011/stradling.pdf",
+      "accessed": "2026-12-28",
+      "supports": "No jurisdiction: the city blamed missing state funds"
+    },
+    {
+      "title": "Perceptions of the Burning River, by David and Richard Stradling (Environmental History, July 2008)",
+      "publisher": "Florida International University (course copy)",
+      "url": "https://faculty.fiu.edu/~revellk/pad2011/stradling.pdf",
+      "accessed": "2026-12-28",
+      "supports": "No jurisdiction: the Plain Dealer’s verdict"
+    },
+    {
+      "title": "The Guardian: Origins of the EPA",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/guardian-origins-epa.html",
+      "accessed": "2026-12-28",
+      "supports": "One source: Nixon’s plan went to Congress in July 1970"
+    },
+    {
+      "title": "Special Message to the Congress About Reorganization Plans To Establish the Environmental Protection Agency and the National Oceanic and Atmospheric Administration",
+      "publisher": "The American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/special-message-the-congress-about-reorganization-plans-establish-the-environmental",
+      "accessed": "2026-12-28",
+      "supports": "Headline and One source: environmental work had grown up piecemeal"
+    },
+    {
+      "title": "Special Message to the Congress About Reorganization Plans To Establish the Environmental Protection Agency and the National Oceanic and Atmospheric Administration",
+      "publisher": "The American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/special-message-the-congress-about-reorganization-plans-establish-the-environmental",
+      "accessed": "2026-12-28",
+      "supports": "Body and One source: a single source can foul air, land and water"
+    },
+    {
+      "title": "Special Message to the Congress About Reorganization Plans To Establish the Environmental Protection Agency and the National Oceanic and Atmospheric Administration",
+      "publisher": "The American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/special-message-the-congress-about-reorganization-plans-establish-the-environmental",
+      "accessed": "2026-12-28",
+      "supports": "Body: agencies were designed around air, water or land"
+    },
+    {
+      "title": "Special Message to the Congress About Reorganization Plans To Establish the Environmental Protection Agency and the National Oceanic and Atmospheric Administration",
+      "publisher": "The American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/special-message-the-congress-about-reorganization-plans-establish-the-environmental",
+      "accessed": "2026-12-28",
+      "supports": "One source: cleaning one can dirty another"
+    },
+    {
+      "title": "The Guardian: Origins of the EPA",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/guardian-origins-epa.html",
+      "accessed": "2026-12-28",
+      "supports": "One source: Dingell wanted a full department instead; both subcommittees approved"
+    },
+    {
+      "title": "The Guardian: Origins of the EPA",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/guardian-origins-epa.html",
+      "accessed": "2026-12-28",
+      "supports": "Date, body and One source: opened December 2, 1970"
+    },
+    {
+      "title": "The Guardian: Origins of the EPA",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/guardian-origins-epa.html",
+      "accessed": "2026-12-28",
+      "supports": "Body and drawing: programs gathered from several departments"
+    },
+    {
+      "title": "The Guardian: Origins of the EPA",
+      "publisher": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/guardian-origins-epa.html",
+      "accessed": "2026-12-28",
+      "supports": "Image: Ruckelshaus took the oath in December 1970"
+    },
+    {
+      "title": "The 1969 Cuyahoga River Fire",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/story-of-the-fire.htm",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: calling the fire the direct cause is too simple; change was under way"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:William_Ruckelshaus_Swearing_In_as_EPA_Administrator.jpg",
+    "description": "William Ruckelshaus sworn in as first EPA administrator in December 1970",
+    "credit": "U.S. Government / Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000173-drawing.svg",
+    "description": "One roof sheltering a cloud, water waves and hills, separated only by faint dotted lines of old boundaries."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

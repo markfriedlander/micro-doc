@@ -1,0 +1,234 @@
+{
+  "id": "MD000351",
+  "subject": {
+    "title": "The Upanishads (Hinduism)",
+    "canon_ref": "canon.txt:1145"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": {
+    "display": "c. 700–100 BCE",
+    "kind": "created",
+    "start": -700,
+    "end": -101,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "A father tells his son to drop salt into water.",
+  "turn": "Where is the thing you can’t see but can taste everywhere?",
+  "body": "The Upanishads, the closing texts of the Vedas, teach that a single principle, brahman, lies behind all things and resides in the atman, a person’s innermost self. In the Chandogya Upanishad, a father makes the point with salt dissolved in water.",
+  "story": [
+    {
+      "label": "Twelve years",
+      "text": "Svetaketu began his studies at twelve and came home at twenty-four, having studied all the Vedas, and full of himself: conceited and stern.\n\nHis father asked one question. Had he learned the teaching by which we hear what cannot be heard, and know what cannot be known? Know one lump of clay, the father said, and you know all things made of clay. The rest is only a name."
+    },
+    {
+      "label": "Salt in water",
+      "text": "“Place this salt in water,” the father said, “and then wait on me in the morning.” By morning the son could not find it. It had dissolved.\n\nTaste it from the surface, said the father. From the middle. From the bottom. Salt, each time. Here in the body too, he said, you do not perceive the True, “but there indeed it is.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000351-b2.svg",
+        "description": "A bowl of water seen in section, with no salt in sight. Three tasting points, at the surface, the middle and the bottom, each lead to the same grain of salt. Labelled SALT, SALT, SALT."
+      }
+    },
+    {
+      "label": "Thou art it",
+      "text": "Then comes the refrain the father keeps returning to, in Max Müller’s 1879 translation: “It is the Self, and thou, O Svetaketu, art it.”\n\nMany later Indian theologies, Britannica notes, took this equation of brahman with atman as the Upanishads’ core teaching. Even the word fits: *upanishad* first meant “connection” or “equivalence”, between parts of a person and forces of the cosmos."
+    }
+  ],
+  "meaning": null,
+  "closing": "Why teach the hardest idea with something as plain as salt and water?",
+  "related": [
+    {
+      "id": "MD000230",
+      "why": "The Upanishads are the concluding portions of the Vedas; that card tells how the Vedas were carried by voice."
+    },
+    {
+      "id": "MD000317",
+      "why": "Another ancient teaching built on what you cannot see: the empty hollow that does the work."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "south-asian-faiths",
+      "name": "Faiths Born in South Asia"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Upanishad | Definition, History, & Facts",
+      "publisher": "Encyclopaedia Britannica (Patrick Olivelle)",
+      "url": "https://www.britannica.com/topic/Upanishad",
+      "accessed": "2026-12-19",
+      "supports": "Body: the Upanishads are the concluding portions of the Vedas; related (the Vedas)"
+    },
+    {
+      "title": "Upanishad | Definition, History, & Facts",
+      "publisher": "Encyclopaedia Britannica (Patrick Olivelle)",
+      "url": "https://www.britannica.com/topic/Upanishad",
+      "accessed": "2026-12-19",
+      "supports": "Body: a single, unifying principle, brahman, behind all things"
+    },
+    {
+      "title": "Upanishad | Definition, History, & Facts",
+      "publisher": "Encyclopaedia Britannica (Patrick Olivelle)",
+      "url": "https://www.britannica.com/topic/Upanishad",
+      "accessed": "2026-12-19",
+      "supports": "Body and Thou art it: brahman resides in the atman; later theologies saw the equation as the core teaching"
+    },
+    {
+      "title": "Upanishad | Definition, History, & Facts",
+      "publisher": "Encyclopaedia Britannica (Patrick Olivelle)",
+      "url": "https://www.britannica.com/topic/Upanishad",
+      "accessed": "2026-12-19",
+      "supports": "Thou art it: the word first meant “connection” or “equivalence”, between the individual and the cosmos"
+    },
+    {
+      "title": "Upanishad | Definition, History, & Facts",
+      "publisher": "Encyclopaedia Britannica (Patrick Olivelle)",
+      "url": "https://www.britannica.com/topic/Upanishad",
+      "accessed": "2026-12-19",
+      "supports": "Date (the later dating, which ends the span): thirteen known Upanishads, the Chandogya among the first, composed from the mid-5th through the 2nd century BCE"
+    },
+    {
+      "title": "The Upaniṣads",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/upanisad/",
+      "accessed": "2026-12-21",
+      "supports": "Date (the earlier dating, which begins the span): composed between about 700 and 300 BCE"
+    },
+    {
+      "title": "Vedanta | Hindu Philosophy, Upanishads, & Brahman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Vedanta",
+      "accessed": "2026-12-19",
+      "supports": "Thou art it (background): later schools differ over the degree of identity between atman and brahman"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 1",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01119.htm",
+      "accessed": "2026-12-19",
+      "supports": "Twelve years: began at twelve"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 1",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01119.htm",
+      "accessed": "2026-12-19",
+      "supports": "Twelve years: home at twenty-four, having studied all the Vedas, conceited and stern"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 1",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01119.htm",
+      "accessed": "2026-12-19",
+      "supports": "Twelve years: the teaching by which we hear what cannot be heard"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 1",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01119.htm",
+      "accessed": "2026-12-19",
+      "supports": "Twelve years: know one clod of clay and you know all clay; the rest only a name"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 13",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01131.htm",
+      "accessed": "2026-12-19",
+      "supports": "Headline and Salt in water: place the salt in water; by morning it had melted"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 13",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01131.htm",
+      "accessed": "2026-12-19",
+      "supports": "Salt in water: the son could not find it (Müller’s 1879 translation says melted; the narration says dissolved)"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 13",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01131.htm",
+      "accessed": "2026-12-19",
+      "supports": "Salt in water (and its drawing): tasted at the surface, the middle and the bottom, salt each time"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 13",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01131.htm",
+      "accessed": "2026-12-19",
+      "supports": "Turn and Salt in water: in the body the True is not perceived, but there it is"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 13",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01131.htm",
+      "accessed": "2026-12-19",
+      "supports": "Thou art it: the refrain, “It is the Self, and thou … art it”; Müller’s 1879 translation"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 12",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01130.htm",
+      "accessed": "2026-12-19",
+      "supports": "Thou art it: Max Müller’s translation, 1879"
+    },
+    {
+      "title": "The Upanishads, Part 1 (SBE01): Khândogya Upanishad VI, 12",
+      "publisher": "Internet Sacred Text Archive (Max Müller’s translation, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01130.htm",
+      "accessed": "2026-12-19",
+      "supports": "Thou art it: the refrain also closes the seed lesson"
+    },
+    {
+      "title": "Chanting of the Vedas",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/vedic-chanting-00062",
+      "accessed": "2026-12-19",
+      "supports": "Related MD000230: the Vedas have been transmitted orally"
+    },
+    {
+      "title": "Tao Te Ching (chapter 11)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/49965/pg49965-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Related MD000317: the emptiness of a vessel is what makes it useful"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read the salt lesson: Chandogya Upanishad VI, 13 (Max Müller, 1879)",
+      "url": "https://archive.sacred-texts.com/hin/sbe01/sbe01131.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Upanishad (Britannica, by Patrick Olivelle)",
+      "url": "https://www.britannica.com/topic/Upanishad"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "A manuscript page of the Chandogya Upanishad, its opening verses in Sanskrit in Devanagari script; the manuscript is dated 1849 CE.",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, via Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Chandogya_Upanishad_verses_1.1.1-1.1.9,_Samaveda,_Sanskrit,_Devanagari_script,_1849_CE_manuscript.jpg"
+  },
+  "drawing": {
+    "file": "MD000351-drawing.svg",
+    "description": "Grains of salt falling into a bowl of water, growing smaller until they vanish. Labelled THOU ART IT."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 46a14 14 0 0 1 20-14 18 18 0 0 1 32 2 13 13 0 0 1 8 25H72a12 12 0 0 1-2-13z"/>
+    <path d="M86 66q-2 5 0 7q2-2 0-7zM100 72q-2 5 0 7q2-2 0-7zM114 66q-2 5 0 7q2-2 0-7zM93 86q-2 5 0 7q2-2 0-7zM107 90q-2 5 0 7q2-2 0-7z" stroke-width="1.2"/>
+    <path d="M30 112h46M124 112h46"/>
+    <path d="M76 112c4 12 44 12 48 0"/>
+    <path d="M140 112l10-10 6 4" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IMAGINE</text>
+</svg>

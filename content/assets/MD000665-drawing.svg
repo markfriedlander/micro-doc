@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 62H184"/>
+    <path d="M36 58Q54 63 72 58M42 58.8L40 30Q54 26 68 30L66 58.8M41 51Q54 55 67 51"/>
+    <path d="M82 58Q100 63 118 58M88 58.8L86 30Q100 26 114 30L112 58.8M87 51Q100 55 113 51"/>
+    <path d="M128 58Q146 63 164 58M134 58.8L132 30Q146 26 160 30L158 58.8M133 51Q146 55 159 51"/>
+    <path d="M90 92H110L116 99L100 116L84 99Z"/>
+    <path d="M84 99H116M94 99L100 116L106 99M90 92L94 99L100 92L106 99L110 92" stroke-width="1"/>
+    <path d="M30 72H48M62 78H76M126 76H146M156 84H170M38 88H54M134 94H150M52 102H66" stroke-width="1" stroke-dasharray="1.5 3.5"/>
+  </g>
+  <text x="100" y="135" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHAT LAY BENEATH</text>
+</svg>

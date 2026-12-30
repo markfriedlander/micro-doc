@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 110h172"/>
+    <path d="M18 110v-14M18 96l-2 -4M18 96l2 -4" stroke-width="1"/>
+    <path d="M24 110v-16M24 94l-2 -4M24 94l2 -4" stroke-width="1"/>
+    <path d="M30 110v-14M30 96l-2 -4M30 96l2 -4" stroke-width="1"/>
+    <path d="M36 110v-18M36 92l-2 -4M36 92l2 -4" stroke-width="1"/>
+    <path d="M42 110v-16M42 94l-2 -4M42 94l2 -4" stroke-width="1"/>
+    <path d="M48 110v-16M48 94l-2 -4M48 94l2 -4" stroke-width="1"/>
+    <path d="M54 110v-14M54 96l-2 -4M54 96l2 -4" stroke-width="1"/>
+    <path d="M96 110v-14M96 96l-2 -4M96 96l2 -4" stroke-width="1"/>
+    <path d="M102 110v-14M102 96l-2 -4M102 96l2 -4" stroke-width="1"/>
+    <path d="M108 110v-14M108 96l-2 -4M108 96l2 -4" stroke-width="1"/>
+    <path d="M114 110v-16M114 94l-2 -4M114 94l2 -4" stroke-width="1"/>
+    <path d="M120 110v-18M120 92l-2 -4M120 92l2 -4" stroke-width="1"/>
+    <path d="M126 110v-16M126 94l-2 -4M126 94l2 -4" stroke-width="1"/>
+    <circle cx="74" cy="72" r="3.2"/>
+    <path d="M74 76l-2 18l-5 16M72 94l4 16M73 80l10 6"/>
+    <path d="M83 86c4-1 9 1 10 6c1 5-3 8-6 7" />
+    <ellipse cx="156" cy="104" rx="11" ry="3.5"/>
+    <path d="M145 104v4M167 104v4" />
+    <ellipse cx="156" cy="96" rx="11" ry="3.5"/>
+    <path d="M145 96v4M167 96v4" />
+    <ellipse cx="156" cy="88" rx="11" ry="3.5"/>
+    <path d="M145 88v4M167 88v4" />
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WAGES</text>
+</svg>

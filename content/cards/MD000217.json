@@ -1,0 +1,231 @@
+{
+  "id": "MD000217",
+  "subject": {
+    "title": "Bagan",
+    "canon_ref": "canon.txt:888"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "A landscape of offerings",
+  "turn": "What do you do with an offering that falls down?",
+  "body": "At a bend in Myanmar’s Ayeyarwady River, the temples of Bagan make a spiritual practice visible. Building one earned Buddhist merit, toward a better next life. Construction peaked in the thirteenth century. The same wish could take the shape of a skyline or a small votive tablet.",
+  "story": [
+    {
+      "label": "The prince’s gift",
+      "text": "Around 1113 a king lay dying. His son Rajakumar had a Buddha made all in gold and brought it to him. “I, your slave, made this golden Buddha for my lord.” The king was delighted. “Good, good!”\n\nThe prince built it a temple, gave it three villages of slaves, and had the story cut in stone in four languages. It ends with a curse on anyone who mistreats them."
+    },
+    {
+      "label": "Temple 2610",
+      "text": "November 2006. A foreman named Aung Chai, Reuters reports, unrolls a drawing of a 700-year-old temple. One chest-high wall survives. It will be torn down and used for the foundation of a new small temple, paid for by a Burmese family. “They only want a temple for their future life,” he says.\n\nMyanmar’s generals had invited donors. Between 1996 and 2005 as many as 1,175 monuments were completely rebuilt."
+    },
+    {
+      "label": "Ruin or gift",
+      "text": "“A kind of Disneyland,” said Pierre Pichard, a French expert on the site: temples that once varied widely now looked alike. A local hotel manager disagreed. “Bagan is a living culture.”\n\nWhen Bagan became a World Heritage site in 2019, Myanmar’s own file granted that the new temples raised on rubble were guesswork. It also pointed to inscriptions, centuries old, that record temples being rebuilt for merit."
+    }
+  ],
+  "meaning": null,
+  "closing": "Let your eye move from one spire to the next.",
+  "related": [
+    {
+      "id": "MD000274",
+      "why": "Kyoto’s Golden Pavilion was rebuilt too, after a fire took a building five centuries old."
+    },
+    {
+      "id": "MD000266",
+      "why": "Another great Buddhist monument, one mountain of stone where Bagan has thousands of temples and stupas."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Bagan (UNESCO World Heritage Centre)",
+      "url": "https://whc.unesco.org/en/list/1588/"
+    },
+    {
+      "kind": "read",
+      "title": "Prince Rajakumar’s inscription, line by line",
+      "url": "https://www.aa.tufs.ac.jp/~sawadah/ODSEAS/bagan/rkamrtxt-e.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Bagan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1588/",
+      "accessed": "2026-12-29",
+      "supports": "Body: on a bend of the Ayeyarwady River"
+    },
+    {
+      "title": "Bagan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1588/",
+      "accessed": "2026-12-29",
+      "supports": "Body: merit-making; building peaked in the 13th century"
+    },
+    {
+      "title": "Bagan: Nomination Dossier for Inscription on the World Heritage List",
+      "publisher": "Republic of the Union of Myanmar, via UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/166328",
+      "accessed": "2026-12-29",
+      "supports": "Body: a building embodied the donor’s wish for a better next life"
+    },
+    {
+      "title": "Bagan Conservation Project",
+      "publisher": "Getty Conservation Institute",
+      "url": "https://www.getty.edu/projects/bagan-conservation/",
+      "accessed": "2026-12-29",
+      "supports": "Body: temples and votive tablets alike are traces of merit-making"
+    },
+    {
+      "title": "Bagan: Nomination Dossier for Inscription on the World Heritage List",
+      "publisher": "Republic of the Union of Myanmar, via UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/166328",
+      "accessed": "2026-12-29",
+      "supports": "The prince’s gift: 1113, four languages"
+    },
+    {
+      "title": "Rajakumar (Myazedi) Inscription, Burmese face, with English translation from Epigraphia Birmanica (1919)",
+      "publisher": "Hideo Sawada, Tokyo University of Foreign Studies",
+      "url": "https://www.aa.tufs.ac.jp/~sawadah/ODSEAS/bagan/rkamrtxt-e.html",
+      "accessed": "2026-12-29",
+      "supports": "The prince’s gift: a king near death; the prince’s golden Buddha"
+    },
+    {
+      "title": "Rajakumar (Myazedi) Inscription, Burmese face, with English translation from Epigraphia Birmanica (1919)",
+      "publisher": "Hideo Sawada, Tokyo University of Foreign Studies",
+      "url": "https://www.aa.tufs.ac.jp/~sawadah/ODSEAS/bagan/rkamrtxt-e.html",
+      "accessed": "2026-12-29",
+      "supports": "The prince’s gift: the prince’s words; three villages of slaves"
+    },
+    {
+      "title": "Rajakumar (Myazedi) Inscription, Burmese face, with English translation from Epigraphia Birmanica (1919)",
+      "publisher": "Hideo Sawada, Tokyo University of Foreign Studies",
+      "url": "https://www.aa.tufs.ac.jp/~sawadah/ODSEAS/bagan/rkamrtxt-e.html",
+      "accessed": "2026-12-29",
+      "supports": "The prince’s gift: the king’s answer"
+    },
+    {
+      "title": "Rajakumar (Myazedi) Inscription, Burmese face, with English translation from Epigraphia Birmanica (1919)",
+      "publisher": "Hideo Sawada, Tokyo University of Foreign Studies",
+      "url": "https://www.aa.tufs.ac.jp/~sawadah/ODSEAS/bagan/rkamrtxt-e.html",
+      "accessed": "2026-12-29",
+      "supports": "The prince’s gift: he built a temple for it"
+    },
+    {
+      "title": "Bagan: Nomination Dossier for Inscription on the World Heritage List",
+      "publisher": "Republic of the Union of Myanmar, via UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/166328",
+      "accessed": "2026-12-29",
+      "supports": "The prince’s gift: his son, a dying king, the curse"
+    },
+    {
+      "title": "A decade on, critics decry Bagan facelift (Reuters)",
+      "publisher": "Oneindia",
+      "url": "https://www.oneindia.com/2006/11/14/a-decade-on-critics-decry-bagan-facelift-1163486287.html",
+      "accessed": "2026-12-29",
+      "supports": "Temple 2610: the foreman and the drawing"
+    },
+    {
+      "title": "A decade on, critics decry Bagan facelift (Reuters)",
+      "publisher": "Oneindia",
+      "url": "https://www.oneindia.com/2006/11/14/a-decade-on-critics-decry-bagan-facelift-1163486287.html",
+      "accessed": "2026-12-29",
+      "supports": "Temple 2610: the wall, the new temple, the family"
+    },
+    {
+      "title": "A decade on, critics decry Bagan facelift (Reuters)",
+      "publisher": "Oneindia",
+      "url": "https://www.oneindia.com/2006/11/14/a-decade-on-critics-decry-bagan-facelift-1163486287.html",
+      "accessed": "2026-12-29",
+      "supports": "Temple 2610: the foreman’s words"
+    },
+    {
+      "title": "A decade on, critics decry Bagan facelift (Reuters)",
+      "publisher": "Oneindia",
+      "url": "https://www.oneindia.com/2006/11/14/a-decade-on-critics-decry-bagan-facelift-1163486287.html",
+      "accessed": "2026-12-29",
+      "supports": "Temple 2610: the generals asked for donors"
+    },
+    {
+      "title": "Bagan: Nomination Dossier for Inscription on the World Heritage List",
+      "publisher": "Republic of the Union of Myanmar, via UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/166328",
+      "accessed": "2026-12-29",
+      "supports": "Temple 2610: how many were rebuilt"
+    },
+    {
+      "title": "A decade on, critics decry Bagan facelift (Reuters)",
+      "publisher": "Oneindia",
+      "url": "https://www.oneindia.com/2006/11/14/a-decade-on-critics-decry-bagan-facelift-1163486287.html",
+      "accessed": "2026-12-29",
+      "supports": "Ruin or gift: Pichard’s view"
+    },
+    {
+      "title": "A decade on, critics decry Bagan facelift (Reuters)",
+      "publisher": "Oneindia",
+      "url": "https://www.oneindia.com/2006/11/14/a-decade-on-critics-decry-bagan-facelift-1163486287.html",
+      "accessed": "2026-12-29",
+      "supports": "Ruin or gift: varied temples made alike"
+    },
+    {
+      "title": "A decade on, critics decry Bagan facelift (Reuters)",
+      "publisher": "Oneindia",
+      "url": "https://www.oneindia.com/2006/11/14/a-decade-on-critics-decry-bagan-facelift-1163486287.html",
+      "accessed": "2026-12-29",
+      "supports": "Ruin or gift: the hotel manager’s view"
+    },
+    {
+      "title": "Bagan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1588/",
+      "accessed": "2026-12-29",
+      "supports": "Ruin or gift: World Heritage in 2019"
+    },
+    {
+      "title": "Bagan: Nomination Dossier for Inscription on the World Heritage List",
+      "publisher": "Republic of the Union of Myanmar, via UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/166328",
+      "accessed": "2026-12-29",
+      "supports": "Ruin or gift: new buildings on rubble were conjectural"
+    },
+    {
+      "title": "Bagan: Nomination Dossier for Inscription on the World Heritage List",
+      "publisher": "Republic of the Union of Myanmar, via UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/166328",
+      "accessed": "2026-12-29",
+      "supports": "Ruin or gift: early inscriptions of rebuilding for merit"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://whc.unesco.org/include/tool_image_bootstrap.cfm?id=167976&gallery=site&id_site=1588",
+    "description": "UNESCO World Heritage gallery photograph of the Bagan monuments",
+    "creator": "Department of Archaeology and National Museum",
+    "credit": "© Department of Archaeology and National Museum, via UNESCO World Heritage Centre, CC BY-SA 4.0",
+    "accessed": "2026-11-30",
+    "restrictions": "Attribution to the copyright holder and share-alike on adapted copies if redistributed. The page also lists a separate Nomination File license that allows no derivatives."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000217-drawing.svg",
+    "description": "Three stupa silhouettes of different heights sit above one gently curving line."
+  },
+  "revision": 4
+}

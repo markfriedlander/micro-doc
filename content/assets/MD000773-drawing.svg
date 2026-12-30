@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 18H164V116H36Z"/>
+    <path d="M43 25H157V109H43Z" stroke-width="0.900"/>
+    <path d="M100 6L82 18M100 6L118 18" stroke-width="1"/>
+    <circle cx="100" cy="5" r="1.500" fill="currentColor"/>
+    <g stroke-dasharray="0.500 4" stroke-width="1.700">
+      <circle cx="78" cy="51" r="10.500"/>
+      <path d="M56 109V84C56 72 65 66 78 66C91 66 98 72 99 80"/>
+      <circle cx="122" cy="49" r="10.500"/>
+      <path d="M101 80C102 70 109 64 122 64C135 64 144 70 144 82V109"/>
+    </g>
+    <circle cx="86" cy="80" r="7.500"/>
+    <path d="M71 109V103C71 95 77 91 86 91C95 91 100 95 100 102V109"/>
+    <path d="M83 82.500C85 84.500 87 84.500 89 82.500"/>
+    <circle cx="115" cy="84" r="7"/>
+    <path d="M100 109V105C101 98 107 94.500 115 94.500C123 94.500 129 98 129 106V109"/>
+    <path d="M112 86.500C114 88.300 116 88.300 118 86.500"/>
+    <circle cx="83.300" cy="78.500" r="0.700" fill="currentColor"/>
+    <circle cx="88.700" cy="78.500" r="0.700" fill="currentColor"/>
+    <circle cx="112.400" cy="82.500" r="0.700" fill="currentColor"/>
+    <circle cx="117.600" cy="82.500" r="0.700" fill="currentColor"/>
+  </g>
+  <text x="101" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">MOM AND DAD</text>
+</svg>

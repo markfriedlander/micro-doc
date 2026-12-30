@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 62 h30 v22 q0 10 -10 10 h-10 q-10 0 -10 -10 z"/>
+    <path d="M60 68 q9 0 9 7 q0 7 -9 7"/>
+    <path d="M38 54 q-3 -5 0 -9 M46 54 q-3 -5 0 -9 M54 54 q-3 -5 0 -9"/>
+    <path d="M82 78 h34 m-6 -5 l6 5 l-6 5"/>
+    <circle cx="150" cy="56" r="6"/>
+    <path d="M150 62 v18 M150 68 q-9 4 -12 12 M150 68 q9 4 12 12 M132 92 q18 -14 36 0 M134 92 h32"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HABIT STACK</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27.9 56.0L35.1 56.7L42.2 57.5L49.4 58.2L56.6 59.0L63.8 59.8L71.0 60.5L78.2 61.3L85.5 62.1L92.7 62.9L100.0 63.8L107.3 64.6L114.6 65.4L121.9 66.2L129.2 67.0L136.6 67.8L143.9 68.6"/>
+    <path d="M48.1 52.3L55.4 51.6L62.8 51.0L70.1 50.5L77.4 49.9L84.7 49.3L92.0 48.8L99.3 48.3L106.5 47.9L113.8 47.4L121.0 47.0L128.2 46.6L135.4 46.2L142.6 45.9L149.8 45.6L156.9 45.3L164.1 45.0"/>
+    <path d="M23.9 79.7L31.6 80.4L39.2 81.0L46.9 81.5L54.6 82.1L62.3 82.7L70.0 83.2L77.7 83.7L85.5 84.1L93.2 84.6L101.0 85.0L108.8 85.4L116.6 85.8L124.4 86.1L132.2 86.4L140.1 86.7L147.9 87.0"/>
+    <path d="M143.9 68.6L164.1 45.0L168.1 63.4L147.9 87.0Z"/>
+    <path d="M48.1 52.3L27.9 56.0L23.9 79.7"/>
+    <path d="M44.1 76.0L51.9 75.3L59.8 74.5L67.6 73.8L75.4 73.0L83.2 72.2L91.0 71.5L98.8 70.7L106.5 69.9L114.3 69.1L122.0 68.2L129.7 67.4L137.4 66.6L145.1 65.8L152.8 65.0L160.4 64.2L168.1 63.4" stroke-width="0.8" stroke-dasharray="2 2.5"/>
+    <path d="M23.9 79.7L44.1 76.0L48.1 52.3" stroke-width="0.8" stroke-dasharray="2 2.5"/>
+    <path d="M54.6 82.1L56.6 59.0L77.4 49.9" stroke-width="0.8"/>
+    <path d="M85.5 84.1L85.5 62.1L106.5 47.9" stroke-width="0.8"/>
+    <path d="M116.6 85.8L114.6 65.4L135.4 46.2" stroke-width="0.8"/>
+    <path d="M20 58Q14 70 21 82"/><path d="M15.8 60.5L20 58L20.8 63"/>
+    <path d="M176 74Q182 62 175 50"/><path d="M179.2 52.5L175 50L174.2 55"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">TWIST THE BOX</text>
+</svg>

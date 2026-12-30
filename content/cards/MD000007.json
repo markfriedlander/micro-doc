@@ -1,0 +1,188 @@
+{
+  "id": "MD000007",
+  "format": 2,
+  "subject": {
+    "title": "Citizen Kane",
+    "canon_ref": "canon.txt:466 Citizen Kane (1941)"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1941",
+    "kind": "released",
+    "start": 1941,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A room with more than one story",
+  "turn": "Some of its deepest rooms were never filmed all at once.",
+  "body": "In *Citizen Kane*, Orson Welles makes you look in two directions at once. Deep focus keeps people near the camera and far away sharp in the same shot. The flashbacks ask you to do something similar in time, fitting separate glimpses together into a picture of one life.",
+  "story": [
+    {
+      "label": "The promise",
+      "text": "February 1941. In *American Cinematographer*, the film’s cameraman, Gregg Toland, explains the aim: an audience that feels “it was looking at reality, rather than merely at a movie.”\n\nSo most sets had ceilings, made of muslin, with microphones placed just above the cloth. Two people might talk a few feet from the lens while the action 30 or 40 feet behind them stayed sharp too."
+    },
+    {
+      "label": "The join",
+      "text": "Toland thanks the special effects staff for “by no means an inconsiderable assignment.” He doesn’t say what it included.\n\nIn one shot, a glass stands close to us while a man enters far behind it. Near and far were filmed separately, says director William Friedkin, then combined. Film historian David Bordwell lists other tricks, such as back-projection and double exposure. None of it was publicized then.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000007-b2.svg",
+        "description": "Two separate frames, one with a glass, one with a man in a far doorway, joined by dotted lines into a single frame that holds both. A schematic, not a copy of the shot."
+      }
+    }
+  ],
+  "meaning": "Seen this way, some of the film’s depth works like its story: separate pieces, made at different moments, fitted together so well that we take them for one room, or one man.",
+  "closing": "Watch the back of the room while someone speaks in front.",
+  "related": [
+    {
+      "id": "MD000101",
+      "why": "A life pieced together from several tellers' flashbacks"
+    },
+    {
+      "id": "MD000105",
+      "why": "Fake newsreels: Kane's mock March of Time, Gump spliced into real footage"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Realism for Citizen Kane, by Gregg Toland (1941)",
+      "url": "https://theasc.com/articles/realism-for-citizen-kane"
+    },
+    {
+      "kind": "read",
+      "title": "Kane at 75, by David Bordwell",
+      "url": "https://www.davidbordwell.net/blog/2016/05/06/welles-at-101-kane-at-75-or-thereabouts/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Realism for Citizen Kane, by Gregg Toland (February 1941)",
+      "publisher": "American Cinematographer",
+      "url": "https://theasc.com/articles/realism-for-citizen-kane",
+      "accessed": "2026-12-27",
+      "supports": "The promise: the aim"
+    },
+    {
+      "title": "Realism for Citizen Kane, by Gregg Toland (February 1941)",
+      "publisher": "American Cinematographer",
+      "url": "https://theasc.com/articles/realism-for-citizen-kane",
+      "accessed": "2026-12-27",
+      "supports": "The promise: most sets had ceilings"
+    },
+    {
+      "title": "Realism for Citizen Kane, by Gregg Toland (February 1941)",
+      "publisher": "American Cinematographer",
+      "url": "https://theasc.com/articles/realism-for-citizen-kane",
+      "accessed": "2026-12-27",
+      "supports": "The promise: muslin ceilings with microphones above"
+    },
+    {
+      "title": "Realism for Citizen Kane, by Gregg Toland (February 1941)",
+      "publisher": "American Cinematographer",
+      "url": "https://theasc.com/articles/realism-for-citizen-kane",
+      "accessed": "2026-12-27",
+      "supports": "The promise: two people near the lens, action 30 or 40 feet away, both sharp"
+    },
+    {
+      "title": "Realism for Citizen Kane, by Gregg Toland (February 1941)",
+      "publisher": "American Cinematographer",
+      "url": "https://theasc.com/articles/realism-for-citizen-kane",
+      "accessed": "2026-12-27",
+      "supports": "The promise: the article’s date"
+    },
+    {
+      "title": "Realism for Citizen Kane, by Gregg Toland (February 1941)",
+      "publisher": "American Cinematographer",
+      "url": "https://theasc.com/articles/realism-for-citizen-kane",
+      "accessed": "2026-12-27",
+      "supports": "The join: Toland’s thanks to the effects staff"
+    },
+    {
+      "title": "Welles at 101, KANE at 75 or thereabouts",
+      "publisher": "Observations on film art (David Bordwell)",
+      "url": "https://www.davidbordwell.net/blog/2016/05/06/welles-at-101-kane-at-75-or-thereabouts/",
+      "accessed": "2026-12-27",
+      "supports": "Turn: many of the deepest shots were made with special effects"
+    },
+    {
+      "title": "Foreground, background, playground",
+      "publisher": "Observations on film art (David Bordwell)",
+      "url": "https://www.davidbordwell.net/blog/2010/03/30/foreground-background-playground/",
+      "accessed": "2026-12-27",
+      "supports": "The join: back-projection, double exposure and other effects, not publicized at the time"
+    },
+    {
+      "title": "Greatness in the Making (William Friedkin on Citizen Kane)",
+      "publisher": "DGA Quarterly",
+      "url": "https://www.dga.org/craft/dgaq/issues/1203-summer-2012/screening-room-william-friedkin",
+      "accessed": "2026-12-27",
+      "supports": "The join: the glass near, a man entering behind it, all sharp"
+    },
+    {
+      "title": "Greatness in the Making (William Friedkin on Citizen Kane)",
+      "publisher": "DGA Quarterly",
+      "url": "https://www.dga.org/craft/dgaq/issues/1203-summer-2012/screening-room-william-friedkin",
+      "accessed": "2026-12-27",
+      "supports": "The join: near and far filmed separately, then combined (Friedkin)"
+    },
+    {
+      "title": "Citizen Kane (1941)",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/film/f4c92833-af39-5cd6-a41e-8df5933d0dc1/citizen-kane",
+      "accessed": "2026-12-27",
+      "supports": "Body: deep focus keeps foreground and background sharp"
+    },
+    {
+      "title": "Citizen Kane (1941)",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/film/f4c92833-af39-5cd6-a41e-8df5933d0dc1/citizen-kane",
+      "accessed": "2026-12-27",
+      "supports": "Body: the story is told out of order"
+    },
+    {
+      "title": "Film Notes: CITIZEN KANE",
+      "publisher": "Yale University Library",
+      "url": "https://web.library.yale.edu/film/notes/fn00082",
+      "accessed": "2026-12-27",
+      "supports": "Body: flashbacks and deep focus"
+    },
+    {
+      "title": "Film Notes: CITIZEN KANE",
+      "publisher": "Yale University Library",
+      "url": "https://web.library.yale.edu/film/notes/fn00082",
+      "accessed": "2026-12-27",
+      "supports": "Turn and meaning: optical printing helped make many deep-focus images"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File%3ACitizen_Kane_poster%2C_1941_%28Style_A%29.jpg",
+    "description": "Original Style A theatrical poster for Citizen Kane (1941)",
+    "credit": "RKO Radio Pictures — Original Style A theatrical poster for Citizen Kane (1941)"
+  },
+  "drawing": {
+    "file": "MD000007-drawing.svg",
+    "description": "A foreground head and shoulders beside a room drawn in deep perspective, a tiny figure standing sharp against the back wall."
+  },
+  "revision": 4,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
+}

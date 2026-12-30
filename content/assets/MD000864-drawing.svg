@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 32V104M84 32V104M114 32V104M142 32V104"/>
+    <path d="M14 32V104" stroke-width="2.4"/>
+    <path d="M14 50H188M14 62H188M14 74H188M14 86H188" stroke-width="0.8"/>
+    <path d="M14 38H98M14 98H35"/>
+    <path d="M98 38C125.0 33 161.0 33 188 38M98 38C125.0 43 161.0 43 188 38M35 98C80.9 92 142.1 92 188 98M35 98C80.9 104 142.1 104 188 98" stroke-width="1.1"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="98" cy="38" r="4.6"/>
+    <circle cx="35" cy="98" r="4.600"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">TWO NOTES</text>
+</svg>

@@ -1,0 +1,219 @@
+{
+  "id": "MD000558",
+  "subject": {
+    "title": "The Grapes of Wrath (1940)",
+    "canon_ref": "canon.txt:488 The Grapes of Wrath (1940)"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1940",
+    "kind": "released",
+    "start": 1940,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Henry Fonda holds a candle. A wire runs through his jacket.",
+  "turn": "Why did Steinbeck say it looked and felt like a documentary?",
+  "body": "John Ford’s film of *The Grapes of Wrath* follows the Joads, driven off their Oklahoma farm, west toward California. Much of it was shot on a studio lot. Yet John Steinbeck, shown it before release, wrote that it “looks and feels like a documentary film.”",
+  "story": [
+    {
+      "label": "In blackness",
+      "text": "There was nothing beautiful to photograph, Ford recalled. He told his cameraman, Gregg Toland: “Part of it will be in blackness, but let’s photograph it.”\n\nIn a dark farmhouse, three faces seem lit by one candle. A real flame was too weak for the film stock of the day. So hidden spotlights did the work, and Fonda’s candle concealed a small lamp, fed by the wire in his jacket."
+    },
+    {
+      "label": "The real road",
+      "text": "Ford and Toland had studied the photographers of the Depression, Dorothea Lange among them.\n\nA second crew drove the migrants’ own route through Oklahoma, Texas, New Mexico and Arizona, filming doubles of the Joads from far off. Reportedly it paid carloads of people who really were making the trek, five dollars apiece, to roll along beside the Joads’ truck.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000558-b2.jpg",
+        "description": "Not from the film: Dorothea Lange’s photograph Toward Los Angeles, California, March 1937. Two men walk a roadside with their bags, past a billboard that says: Next time, try the train. Relax.",
+        "creator": "Dorothea Lange",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Toward_Los_Angeles,_CA_8b31801u_original.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Toward_Los_Angeles%2C_CA_8b31801u_original.jpg",
+        "license": "Public domain (work of the U.S. federal government)",
+        "credit": "Dorothea Lange, Farm Security Administration, 1937; Library of Congress, via Wikimedia Commons",
+        "accessed": "2026-12-21",
+        "modifications": "downscaled from 4463 × 4699 to 2000 px on the long edge with sips; no crop",
+        "restrictions": null,
+        "sha256": "4e5ee019f798321b43c22ddab8c88977bae67bebcf66b580f3a5698d940ea26d",
+        "bytes": 824586,
+        "width": 1899,
+        "height": 2000
+      }
+    }
+  ],
+  "closing": "Watch for the long drive into the camp: you see what the family sees.",
+  "related": [
+    {
+      "id": "MD000007",
+      "why": "Gregg Toland’s camera again, a year later"
+    },
+    {
+      "id": "MD000097",
+      "why": "Steinbeck on two farm hands and the place they dream of"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "The camp manager behind Steinbeck’s novel (National Archives)",
+      "url": "https://www.archives.gov/publications/prologue/2008/winter/grapes.html"
+    },
+    {
+      "kind": "read",
+      "title": "Gregg Toland on giving each film its own look (Documentary News Letter)",
+      "url": "https://lantern.mediahist.org/catalog/docum68film_0224"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Grapes of Wrath, Retrospective 2014",
+      "publisher": "Berlin International Film Festival",
+      "url": "https://www.berlinale.de/en/2014/programme/20143113.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: the Joads, driven off their land; The film’s year"
+    },
+    {
+      "title": "The Grapes of Wrath, Retrospective 2014",
+      "publisher": "Berlin International Film Festival",
+      "url": "https://www.berlinale.de/en/2014/programme/20143113.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: west to California"
+    },
+    {
+      "title": "The Grapes of Wrath, Retrospective 2014",
+      "publisher": "Berlin International Film Festival",
+      "url": "https://www.berlinale.de/en/2014/programme/20143113.html",
+      "accessed": "2026-12-21",
+      "supports": "In blackness: Ford’s recollection"
+    },
+    {
+      "title": "The Grapes of Wrath, Retrospective 2014",
+      "publisher": "Berlin International Film Festival",
+      "url": "https://www.berlinale.de/en/2014/programme/20143113.html",
+      "accessed": "2026-12-21",
+      "supports": "In blackness: what Ford told Toland"
+    },
+    {
+      "title": "The Grapes of Wrath: film series notes",
+      "publisher": "Hallie Ford Museum of Art, Willamette University",
+      "url": "https://hfma.willamette.edu/pdf/2020/rb2.gow.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Turn, body: Steinbeck’s verdict, before release"
+    },
+    {
+      "title": "The Grapes of Wrath: film series notes",
+      "publisher": "Hallie Ford Museum of Art, Willamette University",
+      "url": "https://hfma.willamette.edu/pdf/2020/rb2.gow.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Turn, body: the documentary look"
+    },
+    {
+      "title": "The Grapes of Wrath: film series notes",
+      "publisher": "Hallie Ford Museum of Art, Willamette University",
+      "url": "https://hfma.willamette.edu/pdf/2020/rb2.gow.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Headline, In blackness: the candle, the lamp and the wire"
+    },
+    {
+      "title": "The Grapes of Wrath: film series notes",
+      "publisher": "Hallie Ford Museum of Art, Willamette University",
+      "url": "https://hfma.willamette.edu/pdf/2020/rb2.gow.pdf",
+      "accessed": "2026-12-21",
+      "supports": "In blackness: one candle, apparently"
+    },
+    {
+      "title": "The Grapes of Wrath: film series notes",
+      "publisher": "Hallie Ford Museum of Art, Willamette University",
+      "url": "https://hfma.willamette.edu/pdf/2020/rb2.gow.pdf",
+      "accessed": "2026-12-21",
+      "supports": "In blackness: a flame was too weak"
+    },
+    {
+      "title": "The Grapes of Wrath: film series notes",
+      "publisher": "Hallie Ford Museum of Art, Willamette University",
+      "url": "https://hfma.willamette.edu/pdf/2020/rb2.gow.pdf",
+      "accessed": "2026-12-21",
+      "supports": "In blackness: hidden spotlights"
+    },
+    {
+      "title": "The Grapes of Wrath: film series notes",
+      "publisher": "Hallie Ford Museum of Art, Willamette University",
+      "url": "https://hfma.willamette.edu/pdf/2020/rb2.gow.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The real road: the photographers"
+    },
+    {
+      "title": "Behind the Camera: The Grapes of Wrath, by Rob Nixon",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/220765/behind-the-camera-the-grapes-of-wrath",
+      "accessed": "2026-12-21",
+      "supports": "Body, The real road: the studio lot; the second unit’s route"
+    },
+    {
+      "title": "Behind the Camera: The Grapes of Wrath, by Rob Nixon",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/220765/behind-the-camera-the-grapes-of-wrath",
+      "accessed": "2026-12-21",
+      "supports": "The real road: doubles"
+    },
+    {
+      "title": "Behind the Camera: The Grapes of Wrath, by Rob Nixon",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/220765/behind-the-camera-the-grapes-of-wrath",
+      "accessed": "2026-12-21",
+      "supports": "The real road: the paid carloads"
+    },
+    {
+      "title": "Documentary News Letter (1947–1949): Gregg Toland, Film-Maker, by Lester Koenig",
+      "publisher": "Media History Digital Library (Lantern)",
+      "url": "https://lantern.mediahist.org/catalog/docum68film_0224",
+      "accessed": "2026-12-21",
+      "supports": "Closing: Toland on the shot from the car"
+    },
+    {
+      "title": "Documentary News Letter (1947–1949): Gregg Toland, Film-Maker, by Lester Koenig",
+      "publisher": "Media History Digital Library (Lantern)",
+      "url": "https://lantern.mediahist.org/catalog/docum68film_0224",
+      "accessed": "2026-12-21",
+      "supports": "Drawing and In blackness: Toland on his low-key effects"
+    },
+    {
+      "title": "Archival Vintages for The Grapes of Wrath, by Daniel Nealand",
+      "publisher": "U.S. National Archives, Prologue Magazine",
+      "url": "https://www.archives.gov/publications/prologue/2008/winter/grapes.html",
+      "accessed": "2026-12-21",
+      "supports": "The film’s year and director"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:The_Grapes_of_Wrath_(1940_poster).jpg",
+    "description": "The film’s 1940 poster: the title in red above six of the cast in worn clothes, standing in front of a small house and a loaded truck.",
+    "credit": "Twentieth Century-Fox, 1940; scan by Heritage Auctions, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000558-drawing.svg",
+    "description": "A man in a flat cap holds up a candle. On the side facing him a little lamp shines out, and a dotted wire runs from it down through his sleeve. Labelled: By candlelight."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

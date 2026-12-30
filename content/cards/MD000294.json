@@ -1,0 +1,192 @@
+{
+  "id": "MD000294",
+  "subject": {
+    "title": "Buzz Aldrin",
+    "canon_ref": "commissioned:apollo-11-constellation:2026-12-03"
+  },
+  "kind": "person",
+  "category": "History",
+  "date": {
+    "display": "1966",
+    "kind": "event",
+    "start": 1966,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Buzz Aldrin rehearsed a spacewalk in a pool",
+  "turn": "To work with his hands, he needed somewhere to put his feet.",
+  "body": "Before Buzz Aldrin walked on the Moon, he helped solve a problem in Earth orbit. On Gemini XII he used handrails to get around, then anchored his feet and waist to work. He learned the motions in a pool, wearing a suit weighted to hover underwater.",
+  "story": [
+    {
+      "label": "Half a minute",
+      "text": "Through Gemini XI, NASA trained spacewalkers in an airplane that flew arcs. Each dive offered up to thirty seconds of weightlessness, then the plane climbed and the astronaut could rest. Earlier crews had struggled with fatigue outside the spacecraft. Aldrin needed somewhere to practice the work for longer at a stretch."
+    },
+    {
+      "label": "The pool",
+      "text": "Aldrin was already a scuba diver. In a pool near Baltimore he wore a suit weighted so he would neither rise nor sink. A mock Gemini gave him something to work on. Some sessions ran over two hours. One thing he practiced was putting a handrail between Gemini and its docking target."
+    },
+    {
+      "label": "The overshoes",
+      "text": "In orbit, Aldrin moved to the back of Gemini XII, put his feet into overshoe restraints and attached tethers at his waist. Now he could tighten bolts and cut cables. NASA said the waist tether and handholds let him turn wrenches “without undue effort.”"
+    },
+    {
+      "label": "Between jobs",
+      "text": "Aldrin remembered taking a short rest between groups of tasks and looking for Earth. The tiny pauses were part of a day’s work outside the spacecraft. When he later flew [Apollo 11](MD000018) as lunar module pilot, going outside meant stepping onto solid ground. On Gemini XII, he had brought his footing with him."
+    }
+  ],
+  "meaning": "In a photograph, an astronaut floating free looks at ease. Aldrin’s work suggests looking for the handrail, the tether and the place for his feet. Those are what give his hands something to do.",
+  "closing": "Why can a pair of footholds do more for a spacewalker than a stronger grip?",
+  "related": [
+    {
+      "id": "MD000018",
+      "why": "The mission that joined these stories."
+    },
+    {
+      "id": "MD000292",
+      "why": "The craft that flew between lunar orbit and the surface."
+    },
+    {
+      "id": "MD000293",
+      "why": "The commander who made the first step."
+    },
+    {
+      "id": "MD000295",
+      "why": "The pilot and capsule that stayed in lunar orbit."
+    },
+    {
+      "id": "MD000296",
+      "why": "The three-stage rocket that sent Apollo toward the Moon."
+    },
+    {
+      "id": "MD000297",
+      "why": "The landing site and the traces left there."
+    },
+    {
+      "id": "MD000298",
+      "why": "The computer that guided Apollo through flight."
+    },
+    {
+      "id": "MD000299",
+      "why": "The rivalry that gave the Moon landing a deadline."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Half a minute: aircraft training and fatigue"
+    },
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "Half a minute: the training bouts did not reflect the fatigue crews experienced"
+    },
+    {
+      "title": "Interview with Buzz Aldrin, September 27, 2003",
+      "publisher": "Society of Experimental Test Pilots",
+      "url": "https://www.setp.org/images/Aldrin_Buzz_September_27_2003-1.pdf",
+      "accessed": "2026-12-03",
+      "supports": "The pool: Aldrin had scuba experience"
+    },
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "The pool: weighting the suit for neutral buoyancy"
+    },
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "The pool: mockup and session length"
+    },
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "The pool and cover photo: handrail practice"
+    },
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "The overshoes: foot and waist restraints"
+    },
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "The overshoes: tasks with restraints"
+    },
+    {
+      "title": "Interview with Buzz Aldrin, September 27, 2003",
+      "publisher": "Society of Experimental Test Pilots",
+      "url": "https://www.setp.org/images/Aldrin_Buzz_September_27_2003-1.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Between jobs: Aldrin’s recollection of breaks and looking for Earth"
+    },
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Between jobs: Apollo 11 lunar module pilot"
+    },
+    {
+      "title": "Gemini XII Crew Masters the Challenges of Spacewalks",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+      "accessed": "2026-12-03",
+      "supports": "The overshoes: handholds and waist tether let the spacewalker turn wrenches"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000294.jpg",
+    "render": "original",
+    "description": "Buzz Aldrin practices fitting a telescoping handrail on a submerged Gemini mockup.",
+    "creator": "NASA (S66-54934)",
+    "source_page": "https://www.nasa.gov/missions/gemini/gemini-xii-crew-masters-the-challenges-of-spacewalks/",
+    "file_url": "https://www.nasa.gov/wp-content/uploads/2016/10/3-s66-54934b.jpg",
+    "license": "Public domain (NASA photograph)",
+    "credit": "NASA (S66-54934)",
+    "accessed": "2026-12-03",
+    "modifications": "Downscaled from 3864×2742 to 2000 px long edge with sips, no crop.",
+    "restrictions": null,
+    "sha256": "ec31ce0e01dd094186c87756c2fd40c00f0cfa0922bc5964b475dc056c01d208",
+    "bytes": 817172,
+    "width": 2000,
+    "height": 1419
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000294-drawing.svg",
+    "description": "Two space boots tucked into fixed overshoes on a work platform, with a loose tether above."
+  },
+  "constellations": [
+    {
+      "id": "apollo-11",
+      "name": "Apollo 11"
+    }
+  ],
+  "revision": 2
+}

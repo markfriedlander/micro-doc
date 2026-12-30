@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 122h172"/>
+    <path d="M30 130h26M80 130h40M146 130h22" stroke-width="1"/>
+    <path d="M74 60c10-6 30-4 42-6 8-2 14-12 20-22l3-8 4 6c6 3 12 11 18 19 2 4-1 8-5 8-4 0-7-3-11-4-3 6-5 12-7 20-1 6-3 10-5 13l-1 26 2 8h-10l-1-8-2-22c-12 3-24 3-34 0l-4 10 2 12 2 8H77l-2-9-3-14c-4-8-5-26 2-37z"/>
+    <path d="M84 98l-5 14 1 8M126 88l-3 20v12" stroke-width="1"/>
+    <path d="M74 61c-8 3-10 16-7 30"/>
+    <path d="M136 33c-6 4-12 12-15 20" stroke-width="1"/>
+    <path d="M126 48c4 8 8 14 13 20" />
+    <circle cx="148" cy="41" r="1.1" fill="currentColor" stroke="none"/>
+    <circle cx="37" cy="93" r="4"/>
+    <path d="M37 97v12M37 109l-4 13M37 109l5 13M37 101l8-6M37 101l-5 6"/>
+    <path d="M45 95l8-17c4-6 9-7 13-3" stroke-width="1"/>
+  </g>
+  <text x="100" y="143" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STRENGTH</text>
+</svg>

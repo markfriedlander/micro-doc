@@ -1,0 +1,217 @@
+{
+  "id": "MD000205",
+  "subject": {
+    "title": "Primavera — Sandro Botticelli",
+    "canon_ref": "canon.txt:773"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "c. 1480",
+    "kind": "painted",
+    "start": 1480,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Look down at the flowers",
+  "turn": "In 1944 it was “found.” Its keeper said it was never lost.",
+  "body": "In Sandro Botticelli’s *Primavera*, Venus stands in a grove of orange and laurel trees. The plants are painted with such care that the Uffizi counts at least forty-two identifiable species. You can spend a long time with the gods, then discover a second painting down at their feet.",
+  "story": [
+    {
+      "label": "Useless canvases",
+      "text": "November 1942. Florence is hiding its art in the countryside, and the castle of Montegufoni takes in more than 200 pictures. The custodian, Guido Masti, signs for them. One is *Primavera*.\n\nJuly 1944. German paratroopers move in and want to burn “those useless canvases.” As his grandson tells it, Masti refuses, helped by flasks of good local wine and the owner’s cherry brandy. There is no fire."
+    },
+    {
+      "label": "The shout",
+      "text": "Days later the BBC’s Wynford Vaughan Thomas comes in for a better view of the battle, with the novelist Eric Linklater. In the main room, beside refugees’ straw mattresses, “I gave a shout,” he reported, “as I realized I was looking at Botticelli’s Primavera.”\n\nLinklater found a moment alone with it. “Standing tiptoe I was tall enough,” he wrote. He kissed Venus, the flowery girl and one of the Graces."
+    },
+    {
+      "label": "Never lost",
+      "text": "The news went around the world. Masti used to get very angry, his grandson remembers, when people spoke of the pictures being “found.” They had never been lost, he said. They were in his care.\n\nIn 1945 they all went home. Only one had been damaged: a round Ghirlandaio that the soldiers had used as a table for their drinks."
+    }
+  ],
+  "closing": "Let your eye wander through the grass, as if you had it to yourself.",
+  "related": [
+    {
+      "id": "MD000307",
+      "why": "Botticelli’s other great Venus. Vasari described the two pictures together."
+    },
+    {
+      "id": "MD000122",
+      "why": "Botticelli also sat on the committee that placed David"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "italian-renaissance",
+      "name": "The Italian Renaissance"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Linklater’s son on the find, and the kisses (The Spectator)",
+      "url": "https://spectator.co.uk/?p=197103"
+    },
+    {
+      "kind": "read",
+      "title": "The first news of the find, August 1944 (Time)",
+      "url": "https://time.com/archive/6898030/art-the-flowers-of-florence"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Spring by Botticelli",
+      "publisher": "Uffizi Galleries",
+      "url": "https://www.uffizi.it/en/artworks/botticelli-spring",
+      "accessed": "2026-12-29",
+      "supports": "Date"
+    },
+    {
+      "title": "Spring by Botticelli",
+      "publisher": "Uffizi Galleries",
+      "url": "https://www.uffizi.it/en/artworks/botticelli-spring",
+      "accessed": "2026-12-29",
+      "supports": "Body: the grove of orange and laurel; Venus at the centre"
+    },
+    {
+      "title": "Spring by Botticelli",
+      "publisher": "Uffizi Galleries",
+      "url": "https://www.uffizi.it/en/artworks/botticelli-spring",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: forty-two species, painted with care"
+    },
+    {
+      "title": "L’arte della Resistenza: la storia di Guido Masti",
+      "publisher": "Memorie di Resistenza fiorentina, City of Florence",
+      "url": "https://memoriediresistenza.comune.fi.it/system/files/2026-07/Arte%20e%20Resistenza.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Useless canvases: the pictures arrive in November 1942, and Masti signs for them"
+    },
+    {
+      "title": "Spring by Botticelli",
+      "publisher": "Uffizi Galleries",
+      "url": "https://www.uffizi.it/en/artworks/botticelli-spring",
+      "accessed": "2026-12-29",
+      "supports": "Related: Vasari describes the two together"
+    },
+    {
+      "title": "Florentine Art Under Fire, by Frederick Hartt",
+      "publisher": "Princeton University Press, 1949 (Internet Archive)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.106429/2015.106429.Florentine-Art-Under-Fire_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Useless canvases: more than 200 pictures"
+    },
+    {
+      "title": "Anni ’40: la Primavera del Botticelli fu custodita a Montegufoni",
+      "publisher": "La Nazione",
+      "url": "https://www.lanazione.it/empoli/cronaca/tesori-arte-9bfa5cc8",
+      "accessed": "2026-12-29",
+      "supports": "Useless canvases: Masti’s charge included Primavera"
+    },
+    {
+      "title": "L’arte della Resistenza: la storia di Guido Masti",
+      "publisher": "Memorie di Resistenza fiorentina, City of Florence",
+      "url": "https://memoriediresistenza.comune.fi.it/system/files/2026-07/Arte%20e%20Resistenza.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Useless canvases: the paratroopers, July 1944"
+    },
+    {
+      "title": "Anni ’40: la Primavera del Botticelli fu custodita a Montegufoni",
+      "publisher": "La Nazione",
+      "url": "https://www.lanazione.it/empoli/cronaca/tesori-arte-9bfa5cc8",
+      "accessed": "2026-12-29",
+      "supports": "Useless canvases: the threat, the wine and the cherry brandy, in his grandson’s words"
+    },
+    {
+      "title": "Art: The Flowers of Florence (14 August 1944)",
+      "publisher": "Time",
+      "url": "https://time.com/archive/6898030/art-the-flowers-of-florence",
+      "accessed": "2026-12-29",
+      "supports": "The shout: a better view of the battle"
+    },
+    {
+      "title": "Art: The Flowers of Florence (14 August 1944)",
+      "publisher": "Time",
+      "url": "https://time.com/archive/6898030/art-the-flowers-of-florence",
+      "accessed": "2026-12-29",
+      "supports": "The shout: the BBC report"
+    },
+    {
+      "title": "Florentine Art Under Fire, by Frederick Hartt",
+      "publisher": "Princeton University Press, 1949 (Internet Archive)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.106429/2015.106429.Florentine-Art-Under-Fire_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The shout: who they were"
+    },
+    {
+      "title": "Saving Italy, by Robert M. Edsel: a review by Andro Linklater",
+      "publisher": "The Spectator",
+      "url": "https://spectator.co.uk/?p=197103",
+      "accessed": "2026-12-29",
+      "supports": "The shout: Linklater’s kisses, in his own words"
+    },
+    {
+      "title": "L’arte della Resistenza: la storia di Guido Masti",
+      "publisher": "Memorie di Resistenza fiorentina, City of Florence",
+      "url": "https://memoriediresistenza.comune.fi.it/system/files/2026-07/Arte%20e%20Resistenza.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The shout: the date"
+    },
+    {
+      "title": "L’arte della Resistenza: la storia di Guido Masti",
+      "publisher": "Memorie di Resistenza fiorentina, City of Florence",
+      "url": "https://memoriediresistenza.comune.fi.it/system/files/2026-07/Arte%20e%20Resistenza.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Never lost: the news went around the world"
+    },
+    {
+      "title": "L’arte della Resistenza: la storia di Guido Masti",
+      "publisher": "Memorie di Resistenza fiorentina, City of Florence",
+      "url": "https://memoriediresistenza.comune.fi.it/system/files/2026-07/Arte%20e%20Resistenza.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Never lost: Masti’s anger, in his grandson’s words"
+    },
+    {
+      "title": "L’arte della Resistenza: la storia di Guido Masti",
+      "publisher": "Memorie di Resistenza fiorentina, City of Florence",
+      "url": "https://memoriediresistenza.comune.fi.it/system/files/2026-07/Arte%20e%20Resistenza.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Never lost: all returned in 1945, one damaged"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000205.jpg",
+    "render": "original",
+    "description": "Primavera by Sandro Botticelli, Uffizi Galleries.",
+    "creator": "Sandro Botticelli",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Botticelli-primavera.jpg",
+    "license": "Public Domain Mark 1.0 on Wikimedia Commons",
+    "credit": "Sandro Botticelli, Primavera, Uffizi Galleries",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to 2000 pixels on the long edge; no crop.",
+    "restrictions": null,
+    "sha256": "af95aaf00f3b353e72fa76616026a2f6be2b93450cb2f1621239dc769d6fc831",
+    "bytes": 1208014,
+    "width": 2000,
+    "height": 1314
+  },
+  "drawing": {
+    "file": "MD000205-drawing.svg",
+    "description": "Three different flowers growing at the edge of a painted lawn."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

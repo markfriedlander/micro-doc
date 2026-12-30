@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M94 70V40L124 18L154 40V70Z" stroke-width="1" stroke-dasharray="1.500 4"/>
+    <path d="M116 70V54H132V70" stroke-width="1" stroke-dasharray="1.500 4"/>
+    <path d="M14 122Q100 114 186 122"/>
+    <circle cx="56" cy="88" r="5"/>
+    <path d="M51 86c1-6 9-6 10-1M51 86l-5 6M54 93l-3 14h12l-5-14M54 107v11M60 107v11M53 96l-6 7M59 96l8 4"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="94" cy="70" r="2"/><circle cx="94" cy="40" r="2.200"/><circle cx="124" cy="18" r="2.600"/><circle cx="154" cy="40" r="2.200"/><circle cx="154" cy="70" r="2"/>
+    <circle cx="116" cy="54" r="1.500"/><circle cx="132" cy="54" r="1.500"/><circle cx="116" cy="70" r="1.500"/><circle cx="132" cy="70" r="1.500"/>
+    <circle cx="30" cy="30" r="1"/><circle cx="62" cy="46" r="1"/><circle cx="176" cy="22" r="1"/><circle cx="180" cy="62" r="1"/><circle cx="72" cy="20" r="1"/><circle cx="24" cy="66" r="1"/>
+  </g>
+  <text x="100" y="139" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ALREADY WRITTEN</text>
+</svg>

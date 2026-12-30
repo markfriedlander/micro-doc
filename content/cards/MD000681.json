@@ -1,0 +1,303 @@
+{
+  "id": "MD000681",
+  "subject": {
+    "title": "Great Depression (1929)",
+    "canon_ref": "canon.txt:1021"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1929–41",
+    "kind": "event",
+    "start": 1929,
+    "end": 1941,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "In March 1933, people lined up to give banks their money.",
+  "turn": "How do you end a fear that comes true when everyone shares it?",
+  "body": "The 1929 crash is the famous part. But a year later recovery seemed close, until waves of bank runs helped turn a recession into the Great Depression. In 1933 a new president shut every bank for a week, then went on the radio and explained how a bank works.",
+  "story": [
+    {
+      "label": "The crash",
+      "text": "Late October 1929. On Monday, the Dow stock average falls nearly 13 percent; on Tuesday, nearly 12. The New York Fed rushes help to the city’s banks, and they stay open.\n\nThe crash does harm. People lose savings, fear for their jobs and buy less. Yet by the fall of 1930, the Federal Reserve’s own history says, recovery seemed close. Then, that November, came a wave of bank failures."
+    },
+    {
+      "label": "The Bronx",
+      "text": "December 1930. As the *New York Times* reported it, a small merchant in the Bronx asked a bank branch to sell his shares in the bank. Advised to keep them, he went off and told people it had refused. Within hours a crowd was outside.\n\nBut the bank really was in trouble: a merger had fallen through. On December 11 the Bank of United States closed."
+    },
+    {
+      "label": "True if shared",
+      "text": "A bank puts most of your money to work and keeps only a little as cash. If everyone wants cash at once, even a sound bank can run short. The fear makes itself true.\n\nPeople hid cash and banks lent less. The nation’s money supply fell by nearly 30 percent. Prices sank, debts weighed more, firms failed. In 1933 about one worker in four had no job."
+    },
+    {
+      "label": "The radio",
+      "text": "Sunday evening, March 12, 1933. Franklin Roosevelt has been president for eight days. By his order, the banks have been shut all week.\n\nHe talks on the radio for fifteen minutes, starting with what banks do with money. Sound banks start reopening tomorrow. “I can assure you, my friends, that it is safer to keep your money in a reopened bank than it is to keep it under the mattress.”"
+    },
+    {
+      "label": "The other line",
+      "text": "On Monday, depositors stood in line to put their cash back. By the end of the month two-thirds of what had been hoarded in the panic had returned.\n\nIt took more than a good talk. A new law helped the Federal Reserve supply reopened banks with cash. People read that as a guarantee, the economist William Silber argues, and so they believed the president."
+    }
+  ],
+  "meaning": "The Depression was not over. By the Fed’s reckoning it lasted until 1941. But the downturn had touched bottom, and the runs that had plagued it were ended.",
+  "closing": "What else comes true only because enough people fear it?",
+  "related": [
+    {
+      "id": "MD000622",
+      "why": "Steinbeck’s novel of a family on the road in the same decade."
+    },
+    {
+      "id": "MD000558",
+      "why": "The film of it: the Depression as faces and candlelight."
+    }
+  ],
+  "links": [
+    {
+      "kind": "listen",
+      "title": "Hear the first Fireside Chat, March 12, 1933 (Miller Center)",
+      "url": "https://millercenter.org/the-presidency/presidential-speeches/march-12-1933-fireside-chat-1-banking-crisis"
+    },
+    {
+      "kind": "read",
+      "title": "Why Did FDR’s Bank Holiday Succeed? (William L. Silber, New York Fed)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/epr/09v15n1/0907silb.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Great Depression",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/great-depression",
+      "accessed": "2026-12-27",
+      "supports": "Meaning, date: 1929 to 1941"
+    },
+    {
+      "title": "The Great Depression",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/great-depression",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the downturn hit bottom in March 1933"
+    },
+    {
+      "title": "The Great Depression",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/great-depression",
+      "accessed": "2026-12-27",
+      "supports": "True if shared: money supply"
+    },
+    {
+      "title": "The Great Depression",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/great-depression",
+      "accessed": "2026-12-27",
+      "supports": "True if shared: prices, debts, failures"
+    },
+    {
+      "title": "Stock Market Crash of 1929",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+      "accessed": "2026-12-27",
+      "supports": "The crash: Monday and Tuesday"
+    },
+    {
+      "title": "Stock Market Crash of 1929",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+      "accessed": "2026-12-27",
+      "supports": "The crash: the New York Fed kept the city’s banks open"
+    },
+    {
+      "title": "Stock Market Crash of 1929",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+      "accessed": "2026-12-27",
+      "supports": "The crash: savings, jobs, less buying"
+    },
+    {
+      "title": "Stock Market Crash of 1929",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+      "accessed": "2026-12-27",
+      "supports": "The crash, body: recovery seemed close by the fall of 1930"
+    },
+    {
+      "title": "Banking Panics of 1930–31",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/banking_panics_1930_31",
+      "accessed": "2026-12-27",
+      "supports": "Body, The crash: November 1930; a recession became the Depression"
+    },
+    {
+      "title": "Banking Panics of 1930–31",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/banking_panics_1930_31",
+      "accessed": "2026-12-27",
+      "supports": "The Bronx: the merger fell through; run; closed"
+    },
+    {
+      "title": "Banking Panics of 1930–31",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/banking_panics_1930_31",
+      "accessed": "2026-12-27",
+      "supports": "The Bronx: December 11"
+    },
+    {
+      "title": "Banking Panics of 1930–31",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/banking_panics_1930_31",
+      "accessed": "2026-12-27",
+      "supports": "True if shared: people hid cash, banks lent less"
+    },
+    {
+      "title": "Bank Run",
+      "publisher": "HISTORY.com",
+      "url": "https://www.history.com/topics/great-depression/bank-run",
+      "accessed": "2026-12-27",
+      "supports": "The Bronx: the merchant"
+    },
+    {
+      "title": "Bank Run",
+      "publisher": "HISTORY.com",
+      "url": "https://www.history.com/topics/great-depression/bank-run",
+      "accessed": "2026-12-27",
+      "supports": "The Bronx: the rumor, the crowd"
+    },
+    {
+      "title": "Fireside Chat on Banking, March 12, 1933",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/fireside-chat-banking",
+      "accessed": "2026-12-27",
+      "supports": "True if shared: a bank keeps only a little cash"
+    },
+    {
+      "title": "Fireside Chat on Banking, March 12, 1933",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/fireside-chat-banking",
+      "accessed": "2026-12-27",
+      "supports": "True if shared: even sound banks run short"
+    },
+    {
+      "title": "Fireside Chat on Banking, March 12, 1933",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/fireside-chat-banking",
+      "accessed": "2026-12-27",
+      "supports": "The radio: he starts with what a bank does"
+    },
+    {
+      "title": "Fireside Chat on Banking, March 12, 1933",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/fireside-chat-banking",
+      "accessed": "2026-12-27",
+      "supports": "The radio: sound banks begin to reopen in the morning"
+    },
+    {
+      "title": "First Fireside Chat, March 12, 1933 (text and audio)",
+      "publisher": "American Rhetoric",
+      "url": "https://www.americanrhetoric.com/speeches/fdrfirstfiresidechat.html",
+      "accessed": "2026-12-27",
+      "supports": "The radio: the mattress, in the words he spoke on air"
+    },
+    {
+      "title": "Great Depression Facts",
+      "publisher": "Franklin D. Roosevelt Presidential Library and Museum",
+      "url": "https://www.fdrlibrary.org/great-depression-facts",
+      "accessed": "2026-12-27",
+      "supports": "True if shared: one in four out of work"
+    },
+    {
+      "title": "Great Depression Facts",
+      "publisher": "Franklin D. Roosevelt Presidential Library and Museum",
+      "url": "https://www.fdrlibrary.org/great-depression-facts",
+      "accessed": "2026-12-27",
+      "supports": "The radio: president since March 4"
+    },
+    {
+      "title": "Bank Holiday of 1933",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
+      "accessed": "2026-12-27",
+      "supports": "Body, The radio: every bank shut by his order from March 6"
+    },
+    {
+      "title": "Bank Holiday of 1933",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
+      "accessed": "2026-12-27",
+      "supports": "Body: for a week"
+    },
+    {
+      "title": "Why Did FDR’s Bank Holiday Succeed? (William L. Silber)",
+      "publisher": "Federal Reserve Bank of New York, Economic Policy Review",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/epr/09v15n1/0907silb.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline, The other line: people lined up to put money back"
+    },
+    {
+      "title": "Why Did FDR’s Bank Holiday Succeed? (William L. Silber)",
+      "publisher": "Federal Reserve Bank of New York, Economic Policy Review",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/epr/09v15n1/0907silb.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The radio: fifteen minutes on Sunday evening"
+    },
+    {
+      "title": "Why Did FDR’s Bank Holiday Succeed? (William L. Silber)",
+      "publisher": "Federal Reserve Bank of New York, Economic Policy Review",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/epr/09v15n1/0907silb.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The other line: two-thirds returned by the end of the month"
+    },
+    {
+      "title": "Why Did FDR’s Bank Holiday Succeed? (William L. Silber)",
+      "publisher": "Federal Reserve Bank of New York, Economic Policy Review",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/epr/09v15n1/0907silb.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The other line: the new law and the Fed’s cash"
+    },
+    {
+      "title": "Why Did FDR’s Bank Holiday Succeed? (William L. Silber)",
+      "publisher": "Federal Reserve Bank of New York, Economic Policy Review",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/epr/09v15n1/0907silb.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The other line: read as a guarantee"
+    },
+    {
+      "title": "Why Did FDR’s Bank Holiday Succeed? (William L. Silber)",
+      "publisher": "Federal Reserve Bank of New York, Economic Policy Review",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/epr/09v15n1/0907silb.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the runs ended"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000681.jpg",
+    "render": "original",
+    "description": "Depositors of the failed Bank of United States crowd a New York street in the rain, 1931, seen from above: a sea of umbrellas and straw hats, with handmade signs demanding their money.",
+    "creator": "New York World-Telegram staff photographer",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bank_of_the_United_States_failure_NYWTS.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bank_of_the_United_States_failure_NYWTS.jpg",
+    "license": "Public domain",
+    "credit": "New York World-Telegram & Sun Collection, Library of Congress (public domain)",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 3432 × 1967 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "6c8399e14478c573ba25dc923c93a2a1adf1a5043dc173c7b31aa718b91a51ef",
+    "bytes": 664337,
+    "width": 2000,
+    "height": 1146
+  },
+  "drawing": {
+    "file": "MD000681-drawing.svg",
+    "description": "A small bank between two lines of stick figures. On the left they wait empty-handed to take money out; on the right they carry it back in. Labelled MONEY OUT, MONEY IN."
+  },
+  "experience": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "format": 2,
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 66H180"/>
+    <path d="M78 66V44M78 44c-4-6-4-14 0-18M78 44c4-6 4-14 0-18" stroke-width="1"/>
+    <path d="M122 66V48M122 48c-3-5-3-11 0-14M122 48c3-5 3-11 0-14" stroke-width="1"/>
+    <path d="M78 66v18M122 66v14" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M28 98l10-8 10 8 10-8 10 8 10-8 10 8 10-8 10 8 10-8 10 8 10-8 10 8 10-8 10 8 10-8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE WAR UNDERNEATH</text>
+</svg>

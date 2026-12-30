@@ -1,0 +1,246 @@
+{
+  "id": "MD000225",
+  "subject": {
+    "title": "Blaise Pascal – Probability Theory",
+    "canon_ref": "canon.txt:179"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1654",
+    "kind": "created",
+    "start": 1654,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The games that weren’t played",
+  "turn": "You lead a fair game, two wins to one. It stops. What is yours?",
+  "body": "In 1654, Blaise Pascal and Pierre de Fermat considered how to split the stakes when a game ends early. They worked from the chances of winning if play had continued. The unfinished game gave probability a practical job: putting a value on outcomes that nobody would ever see.",
+  "story": [
+    {
+      "label": "The gambler",
+      "text": "Textbooks often say a gambler, the Chevalier de Méré, met this puzzle at the gaming table. He did put it to Pascal. The mathematician Øystein Ore doubted the rest: Méré was a courtier who pitied people “confined to gambling,” and the puzzle was in print by 1494.\n\nThat early answer went by the score so far. In 1556 Tartaglia offered another, but warned any split would be “cause for litigation.”"
+    },
+    {
+      "label": "Still in bed",
+      "text": "July 29, 1654. Pascal, “still abed,” writes to Fermat. Say three wins takes the pot, 32 pistoles from each. The leader has two, the other one.\n\nIf he wins the next round, he takes 64. If not, they’re level: 32 each. Pascal lets him speak: “I am sure of 32 pistoles, for even a loss gives them to me.” The rest is even odds: halve it. He leaves with 48."
+    },
+    {
+      "label": "Rounds nobody plays",
+      "text": "Fermat counted endings. One player needs two wins, the other three. Four more rounds must settle it, and they can fall 16 equally likely ways: 11 favour the first, 5 the second.\n\nThe mathematician Roberval objected. Why count rounds nobody would play? They change nothing, Pascal replied. Once the first has his two, “if he wins he will not win more and if he loses he will not win less.”"
+    }
+  ],
+  "closing": "The score so far is only the first line of the calculation.",
+  "related": [
+    {
+      "id": "MD0002",
+      "why": "Probability's heir: Shannon measured information as uncertainty"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The letters themselves, in English",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "The puzzle worked through, step by step (Scientific American)",
+      "url": "https://scientificamerican.com/article/how-a-renaissance-gambling-dispute-spawned-probability-theory/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "How a Renaissance gambling dispute spawned probability theory",
+      "publisher": "Scientific American",
+      "url": "https://scientificamerican.com/article/how-a-renaissance-gambling-dispute-spawned-probability-theory/",
+      "accessed": "2026-12-29",
+      "supports": "Body: a fair split weighs the possible futures"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: the question is the stake when a game is abandoned"
+    },
+    {
+      "title": "Øystein Ore, Pascal and the Invention of Probability Theory (American Mathematical Monthly, 1960)",
+      "publisher": "University of Kentucky copy",
+      "url": "https://ms.uky.edu/~dmu228/ma320/pascal_invention_probability.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The gambler: how textbooks tell it"
+    },
+    {
+      "title": "Øystein Ore, Pascal and the Invention of Probability Theory (American Mathematical Monthly, 1960)",
+      "publisher": "University of Kentucky copy",
+      "url": "https://ms.uky.edu/~dmu228/ma320/pascal_invention_probability.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The gambler: Ore’s doubt, and that Méré did raise the questions"
+    },
+    {
+      "title": "Øystein Ore",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ore/",
+      "accessed": "2026-12-29",
+      "supports": "The gambler: Ore a mathematician"
+    },
+    {
+      "title": "Øystein Ore, Pascal and the Invention of Probability Theory (American Mathematical Monthly, 1960)",
+      "publisher": "University of Kentucky copy",
+      "url": "https://ms.uky.edu/~dmu228/ma320/pascal_invention_probability.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The gambler: Méré and the court"
+    },
+    {
+      "title": "Øystein Ore, Pascal and the Invention of Probability Theory (American Mathematical Monthly, 1960)",
+      "publisher": "University of Kentucky copy",
+      "url": "https://ms.uky.edu/~dmu228/ma320/pascal_invention_probability.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The gambler: Méré on gambling"
+    },
+    {
+      "title": "How a Renaissance gambling dispute spawned probability theory",
+      "publisher": "Scientific American",
+      "url": "https://scientificamerican.com/article/how-a-renaissance-gambling-dispute-spawned-probability-theory/",
+      "accessed": "2026-12-29",
+      "supports": "The gambler: Pacioli’s 1494 answer went by the score"
+    },
+    {
+      "title": "Øystein Ore, Pascal and the Invention of Probability Theory (American Mathematical Monthly, 1960)",
+      "publisher": "University of Kentucky copy",
+      "url": "https://ms.uky.edu/~dmu228/ma320/pascal_invention_probability.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The gambler: Tartaglia, 1556, marks the error and gives his own rule"
+    },
+    {
+      "title": "Øystein Ore, Pascal and the Invention of Probability Theory (American Mathematical Monthly, 1960)",
+      "publisher": "University of Kentucky copy",
+      "url": "https://ms.uky.edu/~dmu228/ma320/pascal_invention_probability.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The gambler: Tartaglia’s warning"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Still in bed: the letter of July 29, 1654"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Still in bed: three throws, 32 pistoles each"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Still in bed: win or lose the next round"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Still in bed: the leader’s speech"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Still in bed: 48 to the leader"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Still in bed: the next round is an even chance"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rounds nobody plays: the case and Fermat’s method"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rounds nobody plays: 11 to 5"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rounds nobody plays: sixteen ways"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rounds nobody plays: each round like the toss of a coin, so the sixteen ways are equally likely"
+    },
+    {
+      "title": "Øystein Ore, Pascal and the Invention of Probability Theory (American Mathematical Monthly, 1960)",
+      "publisher": "University of Kentucky copy",
+      "url": "https://ms.uky.edu/~dmu228/ma320/pascal_invention_probability.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rounds nobody plays: Roberval, a mathematician, objected"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rounds nobody plays: Roberval’s objection"
+    },
+    {
+      "title": "Fermat and Pascal on Probability (the letters of 1654, translated)",
+      "publisher": "Waseda University",
+      "url": "https://sidoli.w.waseda.jp/Pascal_Fermat_correspondence_1654.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rounds nobody plays: Pascal’s reply"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://collections.louvre.fr/en/ark:/53355/cl010389756",
+    "description": "Seventeenth-century painted portrait of Blaise Pascal, after François II Quesnel, on long-term loan from the Louvre to Versailles.",
+    "creator": "Unknown painter, after François II Quesnel; GrandPalaisRmn (image)",
+    "credit": "© GrandPalaisRmn (Château de Versailles) / image GrandPalaisRmn, as credited by the Louvre",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000225-drawing.svg",
+    "description": "A halted game with four possible branches ahead."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 5
+}

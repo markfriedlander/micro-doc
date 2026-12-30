@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 108h160"/>
+    <path d="M26 108l6-10h30l6 10M36 98l5-10h12l5 10M44 88l3-6h4l3 6"/>
+    <path d="M128 108l7-12h34l7 12M140 96l5-11h14l5 11M148 85l3-7h4l3 7"/>
+    <path d="M86 108h28M90 108c-2-8 4-10 4-18 4 6 2 10 6 14 2-8 6-10 6-16 4 8 6 12 2 20" stroke-width="1.2"/>
+    <circle cx="92" cy="66" r="3"/>
+    <path d="M92 69l-2 8M90 77l-5 4M90 77l3 5M91 72l-6-3M91 72l6-2" stroke-width="1.2"/>
+    <path d="M141 56a11 11 0 0 1 22 0"/>
+    <path d="M152 40v-6M138 46l-4-4M166 46l4-4" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">A NEW SUN</text>
+</svg>

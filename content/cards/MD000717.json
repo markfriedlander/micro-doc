@@ -1,0 +1,331 @@
+{
+  "id": "MD000717",
+  "subject": {
+    "title": "Satellite Technology (Sputnik)",
+    "canon_ref": "canon.txt:1231"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1957",
+    "kind": "event",
+    "start": 1957,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The morning after Sputnik, Pravda led with winter.",
+  "turn": "Washington wasn’t shocked by the launch either. So who was?",
+  "body": "“Preparation for Winter is an Urgent Task,” ran the Soviet paper’s main headline on October 5, 1957. The world’s first satellite, launched the night before, got a few paragraphs. The popular story says it caught Washington by surprise. Declassified minutes say otherwise. Both capitals misjudged how much people would care.",
+  "story": [
+    {
+      "label": "The stand-in",
+      "text": "Sputnik was a substitute. Its chief designer, Sergei Korolev, had planned a 1.3-ton science laboratory, but it was late. Then he heard, wrongly, that the Americans had already tried to launch a satellite.\n\nSo he pushed for something simpler: a ball with two radio transmitters and batteries. One of his engineers called it “nonsense and a disgrace to the design bureau.”"
+    },
+    {
+      "label": "The minutes",
+      "text": "Six days after the launch, the CIA’s director told President Eisenhower it “had not come as a surprise.” Analysts had thought it possible any time after November. The Soviets did it in October.\n\nThe Pentagon’s deputy chief even called the Soviets “very helpful.” Sputnik had crossed nearly every country without a protest, and Washington wanted space open to all. But Soviet rockets, he said, were better than they had believed."
+    },
+    {
+      "label": "The front page",
+      "text": "The White House had given some thought to the public’s reaction. Its size still surprised them.\n\nIt surprised Moscow too. Khrushchev said he congratulated the engineers and “calmly went to bed”; his son remembered more excitement. Then the world reacted, and Sputnik took over *Pravda*’s next front page. It took its designers “four or five days,” one recalled, to see that history now had a before and an after."
+    },
+    {
+      "label": "The beep",
+      "text": "A satellite’s value would “for a long time be highly problematical,” the U.S. secretary of state wrote on October 5. Two days later, two Johns Hopkins physicists tuned in. Sputnik’s tone fell as it passed, like a siren’s. From that they worked out its orbit.\n\nIn March their boss asked the reverse: from the orbit, can you find the listener? Navy submarines needed that. Transit satellites followed, then GPS."
+    }
+  ],
+  "meaning": null,
+  "closing": "What small item in today’s news might turn out to be the headline?",
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Security Council’s minutes, October 10, 1957",
+      "url": "https://www.nasa.gov/history/sputnik/oct57.html"
+    },
+    {
+      "kind": "read",
+      "title": "How Sputnik was built and launched, by Asif Siddiqi",
+      "url": "https://thespacereview.com/article/3341/1"
+    },
+    {
+      "kind": "read",
+      "title": "The two physicists tell their own story (PDF)",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf"
+    }
+  ],
+  "related": [
+    {
+      "id": "MD000299",
+      "why": "What came next: a rocket that rose four feet, and later a deadline for the Moon."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "space",
+      "name": "Space"
+    },
+    {
+      "id": "cold-war",
+      "name": "The Cold War"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Sputnik remembered: The first race to space, part 2 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3344/1",
+      "accessed": "2026-12-27",
+      "supports": "Headline / Body: Pravda’s main headline on October 5"
+    },
+    {
+      "title": "Korolev’s Triple Play: Sputniks 1, 2, and 3 (James J. Harford)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/harford.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: only a few paragraphs"
+    },
+    {
+      "title": "Sputnik’s Designers Didn’t Fathom Its Impact (Gregory Feifer)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2007/10/04/14949640/sputniks-designers-didnt-fathom-its-impact",
+      "accessed": "2026-12-27",
+      "supports": "Body: the first satellite, October 4, 1957"
+    },
+    {
+      "title": "Sputnik: 60 Years Later, CIA Releases Declassified Documents",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://cia.gov/stories/story/sputnik-60-years-later-cia-releases-declassified-documents",
+      "accessed": "2026-12-27",
+      "supports": "Body: who was stunned and who was not"
+    },
+    {
+      "title": "Sputnik remembered: The first race to space, part 1 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3341/1",
+      "accessed": "2026-12-27",
+      "supports": "The stand-in: the 1.3-ton laboratory"
+    },
+    {
+      "title": "Korolev, Sputnik, and the International Geophysical Year (Asif Siddiqi)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/history/sputnik/siddiqi.html",
+      "accessed": "2026-12-27",
+      "supports": "The stand-in: it was late"
+    },
+    {
+      "title": "Sputnik remembered: The first race to space, part 1 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3341/1",
+      "accessed": "2026-12-27",
+      "supports": "The stand-in: the false report of an American attempt"
+    },
+    {
+      "title": "Sputnik remembered: The first race to space, part 1 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3341/1",
+      "accessed": "2026-12-27",
+      "supports": "The stand-in: transmitters and power"
+    },
+    {
+      "title": "Korolev, Sputnik, and the International Geophysical Year (Asif Siddiqi)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/history/sputnik/siddiqi.html",
+      "accessed": "2026-12-27",
+      "supports": "The stand-in: two transmitters flew"
+    },
+    {
+      "title": "Sputnik remembered: The first race to space, part 1 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3341/1",
+      "accessed": "2026-12-27",
+      "supports": "The stand-in: the engineer’s complaint"
+    },
+    {
+      "title": "Discussion at the 339th Meeting of the National Security Council, October 10, 1957 (Eisenhower Library)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/history/sputnik/oct57.html",
+      "accessed": "2026-12-27",
+      "supports": "The minutes: not a surprise"
+    },
+    {
+      "title": "Discussion at the 339th Meeting of the National Security Council, October 10, 1957 (Eisenhower Library)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/history/sputnik/oct57.html",
+      "accessed": "2026-12-27",
+      "supports": "The minutes: the estimate"
+    },
+    {
+      "title": "Discussion at the 339th Meeting of the National Security Council, October 10, 1957 (Eisenhower Library)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/history/sputnik/oct57.html",
+      "accessed": "2026-12-27",
+      "supports": "The minutes: the freedom of space"
+    },
+    {
+      "title": "Discussion at the 339th Meeting of the National Security Council, October 10, 1957 (Eisenhower Library)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/history/sputnik/oct57.html",
+      "accessed": "2026-12-27",
+      "supports": "The minutes: nobody protested"
+    },
+    {
+      "title": "Discussion at the 339th Meeting of the National Security Council, October 10, 1957 (Eisenhower Library)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/history/sputnik/oct57.html",
+      "accessed": "2026-12-27",
+      "supports": "The minutes: better rockets than thought"
+    },
+    {
+      "title": "Draft Statements on the Soviet Satellite, October 5, 1957 (John Foster Dulles Papers, Eisenhower Library)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/15.html",
+      "accessed": "2026-12-27",
+      "supports": "The front page: surprised by the public’s reaction"
+    },
+    {
+      "title": "Sputnik remembered: The first race to space, part 2 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3344/1",
+      "accessed": "2026-12-27",
+      "supports": "The front page: Khrushchev’s own account"
+    },
+    {
+      "title": "Sputnik remembered: The first race to space, part 2 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3344/1",
+      "accessed": "2026-12-27",
+      "supports": "The front page: his son remembered more excitement"
+    },
+    {
+      "title": "Korolev’s Triple Play: Sputniks 1, 2, and 3 (James J. Harford)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/harford.html",
+      "accessed": "2026-12-27",
+      "supports": "The front page: the next day’s Pravda"
+    },
+    {
+      "title": "Sputnik remembered: The first race to space, part 2, page 2 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3344/2",
+      "accessed": "2026-12-27",
+      "supports": "Body / The front page: Soviet insiders had not foreseen it"
+    },
+    {
+      "title": "Sputnik’s Designers Didn’t Fathom Its Impact (Gregory Feifer)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2007/10/04/14949640/sputniks-designers-didnt-fathom-its-impact",
+      "accessed": "2026-12-27",
+      "supports": "The front page: Chertok"
+    },
+    {
+      "title": "Draft Statements on the Soviet Satellite, October 5, 1957 (John Foster Dulles Papers, Eisenhower Library)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/15.html",
+      "accessed": "2026-12-27",
+      "supports": "The beep: the secretary of state’s draft, October 5"
+    },
+    {
+      "title": "Genesis of Satellite Navigation (William H. Guier and George C. Weiffenbach)",
+      "publisher": "Johns Hopkins APL Technical Digest",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The beep: the Monday after"
+    },
+    {
+      "title": "Genesis of Satellite Navigation (William H. Guier and George C. Weiffenbach)",
+      "publisher": "Johns Hopkins APL Technical Digest",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The beep: they tuned in"
+    },
+    {
+      "title": "Genesis of Satellite Navigation (William H. Guier and George C. Weiffenbach)",
+      "publisher": "Johns Hopkins APL Technical Digest",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The beep: the falling tone"
+    },
+    {
+      "title": "Genesis of Satellite Navigation (William H. Guier and George C. Weiffenbach)",
+      "publisher": "Johns Hopkins APL Technical Digest",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The beep: the orbit from the tone"
+    },
+    {
+      "title": "Genesis of Satellite Navigation (William H. Guier and George C. Weiffenbach)",
+      "publisher": "Johns Hopkins APL Technical Digest",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The beep: the reverse question, March 1958"
+    },
+    {
+      "title": "Genesis of Satellite Navigation (William H. Guier and George C. Weiffenbach)",
+      "publisher": "Johns Hopkins APL Technical Digest",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The beep: the Navy’s submarines"
+    },
+    {
+      "title": "Genesis of Satellite Navigation (William H. Guier and George C. Weiffenbach)",
+      "publisher": "Johns Hopkins APL Technical Digest",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The beep: the submarines got it"
+    },
+    {
+      "title": "Genesis of Satellite Navigation (William H. Guier and George C. Weiffenbach)",
+      "publisher": "Johns Hopkins APL Technical Digest",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The beep: Transit first, then GPS"
+    },
+    {
+      "title": "Global Positioning System History",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/general/global-positioning-system-history/",
+      "accessed": "2026-12-27",
+      "supports": "The beep: GPS"
+    },
+    {
+      "title": "Sputnik remembered: The first race to space, part 2, page 2 (Asif Siddiqi)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3344/2",
+      "accessed": "2026-12-27",
+      "supports": "Picture caption: burned up in January 1958"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000717.jpg",
+    "render": "original",
+    "description": "A museum display of Sputnik 1 hangs in a dark gallery: a polished metal ball, bright with reflections, with long thin antennas sweeping back from it. The satellite that flew burned up in January 1958.",
+    "creator": "U.S. Air Force photo",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sputnik_1.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sputnik_1.jpg",
+    "license": "Public domain",
+    "credit": "U.S. Air Force photo, National Museum of the United States Air Force, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "none",
+    "restrictions": null,
+    "sha256": "5132f359134e2cb8b32ae449e7fc45a1601adb322655d515e25591a458d79f94",
+    "width": 1339,
+    "height": 1800,
+    "bytes": 213181
+  },
+  "drawing": {
+    "file": "MD000717-drawing.svg",
+    "description": "Sputnik, a ball trailing four long antennas, passes over the curve of the Earth. Its radio waves are drawn as rings, crowded together ahead of it and spread out behind. On the ground below, a small receiver with a wire antenna listens. A schematic, not to scale. Labelled LISTENING IN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 30V46M108 98V112"/>
+    <path d="M102 30H114M102 112H114"/>
+    <path d="M108 46H112V98H108M108 46L128 40V104L108 98"/>
+    <circle cx="124" cy="73" r="1.200"/>
+    <path d="M88 72H102M132 72H150C176 72 176 20 150 20H56C22 20 22 72 48 72" stroke-width="1.3" stroke-dasharray="1 5"/>
+    <path d="M52 72C54 69 58 68 64 68H80C85 68 88 70 88 72C88 74 85 76 80 76H62C57 76 53 75 52 72Z"/>
+    <path d="M81 68.500V75.500"/>
+    <path d="M52 72L48 64H53L57 69"/>
+    <path d="M68 76L62 90H67L77 76M69 68L64 58H69L77 68"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WAY OUT</text>
+</svg>

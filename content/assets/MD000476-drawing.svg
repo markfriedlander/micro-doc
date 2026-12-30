@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 24c30 8 110 8 140 0" stroke-width="1"/>
+    <path d="M50 27v16M86 30v12M120 30v17M154 27v13" stroke-width="1"/>
+    <path d="M40 43h20v16H40zM76 42h20v12H76zM110 47h20v18H110zM144 40h20v14H144z"/>
+    <path d="M44 48h12M44 52h8M79 47h14M113 52h14M113 56h9M147 45h14M147 49h8" stroke-width="1"/>
+    <path d="M52 86l18-4 2 12-18 4zM92 92l16 2-1 11-16-2zM128 84l18 3-2 12-18-3z"/>
+    <path d="M57 88l10-2M96 97l9 1M132 90l10 2" stroke-width="1"/>
+    <path d="M40 116h120" stroke-width="1" stroke-dasharray="2 3"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IN PIECES</text>
+</svg>

@@ -1,0 +1,301 @@
+{
+  "id": "MD000177",
+  "subject": {
+    "title": "Euclid – Elements",
+    "canon_ref": "canon.txt:139"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": null,
+  "format": 2,
+  "headline": "Start with a line",
+  "turn": "Four of its opening rules look obvious. The fifth became a trap.",
+  "body": "Euclid’s *Elements* starts geometry with definitions and five rules it asks you to grant. One lets you draw a straight line between any two points. The first proposition builds an equilateral triangle on a line. The book shows how much geometry can follow from such modest permissions.",
+  "story": [
+    {
+      "label": "The fifth rule",
+      "text": "Take a line, and a point beside it. How many lines can you draw through that point that never meet the first?\n\nJust one, Euclid’s fifth rule comes down to saying. But “never” is a long way to check. Euclid himself put off using the rule for 28 propositions.\n\nFor two thousand years, people tried to prove it from the others. Each proof turned out to hide a mistake.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000177-b1.svg",
+        "description": "A long line with a point above it. Through the point runs one solid line that never meets the first, and two dashed lines that do. Label: ONLY ONE MISSES."
+      }
+    },
+    {
+      "label": "The night",
+      "text": "Farkas Bolyai, a professor in Transylvania, was one who tried. In 1820 his son János, 17 and training as an army engineer, was at it too.\n\nFarkas wrote to stop him. “I have measured that bottomless night, and all the light and all the joy of my life went out there.” And again: “For God’s sake, I beseech you, give it up.” It could cost him his health and happiness."
+    },
+    {
+      "label": "Out of nothing",
+      "text": "János kept going, but turned the question around. What if the rule isn’t granted? Let many lines through the point miss the first.\n\nIn 1823 he wrote home. It wasn’t finished, but he had “created a new and different world out of nothing.” There, it turned out, a triangle’s angles total less than 180 degrees. Nikolai Lobachevsky found it too, and published first. It holds together as well as Euclid’s.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000177-b3.svg",
+        "description": "A flat map of the other geometry: the whole endless plane shrunk into a circle whose edge can never be reached. Three lines cross at one point, and none of them meets the line below. Label: MANY MISS."
+      }
+    }
+  ],
+  "meaning": "Nobody could prove the fifth rule because it doesn’t follow from the others. Euclid hadn’t claimed that it did. He had listed it among the things he could only ask for.",
+  "closing": "Which of your own obvious truths have you only been asked to grant?",
+  "related": [
+    {
+      "id": "MD000280",
+      "why": "Euclid’s own proof of it comes near the end of Book I, and it leans on a parallel line."
+    },
+    {
+      "id": "MD000161",
+      "why": "Philosophy set out Euclid’s way: definitions first, then one proposition after another."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The fifth postulate, and why it had to stay (David E. Joyce, Clark University)",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/post5.html"
+    },
+    {
+      "kind": "read",
+      "title": "More of the letters between father and son (Scientific American)",
+      "url": "https://www.scientificamerican.com/blog/roots-of-unity/hyperbolic-quotes-about-hyperbolic-geometry/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Euclid’s Elements, Book I, edited by David E. Joyce",
+      "publisher": "Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html",
+      "accessed": "2026-12-28",
+      "supports": "Headline, body: a line between two points"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, edited by David E. Joyce",
+      "publisher": "Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: the first proposition"
+    },
+    {
+      "title": "Euclid",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+      "accessed": "2026-12-28",
+      "supports": "Body: definitions and five postulates"
+    },
+    {
+      "title": "Hyperbolic Quotes about Hyperbolic Geometry, by Evelyn Lamb",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/roots-of-unity/hyperbolic-quotes-about-hyperbolic-geometry/",
+      "accessed": "2026-12-28",
+      "supports": "Turn: the others look obvious"
+    },
+    {
+      "title": "Non-Euclidean geometry",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
+      "accessed": "2026-12-28",
+      "supports": "The fifth rule: what it comes down to"
+    },
+    {
+      "title": "Non-Euclidean geometry",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
+      "accessed": "2026-12-28",
+      "supports": "The fifth rule: the same rule in other words"
+    },
+    {
+      "title": "Non-Euclidean geometry",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
+      "accessed": "2026-12-28",
+      "supports": "The fifth rule: put off for 28 propositions"
+    },
+    {
+      "title": "Hyperbolic Quotes about Hyperbolic Geometry, by Evelyn Lamb",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/roots-of-unity/hyperbolic-quotes-about-hyperbolic-geometry/",
+      "accessed": "2026-12-28",
+      "supports": "The fifth rule: two thousand years"
+    },
+    {
+      "title": "Non-Euclidean geometry",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
+      "accessed": "2026-12-28",
+      "supports": "The fifth rule: every proof hid a mistake"
+    },
+    {
+      "title": "Bolyai, János, by D. J. Struik (Dictionary of Scientific Biography, PDF)",
+      "publisher": "Charles Scribner’s Sons, via MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Bolyai.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The night: the professor; his subject"
+    },
+    {
+      "title": "Bolyai, János, by D. J. Struik (Dictionary of Scientific Biography, PDF)",
+      "publisher": "Charles Scribner’s Sons, via MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Bolyai.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The night: Transylvania; János’s age in 1820"
+    },
+    {
+      "title": "Non-Euclidean geometry",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
+      "accessed": "2026-12-28",
+      "supports": "The night: Farkas had tried himself"
+    },
+    {
+      "title": "Farkas Bolyai",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bolyai_Farkas/",
+      "accessed": "2026-12-28",
+      "supports": "The night: the letter of 1820"
+    },
+    {
+      "title": "Bolyai, János, by D. J. Struik (Dictionary of Scientific Biography, PDF)",
+      "publisher": "Charles Scribner’s Sons, via MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Bolyai.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The night: training as an army engineer"
+    },
+    {
+      "title": "Farkas Bolyai",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bolyai_Farkas/",
+      "accessed": "2026-12-28",
+      "supports": "The night: the bottomless night"
+    },
+    {
+      "title": "Hyperbolic Quotes about Hyperbolic Geometry, by Evelyn Lamb",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/roots-of-unity/hyperbolic-quotes-about-hyperbolic-geometry/",
+      "accessed": "2026-12-28",
+      "supports": "The night: give it up"
+    },
+    {
+      "title": "Bolyai, János, by D. J. Struik (Dictionary of Scientific Biography, PDF)",
+      "publisher": "Charles Scribner’s Sons, via MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Bolyai.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Out of nothing: turning the question around"
+    },
+    {
+      "title": "Bolyai, János, by D. J. Struik (Dictionary of Scientific Biography, PDF)",
+      "publisher": "Charles Scribner’s Sons, via MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Bolyai.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Out of nothing: the date"
+    },
+    {
+      "title": "Hyperbolic Quotes about Hyperbolic Geometry, by Evelyn Lamb",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/roots-of-unity/hyperbolic-quotes-about-hyperbolic-geometry/",
+      "accessed": "2026-12-28",
+      "supports": "Out of nothing: his words"
+    },
+    {
+      "title": "Hyperbolic Quotes about Hyperbolic Geometry, by Evelyn Lamb",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/roots-of-unity/hyperbolic-quotes-about-hyperbolic-geometry/",
+      "accessed": "2026-12-28",
+      "supports": "Out of nothing: not finished yet in 1823"
+    },
+    {
+      "title": "János Bolyai",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bolyai/",
+      "accessed": "2026-12-28",
+      "supports": "Out of nothing: worked out after the letter"
+    },
+    {
+      "title": "Hyperbolic Quotes about Hyperbolic Geometry, by Evelyn Lamb",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/roots-of-unity/hyperbolic-quotes-about-hyperbolic-geometry/",
+      "accessed": "2026-12-28",
+      "supports": "Out of nothing: many lines, and thinner triangles"
+    },
+    {
+      "title": "Non-Euclidean geometry",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
+      "accessed": "2026-12-28",
+      "supports": "Out of nothing: Lobachevsky published first"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Postulate 5, with guide by David E. Joyce",
+      "publisher": "Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/post5.html",
+      "accessed": "2026-12-28",
+      "supports": "Out of nothing: as sound as Euclid’s"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Postulate 5, with guide by David E. Joyce",
+      "publisher": "Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/post5.html",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the rule has to be assumed"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, edited by David E. Joyce",
+      "publisher": "Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: Euclid asks for it"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-28",
+      "supports": "Related (Pythagorean theorem): Euclid’s own proof"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-28",
+      "supports": "Related (Pythagorean theorem): the parallel line"
+    },
+    {
+      "title": "Baruch Spinoza",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/spinoza/",
+      "accessed": "2026-12-28",
+      "supports": "Related (Spinoza): one proposition after another"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000177.svg",
+    "render": "template",
+    "description": "Euclid’s first construction: two circles, each centred on one end of a line, cross at the point that completes an equilateral triangle. Label: FIRST LINE.",
+    "creator": "MicroDoc (original)",
+    "license": "Original work",
+    "credit": null,
+    "source_page": null,
+    "file_url": null,
+    "accessed": "2026-11-30",
+    "modifications": "None",
+    "restrictions": null,
+    "sha256": "3197f734af2fce7187a47fdb69939e103ce5cc0e97733dd76b913d9a3e7275fd",
+    "bytes": 469,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

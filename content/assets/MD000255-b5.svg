@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 50H58M74 50H104M120 50H150M166 50H184"/>
+    <path d="M64 54q2 3-1 6M110 54q2 3-1 6M156 54q2 3-1 6" stroke-width="1.2"/>
+    <path d="M18 104H184" stroke-width="1"/>
+    <circle cx="40" cy="104" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="66" cy="92" r="3.5"/>
+    <circle cx="90" cy="104" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="112" cy="88" r="3.5"/>
+    <circle cx="136" cy="104" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="158" cy="84" r="3.5"/>
+    <path d="M66 86V66M112 82V66M158 78V66" stroke-width="1" stroke-dasharray="2 3"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE COMMAS</text>
+</svg>

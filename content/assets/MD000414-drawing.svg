@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 120H184"/>
+    <g transform="rotate(55 40 120)"><path d="M28 120h12v-36h-12z"/><circle cx="34" cy="93" r="1.4" fill="currentColor" stroke="none"/><circle cx="34" cy="110" r="1.4" fill="currentColor" stroke="none"/></g>
+    <g transform="rotate(40 78 120)"><path d="M66 120h12v-36h-12z"/><circle cx="72" cy="93" r="1.4" fill="currentColor" stroke="none"/><circle cx="72" cy="110" r="1.4" fill="currentColor" stroke="none"/></g>
+    <g transform="rotate(22 112 120)"><path d="M100 120h12v-36h-12z"/><circle cx="106" cy="93" r="1.4" fill="currentColor" stroke="none"/><circle cx="106" cy="110" r="1.4" fill="currentColor" stroke="none"/></g>
+    <g transform="rotate(8 136 120)"><path d="M124 120h12v-36h-12z"/><circle cx="130" cy="93" r="1.4" fill="currentColor" stroke="none"/><circle cx="130" cy="110" r="1.4" fill="currentColor" stroke="none"/></g>
+    <path d="M140 120h34v-82h-34z"/>
+    <path d="M165 92v14M165 98c0-5-3-7-7-7-3 0-5 1-6 3M165 100c-3-2-11-2-12 3 0 3 2 5 5 5 4 0 7-3 7-6"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HELVETICA</text>
+</svg>

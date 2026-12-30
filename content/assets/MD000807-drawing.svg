@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 118h112"/>
+    <circle cx="54" cy="124" r="6"/><circle cx="134" cy="124" r="6"/>
+    <circle cx="54" cy="124" r="1" fill="currentColor"/><circle cx="134" cy="124" r="1" fill="currentColor"/>
+    <path d="M48 118V92M60 118V94M128 118V94M140 118V92"/>
+    <path d="M44 52h72L134 20l4 -8l4 8l24 14l-4 10l-20 -2L146 84q-2 10 -10 10H54q-10 0 -10 -10z"/>
+    <path d="M44 56q-14 4 -12 34"/>
+    <path d="M44 62q-8 6 -7 26" stroke-width="1"/>
+    <path d="M130 24l-6 -2M126 32l-6 -2M121 40l-6 -2" stroke-width="1"/>
+    <circle cx="144" cy="26" r="1.4" fill="currentColor"/>
+    <path d="M60 60h62v28H60z"/>
+    <path d="M72 76v-6q0 -3 3 -3h32q3 0 3 3v6"/>
+    <path d="M91 67v10" stroke-width="1"/>
+    <path d="M68 76q0 -3 3 -3t3 3v2h34v-2q0 -3 3 -3t3 3v7H68z"/>
+    <path d="M71 83v3M111 83v3"/>
+  </g>
+  <text x="100" y="144" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">DELIVERY FOR FX</text>
+</svg>

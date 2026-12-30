@@ -1,0 +1,191 @@
+{
+  "id": "MD000299",
+  "subject": {
+    "title": "The Space Race",
+    "canon_ref": "commissioned:apollo-11-constellation:2026-12-03"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1957",
+    "kind": "era",
+    "start": 1957,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The Space Race began with a signal from orbit",
+  "turn": "Within four years, Kennedy set a deadline for the Moon.",
+  "body": "In 1957 the Soviet Union put Sputnik, the first artificial satellite, into orbit. Its radio signal made a Cold War first audible. In 1961, President John F. Kennedy set a different goal for the United States: land someone on the Moon and bring him home before the decade ended.",
+  "story": [
+    {
+      "label": "The signal",
+      "text": "October 4, 1957. The Soviet Union announces that Sputnik is in orbit. It weighs 184 pounds and circles Earth roughly every ninety minutes. You could hear its signal with amateur radio equipment. A distant achievement in rocket engineering had become something listeners could pick up for themselves."
+    },
+    {
+      "label": "Four feet",
+      "text": "In December, a U.S. Vanguard rocket rises about four feet from its launch pad, then falls back and explodes. The next month the United States gets its first satellite, Explorer 1, into orbit. The gap between those two scenes is a reminder of how visible success and failure had become."
+    },
+    {
+      "label": "A new finish",
+      "text": "On May 25, 1961, Kennedy tells Congress that the Soviet Union has a head start. He asks for a goal the country can measure in public: a person on the Moon and safely back on Earth before the decade is out. He asks Congress for the money to pursue it."
+    },
+    {
+      "label": "Before the deadline",
+      "text": "In July 1969, [Apollo 11](MD000018) lands on the Moon. The objective Kennedy set included returning the astronaut safely, so the landing is only one half of the measure. The crew comes back that month in [Columbia](MD000295), the capsule that carries all three on the final leg."
+    }
+  ],
+  "meaning": "Sputnik made a lead audible. Kennedy made his answer measurable. The race had many milestones, but to judge this particular promise you needed a calendar and a safe return.",
+  "closing": "Why did Kennedy make coming home part of the finish line?",
+  "related": [
+    {
+      "id": "MD000018",
+      "why": "The mission that joined these stories."
+    },
+    {
+      "id": "MD000292",
+      "why": "The craft that flew between lunar orbit and the surface."
+    },
+    {
+      "id": "MD000293",
+      "why": "The commander who made the first step."
+    },
+    {
+      "id": "MD000294",
+      "why": "The lunar module pilot and his work outside a spacecraft."
+    },
+    {
+      "id": "MD000295",
+      "why": "The pilot and capsule that stayed in lunar orbit."
+    },
+    {
+      "id": "MD000296",
+      "why": "The three-stage rocket that sent Apollo toward the Moon."
+    },
+    {
+      "id": "MD000297",
+      "why": "The landing site and the traces left there."
+    },
+    {
+      "id": "MD000298",
+      "why": "The computer that guided Apollo through flight."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Sputnik, 1957",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "url": "https://history.state.gov/milestones/1953-1960/sputnik",
+      "accessed": "2026-12-03",
+      "supports": "Cover and The signal: first artificial satellite and launch date"
+    },
+    {
+      "title": "65 Years Ago: Sputnik Ushers in the Space Age",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/",
+      "accessed": "2026-12-03",
+      "supports": "The signal: mass, orbital period and reception by amateurs"
+    },
+    {
+      "title": "Sputnik, 1957",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "url": "https://history.state.gov/milestones/1953-1960/sputnik",
+      "accessed": "2026-12-03",
+      "supports": "Four feet: Vanguard failed and Explorer was the first successful U.S. satellite"
+    },
+    {
+      "title": "65 Years Ago: Sputnik Ushers in the Space Age",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/",
+      "accessed": "2026-12-03",
+      "supports": "Four feet: Vanguard height and failure"
+    },
+    {
+      "title": "Sputnik, 1957",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "url": "https://history.state.gov/milestones/1953-1960/sputnik",
+      "accessed": "2026-12-03",
+      "supports": "Four feet: launch pad explosion"
+    },
+    {
+      "title": "Excerpt from Special Message to the Congress on Urgent National Needs",
+      "publisher": "John F. Kennedy Presidential Library and Museum",
+      "url": "https://www.jfklibrary.org/sites/default/files/2019-05/space%20web%20lesson%20plan%20final%202.pdf#page=19",
+      "accessed": "2026-12-03",
+      "supports": "A new finish: speech date and venue"
+    },
+    {
+      "title": "Excerpt from Special Message to the Congress on Urgent National Needs",
+      "publisher": "John F. Kennedy Presidential Library and Museum",
+      "url": "https://www.jfklibrary.org/sites/default/files/2019-05/space%20web%20lesson%20plan%20final%202.pdf#page=19",
+      "accessed": "2026-12-03",
+      "supports": "A new finish: Soviet lead acknowledged"
+    },
+    {
+      "title": "Excerpt from Special Message to the Congress on Urgent National Needs",
+      "publisher": "John F. Kennedy Presidential Library and Museum",
+      "url": "https://www.jfklibrary.org/sites/default/files/2019-05/space%20web%20lesson%20plan%20final%202.pdf#page=19",
+      "accessed": "2026-12-03",
+      "supports": "A new finish: funding request"
+    },
+    {
+      "title": "Excerpt from Special Message to the Congress on Urgent National Needs",
+      "publisher": "John F. Kennedy Presidential Library and Museum",
+      "url": "https://www.jfklibrary.org/sites/default/files/2019-05/space%20web%20lesson%20plan%20final%202.pdf#page=19",
+      "accessed": "2026-12-03",
+      "supports": "Cover and A new finish: lunar objective, deadline and safe return"
+    },
+    {
+      "title": "Apollo 4 was First-Ever Launch from NASA’s Kennedy Space Center",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/apollo-4-was-first-ever-launch-from-nasas-kennedy-space-center/",
+      "accessed": "2026-12-03",
+      "supports": "Before the deadline: Apollo 11 landing in July 1969"
+    },
+    {
+      "title": "Apollo 11 Command Module Columbia",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/command-module-apollo-11/nasm_A19700102000",
+      "accessed": "2026-12-03",
+      "supports": "Before the deadline: Columbia carried all three back"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.nasa.gov/image-article/sputnik-1/",
+    "description": "A technician puts the finishing touches on Sputnik 1, as identified by NASA.",
+    "creator": "Photographer unlisted on source page",
+    "credit": "NASA/Asif A. Siddiqi",
+    "accessed": "2026-12-03"
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000299-drawing.svg",
+    "description": "Sputnik’s round body and four aerials above Earth’s curved horizon, with two radio waves traveling downward."
+  },
+  "revision": 4,
+  "constellations": [
+    {
+      "id": "apollo-11",
+      "name": "Apollo 11"
+    },
+    {
+      "id": "cold-war",
+      "name": "The Cold War"
+    },
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ]
+}

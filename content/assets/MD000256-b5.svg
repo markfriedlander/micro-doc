@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 34H190M10 104H190" stroke-width="1"/>
+    <path d="M14 40H58V98H14ZM72 40H128V98H72ZM142 40H186V98H142Z"/>
+    <path d="M18 28h4M30 28h4M42 28h4M54 28h4M66 28h4M78 28h4M90 28h4M102 28h4M114 28h4M126 28h4M138 28h4M150 28h4M162 28h4M174 28h4" stroke-width="1"/>
+    <path d="M18 110h4M30 110h4M42 110h4M54 110h4M66 110h4M78 110h4M90 110h4M102 110h4M114 110h4M126 110h4M138 110h4M150 110h4M162 110h4M174 110h4" stroke-width="1"/>
+    <path d="M76 90H124"/>
+    <circle cx="96" cy="58" r="4"/>
+    <path d="M96 62V78M96 78L91 90M96 78L101 90M96 67L104 63"/>
+    <path d="M106 61l2-2M108 59V90" stroke-width="1"/>
+    <path d="M76 44l8 8M124 44l-8 8" stroke-width="1" stroke-dasharray="2 2"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">INSIDE THE FRAME</text>
+</svg>

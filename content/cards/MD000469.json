@@ -1,0 +1,324 @@
+{
+  "id": "MD000469",
+  "subject": {
+    "title": "Robert Boyle – Boyle’s Law (Gas)",
+    "canon_ref": "canon.txt:173"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1662",
+    "kind": "published",
+    "start": 1662,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Boyle’s law was measured with a tube too tall for a room.",
+  "turn": "The experiment was a reply to a Jesuit’s invisible thread.",
+  "body": "Boyle’s law says that a gas squeezed into half the space, at a steady temperature, pushes back twice as hard: exactly for an ideal gas, closely for real air at low pressure. Robert Boyle published the numbers in 1662, answering critics, with the rule beside them as a hypothesis.",
+  "story": [
+    {
+      "label": "The spring",
+      "text": "Around 1660, with an air pump built by his assistant Robert Hooke, Boyle has been showing that air has “spring.” Like a handful of wool, it pushes back when squeezed.\n\nThat spring, with the air’s weight, is how he explains Torricelli’s barometer: what holds up a column of mercury, 29 inches tall, in a glass tube."
+    },
+    {
+      "label": "An invisible thread",
+      "text": "Franciscus Linus, a London-born Jesuit at Liège, granted that air had some weight and spring, but not nearly enough for that. What tugged at a finger sealing Torricelli’s tube, he said, was a mysterious little cord: the funiculus.\n\nBoyle answered with experiments “purposely made” to show that the air’s spring could do far more than he needed it to."
+    },
+    {
+      "label": "Twice as strong",
+      "text": "Boyle and Hooke sealed the short leg of a bent glass tube and poured mercury into the long one, trapping air. When the air was squeezed into half its space, the mercury in the long leg stood 29 inches higher.\n\nAbout twice as dense, Boyle wrote, the air had a spring “twice as strong.” Then the tube broke.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000469-b3.svg",
+        "description": "Schematic of the J-tube: air trapped in the sealed short leg, squeezed to half its space by mercury poured into the open long leg, where the mercury stands higher by the marked height."
+      }
+    },
+    {
+      "label": "On the stairs",
+      "text": "A later tube was so tall they could not use it in a room, so they set it up on a staircase: one man pouring mercury in at the top, the other watching the trapped air below.\n\nThe table they printed sets measured pressures beside a hypothesis that pressure and volume are “in reciprocal proportion.” Compare those two columns, as Boyle invited, and the law is there."
+    },
+    {
+      "label": "Whose hypothesis?",
+      "text": "Boyle shared the credit. He had not reduced his trials of expanding air to “any certain hypothesis,” he wrote, when Richard Towneley, a Lancashire natural philosopher, told him of his own “suppositions” about how air loses its spring as it spreads.\n\nIn France, Edme Mariotte published the relation independently in 1676, adding that it holds only at constant temperature. There it is Mariotte’s law."
+    }
+  ],
+  "closing": "Would Boyle have measured the air’s spring if no one had doubted it?",
+  "related": [
+    {
+      "id": "MD000057",
+      "why": "Boyle’s experiments and arguments won over many, perhaps most importantly, says the Science History Institute, Isaac Newton."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Full Boyle (Science History Institute)",
+      "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/"
+    },
+    {
+      "kind": "read",
+      "title": "Scientist of the Day: Richard Towneley (Linda Hall Library)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/richard-towneley/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Full Boyle",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "Body: published in 1662 in the second edition, with arguments against opponents"
+    },
+    {
+      "title": "Boyle's law",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/Boyles-law",
+      "accessed": "2026-12-19",
+      "supports": "Body: pressure varies inversely with volume at constant temperature; 1662"
+    },
+    {
+      "title": "Full Boyle",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Twice as strong: Boyle and Hooke poured mercury into a J-shaped tube sealed at the short end"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Headline and On the stairs: the tube was too tall to use in a chamber"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "On the stairs: used on a pair of stairs"
+    },
+    {
+      "title": "Scientist of the Day: Robert Boyle",
+      "publisher": "Linda Hall Library (William B. Ashworth Jr.)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/robert-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "The spring: Hooke built the pumps; air has 'spring'"
+    },
+    {
+      "title": "Scientist of the Day: Robert Boyle",
+      "publisher": "Linda Hall Library (William B. Ashworth Jr.)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/robert-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "The spring: like a handful of wool"
+    },
+    {
+      "title": "Full Boyle",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "The spring: the 1660 first edition described experiments by Boyle and his assistant Hooke"
+    },
+    {
+      "title": "Scientist of the Day: Robert Boyle",
+      "publisher": "Linda Hall Library (William B. Ashworth Jr.)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/robert-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "The spring: Torricelli's barometer; mercury stays up in the tube"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The spring and An invisible thread: Linus grants air some weight and spring but not enough to counterpoise 29 inches of mercury, as Boyle teaches it may"
+    },
+    {
+      "title": "Francis Line, connu sous le patronyme Linus de Liège (Yvon Renotte)",
+      "publisher": "Université de Liège (ORBi repository)",
+      "url": "https://orbi.uliege.be/bitstream/2268/258697/1/Francis%20Line%2028%20sept.pdf",
+      "accessed": "2026-12-19",
+      "supports": "An invisible thread: Line was born in London (1595) and died at Liège"
+    },
+    {
+      "title": "Francis Line, connu sous le patronyme Linus de Liège (Yvon Renotte)",
+      "publisher": "Université de Liège (ORBi repository)",
+      "url": "https://orbi.uliege.be/bitstream/2268/258697/1/Francis%20Line%2028%20sept.pdf",
+      "accessed": "2026-12-19",
+      "supports": "An invisible thread: his life tied to the English Jesuit college at Liège"
+    },
+    {
+      "title": "Francis Line, connu sous le patronyme Linus de Liège (Yvon Renotte)",
+      "publisher": "Université de Liège (ORBi repository)",
+      "url": "https://orbi.uliege.be/bitstream/2268/258697/1/Francis%20Line%2028%20sept.pdf",
+      "accessed": "2026-12-19",
+      "supports": "An invisible thread: the suction felt by a finger closing Torricelli's tube explained by a mysterious little cord, the funiculus (in French)"
+    },
+    {
+      "title": "Francis Line, connu sous le patronyme Linus de Liège (Yvon Renotte)",
+      "publisher": "Université de Liège (ORBi repository)",
+      "url": "https://orbi.uliege.be/bitstream/2268/258697/1/Francis%20Line%2028%20sept.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Turn: Boyle's experiments were made to refute Linus's theory (in French: 'to refute the imaginary theory of Linus, Boyle made a series of experiments')"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "An invisible thread: experiments 'purposely made' to show the spring can do far more"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Twice as strong: the short leg sealed"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Twice as strong: air squeezed to half its space; mercury 29 inches higher in the long leg"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Twice as strong: twice the density, a spring twice as strong"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Twice as strong: the tube broke"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "On the stairs: two observers, one at the bottom watching, one pouring at the top"
+    },
+    {
+      "title": "Full Boyle",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "On the stairs: tubes so long they went in a stairwell; the law found by comparing two columns of the table"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body and On the stairs: the table's hypothesis column, pressures and expansions in reciprocal proportion"
+    },
+    {
+      "title": "Scientist of the Day: Richard Towneley",
+      "publisher": "Linda Hall Library (William B. Ashworth Jr.)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/richard-towneley/",
+      "accessed": "2026-12-19",
+      "supports": "Whose hypothesis?: Towneley told Boyle of the pressure-volume relationship"
+    },
+    {
+      "title": "Scientist of the Day: Richard Towneley",
+      "publisher": "Linda Hall Library (William B. Ashworth Jr.)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/richard-towneley/",
+      "accessed": "2026-12-19",
+      "supports": "Whose hypothesis?: Towneley, a natural philosopher of Burnley, Lancashire"
+    },
+    {
+      "title": "Full Boyle",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "Whose hypothesis?: Mariotte, 1676, independently; constant temperature; Mariotte's law in France"
+    },
+    {
+      "title": "Full Boyle",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "Whose hypothesis?: known as Mariotte's law in France"
+    },
+    {
+      "title": "Full Boyle",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/stories/magazine/full-boyle/",
+      "accessed": "2026-12-19",
+      "supports": "Related (Newton): Boyle's arguments won over many, perhaps most important, Newton"
+    },
+    {
+      "title": "Robert Boyle, A Defence of the Doctrine touching the Spring and Weight of the Air, Part II, Chapter 5 (scanned excerpt; the OCR renders the long s as f)",
+      "publisher": "MIT OpenCourseWare (21L.016, Spring 2009)",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/b324c031157d6c3352dacdd21aa7d28a_MIT21L_016s09_read07_boyle_defense.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Turn and An invisible thread: Boyle's reply aimed to disprove the funiculus"
+    },
+    {
+      "title": "Boyle's law",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/Boyles-law",
+      "accessed": "2026-12-19",
+      "supports": "Body: exact for a perfect (ideal) gas; real gases obey it at sufficiently low pressures"
+    },
+    {
+      "title": "The Discovery of Boyle's Law, and the Concept of the Elasticity of Air in the Seventeenth Century",
+      "publisher": "Archive for History of Exact Sciences (Charles Webster, 1965), copy at the University of Notre Dame",
+      "url": "https://www3.nd.edu/~powers/ame.20231/webster1965.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Whose hypothesis?: Boyle's acknowledgement: no 'certain hypothesis' for the expansion trials when Towneley informed him"
+    },
+    {
+      "title": "The Discovery of Boyle's Law, and the Concept of the Elasticity of Air in the Seventeenth Century",
+      "publisher": "Archive for History of Exact Sciences (Charles Webster, 1965), copy at the University of Notre Dame",
+      "url": "https://www3.nd.edu/~powers/ame.20231/webster1965.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Whose hypothesis?: Boyle on Towneley's 'suppositions' about air losing its spring as it dilates"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000469.jpg",
+    "render": "original",
+    "description": "A page of Boyle’s Defence of the Doctrine touching the Spring and Weight of the Air: “A Table of the Condensation of the Air,” whose columns set the measured pressure beside what it “should be according to the Hypothesis,” with a note that the tube was so tall it had to be used on a pair of stairs.",
+    "creator": "Robert Boyle (book); photograph by Wellcome Collection",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Boyle%27s_Law._Wellcome_M0014010.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Boyle%27s_Law._Wellcome_M0014010.jpg/1920px-Boyle%27s_Law._Wellcome_M0014010.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Wellcome Collection (M0014010), CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downloaded the 1920 px-wide rendition of the 2734 × 3968 original; downscaled to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "5425dfccea410dd5f1a17a0ac7ff8862509b44396c2f15a1130cd20fa1da13be",
+    "width": 1378,
+    "height": 2000,
+    "bytes": 1022524
+  },
+  "drawing": {
+    "file": "MD000469-drawing.svg",
+    "description": "Torricelli’s tube standing in a dish of mercury, with two coiled springs pressing down on the dish (Boyle’s spring of the air) and a dotted thread hanging from the sealed top (Linus’s funiculus)."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

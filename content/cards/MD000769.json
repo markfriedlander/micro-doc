@@ -1,0 +1,314 @@
+{
+  "id": "MD000769",
+  "subject": {
+    "title": "COVID-19 Pandemic (2020–2023)",
+    "canon_ref": "canon.txt:1063"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "2020–2023",
+    "kind": "event",
+    "start": 2020,
+    "end": 2023,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "One flag was for her brother John. He was 30.",
+  "turn": "How do you count everyone a pandemic took?",
+  "body": "On the last day of 2019, the World Health Organization learned of a cluster of pneumonia cases in Wuhan, China. By 11 March 2020 it was calling COVID-19 a pandemic. The global emergency lasted until May 2023. Almost 7 million deaths had been reported by then.",
+  "story": [
+    {
+      "label": "A flag",
+      "text": "September 2021. Below the Washington Monument, Jeneffer Estampador Haynes is helping to plant small white flags, one for each American COVID-19 has killed. There are more than 670,000.\n\nOne is for her little brother, John, “a big kid who gave the best hugs.” At the hospital she was allowed 30 minutes a day, on the far side of a glass door. He died alone."
+    },
+    {
+      "label": "The sign",
+      "text": "Each day the artist, Suzanne Brennan Firstenberg, changed the number on a big sign and added flags, about 2,000 a day. After 17 days there were over 700,000.\n\nA field like that can only hold deaths that someone recorded. Some countries counted only people who died in hospitals. Even before the pandemic, WHO found, nearly four in ten of the world’s deaths went unregistered."
+    },
+    {
+      "label": "The gap",
+      "text": "So statisticians ask something else: how many more people died than would have in ordinary times?\n\nFor 2020 and 2021, countries reported about 5.4 million COVID-19 deaths. WHO’s estimate of the extra deaths was 14.9 million, somewhere between 13.3 and 16.6 million. That includes people who died of other things because hospitals were overwhelmed. Where records were missing, the figure comes from a model."
+    },
+    {
+      "label": "The living",
+      "text": "Harder to count are those who didn’t die. In 2022 an Imperial College London team estimated that the first year of vaccination, counted from December 2020, had prevented 14.4 million deaths, going by the reported toll, or 19.8 million by extra deaths.\n\nA 2025 study, more conservative by its own account, put it at about 2.5 million by October 2024, somewhere between 1.4 and 4 million."
+    }
+  ],
+  "meaning": "On 5 May 2023, WHO’s director-general declared the global emergency over. The virus, he added, was “here to stay.” He gave the dead two numbers: almost 7 million reported, and at least 20 million in all.",
+  "closing": "When a number is too big to feel, how do you find one person in it?",
+  "related": [
+    {
+      "id": "MD000400",
+      "why": "An earlier pandemic, whose dead can also only be estimated"
+    },
+    {
+      "id": "MD000580",
+      "why": "The test that became the basis for vaccination"
+    },
+    {
+      "id": "MD000356",
+      "why": "A historian who caught a plague, survived, and wrote down its symptoms"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The flags on the National Mall, and the people who planted them",
+      "url": "https://www.nationalgeographic.com/history/article/flags-on-national-mall-pay-tribute-to-americas-devastating-covid-19-losses"
+    },
+    {
+      "kind": "read",
+      "title": "How excess deaths are counted, from Our World in Data",
+      "url": "https://ourworldindata.org/excess-mortality-covid"
+    }
+  ],
+  "sources": [
+    {
+      "title": "670,000 flags on the National Mall pay tribute to America’s devastating COVID-19 losses, by Rachel Hartigan",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/flags-on-national-mall-pay-tribute-to-americas-devastating-covid-19-losses",
+      "accessed": "2026-12-28",
+      "supports": "Headline and A flag: John"
+    },
+    {
+      "title": "670,000 flags on the National Mall pay tribute to America’s devastating COVID-19 losses, by Rachel Hartigan",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/flags-on-national-mall-pay-tribute-to-americas-devastating-covid-19-losses",
+      "accessed": "2026-12-28",
+      "supports": "Headline: his age"
+    },
+    {
+      "title": "670,000 flags on the National Mall pay tribute to America’s devastating COVID-19 losses, by Rachel Hartigan",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/flags-on-national-mall-pay-tribute-to-americas-devastating-covid-19-losses",
+      "accessed": "2026-12-28",
+      "supports": "A flag: the hugs"
+    },
+    {
+      "title": "670,000 flags on the National Mall pay tribute to America’s devastating COVID-19 losses, by Rachel Hartigan",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/flags-on-national-mall-pay-tribute-to-americas-devastating-covid-19-losses",
+      "accessed": "2026-12-28",
+      "supports": "A flag: 30 minutes a day, a glass door"
+    },
+    {
+      "title": "670,000 flags on the National Mall pay tribute to America’s devastating COVID-19 losses, by Rachel Hartigan",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/flags-on-national-mall-pay-tribute-to-americas-devastating-covid-19-losses",
+      "accessed": "2026-12-28",
+      "supports": "A flag: he died alone"
+    },
+    {
+      "title": "670,000 flags on the National Mall pay tribute to America’s devastating COVID-19 losses, by Rachel Hartigan",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/flags-on-national-mall-pay-tribute-to-americas-devastating-covid-19-losses",
+      "accessed": "2026-12-28",
+      "supports": "A flag: one for each death"
+    },
+    {
+      "title": "670,000 flags on the National Mall pay tribute to America’s devastating COVID-19 losses, by Rachel Hartigan",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/flags-on-national-mall-pay-tribute-to-americas-devastating-covid-19-losses",
+      "accessed": "2026-12-28",
+      "supports": "A flag: more than 670,000"
+    },
+    {
+      "title": "“In America: Remember”: One Year Later, with artist Suzanne Firstenberg",
+      "publisher": "Trust for the National Mall",
+      "url": "https://nationalmall.org/content/in-america-remember-one-year-later",
+      "accessed": "2026-12-28",
+      "supports": "The sign: the number, changed daily"
+    },
+    {
+      "title": "“In America: Remember”: One Year Later, with artist Suzanne Firstenberg",
+      "publisher": "Trust for the National Mall",
+      "url": "https://nationalmall.org/content/in-america-remember-one-year-later",
+      "accessed": "2026-12-28",
+      "supports": "The sign: 2,000 a day"
+    },
+    {
+      "title": "“In America: Remember”: One Year Later, with artist Suzanne Firstenberg",
+      "publisher": "Trust for the National Mall",
+      "url": "https://nationalmall.org/content/in-america-remember-one-year-later",
+      "accessed": "2026-12-28",
+      "supports": "The sign: the final count"
+    },
+    {
+      "title": "“In America: Remember”: One Year Later, with artist Suzanne Firstenberg",
+      "publisher": "Trust for the National Mall",
+      "url": "https://nationalmall.org/content/in-america-remember-one-year-later",
+      "accessed": "2026-12-28",
+      "supports": "The sign: 17 days"
+    },
+    {
+      "title": "Excess mortality during the Coronavirus pandemic (COVID-19)",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/excess-mortality-covid",
+      "accessed": "2026-12-28",
+      "supports": "The sign: hospital deaths only"
+    },
+    {
+      "title": "SCORE for health data technical package: global report on health data systems and capacity, 2020",
+      "publisher": "World Health Organization",
+      "url": "https://cdn.who.int/media/docs/default-source/world-health-data-platform/score/who_2021-01-31_global-report-score_tb_v2.pdf?download=true",
+      "accessed": "2026-12-29",
+      "supports": "The sign: nearly 40 percent of deaths unregistered (section C1)"
+    },
+    {
+      "title": "14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-COVID-19-pandemic-in-2020-and-2021",
+      "accessed": "2026-12-28",
+      "supports": "The gap: how excess deaths are defined"
+    },
+    {
+      "title": "WHO puts global COVID-19 death toll at nearly 15 million",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2022/5/5/who-puts-global-covid-19-death-toll-at-nearly-15-million",
+      "accessed": "2026-12-28",
+      "supports": "The gap: 5.4 million reported"
+    },
+    {
+      "title": "14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-COVID-19-pandemic-in-2020-and-2021",
+      "accessed": "2026-12-28",
+      "supports": "The gap: the estimate and its range"
+    },
+    {
+      "title": "14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-COVID-19-pandemic-in-2020-and-2021",
+      "accessed": "2026-12-28",
+      "supports": "The gap: deaths from other causes"
+    },
+    {
+      "title": "14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-COVID-19-pandemic-in-2020-and-2021",
+      "accessed": "2026-12-28",
+      "supports": "The gap: a method for missing data"
+    },
+    {
+      "title": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study, by Oliver J. Watson and others (2022)",
+      "publisher": "The Lancet Infectious Diseases, on PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255/",
+      "accessed": "2026-12-28",
+      "supports": "The living: when vaccination began"
+    },
+    {
+      "title": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study, by Oliver J. Watson and others (2022)",
+      "publisher": "The Lancet Infectious Diseases, on PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255/",
+      "accessed": "2026-12-28",
+      "supports": "The living: the team"
+    },
+    {
+      "title": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study, by Oliver J. Watson and others (2022)",
+      "publisher": "The Lancet Infectious Diseases, on PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255/",
+      "accessed": "2026-12-28",
+      "supports": "The living: the estimate from reported deaths"
+    },
+    {
+      "title": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study, by Oliver J. Watson and others (2022)",
+      "publisher": "The Lancet Infectious Diseases, on PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255/",
+      "accessed": "2026-12-28",
+      "supports": "The living: the estimate from excess deaths"
+    },
+    {
+      "title": "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024, by John P. A. Ioannidis and others (abstract, 2025)",
+      "publisher": "JAMA Health Forum, on Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1001/jamahealthforum.2025.2223&format=json&resultType=core",
+      "accessed": "2026-12-28",
+      "supports": "The living: the 2025 estimate"
+    },
+    {
+      "title": "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024, by John P. A. Ioannidis and others (abstract, 2025)",
+      "publisher": "JAMA Health Forum, on Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1001/jamahealthforum.2025.2223&format=json&resultType=core",
+      "accessed": "2026-12-28",
+      "supports": "The living: the 2025 study’s range"
+    },
+    {
+      "title": "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024, by John P. A. Ioannidis and others (abstract, 2025)",
+      "publisher": "JAMA Health Forum, on Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1001/jamahealthforum.2025.2223&format=json&resultType=core",
+      "accessed": "2026-12-28",
+      "supports": "The living: the 2025 study’s period"
+    },
+    {
+      "title": "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024, by John P. A. Ioannidis and others (abstract, 2025)",
+      "publisher": "JAMA Health Forum, on Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1001/jamahealthforum.2025.2223&format=json&resultType=core",
+      "accessed": "2026-12-28",
+      "supports": "The living: more conservative by its own account"
+    },
+    {
+      "title": "Listings of WHO’s response to COVID-19",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/29-06-2020-covidtimeline",
+      "accessed": "2026-12-28",
+      "supports": "Cover: 31 December 2019, Wuhan"
+    },
+    {
+      "title": "Listings of WHO’s response to COVID-19",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/29-06-2020-covidtimeline",
+      "accessed": "2026-12-28",
+      "supports": "Cover: 11 March 2020"
+    },
+    {
+      "title": "WHO Director-General’s opening remarks at the media briefing, 5 May 2023",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---5-may-2023",
+      "accessed": "2026-12-28",
+      "supports": "Cover: a cluster of pneumonia"
+    },
+    {
+      "title": "WHO Director-General’s opening remarks at the media briefing, 5 May 2023",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---5-may-2023",
+      "accessed": "2026-12-28",
+      "supports": "Cover and Meaning: reported and estimated deaths"
+    },
+    {
+      "title": "WHO Director-General’s opening remarks at the media briefing, 5 May 2023",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---5-may-2023",
+      "accessed": "2026-12-28",
+      "supports": "Cover and Meaning: the end of the emergency"
+    },
+    {
+      "title": "WHO Director-General’s opening remarks at the media briefing, 5 May 2023",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---5-may-2023",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: here to stay"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:COVID-19_National_Mall_Memorial_-_Ron_Cogwell_12.jpg",
+    "description": "Thousands of small white flags stand in the grass of the National Mall in Washington, in dense rows. Small figures walk along a wall behind them, below a ring of American flags.",
+    "credit": "Ron Cogswell, CC BY 2.0, via Wikimedia Commons; installation by Suzanne Brennan Firstenberg"
+  },
+  "drawing": {
+    "file": "MD000769-drawing.svg",
+    "description": "A schematic chart, not real data: a dashed line for the deaths expected in ordinary times, a solid line rising above it in three waves, and the space between them hatched. Label: MORE THAN EXPECTED."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "format": 2,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
+}

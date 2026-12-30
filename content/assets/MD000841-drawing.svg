@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="62" y="8" width="76" height="116" rx="9"/>
+    <path d="M94 14H106"/>
+    <path d="M70 84C62 46 74 25 100 25C126 25 138 46 130 84L111 72V58C111 49 107 45 100 45C93 45 89 49 89 58V72Z"/>
+    <path d="M89 64C89 77 93 84 100 84C107 84 111 77 111 64"/>
+    <g stroke-width="0.800">
+      <path d="M100 30V40M87 34L92 43M113 34L108 43M77 44L85 50M123 44L115 50M73 58H84M127 58H116M74 71L84 67M126 71L116 67"/>
+      <path d="M84 88C80 96 77 104 76 114M116 88C120 96 123 104 124 114M100 90V114"/>
+    </g>
+  </g>
+  <text x="101" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">LIGHT BOX</text>
+</svg>

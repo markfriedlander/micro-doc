@@ -1,0 +1,255 @@
+{
+  "id": "MD000094",
+  "subject": {
+    "title": "James Joyce – Ulysses",
+    "canon_ref": "canon.txt:415"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1922",
+    "kind": "published",
+    "start": 1922,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "One day, eighteen ways",
+  "turn": "Of all the days, why June 16, 1904?",
+  "body": "*Ulysses* follows Leopold Bloom through one Dublin day, June 16, 1904, in eighteen episodes that each somehow echo a scene from Homer’s *Odyssey*. Each has its own setting and style. The Library of Congress notes that one sentence runs 4,391 words. It appeared in book form in 1922.",
+  "story": [
+    {
+      "label": "Stood up",
+      "text": "Dublin, June 10, 1904. James Joyce, twenty-two, has bad eyes and no glasses on when he stops a young woman on Nassau Street. Nora Barnacle agrees to meet him on Tuesday. He goes. She never comes.\n\n“I may be blind,” he writes to her at her hotel. “I looked for a long time at a head of reddish-brown hair and decided it was not yours.”\n\nWould she try again?"
+    },
+    {
+      "label": "The evidence",
+      "text": "She would. Was it on June 16? “Probably,” wrote Nora’s biographer, Brenda Maddox. “That is the best that can be said.” No letter or diary settles it.\n\nWhat’s left is the novel, set on that date. To Joyce’s biographer Richard Ellmann that was overwhelming evidence, and an “eloquent if indirect tribute to Nora.”\n\nReportedly, she never read it."
+    },
+    {
+      "label": "Twenty years after",
+      "text": "June 16, 1924. Joyce lies in a Paris hospital after an eye operation, his eyes bandaged. Hydrangeas have come, dyed white and blue, the colors of his book’s cover. They’re from “a group of people,” he will tell his patron, “who observe what they call Bloom’s day.”\n\nHe scrawls in his notebook: “Today 16 June 1924 twenty years after. Will anybody remember this date?”\n\nReaders still celebrate it every year."
+    }
+  ],
+  "closing": "If one day of your life became a whole book, which day would you choose?",
+  "related": [
+    {
+      "id": "MD000247",
+      "why": "Stephen Dedalus walks on from Portrait into Ulysses"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modernist-novel",
+      "name": "The Modernist Novel"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Joyce met Nora, by her biographer Brenda Maddox (The New York Times)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html"
+    },
+    {
+      "kind": "read",
+      "title": "The first Bloomsday, from Joyce’s own letter (Oxford University Press blog)",
+      "url": "https://blog.oup.com/2016/06/dublin-bloomsday-james-joyce-oed/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Bloomsday! The Library's One-of-a-Kind Copy of \"Ulysses\"",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/loc/2023/06/bloomsday-the-librarys-one-of-a-kind-copy-of-ulysses/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: one day, June 16, 1904, in Leopold Bloom's life"
+    },
+    {
+      "title": "Bloomsday! The Library's One-of-a-Kind Copy of \"Ulysses\"",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/loc/2023/06/bloomsday-the-librarys-one-of-a-kind-copy-of-ulysses/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the long sentence"
+    },
+    {
+      "title": "Ulysses, by James Joyce",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/james-joyce/ulysses",
+      "accessed": "2026-12-27",
+      "supports": "Cover, headline: eighteen episodes echo the Odyssey"
+    },
+    {
+      "title": "Ulysses, by James Joyce",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/james-joyce/ulysses",
+      "accessed": "2026-12-27",
+      "supports": "Cover, headline: own setting and style"
+    },
+    {
+      "title": "Ulysses, by James Joyce",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/james-joyce/ulysses",
+      "accessed": "2026-12-27",
+      "supports": "Cover: book form in 1922"
+    },
+    {
+      "title": "Joyce, Nora and the Word Known to All Men, by Brenda Maddox",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html",
+      "accessed": "2026-12-27",
+      "supports": "Stood up: Nassau Street, June 10"
+    },
+    {
+      "title": "Joyce, Nora and the Word Known to All Men, by Brenda Maddox",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html",
+      "accessed": "2026-12-27",
+      "supports": "Stood up: bad eyes, no glasses"
+    },
+    {
+      "title": "Joyce, Nora and the Word Known to All Men, by Brenda Maddox",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html",
+      "accessed": "2026-12-27",
+      "supports": "Stood up: she agreed to meet the next Tuesday"
+    },
+    {
+      "title": "James Joyce’s Love Letters",
+      "publisher": "The Paris Review",
+      "url": "https://www.theparisreview.org/blog/2018/02/02/james-joyces-love-letters-dirty-little-fuckbird/",
+      "accessed": "2026-12-27",
+      "supports": "Stood up: she never came; the letter"
+    },
+    {
+      "title": "James Joyce’s Love Letters",
+      "publisher": "The Paris Review",
+      "url": "https://www.theparisreview.org/blog/2018/02/02/james-joyces-love-letters-dirty-little-fuckbird/",
+      "accessed": "2026-12-27",
+      "supports": "Stood up: he went, she did not"
+    },
+    {
+      "title": "June 16, 1904: James Joyce meets Nora Barnacle (quoting the James Joyce Centre)",
+      "publisher": "Aphelis",
+      "url": "https://aphelis.net/james-joyce-meets-nora-barnacle/",
+      "accessed": "2026-12-27",
+      "supports": "Stood up: he wrote to her at the hotel, asking for another meeting"
+    },
+    {
+      "title": "Joyce, Nora and the Word Known to All Men, by Brenda Maddox (page 2)",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html?pagewanted=2",
+      "accessed": "2026-12-27",
+      "supports": "The evidence: Maddox's verdict"
+    },
+    {
+      "title": "Joyce, Nora and the Word Known to All Men, by Brenda Maddox (page 2)",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html?pagewanted=2",
+      "accessed": "2026-12-27",
+      "supports": "The evidence: no letter or diary, only the novel"
+    },
+    {
+      "title": "Joyce, Nora and the Word Known to All Men, by Brenda Maddox (page 2)",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html?pagewanted=2",
+      "accessed": "2026-12-27",
+      "supports": "The evidence: the novel is the exception"
+    },
+    {
+      "title": "Joyce, Nora and the Word Known to All Men, by Brenda Maddox (page 2)",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html?pagewanted=2",
+      "accessed": "2026-12-27",
+      "supports": "The evidence: Ellmann was convinced"
+    },
+    {
+      "title": "Joyce, Nora and the Word Known to All Men, by Brenda Maddox (page 2)",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/1988/05/15/books/joyce-nora-and-the-word-known-to-all-men.html?pagewanted=2",
+      "accessed": "2026-12-27",
+      "supports": "The evidence: the tribute"
+    },
+    {
+      "title": "Joyce, Nora (1884–1951)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joyce-nora-1884-1951",
+      "accessed": "2026-12-27",
+      "supports": "The evidence: Nora reportedly never read it"
+    },
+    {
+      "title": "Bloomsday: Another Reason to ReJoyce",
+      "publisher": "Poets & Writers",
+      "url": "https://www.pw.org/content/bloomsday_another_reason_rejoyce",
+      "accessed": "2026-12-27",
+      "supports": "Twenty years after: a Paris hospital"
+    },
+    {
+      "title": "What is Bloomsday?",
+      "publisher": "Bloomsday Festival, Dublin",
+      "url": "https://www.bloomsdayfestival.ie/whatisbloomsday/",
+      "accessed": "2026-12-27",
+      "supports": "Twenty years after: bandaged eyes"
+    },
+    {
+      "title": "Dublin on Bloomsday: James Joyce and the OED",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2016/06/dublin-bloomsday-james-joyce-oed/",
+      "accessed": "2026-12-27",
+      "supports": "Twenty years after: who sent the flowers, in Joyce’s letter to Harriet Shaw Weaver"
+    },
+    {
+      "title": "What is Bloomsday?",
+      "publisher": "Bloomsday Festival, Dublin",
+      "url": "https://www.bloomsdayfestival.ie/whatisbloomsday/",
+      "accessed": "2026-12-27",
+      "supports": "Twenty years after: the colors of the cover"
+    },
+    {
+      "title": "Dublin on Bloomsday: James Joyce and the OED",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2016/06/dublin-bloomsday-james-joyce-oed/",
+      "accessed": "2026-12-27",
+      "supports": "Twenty years after: the notebook"
+    },
+    {
+      "title": "Bloomsday! The Library's One-of-a-Kind Copy of \"Ulysses\"",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/loc/2023/06/bloomsday-the-librarys-one-of-a-kind-copy-of-ulysses/",
+      "accessed": "2026-12-27",
+      "supports": "Twenty years after: Bloomsday, every year"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000094.jpg",
+    "render": "original",
+    "description": "Portrait of James Joyce, 1915, carte-de-visite print (Beinecke Library, Yale)",
+    "creator": "Alex Ehrenzweig",
+    "source_page": "https://commons.wikimedia.org/wiki/File:James_Joyce_by_Alex_Ehrenzweig,_1915.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/James_Joyce_by_Alex_Ehrenzweig%2C_1915.jpg",
+    "license": "Public domain (per Wikimedia Commons file page)",
+    "credit": "Alex Ehrenzweig, James Joyce, 1915. Beinecke Rare Book & Manuscript Library, Yale.",
+    "accessed": "2026-11-30",
+    "modifications": "None; original file as downloaded (946 px wide, the largest Commons offers); no crop",
+    "restrictions": null,
+    "sha256": "c7be215fc17891f3ca4db44c8e0972fd84bf0202058c60823f9b8abed42c5392",
+    "bytes": 243422,
+    "width": 946,
+    "height": 1536
+  },
+  "drawing": {
+    "file": "MD000094-drawing.svg",
+    "description": "A sun's arc across the sky with eighteen small stops along it, one for each episode"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 76V46h14M34 46l15-9M50 46h34v18"/>
+    <path d="M12 76h16M16 81h8M20 81v25h64V88"/>
+    <path d="M77 64h14v24H77zM77 70h14M77 76h14M77 82h14"/>
+    <path d="M108 58V46h34M142 38v16M147 42v8M147 46h33v18"/>
+    <path d="M108 88l9-26M108 88v18h72V88"/>
+    <circle cx="108" cy="88" r="1.500" fill="currentColor"/><circle cx="108" cy="58" r="1.500" fill="currentColor"/>
+    <path d="M173 64h14v24h-14zM173 70h14M173 76h14M173 82h14"/>
+    <path d="M94 74h17" stroke-dasharray="1.500 3" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">RELAY</text>
+</svg>

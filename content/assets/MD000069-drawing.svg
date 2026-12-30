@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="78" y="40" width="44" height="54" stroke-dasharray="2.5 2.5"/>
+    <rect x="85" y="47" width="30" height="40"/>
+    <path d="M88 80 l9 -13 l6 8 l4 -5 l6 10"/>
+    <circle cx="106" cy="57" r="3"/>
+    <path d="M117 75 L141 85 L160 101 M117 75 L143 78 L165 93"/>
+    <path d="M160 101 q7 0 5 -8"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FOR GEORGE</text>
+</svg>

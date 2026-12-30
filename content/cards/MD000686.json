@@ -1,0 +1,250 @@
+{
+  "id": "MD000686",
+  "subject": {
+    "title": "Buffy the Vampire Slayer (TV series)",
+    "canon_ref": "canon.txt:31"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1997–2003",
+    "kind": "premiered",
+    "start": 1997,
+    "end": 2003,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "On Buffy, the talk was as sharp as the stakes.",
+  "turn": "So what would be left if everyone stopped talking?",
+  "body": "*Buffy the Vampire Slayer* (1997–2003) mixed real teen slang, pop-culture jokes and made-up words, enough to fill a lexicon from Oxford. Then came *Hush*, an episode in which the whole town loses its voice. It brought the show its first major Emmy nomination. For writing.",
+  "story": [
+    {
+      "label": "The talk",
+      "text": "A former cheerleader slays demons and saves the world, and she and her friends rarely stop bantering. Nearly every episode brought new slang, says Michael Adams, the English professor who wrote *Slayer Slang*.\n\nHe called the show a mint, where teen slang was struck and then passed nationwide. It spread an older trick, too: “much” tacked onto the end of a jab. “Broken-record much?” A *Doonesbury* strip later adapted it."
+    },
+    {
+      "label": "The silence",
+      "text": "Joss Whedon, the show’s creator, had wanted to make a silent episode for a long time, the producer Doug Petrie said. Petrie doubted that any of the writers fully understood what that meant.\n\nWhedon had doubts too. Directing it was the easier part. Harder was being alone in his house with the idea, going: “This will never work, I’m going to fail.”"
+    },
+    {
+      "label": "The noise",
+      "text": "Silence, it turned out, was loud. Petrie wasn’t on the set, but he knew one thing about it: the episode’s villains float, and the rig that carried them was “the noisiest thing imaginable.”\n\n“You’ve got to make a lot of noise,” he said, “to do a good silent episode!”"
+    },
+    {
+      "label": "The nomination",
+      "text": "July 2000. Whedon is nominated for an Emmy for writing *Hush*. He admits a little surprise, “because there was so little talking in it.” The award goes to *The West Wing*.\n\nThe Television Academy lists fourteen nominations for *Buffy*. This is the only one for writing.\n\nIn 2021 the actor Charisma Carpenter, backed by castmate Amber Benson, said Whedon had “abused his power” on set; he denied being verbally abusive."
+    }
+  ],
+  "meaning": "It is easy to take writing for the words people say. *Hush* suggests a wider view: a script is also what they want, what they fear and what they do next, and all of that can be written down without a line of talk.",
+  "closing": "Start with season one. The silence means more once you know the voices.",
+  "related": [
+    {
+      "id": "MD000410",
+      "why": "Chaplin, four years into the talkies, also bet that a story could be told without speech."
+    },
+    {
+      "id": "MD000570",
+      "why": "In 2000 a critic thought Buffy could inherit its place as the genre show the Emmys noticed."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "“Hush”: a producer looks back (BBC, 2003, archived)",
+      "url": "https://web.archive.org/web/20030721052641/http://www0.bbc.co.uk/cult/buffy/interviews/doug/hush.shtml"
+    },
+    {
+      "kind": "read",
+      "title": "How Buffy added to American slang (Duke University)",
+      "url": "https://today.duke.edu/2003/05/buffytip0502.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Buffy Breaks Through",
+      "publisher": "TV Guide",
+      "url": "https://www.tvguide.com/news/buffy-breaks-36080/",
+      "accessed": "2026-12-27",
+      "supports": "Cover, The nomination: first major nomination, for writing; the premise of Hush"
+    },
+    {
+      "title": "Buffy Breaks Through",
+      "publisher": "TV Guide",
+      "url": "https://www.tvguide.com/news/buffy-breaks-36080/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the town loses its voice"
+    },
+    {
+      "title": "Book Review: Slayer Slang",
+      "publisher": "Wordorigins.org",
+      "url": "https://www.wordorigins.org/harmless-drudge/book-review-slayer-slang",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover: the show's language; slang, coinages and pop-culture references"
+    },
+    {
+      "title": "Book Review: Slayer Slang",
+      "publisher": "Wordorigins.org",
+      "url": "https://www.wordorigins.org/harmless-drudge/book-review-slayer-slang",
+      "accessed": "2026-12-27",
+      "supports": "Headline, The talk: known for its language; the banter"
+    },
+    {
+      "title": "Book Review: Slayer Slang",
+      "publisher": "Wordorigins.org",
+      "url": "https://www.wordorigins.org/harmless-drudge/book-review-slayer-slang",
+      "accessed": "2026-12-27",
+      "supports": "Cover, date: 1997 to 2003 (review dated 1 October 2003)"
+    },
+    {
+      "title": "News Tip: 'Buffy' Contributes to American Slang",
+      "publisher": "Duke University (Duke Today)",
+      "url": "https://today.duke.edu/2003/05/buffytip0502.html",
+      "accessed": "2026-12-27",
+      "supports": "Cover, The talk: the Oxford lexicon; new slang in nearly every episode"
+    },
+    {
+      "title": "News Tip: 'Buffy' Contributes to American Slang",
+      "publisher": "Duke University (Duke Today)",
+      "url": "https://today.duke.edu/2003/05/buffytip0502.html",
+      "accessed": "2026-12-27",
+      "supports": "The talk: a former cheerleader who saves the world"
+    },
+    {
+      "title": "News Tip: 'Buffy' Contributes to American Slang",
+      "publisher": "Duke University (Duke Today)",
+      "url": "https://today.duke.edu/2003/05/buffytip0502.html",
+      "accessed": "2026-12-27",
+      "supports": "The talk: the mint"
+    },
+    {
+      "title": "News Tip: 'Buffy' Contributes to American Slang",
+      "publisher": "Duke University (Duke Today)",
+      "url": "https://today.duke.edu/2003/05/buffytip0502.html",
+      "accessed": "2026-12-27",
+      "supports": "The talk: “Broken-record much?”; Doonesbury"
+    },
+    {
+      "title": "MUCH.",
+      "publisher": "Language Hat (quoting the Oxford English Dictionary)",
+      "url": "https://languagehat.com/much",
+      "accessed": "2026-12-27",
+      "supports": "The talk: “much” is older than the show, which spread it (the entry’s first examples are from the 1988 film Heathers)"
+    },
+    {
+      "title": "Doug Petrie: Buffy producer's inside guide, Hush",
+      "publisher": "BBC Cult (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20030721052641/http://www0.bbc.co.uk/cult/buffy/interviews/doug/hush.shtml",
+      "accessed": "2026-12-27",
+      "supports": "The silence: a long-held wish; the writers unsure what it meant"
+    },
+    {
+      "title": "Buffy Breaks Through",
+      "publisher": "TV Guide",
+      "url": "https://www.tvguide.com/news/buffy-breaks-36080/",
+      "accessed": "2026-12-27",
+      "supports": "The silence: directing was easier; his doubts"
+    },
+    {
+      "title": "Doug Petrie: Buffy producer's inside guide, Hush",
+      "publisher": "BBC Cult (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20030721052641/http://www0.bbc.co.uk/cult/buffy/interviews/doug/hush.shtml",
+      "accessed": "2026-12-27",
+      "supports": "The noise: the rig"
+    },
+    {
+      "title": "Doug Petrie: Buffy producer's inside guide, Hush",
+      "publisher": "BBC Cult (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20030721052641/http://www0.bbc.co.uk/cult/buffy/interviews/doug/hush.shtml",
+      "accessed": "2026-12-27",
+      "supports": "The noise: Petrie was not there"
+    },
+    {
+      "title": "Doug Petrie: Buffy producer's inside guide, Hush",
+      "publisher": "BBC Cult (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20030721052641/http://www0.bbc.co.uk/cult/buffy/interviews/doug/hush.shtml",
+      "accessed": "2026-12-27",
+      "supports": "The noise: Petrie's line"
+    },
+    {
+      "title": "Buffy Breaks Through",
+      "publisher": "TV Guide",
+      "url": "https://www.tvguide.com/news/buffy-breaks-36080/",
+      "accessed": "2026-12-27",
+      "supports": "The nomination: Whedon's surprise (article dated July 21, 2000)"
+    },
+    {
+      "title": "Buffy The Vampire Slayer: Emmy Awards and Nominations",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/shows/buffy-vampire-slayer",
+      "accessed": "2026-12-27",
+      "supports": "The nomination: the only writing nomination among the fourteen listed"
+    },
+    {
+      "title": "2000 Nominees & Winners: Outstanding Writing for a Drama Series",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/awards/nominees-winners/2000/outstanding-writing-for-a-drama-series",
+      "accessed": "2026-12-27",
+      "supports": "The nomination: The West Wing won"
+    },
+    {
+      "title": "'Buffy' star Charisma Carpenter says Joss Whedon 'abused his power' on set",
+      "publisher": "Insider, via Yahoo News",
+      "url": "https://news.yahoo.com/buffy-star-charisma-carpenter-says-220107319.html",
+      "accessed": "2026-12-27",
+      "supports": "The nomination: Charisma Carpenter’s statement of 10 February 2021"
+    },
+    {
+      "title": "'Buffy' star Charisma Carpenter says Joss Whedon 'abused his power' on set",
+      "publisher": "Insider, via Yahoo News",
+      "url": "https://news.yahoo.com/buffy-star-charisma-carpenter-says-220107319.html",
+      "accessed": "2026-12-27",
+      "supports": "The nomination: Amber Benson’s support"
+    },
+    {
+      "title": "Joss Whedon denies toxic behavior allegations made by 'Justice League' and 'Angel' cast members",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/joss-whedon-denies-toxic-behavior-allegations-made-justice-league-ange-rcna12550",
+      "accessed": "2026-12-27",
+      "supports": "The nomination: Whedon’s denial, January 2022"
+    },
+    {
+      "title": "Buffy Breaks Through",
+      "publisher": "TV Guide",
+      "url": "https://www.tvguide.com/news/buffy-breaks-36080/",
+      "accessed": "2026-12-27",
+      "supports": "Related: The X-Files"
+    },
+    {
+      "title": "There are several locations ...",
+      "publisher": "TV Guide",
+      "url": "https://www.tvguide.com/news/locations-28779/",
+      "accessed": "2026-12-27",
+      "supports": "Image: Torrance High stood in for Sunnydale High"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The entrance of Torrance High School in California, a filming location for Buffy’s Sunnydale High.",
+    "creator": "Los Angeles (Wikimedia Commons user)",
+    "link": "https://commons.wikimedia.org/wiki/File:Torrance_High_School.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Torrance_High_School.jpg",
+    "credit": "Los Angeles, CC BY-SA 3.0, via Wikimedia Commons",
+    "accessed": "2026-12-27"
+  },
+  "drawing": {
+    "file": "MD000686-drawing.svg",
+    "description": "A pencil, sharpened like a stake, driven into an empty speech balloon. Labelled HUSH."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

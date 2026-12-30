@@ -1,0 +1,250 @@
+{
+  "id": "MD000169",
+  "subject": {
+    "title": "Telescope (Galileo era)",
+    "canon_ref": "canon.txt:1212"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1608–10",
+    "kind": "event",
+    "start": 1608,
+    "end": 1610,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "From shop toy to the sky",
+  "turn": "Among the first to look through it: two enemy commanders.",
+  "body": "The telescope began as a Dutch spectacle-maker’s gadget. Hans Lipperhey was refused a patent in 1608, its secret judged impossible to keep. By April 1609 small ones were sold in Paris. Galileo learned to make his own lenses and turned to the sky. *Sidereus Nuncius* appeared in March 1610.",
+  "story": [
+    {
+      "label": "The tower",
+      "text": "The Hague, September 1608. Spinola, Spain’s general, is here to talk peace; his host, Maurits of Nassau, commands the enemy. From a tower, a newsletter reports, the new instrument shows church windows in Leiden.\n\n“I can no longer be safe,” says Spinola, “for you will see me from afar.” Maurits’s half-brother, Prince Frederik Hendrik, answers: “We shall forbid our men to shoot at you.”\n\nIt shows unseen stars, too."
+    },
+    {
+      "label": "Two cannonballs",
+      "text": "Padua, the winter of 1609–10. On the back of a letter, a shopping list for Venice: a cap for Galileo’s son, wine, two artillery balls.\n\nThe balls were nearly perfect spheres. Glass ground against one took the hollow curve of an eyepiece. An organ pipe, also listed, could be the tube. Of the 60 or 100 front lenses he made, only a handful were good enough for the sky.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000169-b2.svg",
+        "description": "A schematic section: a ball rubbed back and forth in a block of glass, and beside it the block with the hollow curve the ball leaves, the start of a concave lens."
+      }
+    }
+  ],
+  "closing": "Others sold a novelty; Galileo published what he saw through a stronger one.",
+  "related": [
+    {
+      "id": "MD810203",
+      "why": "What Galileo's homemade telescope showed him"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "dutch-golden-age",
+      "name": "The Dutch Golden Age"
+    },
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    },
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Galileo’s shopping list (Matteo Valleriani, Max Planck Society)",
+      "url": "https://www.mpg.de/7913340/Galileo_Galilei_telescope"
+    },
+    {
+      "kind": "read",
+      "title": "Who invented the telescope? Four centuries of argument (free book, PDF)",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "An organ pipe as a telescope, by Matteo Valleriani",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/7913340/Galileo_Galilei_telescope",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs: a shopping list on the back of a letter"
+    },
+    {
+      "title": "A mass of innumerable stars: The telescope, from the uncertain patent to Galileo's and Kepler's discoveries",
+      "publisher": "Museo Galileo, Florence (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/2gXB3xxPShrcKw",
+      "accessed": "2026-12-28",
+      "supports": "Body: a spectacle-maker’s device; the 1608 patent application"
+    },
+    {
+      "title": "A mass of innumerable stars: The telescope, from the uncertain patent to Galileo's and Kepler's discoveries",
+      "publisher": "Museo Galileo, Florence (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/2gXB3xxPShrcKw",
+      "accessed": "2026-12-28",
+      "supports": "Body: refused because the secret could not be kept"
+    },
+    {
+      "title": "A mass of innumerable stars: The telescope, from the uncertain patent to Galileo's and Kepler's discoveries",
+      "publisher": "Museo Galileo, Florence (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/2gXB3xxPShrcKw",
+      "accessed": "2026-12-28",
+      "supports": "Headline and body: on sale in Paris by April 1609"
+    },
+    {
+      "title": "Albert van Helden, Galileo and the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: Galileo learned to make his own lenses"
+    },
+    {
+      "title": "A mass of innumerable stars: The telescope, from the uncertain patent to Galileo's and Kepler's discoveries",
+      "publisher": "Museo Galileo, Florence (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/2gXB3xxPShrcKw",
+      "accessed": "2026-12-28",
+      "supports": "Body: Sidereus Nuncius, March 1610"
+    },
+    {
+      "title": "A mass of innumerable stars: The telescope, from the uncertain patent to Galileo's and Kepler's discoveries",
+      "publisher": "Museo Galileo, Florence (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/2gXB3xxPShrcKw",
+      "accessed": "2026-12-28",
+      "supports": "Closing: Galileo’s was stronger than the others in circulation"
+    },
+    {
+      "title": "Huib Zuidervaart, The ‘true inventor’ of the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The tower: Spinola, Spain’s commander, in The Hague for the peace talks"
+    },
+    {
+      "title": "Huib Zuidervaart, The ‘true inventor’ of the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The tower: his host, Maurits, the enemy commander, invited him to see it"
+    },
+    {
+      "title": "Huib Zuidervaart, The ‘true inventor’ of the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The tower: the church windows at Leiden"
+    },
+    {
+      "title": "Huib Zuidervaart, The ‘true inventor’ of the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The tower: Frederik Hendrik was Maurits’s half-brother"
+    },
+    {
+      "title": "Huib Zuidervaart, The ‘true inventor’ of the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The tower: Spinola and Frederik Hendrik"
+    },
+    {
+      "title": "Huib Zuidervaart, The ‘true inventor’ of the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The tower: the stars"
+    },
+    {
+      "title": "Qué revela la singular lista con la que Galileo salió de compras en Venecia en 1609",
+      "publisher": "BBC News Mundo, via T13 (Chile)",
+      "url": "https://www.t13.cl/noticia/tendencias/bbc/que-revela-la-singular-lista-con-la-que-galileo-salio-de-compras-en-venecia-en-1609",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs: Padua, and the list item by item: a cap for his son, wine, two artillery balls"
+    },
+    {
+      "title": "Albert van Helden, Galileo and the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs: winter 1609–10; to buy in Venice"
+    },
+    {
+      "title": "Albert van Helden, Galileo and the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs: two artillery balls, one tin organ pipe"
+    },
+    {
+      "title": "An organ pipe as a telescope, by Matteo Valleriani",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/7913340/Galileo_Galilei_telescope",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs: why cannonballs and organ pipes"
+    },
+    {
+      "title": "Albert van Helden, Galileo and the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs and its drawing: the balls shaped concave lenses"
+    },
+    {
+      "title": "An organ pipe as a telescope, by Matteo Valleriani",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/7913340/Galileo_Galilei_telescope",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs: the pipe as a tube"
+    },
+    {
+      "title": "Scientist of the Day: Hans Lipperhey",
+      "publisher": "The Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hans-lipperhey/",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs: the concave lens was the eyepiece"
+    },
+    {
+      "title": "Albert van Helden, Galileo and the telescope, in The Origins of the Telescope (2010)",
+      "publisher": "Royal Netherlands Academy of Arts and Sciences",
+      "url": "https://dwc.knaw.nl/wp-content/HSSN/2011-12-Origins.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Two cannonballs: 60 or 100 objectives, a handful good enough"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000169.jpg",
+    "render": "original",
+    "description": "Two telescopes made by Galileo Galilei in 1609–10 (wood with leather, and wood, paper and copper), on display at the Museo Galileo, Florence",
+    "creator": "Zde (photograph); Galileo Galilei (instruments)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Galilei_telescopes,_Museo_Galileo,_Florence,_Inv._242,_2428,_224088.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Galilei_telescopes%2C_Museo_Galileo%2C_Florence%2C_Inv._242%2C_2428%2C_224088.jpg/1920px-Galilei_telescopes%2C_Museo_Galileo%2C_Florence%2C_Inv._242%2C_2428%2C_224088.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Photo: Zde, CC BY-SA 4.0, via Wikimedia Commons. Galileo's telescopes, Museo Galileo, Florence",
+    "accessed": "2026-11-30",
+    "modifications": "Wikimedia's standard 1920 px-wide rendition of the 5825 × 3875 px original (original rate-limited, HTTP 429); saved as served, no crop",
+    "restrictions": "Attribution required if redistributed; share-alike",
+    "sha256": "4f0208642ca3ee5f3723d6184ee420a5fb0c170cd7a78037743141e12cba22a4",
+    "bytes": 565051,
+    "width": 1920,
+    "height": 1277
+  },
+  "drawing": {
+    "file": "MD000169-drawing.svg",
+    "description": "A long thin tube tilted up from a small spectacles shape toward a disc with four tiny dots in a line beside it"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

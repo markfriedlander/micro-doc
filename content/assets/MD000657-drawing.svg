@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42.2 101.2h5v4h-5zM58.3 100.3h4v5h-4zM29.5 88.9h6v4h-6zM48.1 91.3h6v4h-6zM34.0 100.9h4v5h-4zM41.1 110.4h5v4h-5zM57.6 92.5h5v4h-5zM39.5 81.2h7v5h-7zM40.6 91.7h4v5h-4z"/>
+    <path d="M106.8 17.1h7v5h-7zM105.6 26.6h7v5h-7zM89.4 20.8h6v4h-6zM97.9 14.0h5v4h-5zM97.3 28.6h4v5h-4zM89.7 11.0h5v4h-5zM97.9 21.1h6v4h-6z"/>
+    <path d="M156.6 51.6h5v4h-5zM152.7 63.9h5v4h-5zM173.8 63.6h4v5h-4zM159.6 72.4h5v4h-5zM161.4 60.8h6v4h-6zM172.1 51.6h4v5h-4zM146.7 52.5h4v5h-4zM143.4 60.8h5v4h-5z"/>
+    <path d="M76 66C78 52 92 46 104 48C118 50 126 58 124 68C122 80 108 84 96 82C84 80 75 76 76 66z" stroke-width="2"/>
+    <path d="M84 66C86 57 94 53 103 54C112 55 117 61 116 67C114 75 105 77 97 76C89 75 83 72 84 66z" stroke-width="1"/>
+    <path d="M92 66C94 61 98 59 102 60C107 61 109 64 108 67C106 70 103 71 99 70C95 70 92 69 92 66z" stroke-width="1"/>
+    <path d="M65 86L75 79M70 79.500L75 79L73.500 84" stroke-width="1.5"/>
+    <path d="M100 35V44M97 40.500L100 44L103 40.500" stroke-width="1.5"/>
+    <path d="M141 64.500L130 66M134 62L130 66L135 68.500" stroke-width="1.5"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1">OUTSIDE IN</text>
+</svg>

@@ -1,0 +1,190 @@
+{
+  "id": "MD000431",
+  "format": 2,
+  "subject": {
+    "title": "London Underground Map — Harry Beck",
+    "canon_ref": "canon.txt:843 72.\tLondon Underground Map — Harry Beck"
+  },
+  "kind": "work",
+  "category": "Design",
+  "date": {
+    "display": "1931–33",
+    "kind": "designed",
+    "start": 1931,
+    "end": 1933,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Harry Beck’s Tube map ignores distance, on purpose.",
+  "turn": "What does a rider underground actually need to see?",
+  "body": "In 1931 Harry Beck, an Underground draughtsman, drew the London Underground as a diagram: straight lines at set angles, the centre enlarged, true distances dropped. Managers first found it too radical. Printed in 1933, it became the model for metro maps around the world.",
+  "story": [
+    {
+      "label": "An X-ray of London",
+      "text": "The first Tube maps traced each line in its true shape: an X-ray of the city, as the London Museum puts it. Then the network spread into the suburbs. Drawn to scale, the V&A notes, the outer stations squeezed the central ones into a confusing cluster.\n\nHarry Beck, an Underground draughtsman who spent years in and out of work, puzzled over it in his spare time."
+    },
+    {
+      "label": "Straight lines",
+      "text": "His answer was a diagram. Lines ran only horizontal, vertical or at 45 degrees, joined by tight curves, as on the electrical circuit diagrams that probably inspired him. Central London grew larger.\n\nManagers rejected it, then tried it on the public in 1932. It went into print in 1933, and Beck drew a joke version: an “All-Electric Skit-Set Circuit Diagram.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000431-b2.svg",
+        "description": "Schematic, not a real map: on the left, three wandering lines bunch together in a tight knot at the centre; on the right, the same three lines straightened into horizontals, verticals and 45-degree diagonals, with the centre opened out."
+      }
+    }
+  ],
+  "meaning": "The V&A calls Beck’s map misleading about the distances between stations, but very clear for anyone making a journey. Every Tube map is still printed with a credit: “an evolution of the original design conceived in 1931 by Harry Beck.”",
+  "closing": "Why is the map that misleads you about distance the one you can trust?",
+  "related": [
+    {
+      "id": "MD000268",
+      "why": "New York tried a diagram like Beck’s in 1972, and riders pushed back toward geography."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "design-icons",
+      "name": "Design Icons"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Harry Beck revolutionised the Tube map (London Museum)",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/"
+    },
+    {
+      "kind": "read",
+      "title": "Harry Beck: More than a Map (TfL Corporate Archives)",
+      "url": "https://artsandculture.google.com/story/harry-beck-more-than-a-map-tfl-archives/IQXRldY73iB1oA"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "How Harry Beck revolutionised the Tube map",
+      "publisher": "London Museum (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/",
+      "accessed": "2026-12-19",
+      "supports": "An X-ray of London: early maps followed the lines in true form, like an X-ray"
+    },
+    {
+      "title": "How Harry Beck revolutionised the Tube map",
+      "publisher": "London Museum (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/",
+      "accessed": "2026-12-19",
+      "supports": "An X-ray of London: a draughtsman from 1925, years in and out of work, spare time"
+    },
+    {
+      "title": "How Harry Beck revolutionised the Tube map",
+      "publisher": "London Museum (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/",
+      "accessed": "2026-12-19",
+      "supports": "An X-ray of London and Straight lines: spare time; probably inspired by circuit diagrams; ready in 1931"
+    },
+    {
+      "title": "How Harry Beck revolutionised the Tube map",
+      "publisher": "London Museum (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/",
+      "accessed": "2026-12-19",
+      "supports": "Straight lines: horizontal, vertical and 45-degree lines with tight curves; centre larger"
+    },
+    {
+      "title": "How Harry Beck revolutionised the Tube map",
+      "publisher": "London Museum (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Straight lines: central London made much larger"
+    },
+    {
+      "title": "How Harry Beck revolutionised the Tube map",
+      "publisher": "London Museum (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Straight lines: rejected as too radical, trialled with the public in 1932, printed 1933"
+    },
+    {
+      "title": "Harry Beck - More than a Map",
+      "publisher": "TfL Corporate Archives (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/harry-beck-more-than-a-map-tfl-archives/IQXRldY73iB1oA?hl=en",
+      "accessed": "2026-12-19",
+      "supports": "Body and Straight lines: the map was published in January 1933"
+    },
+    {
+      "title": "How Harry Beck revolutionised the Tube map",
+      "publisher": "London Museum (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: the credit printed on every Tube map"
+    },
+    {
+      "title": "Original sketch for the London Underground Railways Map",
+      "publisher": "Victoria and Albert Museum (E.814-1979)",
+      "url": "https://collections.vam.ac.uk/item/O1103477/original-sketch-for-the-london-drawing-beck-henry-c/",
+      "accessed": "2026-12-19",
+      "supports": "Body: 1931; an electrical engineer and draughtsman; relationships, not distances"
+    },
+    {
+      "title": "Original sketch for the London Underground Railways Map",
+      "publisher": "Victoria and Albert Museum (E.814-1979)",
+      "url": "https://collections.vam.ac.uk/item/O1103477/original-sketch-for-the-london-drawing-beck-henry-c/",
+      "accessed": "2026-12-19",
+      "supports": "An X-ray of London: suburban stations to scale left the centre in a confusing cluster"
+    },
+    {
+      "title": "Original sketch for the London Underground Railways Map",
+      "publisher": "Victoria and Albert Museum (E.814-1979)",
+      "url": "https://collections.vam.ac.uk/item/O1103477/original-sketch-for-the-london-drawing-beck-henry-c/",
+      "accessed": "2026-12-19",
+      "supports": "Body: became the model for metro maps worldwide"
+    },
+    {
+      "title": "Underground Map (first edition print, 1933)",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O1067382/london-underground-map-print-beck-harry/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: misleading about distances, but clear for anyone making a journey"
+    },
+    {
+      "title": "Harry Beck - More than a Map",
+      "publisher": "TfL Corporate Archives (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/harry-beck-more-than-a-map-tfl-archives/IQXRldY73iB1oA?hl=en",
+      "accessed": "2026-12-19",
+      "supports": "Body and Straight lines: first offered to the publicity office, turned down"
+    },
+    {
+      "title": "Harry Beck - More than a Map",
+      "publisher": "TfL Corporate Archives (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/harry-beck-more-than-a-map-tfl-archives/IQXRldY73iB1oA?hl=en",
+      "accessed": "2026-12-19",
+      "supports": "Straight lines: Beck’s spoof, the All-Electric Skit-Set Circuit Diagram (1933)"
+    },
+    {
+      "title": "Harry Beck - More than a Map",
+      "publisher": "TfL Corporate Archives (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/harry-beck-more-than-a-map-tfl-archives/IQXRldY73iB1oA?hl=en",
+      "accessed": "2026-12-19",
+      "supports": "Straight lines: a cartoon in which he spoofs his newly published map"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "A first-edition print of Harry Beck’s London Underground map, 1933, in the V&A’s collection.",
+    "credit": "Henry C. Beck for the London Passenger Transport Board; Victoria and Albert Museum",
+    "link": "https://collections.vam.ac.uk/item/O1067382/london-underground-map-print-beck-harry/"
+  },
+  "drawing": {
+    "file": "MD000431-drawing.svg",
+    "description": "Three Tube-style lines, one horizontal, one vertical and one diagonal, meeting at ringed interchanges, with small ticks for stations evenly spaced as no real distance would be."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

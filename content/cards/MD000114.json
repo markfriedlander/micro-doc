@@ -1,0 +1,266 @@
+{
+  "id": "MD000114",
+  "subject": {
+    "title": "In My Life — The Beatles (1965)",
+    "canon_ref": "canon.txt:691"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1965",
+    "kind": "released",
+    "start": 1965,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A song about remembering, remembered two ways",
+  "turn": "Lennon listed who wrote what. McCartney made one correction.",
+  "body": "The Beatles’ *In My Life* (1965) looks back on places and people John Lennon had known. The words are his. The tune is disputed: he and Paul McCartney each took credit. The bright solo is George Martin’s, a piano recorded at half speed, then sped up.",
+  "story": [
+    {
+      "label": "The bus ride",
+      "text": "It began as a bus trip. Lennon tried to name every place between his childhood home and the center of Liverpool: Penny Lane, Strawberry Fields, the tram sheds. “The most boring sort of ‘What I Did On My Holidays Bus Trip’ song,” he called it.\n\nHe gave up and lay down. Then, he said, the words came. That they were his, nobody disputes."
+    },
+    {
+      "label": "One correction",
+      "text": "After the breakup, *Hit Parader* takes Lennon through their songs. Who wrote what? *In My Life*: “ME.”\n\nMcCartney sees the list and has one correction. The words were John’s; the tune was his. Years later he recalled sending John off for a cup of tea, then working it out on a Mellotron on the half-landing.\n\nIn 1980 Lennon still credited him with only the harmony and the middle eight."
+    },
+    {
+      "label": "The count",
+      "text": "Three researchers tried statistics, comparing the song with each man’s habits: which note, which chord, tends to follow which. “Math Proves John Lennon Wrote” it, NPR’s headline said in 2018.\n\nTheir 2019 paper was more careful. McCartney’s chance of having written the verse: 18.9 percent. The bridge: 43.5, “with a large amount of uncertainty.” He may, it added, have written it in Lennon’s style, “whether consciously or unconsciously.”"
+    }
+  ],
+  "closing": "What do you remember that someone else remembers differently?",
+  "related": [
+    {
+      "id": "MD000605",
+      "why": "The same year, a tune McCartney wasn’t sure was his"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Lennon goes through the songs, one by one (Hit Parader)",
+      "url": "https://ia800609.us.archive.org/21/items/JohnLennonInterview1972HitParaderMagazine/1972JohnLennonHitParaderInterview.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Both men’s accounts, side by side (The Beatles Bible)",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/2/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "In My Life, page 2: The composition",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/2/",
+      "accessed": "2026-12-27",
+      "supports": "One correction: McCartney’s account"
+    },
+    {
+      "title": "In My Life, page 2: The composition",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/2/",
+      "accessed": "2026-12-27",
+      "supports": "One correction: the cup of tea"
+    },
+    {
+      "title": "In My Life, page 2: The composition",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/2/",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the two memories differ"
+    },
+    {
+      "title": "Lennon-McCartney Songalog: Who Wrote What",
+      "publisher": "Hit Parader (transcript, Internet Archive)",
+      "url": "https://ia800609.us.archive.org/21/items/JohnLennonInterview1972HitParaderMagazine/1972JohnLennonHitParaderInterview.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One correction: after the breakup, through the whole list"
+    },
+    {
+      "title": "Lennon-McCartney Songalog: Who Wrote What",
+      "publisher": "Hit Parader (transcript, Internet Archive)",
+      "url": "https://ia800609.us.archive.org/21/items/JohnLennonInterview1972HitParaderMagazine/1972JohnLennonHitParaderInterview.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One correction: the list runs to the breakup"
+    },
+    {
+      "title": "Lennon-McCartney Songalog: Who Wrote What",
+      "publisher": "Hit Parader (transcript, Internet Archive)",
+      "url": "https://ia800609.us.archive.org/21/items/JohnLennonInterview1972HitParaderMagazine/1972JohnLennonHitParaderInterview.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One correction: Lennon’s answer"
+    },
+    {
+      "title": "Lennon-McCartney Songalog: Who Wrote What",
+      "publisher": "Hit Parader (transcript, Internet Archive)",
+      "url": "https://ia800609.us.archive.org/21/items/JohnLennonInterview1972HitParaderMagazine/1972JohnLennonHitParaderInterview.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn; One correction: McCartney’s only correction"
+    },
+    {
+      "title": "In My Life",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/",
+      "accessed": "2026-12-27",
+      "supports": "The bus ride: every place he could remember"
+    },
+    {
+      "title": "In My Life",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/",
+      "accessed": "2026-12-27",
+      "supports": "The bus ride: Lennon’s verdict"
+    },
+    {
+      "title": "In My Life",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/",
+      "accessed": "2026-12-27",
+      "supports": "Cover; The bus ride: he lay back and the words came"
+    },
+    {
+      "title": "In My Life",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/",
+      "accessed": "2026-12-27",
+      "supports": "One correction: in 1980 Lennon credits McCartney with the harmony and middle eight"
+    },
+    {
+      "title": "In My Life",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/in-my-life/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Lennon takes credit for the melody"
+    },
+    {
+      "title": "In My Life",
+      "publisher": "The Paul McCartney Project",
+      "url": "https://www.the-paulmccartney-project.com/song/in-my-life/",
+      "accessed": "2026-12-27",
+      "supports": "The bus ride: he gave up, and it came"
+    },
+    {
+      "title": "“It was John’s original inspiration, I think my melody, I think my guitar riff”",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/it-was-johns-original-inspiration-i-think-my-melody-i-think-my-guitar-riff-thats-my-recollection-lennon-might-have-written-the-lyrics-but-as-mccartney-remembers-it-he-wrote-the-tune-to-one-of-the-beatles-greatest-and-most-poignant-songs",
+      "accessed": "2026-12-27",
+      "supports": "The bus ride: from his childhood home into Liverpool"
+    },
+    {
+      "title": "“It was John’s original inspiration, I think my melody, I think my guitar riff”",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/it-was-johns-original-inspiration-i-think-my-melody-i-think-my-guitar-riff-thats-my-recollection-lennon-might-have-written-the-lyrics-but-as-mccartney-remembers-it-he-wrote-the-tune-to-one-of-the-beatles-greatest-and-most-poignant-songs",
+      "accessed": "2026-12-27",
+      "supports": "Cover; The bus ride: nobody disputes who wrote the words"
+    },
+    {
+      "title": "“It was John’s original inspiration, I think my melody, I think my guitar riff”",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/it-was-johns-original-inspiration-i-think-my-melody-i-think-my-guitar-riff-thats-my-recollection-lennon-might-have-written-the-lyrics-but-as-mccartney-remembers-it-he-wrote-the-tune-to-one-of-the-beatles-greatest-and-most-poignant-songs",
+      "accessed": "2026-12-27",
+      "supports": "One correction: Lennon’s statement dates from 1980"
+    },
+    {
+      "title": "“It was John’s original inspiration, I think my melody, I think my guitar riff”",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/it-was-johns-original-inspiration-i-think-my-melody-i-think-my-guitar-riff-thats-my-recollection-lennon-might-have-written-the-lyrics-but-as-mccartney-remembers-it-he-wrote-the-tune-to-one-of-the-beatles-greatest-and-most-poignant-songs",
+      "accessed": "2026-12-27",
+      "supports": "Cover: McCartney takes credit for the tune"
+    },
+    {
+      "title": "(A) Data in the Life: Authorship Attribution of Lennon-McCartney Songs",
+      "publisher": "Mark Glickman, Jason Brown and Ryan Song (arXiv)",
+      "url": "https://arxiv.org/pdf/1906.05427",
+      "accessed": "2026-12-27",
+      "supports": "The count: the published odds, and the doubt about the bridge"
+    },
+    {
+      "title": "(A) Data in the Life: Authorship Attribution of Lennon-McCartney Songs (abstract page)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/1906.05427",
+      "accessed": "2026-12-27",
+      "supports": "The count: the paper came out in 2019"
+    },
+    {
+      "title": "(A) Data in the Life: Authorship Attribution of Lennon-McCartney Songs",
+      "publisher": "Mark Glickman, Jason Brown and Ryan Song (arXiv)",
+      "url": "https://arxiv.org/pdf/1906.05427",
+      "accessed": "2026-12-27",
+      "supports": "The count: the authors’ caution"
+    },
+    {
+      "title": "Harvard statistician examines Beatles mystery",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2018/09/harvard-statistician-examines-beatles-mystery",
+      "accessed": "2026-12-27",
+      "supports": "The count: three researchers"
+    },
+    {
+      "title": "Harvard statistician examines Beatles mystery",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2018/09/harvard-statistician-examines-beatles-mystery",
+      "accessed": "2026-12-27",
+      "supports": "The count: pairs of notes and pairs of chords"
+    },
+    {
+      "title": "A Songwriting Mystery Solved: Math Proves John Lennon Wrote 'In My Life'",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2018/08/11/637468053/a-songwriting-mystery-solved-math-proves-john-lennon-wrote-in-my-life",
+      "accessed": "2026-12-27",
+      "supports": "The count: the 2018 headline"
+    },
+    {
+      "title": "Giles Martin reveals that his father's piano solo on In My Life was originally played on an organ",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/at-that-stage-he-was-the-best-keyboard-player-in-the-beatles-because-paul-and-john-had-not-developed-their-keyboard-talents-as-well-as-he-had-giles-martin-reveals-that-his-fathers-piano-solo-on-in-my-life-was-originally-played-on-an-organ",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the half-speed piano"
+    },
+    {
+      "title": "In My Life",
+      "publisher": "The Beatles",
+      "url": "https://www.thebeatles.com/my-life",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Martin’s part; Rubber Soul, 1965"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/in-my-life/1441164359?i=1441164829&uo=4",
+      "label": "Listen on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://music.apple.com/us/album/in-my-life/1441164359?i=1441164829&uo=4",
+    "description": "Rubber Soul cover, the album that includes In My Life",
+    "creator": "The Beatles / artwork rights holders",
+    "credit": "The Beatles / artwork rights holders",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000114-drawing.svg",
+    "description": "A slow, stretched wave turned into the same wave squeezed to half the length, above a reel-to-reel tape running fast."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 40h54v62H38z"/>
+    <path d="M34 36c0-4 8-4 8 0v70c0 4-8 4-8 0z"/>
+    <path d="M88 36c0-4 8-4 8 0v70c0 4-8 4-8 0z"/>
+    <path d="M44 52h42" stroke-width="1"/><path d="M44 60h38" stroke-width="1"/><path d="M44 68h42" stroke-width="1"/><path d="M44 76h36" stroke-width="1"/><path d="M44 84h40" stroke-width="1"/><path d="M44 92h30" stroke-width="1"/><path d="M44 52h42" stroke-width="2.2"/>
+    <path d="M90 50C112 22 138 26 150 48" stroke-width="1" stroke-dasharray="2.5 3"/>
+    <path d="M146 45l4 3 1-5" stroke-width="1"/>
+    <path d="M150 58v46M139 70h22"/>
+    <path d="M110 110c14-8 66-8 80 0"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PSALM 22</text>
+</svg>

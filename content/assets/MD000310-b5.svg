@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 104H128Q140 104 146 98Q154 92 162 98Q168 103 176 97Q184 91 194 98"/>
+    <path d="M14 103V96Q12 86 22 85H34Q42 85 43 92V96L46 94Q47 99 44 101V103M20 103V97M36 103V97"/>
+    <circle cx="42" cy="89" r="0.8" fill="currentColor" stroke="none"/>
+    <path d="M58 103L60 84Q61 80 66 80H72L82 58L86 59L76 82Q75 90 72 92L74 103M64 103L65 92"/>
+    <path d="M80 57L84 55"/>
+    <path d="M92 103V94Q92 87 99 87H113L118 84L120 80M116 84L121 85M118 87Q121 92 119 94M96 103V95M110 103V95M114 94V103"/>
+    <path d="M127 101V92Q128 86 135 86H145L150 78L154 80L151 87V92M131 101V93M144 101V92M150 78L152 74"/>
+    <path d="M160 97L161 88Q162 83 167 83Q170 78 174 83Q177 79 180 83L184 80L188 76L191 78L186 86L184 87V92M164 96V89M180 95V88"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">WET TO DRY</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M109.8 20.0A105.0 105.0 0 0 1 69.5 106.4"/>
+    <path d="M122.8 19.5A118.0 118.0 0 0 1 77.5 116.6" stroke-dasharray="1.5 4"/>
+    <path d="M130.5 106.4A105.0 105.0 0 0 1 90.2 20.0"/>
+    <path d="M122.5 116.6A118.0 118.0 0 0 1 77.2 19.5" stroke-dasharray="1.5 4"/>
+    <path d="M52.3 79.4A105.0 105.0 0 0 1 147.7 79.4"/>
+    <path d="M46.4 67.9A118.0 118.0 0 0 1 153.6 67.9" stroke-dasharray="1.5 4"/>
+  </g>
+  <circle cx="100" cy="68" r="3" fill="currentColor"/>
+  
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE SHARED ERROR</text>
+</svg>

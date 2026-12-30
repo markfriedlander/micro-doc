@@ -1,0 +1,200 @@
+{
+  "id": "MD000062",
+  "subject": {
+    "title": "René Descartes – Meditations on First Philosophy",
+    "canon_ref": "canon.txt:113"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1641",
+    "kind": "published",
+    "start": 1641,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Doubt needs a doubter",
+  "turn": "Augustine had seen it twelve centuries before.",
+  "body": "René Descartes begins his *Meditations on First Philosophy* by asking what could survive radical doubt. Imagine that a deceiver can make you wrong about everything you see. The deception would still leave one certainty while you think it through: there is someone here being deceived.",
+  "story": [
+    {
+      "label": "The library",
+      "text": "In 1637 his friend Mersenne sent Descartes a passage in Augustine that sounded like “I think, therefore I am.” Augustine uses it differently, Descartes replied. The next year he still couldn’t get the book.\n\nLeiden, November 1640. Another correspondent, Colvius, brings it up. That day Descartes goes to the library and reads it. What if you are deceived, skeptics ask Augustine. He answers, “If I am deceived, I am.”"
+    },
+    {
+      "label": "Anyone’s pen",
+      "text": "He writes back the same day: the step from doubting to existing is so simple that it could have come from anyone’s pen. He is glad of the company, if only to shut the mouths of “little minds” who quibbled.\n\nAugustine went on to a likeness of the Trinity in us. Descartes used it to ask what this “I” is: something that thinks, he argued, with nothing bodily in it."
+    }
+  ],
+  "closing": "Try doubting that you are doing the doubting.",
+  "related": [
+    {
+      "id": "MD000186",
+      "why": "Locke starts elsewhere: with the mind as white paper"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "dutch-golden-age",
+      "name": "The Dutch Golden Age"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Descartes and his critics on the cogito (Stanford Encyclopedia)",
+      "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Descartes, Meditations on First Philosophy, Part II, translated by John Veitch",
+      "publisher": "The Great Books",
+      "url": "https://greatbookslist.com/books/descartes-meditations/text/part-ii/",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: certainty of existence during thought"
+    },
+    {
+      "title": "Descartes, Meditations on First Philosophy, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641_1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: even a deceiver leaves one certainty"
+    },
+    {
+      "title": "René Descartes",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/descartes/",
+      "accessed": "2026-12-27",
+      "supports": "Date: published in 1641"
+    },
+    {
+      "title": "Selected Correspondence of Descartes, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The library: Mersenne sent the passage in 1637, and Descartes answered that Augustine uses it differently (letter of 25 May 1637)"
+    },
+    {
+      "title": "Selected Correspondence of Descartes, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The library: it was the passage about “I think, therefore I am” (letter to Mersenne, December 1640)"
+    },
+    {
+      "title": "Selected Correspondence of Descartes, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The library: he still had not got the book (letter to Mersenne, November 1638)"
+    },
+    {
+      "title": "Selected Correspondence of Descartes, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The library: Mersenne was a friend"
+    },
+    {
+      "title": "Selected Correspondence of Descartes, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The library: Colvius points him to Augustine"
+    },
+    {
+      "title": "Selected Correspondence of Descartes, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The library; Anyone’s pen: he went that same day"
+    },
+    {
+      "title": "Augustine of Hippo",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/augustine/",
+      "accessed": "2026-12-27",
+      "supports": "Turn: The City of God was written 412–426, some twelve centuries earlier"
+    },
+    {
+      "title": "Augustine, The City of God, Volume I, edited by Marcus Dods",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45304/pg45304.txt",
+      "accessed": "2026-12-27",
+      "supports": "The library: Augustine’s answer to the skeptics"
+    },
+    {
+      "title": "Oeuvres de Descartes, vol. III: Correspondance, edited by Adam and Tannery (1899), pages 247–8",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/oeuvresdedescart03desc/oeuvresdedescart03desc_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Anyone’s pen: so simple it could have come from anyone’s pen (translated here from the French)"
+    },
+    {
+      "title": "Oeuvres de Descartes, vol. III: Correspondance, edited by Adam and Tannery (1899), pages 247–8",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/oeuvresdedescart03desc/oeuvresdedescart03desc_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Anyone’s pen: glad to agree with Augustine, if only to shut the mouths of the little minds (translated here from the French)"
+    },
+    {
+      "title": "Selected Correspondence of Descartes, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Anyone’s pen: Augustine goes on to the Trinity"
+    },
+    {
+      "title": "Selected Correspondence of Descartes, version by Jonathan Bennett",
+      "publisher": "Early Modern Texts",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Anyone’s pen: Descartes’s different use"
+    },
+    {
+      "title": "Fullerton, An Introduction to Philosophy",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/16406/pg16406.html",
+      "accessed": "2026-12-27",
+      "supports": "Related link: Locke’s white paper"
+    },
+    {
+      "title": "René Descartes",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/descartes/",
+      "accessed": "2026-12-27",
+      "supports": "Constellation: Descartes in the Dutch Republic"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "render": "template",
+    "description": "A series of question circles contracts to one point of certainty.",
+    "creator": "MicroDoc",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original MicroDoc artwork",
+    "credit": "MicroDoc",
+    "accessed": null,
+    "modifications": null,
+    "restrictions": null,
+    "file": "MD000062.svg",
+    "sha256": "3006180c3fb680aef6e48ef45f336abfaea04290c1d4ef433e60a2baba459011",
+    "bytes": 602,
+    "width": 640.0,
+    "height": 300.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-dasharray="1 4" d="M22 30H44M52 30H66M74 30H108M116 30H130M138 30H172"/>
+    <path d="M178 20V40"/>
+    <path stroke-width="1.200" d="M172 48H26M33 43L26 48L33 53"/>
+    <rect x="80" y="66" width="40" height="40" rx="6"/>
+    <path d="M82 104L72 114H128L118 104M72 114V118H128V114"/>
+    <g transform="translate(100 86)">
+      <circle cx="0" cy="0" r="4"/>
+      <path d="M4 -4V2C4 6 10 5 10 -1C10 -7 5 -10.500 0 -10.500C-6 -10.500 -10.500 -6 -10.500 0C-10.500 6 -6 10.500 0 10.500C3 10.500 5 10 7 8.500"/>
+    </g>
+  </g>
+  <text x="101" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">LINE ERASED</text>
+</svg>

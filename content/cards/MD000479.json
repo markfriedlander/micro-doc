@@ -1,0 +1,231 @@
+{
+  "id": "MD000479",
+  "subject": {
+    "title": "Highway 61 Revisited — Bob Dylan (1965)",
+    "canon_ref": "canon.txt:583 Highway 61 Revisited — Bob Dylan (1965)"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1965",
+    "kind": "released",
+    "start": 1965,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Bob Dylan named his electric album after a blues road.",
+  "turn": "Why would a loud new record revisit an old highway?",
+  "body": "Bob Dylan’s *Highway 61 Revisited* (1965) opens with *Like a Rolling Stone*, and it was his first album on which no track is just him and his guitar. Its title is a road: the highway that ran south from Duluth, Minnesota, where he was born, to New Orleans.",
+  "story": [
+    {
+      "label": "The road",
+      "text": "Highway 61 links Duluth to the Mississippi Delta, carrying, the American Writers Museum says, “the rich history of blues music.” B.B. King and Muddy Waters lived near it. At Clarksdale its old route met Highway 49, best known of several claimed crossroads of the Robert Johnson legend.\n\nIn *Chronicles* Dylan called it “the main thoroughfare of the country blues.” “I always felt like I’d started on it,” he wrote."
+    },
+    {
+      "label": "Police car",
+      "text": "July 1965. At the Newport Folk Festival Dylan plays with an electric band and is met with boos. Four days later he is back at Columbia’s Studio A. By August 4 the rest is recorded.\n\nThe title song is a twelve-bar blues. Al Kooper says he hung his own police whistle round Dylan’s neck: “Play this instead of the harmonica.” The album credits list Dylan on “Police Car.”"
+    }
+  ],
+  "meaning": null,
+  "closing": "Start with: the title track, and listen for the police whistle.",
+  "related": [
+    {
+      "id": "MD000306",
+      "why": "The album’s opening track, and the June 1965 session where Al Kooper slipped onto the organ."
+    },
+    {
+      "id": "MD000359",
+      "why": "Dylan a decade later, recutting half an album back home in Minnesota."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Bob Dylan gets the blues on Highway 61 (American Writers Museum)",
+      "url": "https://americanwritersmuseum.org/bob-dylan-gets-the-blues-on-highway-61"
+    },
+    {
+      "kind": "read",
+      "title": "How Bob Dylan made rock history on Highway 61 Revisited (Rolling Stone)",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bob Dylan Gets the Blues on Highway 61",
+      "publisher": "American Writers Museum",
+      "url": "https://americanwritersmuseum.org/bob-dylan-gets-the-blues-on-highway-61",
+      "accessed": "2026-12-19",
+      "supports": "Body and The road: named for the highway from Duluth, Dylan’s birthplace, to New Orleans"
+    },
+    {
+      "title": "Bob Dylan Gets the Blues on Highway 61",
+      "publisher": "American Writers Museum",
+      "url": "https://americanwritersmuseum.org/bob-dylan-gets-the-blues-on-highway-61",
+      "accessed": "2026-12-19",
+      "supports": "The road: carries the history of blues music"
+    },
+    {
+      "title": "Highway 61 Blues",
+      "publisher": "Mississippi Blues Trail",
+      "url": "https://msbluestrail.org/blues-trail-markers/highway-61-north",
+      "accessed": "2026-12-27",
+      "supports": "The road: B.B. King and Muddy Waters lived near it"
+    },
+    {
+      "title": "Crossroads of 49 & 61",
+      "publisher": "Mississippi Blues Trail",
+      "url": "https://msbluestrail.org/blues-trail-markers/crossroads-of-49-61",
+      "accessed": "2026-12-27",
+      "supports": "The road: the old routes of 61 and 49 met at Clarksdale; the Johnson crossroads"
+    },
+    {
+      "title": "Crossroads of 49 & 61",
+      "publisher": "Mississippi Blues Trail",
+      "url": "https://msbluestrail.org/blues-trail-markers/crossroads-of-49-61",
+      "accessed": "2026-12-27",
+      "supports": "The road: several places are claimed"
+    },
+    {
+      "title": "Crossroads of 49 & 61",
+      "publisher": "Mississippi Blues Trail",
+      "url": "https://msbluestrail.org/blues-trail-markers/crossroads-of-49-61",
+      "accessed": "2026-12-27",
+      "supports": "The road: Clarksdale is the best known of them"
+    },
+    {
+      "title": "Bob Dylan Gets the Blues on Highway 61",
+      "publisher": "American Writers Museum",
+      "url": "https://americanwritersmuseum.org/bob-dylan-gets-the-blues-on-highway-61",
+      "accessed": "2026-12-19",
+      "supports": "The road and turn: Dylan in Chronicles on Highway 61 as the main thoroughfare of the country blues"
+    },
+    {
+      "title": "How Bob Dylan Reinvented the Blues Highway for Contemporary America",
+      "publisher": "PopMatters",
+      "url": "https://popmatters.com/bob-dylan-reinvented-blues-highway",
+      "accessed": "2026-12-19",
+      "supports": "The road: the highway links the Mississippi Delta to Duluth (second source for the Chronicles words)"
+    },
+    {
+      "title": "Follow Bob Dylan’s Footsteps Through Minnesota and New York",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/follow-bob-dylans-footsteps-through-minnesota-and-new-york-180982232/",
+      "accessed": "2026-12-19",
+      "supports": "Date and body: the road inspired the 1965 album"
+    },
+    {
+      "title": "How Bob Dylan Made Rock History on ‘Highway 61 Revisited’",
+      "publisher": "Rolling Stone, by Andy Greene",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/",
+      "accessed": "2026-12-19",
+      "supports": "Body: first album with no track of just Dylan and his guitar"
+    },
+    {
+      "title": "Highway 61 Revisited",
+      "publisher": "The Official Bob Dylan Site (Sony Music)",
+      "url": "https://www.bobdylan.com/albums/highway-61-revisited/",
+      "accessed": "2026-12-19",
+      "supports": "Body: Like a Rolling Stone opens the album"
+    },
+    {
+      "title": "How Bob Dylan Made Rock History on ‘Highway 61 Revisited’",
+      "publisher": "Rolling Stone, by Andy Greene",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/",
+      "accessed": "2026-12-19",
+      "supports": "Police car: Newport Folk Festival with an electric band"
+    },
+    {
+      "title": "How Bob Dylan Made Rock History on ‘Highway 61 Revisited’",
+      "publisher": "Rolling Stone, by Andy Greene",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/",
+      "accessed": "2026-12-19",
+      "supports": "Police car: met with boos (the reason is debated)"
+    },
+    {
+      "title": "How Bob Dylan Made Rock History on ‘Highway 61 Revisited’",
+      "publisher": "Rolling Stone, by Andy Greene",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/",
+      "accessed": "2026-12-19",
+      "supports": "Police car: four days later back at Studio A for the rest of the songs"
+    },
+    {
+      "title": "How Bob Dylan Made Rock History on ‘Highway 61 Revisited’",
+      "publisher": "Rolling Stone, by Andy Greene",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/",
+      "accessed": "2026-12-27",
+      "supports": "Police car: the last session, on August 4, with every song already taped"
+    },
+    {
+      "title": "How Bob Dylan Made Rock History on ‘Highway 61 Revisited’",
+      "publisher": "Rolling Stone, by Andy Greene",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/",
+      "accessed": "2026-12-19",
+      "supports": "Police car: Studio A is Columbia’s"
+    },
+    {
+      "title": "How Bob Dylan Reinvented the Blues Highway for Contemporary America",
+      "publisher": "PopMatters",
+      "url": "https://popmatters.com/bob-dylan-reinvented-blues-highway",
+      "accessed": "2026-12-19",
+      "supports": "Police car: the title song is a twelve-bar blues"
+    },
+    {
+      "title": "How Bob Dylan Made Rock History on ‘Highway 61 Revisited’",
+      "publisher": "Rolling Stone, by Andy Greene",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/",
+      "accessed": "2026-12-19",
+      "supports": "Police car: Kooper’s police whistle"
+    },
+    {
+      "title": "How Bob Dylan Made Rock History on ‘Highway 61 Revisited’",
+      "publisher": "Rolling Stone, by Andy Greene",
+      "url": "https://www.rollingstone.com/feature/how-bob-dylan-made-rock-history-on-highway-61-revisited-249576/",
+      "accessed": "2026-12-19",
+      "supports": "Police car: Kooper’s own account of putting it round Dylan’s neck in place of the harmonica"
+    },
+    {
+      "title": "Highway 61 Revisited",
+      "publisher": "The Official Bob Dylan Site (Sony Music)",
+      "url": "https://www.bobdylan.com/albums/highway-61-revisited/",
+      "accessed": "2026-12-19",
+      "supports": "Police car: the album credits Dylan with Police Car"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/highway-61-revisited/201281514",
+      "label": "Listen to Highway 61 Revisited"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The cover of Highway 61 Revisited (Columbia, 1965), shown on Apple Music.",
+    "credit": "Columbia Records; cover shown on Apple Music",
+    "link": "https://music.apple.com/us/album/highway-61-revisited/201281514"
+  },
+  "drawing": {
+    "file": "MD000479-drawing.svg",
+    "description": "A schematic, not a map: a winding road running from a dot at the top to a dot at the bottom, a dotted river beside it, and a police whistle sounding off to one side."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 24h54v88h-54zM23 29h44v78h-44z"/>
+    <circle cx="45" cy="58" r="16"/>
+    <path d="M37 57c0-12 16-12 16 0 0 8-4 13-8 13s-8-5-8-13z"/>
+    <path d="M26 107c1-20 9-30 19-30s18 10 19 30"/>
+    <path d="M42 57h0.500M48 57h0.500"/>
+    <circle cx="155" cy="58" r="16" stroke-dasharray="2.500 3.500"/>
+    <path d="M147 57c0-12 16-12 16 0 0 8-4 13-8 13s-8-5-8-13z"/>
+    <path d="M136 112c0-24 9-35 19-35s19 11 19 35"/>
+    <path d="M152 57h0.500M158 57h0.500"/>
+    <path d="M100 18L92 82M100 18l8 64M100 18v58"/>
+    <circle cx="100" cy="16" r="2.500"/>
+    <path d="M89 86h22c0 10-5 15-11 15s-11-5-11-15zM92 86c0-6 4-10 8-10s8 4 8 10M95 106h10M100 101v5"/>
+    <path d="M86 84c-6-4 0-9-5-14M114 84c6-4 0-9 5-14" stroke-width="1"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO ICONS</text>
+</svg>

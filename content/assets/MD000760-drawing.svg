@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 92C62 80 80 76 98 76C118 76 134 82 142 92"/>
+    <path d="M44 96C50 92 54 100 60 96C66 92 70 100 76 96C82 92 86 100 92 96C98 92 102 100 108 96C114 92 118 100 124 96C130 92 134 100 140 96C144 93 147 98 150 96"/>
+    <path d="M90 77C92 64 92 54 98 42M95 77C97 64 97 54 98 42"/>
+    <path d="M98 42C90 34 80 35 74 43C82 40 90 41 98 42Z"/>
+    <path d="M98 42C106 34 116 35 122 43C114 40 106 41 98 42Z"/>
+    <path d="M98 42C92 46 84 50 82 59C88 54 94 50 98 42Z"/>
+    <path d="M98 42C104 46 112 50 114 59C108 54 102 50 98 42Z"/>
+    <path d="M98 42C96 34 99 27 106 24C105 31 102 37 98 42Z"/>
+    <circle cx="136" cy="38" r="9"/>
+    <path d="M132 40C134 43.500 138 43.500 140 40" stroke-width="1.1"/>
+    <path d="M136 23V26M136 50V53M121 38H124M148 38H151M125.500 27.500L127.500 29.500M146.500 27.500L144.500 29.500" stroke-width="1.1"/>
+    <path d="M154 104C160 90 162 60 158 36C156 20 146 14 128 14C100 12 74 16 58 28C40 42 32 70 34 92C35 104 44 109 60 110C78 111 96 110 112 110" stroke-width="1.1" stroke-dasharray="4 4"/>
+    <circle cx="153" cy="122" r="5"/>
+    <circle cx="164" cy="112" r="5"/>
+    <path d="M149 118.500L119 105M160 108.500L121 114"/>
+  </g>
+  <circle cx="133" cy="36" r="0.900" fill="currentColor"/><circle cx="139" cy="36" r="0.900" fill="currentColor"/>
+  <text x="96" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PAPER ISLAND</text>
+</svg>

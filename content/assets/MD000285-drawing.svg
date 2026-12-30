@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 112h140" stroke-width="0.8"/>
+    <path d="M76 112V80h48v32M70 80l30-18 30 18M94 112V96h12v16"/>
+    <path d="M150 112V92M150 92c-10 0-14-6-12-12 2-6 8-6 12-4 4-2 10-2 12 4 2 6-2 12-12 12z"/>
+    <path d="M70 26c0-6 6-9 11-7 2-5 10-6 14-2 4-3 11-1 12 4 5 0 8 5 5 9H72c-3 0-4-2-2-4z"/>
+    <path d="M92 34v6M95 44v4M98 52v2" stroke-width="1.1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOT IN HEAVEN</text>
+</svg>

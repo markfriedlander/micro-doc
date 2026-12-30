@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 112L66 92L74 96L92 66H172L190 74"/>
+    <path d="M92 66L104 40L112 50L122 30L134 48M150 46L160 34L176 60L190 68"/>
+    <path d="M117 38l5 4l5-3" stroke-width="1"/>
+    <path d="M124 60H154L150 66H128ZM131 60V54H143V60M137 54V44M137 44L145 47L137 50"/>
+    <path d="M100 73q5-3 10 0t10 0t10 0t10 0t10 0t10 0t10 0" stroke-width="1"/>
+    <path d="M10 112q5.250-4 10.500 0t10.500 0t10.500 0t10.500 0M10 119q5.250-4 10.500 0t10.500 0t10.500 0M10 126q5.250-4 10.500 0t10.500 0"/>
+    <path d="M64 30V126" stroke-dasharray="2.500 4" stroke-width="1.200"/>
+  </g>
+  <text x="128" y="126" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NAVY, NO SEA</text>
+</svg>

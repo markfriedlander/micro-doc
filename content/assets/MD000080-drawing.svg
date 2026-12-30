@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 100H182" stroke-width="1"/>
+    <circle cx="64" cy="58" r="5"/>
+    <path d="M56 67H72L74 86H54Z"/>
+    <path d="M64 67V77" stroke-width="1"/>
+    <path d="M59 86V99M69 86V99"/>
+    <circle cx="130" cy="34" r="9" stroke-dasharray="2 2" stroke-width="1.1"/>
+    <path d="M116 48H144L148 76H112Z" stroke-dasharray="2 2" stroke-width="1.1"/>
+    <path d="M122 76V99M138 76V99" stroke-dasharray="2 2" stroke-width="1.1"/>
+    <path d="M144 51L164 36l5-1" stroke-dasharray="2 2" stroke-width="1.1"/>
+    <path d="M124 48L130 58L136 48" stroke-width="0.9" stroke-dasharray="1.5 2"/>
+    <path d="M82 92Q96 86 106 90" stroke-width="0.8" stroke-dasharray="1.5 2.5"/>
+    <path d="M102 87l4 3-5 1" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">A NEW NAME</text>
+</svg>

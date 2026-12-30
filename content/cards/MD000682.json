@@ -1,0 +1,344 @@
+{
+  "id": "MD000682",
+  "subject": {
+    "title": "Gregor Mendel – Genetics (Pea Experiments)",
+    "canon_ref": "canon.txt:193"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1856–66",
+    "kind": "discovered",
+    "start": 1856,
+    "end": 1866,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "The wrinkled peas vanished. A year later they were back.",
+  "turn": "Where had they been hiding?",
+  "body": "In a monastery in what is now Brno, Gregor Mendel crossed round peas with wrinkled ones. The hybrids were all round. But their own seeds came out about three round to one wrinkled. A trait can disappear for a generation and return unchanged. Genetics grew from that count.",
+  "story": [
+    {
+      "label": "The cross",
+      "text": "Brünn, now Brno, 1856. Mendel has spent two years checking that his pea varieties breed true. Now he opens a bud, lifts out the stamens with forceps and dusts in pollen from another plant.\n\nRound crossed with wrinkled gives round. Stop there, and you might say the wrinkle was lost. He plants the round peas and waits to see what they bear."
+    },
+    {
+      "label": "The count",
+      "text": "The hybrids make their own seeds, and Mendel counts them. From 253 plants come 7,324 peas: 5,474 round and 1,850 wrinkled, close to three to one. Nothing in between.\n\nHe follows six more pairs of traits, such as yellow or green seeds and long or short stems. Each time the lost form comes back, in about one of every four."
+    },
+    {
+      "label": "The hiding place",
+      "text": "His explanation: a hybrid carries both forms, but each pollen or egg cell carries only one. Which meets which is chance, so there are four equally likely pairings.\n\nThree of them include the round form, and look round. In the fourth, wrinkled meets wrinkled, and the wrinkle shows. It had not been diluted. It had been out of sight.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000682-b3.svg",
+        "description": "A two-by-two grid of peas. Each hybrid parent gives either a round form or a wrinkled one. Three of the four pairings include a round form; the fourth, framed, is wrinkled with wrinkled. Labelled ONE IN FOUR SHOWS IT."
+      }
+    },
+    {
+      "label": "Too good?",
+      "text": "If he was right, two of every three round peas should hide a wrinkle. He grew 565; 372 did.\n\nIn 1936 the statistician Ronald Fisher added up all the experiments and found them closer to theory than luck should allow. Most, he concluded, were “falsified,” perhaps by an assistant. In 2008 five scholars still found the fit too good. In 2019 pea researchers redid the sums and found nothing odd."
+    },
+    {
+      "label": "The uncut pages",
+      "text": "Mendel’s paper came out in 1866, and he got forty copies. One, the story goes, was found unread in Darwin’s library. There is no credible evidence for that, says Daniel Fairbanks, who has studied both men.\n\nDarwin did own an 1881 book on plant hybrids that summarized Mendel’s experiments. Its pages had to be cut open to be read. The ones about Mendel never were."
+    },
+    {
+      "label": "Out of sight",
+      "text": "Mendel was not quite unknown. That same book cites his pea work fifteen times. But its author, like others, took it for the sort of thing earlier plant crossers had already seen.\n\nHe died in 1884. In 1900 three botanists announced the pattern, each saying he had found it for himself before he read Mendel. The title of one report began with the words “G. Mendel’s Law.”"
+    }
+  ],
+  "meaning": "The paper had done something like what the wrinkled peas did. For a generation hardly anyone saw what it held. It had been there all along.",
+  "closing": "What might you be carrying that has never shown?",
+  "related": [
+    {
+      "id": "MD000014",
+      "why": "Darwin’s book, which Mendel owned and annotated. Darwin, it seems, never knew of him."
+    },
+    {
+      "id": "MD000650",
+      "why": "Corn kernels, in the next century: genes that go quiet, then come back as spots."
+    },
+    {
+      "id": "MD000154",
+      "why": "The molecule that turned out to carry what Mendel had counted."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Mendel and Darwin: untangling a persistent enigma (Heredity)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6972880"
+    },
+    {
+      "kind": "read",
+      "title": "Gregor Mendel, a short life (Britannica)",
+      "url": "https://www.britannica.com/biography/Gregor-Mendel"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body, The hiding place: traits disappear and return unchanged"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "The cross: stamens, forceps, pollen"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "The cross: two years of checking varieties"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "Body, The cross: the hybrids look like one parent only"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "The cross: round is the form that shows"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, The cross, The count: the numbers; the second year"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "The count: nothing in between"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "Body, The count: one in four, for every trait"
+    },
+    {
+      "title": "Gregor Mendel",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Gregor-Mendel",
+      "accessed": "2026-12-27",
+      "supports": "The count: seven traits, such as seed color and height"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "The hiding place: egg and pollen cells each carry one form"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "The hiding place: chance"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "Too good: 565 grown, 372 hybrid"
+    },
+    {
+      "title": "Experiments in Plant Hybridization (1865), by Gregor Mendel",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html",
+      "accessed": "2026-12-27",
+      "supports": "Too good: two of every three"
+    },
+    {
+      "title": "A Statistical Model to Explain the Mendel–Fisher Controversy (Pires and Branco)",
+      "publisher": "Statistical Science, 2010 (arXiv copy)",
+      "url": "https://ar5iv.arxiv.org/html/1104.2975",
+      "accessed": "2026-12-27",
+      "supports": "The cross: from 1856 to 1863"
+    },
+    {
+      "title": "A Statistical Model to Explain the Mendel–Fisher Controversy (Pires and Branco)",
+      "publisher": "Statistical Science, 2010 (arXiv copy)",
+      "url": "https://ar5iv.arxiv.org/html/1104.2975",
+      "accessed": "2026-12-27",
+      "supports": "Too good: Fisher’s conclusion, in his own words"
+    },
+    {
+      "title": "A Statistical Model to Explain the Mendel–Fisher Controversy (Pires and Branco)",
+      "publisher": "Statistical Science, 2010 (arXiv copy)",
+      "url": "https://ar5iv.arxiv.org/html/1104.2975",
+      "accessed": "2026-12-27",
+      "supports": "Too good: the assistant"
+    },
+    {
+      "title": "A Statistical Model to Explain the Mendel–Fisher Controversy (Pires and Branco)",
+      "publisher": "Statistical Science, 2010 (arXiv copy)",
+      "url": "https://ar5iv.arxiv.org/html/1104.2975",
+      "accessed": "2026-12-27",
+      "supports": "Too good: the 2008 book sets aside Fisher’s other doubts"
+    },
+    {
+      "title": "A Statistical Model to Explain the Mendel–Fisher Controversy (Pires and Branco)",
+      "publisher": "Statistical Science, 2010 (arXiv copy)",
+      "url": "https://ar5iv.arxiv.org/html/1104.2975",
+      "accessed": "2026-12-27",
+      "supports": "Too good: the 2008 book still finds the numbers too good"
+    },
+    {
+      "title": "Gregor Mendel",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Gregor-Mendel",
+      "accessed": "2026-12-27",
+      "supports": "Body, The cross: the monastery in Brünn, now Brno"
+    },
+    {
+      "title": "Gregor Mendel",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Gregor-Mendel",
+      "accessed": "2026-12-27",
+      "supports": "Out of sight: died 1884; Brünn is Brno"
+    },
+    {
+      "title": "Mendel and Darwin: untangling a persistent enigma (Daniel J. Fairbanks)",
+      "publisher": "Heredity, 2020 (full text from Europe PMC)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6972880/fullTextXML",
+      "accessed": "2026-12-27",
+      "supports": "The uncut pages: forty copies"
+    },
+    {
+      "title": "Mendel and Darwin: untangling a persistent enigma (Daniel J. Fairbanks)",
+      "publisher": "Heredity, 2020 (full text from Europe PMC)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6972880/fullTextXML",
+      "accessed": "2026-12-27",
+      "supports": "The uncut pages: no evidence for the Darwin story"
+    },
+    {
+      "title": "Mendel and Darwin: untangling a persistent enigma (Daniel J. Fairbanks)",
+      "publisher": "Heredity, 2020 (full text from Europe PMC)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6972880/fullTextXML",
+      "accessed": "2026-12-27",
+      "supports": "The uncut pages: the book Darwin did own"
+    },
+    {
+      "title": "Mendel and Darwin: untangling a persistent enigma (Daniel J. Fairbanks)",
+      "publisher": "Heredity, 2020 (full text from Europe PMC)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6972880/fullTextXML",
+      "accessed": "2026-12-27",
+      "supports": "Related: Darwin knew nothing of Mendel; Mendel annotated Darwin"
+    },
+    {
+      "title": "The Reification of Mendel (Augustine Brannigan)",
+      "publisher": "Social Studies of Science, 1979 (University of Calgary copy)",
+      "url": "https://ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/487/Mendel.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Out of sight: fifteen citations"
+    },
+    {
+      "title": "The Reification of Mendel (Augustine Brannigan)",
+      "publisher": "Social Studies of Science, 1979 (University of Calgary copy)",
+      "url": "https://ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/487/Mendel.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Out of sight: taken for something already known"
+    },
+    {
+      "title": "The Nine Lives of Gregor Mendel (Jan Sapp)",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/MWsapp.html",
+      "accessed": "2026-12-27",
+      "supports": "Out of sight: Correns’s title"
+    },
+    {
+      "title": "Gregor Mendel",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Gregor-Mendel",
+      "accessed": "2026-12-27",
+      "supports": "Out of sight: three botanists in 1900"
+    },
+    {
+      "title": "Gregor Mendel",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Gregor-Mendel",
+      "accessed": "2026-12-27",
+      "supports": "Body: genetics grew from it"
+    },
+    {
+      "title": "The Nine Lives of Gregor Mendel (Jan Sapp)",
+      "publisher": "MendelWeb, Brown University",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/MWsapp.html",
+      "accessed": "2026-12-27",
+      "supports": "Out of sight: three botanists, each claiming independence"
+    },
+    {
+      "title": "A Statistical Model to Explain the Mendel–Fisher Controversy (Pires and Branco)",
+      "publisher": "Statistical Science, 2010 (arXiv copy)",
+      "url": "https://ar5iv.arxiv.org/html/1104.2975",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: a generation unnoticed"
+    },
+    {
+      "title": "Fact-check study shows that Mendel’s statistics add up",
+      "publisher": "Aberystwyth University",
+      "url": "https://www.aber.ac.uk/en/news/archive/2020/01/title-228397-en.html",
+      "accessed": "2026-12-27",
+      "supports": "Too good: the new analysis clears him"
+    },
+    {
+      "title": "Mendel’s pea crosses: varieties, traits and statistics (Ellis and others), abstract",
+      "publisher": "Hereditas, 2019 (record at Europe PMC)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC6823958&format=json&resultType=core",
+      "accessed": "2026-12-27",
+      "supports": "Too good: the 2019 study’s own words"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000682.jpg",
+    "render": "original",
+    "description": "A portrait of Gregor Mendel, about 1862: head and shoulders, small oval spectacles, a dark coat and a white clerical collar, looking slightly to one side.",
+    "creator": "Unknown photographer; plate in William Bateson, Mendel’s Principles of Heredity (1909)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel,_1862,_Wellcome_L0067074.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Gregor_Mendel%2C_1862%2C_Wellcome_L0067074.jpg",
+    "license": "Public domain (Wellcome scan offered under CC BY 4.0)",
+    "credit": "Gregor Mendel, about 1862. Wellcome Collection (public domain / CC BY 4.0)",
+    "accessed": "2026-12-27",
+    "modifications": "Cropped from the full book page (2880 × 4332) to the portrait plate, then downscaled to 2000 px on the long edge with sips.",
+    "restrictions": "Credit Wellcome Collection if redistributed",
+    "sha256": "02e63437c2d1b0e79fbb2a13e297b89b8d5219ecfe0aaab2b6f3376a87b7889c",
+    "bytes": 1206305,
+    "width": 1344,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000682-drawing.svg",
+    "description": "A family tree of peas. A round one and a wrinkled one give a round one, with a faint dotted wrinkled shape inside it. Below, its four offspring: three round, one wrinkled. Labelled HIDDEN, NOT GONE."
+  },
+  "experience": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "format": 2,
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

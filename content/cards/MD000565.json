@@ -1,0 +1,408 @@
+{
+  "id": "MD000565",
+  "subject": {
+    "title": "Joseph Priestley & Antoine Lavoisier – Oxygen & Modern Chemistry",
+    "canon_ref": "canon.txt:182"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1774–89",
+    "kind": "discovered",
+    "start": 1774,
+    "end": 1789,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "After breathing oxygen, Priestley fancied he felt light.",
+  "turn": "To the end of his life, he wouldn’t accept what it was.",
+  "body": "In 1774 Priestley heated a red powder and collected a gas in which candles blazed. He thought it was air with something removed. Antoine Lavoisier, told of it in Paris, came to see it as a part of air that burning things take in. He named it oxygen.",
+  "story": [
+    {
+      "label": "The red powder",
+      "text": "August 1, 1774. Priestley, a minister who studies “airs,” focuses sunlight through a twelve-inch lens onto a red powder made by heating mercury. In the gas released, a candle burns with a “remarkably vigorous flame.”\n\nThe next March, a mouse lasts twice as long in it as he expected. Then he tries it himself. So far, he writes, “only two mice and myself have had the privilege of breathing it.”"
+    },
+    {
+      "label": "Phlogiston",
+      "text": "The ruling theory held that whatever burns contains phlogiston, which escapes in the burning. A candle in a jar goes out because the air fills up with it.\n\nSo Priestley reasoned well. A gas that feeds a flame so fiercely must be air with no phlogiston in it, ready to soak up plenty. He called it dephlogisticated air.\n\nThere was one awkward fact. Metals roasted in air grow heavier."
+    },
+    {
+      "label": "A tip in Paris",
+      "text": "That October, in Paris, Priestley tells Lavoisier and others about his surprising gas. “I never make the least secret of anything I observe,” he wrote.\n\nLavoisier, who already knew that burning sulfur and phosphorus gain weight, repeats the experiment. When he reports his results the next spring, he doesn’t mention Priestley. Nor were they alone: in Sweden, Carl Wilhelm Scheele had already made the gas, but hadn’t yet published."
+    },
+    {
+      "label": "Twelve days",
+      "text": "Lavoisier kept mercury near boiling for twelve days beside a measured volume of air. Red specks formed. A sixth of the air vanished, and what was left smothered animals and flames.\n\nThen he heated the red specks harder. They turned back into mercury and gave off about as much gas as had gone, the kind that makes candles blaze. Mixed with the leftover air, it made ordinary air again.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000565-b4.svg",
+        "description": "Two round flasks joined by a pair of curved arrows. In the left, plain liquid mercury; in the right, mercury speckled with powder. Small bubbles of gas travel with each arrow. Schematic, labelled THERE AND BACK."
+      }
+    },
+    {
+      "label": "Out, or in",
+      "text": "Nothing had escaped from the metal, Lavoisier argued. Something had joined it. Burning is a substance combining with one part of the air, so the ash of a metal outweighs the metal.\n\nHe named that part oxygen, “acid former,” and called roasted metals oxides. His textbook of 1789 defined an element as what analysis cannot break down further, and listed thirty-three. By the 1790s most chemists had come over."
+    },
+    {
+      "label": "The holdout",
+      "text": "Priestley hadn’t. A mob angered by his politics and religion burned his house and laboratory in 1791, and he sailed for America in 1794, the spring Lavoisier was guillotined. There he kept up the argument.\n\nHe had a point. Lavoisier objected that phlogiston weighed nothing, yet his list of elements included weightless heat. In 1800 Priestley still saw no “sufficient reason to change my opinion.” He died in 1804, unpersuaded."
+    }
+  ],
+  "meaning": "Both men saw the same blazing candle. Priestley asked what the air had lost; Lavoisier, what the metal had gained. One way to read the story: finding a new thing and knowing what you have found can be two separate discoveries.",
+  "closing": "Why might the person who finds something be the last to see what it is?",
+  "related": [
+    {
+      "id": "MD000153",
+      "why": "What came next: Dalton asks what the elements are made of."
+    },
+    {
+      "id": "MD000469",
+      "why": "An earlier experimenter with trapped air, and the idea of an element that Lavoisier’s circle revived."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Joseph Priestley (Science History Institute)",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/"
+    },
+    {
+      "kind": "read",
+      "title": "Priestley’s own account, with notes (Le Moyne College)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML"
+    },
+    {
+      "kind": "see",
+      "title": "Jacques-Louis David’s portrait of Antoine and Marie-Anne Lavoisier",
+      "url": "https://commons.wikimedia.org/wiki/File:Antoine_Laurent_Lavoisier_(1743%E2%80%931794)_and_His_Wife_(Marie_Anne_Pierrette_Paulze,_1758%E2%80%931836)_MET_DP-13140-001.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Joseph Priestley",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/",
+      "accessed": "2026-12-21",
+      "supports": "Body: 1774; interpreted within phlogiston; French chemists"
+    },
+    {
+      "title": "Joseph Priestley, Discoverer of Oxygen",
+      "publisher": "American Chemical Society (National Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/josephpriestleyoxygen.html",
+      "accessed": "2026-12-21",
+      "supports": "Headline and The red powder: breathing it"
+    },
+    {
+      "title": "Joseph Priestley, Discoverer of Oxygen",
+      "publisher": "American Chemical Society (National Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/josephpriestleyoxygen.html",
+      "accessed": "2026-12-21",
+      "supports": "The red powder: two mice and myself"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "The red powder: the lens"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "The red powder: 1 August 1774"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "The red powder and body: the candle"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "The red powder: the powder is made by heating mercury"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "The red powder: the mouse (8 March 1775)"
+    },
+    {
+      "title": "Joseph Priestley",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/",
+      "accessed": "2026-12-21",
+      "supports": "The red powder: a minister"
+    },
+    {
+      "title": "Antoine Laurent Lavoisier: The Chemical Revolution",
+      "publisher": "American Chemical Society (International Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html",
+      "accessed": "2026-12-21",
+      "supports": "Phlogiston: the prevailing theory"
+    },
+    {
+      "title": "Antoine Laurent Lavoisier: The Chemical Revolution",
+      "publisher": "American Chemical Society (International Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html",
+      "accessed": "2026-12-21",
+      "supports": "Phlogiston: the candle in a jar"
+    },
+    {
+      "title": "Joseph Priestley, Discoverer of Oxygen",
+      "publisher": "American Chemical Society (National Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/josephpriestleyoxygen.html",
+      "accessed": "2026-12-21",
+      "supports": "Phlogiston and body: dephlogisticated air"
+    },
+    {
+      "title": "Antoine Laurent Lavoisier: The Chemical Revolution",
+      "publisher": "American Chemical Society (International Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html",
+      "accessed": "2026-12-21",
+      "supports": "Phlogiston: metals grow heavier"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "A tip in Paris: October; Lavoisier and others"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "A tip in Paris: telling Lavoisier"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "A tip in Paris: no secrets"
+    },
+    {
+      "title": "Antoine Laurent Lavoisier: The Chemical Revolution",
+      "publisher": "American Chemical Society (International Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html",
+      "accessed": "2026-12-21",
+      "supports": "A tip in Paris: phosphorus and sulfur gain weight"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "A tip in Paris: Lavoisier’s report doesn’t mention Priestley"
+    },
+    {
+      "title": "Joseph Priestley, Experiments and Observations on Different Kinds of Air (1775), annotated",
+      "publisher": "Elements and Atoms, Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/Giunta/EA/PRIESTLEYann.HTML",
+      "accessed": "2026-12-21",
+      "supports": "A tip in Paris: no mention"
+    },
+    {
+      "title": "Joseph Priestley, Discoverer of Oxygen",
+      "publisher": "American Chemical Society (National Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/josephpriestleyoxygen.html",
+      "accessed": "2026-12-21",
+      "supports": "A tip in Paris: Scheele"
+    },
+    {
+      "title": "Elements of Chemistry (Robert Kerr’s translation)",
+      "publisher": "Antoine Lavoisier, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/30775/pg30775.txt",
+      "accessed": "2026-12-21",
+      "supports": "Twelve days: near boiling for twelve days"
+    },
+    {
+      "title": "Elements of Chemistry (Robert Kerr’s translation)",
+      "publisher": "Antoine Lavoisier, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/30775/pg30775.txt",
+      "accessed": "2026-12-21",
+      "supports": "Twelve days: red specks"
+    },
+    {
+      "title": "Elements of Chemistry (Robert Kerr’s translation)",
+      "publisher": "Antoine Lavoisier, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/30775/pg30775.txt",
+      "accessed": "2026-12-21",
+      "supports": "Twelve days: a sixth of the air"
+    },
+    {
+      "title": "Elements of Chemistry (Robert Kerr’s translation)",
+      "publisher": "Antoine Lavoisier, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/30775/pg30775.txt",
+      "accessed": "2026-12-21",
+      "supports": "Twelve days: the leftover air"
+    },
+    {
+      "title": "Elements of Chemistry (Robert Kerr’s translation)",
+      "publisher": "Antoine Lavoisier, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/30775/pg30775.txt",
+      "accessed": "2026-12-21",
+      "supports": "Twelve days: heated again: mercury and gas"
+    },
+    {
+      "title": "Elements of Chemistry (Robert Kerr’s translation)",
+      "publisher": "Antoine Lavoisier, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/30775/pg30775.txt",
+      "accessed": "2026-12-21",
+      "supports": "Twelve days: recombined"
+    },
+    {
+      "title": "Antoine-Laurent Lavoisier",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/",
+      "accessed": "2026-12-21",
+      "supports": "Out, or in: oxygen joins the metal"
+    },
+    {
+      "title": "Antoine-Laurent Lavoisier",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/",
+      "accessed": "2026-12-21",
+      "supports": "Out, or in and body: the name"
+    },
+    {
+      "title": "Antoine-Laurent Lavoisier",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/",
+      "accessed": "2026-12-21",
+      "supports": "Out, or in: oxides"
+    },
+    {
+      "title": "Antoine-Laurent Lavoisier",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/",
+      "accessed": "2026-12-21",
+      "supports": "Out, or in: elements, thirty-three"
+    },
+    {
+      "title": "Antoine Laurent Lavoisier: The Chemical Revolution",
+      "publisher": "American Chemical Society (International Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html",
+      "accessed": "2026-12-21",
+      "supports": "Out, or in: the textbook of 1789"
+    },
+    {
+      "title": "Joseph Priestley",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/",
+      "accessed": "2026-12-21",
+      "supports": "Out, or in: chemists persuaded by the 1790s"
+    },
+    {
+      "title": "Joseph Priestley",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/",
+      "accessed": "2026-12-21",
+      "supports": "The holdout: the 1791 mob"
+    },
+    {
+      "title": "Birmingham Toast, by Jennifer Dionisio",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/distillations/magazine/birmingham-toast",
+      "accessed": "2026-12-21",
+      "supports": "The holdout: the mob’s anger, politics"
+    },
+    {
+      "title": "Birmingham Toast, by Jennifer Dionisio",
+      "publisher": "Science History Institute (Distillations magazine)",
+      "url": "https://www.sciencehistory.org/distillations/magazine/birmingham-toast",
+      "accessed": "2026-12-21",
+      "supports": "The holdout: the mob’s anger, religion and politics"
+    },
+    {
+      "title": "Joseph Priestley",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/",
+      "accessed": "2026-12-21",
+      "supports": "The holdout: sailed April 1794"
+    },
+    {
+      "title": "Antoine-Laurent Lavoisier",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/",
+      "accessed": "2026-12-21",
+      "supports": "The holdout: Lavoisier’s death"
+    },
+    {
+      "title": "Joseph Priestley",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/",
+      "accessed": "2026-12-21",
+      "supports": "The holdout: weightlessness"
+    },
+    {
+      "title": "Antoine-Laurent Lavoisier",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/",
+      "accessed": "2026-12-21",
+      "supports": "The holdout: weightless heat among the elements"
+    },
+    {
+      "title": "Priestley’s views on the composition of water and related airs",
+      "publisher": "Foundations of Chemistry (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s10698-018-9314-y",
+      "accessed": "2026-12-21",
+      "supports": "The holdout: Priestley in 1800"
+    },
+    {
+      "title": "Joseph Priestley",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/",
+      "accessed": "2026-12-21",
+      "supports": "Turn and The holdout: died unpersuaded"
+    },
+    {
+      "title": "Antoine Laurent Lavoisier: The Chemical Revolution",
+      "publisher": "American Chemical Society (International Historic Chemical Landmark), Internet Archive copy",
+      "url": "https://web.archive.org/web/2023/https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html",
+      "accessed": "2026-12-21",
+      "supports": "Related (Boyle)"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000565.jpg",
+    "render": "original",
+    "description": "Engraved frontispiece showing Joseph Priestley’s apparatus for studying airs: glass cylinders standing in a large trough of liquid, a sprig of green under glass, and in front a mouse in a glass jar.",
+    "creator": "After Joseph Priestley (engraver not recorded)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Priestley_Joseph_pneumatic_trough.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Priestley_Joseph_pneumatic_trough.jpg",
+    "license": "Public domain",
+    "credit": "Frontispiece, Experiments and Observations on Different Kinds of Air, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "None; the original file is 1063 × 875.",
+    "restrictions": null,
+    "sha256": "6aaabd011a2663686afd96cf2e722328a273167b59a6381c1619c1a936fc1fa2",
+    "bytes": 487295,
+    "width": 1063,
+    "height": 875
+  },
+  "drawing": {
+    "file": "MD000565-drawing.svg",
+    "description": "A candle burning under a bell jar. A dashed arrow leaves the flame on one side; a solid arrow enters it on the other. Labelled OUT, OR IN?"
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "format": 2,
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

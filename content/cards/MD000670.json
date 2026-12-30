@@ -1,0 +1,261 @@
+{
+  "id": "MD000670",
+  "subject": {
+    "title": "The Eightfold Path (Buddhism)",
+    "canon_ref": "canon.txt:1172"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": null,
+  "format": 2,
+  "headline": "The Buddha said his path was ancient. He had found it.",
+  "turn": "It has eight parts. Which do you walk first?",
+  "body": "In one discourse, the Buddha compares himself to a traveller who comes upon an old road in the forest. His road is the Noble Eightfold Path: right view, intention, speech, action, livelihood, effort, mindfulness and concentration. He followed it, he says, and came to understand aging and death.",
+  "story": [
+    {
+      "label": "The city",
+      "text": "The traveller follows the road. At its end lies an ancient city, with parks, groves and lotus ponds. He goes to the king. Sir, he says, you should rebuild that city. The king does, and it fills with people again.\n\nIn the same way, says the Buddha, he followed a path that awakened ones had walked before him. Then he told everyone: monks, nuns, laymen and laywomen."
+    },
+    {
+      "label": "Eight strands",
+      "text": "So which part comes first? They are not really steps, writes Bhikkhu Bodhi, a Buddhist monk. They are more like the strands of a single cable, strongest when all of them pull.\n\nThree concern how you live: speech, action, livelihood. Three train the mind: effort, mindfulness, concentration. Two are wisdom: view and intention. Beginners do need some order, he adds, and right view goes ahead as the guide."
+    },
+    {
+      "label": "One sentence",
+      "text": "Take something small: a cutting remark, about to be spoken. The Buddha names four kinds of wrong speech: lies, divisive talk, abuse and idle chatter.\n\nSeeing the remark for what it is: that is right view. Trying to drop it is right effort. Keeping watch so that you do is right mindfulness. These three, he says, “run & circle around right speech.” One held tongue, and half the path is moving.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000670-b3.svg",
+        "description": "A speech bubble at the centre of a turning circle. On the circle are an open eye for right view, an upward arrow for right effort and a small lamp for right mindfulness. Label: RIGHT SPEECH."
+      }
+    },
+    {
+      "label": "Good company",
+      "text": "One day the monk Ananda offers the Buddha a thought. Good friendship, he says, is half of the holy life.\n\n“Don’t say that, Ananda,” comes the answer. It is the whole of it. Someone with admirable friends can be expected to take up the eightfold path and keep to it. He counts himself among those friends: people find release, he says, by depending on him as one."
+    }
+  ],
+  "closing": "Whose footsteps are already on the road you’re walking?",
+  "related": [
+    {
+      "id": "MD000231",
+      "why": "The teacher himself, and the middle way between indulgence and self-punishment"
+    },
+    {
+      "id": "MD000653",
+      "why": "Where the path is said to lead: a fire going out"
+    },
+    {
+      "id": "MD000597",
+      "why": "Why a small act or a held tongue is thought to matter"
+    },
+    {
+      "id": "MD000184",
+      "why": "Mindfulness, one of the eight strands, on its own in modern life"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "south-asian-faiths",
+      "name": "Faiths Born in South Asia"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The City, translated by Thanissaro Bhikkhu (Access to Insight)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.065.than.html"
+    },
+    {
+      "kind": "read",
+      "title": "The Noble Eightfold Path, a short book by Bhikkhu Bodhi",
+      "url": "https://www.accesstoinsight.org/lib/authors/bodhi/waytoend.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Nagara Sutta: The City (SN 12.65), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.065.than.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Body: the path is ancient, and the Buddha saw and followed it"
+    },
+    {
+      "title": "The City (SN 12.65), translated by Bhikkhu Sujato",
+      "publisher": "SuttaCentral",
+      "url": "https://suttacentral.net/api/bilarasuttas/sn12.65/sujato?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "Body: a traveller in a forest finds an old path"
+    },
+    {
+      "title": "Nagara Sutta: The City (SN 12.65), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.065.than.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: the eight parts"
+    },
+    {
+      "title": "Nagara Sutta: The City (SN 12.65), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.065.than.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: where it led him"
+    },
+    {
+      "title": "The City (SN 12.65), translated by Bhikkhu Sujato",
+      "publisher": "SuttaCentral",
+      "url": "https://suttacentral.net/api/bilarasuttas/sn12.65/sujato?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "The city: what the traveller finds"
+    },
+    {
+      "title": "The City (SN 12.65), translated by Bhikkhu Sujato",
+      "publisher": "SuttaCentral",
+      "url": "https://suttacentral.net/api/bilarasuttas/sn12.65/sujato?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "The city: he goes to the king"
+    },
+    {
+      "title": "The City (SN 12.65), translated by Bhikkhu Sujato",
+      "publisher": "SuttaCentral",
+      "url": "https://suttacentral.net/api/bilarasuttas/sn12.65/sujato?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "The city: it fills again"
+    },
+    {
+      "title": "The City (SN 12.65), translated by Bhikkhu Sujato",
+      "publisher": "SuttaCentral",
+      "url": "https://suttacentral.net/api/bilarasuttas/sn12.65/sujato?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "The city: he told everyone"
+    },
+    {
+      "title": "The Noble Eightfold Path: The Way to the End of Suffering, by Bhikkhu Bodhi",
+      "publisher": "Buddhist Publication Society, via Access to Insight",
+      "url": "https://www.accesstoinsight.org/lib/authors/bodhi/waytoend.html",
+      "accessed": "2026-12-27",
+      "supports": "Eight strands: not steps in sequence"
+    },
+    {
+      "title": "The Noble Eightfold Path: The Way to the End of Suffering, by Bhikkhu Bodhi",
+      "publisher": "Buddhist Publication Society, via Access to Insight",
+      "url": "https://www.accesstoinsight.org/lib/authors/bodhi/waytoend.html",
+      "accessed": "2026-12-27",
+      "supports": "Eight strands: the cable"
+    },
+    {
+      "title": "The Noble Eightfold Path: The Way to the End of Suffering, by Bhikkhu Bodhi",
+      "publisher": "Buddhist Publication Society, via Access to Insight",
+      "url": "https://www.accesstoinsight.org/lib/authors/bodhi/waytoend.html",
+      "accessed": "2026-12-27",
+      "supports": "Eight strands: moral discipline"
+    },
+    {
+      "title": "The Noble Eightfold Path: The Way to the End of Suffering, by Bhikkhu Bodhi",
+      "publisher": "Buddhist Publication Society, via Access to Insight",
+      "url": "https://www.accesstoinsight.org/lib/authors/bodhi/waytoend.html",
+      "accessed": "2026-12-27",
+      "supports": "Eight strands: concentration and wisdom"
+    },
+    {
+      "title": "The Noble Eightfold Path: The Way to the End of Suffering, by Bhikkhu Bodhi",
+      "publisher": "Buddhist Publication Society, via Access to Insight",
+      "url": "https://www.accesstoinsight.org/lib/authors/bodhi/waytoend.html",
+      "accessed": "2026-12-27",
+      "supports": "Eight strands: some order at first"
+    },
+    {
+      "title": "The Noble Eightfold Path: The Way to the End of Suffering, by Bhikkhu Bodhi",
+      "publisher": "Buddhist Publication Society, via Access to Insight",
+      "url": "https://www.accesstoinsight.org/lib/authors/bodhi/waytoend.html",
+      "accessed": "2026-12-27",
+      "supports": "Eight strands: right view leads"
+    },
+    {
+      "title": "Maha-cattarisaka Sutta: The Great Forty (MN 117), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.117.than.html",
+      "accessed": "2026-12-27",
+      "supports": "One sentence: right view knows wrong speech"
+    },
+    {
+      "title": "Maha-cattarisaka Sutta: The Great Forty (MN 117), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.117.than.html",
+      "accessed": "2026-12-27",
+      "supports": "One sentence: the four kinds of wrong speech"
+    },
+    {
+      "title": "Maha-cattarisaka Sutta: The Great Forty (MN 117), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.117.than.html",
+      "accessed": "2026-12-27",
+      "supports": "One sentence: effort and mindfulness"
+    },
+    {
+      "title": "Maha-cattarisaka Sutta: The Great Forty (MN 117), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.117.than.html",
+      "accessed": "2026-12-27",
+      "supports": "One sentence: they circle"
+    },
+    {
+      "title": "Upaddha Sutta: Half (of the Holy Life) (SN 45.2), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html",
+      "accessed": "2026-12-27",
+      "supports": "Good company: Ananda's half"
+    },
+    {
+      "title": "Upaddha Sutta: Half (of the Holy Life) (SN 45.2), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html",
+      "accessed": "2026-12-27",
+      "supports": "Good company: the Buddha's answer"
+    },
+    {
+      "title": "Upaddha Sutta: Half (of the Holy Life) (SN 45.2), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html",
+      "accessed": "2026-12-27",
+      "supports": "Good company: the whole"
+    },
+    {
+      "title": "Upaddha Sutta: Half (of the Holy Life) (SN 45.2), translated by Thanissaro Bhikkhu",
+      "publisher": "Access to Insight (Barre Center for Buddhist Studies)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html",
+      "accessed": "2026-12-27",
+      "supports": "Good company: the Buddha as such a friend"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000670.jpg",
+    "render": "original",
+    "description": "A carved stone Buddhist wheel from Thailand, in the Dvaravati style, 8th or 9th century, in the Musée Guimet, Paris.",
+    "creator": "Unknown Dvaravati sculptor; photograph by PHG",
+    "source_page": "https://commons.wikimedia.org/wiki/File:MonWheel.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/MonWheel.jpg",
+    "license": "Public domain (released by the photographer)",
+    "credit": "Musée Guimet, Paris; photograph by PHG / Wikimedia Commons, public domain",
+    "accessed": "2026-12-27",
+    "modifications": "None. Original file retained.",
+    "restrictions": null,
+    "sha256": "f3cc383582d7b0ccaa66ae8af54d6dbf3776c334c4a791dad9232169dee44aa1",
+    "bytes": 400800,
+    "width": 1165,
+    "height": 1149
+  },
+  "drawing": {
+    "file": "MD000670-drawing.svg",
+    "description": "Eight strands in the foreground gather into one road that runs up to the gate of a walled city among trees. Label: EIGHT STRANDS, ONE ROAD."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

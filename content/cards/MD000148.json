@@ -1,0 +1,267 @@
+{
+  "id": "MD000148",
+  "subject": {
+    "title": "Haitian Revolution",
+    "canon_ref": "canon.txt:1005"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1791–1804",
+    "kind": "event",
+    "start": 1791,
+    "end": 1804,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Freedom, then a bill",
+  "turn": "Part of the bill was for the people themselves.",
+  "body": "In August 1791, enslaved people in French Saint-Domingue rose up. On 1 January 1804, after Napoleon’s army was defeated, Jean-Jacques Dessalines proclaimed Haiti independent: the first successful slave revolution in the Americas. In 1825, with French warships approaching, Haiti agreed to pay 150 million francs for France’s recognition.",
+  "story": [
+    {
+      "label": "The songs",
+      "text": "March 1802. Napoleon’s army surrounds the fort of Crête-à-Pierrot. Inside, the defenders’ band strikes up patriotic tunes to the glory of France.\n\nThe French general Pamphile de Lacroix remembered his men’s eyes asking: “Could our barbarous enemies be right? Are we no longer the soldiers of the Republic?” In 1794 that Republic had abolished slavery. Now, France’s national library says, an army had come to bring it back."
+    },
+    {
+      "label": "Per head",
+      "text": "July 1825. As a squadron with 500 cannons nears, President Boyer accepts the French king’s terms: recognition of independence, for 150 million francs to compensate the former colonists.\n\nIn Paris a royal commission works out their claims. One method it proposes, the historian Gusti-Klara Gaillard-Pourchet writes, prices the enslaved by occupation, from 2,000 to 4,500 francs “per head,” and generally sets the old owners’ share at a tenth."
+    }
+  ],
+  "meaning": "To meet the first payment Haiti borrowed 30 million francs in France. After bank commissions, only 24 million arrived. Haiti soon defaulted; in 1838 France cut the total to 90 million. People who had freed themselves were paying their former owners, and then the banks.",
+  "closing": "France’s bill was paid off by the 1880s. The loans it led to, only in 1947.",
+  "constellations": [
+    {
+      "id": "age-of-revolutions",
+      "name": "The Age of Revolutions"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Per head: the squadron, its cannons, and Boyer's acceptance on 8 July 1825"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Turn; Per head: a scale of compensation per enslaved person"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Per head: the prices, by occupation"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Per head: in general, the compensation was a tenth of the price"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Per head: one of three methods of valuation"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Per head: 150 million francs"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Body; Per head: what the payment bought, France's recognition"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the 30 million franc loan"
+    },
+    {
+      "title": "How France extorted Haiti in one of history’s greatest heists (Marlene L. Daut)",
+      "publisher": "WLRN / The Conversation",
+      "url": "https://www.wlrn.org/americas/2025-04-18/france-haiti-reparations",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: borrowed from French banks"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: only 24 million arrived"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: Haiti in default for a decade"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the total cut to 90 million francs in 1838"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "Closing: the indemnity itself was paid off in 1878, by way of a new loan"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "The songs: slavery abolished in 1794"
+    },
+    {
+      "title": "Haiti’s independence debt. The slave as a unit of account (1794-1922)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922",
+      "accessed": "2026-12-28",
+      "supports": "The songs: the army sent to bring slavery back"
+    },
+    {
+      "title": "Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, vol. 2 (Pamphile de Lacroix)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/mmoirespourser02lacr/mmoirespourser02lacr_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The songs: the defenders' music"
+    },
+    {
+      "title": "Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, vol. 2 (Pamphile de Lacroix)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/mmoirespourser02lacr/mmoirespourser02lacr_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The songs: the soldiers' eyes and their question (our translation)"
+    },
+    {
+      "title": "Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, vol. 2 (Pamphile de Lacroix)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/mmoirespourser02lacr/mmoirespourser02lacr_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The songs: the fort surrounded in March 1802"
+    },
+    {
+      "title": "1789 to 1804",
+      "publisher": "Island Luminous, Florida International University",
+      "url": "https://web.archive.org/web/20241219151406/https://islandluminous.fiu.edu/2.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: the uprising of August 1791"
+    },
+    {
+      "title": "1789 to 1804",
+      "publisher": "Island Luminous, Florida International University",
+      "url": "https://web.archive.org/web/20241219151406/https://islandluminous.fiu.edu/2.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: Napoleon's army"
+    },
+    {
+      "title": "1789 to 1804",
+      "publisher": "Island Luminous, Florida International University",
+      "url": "https://web.archive.org/web/20241219151406/https://islandluminous.fiu.edu/2.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: Dessalines proclaimed independence; first successful slave revolution in the Americas"
+    },
+    {
+      "title": "How Haiti paid for its freedom – twice over",
+      "publisher": "UN News",
+      "url": "https://news.un.org/en/story/2025/04/1162406",
+      "accessed": "2026-12-28",
+      "supports": "Headline and meaning: the former slaves compensated their former masters"
+    },
+    {
+      "title": "How Haiti paid for its freedom – twice over",
+      "publisher": "UN News",
+      "url": "https://news.un.org/en/story/2025/04/1162406",
+      "accessed": "2026-12-28",
+      "supports": "Closing: the borrowing that followed was settled only in 1947"
+    },
+    {
+      "title": "Haiti, France and the Independence Debt of 1825 (Anthony Phillips)",
+      "publisher": "Canada Haiti Information Project",
+      "url": "https://canada-haiti.ca/sites/default/files/Haiti,%20France%20and%20the%20Independence%20Debt%20of%201825_0.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Closing: another account dates the last payment to France to 1883"
+    },
+    {
+      "title": "Haiti, France and the Independence Debt of 1825 (Anthony Phillips)",
+      "publisher": "Canada Haiti Information Project",
+      "url": "https://canada-haiti.ca/sites/default/files/Haiti,%20France%20and%20the%20Independence%20Debt%20of%201825_0.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Closing: the loans, by then owed to the National City Bank of New York, were paid until 1947"
+    },
+    {
+      "title": "Press Release Issued by the Department of State, July 10, 1947",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1947v08/d644",
+      "accessed": "2026-12-28",
+      "supports": "Closing: in July 1947 Haiti was borrowing at home to pay off the American loans of 1922 and 1923"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "BnF: Haiti’s independence debt",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922"
+    },
+    {
+      "kind": "read",
+      "title": "UN News: How Haiti paid for its freedom, twice over",
+      "url": "https://news.un.org/en/story/2025/04/1162406"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000148.jpg",
+    "render": "original",
+    "description": "Vue des 40 jours d'incendie des habitations de la plaine du Cap Français: engraving of plantations burning on the Plain of Cap-Français during the 1791 uprising",
+    "creator": "Jean-Baptiste Chapuy (engraver), after J. L. Boquet, as inscribed on the print; the Musée Carnavalet’s record names the artist as Pierre-Jean Boquet",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Vue_des_40._jours_d%27incendie_des_habitations_de_la_plaine_du_cap_fran%C3%A7ais._G.29486.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Vue_des_40._jours_d%27incendie_des_habitations_de_la_plaine_du_cap_fran%C3%A7ais._G.29486.jpg/1920px-Vue_des_40._jours_d%27incendie_des_habitations_de_la_plaine_du_cap_fran%C3%A7ais._G.29486.jpg",
+    "license": "CC0 (Paris Musées / Musée Carnavalet, per Wikimedia Commons file page)",
+    "credit": "Jean-Baptiste Chapuy after J. L. Boquet (so inscribed; the museum lists Pierre-Jean Boquet), Vue des 40 jours d'incendie des habitations de la plaine du Cap Français (Musée Carnavalet, Paris Musées, CC0)",
+    "accessed": "2026-11-30",
+    "modifications": "Wikimedia's original-file server returned HTTP 429 (rate limit) during this session; its own 1920px thumbnail (a downscale of the 4733px original) was used instead, unedited, no crop",
+    "restrictions": null,
+    "sha256": "62808e48228114ecd1373dbf8516733b5730500bd2c318a71d5aec6aa554fe97",
+    "width": 1920,
+    "height": 1405,
+    "bytes": 493668
+  },
+  "drawing": {
+    "file": "MD000148-drawing.svg",
+    "description": "A broken chain link beside a small stack of coins"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

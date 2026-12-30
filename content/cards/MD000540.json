@@ -1,0 +1,310 @@
+{
+  "id": "MD000540",
+  "subject": {
+    "title": "Coleridge – The Rime of the Ancient Mariner",
+    "canon_ref": "canon.txt:396 Coleridge – Rime of the Ancient Mariner"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1798",
+    "kind": "published",
+    "start": 1798,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A sailor shoots an albatross and never says why.",
+  "turn": "A real sailor had already shot one. He had a reason.",
+  "body": "In Coleridge’s *The Rime of the Ancient Mariner* (1798), a sailor kills a bird his crew had fed and welcomed. The wind drops, the crew parches, and the dead bird is hung from his neck. The missing motive, one scholar writes, is the poem’s “most baffling feature.”",
+  "story": [
+    {
+      "label": "The real shot",
+      "text": "1719, off Cape Horn. A lone black albatross has followed an English ship for days through foul winds. Simon Hatley, the second captain, in one of his “melancholy fits,” takes its colour for an ill omen and shoots it.\n\nDecades later, Wordsworth read the captain’s book. A day or two on, out walking, he made Coleridge a suggestion: suppose the sailor in the poem kills one of these birds."
+    },
+    {
+      "label": "No reason given",
+      "text": "In the poem, the bird comes through the fog, and the ice splits. It comes when called, for food or play. Then: “with my cross bow / I shot the Albatross.” He never tells us why.\n\nHis shipmates supply verdicts. He killed the bird that made the breeze blow. Then the fog clears: he was right, it brought the fog. A note Coleridge added later calls them “accomplices in the crime.”"
+    },
+    {
+      "label": "The water-snakes",
+      "text": "The ship lies becalmed. Two hundred men drop dead around him. He tries to pray and cannot.\n\nThen, by moonlight, he watches water-snakes coil and swim: blue, glossy green, velvet black. “A spring of love gusht from my heart, / And I bless’d them unaware!”\n\nIn that moment he can pray, and the albatross falls from his neck into the sea.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000540-b3.jpg",
+        "description": "Doré’s engraving: the bearded Mariner slumps on the ship’s side with the great dead bird hanging from his neck, while pale water-snakes coil in the dark sea beside him.",
+        "creator": "Gustave Doré",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_21.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Der_Alte_Matrose_b_21.jpg",
+        "license": "Public domain",
+        "credit": "Gustave Doré; public domain, via Wikimedia Commons",
+        "modifications": "Page margins cropped, then downscaled to 2000 px high with sips.",
+        "accessed": "2026-12-21",
+        "restrictions": null,
+        "sha256": "f8c9d1c75c311256fbd647740fbaa0e9bebc2c5441e596804d0c70dcd2a3b6f5",
+        "width": 1554,
+        "height": 2000,
+        "bytes": 1238137
+      }
+    },
+    {
+      "label": "Too much moral",
+      "text": "Late in the poem the Mariner offers a lesson: “He prayeth best who loveth best.” Yet Mrs. Barbauld, who admired it, told Coleridge it had no moral.\n\nToo much, he answered. It should have had no more than the *Arabian Nights* tale of a merchant who throws away his date shells. Up starts a genie to kill him: one shell had put out his son’s eye."
+    }
+  ],
+  "meaning": "One way to read it: the harm and the healing arrive alike. He shoots without saying why, and blesses without meaning to. The explanations, his and everyone else’s, come afterwards.",
+  "closing": "Would the poem haunt us as much if the Mariner had a reason?",
+  "related": [
+    {
+      "id": "MD000524",
+      "why": "The book this poem first opened, and the plain little poem a friend begged Wordsworth to cut."
+    },
+    {
+      "id": "MD000010",
+      "why": "Another voyage bent around one sea creature."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Rime of the Ancient Mariner (text of 1834), with Coleridge’s marginal notes",
+      "publisher": "Representative Poetry Online, University of Toronto",
+      "url": "https://rpo.library.utoronto.ca/content/rime-ancient-mariner-text-1834",
+      "accessed": "2026-12-21",
+      "supports": "No reason given: Coleridge’s marginal note on the shipmates"
+    },
+    {
+      "title": "The Rime of the Ancient Mariner (text of 1834), with Coleridge’s marginal notes",
+      "publisher": "Representative Poetry Online, University of Toronto",
+      "url": "https://rpo.library.utoronto.ca/content/rime-ancient-mariner-text-1834",
+      "accessed": "2026-12-21",
+      "supports": "No reason given: the marginal notes were added later, in 1817"
+    },
+    {
+      "title": "Mariner: motiveless guilt, by David S. Miall",
+      "publisher": "University of Alberta",
+      "url": "https://sites.ualberta.ca/~dmiall/MARINER/stc_a07.htm",
+      "accessed": "2026-12-21",
+      "supports": "Headline, body, No reason given: no motive is shown; “most baffling feature”"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body: the crew welcomed the bird"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body, No reason given: they fed it; the ice split"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body, The water-snakes: the wind drops"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body: the crew parches"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body: the bird is hung from his neck"
+    },
+    {
+      "title": "George Shelvocke, A Voyage Round the World by the Way of the Great South Sea (1726)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/bim_eighteenth-century_a-voyage-round-the-world_shelvocke-george_1726/bim_eighteenth-century_a-voyage-round-the-world_shelvocke-george_1726_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Turn, The real shot: it followed for days (the scan’s text garbles some letters)"
+    },
+    {
+      "title": "Bruce Chatwin on the Sources of the Albatross in Coleridge’s Rime of the Ancient Mariner (quoting Shelvocke)",
+      "publisher": "The Postcolonial Web",
+      "url": "https://postcolonialweb.org/uk/chatwin/albatross.html",
+      "accessed": "2026-12-21",
+      "supports": "Turn, The real shot: Shelvocke’s account of Hatley, second captain, his melancholy fits and the ill omen"
+    },
+    {
+      "title": "George Shelvocke, A Voyage Round the World by the Way of the Great South Sea (1726)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/bim_eighteenth-century_a-voyage-round-the-world_shelvocke-george_1726/bim_eighteenth-century_a-voyage-round-the-world_shelvocke-george_1726_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "The real shot: the foul winds"
+    },
+    {
+      "title": "George Shelvocke, A Voyage Round the World by the Way of the Great South Sea (1726)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/bim_eighteenth-century_a-voyage-round-the-world_shelvocke-george_1726/bim_eighteenth-century_a-voyage-round-the-world_shelvocke-george_1726_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "The real shot: the year of the voyage south"
+    },
+    {
+      "title": "The Poetical Works of William Wordsworth, vol. 1 (ed. William Knight): Wordsworth’s note to We are Seven",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/10219/10219-h/10219-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The real shot: Wordsworth had just read Shelvocke; off Cape Horn"
+    },
+    {
+      "title": "The Poetical Works of William Wordsworth, vol. 1 (ed. William Knight): Wordsworth’s note to We are Seven",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/10219/10219-h/10219-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The real shot: his suggestion to Coleridge"
+    },
+    {
+      "title": "The Poetical Works of William Wordsworth, vol. 1 (ed. William Knight): Wordsworth’s note to We are Seven",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/10219/10219-h/10219-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The real shot: it was made on a walk"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "No reason given: it came for food or play when called"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "Headline, No reason given: the shot, told without a reason"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "No reason given: the first verdict"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "No reason given: the second verdict"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "The water-snakes: two hundred men die"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "The water-snakes: he cannot pray"
+    },
+    {
+      "title": "The Rime of the Ancient Mariner (text of 1834), with Coleridge’s marginal notes",
+      "publisher": "Representative Poetry Online, University of Toronto",
+      "url": "https://rpo.library.utoronto.ca/content/rime-ancient-mariner-text-1834",
+      "accessed": "2026-12-21",
+      "supports": "The water-snakes: their colours"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "The water-snakes: the blessing"
+    },
+    {
+      "title": "Lyrical Ballads, with a Few Other Poems (1798): The Rime of the Ancyent Marinere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
+      "accessed": "2026-12-21",
+      "supports": "The water-snakes: he can pray, and the bird falls"
+    },
+    {
+      "title": "The Rime of the Ancient Mariner (text of 1834), with Coleridge’s marginal notes",
+      "publisher": "Representative Poetry Online, University of Toronto",
+      "url": "https://rpo.library.utoronto.ca/content/rime-ancient-mariner-text-1834",
+      "accessed": "2026-12-21",
+      "supports": "Too much moral: the lesson"
+    },
+    {
+      "title": "Specimens of the Table Talk of Samuel Taylor Coleridge: 31 May 1830",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8489/pg8489.txt",
+      "accessed": "2026-12-21",
+      "supports": "Too much moral: Mrs. Barbauld’s complaint"
+    },
+    {
+      "title": "Specimens of the Table Talk of Samuel Taylor Coleridge: 31 May 1830",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8489/pg8489.txt",
+      "accessed": "2026-12-21",
+      "supports": "Too much moral: Coleridge’s answer"
+    },
+    {
+      "title": "Specimens of the Table Talk of Samuel Taylor Coleridge: 31 May 1830",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8489/pg8489.txt",
+      "accessed": "2026-12-21",
+      "supports": "Too much moral: the merchant, the date shells and the genie"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read the poem, with Coleridge’s own marginal notes (University of Toronto)",
+      "url": "https://rpo.library.utoronto.ca/content/rime-ancient-mariner-text-1834"
+    },
+    {
+      "kind": "read",
+      "title": "Why no motive? A short essay by David S. Miall (University of Alberta)",
+      "url": "https://sites.ualberta.ca/~dmiall/MARINER/stc_a07.htm"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000540.jpg",
+    "render": "original",
+    "description": "Gustave Doré’s engraving *The Albatross*: on an icy deck hung with icicles, sailors in hoods crowd forward and reach out to a large albatross perched beside them.",
+    "creator": "Gustave Doré",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+    "license": "Public domain",
+    "credit": "Gustave Doré, from an 1876 edition; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "Downscaled to 2000 px high with sips; no crop.",
+    "restrictions": null,
+    "sha256": "60164c07f2485b6860840853ed9077904cb618532e3af5ea0ab5801cb704d740",
+    "bytes": 931047,
+    "width": 1534,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000540-drawing.svg",
+    "description": "An albatross with wings spread, sinking toward a gap in the horizon line; below the surface, a snake’s wavy line. Labelled UNAWARE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

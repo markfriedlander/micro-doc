@@ -8,47 +8,55 @@ import SwiftUI
 struct ImportView: View {
     let preview: ImportPreview
     @Environment(AppModel.self) private var model
-    @Environment(\.colorScheme) private var scheme
+    @Environment(\.palette) private var p
     @State private var applyRevisions = false
 
     var body: some View {
-        let p = Palette.of(scheme)
         VStack(alignment: .leading, spacing: 0) {
-            Text("NEW PACK").font(Typeface.label).tracking(1).foregroundStyle(p.secondary).padding(.top, 24)
-            Text(preview.manifest.title).font(Typeface.endTitle).foregroundStyle(p.headline).padding(.top, 6).padding(.bottom, 16)
+            // The details scroll when they can't all fit (the largest text sizes); the
+            // two buttons stay at the bottom, always reachable.
+            ScrollView {
+                VStack(alignment: .leading, spacing: 0) {
+                    Text("NEW PACK").smallCaps(p).padding(.top, 24)
+                    Text(preview.manifest.title).font(Typeface.endTitle).foregroundStyle(p.headline)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 6).padding(.bottom, 16)
 
-            if preview.alreadyInstalled {
-                line("This pack is already in your library. Nothing will change.", p)
-            } else {
-                line("\(preview.newCards.count) new \(preview.newCards.count == 1 ? "card" : "cards")", p)
-                if !preview.identical.isEmpty { line("\(preview.identical.count) already in your library (unchanged)", p, muted: true) }
-                if !preview.revisions.isEmpty {
-                    Toggle(isOn: $applyRevisions) {
-                        Text("Update \(preview.revisions.count) revised \(preview.revisions.count == 1 ? "card" : "cards")")
-                            .font(Typeface.body).foregroundStyle(p.body)
+                    if preview.alreadyInstalled {
+                        line("This pack is already in your library. Nothing will change.", p)
+                    } else {
+                        line("\(preview.newCards.count) new \(preview.newCards.count == 1 ? "card" : "cards")", p)
+                        if !preview.identical.isEmpty { line("\(preview.identical.count) already in your library (unchanged)", p, muted: true) }
+                        if !preview.revisions.isEmpty {
+                            Toggle(isOn: $applyRevisions) {
+                                Text("Update \(preview.revisions.count) revised \(preview.revisions.count == 1 ? "card" : "cards")")
+                                    .font(Typeface.body).foregroundStyle(p.body)
+                            }
+                            .tint(p.secondary).padding(.vertical, 12)
+                            .underline(p)
+                        }
+                        if !preview.conflicts.isEmpty {
+                            line("\(preview.conflicts.count) conflicting \(preview.conflicts.count == 1 ? "card" : "cards") will be skipped", p, muted: true)
+                        }
+                        Text("Your reading history and bookmarks are never changed by adding a pack.")
+                            .smallNote(p).fixedSize(horizontal: false, vertical: true).padding(.top, 14)
                     }
-                    .tint(p.secondary).padding(.vertical, 12)
-                    .overlay(alignment: .bottom) { Rectangle().fill(p.hairline).frame(height: 1) }
                 }
-                if !preview.conflicts.isEmpty {
-                    line("\(preview.conflicts.count) conflicting \(preview.conflicts.count == 1 ? "card" : "cards") will be skipped", p, muted: true)
-                }
-                Text("Your reading history and bookmarks are never changed by adding a pack.")
-                    .font(Typeface.label).foregroundStyle(p.secondary).padding(.top, 14)
+                .padding(.horizontal, 24)
             }
-            Spacer()
-            HStack {
+            .scrollBounceBehavior(.basedOnSize)
+            FitBar {
                 Button("Cancel") { model.cancelImport() }
-                Spacer()
+                    .frame(minHeight: 44).contentShape(Rectangle())
+            } trailing: {
                 Button(preview.alreadyInstalled ? "Done" : "Add to library") {
                     model.confirmImport(applyRevisions: applyRevisions)
                 }
-                .fontWeight(.semibold)
+                .fontWeight(.semibold).frame(minHeight: 44).contentShape(Rectangle())
             }
             .font(Typeface.body).foregroundStyle(p.headline).buttonStyle(.plain)
-            .padding(.bottom, 24).frame(minHeight: 44)
+            .padding(.horizontal, 24).padding(.top, 12).padding(.bottom, 24)
         }
-        .padding(.horizontal, 24)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .background(p.background.ignoresSafeArea())
     }
@@ -57,7 +65,7 @@ struct ImportView: View {
         Text(s).font(Typeface.body).foregroundStyle(muted ? p.secondary : p.body)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.vertical, 12)
-            .overlay(alignment: .bottom) { Rectangle().fill(p.hairline).frame(height: 1) }
+            .underline(p)
     }
 }
 

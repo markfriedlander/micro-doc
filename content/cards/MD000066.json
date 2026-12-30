@@ -1,0 +1,225 @@
+{
+  "id": "MD000066",
+  "subject": {
+    "title": "Mount Kilimanjaro — Tanzania",
+    "canon_ref": "canon.txt:925"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "The climate changes underfoot",
+  "turn": "In 1848, a traveler saw snow on it. Many in Europe doubted him.",
+  "body": "Climbing Mount Kilimanjaro in Tanzania takes you through rain forest, then heath and moorland, and finally alpine desert near the summit. Glaciers still cap the peak, though they are shrinking fast. It’s a way to see how much the conditions for life can change on a single mountain.",
+  "story": [
+    {
+      "label": "Something white",
+      "text": "May 11, 1848. The missionary Johannes Rebmann sees what he takes for a dazzling white cloud on a mountaintop. His guide calls the white *beredi*, cold. It can only be snow, Rebmann decides, even this near the equator.\n\nIn 1852 the geographer W. D. Cooley takes the report apart. Rebmann, he writes, is short-sighted and saw what he wished to see. Besides, if there were snow, the Africans would know."
+    },
+    {
+      "label": "They knew",
+      "text": "They did. Rebmann’s guide had already told him of a king who sent a party up, hoping for silver. One man came back, hands and feet frozen. Puerile tales, said Cooley.\n\nOn his next journey Rebmann asked the mountain’s people, now called the Chagga. The white stuff was *Kibo*, they said. Put it in the fire and it turns into water. Kibo is still the name of the highest cone."
+    }
+  ],
+  "closing": "Who already knows the thing you’ve just discovered?",
+  "related": [
+    {
+      "id": "MD000059",
+      "why": "The 1997 climate treaty, for a mountain whose glaciers are melting fast"
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The mountain and its first climbers (The Alpine Journal)",
+      "url": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%20170-174%20Temple%20Kilimanjaro.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Cooley’s case against the snow, 1852 (pages 89–93)",
+      "url": "https://archive.org/details/innerafricalaido00cooliala"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Kilimanjaro National Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/403/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: vegetation zones in order, from forest to summit"
+    },
+    {
+      "title": "Kilimanjaro National Park: Special Edition",
+      "publisher": "Tanzania National Parks (TANAPA)",
+      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1678818900-KNPMGZNE.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: rain forest, heath, moorland and alpine desert on one mountain"
+    },
+    {
+      "title": "Kilimanjaro National Park: Special Edition",
+      "publisher": "Tanzania National Parks (TANAPA)",
+      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1678818900-KNPMGZNE.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: conditions change from base to summit"
+    },
+    {
+      "title": "Kilimanjaro National Park",
+      "publisher": "IUCN World Heritage Outlook",
+      "url": "https://worldheritageoutlook.iucn.org/node/1030",
+      "accessed": "2026-12-27",
+      "supports": "Cover: glaciers survive but are melting fast"
+    },
+    {
+      "title": "Travels, Researches, and Missionary Labours (J. L. Krapf, 1860), with Rebmann’s journals",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/travelsresearche00krap/travelsresearche00krap_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Something white: the date"
+    },
+    {
+      "title": "Travels, Researches, and Missionary Labours (J. L. Krapf, 1860), with Rebmann’s journals",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/travelsresearche00krap/travelsresearche00krap_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Something white: a dazzling white cloud"
+    },
+    {
+      "title": "Travels, Researches, and Missionary Labours (J. L. Krapf, 1860), with Rebmann’s journals",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/travelsresearche00krap/travelsresearche00krap_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Something white: the guide’s word, beredi, cold"
+    },
+    {
+      "title": "Inner Africa Laid Open (W. D. Cooley, 1852)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/innerafricalaido00cooliala/innerafricalaido00cooliala_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Something white: so near the equator"
+    },
+    {
+      "title": "Travels, Researches, and Missionary Labours (J. L. Krapf, 1860), with Rebmann’s journals",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/travelsresearche00krap/travelsresearche00krap_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Something white: Cooley’s book appeared in 1852"
+    },
+    {
+      "title": "Inner Africa Laid Open (W. D. Cooley, 1852)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/innerafricalaido00cooliala/innerafricalaido00cooliala_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Something white: Cooley on Rebmann’s eyesight"
+    },
+    {
+      "title": "Inner Africa Laid Open (W. D. Cooley, 1852)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/innerafricalaido00cooliala/innerafricalaido00cooliala_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Something white: he saw what he wished to see"
+    },
+    {
+      "title": "Inner Africa Laid Open (W. D. Cooley, 1852)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/innerafricalaido00cooliala/innerafricalaido00cooliala_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Something white: if there were snow, the Africans would know"
+    },
+    {
+      "title": "Kilimanjaro and its First Ascent (John Temple)",
+      "publisher": "The Alpine Journal",
+      "url": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%20170-174%20Temple%20Kilimanjaro.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn: many doubted him"
+    },
+    {
+      "title": "Travels, Researches, and Missionary Labours (J. L. Krapf, 1860), with Rebmann’s journals",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/travelsresearche00krap/travelsresearche00krap_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "They knew: the word Kibo"
+    },
+    {
+      "title": "Travels, Researches, and Missionary Labours (J. L. Krapf, 1860), with Rebmann’s journals",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/travelsresearche00krap/travelsresearche00krap_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "They knew: it turns into water in the fire"
+    },
+    {
+      "title": "Travels, Researches, and Missionary Labours (J. L. Krapf, 1860), with Rebmann’s journals",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/travelsresearch00ravegoog/travelsresearch00ravegoog_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "They knew: the king’s party, hoping for silver, from the first journey’s journal"
+    },
+    {
+      "title": "Travels, Researches, and Missionary Labours (J. L. Krapf, 1860), with Rebmann’s journals",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/travelsresearche00krap/travelsresearche00krap_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "They knew: his guide told him, on the first journey"
+    },
+    {
+      "title": "Inner Africa Laid Open (W. D. Cooley, 1852)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/innerafricalaido00cooliala/innerafricalaido00cooliala_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "They knew: Cooley on the frozen party"
+    },
+    {
+      "title": "Kilimanjaro and its First Ascent (John Temple)",
+      "publisher": "The Alpine Journal",
+      "url": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%20170-174%20Temple%20Kilimanjaro.pdf",
+      "accessed": "2026-12-27",
+      "supports": "They knew: the people of the mountain are the Chagga; the same tale of silver turning to water"
+    },
+    {
+      "title": "Kilimanjaro National Park: Special Edition",
+      "publisher": "Tanzania National Parks (TANAPA)",
+      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1678818900-KNPMGZNE.pdf",
+      "accessed": "2026-12-27",
+      "supports": "They knew: Kibo is the highest part of the mountain"
+    },
+    {
+      "title": "Kilimanjaro and its First Ascent (John Temple)",
+      "publisher": "The Alpine Journal",
+      "url": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%20170-174%20Temple%20Kilimanjaro.pdf",
+      "accessed": "2026-12-27",
+      "supports": "They knew: Kibo is a cone, standing above the other two peaks"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "render": "original",
+    "description": "Mount Kilimanjaro's snow-capped Kibo summit above clouds, seen across the Amboseli plains with acacia trees",
+    "creator": "Sergey Pesterev",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "file_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kilimanjaro%20from%20Amboseli.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Sergey Pesterev / Wikimedia Commons",
+    "accessed": "2026-12-01",
+    "modifications": "Original 3043x2036, downscaled to 2000 px long edge with sips; no crop",
+    "restrictions": "Attribution required if redistributed; share-alike",
+    "file": "MD000066.jpg",
+    "sha256": "f47ce3162c8d4c2405c1747616b376af1a962d89559a696736469176c9f396b5",
+    "bytes": 915905,
+    "width": 2000,
+    "height": 1338
+  },
+  "drawing": {
+    "file": "MD000066-drawing.svg",
+    "description": "A flat-topped mountain banded by dashed lines into forest, heath, dotted desert and a small glacier cap."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

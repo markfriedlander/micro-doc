@@ -1,0 +1,247 @@
+{
+  "id": "MD000619",
+  "subject": {
+    "title": "Thoreau – Walden",
+    "canon_ref": "canon.txt:405 Thoreau – Walden"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1854",
+    "kind": "published",
+    "start": 1854,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Thoreau’s house at Walden Pond cost him $28.12½.",
+  "turn": "What were his neighbors paying for theirs?",
+  "body": "In 1845 Henry David Thoreau built himself a small house by a pond in Concord, Massachusetts, and lived there two years and two months. *Walden* (1854) grew out of it. The book opens with a chapter called “Economy,” reckoning what things cost in life, not just money.",
+  "story": [
+    {
+      "label": "The bill",
+      "text": "He prints the bill, line by line. Boards, $8.03½. Two second-hand windows, $2.43. Chalk, one cent.\n\nHe doesn’t count the work, “all of which was done by myself,” though earlier he has acquaintances helping him raise the frame. The timber, stones and sand he claimed “by squatter’s right.” The land belonged to his neighbor Ralph Waldo Emerson."
+    },
+    {
+      "label": "The real price",
+      "text": "An average house nearby, he guesses, costs $800. A laborer on a dollar a day would need ten to fifteen years.\n\nSo he prices things another way: “the cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run.”\n\nHis own needs came cheap. About six weeks’ work a year, he says, covered them."
+    },
+    {
+      "label": "The race",
+      "text": "A friend tells him to save up and take the train to Fitchburg, to see the country. It is thirty miles; the fare is ninety cents, almost a day’s wages.\n\n“The swiftest traveller,” Thoreau answers, “is he that goes afoot.” He imagines a race. He sets off on foot and is there before night. The friend has to earn the fare first, and arrives tomorrow, or this evening with luck.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000619-b3.svg",
+        "description": "A schematic of the imagined race, in two rows. Above, a walker’s dotted path reaches its flag before nightfall, marked by a dashed line and a moon. Below, a man with a spade works through the day’s hours for his fare; in this version his train leaves only after dark. Labelled THIRTY MILES."
+      }
+    },
+    {
+      "label": "What he bought",
+      "text": "On September 6, 1847, he moved back to town. “Perhaps it seemed to me that I had several more lives to live, and could not spare any more time for that one.”\n\nHe did spend time on the book. He began drafting it at the pond in 1846 and was still reworking it in 1854. Seven drafts survive, none of them complete."
+    }
+  ],
+  "closing": "What did the last thing you bought cost, counted in hours of your life?",
+  "related": [
+    {
+      "id": "MD000187",
+      "why": "Emerson owned the land Thoreau built on. His essays ask what your own plot is for."
+    },
+    {
+      "id": "MD000475",
+      "why": "The same bargain at the office: what does each yes cost you?"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Walden, the full text (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/205"
+    },
+    {
+      "kind": "read",
+      "title": "How isolated was he? (JSTOR Daily)",
+      "url": "https://daily.jstor.org/myth-henry-david-thoreaus-isolation/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Walden Manuscript Project",
+      "publisher": "Digital Thoreau (SUNY Geneseo)",
+      "url": "https://digitalthoreau.org/?p=1095",
+      "accessed": "2026-12-27",
+      "supports": "Body, The bill: built the house in 1845 in Concord; Emerson owned the land"
+    },
+    {
+      "title": "Henry David Thoreau",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/thoreau/",
+      "accessed": "2026-12-27",
+      "supports": "Body: lived there two years and two months"
+    },
+    {
+      "title": "Henry David Thoreau",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/thoreau/",
+      "accessed": "2026-12-27",
+      "supports": "Body: Walden, 1854, grew out of the stay"
+    },
+    {
+      "title": "The Myth of Henry David Thoreau’s Isolation",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/myth-henry-david-thoreaus-isolation/",
+      "accessed": "2026-12-27",
+      "supports": "The bill: the land was Emerson’s, borrowed"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, The bill: the total; timber, stones and sand by squatter’s right"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The bill: he leaves out the work, and says he did it all"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The bill: acquaintances helped raise the frame"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The bill: boards $8.03½, two second-hand windows $2.43, chalk one cent"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The real price, turn: $800, ten to fifteen years, at a dollar a day"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Body, The real price: cost counted in life"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The real price: six weeks’ work a year"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The race: thirty miles, ninety cents, almost a day’s wages"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The race: the friend earns the fare, arrives tomorrow or possibly this evening"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The race: the walker is there before night"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The race: the swiftest traveller"
+    },
+    {
+      "title": "Walden, and On the Duty of Civil Disobedience, by Henry David Thoreau",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "accessed": "2026-12-27",
+      "supports": "What he bought: several more lives"
+    },
+    {
+      "title": "The Walden Manuscript Project",
+      "publisher": "Digital Thoreau (SUNY Geneseo)",
+      "url": "https://digitalthoreau.org/?p=1095",
+      "accessed": "2026-12-27",
+      "supports": "What he bought: moved back September 6, 1847"
+    },
+    {
+      "title": "The Walden Manuscript Project",
+      "publisher": "Digital Thoreau (SUNY Geneseo)",
+      "url": "https://digitalthoreau.org/?p=1095",
+      "accessed": "2026-12-27",
+      "supports": "What he bought: drafting began late 1846"
+    },
+    {
+      "title": "The Walden Manuscript Project",
+      "publisher": "Digital Thoreau (SUNY Geneseo)",
+      "url": "https://digitalthoreau.org/?p=1095",
+      "accessed": "2026-12-27",
+      "supports": "What he bought: reworked into 1854, further stages"
+    },
+    {
+      "title": "The Walden Manuscript Project",
+      "publisher": "Digital Thoreau (SUNY Geneseo)",
+      "url": "https://digitalthoreau.org/?p=1095",
+      "accessed": "2026-12-27",
+      "supports": "What he bought: seven drafts survive"
+    },
+    {
+      "title": "The Walden Manuscript Project",
+      "publisher": "Digital Thoreau (SUNY Geneseo)",
+      "url": "https://digitalthoreau.org/?p=1095",
+      "accessed": "2026-12-27",
+      "supports": "What he bought: none complete"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000619.jpg",
+    "render": "original",
+    "description": "The title page of the first edition of Walden (Ticknor and Fields, Boston, 1854), with an engraving of Thoreau’s small house among tall trees.",
+    "creator": "Engraved by Baker-Andrew after a sketch by Sophia E. Thoreau",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Walden_Thoreau.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Walden_Thoreau.jpg",
+    "license": "Public domain",
+    "credit": "Title page, Walden, 1854. Public domain, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 1360 × 2292 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "592e00d682f4dd3b174444f9652c90090be2880a39003547112e9d4e1c873628",
+    "bytes": 466330,
+    "width": 1186,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000619-drawing.svg",
+    "description": "A small plain house with a chimney and one window, a price tag tied to its eave. In place of dollars the tag shows a tally of days. Labelled PAID IN DAYS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

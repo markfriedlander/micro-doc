@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 10v6M93 22l3-6h8l3 6z"/>
+    <path d="M95 26L86 49M100 27V45M105 26L114 49" stroke-width="1" stroke-dasharray="1.5 3"/>
+    <ellipse cx="100" cy="70" rx="19" ry="24"/>
+    <path d="M84.6 56H115.4M83.5 58H116.5M82.7 60H117.3M82.1 62H117.9M81.6 64H118.4M81.3 66H118.7" stroke-width="1"/>
+    <path d="M101 69l-2 9h3.5M95 85.5h10"/>
+    <path d="M92 99l8 4-8 4zM108 99l-8 4 8 4z" fill="currentColor" stroke-width="1"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">LIGHT FROM ABOVE</text>
+</svg>

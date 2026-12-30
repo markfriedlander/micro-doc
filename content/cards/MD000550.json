@@ -1,0 +1,312 @@
+{
+  "id": "MD000550",
+  "subject": {
+    "title": "William James — Pragmatism",
+    "canon_ref": "canon.txt:1127 37.\tWilliam James — Pragmatism"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1907",
+    "kind": "published",
+    "start": 1907,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A man circles a tree. Has he circled the squirrel on it?",
+  "turn": "William James asked what difference the answer would make.",
+  "body": "In *Pragmatism* (1907), the American philosopher William James offers a test for arguments that never end. Ask what practical difference it would make to anyone if one side were right. If you can trace none, he says, the dispute is idle. Then he asks the same of truth itself.",
+  "story": [
+    {
+      "label": "The squirrel",
+      "text": "A camping party in the mountains. James comes back from a walk to find everyone in “a ferocious metaphysical dispute.”\n\nPicture a squirrel clinging to a tree trunk. A man runs round the tree to see it, but the squirrel moves just as fast, always keeping the trunk between them. He goes round the tree. Does he go round the squirrel? The camp is split evenly. They turn to James."
+    },
+    {
+      "label": "The ruling",
+      "text": "It depends, he says, on what you practically mean by “going round.” North of the squirrel, then east, south, west? Then yes. In front of it, then to its right, behind it, to its left? Then no: its belly faces him the whole time.\n\n“You are both right and both wrong.” One or two called this a shuffling evasion. Most seemed satisfied.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000550-b2.svg",
+        "description": "The same walk seen from above, twice. Left: the man’s four positions, north, east, south and west of the tree. Right: two of his positions, with the squirrel always on the far side of the trunk, facing him. Labelled TWO KINDS OF ROUND."
+      }
+    },
+    {
+      "label": "The method",
+      "text": "James thought bigger quarrels could be settled this way. Is the world one or many? Fated or free? Material or spiritual?\n\nHe credits the principle to his friend Charles Peirce, and turns it into a question: “What difference would it practically make to anyone if this notion rather than that notion were true?” A serious dispute has an answer. If there is none, both sides mean the same thing."
+    },
+    {
+      "label": "The cow-path",
+      "text": "Then James turned the question on truth. Suppose you are lost in the woods, starving, and find what looks like a cow-path. Think of a house at its end, follow it, and you save yourself.\n\nThat, for him, is what a true idea does: it leads you well through experience, and can be checked along the way. “Truth *happens* to an idea,” he wrote. It is “*made* true by events.”"
+    },
+    {
+      "label": "Santa Claus",
+      "text": "The obvious worry: is a belief true just because it helps? Bertrand Russell objected that James was committed to the truth of “Santa Claus exists.”\n\nThe Stanford Encyclopedia of Philosophy calls that unfair. James asked for more than comfort. A belief has to fit with everything else we live by, over the long run. Experience, he warned, has ways of “boiling over” and making us correct ourselves."
+    }
+  ],
+  "meaning": "James’s question doesn’t say who is right. It asks something first: what are we really disagreeing about? Sometimes a quarrel dissolves, like the squirrel’s. Sometimes the difference turns out to be real, and now you know where to look.",
+  "closing": "In your last argument, what would have changed if the other side were right?",
+  "related": [
+    {
+      "id": "MD000503",
+      "why": "James dedicated Pragmatism to Mill, from whom he “first learned the pragmatic openness of mind”"
+    },
+    {
+      "id": "MD000069",
+      "why": "Carnegie built on another idea of James’s: that emotion follows action"
+    },
+    {
+      "id": "MD000402",
+      "why": "Hume, too, went looking for the experience behind an idea"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The squirrel: the camping party"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The squirrel: an imagined case"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The squirrel: evenly split, and they appeal to James"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The ruling: belly toward the man"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The ruling: both right and both wrong"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The ruling: a shuffling evasion"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The ruling: the majority"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Turn, body and The method: the question"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body and The method: idle disputes"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The method: the big quarrels"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The method: a serious dispute"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The cow-path: lost in the woods"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The cow-path: truth happens to an idea"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Santa Claus: the long run; experience boils over"
+    },
+    {
+      "title": "Pragmatism: A New Name for Some Old Ways of Thinking (1907)",
+      "publisher": "William James, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Related (Mill): the dedication"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "Headline and The squirrel: the squirrel keeps out of sight"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "The ruling: it depends what you practically mean"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "The ruling: north, east, south, west: yes"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "The ruling: front, right, behind, left: no"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "The method: Peirce's maxim, 1878"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "The method: Peirce and James discussed these ideas together at Harvard"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "Santa Claus: Russell's objection"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "Santa Claus: SEP calls it unfair"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy (Catherine Legg and Christopher Hookway)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "Santa Claus: a belief must not clash with others"
+    },
+    {
+      "title": "William James",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/james/",
+      "accessed": "2026-12-21",
+      "supports": "Body: the method settles disputes and turns to truth"
+    },
+    {
+      "title": "William James",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/james/",
+      "accessed": "2026-12-21",
+      "supports": "The cow-path: true ideas carry us forward well"
+    },
+    {
+      "title": "William James",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/james/",
+      "accessed": "2026-12-21",
+      "supports": "Image: James studied painting as a young man"
+    },
+    {
+      "title": "William James",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/james-o/",
+      "accessed": "2026-12-21",
+      "supports": "Date and body: published in 1907"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pragmati/",
+      "accessed": "2026-12-21",
+      "supports": "The method: Peirce was James's friend"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The squirrel and the method, in James’s own words (Lecture II)",
+      "url": "https://standardebooks.org/ebooks/william-james/pragmatism/text/chapter-2"
+    },
+    {
+      "kind": "read",
+      "title": "Pragmatism, then and now (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/pragmatism/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000550.jpg",
+    "render": "original",
+    "description": "A self-portrait drawing by William James, made when he was in his twenties: head and shoulders of a young man with a moustache.",
+    "creator": "William James",
+    "source_page": "https://commons.wikimedia.org/wiki/File:William_James_self-portrait.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/William_James_self-portrait.jpg",
+    "license": "Public domain",
+    "credit": "William James, self-portrait, c. 1866. James Family Papers, Houghton Library, Harvard University, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "none (981 × 1311 is the largest version offered)",
+    "restrictions": null,
+    "sha256": "605bfa3c780f628b26fedc3699a114f2d58999f7c642e2f84f3be7a4757325b2",
+    "bytes": 366008,
+    "width": 981,
+    "height": 1311
+  },
+  "drawing": {
+    "file": "MD000550-drawing.svg",
+    "description": "A man in a hat peers round a tree trunk. On the other side, out of his sight, a squirrel clings on. A dashed path curves round the tree. Labelled ROUND WHAT?"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

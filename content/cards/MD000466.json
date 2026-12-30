@@ -1,0 +1,239 @@
+{
+  "id": "MD000466",
+  "subject": {
+    "title": "Bahamas",
+    "canon_ref": "canon.txt:1312 Bahamas"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": null
+  },
+  "format": 2,
+  "headline": "From orbit, the Bahamas is a splash of turquoise.",
+  "turn": "That’s shallow sea over white sand, two meters deep in places.",
+  "body": "The Bahamas, nearly 700 islands and cays, rises from shallow underwater banks. The Great Bahama Bank is white sand and limestone, made partly from the skeletons of corals and other sea creatures; in past ice ages it was dry land. No island stands higher than 63 meters.",
+  "story": [
+    {
+      "label": "Sand from the sea",
+      "text": "The Great Bahama Bank is a limestone platform that has been building up since at least the Cretaceous, NASA says, from the skeletal fragments of corals and foraminifera. Some of its shoals appear to be ooids: small round grains of calcium carbonate.\n\nFrom orbit, the bottom shows ripples. They are underwater dunes, probably shaped by a strong current near the seabed.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000466-b1.jpg",
+        "description": "Underwater sand dunes and seagrass on the Great Bahama Bank, seen by Landsat 8 on 15 February 2020: pale green-blue ridges of sand over the shallow bank, with dark deep water at the left.",
+        "creator": "NASA Earth Observatory image by Joshua Stevens, using Landsat data from the U.S. Geological Survey",
+        "source_page": "https://science.nasa.gov/earth/earth-observatory/still-sandy-after-all-these-years-146697/",
+        "file_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/146000/146697/bahamas_oli_2020046_lrg.jpg",
+        "license": "Public domain (NASA Earth Observatory image; Landsat data, USGS)",
+        "credit": "NASA Earth Observatory / Joshua Stevens, Landsat data from USGS",
+        "accessed": "2026-12-19",
+        "modifications": "None: the original 2048 × 2048 file, unchanged.",
+        "restrictions": null,
+        "sha256": "609d7061031480251aacc7639c121c3a6fdb63ed3dda98db2255622f2b003fe2",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1147327
+      }
+    },
+    {
+      "label": "The edge",
+      "text": "The shallows end at a line. Between Andros, the largest island, and Great Exuma, the bank wraps around a submarine canyon open only to the north. Its tongue-like shape gave it its name: the Tongue of the Ocean.\n\nNASA puts its depth at about 2,000 meters. There the turquoise stops, and the water turns dark blue."
+    },
+    {
+      "label": "Dunes of stone",
+      "text": "Above water, most of the land is flat, a few feet high. But on a number of islands facing the Atlantic, ridges of hills run along the northeast side, Britannica says: sand washed ashore and blown inland by the trade winds.\n\nNear the sea the ridges are still dunes. Inland, the grains are cemented into Bahama limestone. There are no rivers."
+    }
+  ],
+  "meaning": null,
+  "closing": "If the sea fell again, as in the ice ages, where would the Bahamas end?",
+  "related": [
+    {
+      "id": "MD000364",
+      "why": "Another island nation in the Caribbean region, where Barbuda is a flat coral island."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Still Sandy After All These Years (NASA Earth Observatory)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/still-sandy-after-all-these-years-146697/"
+    },
+    {
+      "kind": "read",
+      "title": "Dunes of the Great Bahama Bank (NASA Earth Observatory)",
+      "url": "https://earthobservatory.nasa.gov/blogs/earthmatters/2014/01/16/best-of-the-archives-dunes-of-the-great-bahama-bank/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Still Sandy After All These Years",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/still-sandy-after-all-these-years-146697/",
+      "accessed": "2026-12-19",
+      "supports": "Headline, turn and body: the bank is covered by water, as shallow as two meters; dry land in the ice ages"
+    },
+    {
+      "title": "Still Sandy After All These Years",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/still-sandy-after-all-these-years-146697/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Sand from the sea: white carbonate sand and limestone from skeletal fragments of corals"
+    },
+    {
+      "title": "Best of the Archives: Dunes of the Great Bahama Bank",
+      "publisher": "NASA Earth Observatory (Earth Matters blog)",
+      "url": "https://earthobservatory.nasa.gov/blogs/earthmatters/2014/01/16/best-of-the-archives-dunes-of-the-great-bahama-bank/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The edge: turquoise shallows of the bank against dark blue deep water"
+    },
+    {
+      "title": "Still Sandy After All These Years",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/still-sandy-after-all-these-years-146697/",
+      "accessed": "2026-12-19",
+      "supports": "Turn: the colors come from sand and seagrass at different depths"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "Body: nearly 700 islands and cays"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "Body: the highest point is 63 meters"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "Body: the islands rise from a submarine tableland (shallow underwater banks)"
+    },
+    {
+      "title": "Best of the Archives: Dunes of the Great Bahama Bank",
+      "publisher": "NASA Earth Observatory (Earth Matters blog)",
+      "url": "https://earthobservatory.nasa.gov/blogs/earthmatters/2014/01/16/best-of-the-archives-dunes-of-the-great-bahama-bank/",
+      "accessed": "2026-12-19",
+      "supports": "Sand from the sea: ooids; a limestone platform of skeletal fragments of corals and foraminifera, accumulating since at least the Cretaceous"
+    },
+    {
+      "title": "Best of the Archives: Dunes of the Great Bahama Bank",
+      "publisher": "NASA Earth Observatory (Earth Matters blog)",
+      "url": "https://earthobservatory.nasa.gov/blogs/earthmatters/2014/01/16/best-of-the-archives-dunes-of-the-great-bahama-bank/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Sand from the sea: limestone from corals and other sea creatures, including foraminifera, since at least the Cretaceous"
+    },
+    {
+      "title": "Still Sandy After All These Years",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/still-sandy-after-all-these-years-146697/",
+      "accessed": "2026-12-19",
+      "supports": "Sand from the sea: the ripples are underwater dunes, probably shaped by a strong bottom current"
+    },
+    {
+      "title": "Best of the Archives: Dunes of the Great Bahama Bank",
+      "publisher": "NASA Earth Observatory (Earth Matters blog)",
+      "url": "https://earthobservatory.nasa.gov/blogs/earthmatters/2014/01/16/best-of-the-archives-dunes-of-the-great-bahama-bank/",
+      "accessed": "2026-12-19",
+      "supports": "The edge: the canyon between Andros and Great Exuma, open to the north, named the Tongue of the Ocean"
+    },
+    {
+      "title": "Best of the Archives: Dunes of the Great Bahama Bank",
+      "publisher": "NASA Earth Observatory (Earth Matters blog)",
+      "url": "https://earthobservatory.nasa.gov/blogs/earthmatters/2014/01/16/best-of-the-archives-dunes-of-the-great-bahama-bank/",
+      "accessed": "2026-12-19",
+      "supports": "The edge: the canyon separates Andros from Great Exuma and is nearly cut off by the bank"
+    },
+    {
+      "title": "Still Sandy After All These Years",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/still-sandy-after-all-these-years-146697/",
+      "accessed": "2026-12-21",
+      "supports": "The edge: the Tongue of the Ocean is about 2,000 meters deep"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "The edge: Andros is the largest island"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "Dunes of stone: flatland a few feet high"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "Dunes of stone: ridges on Atlantic-facing islands, of sand blown inland by the trade winds"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "Dunes of stone: the ridges are sand washed ashore and blown inland by the trade winds"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "Dunes of stone: dunes near the shore, cemented into Bahama limestone inland"
+    },
+    {
+      "title": "The Bahamas",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/The-Bahamas",
+      "accessed": "2026-12-19",
+      "supports": "Dunes of stone: no rivers"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000466.jpg",
+    "render": "original",
+    "description": "The Bahamas from space, 4 April 2020 (MODIS on NASA’s Terra satellite): turquoise shallow banks around the islands, the dark Tongue of the Ocean cutting into the Great Bahama Bank, with Florida at top left and Cuba below.",
+    "creator": "NASA Earth Observatory image by Joshua Stevens, using MODIS data from NASA EOSDIS/LANCE and GIBS/Worldview",
+    "source_page": "https://science.nasa.gov/earth/earth-observatory/still-sandy-after-all-these-years-146697/",
+    "file_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/146000/146697/bahamas_tmo_2020095_lrg.jpg",
+    "license": "Public domain (NASA Earth Observatory image)",
+    "credit": "NASA Earth Observatory / Joshua Stevens, MODIS data from NASA EOSDIS/LANCE and GIBS/Worldview",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 3982 × 3098 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "12d5d0227aca16193346330976234380e87153f517f0a02623e9358e182b571c",
+    "width": 2000,
+    "height": 1556,
+    "bytes": 1286593
+  },
+  "drawing": {
+    "file": "MD000466-drawing.svg",
+    "description": "A schematic cross-section, not to scale: a long shallow bank just under the sea line, a low island with a small dune ridge standing just above it, then a sheer wall dropping into deep water. Labelled SHALLOWS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

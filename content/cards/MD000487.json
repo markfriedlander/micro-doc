@@ -1,0 +1,277 @@
+{
+  "id": "MD000487",
+  "subject": {
+    "title": "Søren Kierkegaard — Fear and Trembling",
+    "canon_ref": "canon.txt:1122"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1843",
+    "kind": "published",
+    "start": 1843,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The knight of faith looks like a man going home to supper.",
+  "turn": "Why would the strangest faith look so ordinary?",
+  "body": "In *Fear and Trembling* (1843), Kierkegaard’s pseudonym Johannes de silentio circles Abraham, told to sacrifice Isaac. Giving up what you love is hard but understandable, he says. Faith is stranger: giving it all up, yet trusting to receive it back in this life. So its knight looks ordinary.",
+  "story": [
+    {
+      "label": "Silent John",
+      "text": "Kierkegaard signed the book with a name about silence: Johannes de silentio. His subject is Genesis 22: God commands Abraham to sacrifice his long-awaited son. Abraham rides three days, binds Isaac, draws the knife. An angel stops him.\n\nEthically, Johannes writes, Abraham “wanted to murder Isaac”; religiously, to sacrifice him. There lies the fear. He can describe “the movements of faith,” he admits, “but I cannot make them myself.”"
+    },
+    {
+      "label": "Two movements",
+      "text": "Resignation, Johannes understands. A lad loves a princess he can never have. He gives her up inwardly, for good, and finds a painful peace.\n\nThe knight of faith does the same, then makes “one more movement, strange beyond comparison”: “And still I believe that I shall marry her,” by virtue of the absurd. Abraham, Johannes insists, “had faith for this life,” not only the next."
+    },
+    {
+      "label": "Roast lamb",
+      "text": "Johannes has never met such a knight, but imagines one, and recoils: “he looks like a parish‑beadle!” He is exact at business, goes to church, and walks home without four shillings to spare, sure his wife has a roasted lamb’s head ready.\n\nShe has not. “Strange, he remains altogether the same.” He takes “a genuine joy in the finite world,” the Stanford Encyclopedia says, the world he gave up."
+    },
+    {
+      "label": "Above ethics?",
+      "text": "The hardest question: can faith suspend ethics for a higher end, a “teleological suspension of the ethical”? Agamemnon sacrificed his daughter for the Greek war on Troy, and could explain himself. Abraham can give no reason others can share.\n\nThat is the danger. How, the Internet Encyclopedia of Philosophy asks, do we tell God’s voice from a delusional hallucination? On this reading, only by faith, hence the fear and trembling."
+    }
+  ],
+  "closing": "Why does Johannes find the man sure of his supper harder to understand than a hero?",
+  "related": [
+    {
+      "id": "MD000164",
+      "why": "The figure at the book’s centre, honoured across Judaism, Christianity and Islam."
+    },
+    {
+      "id": "MD000162",
+      "why": "Johannes says he understands Hegel fairly well; it is Abraham he cannot understand."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Fear and Trembling, Hollander’s 1923 translation (selections, CCEL)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Søren Kierkegaard: the section on Fear and Trembling (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Silent John: published 1843; pseudonymous author Johannes de silentio is not simply Kierkegaard"
+    },
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Silent John: Genesis 22; command to sacrifice the long-awaited son; three-day journey; knife; angel"
+    },
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Silent John: an angel prevents the killing"
+    },
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Silent John: Johannes repeatedly says he cannot understand Abraham"
+    },
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Two movements: resignation’s peace"
+    },
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Roast lamb: genuine joy in the finite world, receiving it back after giving it up; faith for this life"
+    },
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Body: trust that he will receive Isaac back in this life"
+    },
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Above ethics?: teleological suspension of the ethical"
+    },
+    {
+      "title": "Søren Kierkegaard",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "accessed": "2026-12-19",
+      "supports": "Above ethics?: Abraham cannot explain himself in shareable language"
+    },
+    {
+      "title": "Kierkegaard, Søren",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/kierkega/",
+      "accessed": "2026-12-19",
+      "supports": "Silent John: the pseudonym underscores the ineffability of Abraham’s action"
+    },
+    {
+      "title": "Kierkegaard, Søren",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/kierkega/",
+      "accessed": "2026-12-19",
+      "supports": "Above ethics?: God’s voice vs a delusional hallucination; only by faith"
+    },
+    {
+      "title": "File:Christian Olavius Zeuthen - Søren Kierkegaard som café-gæst - 1843.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Christian_Olavius_Zeuthen_-_S%C3%B8ren_Kierkegaard_som_caf%C3%A9-g%C3%A6st_-_1843.png",
+      "accessed": "2026-12-19",
+      "supports": "Image: the sitter’s identification as Kierkegaard is uncertain"
+    },
+    {
+      "title": "Kierkegaard, Søren",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/kierkega/",
+      "accessed": "2026-12-19",
+      "supports": "Above ethics?: Agamemnon could justify himself; the Greek mission against Troy"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Silent John: murder vs sacrifice; the fear"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Silent John: he can describe the movements of faith but cannot make them"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Two movements: the lad and the princess"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Two movements: a princess he can never have"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Two movements: the knight of faith’s further movement"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Related (MD000162): Johannes believes he understands Hegel fairly well"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Two movements: faith for this life"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Roast lamb: never met one, imagines him; looks like a parish-beadle"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Roast lamb: the parish-beadle"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Roast lamb: exact at business; goes to church"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Roast lamb: walking home, he thinks of a special dish, for instance a roasted lamb’s head"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-21",
+      "supports": "Roast lamb and closing: he firmly believes the dish is ready, without four shillings to spare"
+    },
+    {
+      "title": "Fear and Trembling, in Selections from the Writings of Kierkegaard (trans. L. M. Hollander, 1923)",
+      "publisher": "Christian Classics Ethereal Library (Calvin University)",
+      "url": "https://ccel.org/ccel/kierkegaard/selections/files/trembling.htm",
+      "accessed": "2026-12-19",
+      "supports": "Roast lamb: she has not; he remains the same"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000487.png",
+    "render": "original",
+    "description": "A man in a coffee-house, perhaps Søren Kierkegaard (Commons calls the identification uncertain), an oil sketch by Christian Olavius Zeuthen signed and dated 1843, the year of Fear and Trembling: a thin man in a green coat bends over a newspaper while a waitress brings a tray.",
+    "creator": "Christian Olavius Zeuthen (1812–1890)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Christian_Olavius_Zeuthen_-_S%C3%B8ren_Kierkegaard_som_caf%C3%A9-g%C3%A6st_-_1843.png",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Christian_Olavius_Zeuthen_-_S%C3%B8ren_Kierkegaard_som_caf%C3%A9-g%C3%A6st_-_1843.png",
+    "license": "Public domain",
+    "credit": "Christian Olavius Zeuthen, Søren Kierkegaard in a coffee-house (title as on Commons; sitter uncertain), 1843. Museum of National History, Frederiksborg Castle. Public domain, via Wikimedia Commons.",
+    "accessed": "2026-12-19",
+    "modifications": "None; kept at the original 827 × 692 px, the largest the source offers.",
+    "restrictions": null,
+    "sha256": "0ce11034be436ccc82b3fead72a9ed0cc097a93d7b49b3b8d5385c0c43c9b608",
+    "width": 827,
+    "height": 692,
+    "bytes": 1061097
+  },
+  "drawing": {
+    "file": "MD000487-drawing.svg",
+    "description": "The double movement: a plain man with a walking stick; a dashed arc rises away from him and returns as a solid line down to a small house."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

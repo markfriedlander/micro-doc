@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="32" y="46" width="11" height="17" rx="5.5"/>
+    <path d="M28 58q0 10 9.5 10t9.5-10M37.5 68v24M30 100h15M30 92v8M45 92v8" />
+    <path d="M54 50q5 5 0 10M60 46q8 9 0 18M66 42q11 13 0 26" stroke-width="1.2"/>
+    <rect x="114" y="62" width="8" height="38"/>
+    <g transform="rotate(-62 118 67)"><rect x="121" y="64.5" width="52" height="5"/><rect x="126" y="64.5" width="5" height="5" fill="currentColor" stroke="none"/><rect x="136" y="64.5" width="5" height="5" fill="currentColor" stroke="none"/><rect x="146" y="64.5" width="5" height="5" fill="currentColor" stroke="none"/><rect x="156" y="64.5" width="5" height="5" fill="currentColor" stroke="none"/><rect x="166" y="64.5" width="5" height="5" fill="currentColor" stroke="none"/></g>
+    <circle cx="132" cy="88" r="2.2" fill="currentColor" stroke="none"/><path d="M132 91v9"/><circle cx="142" cy="88" r="2.2" fill="currentColor" stroke="none"/><path d="M142 91v9"/><circle cx="150" cy="88" r="2.2" fill="currentColor" stroke="none"/><path d="M150 91v9"/><circle cx="160" cy="88" r="2.2" fill="currentColor" stroke="none"/><path d="M160 91v9"/><circle cx="170" cy="88" r="2.2" fill="currentColor" stroke="none"/><path d="M170 91v9"/>
+    <path d="M18 100H184" stroke-width="1"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IMMEDIATELY</text>
+</svg>

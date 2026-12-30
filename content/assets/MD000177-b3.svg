@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="64" r="54" stroke-dasharray="1 4"/>
+    <path d="M55.1 94.0 L144.9 94.0"/>
+    <path d="M47.4 52.0 L152.6 52.0M53.8 36.0 L153.1 73.7M46.4 70.8 L144.6 33.5"/>
+    <circle cx="96" cy="52" r="3" fill="currentColor"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">MANY MISS</text>
+</svg>

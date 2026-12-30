@@ -1,0 +1,303 @@
+{
+  "id": "MD000584",
+  "subject": {
+    "title": "The Tale of Genji (Murasaki Shikibu)",
+    "canon_ref": "canon.txt:153"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "c. 1008",
+    "kind": "created",
+    "start": 1008,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In some old copies of Genji, one chapter is only a title.",
+  "turn": "It falls where the hero’s death should be. Who left it blank?",
+  "body": "*The Tale of Genji*, by the Japanese court lady Murasaki Shikibu, is about a thousand years old. Its hero is known as the Shining One. We see his last winter; then he is gone. Some old copies mark the gap with a title, “Hidden by the Clouds,” and no words.",
+  "story": [
+    {
+      "label": "The Shining One",
+      "text": "Genji is an emperor’s son. His father, afraid of jealousy at court, makes him a commoner to keep him safe. He grows up handsome and gifted, and charms almost everyone.\n\nHis dearest companion is a woman called Murasaki. The author served an empress, and her own given name went unrecorded. We know her by a nickname, borrowed from Murasaki in her story."
+    },
+    {
+      "label": "His last winter",
+      "text": "Murasaki dies. Near the end of the next year, Genji finds a bundle of her old letters, the ink still fresh. He weeps over them, writes a verse in a margin and has them all burned.\n\nIt snows. He hands an old priest a cup of wine. His small grandson runs about, wanting to scare off the demons of the old year. Genji orders New Year gifts finer than ever.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000584-b2.jpg",
+        "description": "Tosa Mitsunobu’s illustration to this chapter: snow on the pines, a man in white, probably Genji, holding a wine cup, and a priest at the right.",
+        "creator": "Tosa Mitsunobu",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tosa_Mitsunobu_-_The_Seer_(Maboroshi),_Illustration_to_Chapter_41_of_the_Tale_of_Genji_(Genji_monogatari)_-_1985.352.41.A_-_Arthur_M._Sackler_Museum.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tosa_Mitsunobu_-_The_Seer_%28Maboroshi%29%2C_Illustration_to_Chapter_41_of_the_Tale_of_Genji_%28Genji_monogatari%29_-_1985.352.41.A_-_Arthur_M._Sackler_Museum.jpg",
+        "license": "Public domain",
+        "credit": "Tosa Mitsunobu, The Seer (Maboroshi), illustration to Chapter 41. Harvard Art Museums, 1985.352.41.A. Public domain",
+        "accessed": "2026-12-21",
+        "modifications": "none; original file as downloaded",
+        "restrictions": null,
+        "sha256": "5cc00849508729b1fa861261ab5f9909b5e6dc8700b4001a5fa770114d377d26",
+        "width": 764,
+        "height": 1024,
+        "bytes": 262163
+      }
+    },
+    {
+      "label": "The gap",
+      "text": "The next chapter, notes the translator Arthur Waley, begins with the words “After Prince Genji’s death...” Eight years have gone by. The death itself isn’t described.\n\nBy the end of the twelfth century, some copies had one more chapter in between. It had a name, *Kumogakure*, “Hidden by the Clouds.” Under the name, nothing. The Shining One had gone behind a cloud."
+    },
+    {
+      "label": "Who left it blank",
+      "text": "The scholar and translator Dennis Washburn gives three explanations. The text was lost. Or Murasaki Shikibu never wrote it. Or she meant the silence, because some things can’t be put into words. No conclusive evidence supports any of them, he says.\n\nThe safest guess, he thinks, is a reader or copyist, frustrated by the ending. Others wrote whole new chapters to fill the gap. This one left a title."
+    }
+  ],
+  "meaning": null,
+  "closing": "What would you have written on that page?",
+  "related": [
+    {
+      "id": "MD000439",
+      "why": "Another book its readers couldn’t leave alone: a stranger wrote Don Quixote a sequel, and Cervantes answered it."
+    },
+    {
+      "id": "MD000392",
+      "why": "Kafka left The Castle unfinished, so its gap comes at the end."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Who was Murasaki Shikibu? (Harvard Magazine)",
+      "url": "https://www.harvardmagazine.com/2002/05/murasaki-shikibu-html"
+    },
+    {
+      "kind": "read",
+      "title": "Genji’s last chapter, in Arthur Waley’s translation (Project Gutenberg; it ends the book)",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html"
+    }
+  ],
+  "spoiler": true,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Murasaki Shikibu",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/2002/05/murasaki-shikibu-html",
+      "accessed": "2026-12-21",
+      "supports": "Body; date: a thousand years old; The Shining One: the author’s given name is unrecorded, known by a nickname"
+    },
+    {
+      "title": "Murasaki Shikibu",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/2002/05/murasaki-shikibu-html",
+      "accessed": "2026-12-21",
+      "supports": "Date: existed in some form by 1007 or 1008"
+    },
+    {
+      "title": "Murasaki Shikibu",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/2002/05/murasaki-shikibu-html",
+      "accessed": "2026-12-21",
+      "supports": "The Shining One: she served an empress"
+    },
+    {
+      "title": "The Tale of Genji",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/arts/culture-magazines/tale-genji",
+      "accessed": "2026-12-21",
+      "supports": "The Shining One: the nickname comes from a character"
+    },
+    {
+      "title": "The Tale of Genji",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/arts/culture-magazines/tale-genji",
+      "accessed": "2026-12-21",
+      "supports": "The Shining One: his dearest companion"
+    },
+    {
+      "title": "The Tale of Genji",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/arts/culture-magazines/tale-genji",
+      "accessed": "2026-12-21",
+      "supports": "The Shining One: an emperor’s son made a commoner"
+    },
+    {
+      "title": "The Tale of Genji",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/arts/culture-magazines/tale-genji",
+      "accessed": "2026-12-21",
+      "supports": "The Shining One: handsome, gifted, charming"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "Body; The Shining One; The gap: his name"
+    },
+    {
+      "title": "Maboroshi",
+      "publisher": "JAANUS, Columbia University",
+      "url": "https://projects.mcah.columbia.edu/jaanus/node/2630",
+      "accessed": "2026-12-21",
+      "supports": "Body; His last winter: the last chapter in which Genji appears, set in the year after Murasaki’s death"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: the bundle of letters"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: the ink"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: he weeps"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: a verse in the margin, then burned"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: burned"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: snow, the wine-cup and the old priest"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: the child and the demons"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: New Year gifts"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "His last winter: Niou is his grandson"
+    },
+    {
+      "title": "Blue Trousers (The Tale of Genji, part four, translated by Arthur Waley)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/77408/pg77408-images.html",
+      "accessed": "2026-12-21",
+      "supports": "The gap: Waley’s note on how the next chapter begins"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "Headline; Body; The gap: the blank chapter and its name"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "Turn; The gap: details absent, eight years later"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "The gap: the light hidden"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "Who left it blank: the second explanation"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "Who left it blank: the third explanation"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "Who left it blank: no conclusive evidence"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "Who left it blank: a frustrated reader or copyist"
+    },
+    {
+      "title": "The Transfiguration of Loss: Grief and Aging in the Maboroshi Chapter of The Tale of Genji (Dennis Washburn)",
+      "publisher": "Proceedings of the Association for Japanese Literary Studies",
+      "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1417/808",
+      "accessed": "2026-12-21",
+      "supports": "Who left it blank: other added chapters"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000584.jpg",
+    "render": "original",
+    "description": "Murasaki Shikibu at her low desk, with rolls of paper and an inkstone, seeming to pause before she writes. Detail of a 17th-century hanging scroll by Tosa Mitsuoki.",
+    "creator": "Tosa Mitsuoki",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tosa_Mitsuoki_001.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tosa_Mitsuoki_001.jpg",
+    "license": "Public domain",
+    "credit": "Tosa Mitsuoki, Portrait-Icon of Murasaki Shikibu, 17th century. Via Wikimedia Commons, public domain",
+    "accessed": "2026-12-21",
+    "modifications": "none; original file as downloaded",
+    "restrictions": null,
+    "sha256": "9caef8bb9c4f9d2228278c4e82e7dbf2d3d1cc0bb915c2603094b187ebd006b6",
+    "width": 1817,
+    "height": 1458,
+    "bytes": 712845
+  },
+  "drawing": {
+    "file": "MD000584-drawing.svg",
+    "description": "An open book. The left page is full of columns of writing. The right has one short title and no text, only the rim of a sun behind a cloud. Labelled HIDDEN BY THE CLOUDS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

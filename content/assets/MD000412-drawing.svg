@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62 90h86v34H62zM62 90l12-9h86l-12 9M160 81v33l-12 10"/>
+    <path d="M102 90v34M108 90v34" stroke-width="1"/>
+    <g transform="rotate(-10 112 66)">
+      <path d="M70 56h84v20H70z"/>
+      <path d="M77 56v20M84 56v20M91 56v20M98 56v20M105 56v20M112 56v20M119 56v20M126 56v20M133 56v20M140 56v20M147 56v20" stroke-width="1"/>
+      <path d="M75 56h4v11h-4zM82 56h4v11h-4zM96 56h4v11h-4zM103 56h4v11h-4zM110 56h4v11h-4zM124 56h4v11h-4zM131 56h4v11h-4zM145 56h4v11h-4z" fill="currentColor" stroke-width="1"/>
+    </g>
+    <path d="M16 118l30-10 18 8-30 10z"/>
+    <path d="M31 113l17 8M40 110l-14 11" stroke-width="1"/>
+    <path d="M36 92c-9-9-19-2-10 3 4 2 10 1 10-3zM36 92c9-9 19-2 10 3-4 2-10 1-10-3zM36 92l-5 12M36 92l6 11"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SUPERSTITION</text>
+</svg>

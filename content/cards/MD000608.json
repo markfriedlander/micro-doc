@@ -1,0 +1,321 @@
+{
+  "id": "MD000608",
+  "subject": {
+    "title": "Unification of Germany (1871)",
+    "canon_ref": "canon.txt:1013"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1871",
+    "kind": "event",
+    "start": 1871,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The day before he was proclaimed emperor, the king wept.",
+  "turn": "Why would a king dread the title of German Emperor?",
+  "body": "On 18 January 1871, in the Hall of Mirrors at Versailles, King Wilhelm I of Prussia was proclaimed emperor of a united Germany. Otto von Bismarck had built it through three wars. Wilhelm thought the new title hollow, and feared he was saying farewell to the old Prussia.",
+  "story": [
+    {
+      "label": "Three hours",
+      "text": "Versailles, 17 January 1871. German armies are besieging Paris. In an overheated room, Wilhelm, his son, Bismarck and another minister spend three hours on titles and ranks.\n\nThe king grows furious. He is like a major, he says, given a higher title on retiring. Tomorrow he must part from the old Prussia he alone clings to. Then, his son’s diary records, “sobs and tears interrupted his words.”"
+    },
+    {
+      "label": "One small word",
+      "text": "Wilhelm wanted to be Emperor of Germany. Bismarck objected that this claimed other rulers’ lands, which they would never grant. He had settled with Bavaria on “German Emperor,” without asking Wilhelm first.\n\nHe needed Bavaria. He had drafted the letter in which its king, Ludwig II, offered Wilhelm the crown on behalf of the German princes. Secret payments to Ludwig followed; whether he was bribed is still disputed."
+    },
+    {
+      "label": "The cheer",
+      "text": "By Bismarck’s own account, he called next morning on the Grand Duke of Baden, who would lead the cheer. What would he call the new emperor? “Emperor of Germany,” as the king commanded.\n\nBut in the hall the duke avoided both titles and cheered “Emperor Wilhelm.” Stepping down from the platform, Wilhelm walked straight past Bismarck, who was standing alone, and shook hands with the generals behind him."
+    },
+    {
+      "label": "The painting",
+      "text": "None of this shows in the picture on the cover. Its painter, Anton von Werner, was there, and recalled a plain, extraordinarily short ceremony.\n\nHis first version, of 1877, kept Bismarck in the drab blue he really wore. This one, a present from the royal family, marked Bismarck’s seventieth birthday in 1885. Now he takes centre stage, in a white uniform he did not wear that day.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000608-b4.jpg",
+        "render": "original",
+        "description": "Anton von Werner’s first version of the scene (1877), painted for the Berlin palace: a wide view of the crowded Hall of Mirrors, with the emperor among his princes on the steps at left. Shown in a black-and-white reproduction; the painting was destroyed in the Second World War.",
+        "creator": "Anton von Werner",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Die_Kaiserproklamation_1871_(Anton_von_Werner).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Die_Kaiserproklamation_1871_%28Anton_von_Werner%29.jpg",
+        "license": "Public domain (Anton von Werner died in 1915)",
+        "credit": "Anton von Werner, The Proclamation of the German Empire (1877), via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "none",
+        "restrictions": null,
+        "sha256": "cc426bea8634b4eccee34bd94301756a50778a2af7eb1d24226aa0af84f9f60b",
+        "width": 1812,
+        "height": 1091,
+        "bytes": 748250
+      }
+    }
+  ],
+  "meaning": "The snub lasted several days; the partnership, until Wilhelm’s death in 1888. But the quarrel was about something real. The new empire was conceived as a federation of princes, and its emperor would be the first among them, not the owner of Germany.",
+  "closing": "What did Wilhelm lose on the day he gained an empire?",
+  "related": [
+    {
+      "id": "MD000564",
+      "why": "Germany’s earlier upheaval, in 1848, when the push came from crowds and parliaments."
+    },
+    {
+      "id": "MD000362",
+      "why": "The same palace two centuries earlier, when Louis XIV made rank a daily ceremony."
+    },
+    {
+      "id": "MD000271",
+      "why": "Germany now, and a very different way of marking its past."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Crown Prince’s diary, 17 January 1871",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/crown-prince-friedrich-wilhelm-describes-a-prussian-state-council-meeting-january-17-1871"
+    },
+    {
+      "kind": "read",
+      "title": "Bismarck’s own account of the title quarrel",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Turn: Wilhelm resisted to the last"
+    },
+    {
+      "title": "Crown Prince Friedrich Wilhelm Describes a Prussian State Council Meeting (January 17, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/crown-prince-friedrich-wilhelm-describes-a-prussian-state-council-meeting-january-17-1871",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Three hours: sobs and tears"
+    },
+    {
+      "title": "1871: Reichsgründung im Krieg",
+      "publisher": "Deutsches Historisches Museum, LeMO",
+      "url": "https://www.dhm.de/lemo/rueckblick/1871-reichsgruendung-im-krieg.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: proclaimed on 18 January 1871 at Versailles"
+    },
+    {
+      "title": "What’s the context? Foundation of the German Empire, 18 January 1871",
+      "publisher": "UK Foreign Office historians, History of Government blog",
+      "url": "https://history.blog.gov.uk/2021/01/20/whats-the-context-foundation-of-the-german-empire-18-january-1871/",
+      "accessed": "2026-12-27",
+      "supports": "Body: Hall of Mirrors; built by Bismarck through three wars"
+    },
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "Body: he thought the honour hollow (editor’s note)"
+    },
+    {
+      "title": "Crown Prince Friedrich Wilhelm Describes a Prussian State Council Meeting (January 17, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/crown-prince-friedrich-wilhelm-describes-a-prussian-state-council-meeting-january-17-1871",
+      "accessed": "2026-12-27",
+      "supports": "Body and Three hours: farewell to the old Prussia"
+    },
+    {
+      "title": "1871: Reichsgründung im Krieg",
+      "publisher": "Deutsches Historisches Museum, LeMO",
+      "url": "https://www.dhm.de/lemo/rueckblick/1871-reichsgruendung-im-krieg.html",
+      "accessed": "2026-12-27",
+      "supports": "Three hours: Paris under siege"
+    },
+    {
+      "title": "Crown Prince Friedrich Wilhelm Describes a Prussian State Council Meeting (January 17, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/crown-prince-friedrich-wilhelm-describes-a-prussian-state-council-meeting-january-17-1871",
+      "accessed": "2026-12-27",
+      "supports": "Three hours: an overheated room, three hours, the title"
+    },
+    {
+      "title": "Crown Prince Friedrich Wilhelm Describes a Prussian State Council Meeting (January 17, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/crown-prince-friedrich-wilhelm-describes-a-prussian-state-council-meeting-january-17-1871",
+      "accessed": "2026-12-27",
+      "supports": "Three hours: the king infuriated"
+    },
+    {
+      "title": "Crown Prince Friedrich Wilhelm Describes a Prussian State Council Meeting (January 17, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/crown-prince-friedrich-wilhelm-describes-a-prussian-state-council-meeting-january-17-1871",
+      "accessed": "2026-12-27",
+      "supports": "Three hours: like a retiring major given a higher title"
+    },
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "One small word: he wanted Emperor of Germany or nothing"
+    },
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "One small word: a claim other rulers would not grant"
+    },
+    {
+      "title": "Crown Prince Friedrich Wilhelm Describes a Prussian State Council Meeting (January 17, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/crown-prince-friedrich-wilhelm-describes-a-prussian-state-council-meeting-january-17-1871",
+      "accessed": "2026-12-27",
+      "supports": "One small word: settled with the Bavarians without asking Wilhelm"
+    },
+    {
+      "title": "Letter of King Ludwig II of Bavaria to King Wilhelm I of Prussia, “Kaiserbrief”",
+      "publisher": "bavarikon (Politisches Archiv des Auswärtigen Amts)",
+      "url": "https://www.bavarikon.de/object/bav:PAA-OBJ-00000BAV80035145?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "One small word: Bismarck drafted Ludwig’s letter"
+    },
+    {
+      "title": "1871: Reichsgründung im Krieg",
+      "publisher": "Deutsches Historisches Museum, LeMO",
+      "url": "https://www.dhm.de/lemo/rueckblick/1871-reichsgruendung-im-krieg.html",
+      "accessed": "2026-12-27",
+      "supports": "One small word: on behalf of the princes"
+    },
+    {
+      "title": "Letter of King Ludwig II of Bavaria to King Wilhelm I of Prussia, “Kaiserbrief”",
+      "publisher": "bavarikon (Politisches Archiv des Auswärtigen Amts)",
+      "url": "https://www.bavarikon.de/object/bav:PAA-OBJ-00000BAV80035145?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "One small word: secret payments to Ludwig, 1871–86"
+    },
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "The cheer: Bismarck calls on the Grand Duke of Baden"
+    },
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "The cheer: he cheers Emperor Wilhelm"
+    },
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "The cheer and Meaning: Wilhelm walks past Bismarck, for several days"
+    },
+    {
+      "title": "1871: Reichsgründung im Krieg",
+      "publisher": "Deutsches Historisches Museum, LeMO",
+      "url": "https://www.dhm.de/lemo/rueckblick/1871-reichsgruendung-im-krieg.html",
+      "accessed": "2026-12-27",
+      "supports": "The painting: Werner was present; plain and short"
+    },
+    {
+      "title": "Anton von Werner, The Proclamation of the German Empire (wood engraving)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/anton-von-werner-the-proclamation-of-the-german-empire-january-18-1871-woodcut-version-1880",
+      "accessed": "2026-12-27",
+      "supports": "The painting: the 1877 palace version kept the blue uniform"
+    },
+    {
+      "title": "Anton von Werner, The Proclamation of the German Empire, Palace Version (1877)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/anton-von-werner-the-proclamation-of-the-german-empire-january-18-1871-palace-version-1877",
+      "accessed": "2026-12-27",
+      "supports": "The painting (picture): the first version, destroyed"
+    },
+    {
+      "title": "Anton von Werner, The Proclamation of the German Empire (wood engraving)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/anton-von-werner-the-proclamation-of-the-german-empire-january-18-1871-woodcut-version-1880",
+      "accessed": "2026-12-27",
+      "supports": "The painting: white, as opposed to the blue he wore"
+    },
+    {
+      "title": "Anton von Werner, The Proclamation of the German Empire, Friedrichsruh Version (1885)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/anton-von-werner-the-proclamation-of-the-german-empire-january-18-1871-friedrichsruh-version-1885",
+      "accessed": "2026-12-27",
+      "supports": "The painting: a birthday present from the royal family, 1885"
+    },
+    {
+      "title": "Anton von Werner, The Proclamation of the German Empire, Friedrichsruh Version (1885)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/anton-von-werner-the-proclamation-of-the-german-empire-january-18-1871-friedrichsruh-version-1885",
+      "accessed": "2026-12-27",
+      "supports": "The painting: he takes centre stage"
+    },
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: cooperation until 1888"
+    },
+    {
+      "title": "Letter of King Ludwig II of Bavaria to King Wilhelm I of Prussia, “Kaiserbrief”",
+      "publisher": "bavarikon (Politisches Archiv des Auswärtigen Amts)",
+      "url": "https://www.bavarikon.de/object/bav:PAA-OBJ-00000BAV80035145?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: conceived as a federation of princes"
+    },
+    {
+      "title": "Final Discussions before the Proclamation of the German Empire (January 17–18, 1871)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/final-discussions-before-the-proclamation-of-the-german-empire-january-17-18-1871",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: first among sovereigns, not emperor of Germany"
+    },
+    {
+      "title": "Letter of King Ludwig II of Bavaria to King Wilhelm I of Prussia, “Kaiserbrief”",
+      "publisher": "bavarikon (Politisches Archiv des Auswärtigen Amts)",
+      "url": "https://www.bavarikon.de/object/bav:PAA-OBJ-00000BAV80035145?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "One small word: whether he was bribed is disputed"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000608.jpg",
+    "render": "original",
+    "description": "Anton von Werner’s third version of The Proclamation of the German Empire (1885): Wilhelm I stands on the steps at left as officers raise swords and helmets; Bismarck, in white, holds the proclamation at centre. Bismarck-Museum, Friedrichsruh.",
+    "creator": "Anton von Werner",
+    "source_page": "https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_%283._Fassung_1885%29.jpg",
+    "license": "Public domain (Anton von Werner died in 1915)",
+    "credit": "Anton von Werner, The Proclamation of the German Empire (1885), Bismarck-Museum, Friedrichsruh, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "none",
+    "restrictions": null,
+    "sha256": "ceaec14e07017f2f6138c26acddcddb0aa7b14ac038e591f8faac295bcfe98fe",
+    "bytes": 1275249,
+    "width": 1482,
+    "height": 1097
+  },
+  "drawing": {
+    "file": "MD000608-drawing.svg",
+    "description": "A schematic view from above, not a plan of the real hall: steps leading down from a platform, a dotted path from a crowned figure that bends around one standing alone and goes on to a row of others. Labelled WALKED PAST."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

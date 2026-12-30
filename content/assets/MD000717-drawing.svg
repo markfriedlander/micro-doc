@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="112" cy="46" r="9"/>
+    <path d="M107 41q3 -3 6 -2.500" stroke-width="1"/>
+    <path d="M104.500 41L58 22M103.300 44L52 36M103.300 48L52 58M104.500 51L58 72"/>
+    <g stroke-width="1">
+      <path d="M124 34a17 17 0 0 1 0 24M129 29a24 24 0 0 1 0 34M134 24a31 31 0 0 1 0 44M139 19a38 38 0 0 1 0 54"/>
+      <path d="M44 28a40 40 0 0 0 0 38M30 22a52 52 0 0 0 0 50M16 16a64 64 0 0 0 0 62"/>
+    </g>
+    <path d="M10 124Q100 88 190 124"/>
+    <path d="M88 106v-10h22v10M106 96q2 -9 -3 -16"/>
+    <circle cx="94" cy="101" r="2.600" stroke-width="1"/>
+    <path d="M101 99h6M101 102.500h6" stroke-width="1"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">LISTENING IN</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 116V28h56v88"/>
+    <path d="M84 28l-28 10v86l28-8"/>
+    <path d="M62 50l16-6M62 62l16-6M62 74l16-6M62 86l16-6M62 98l16-6M62 110l16-6" stroke-width="1"/>
+    <path d="M70 80h3" stroke-width="2"/>
+    <path d="M18 34l30 0M18 46h30M18 58h30M18 70h30M18 82h30M18 94h30M18 106h30M150 34h32M150 46h32M150 58h32M150 70h32M150 82h32M150 94h32M150 106h32" stroke-width="0.75" stroke-dasharray="1 3"/>
+    <path d="M16 124H184"/>
+    <path d="M84 84h56" stroke-width="1"/>
+    <circle cx="124" cy="48" r="6"/>
+    <path d="M124 36v-3M124 63v-3M112 48h-3M139 48h-3" stroke-width="1"/>
+    <path d="M100 116c2-10 14-12 18-18s8-10 6-14" stroke-width="1"/>
+    <path d="M118 116c-2-8 8-12 12-18s6-10 2-14" stroke-width="1"/>
+    <path d="M94 121c0-3 3-4 6-4h4v4zM108 121c0-3 3-4 6-4h4v4z"/>
+    <path d="M99 112l1.5-3 1.5 3M113 112l1.5-3 1.5 3" stroke-width="1"/>
+  </g>
+  <text x="100" y="141" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SEPIA / COLOR</text>
+</svg>

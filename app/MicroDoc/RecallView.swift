@@ -11,7 +11,7 @@ struct RecallView: View {
     let card: Card
     let safeArea: EdgeInsets
     @Environment(AppModel.self) private var model
-    @Environment(\.colorScheme) private var scheme
+    @Environment(\.palette) private var p
 
     var body: some View {
         if model.revealedRecalls.contains(card.id) {
@@ -22,19 +22,15 @@ struct RecallView: View {
     }
 
     private var veil: some View {
-        let p = Palette.of(scheme)
-        return GeometryReader { geo in
-            VStack(alignment: .leading, spacing: 0) {
-                HStack {
-                    Text("WHAT DO YOU REMEMBER?")
-                    Spacer()
-                    Text(card.category.uppercased())
-                }
-                .font(Typeface.label).tracking(1).foregroundStyle(p.secondary)
-                .lineLimit(1)
-                .frame(minHeight: 28)
+        GeometryReader { geo in
+            PageFrame(safeArea: safeArea) {
+                FitBar { Text("WHAT DO YOU REMEMBER?") } trailing: { Text(card.category.uppercased()) }
+                    .frame(minHeight: PageMetrics.headerMin)
+            } middle: {
                 Spacer(minLength: PageMetrics.airMin)
-                cue(p)
+                // The recall cue: the house drawing (made to carry the subject's central
+                // idea), or the picture when there is no drawing.
+                CardImage(card: card, preferDrawing: true)
                     .frame(maxWidth: .infinity)
                     .frame(height: min(geo.size.width * 0.75, (geo.size.height - safeArea.top - safeArea.bottom) * 0.34))
                 Text(card.subject.title)
@@ -48,40 +44,18 @@ struct RecallView: View {
                     .frame(maxWidth: .infinity)
                     .padding(.top, 14)
                 Spacer(minLength: PageMetrics.airMin)
-                VStack(spacing: 10) {
-                    Rectangle().fill(p.hairline).frame(height: 1)
-                    HStack {
-                        Text("MICRODOC / \(card.number)")
-                        Spacer()
-                        Text("TAP TO SEE")
-                    }
-                    .font(Typeface.label).tracking(1).foregroundStyle(p.secondary)
-                    .frame(minHeight: 32)
-                }
+            } footer: {
+                FitBar { Text("MICRODOC / \(card.number)") } trailing: { Text("TAP TO SEE") }
+                    .frame(minHeight: PageMetrics.footerMin)
             }
-            .padding(.horizontal, PageMetrics.hPad)
-            .padding(.top, safeArea.top + PageMetrics.topPad)
-            .padding(.bottom, safeArea.bottom + PageMetrics.bottomPad)
             .frame(width: geo.size.width, height: geo.size.height, alignment: .top)
             .contentShape(Rectangle())
-            .onTapGesture { withAnimation(.easeInOut(duration: 0.35)) { model.revealRecall(card) } }
+            .onTapGesture { Motion.fade(0.35) { model.revealRecall(card) } }
             .accessibilityElement(children: .combine)
             .accessibilityHint("Shows the subject again")
             .accessibilityAddTraits(.isButton)
         }
         .background(p.background)
-    }
-
-    /// The recall cue: the house drawing (made to carry the subject's central idea),
-    /// or the picture when there is no drawing.
-    @ViewBuilder private func cue(_ p: Palette) -> some View {
-        if let d = card.drawing, let ui = Library.image(named: d.file) {
-            Image(uiImage: ui).renderingMode(.template).resizable().scaledToFit()
-                .foregroundStyle(p.headline)
-                .accessibilityLabel(d.description ?? "Drawing")
-        } else {
-            CardImage(card: card, palette: p)
-        }
     }
 }
 

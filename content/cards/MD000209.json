@@ -1,0 +1,204 @@
+{
+  "id": "MD000209",
+  "subject": {
+    "title": "Colosseum — Italy",
+    "canon_ref": "canon.txt:814"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": null,
+  "format": 2,
+  "headline": "Shade for an amphitheatre",
+  "turn": "Down by the arena, the senators were trying hard not to laugh.",
+  "body": "Around the top of Rome’s Colosseum, masts and ropes carried strips of linen that shaded the crowd. Sailors from the imperial fleet worked them. Seen from below, the stone ruins leave much of the building to the imagination, including the part that once moved with the weather.",
+  "story": [
+    {
+      "label": "The ostrich",
+      "text": "Rome, late in 192. The emperor Commodus is performing in the arena, and the senators are there to watch. One of them, Cassius Dio, will write it down.\n\nCommodus kills an ostrich, cuts off its head and walks toward their seats, the head in his left hand, a bloody sword in his right. He says nothing. He grins and wags his head. They could be next."
+    },
+    {
+      "label": "Laurel leaves",
+      "text": "What came over them, Dio admits, was laughter. It could have got them killed on the spot. So he pulled laurel from his garland and chewed it, and got the men near him to do the same. Moving jaws would hide a laugh.\n\nMany ordinary Romans stayed away. The rumor was that the emperor wanted to shoot a few spectators, as Hercules had shot the Stymphalian birds."
+    },
+    {
+      "label": "The men above",
+      "text": "Another ancient book has the emperor suspect laughter, but names no day. The *Historia Augusta*, “reliably over the top” in one sourcebook’s words, says people cheered Commodus like a god, yet he became convinced they were laughing at him.\n\nSo he ordered them killed, it says, by the marines “who spread the awnings.” It doesn’t say that anyone obeyed. On the year’s last night, his own circle killed him."
+    }
+  ],
+  "closing": "Look up to the top rim and imagine the rigging.",
+  "related": [
+    {
+      "id": "MD000168",
+      "why": "Roman engineering: awnings rigged by sailors, water moved by gravity"
+    },
+    {
+      "id": "MD000330",
+      "why": "Rome’s other end: a boy emperor, pensioned off"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Commodus and his games, in the ancient writers’ own words (a university sourcebook)",
+      "url": "https://pressbooks.bccampus.ca/spectaclesintheromanworldsourcebook/chapter/case-study-ii-commodus-161-92-ce/"
+    },
+    {
+      "kind": "read",
+      "title": "How the Colosseum’s awning worked",
+      "url": "https://www.history.com/articles/colosseum-roof-air-conditioning"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "How Ancient Romans Kept the Colosseum Cool in Summer Heat",
+      "publisher": "History",
+      "url": "https://www.history.com/articles/colosseum-roof-air-conditioning",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: masts, linen and ropes"
+    },
+    {
+      "title": "How Ancient Romans Kept the Colosseum Cool in Summer Heat",
+      "publisher": "History",
+      "url": "https://www.history.com/articles/colosseum-roof-air-conditioning",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: it shaded the crowd"
+    },
+    {
+      "title": "How Ancient Romans Kept the Colosseum Cool in Summer Heat",
+      "publisher": "History",
+      "url": "https://www.history.com/articles/colosseum-roof-air-conditioning",
+      "accessed": "2026-12-29",
+      "supports": "Body: sailors from the imperial fleet (Edward Watts)"
+    },
+    {
+      "title": "NOVA Online: Colosseum, Questions & Answers",
+      "publisher": "NOVA, PBS",
+      "url": "https://www.pbs.org/wgbh/nova/colosseum/qanda/",
+      "accessed": "2026-12-29",
+      "supports": "Body: sailors sent to Rome to work the awning"
+    },
+    {
+      "title": "5 Bloody Spectacles at Ancient Rome’s Colosseum",
+      "publisher": "History",
+      "url": "https://www.history.com/news/colosseum-gladiators-ancient-rome-spectacles",
+      "accessed": "2026-12-29",
+      "supports": "Turn, The ostrich, Laurel leaves: the scene took place in the Colosseum (Nathan Elkins)"
+    },
+    {
+      "title": "How Ancient Romans Kept the Colosseum Cool in Summer Heat",
+      "publisher": "History",
+      "url": "https://www.history.com/articles/colosseum-roof-air-conditioning",
+      "accessed": "2026-12-29",
+      "supports": "Turn: senators sat nearest the arena"
+    },
+    {
+      "title": "Dio’s Rome, Volume 5 (Cassius Dio, trans. Herbert Baldwin Foster), Book 73",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/10890/pg10890-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The ostrich: the senators always attended, Dio among them"
+    },
+    {
+      "title": "Dio’s Rome, Volume 5 (Cassius Dio, trans. Herbert Baldwin Foster), Book 73",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/10890/pg10890-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The ostrich: the head, the sword and the grin"
+    },
+    {
+      "title": "Dio’s Rome, Volume 5 (Cassius Dio, trans. Herbert Baldwin Foster), Book 73",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/10890/pg10890-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The ostrich: silent, grinning, a threat"
+    },
+    {
+      "title": "Dio’s Rome, Volume 5 (Cassius Dio, trans. Herbert Baldwin Foster), Book 73",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/10890/pg10890-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Laurel leaves: laughter that could have killed them"
+    },
+    {
+      "title": "Dio’s Rome, Volume 5 (Cassius Dio, trans. Herbert Baldwin Foster), Book 73",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/10890/pg10890-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Laurel leaves: chewing to hide it"
+    },
+    {
+      "title": "Case Study II: Commodus (161-92 CE), Spectacles in the Roman World",
+      "publisher": "BCcampus Pressbooks",
+      "url": "https://pressbooks.bccampus.ca/spectaclesintheromanworldsourcebook/chapter/case-study-ii-commodus-161-92-ce/",
+      "accessed": "2026-12-29",
+      "supports": "Laurel leaves: many stayed away; the rumor of the Stymphalian birds (Dio, another translation)"
+    },
+    {
+      "title": "Case Study II: Commodus (161-92 CE), Spectacles in the Roman World",
+      "publisher": "BCcampus Pressbooks",
+      "url": "https://pressbooks.bccampus.ca/spectaclesintheromanworldsourcebook/chapter/case-study-ii-commodus-161-92-ce/",
+      "accessed": "2026-12-29",
+      "supports": "The men above: the Historia Augusta’s story"
+    },
+    {
+      "title": "Case Study II: Commodus (161-92 CE), Spectacles in the Roman World",
+      "publisher": "BCcampus Pressbooks",
+      "url": "https://pressbooks.bccampus.ca/spectaclesintheromanworldsourcebook/chapter/case-study-ii-commodus-161-92-ce/",
+      "accessed": "2026-12-29",
+      "supports": "The men above: his fights in general, no day named; the crowd cheered"
+    },
+    {
+      "title": "Case Study II: Commodus (161-92 CE), Spectacles in the Roman World",
+      "publisher": "BCcampus Pressbooks",
+      "url": "https://pressbooks.bccampus.ca/spectaclesintheromanworldsourcebook/chapter/case-study-ii-commodus-161-92-ce/",
+      "accessed": "2026-12-29",
+      "supports": "The men above: how far to trust that book"
+    },
+    {
+      "title": "Dio’s Rome, Volume 5 (Cassius Dio, trans. Herbert Baldwin Foster), Book 73",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/10890/pg10890-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The ostrich, The men above: killed soon after, on the last night of the year, by Laetus, Eclectus and Marcia"
+    },
+    {
+      "title": "Was Commodus the Worst Emperor in Ancient Roman History?",
+      "publisher": "History",
+      "url": "https://www.history.com/articles/commodus-worst-roman-emperor-gladiator",
+      "accessed": "2026-12-29",
+      "supports": "The ostrich, The men above: the year 192"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000209.jpg",
+    "render": "original",
+    "description": "The Colosseum viewed from Piazza di Santa Francesca Romana, 2020.",
+    "creator": "FeaturedPics",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Colosseo_2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "FeaturedPics / Wikimedia Commons, CC BY-SA 4.0",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
+    "restrictions": "Attribution and share-alike on adapted copies if redistributed",
+    "sha256": "bad523f00d543a2758f9bb239ff0a026d7e1c28532ce55b06616b17ebd93c0e0",
+    "bytes": 767644,
+    "width": 2000,
+    "height": 1401
+  },
+  "drawing": {
+    "file": "MD000209-drawing.svg",
+    "description": "Sailcloth and rigging stretched over an amphitheatre."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

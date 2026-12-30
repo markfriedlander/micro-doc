@@ -15,10 +15,9 @@ enum Guide {
 }
 
 struct GuideView: View {
-    @Environment(\.colorScheme) private var scheme
+    @Environment(\.palette) private var p
 
     var body: some View {
-        let p = Palette.of(scheme)
         ScrollView {
             VStack(alignment: .leading, spacing: 10) {
                 ForEach(Array(Guide.markdown.components(separatedBy: "\n").enumerated()), id: \.offset) { _, line in
@@ -36,20 +35,20 @@ struct GuideView: View {
         if t.hasPrefix("# ") {
             Text(String(t.dropFirst(2))).font(Typeface.endTitle).foregroundStyle(p.headline).padding(.bottom, 4)
         } else if t.hasPrefix("## ") {
-            Text(String(t.dropFirst(3)).uppercased()).font(Typeface.label).tracking(1).foregroundStyle(p.secondary)
+            Text(String(t.dropFirst(3)).uppercased()).smallCaps(p)
                 .padding(.top, 18)
         } else if t.hasPrefix("- ") {
             HStack(alignment: .firstTextBaseline, spacing: 10) {
-                Text("·").foregroundStyle(p.secondary)
-                Text(CardView.markdown(String(t.dropFirst(2)))).foregroundStyle(p.body)
+                Text("•").foregroundStyle(p.secondary).accessibilityHidden(true)
+                Text(InlineMarkdown.attributed(String(t.dropFirst(2)))).foregroundStyle(p.body)
             }.font(Typeface.body)
         } else if let r = t.range(of: #"^\d+\. "#, options: .regularExpression) {
             HStack(alignment: .firstTextBaseline, spacing: 10) {
                 Text(String(t[r]).trimmingCharacters(in: .whitespaces)).foregroundStyle(p.secondary)
-                Text(CardView.markdown(String(t[r.upperBound...]))).foregroundStyle(p.body)
+                Text(InlineMarkdown.attributed(String(t[r.upperBound...]))).foregroundStyle(p.body)
             }.font(Typeface.body)
         } else if !t.isEmpty {
-            Text(CardView.markdown(t)).font(Typeface.body).foregroundStyle(p.body)
+            Text(InlineMarkdown.attributed(t)).font(Typeface.body).foregroundStyle(p.body)
         }
     }
 }

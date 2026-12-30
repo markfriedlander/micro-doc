@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="55" cy="72" r="30"/>
+    <rect x="48" y="65" width="14" height="14"/>
+    <circle cx="145" cy="72" r="30"/>
+    <circle cx="145" cy="72" r="8"/>
+    <circle cx="145" cy="72" r="4.5"/>
+    <path d="M145 67.5 L145 30 M133 30 L157 30"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <rect x="50.5" y="67.5" width="9" height="9"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 34 A38 38 0 0 1 91 60"/>
+    <path d="M86 56 L91 60 L92 54"/>
+    <path d="M44 63 A15 15 0 0 1 62 58"/>
+    <path d="M58 55.5 L62 58 L58.5 61.5"/>
+    <path d="M166 40 A38 38 0 0 1 181 60"/>
+    <path d="M176 56 L181 60 L182 54"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO ANSWERS</text>
+</svg>

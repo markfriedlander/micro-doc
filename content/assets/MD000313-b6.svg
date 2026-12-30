@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 34V104M84 104H116M100 34L100 30"/>
+    <circle cx="100" cy="30" r="2"/>
+    <path d="M52 44H148"/>
+    <path d="M52 44L40 74M52 44L64 74M148 44L136 74M148 44L160 74"/>
+    <path d="M36 74Q52 86 68 74Z"/>
+    <path d="M132 74Q148 86 164 74Z"/>
+    <path d="M46 72Q46 66 49 62Q52 66 52 72Q49 75 46 72Z"/>
+    <path d="M55 72Q55 66 58 62Q61 66 61 72Q58 75 55 72Z" fill="currentColor"/>
+    <path d="M139 72Q139 66 142 62Q145 66 145 72Q142 75 139 72Z"/>
+    <path d="M148 72Q148 66 151 62Q154 66 154 72Q151 75 148 72Z" fill="currentColor"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">FOUR HUMOURS</text>
+</svg>

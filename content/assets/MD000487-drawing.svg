@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112h172"/>
+    <circle cx="40" cy="80" r="4.5"/>
+    <path d="M40 85v15M40 100l-5 12M40 100l5 12M40 89l-6 6M40 89l7 5M47 94v18"/>
+    <path d="M150 112V88h28v24M146 89l18-14 18 14"/>
+    <path d="M160 112v-12h8v12" stroke-width="1"/>
+    <path d="M168 75v-8h5v12" stroke-width="1"/>
+    <path d="M52 76C64 22 104 12 120 34" stroke-dasharray="3 3"/>
+    <path d="M114 30l6 4-1-7" stroke-width="1.2"/>
+    <path d="M120 34c14 20 20 36 24 52"/>
+    <path d="M139 81l5 6 2-7" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO MOVEMENTS</text>
+</svg>

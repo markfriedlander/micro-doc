@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 60h40c6 0 8 6 14 6h48M10 80h40c6 0 8-6 14-6h48"/>
+    <path d="M112 66c0-4 4-6 8-6h70M112 74c0 4 4 6 8 6h70"/>
+    <path d="M124 60l12 7M124 80l12-7" stroke-width="1.2"/>
+    <path d="M50 24v28c0 8 12 8 12 0V24"/>
+    <path d="M52 50c2 3 6 3 8 0" stroke-width="0.8"/>
+    <path d="M60 104h80M132 99l8 5-8 5"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="18" cy="68" r="1.2"/><circle cx="28" cy="73" r="1.2"/><circle cx="38" cy="66" r="1.2"/><circle cx="24" cy="64" r="1.2"/>
+    <circle cx="144" cy="64" r="1.2"/><circle cx="148" cy="73" r="1.2"/><circle cx="162" cy="66" r="1.2"/><circle cx="176" cy="72" r="1.2"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TOWARD THE HEART</text>
+</svg>

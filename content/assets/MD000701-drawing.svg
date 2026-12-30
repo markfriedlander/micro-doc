@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 118C28 108 44 94 58 74"/>
+    <path d="M30 104c-3-9 0-15 7-19c3 8 0 15-7 19z" stroke-width="1"/>
+    <ellipse cx="62" cy="65" rx="5.500" ry="7.500" transform="rotate(35 62 65)" fill="currentColor"/>
+    <path d="M65 59c4-1 7-4 8-9M67 62c5 0 9-2 12-6M67 67c4 1 6 3 7 6M64 71c2 3 2 6 1 9M57 70c-3 1-6 1-9-1M56 66c-4 0-7-2-9-4M58 61c-3-2-5-5-5-8M61 58c-1-4 0-7 2-10" stroke-width="1"/>
+    <circle cx="62" cy="64" r="29"/>
+    <g stroke-width="1" stroke-dasharray="1.500 3.500">
+      <path d="M118 72c-3-5-9-8-13-5l-7 9c-1 4 2 6 6 5l9-2c2 6 5 10 9 12v23h6V94h34v20h6V90c4-6 5-14 2-19c-3-4-8-5-14-5h-26c-5 0-9 2-12 6z"/>
+      <path d="M170 71c6 2 7 10 5 20M112 66c0-4-2-7-5-8M118 70c2-3 5-4 8-3"/>
+      <circle cx="172" cy="26" r="9"/>
+      <path d="M112 32c4-6 8-6 10 0c2-6 6-6 10 0"/>
+      <path d="M100 114h90"/>
+      <path d="M186 114v-12M186 106l-4-4M186 108l4-5"/>
+    </g>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HER WORLD</text>
+</svg>

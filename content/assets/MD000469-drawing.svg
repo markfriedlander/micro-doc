@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M93 114V18a7 7 0 0 1 14 0v96"/>
+    <path d="M93 46h14"/>
+    <path d="M58 100v20h84v-20"/>
+    <path d="M58 108h35M107 108h35"/>
+    <path d="M100 16v28" stroke-width="0.9" stroke-dasharray="1.5 2.5"/>
+    <path d="M70 70v5l-4 2 8 3-8 3 8 3-8 3 8 3-4 2v9" stroke-width="1.1"/>
+    <path d="M130 70v5l-4 2 8 3-8 3 8 3-8 3 8 3-4 2v9" stroke-width="1.1"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">SPRING OR THREAD?</text>
+</svg>

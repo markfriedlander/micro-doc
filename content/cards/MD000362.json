@@ -1,0 +1,253 @@
+{
+  "id": "MD000362",
+  "format": 2,
+  "subject": {
+    "title": "Palace of Versailles — France",
+    "canon_ref": "canon.txt:826"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "1661–1710",
+    "kind": "built",
+    "start": 1661,
+    "end": 1710,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Courtiers waited in an anteroom for the king to rise.",
+  "turn": "Why keep France’s nobles where the king could see them?",
+  "body": "The Palace of Versailles grew from a small hunting lodge Louis XIII first used in 1624. His son Louis XIV enlarged it and in 1682 moved the court and government there. The palace, its official site says, expressed his determination to bend the nobility to his authority.",
+  "story": [
+    {
+      "label": "Under his eye",
+      "text": "Courtiers waited in the Bull’s-Eye Salon, named for its oval window, until the king rose.\n\nHe watched them back. The Duke of Saint-Simon wrote that Louis XIV “saw and noticed everybody,” at his rising and going to bed, at meals, on his walks. He marked who was absent. For those who never or scarcely came, it was “certain disgrace.”"
+    },
+    {
+      "label": "The baker",
+      "text": "5 October 1789. A crowd, mainly women, marches from Paris on the palace through heavy rain. At 6 the next morning it forces a gate and enters the Queen’s Apartments.\n\nLouis XVI promises bread and agrees to go to Paris. On 6 October the royal family leaves. Along the way the crowd proclaims it is bringing back “the baker with his wife and boy.” No king lived there again."
+    }
+  ],
+  "meaning": "One reading: Versailles worked by keeping France’s nobles where the king could watch them. Its end ran the other way. A crowd from Paris came to see the king and, as UNESCO puts it, carried him off, shifting power back to the capital.",
+  "closing": "At Versailles, who was really watching whom?",
+  "related": [
+    {
+      "id": "MD000361",
+      "why": "Another French revolution, in 1830, and the painting of it that the new king’s government bought, then took down."
+    },
+    {
+      "id": "MD000278",
+      "why": "In 1919 the Allies had Germany sign its peace treaty at Versailles."
+    },
+    {
+      "id": "MD000093",
+      "why": "Dickens’s novel of the Revolution that carried the king from Versailles to Paris."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "age-of-revolutions",
+      "name": "The Age of Revolutions"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Versailles and the royal court (Château de Versailles)",
+      "url": "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court"
+    },
+    {
+      "kind": "read",
+      "title": "1789: the departure of the king (Château de Versailles)",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/departure-king-1789"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History of the Palace of Versailles",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history",
+      "accessed": "2026-12-19",
+      "supports": "Body: Louis XIII’s small hunting lodge, first used in June 1624"
+    },
+    {
+      "title": "History of the Palace of Versailles",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history",
+      "accessed": "2026-12-19",
+      "supports": "Body: from 1682 the main residence of court and government"
+    },
+    {
+      "title": "Palace and Park of Versailles",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/83/",
+      "accessed": "2026-12-19",
+      "supports": "Body: Louis XIV enlarged his father’s château"
+    },
+    {
+      "title": "Versailles and the royal court",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court",
+      "accessed": "2026-12-19",
+      "supports": "Body: the court formally moved in 1682"
+    },
+    {
+      "title": "Versailles and the royal court",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court",
+      "accessed": "2026-12-19",
+      "supports": "Body and turn: the palace as the expression of his will to bend the nobility"
+    },
+    {
+      "title": "Palace of Versailles",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Palace-of-Versailles",
+      "accessed": "2026-12-19",
+      "supports": "Under his eye: courtiers waited in the Bull’s-Eye Salon until the king rose"
+    },
+    {
+      "title": "Palace of Versailles",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Palace-of-Versailles",
+      "accessed": "2026-12-19",
+      "supports": "Date: transformed between 1661 and 1710"
+    },
+    {
+      "title": "Versailles and the royal court",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court",
+      "accessed": "2026-12-19",
+      "supports": "Under his eye: Saint-Simon, he saw and noticed everybody"
+    },
+    {
+      "title": "Versailles and the royal court",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court",
+      "accessed": "2026-12-19",
+      "supports": "Under his eye: at his rising, going to bed, meals, walks"
+    },
+    {
+      "title": "Versailles and the royal court",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court",
+      "accessed": "2026-12-19",
+      "supports": "Under his eye: he marked absentees; rare visitors faced disgrace"
+    },
+    {
+      "title": "Versailles and the royal court",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court",
+      "accessed": "2026-12-19",
+      "supports": "Under his eye: certain disgrace for those who scarcely came"
+    },
+    {
+      "title": "1789: the departure of the king",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/departure-king-1789",
+      "accessed": "2026-12-19",
+      "supports": "The baker: a crowd mainly of women marched on the palace on 5 October"
+    },
+    {
+      "title": "Women's March on Versailles",
+      "publisher": "World History Encyclopedia",
+      "url": "https://web.archive.org/web/2025/https://www.worldhistory.org/Women's_March_on_Versailles/",
+      "accessed": "2026-12-21",
+      "supports": "The baker: the crowd marched to Versailles through heavy rain"
+    },
+    {
+      "title": "1789: the departure of the king",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/departure-king-1789",
+      "accessed": "2026-12-19",
+      "supports": "The baker: forced a gate at 6 a.m. and entered the Queen’s Apartments"
+    },
+    {
+      "title": "1789: the departure of the king",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/departure-king-1789",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: the crowd demanded to see the king"
+    },
+    {
+      "title": "1789: the departure of the king",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/departure-king-1789",
+      "accessed": "2026-12-19",
+      "supports": "The baker: the king promised bread and to come to Paris"
+    },
+    {
+      "title": "1789: the departure of the king",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/departure-king-1789",
+      "accessed": "2026-12-19",
+      "supports": "The baker: “the baker with his wife and boy”"
+    },
+    {
+      "title": "1789: the departure of the king",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/departure-king-1789",
+      "accessed": "2026-12-19",
+      "supports": "The baker: never again a residence of kings"
+    },
+    {
+      "title": "Palace and Park of Versailles",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/83/",
+      "accessed": "2026-12-19",
+      "supports": "The baker and meaning: 6 October 1789; power shifted back to Paris"
+    },
+    {
+      "title": "Palace of Versailles",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Palace-of-Versailles",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: the Parisian crowd marched to Versailles and compelled the return to Paris"
+    },
+    {
+      "title": "History of the Palace of Versailles",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/history",
+      "accessed": "2026-12-19",
+      "supports": "Related: the 1919 peace treaty with Germany was signed at Versailles"
+    },
+    {
+      "title": "Versailles and the royal court",
+      "publisher": "Château de Versailles (official site)",
+      "url": "https://en.chateauversailles.fr/discover/resources/versailles-and-royal-court",
+      "accessed": "2026-12-19",
+      "supports": "Image: Pierre Patel’s 1668 view"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000362.jpg",
+    "render": "original",
+    "description": "Pierre Patel’s view of the Palace and Gardens of Versailles from the Avenue de Paris, about 1668, while Louis XIV was enlarging it.",
+    "creator": "Pierre Patel",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Chateau_de_Versailles_1668_Pierre_Patel.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Chateau_de_Versailles_1668_Pierre_Patel.jpg",
+    "license": "Public domain",
+    "credit": "Pierre Patel, View of Versailles, c. 1668, Palace of Versailles (MV 765); public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 2866 × 2081 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "40fc890352b0db3ac4d5d8ed382d7845e42f0528e5ed13c23cb331437cf46e2e",
+    "width": 2000,
+    "height": 1452,
+    "bytes": 863614
+  },
+  "drawing": {
+    "file": "MD000362-drawing.svg",
+    "description": "A symmetrical palace front with an oval window like an eye at its centre, and three avenues running out from its forecourt."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M116 46H148V72H116Z"/>
+    <path d="M116 46L84 20M148 46L180 20M116 72L84 98M148 72L180 98" stroke-width="1"/>
+    <path d="M124 72L108 98M132 72V98M140 72L156 98" stroke-width="0.8"/>
+    <path d="M121 51H131V62H121ZM126 51V62M121 56.5H131" stroke-width="1"/>
+    <circle cx="139" cy="61.5" r="1.9" fill="currentColor" stroke="none"/>
+    <path d="M136 72V67Q139 63.5 142 67V72"/>
+    <circle cx="48" cy="62" r="13"/>
+    <path d="M16 108C18 88 30 81 48 80C66 81 78 88 80 108"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">DEEP FOCUS</text>
+</svg>

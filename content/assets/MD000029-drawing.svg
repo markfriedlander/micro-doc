@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="52" y="30" width="96" height="68" rx="8"/>
+    <rect x="60" y="37" width="72" height="54" rx="5" stroke-width="1"/>
+    <path d="M88 30L76 14M112 30L124 14"/>
+    <path d="M64 98l-3 6M136 98l3 6"/>
+    <path d="M64 49H128M64 55H128M64 61H128M64 67H128" stroke-width="0.6"/>
+    <ellipse cx="74" cy="63" rx="2.8" ry="2" transform="rotate(-20 74 63)" fill="currentColor" stroke="none"/>
+    <path d="M76.5 62.5v-12" stroke-width="1"/>
+    <path d="M74 74v7" stroke-width="1"/>
+    <ellipse cx="90" cy="59" rx="2.8" ry="2" transform="rotate(-20 90 59)" fill="currentColor" stroke="none"/>
+    <path d="M92.5 58.5v-12" stroke-width="1"/>
+    <path d="M88.6 74v7 M91.4 74v7" stroke-width="1"/>
+    <ellipse cx="106" cy="55" rx="2.8" ry="2" transform="rotate(-20 106 55)" fill="currentColor" stroke="none"/>
+    <path d="M108.5 54.5v-12" stroke-width="1"/>
+    <path d="M103.2 74v7 M106 74v7 M108.8 74v7" stroke-width="1"/>
+    <ellipse cx="122" cy="51" rx="2.8" ry="2" transform="rotate(-20 122 51)" fill="currentColor" stroke="none"/>
+    <path d="M124.5 50.5v-12" stroke-width="1"/>
+    <path d="M117.8 74v7 M120.6 74v7 M123.4 74v7 M126.2 74v7" stroke-width="1"/>
+    <circle cx="140" cy="48" r="2.5" stroke-width="1"/><circle cx="140" cy="58" r="2.5" stroke-width="1"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">ONE SHORT TUNE</text>
+</svg>

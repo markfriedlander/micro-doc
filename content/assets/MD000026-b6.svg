@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M100 28 v84"/>
+    <path d="M112 45 h42 M112 41 v8 M154 41 v8"/>
+    <path d="M94 70 h66 M94 66 v8 M160 66 v8"/>
+    <path d="M64 95 h96 M64 91 v8 M160 91 v8"/>
+  </g>
+  <g fill="currentColor"><circle cx="130" cy="45" r="2.6"/><circle cx="124" cy="70" r="2.6"/><circle cx="112" cy="95" r="2.6"/></g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ZERO EFFECT</text>
+</svg>

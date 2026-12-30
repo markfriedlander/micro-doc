@@ -1,0 +1,219 @@
+{
+  "id": "MD000172",
+  "subject": {
+    "title": "Discovery of Fossil Fuels as Energy Source (coal, oil, gas)",
+    "canon_ref": "canon.txt:1258"
+  },
+  "kind": "moment",
+  "category": "Nature",
+  "date": {
+    "display": "1859",
+    "kind": "event",
+    "start": 1859,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "From skimming to drilling",
+  "turn": "Why send a railroad conductor to look for oil?",
+  "body": "Coal had been burned since antiquity. Oil near Titusville, Pennsylvania, was still skimmed from creeks and seeps. Then investors sent Edwin Drake to drill for it, as others drilled for salt. On August 27, 1859, he struck oil 69 feet down. Pennsylvania calls it the first successful commercial oil well.",
+  "story": [
+    {
+      "label": "The free pass",
+      "text": "New Haven, Connecticut, 1857. Investors hoping to sell oil for lamps want someone to inspect the seep near Titusville. Edwin Drake is out of work and staying in the same hotel. He gets the job, writes the oil historian Samuel Pees, because his old railroad jobs left him a free pass.\n\nTo impress the locals, the banker James Townsend sends letters ahead, addressed to “Colonel” Drake. He was no colonel."
+    },
+    {
+      "label": "The slow letter",
+      "text": "August 1859. The company’s money is gone, and people call the well Drake’s Folly. Townsend mails a last payment with an order: pay the bills, close up, come home.\n\nOn Saturday the 27th the drill slips into a crevice. On Sunday the driller, “Uncle Billy” Smith, lowers a rolled bit of tin gutter on a string and brings up oil.\n\nOn Monday, as Daniel Yergin tells it, the letter arrives."
+    }
+  ],
+  "meaning": "They were after lamp oil. For its first forty years, Yergin writes, the industry mainly served lamps. Without this chain of events, and “more willpower than reason,” he thinks America’s might have begun ten, twenty or thirty years later.",
+  "closing": "Sixty-nine feet down, America’s oil industry began.",
+  "related": [
+    {
+      "id": "MD000449",
+      "why": "Azerbaijan dates its own first industrial oil well to 1846, thirteen years before Drake’s."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "environmental-movement",
+      "name": "The Environmental Movement"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The first oil from the well, by way of a gutter and a washtub (Samuel Pees)",
+      "url": "https://petroleumhistory.org/OilHistory/pages/drake/firstproduction.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Drake’s Rock Oil, by Daniel Yergin (Winter 2010)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/drakes-rock-oil",
+      "accessed": "2026-12-28",
+      "supports": "Body and headline: before drilling, oil near Titusville was skimmed off creeks or wrung from rags"
+    },
+    {
+      "title": "Fossil Energy Study Guide: Coal",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/prod/files/Elem_Coal_Studyguide.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: coal had been burned since antiquity"
+    },
+    {
+      "title": "Drake’s Well",
+      "publisher": "Samuel T. Pees, Oil History (petroleumhistory.org)",
+      "url": "https://petroleumhistory.org/OilHistory/pages/drake/drakewell.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: drilling was the investors’ instruction, not Drake’s own idea"
+    },
+    {
+      "title": "#40 Drake Oil Well",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/about-asme/engineering-history/landmarks/40-drake-oil-well",
+      "accessed": "2026-12-28",
+      "supports": "Body: salt-well drilling techniques"
+    },
+    {
+      "title": "#40 Drake Oil Well",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/about-asme/engineering-history/landmarks/40-drake-oil-well",
+      "accessed": "2026-12-28",
+      "supports": "Date, body, closing and drawing: oil struck 69 feet down on August 27, 1859"
+    },
+    {
+      "title": "Drake Well Museum",
+      "publisher": "Pennsylvania Historical & Museum Commission",
+      "url": "https://www.pa.gov/en/agencies/phmc/historic-sites-and-museums/pahistory2go/drake-well-museum.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: called the first successful commercial oil well"
+    },
+    {
+      "title": "Drake’s First Visit to Titusville",
+      "publisher": "Samuel T. Pees, Oil History (petroleumhistory.org)",
+      "url": "https://petroleumhistory.org/OilHistory/pages/drake/firstvisit.html",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The free pass: 1857, the same New Haven hotel, out of work"
+    },
+    {
+      "title": "Drake’s First Visit to Titusville",
+      "publisher": "Samuel T. Pees, Oil History (petroleumhistory.org)",
+      "url": "https://petroleumhistory.org/OilHistory/pages/drake/firstvisit.html",
+      "accessed": "2026-12-28",
+      "supports": "The free pass: hired because he had a free railway pass from his earlier jobs; December 1857"
+    },
+    {
+      "title": "Drake’s Rock Oil, by Daniel Yergin (Winter 2010)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/drakes-rock-oil",
+      "accessed": "2026-12-28",
+      "supports": "The free pass and meaning: the hoped-for product was lamp fuel"
+    },
+    {
+      "title": "Drake’s Rock Oil, by Daniel Yergin (Winter 2010)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/drakes-rock-oil",
+      "accessed": "2026-12-28",
+      "supports": "The free pass: letters to “Colonel” Drake; he was not one"
+    },
+    {
+      "title": "Drake’s Well",
+      "publisher": "Samuel T. Pees, Oil History (petroleumhistory.org)",
+      "url": "https://petroleumhistory.org/OilHistory/pages/drake/drakewell.html",
+      "accessed": "2026-12-28",
+      "supports": "The slow letter: the company’s money had run out"
+    },
+    {
+      "title": "Drake’s Well",
+      "publisher": "Samuel T. Pees, Oil History (petroleumhistory.org)",
+      "url": "https://petroleumhistory.org/OilHistory/pages/drake/drakewell.html",
+      "accessed": "2026-12-28",
+      "supports": "The slow letter: people called it Drake’s Folly"
+    },
+    {
+      "title": "Drake’s Rock Oil, by Daniel Yergin (Winter 2010)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/drakes-rock-oil",
+      "accessed": "2026-12-28",
+      "supports": "The slow letter: Townsend’s last payment and his order to close up"
+    },
+    {
+      "title": "Drake’s Well",
+      "publisher": "Samuel T. Pees, Oil History (petroleumhistory.org)",
+      "url": "https://petroleumhistory.org/OilHistory/pages/drake/drakewell.html",
+      "accessed": "2026-12-28",
+      "supports": "The slow letter: the bit slipped into a crevice"
+    },
+    {
+      "title": "First Production",
+      "publisher": "Samuel T. Pees, Oil History (petroleumhistory.org)",
+      "url": "https://petroleumhistory.org/OilHistory/pages/drake/firstproduction.html",
+      "accessed": "2026-12-28",
+      "supports": "The slow letter: Sunday, and the tin spout on a string"
+    },
+    {
+      "title": "Drake’s Rock Oil, by Daniel Yergin (Winter 2010)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/drakes-rock-oil",
+      "accessed": "2026-12-28",
+      "supports": "The slow letter: Monday, the order arrives"
+    },
+    {
+      "title": "Drake’s Rock Oil, by Daniel Yergin (Winter 2010)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/drakes-rock-oil",
+      "accessed": "2026-12-28",
+      "supports": "Closing and meaning: what began here was the American oil industry"
+    },
+    {
+      "title": "Drake’s Rock Oil, by Daniel Yergin (Winter 2010)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/drakes-rock-oil",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the first forty years served lamps"
+    },
+    {
+      "title": "Drake’s Rock Oil, by Daniel Yergin (Winter 2010)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/drakes-rock-oil",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: it might have come 10, 20 or 30 years later"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000172.jpg",
+    "render": "original",
+    "description": "Replica engine house and derrick of the Drake Well, Drake Well Museum, Titusville, Pennsylvania",
+    "creator": "Niagara",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Drake_Well,_June_2012.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Drake_Well%2C_June_2012.jpg",
+    "license": "CC BY-SA 3.0 (per Wikimedia Commons file page)",
+    "credit": "Photo: Niagara, Wikimedia Commons, CC BY-SA 3.0.",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled via Wikimedia thumbnail and sips to at most 2000 px long edge (JPEG quality 85); no crop",
+    "restrictions": "Attribution and share-alike required if redistributed.",
+    "sha256": "0747165d4ebaa7bc57a9030f31d3fd2cc90c085149949befe7914f4866af9d61",
+    "bytes": 1193655,
+    "width": 1920,
+    "height": 1440
+  },
+  "drawing": {
+    "file": "MD000172-drawing.svg",
+    "description": "A wooden derrick on the ground line, its pipe running down below ground, and an arrow beside the pipe measuring the hole: sixty-nine feet"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

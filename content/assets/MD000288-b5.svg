@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 35h50v60H15zM75 35h50v60H75zM135 35h50v60H135z"/>
+    <path d="M67.5 62l3 3-3 3M127.5 62l3 3-3 3" stroke-width="1.2"/>
+    <circle cx="40" cy="75" r="7"/>
+    <path d="M36 35l6 9-5 8 6 8-3 8"/>
+    <circle cx="100" cy="75" r="5.5"/>
+    <path d="M96 35l6 9-5 8 6 8-3 9.5"/>
+    <path d="M96 22q-3 5 0 7q3-2 0-7z" fill="currentColor" stroke-width="1"/>
+    <path d="M102 41v0M98.5 51v0M102.5 60v0" stroke-width="2.4"/>
+    <circle cx="160" cy="75" r="4.2"/>
+    <path d="M156 35l6 9-5 8 6 8-3 10.8" stroke-width="2.5"/>
+  </g>
+  <text x="100" y="116" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">CRACK · WATER · SEALED</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-dasharray="3 3.5" stroke-width="1.1">
+      <path d="M58 84C59 54 64 34 70 22c6 12 11 32 12 62"/>
+      <path d="M88 76C89 44 94 22 100 8c6 14 11 36 12 68"/>
+      <path d="M118 84c1-30 6-50 12-62 6 12 11 32 12 62"/>
+    </g>
+    <path d="M58 84l6 5 6-7 6 6 6-4M88 76l7 7 5-6 6 5 6-6M118 84l5-5 7 8 6-6 6 3"/>
+    <path d="M58 84c-1 12-2 24-2 38M82 84c1 12 2 24 2 38M88 76c-1 16-2 30-2 46M112 76c1 16 2 30 2 46M118 84c-1 12-2 24-2 38M142 84c1 12 2 24 2 38"/>
+    <path d="M67 98v10M73 98v10M97 94v12M103 94v12M127 98v10M133 98v10"/>
+    <path d="M22 122h156"/>
+    <path d="M30 122l5-9 8 3 3 6zM150 122l3-8 9-3 4 11zM168 122l4-5 5 5M46 113l5-4 1 7zM158 106l6-3 2 6z"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FROM THE PIECES</text>
+</svg>

@@ -1,0 +1,427 @@
+{
+  "id": "MD000768",
+  "subject": {
+    "title": "Hiroshima & Nagasaki Atomic Bombings (1945)",
+    "canon_ref": "canon.txt:1027"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1945",
+    "kind": "event",
+    "start": 1945,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "She was 13, in Hiroshima. He was 13, in Nagasaki.",
+  "turn": "They lived to tell it. The argument over why has never ended.",
+  "body": "In August 1945 the United States dropped atomic bombs on two Japanese cities, Hiroshima and then, three days later, Nagasaki. Estimates of the dead run from about 110,000 to 210,000. Setsuko Thurlow and Terumi Tanaka lived. Each would one day stand in Oslo and describe that morning.",
+  "story": [
+    {
+      "label": "One order",
+      "text": "25 July 1945. An order goes to the general commanding America’s bombers in the Pacific. Drop the first “special bomb” after about 3 August, as soon as the weather allows, on one of four cities: Hiroshima, Kokura, Niigata or Nagasaki.\n\nMore bombs are to follow “as soon as made ready.” The second will need no further order."
+    },
+    {
+      "label": "Hiroshima",
+      "text": "6 August, 8:15 in the morning. Setsuko Thurlow sees “a blinding bluish-white flash.” She comes to in the dark, pinned under a fallen building, hearing classmates call faintly for their mothers.\n\nHands touch her shoulder. “See the light coming through that opening?” a man says. “Crawl towards it.” She gets out. Most of her classmates in that building burn to death.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000768-b2.jpg",
+        "description": "Setsuko Thurlow in old age, speaking at a meeting in Geneva in 2016: dark hair, white blouse, both hands raised as she makes a point.",
+        "creator": "TimMilesWright",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Setsuko_Thurlow_(Hiroshima_survivor).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Setsuko_Thurlow_%28Hiroshima_survivor%29.jpg",
+        "license": "CC0",
+        "credit": "TimMilesWright, CC0, via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Downscaled from 4096 × 2730 to 1600 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "e5ad126b81721d46f34dd6b0b340f2ce5614b689f298e8e062314cf283d81c5f",
+        "width": 1600,
+        "height": 1066,
+        "bytes": 215557
+      }
+    },
+    {
+      "label": "Nagasaki",
+      "text": "9 August. The bomber makes for Kokura, but smoke and haze hide it. It turns to its second target, Nagasaki, where the bomb explodes at 11:02.\n\nTerumi Tanaka is at home, about three kilometers from ground zero. He wakes beneath a glass door that hasn’t broken. Three days later he walks in with his mother to look for his aunts. The bomb killed five of his relatives.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000768-b3.jpg",
+        "description": "Terumi Tanaka in old age, white-haired and in a white shirt, speaking at a lectern hung with strings of folded paper cranes, Hiroshima, 2011.",
+        "creator": "TimMilesWright",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Terumi_Tanaka_(Nagasaki_survivor).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Terumi_Tanaka_%28Nagasaki_survivor%29.jpg",
+        "license": "CC0",
+        "credit": "TimMilesWright, CC0, via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Downscaled from 5184 × 3456 to 1600 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "ba0a6d4e463dae7af06d7cdad2452dcf73bbcf9f6d51b265228eb4318319ee22",
+        "width": 1600,
+        "height": 1066,
+        "bytes": 266491
+      }
+    },
+    {
+      "label": "The halt",
+      "text": "On 10 August Japan offered to surrender, if the emperor could stay. A third bomb was nearly ready. President Truman ordered the atomic attacks halted while talks went on.\n\nHenry Wallace’s diary has Truman telling the cabinet that “the thought of wiping out another 100,000 people was too horrible.” He didn’t like the idea of killing “all those kids.” On 15 August the emperor announced surrender by radio."
+    },
+    {
+      "label": "The count",
+      "text": "No one knows how many died. The historian Alex Wellerstein finds that the credible estimates gather around two totals.\n\nAmerican military estimates of the 1940s: about 70,000 in Hiroshima and 40,000 in Nagasaki. A 1970s re-estimate by anti-nuclear scientists, led largely from Japan: about 140,000 and 70,000. He finds no evidence that either was dishonest. In Hiroshima, by both counts, most died on the day itself."
+    },
+    {
+      "label": "The argument",
+      "text": "Henry Stimson, secretary of war, called it “our least abhorrent choice.” In 1947 he recalled being told an invasion might mean over a million American casualties, a figure historians dispute. Many historians agree the bombs were needed, and saved Japanese and American lives.\n\nOthers argue Japan would have surrendered anyway, as a US survey judged in 1946. The historian Tsuyoshi Hasegawa argues the Soviet attack, hours before Nagasaki, mattered more."
+    }
+  ],
+  "meaning": "Thurlow gave a Nobel Peace lecture in Oslo in 2017, Tanaka in 2024. By then, he said, the survivors’ average age was 85. In ten years there might be only a handful left who could speak of it firsthand.",
+  "closing": "What does an argument about numbers owe to the people inside them?",
+  "related": [
+    {
+      "id": "MD000685",
+      "why": "The physicist who imagined the chain reaction, then tried to stop the bomb being used on Japan without a chance to surrender"
+    },
+    {
+      "id": "MD000274",
+      "why": "The city that was first on the target list, and was taken off it"
+    },
+    {
+      "id": "MD000739",
+      "why": "The attack that brought the United States into the war with Japan"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Setsuko Thurlow’s Nobel lecture, 2017",
+      "url": "https://www.nobelprize.org/prizes/peace/2017/ican/lecture/"
+    },
+    {
+      "kind": "read",
+      "title": "Terumi Tanaka’s Nobel lecture, 2024",
+      "url": "https://www.nobelprize.org/prizes/peace/2024/nihon-hidankyo/lecture/"
+    },
+    {
+      "kind": "read",
+      "title": "Counting the dead at Hiroshima and Nagasaki, by Alex Wellerstein",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nobel Lecture 2017, by Beatrice Fihn and Setsuko Thurlow for ICAN",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2017/ican/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Headline and Hiroshima: 13 years old"
+    },
+    {
+      "title": "Nobel Lecture 2017, by Beatrice Fihn and Setsuko Thurlow for ICAN",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2017/ican/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Hiroshima: the flash at 8:15"
+    },
+    {
+      "title": "Nobel Lecture 2017, by Beatrice Fihn and Setsuko Thurlow for ICAN",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2017/ican/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Hiroshima: pinned, her classmates’ cries"
+    },
+    {
+      "title": "Nobel Lecture 2017, by Beatrice Fihn and Setsuko Thurlow for ICAN",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2017/ican/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Hiroshima: the man’s words"
+    },
+    {
+      "title": "Nobel Lecture 2017, by Beatrice Fihn and Setsuko Thurlow for ICAN",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2017/ican/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Hiroshima: her classmates"
+    },
+    {
+      "title": "Nobel Lecture 2017, by Beatrice Fihn and Setsuko Thurlow for ICAN",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2017/ican/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Cover and Meaning: the 2017 lecture in Oslo"
+    },
+    {
+      "title": "Nobel Prize lecture 2024, by Terumi Tanaka for Nihon Hidankyo",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2024/nihon-hidankyo/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Headline and Nagasaki: 13, three kilometers away"
+    },
+    {
+      "title": "Nobel Prize lecture 2024, by Terumi Tanaka for Nihon Hidankyo",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2024/nihon-hidankyo/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Nagasaki: under the glass door"
+    },
+    {
+      "title": "Nobel Prize lecture 2024, by Terumi Tanaka for Nihon Hidankyo",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2024/nihon-hidankyo/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Nagasaki: three days later"
+    },
+    {
+      "title": "Nobel Prize lecture 2024, by Terumi Tanaka for Nihon Hidankyo",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2024/nihon-hidankyo/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Nagasaki: with his mother"
+    },
+    {
+      "title": "Nobel Prize lecture 2024, by Terumi Tanaka for Nihon Hidankyo",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2024/nihon-hidankyo/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Nagasaki: five relatives"
+    },
+    {
+      "title": "Nobel Prize lecture 2024, by Terumi Tanaka for Nihon Hidankyo",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2024/nihon-hidankyo/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Cover and Meaning: the 2024 lecture in Oslo"
+    },
+    {
+      "title": "Nobel Prize lecture 2024, by Terumi Tanaka for Nihon Hidankyo",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/peace/2024/nihon-hidankyo/lecture/",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: average age, ten years"
+    },
+    {
+      "title": "Order to Drop the Atomic Bomb",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Resources/order_drop.htm",
+      "accessed": "2026-12-28",
+      "supports": "One order: the first bomb"
+    },
+    {
+      "title": "Order to Drop the Atomic Bomb",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Resources/order_drop.htm",
+      "accessed": "2026-12-28",
+      "supports": "One order: who gave it to whom"
+    },
+    {
+      "title": "Order to Drop the Atomic Bomb",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Resources/order_drop.htm",
+      "accessed": "2026-12-28",
+      "supports": "One order: more to follow"
+    },
+    {
+      "title": "The Atomic Bombing of Nagasaki, August 9, 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/nagasaki.htm",
+      "accessed": "2026-12-28",
+      "supports": "One order: no new decision for the second bomb"
+    },
+    {
+      "title": "The Atomic Bombing of Nagasaki, August 9, 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/nagasaki.htm",
+      "accessed": "2026-12-28",
+      "supports": "Nagasaki: Kokura hidden"
+    },
+    {
+      "title": "The Atomic Bombing of Nagasaki, August 9, 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/nagasaki.htm",
+      "accessed": "2026-12-28",
+      "supports": "Nagasaki: 11:02"
+    },
+    {
+      "title": "Japan Surrenders, August 10-15, 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/surrender.htm",
+      "accessed": "2026-12-28",
+      "supports": "The halt: Japan’s offer"
+    },
+    {
+      "title": "Japan Surrenders, August 10-15, 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/surrender.htm",
+      "accessed": "2026-12-28",
+      "supports": "The halt: the next bomb"
+    },
+    {
+      "title": "Japan Surrenders, August 10-15, 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/surrender.htm",
+      "accessed": "2026-12-28",
+      "supports": "The halt: Truman stops the attacks"
+    },
+    {
+      "title": "Diary entry, Friday, August 10, 1945, Henry Wallace diary (scan of the typed page)",
+      "publisher": "National Security Archive, George Washington University",
+      "url": "https://nsarchive.gwu.edu/sites/default/files/documents/rdl56b-89y7n/78.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The halt: Wallace’s report of Truman’s words"
+    },
+    {
+      "title": "Diary Entry, Friday, August 10, 1945, Henry Wallace Diary",
+      "publisher": "National Security Archive, George Washington University",
+      "url": "https://nsarchive.gwu.edu/document/28435-document-78-diary-entry-friday-august-10-1945-henry-wallace-diary",
+      "accessed": "2026-12-28",
+      "supports": "The halt: the diary describes that day’s cabinet"
+    },
+    {
+      "title": "Japan Surrenders, August 10-15, 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/surrender.htm",
+      "accessed": "2026-12-28",
+      "supports": "The halt: 15 August"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki, by Alex Wellerstein",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-28",
+      "supports": "The count: unknowable"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki, by Alex Wellerstein",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-28",
+      "supports": "Cover and The count: the low and high totals"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki, by Alex Wellerstein",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-28",
+      "supports": "The count: the figures by city and who made them"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki, by Alex Wellerstein",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-28",
+      "supports": "The count: the 1970s re-estimate"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki, by Alex Wellerstein",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-28",
+      "supports": "The count: no dishonesty"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki, by Alex Wellerstein",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-28",
+      "supports": "The count: most on the day itself, in Hiroshima, by both estimates"
+    },
+    {
+      "title": "Stimson: “Why We Used the Atomic Bomb” (1947)",
+      "publisher": "American Heritage",
+      "url": "https://americanheritage.com/stimson-why-we-used-atomic-bomb",
+      "accessed": "2026-12-28",
+      "supports": "The argument: Stimson’s phrase"
+    },
+    {
+      "title": "Stimson: “Why We Used the Atomic Bomb” (1947)",
+      "publisher": "American Heritage",
+      "url": "https://americanheritage.com/stimson-why-we-used-atomic-bomb",
+      "accessed": "2026-12-28",
+      "supports": "The argument: the forecast he said he was given"
+    },
+    {
+      "title": "Debate over the Japanese Surrender",
+      "publisher": "National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/debate-over-japanese-surrender",
+      "accessed": "2026-12-28",
+      "supports": "The argument: historians dispute the figure"
+    },
+    {
+      "title": "Potsdam and the Final Decision to Bomb, July 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/potsdam_decision.htm",
+      "accessed": "2026-12-28",
+      "supports": "The argument: the case that it was needed"
+    },
+    {
+      "title": "Potsdam and the Final Decision to Bomb, July 1945",
+      "publisher": "US Department of Energy, The Manhattan Project: an interactive history",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/potsdam_decision.htm",
+      "accessed": "2026-12-28",
+      "supports": "The argument: the case that it was not"
+    },
+    {
+      "title": "United States Strategic Bombing Survey: Summary Report (Pacific War), 1946",
+      "publisher": "HyperWar, ibiblio",
+      "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Summary.html",
+      "accessed": "2026-12-28",
+      "supports": "The argument: the 1946 survey"
+    },
+    {
+      "title": "The Atomic Bombs and the Soviet Invasion: What Drove Japan’s Decision to Surrender?, by Tsuyoshi Hasegawa",
+      "publisher": "The Asia-Pacific Journal, Cambridge University Press",
+      "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/0E9580B3E03434472A15432EB6D8AE05/S1557466007021742a.pdf/the-atomic-bombs-and-the-soviet-invasion-what-drove-japans-decision-to-surrender.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The argument: Hasegawa"
+    },
+    {
+      "title": "Debate over the Japanese Surrender",
+      "publisher": "National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/debate-over-japanese-surrender",
+      "accessed": "2026-12-28",
+      "supports": "The argument: the Soviet attack came hours before Nagasaki"
+    },
+    {
+      "title": "Debate over the Japanese Surrender",
+      "publisher": "National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/debate-over-japanese-surrender",
+      "accessed": "2026-12-28",
+      "supports": "Turn: the argument is still open"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000768.jpg",
+    "render": "original",
+    "description": "The Atomic Bomb Dome in Hiroshima, kept as the blast left it: broken brick walls under the bare iron ribs of a dome, against a blue sky.",
+    "creator": "Balon Greyjoy",
+    "source_page": "https://commons.wikimedia.org/wiki/File:20190317_Atomic_Bomb_Dome-1.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/20190317_Atomic_Bomb_Dome-1.jpg",
+    "license": "CC0",
+    "credit": "Balon Greyjoy, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 5760 × 3840 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "397193e9aa796d8690ad6dc2898ffef79d61b005ae38c125910756de796a31e7",
+    "width": 2000,
+    "height": 1333,
+    "bytes": 780737
+  },
+  "drawing": {
+    "file": "MD000768-drawing.svg",
+    "description": "Two clocks side by side, stopped at 8:15 and at 11:02. Under the first stands a small girl, under the second a small boy. Label: TWO MORNINGS."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "format": 2,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
+}

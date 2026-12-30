@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 112H180"/>
+    <path d="M44 112V46H58V112M142 112V46H156V112"/>
+    <path d="M42 46H60M140 46H158"/>
+    <path d="M58 60H100M58 108H100M100 60V108M142 60H100M142 108H100"/>
+    <path d="M58 60C72 50 86 50 100 58C114 50 128 50 142 60" stroke-width="1"/>
+    <path d="M66 58V108M74 56V108M82 55V108M90 55V108M110 55V108M118 55V108M126 56V108M134 58V108" stroke-width="1"/>
+    <circle cx="79" cy="84" r="5" stroke-width="1"/>
+    <circle cx="121" cy="84" r="5" stroke-width="1"/>
+    <path d="M30 46c-8-2-10-14-2-18c2-10 16-10 18-2" stroke-width="1"/>
+    <path d="M160 40c6-12 22-10 22 2c6 4 2 14-6 12" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STRAWBERRY FIELD</text>
+</svg>

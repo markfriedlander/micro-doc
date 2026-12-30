@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 118V54L100 14L170 54V118"/>
+    <path d="M18 118H182"/>
+    <path d="M78 84H122M82 84V118M118 84V118"/>
+    <path d="M52 66V118M52 94H70V118"/>
+    <circle cx="63" cy="66" r="5"/>
+    <path d="M62 71C57 76 57 86 58 94M60 79L80 82M58 94H77V117"/>
+    <path d="M148 66V118M148 94H130V118" stroke-dasharray="3 3.500"/>
+    <path d="M100 84V77" stroke-width="1.2"/>
+    <path d="M100 77C97 74 98.500 71 100 68C101.500 71 103 74 100 77Z" fill="currentColor" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="137" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.5">WHO MAY ASK?</text>
+</svg>

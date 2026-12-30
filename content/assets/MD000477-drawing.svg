@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 22h70v86H58z" stroke-width="1"/>
+    <path d="M64 28h70v86H64z" stroke-width="1"/>
+    <path d="M70 34h70v86H70z"/>
+    <path d="M80 46h48M80 56h44M80 66h48M80 76h38" stroke-width="0.8"/>
+    <path d="M78 46l4-3 4 6 4-6 4 6 4-6 4 6 4-6 4 6 4-6 4 6 4-6 4 6 2-2" stroke-width="1"/>
+    <path d="M78 56l4-3 4 6 4-6 4 6 4-6 4 6 4-6 4 6 4-6 4 6 4-6 2-1" stroke-width="1"/>
+    <path d="M78 66l4-3 4 6 4-6 4 6 4-6 4 6 4-6 4 6 4-6 4 6 4-6 4 6 2-2" stroke-width="1"/>
+    <path d="M78 76l4-3 4 6 4-6 4 6 4-6 4 6 4-6 4 6 4-6 4 6 2-2" stroke-width="1"/>
+    <path d="M80 96h22"/>
+    <circle cx="104.5" cy="96" r="0.9" fill="currentColor"/>
+  </g>
+  <text x="105" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE LAST PAGE</text>
+</svg>

@@ -1,0 +1,249 @@
+{
+  "id": "MD000747",
+  "subject": {
+    "title": "A Clockwork Orange (1971)",
+    "canon_ref": "canon.txt:535"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1971",
+    "kind": "released",
+    "start": 1971,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Wendy Carlos taught a machine to sing Beethoven.",
+  "turn": "Everyone hated it. So where did a singing synthesizer belong?",
+  "body": "In Stanley Kubrick’s film *A Clockwork Orange* (1971), Beethoven’s Ninth is sung through a machine that turns a voice into electronic signals. Wendy Carlos and her producer, Rachel Elkind, had made the main sung parts nearly a year before they worked with Kubrick. At first, she recalled, everyone hated it.",
+  "story": [
+    {
+      "label": "Turn it off",
+      "text": "Carlos first tried a voice-coding machine in the Bell Labs pavilion at the New York World’s Fair of 1964–65, and was hooked. Later she worked out how to make one sing, and she and Elkind gave it the choral movement of Beethoven’s Ninth. Most of the voices inside it are Elkind’s.\n\n“The first reactions were unanimous,” Carlos wrote. “Everyone hated it!” A synthesizer that played was bad enough."
+    },
+    {
+      "label": "The introduction",
+      "text": "Elkind felt the piece needed an introduction, to ease listeners in. Carlos was about three and a half minutes into writing one when a friend gave her a paperback: Anthony Burgess’s novel *A Clockwork Orange*.\n\nHer new music, she felt, already caught its opening scenes. It grew into *Timesteps*, a kind of musical poem on the book. Then the same friend sent a newspaper clipping. Stanley Kubrick was filming it."
+    },
+    {
+      "label": "Airmail",
+      "text": "By the time *Timesteps* was finished, so was the filming. Carlos and Elkind airmailed Kubrick both pieces and waited. He asked them to come to London.\n\nHe took the Beethoven and part of *Timesteps*, and set the pair to work on more. The film’s title theme is theirs too: music Henry Purcell wrote for the funeral of Queen Mary, remade on a synthesizer."
+    }
+  ],
+  "meaning": "Burgess said his title joined “the organic, the lively, the sweet” to “the mechanical, the cold, the disciplined.” One reading: Carlos’s choir does the same thing in sound, a living voice inside a machine.",
+  "closing": "When the machine sings Beethoven, what in it still sounds human to you?",
+  "related": [
+    {
+      "id": "MD000191",
+      "why": "The novel Carlos was handed while she was writing Timesteps."
+    },
+    {
+      "id": "MD000198",
+      "why": "A computer voice again, this time reading a list on a rock album."
+    },
+    {
+      "id": "MD000032",
+      "why": "The film Kubrick made just before this one."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Wendy Carlos on the singing machine (its last notes give away part of 2001)",
+      "url": "https://www.wendycarlos.com/vocoders.html"
+    },
+    {
+      "kind": "read",
+      "title": "Classic Tracks: the March from A Clockwork Orange (Mix; describes a key scene)",
+      "url": "https://www.mixonline.com/recording/classic-tracks-wendy-carlos-march-clockwork-orange-365222"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "Body, Turn it off: a spectrum follower turns speech into electronic signals; the choral movement of the Ninth chosen"
+    },
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "The introduction: Elkind felt the Beethoven needed an introduction to ease the listener in"
+    },
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "The introduction: three and a half minutes in, a friend gave her the paperback"
+    },
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "The introduction: the music seemed to catch the book’s opening scenes"
+    },
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "The introduction: a kind of musical poem on the book"
+    },
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "The introduction: the friend’s clipping that Kubrick had begun production"
+    },
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "Airmail: filming finished, Timesteps finished"
+    },
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "Airmail: both pieces airmailed; the request to come to London"
+    },
+    {
+      "title": "A Clockwork Orange: complete original score (liner notes)",
+      "publisher": "Wendy Carlos (official site)",
+      "url": "https://www.wendycarlos.com/+wcco.html",
+      "accessed": "2026-12-28",
+      "supports": "Airmail: only part of Timesteps used in the film"
+    },
+    {
+      "title": "Vocoder Questions, with Wendy Carlos’s replies",
+      "publisher": "Wendy Carlos (official site), interview by Kurt B. Reighley",
+      "url": "https://www.wendycarlos.com/vocoders.html",
+      "accessed": "2026-12-28",
+      "supports": "Turn it off: first tried at the World’s Fair, Bell Labs pavilion; hooked"
+    },
+    {
+      "title": "Vocoder Questions, with Wendy Carlos’s replies",
+      "publisher": "Wendy Carlos (official site), interview by Kurt B. Reighley",
+      "url": "https://www.wendycarlos.com/vocoders.html",
+      "accessed": "2026-12-28",
+      "supports": "Headline, Turn it off: she worked out how to make it sing"
+    },
+    {
+      "title": "Vocoder Questions, with Wendy Carlos’s replies",
+      "publisher": "Wendy Carlos (official site), interview by Kurt B. Reighley",
+      "url": "https://www.wendycarlos.com/vocoders.html",
+      "accessed": "2026-12-28",
+      "supports": "Turn, body, Turn it off: everyone hated it; a playing synth was bad enough"
+    },
+    {
+      "title": "Vocoder Questions, with Wendy Carlos’s replies",
+      "publisher": "Wendy Carlos (official site), interview by Kurt B. Reighley",
+      "url": "https://www.wendycarlos.com/vocoders.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: the main sung parts made nearly a year before working with Kubrick"
+    },
+    {
+      "title": "Classic Tracks: Wendy Carlos’ “March from ‘A Clockwork Orange’”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-wendy-carlos-march-clockwork-orange-365222",
+      "accessed": "2026-12-28",
+      "supports": "Headline, Turn it off: Carlos and Elkind gave the machine the choral movement of the Ninth"
+    },
+    {
+      "title": "Classic Tracks: Wendy Carlos’ “March from ‘A Clockwork Orange’”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-wendy-carlos-march-clockwork-orange-365222",
+      "accessed": "2026-12-28",
+      "supports": "Turn it off: most of the vocalizations are Elkind’s"
+    },
+    {
+      "title": "Classic Tracks: Wendy Carlos’ “March from ‘A Clockwork Orange’”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-wendy-carlos-march-clockwork-orange-365222",
+      "accessed": "2026-12-28",
+      "supports": "Airmail: he used both pieces and had the pair synthesize more"
+    },
+    {
+      "title": "Wendy Carlos, Stanley Kubrick, and A Clockwork Orange",
+      "publisher": "Electronic Sound, by Mark Roland",
+      "url": "https://www.electronicsound.co.uk/features/long-reads/wendy-carlos-stanley-kubrick-and-a-clockwork-orange/",
+      "accessed": "2026-12-28",
+      "supports": "Airmail: the title theme, a synthesized Purcell"
+    },
+    {
+      "title": "The Clockwork Collection: the music of Wendy Carlos and A Clockwork Orange",
+      "publisher": "International Anthony Burgess Foundation",
+      "url": "https://anthonyburgess.org/?p=13820",
+      "accessed": "2026-12-28",
+      "supports": "Body: the 1971 film is Kubrick’s adaptation; hired after hearing the two pieces"
+    },
+    {
+      "title": "The Clockwork Collection: the music of Wendy Carlos and A Clockwork Orange",
+      "publisher": "International Anthony Burgess Foundation",
+      "url": "https://anthonyburgess.org/?p=13820",
+      "accessed": "2026-12-28",
+      "supports": "Body: the film’s first release in 1971"
+    },
+    {
+      "title": "A Clockwork Orange",
+      "publisher": "International Anthony Burgess Foundation",
+      "url": "https://www.anthonyburgess.org/?p=180",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: Burgess on his title"
+    },
+    {
+      "title": "Classic Tracks: Wendy Carlos’ “March from ‘A Clockwork Orange’”",
+      "publisher": "Mix, by Blair Jackson",
+      "url": "https://www.mixonline.com/recording/classic-tracks-wendy-carlos-march-clockwork-orange-365222",
+      "accessed": "2026-12-28",
+      "supports": "Related: Kubrick’s next film after 2001"
+    },
+    {
+      "title": "A Clockwork Orange Movie Poster",
+      "publisher": "IMP Awards",
+      "url": "https://www.impawards.com/1971/clockwork_orange.html",
+      "accessed": "2026-12-28",
+      "supports": "Image: who designed and illustrated the poster"
+    }
+  ],
+  "experience": [
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=T54uZPI4Z8A",
+      "label": "Watch the trailer"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://en.wikipedia.org/wiki/File:A_Clockwork_Orange_(1971).png",
+    "description": "The 1971 poster for A Clockwork Orange, designed by Bill Gold and illustrated by Philip Castle.",
+    "creator": "Bill Gold (design), Philip Castle (illustration)",
+    "credit": "Warner Bros.; poster shown on Wikipedia",
+    "accessed": "2026-12-28",
+    "restrictions": "In copyright; linked, not kept."
+  },
+  "drawing": {
+    "file": "MD000747-drawing.svg",
+    "description": "A round singing face on the left sends a smooth wave into a bank of ten upright bars; a stepped wave comes out, and on the right the same face is singing, drawn all in squares. Labelled VOICE IN, MACHINE OUT."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

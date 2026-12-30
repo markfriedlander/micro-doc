@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 58H24V90H16Z"/>
+    <path d="M24 62L36 52V96L24 86"/>
+    <path d="M184 58H176V90H184Z"/>
+    <path d="M176 62L164 52V96L176 86"/>
+    <path d="M42 62C66 62 78 78 98 72S124 62 146 66"/>
+    <path d="M42 70C64 72 82 62 100 70S126 80 142 76"/>
+    <path d="M42 78C66 78 80 86 100 80S124 70 146 74"/>
+    <path d="M42 86C66 86 84 76 102 84S128 88 144 84"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3">
+    <path d="M158 63C136 63 120 74 100 68S74 60 56 66"/>
+    <path d="M158 71C134 70 118 80 100 76S74 68 58 74"/>
+    <path d="M158 79C136 80 120 70 100 74S76 84 54 80"/>
+    <path d="M158 87C134 86 118 78 98 82S72 90 56 86"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO QUARTETS, ONE PIECE</text>
+</svg>

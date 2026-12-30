@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 65C38 42 62 22 96 20C132 18 160 36 161 62C162 92 138 110 102 111C66 112 42 92 40 65Z" stroke-width="1"/>
+    <path d="M60 64C60 48 76 35 99 34C124 33 142 45 142 63C142 83 125 96 101 97C77 98 60 84 60 64Z" stroke-width="0.7"/>
+    <path d="M82 64C82 56 89 50 100 50C112 50 120 56 120 64C120 73 112 80 101 80C90 80 82 73 82 64Z" stroke-width="0.7"/>
+    <path d="M22 65H180" stroke-width="0.8" stroke-dasharray="0.8 3"/>
+    <path d="M40 65C62 66 84 72 116 90" stroke-width="2.4"/>
+    <path d="M161 65C139 64 117 58 85 40" stroke-width="2.4"/>
+    <path d="M113.4 94.6L118.6 85.4M87.6 35.4L82.4 44.6" stroke-width="1.5"/>
+    <circle cx="40" cy="65" r="2.2" fill="currentColor"/>
+    <circle cx="161" cy="65" r="2.2" fill="currentColor"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">OFF THE LINE</text>
+</svg>

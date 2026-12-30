@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 18H186"/>
+    <path d="M128 18V22M176 18V22" stroke-width="2.200"/>
+    <path d="M124 21H180V100C176 104 172 98 168 101C163 105 160 99 155 102C150 105 146 99 141 101C136 104 130 98 124 102Z"/>
+    <path stroke-width="1" d="M150 48L146 38M154 50L160 40M148 56L138 58M157 56L166 60"/>
+    <path stroke-width="1.1" stroke-dasharray="1 5" d="M14 40H146"/>
+    <path stroke-width="1.1" stroke-dasharray="1 5" d="M146 56C128 58 108 64 92 74"/>
+    <g transform="translate(62 90) rotate(-30)">
+      <path d="M22 -9H-6C-16 -9 -24 -4 -28 0C-24 4 -16 9 -6 9H22Z"/>
+      <path d="M16 -9V9M-6 -9C-3 -4 -3 4 -6 9" stroke-width="1.1"/>
+    </g>
+  </g>
+  <text x="101" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IT CAME BACK</text>
+</svg>

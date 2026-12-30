@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 114h120M50 114V20h100v94"/>
+    <path d="M46 68h108M46 72h108"/>
+    <path d="M60 114V94a17 17 0 0 1 34 0v20M66 114V95a11 11 0 0 1 22 0v19"/>
+    <path d="M106 114V94a17 17 0 0 1 34 0v20M112 114V95a11 11 0 0 1 22 0v19"/>
+    <path d="M113 92h20M112 99h22M112 106h22M123 92v7M118 99v7M128 99v7M123 106v8" stroke-width="0.8"/>
+    <path d="M68 52V40a9 9 0 0 1 18 0v12zM62 52V40a15 15 0 0 1 30 0v12"/>
+    <path d="M114 52V40a9 9 0 0 1 18 0v12zM108 52V40a15 15 0 0 1 30 0v12"/>
+    <path d="M119 68l1-19M127 68l-1-19M119.300 64h7.400M119.500 60h7M119.700 56h6.600M119.900 52h6.200"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STATUS QUO</text>
+</svg>

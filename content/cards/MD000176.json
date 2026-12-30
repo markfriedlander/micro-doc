@@ -1,0 +1,322 @@
+{
+  "id": "MD000176",
+  "subject": {
+    "title": "The Iliad — Homer",
+    "canon_ref": "canon.txt:129"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "c. 700 BCE",
+    "kind": "created",
+    "start": -700,
+    "end": null,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "A few weeks in a ten-year war",
+  "turn": "It begins with a man’s anger. What could end it?",
+  "body": "The *Iliad* is not the whole story of the Trojan War. It covers about fifty days, and the Wooden Horse and the fall of Troy aren’t in it. Its first word is mēnis, anger: the anger of Achilles, after his commander, Agamemnon, damages his honor.",
+  "story": [
+    {
+      "label": "A father refused",
+      "text": "The poem opens with a father. Chryses, a priest, brings the Greeks a great ransom for his captive daughter. Agamemnon sends him roughly away.\n\nA plague follows. She has to go home, so Agamemnon takes Achilles’ captive, Briseis, instead. Achilles quits the war. Only the death of his dear comrade Patroclus brings him back, to kill the man who killed him: Hector, prince of Troy."
+    },
+    {
+      "label": "The hands",
+      "text": "Hector is dead. Each dawn Achilles drags the body around his friend’s tomb, until the gods order him to give it up.\n\nOne night Hector’s old father, Priam, slips in unseen. He clasps Achilles’ knees and kisses the “dread murderous hands that had slain so many of his sons.” Think of your father, he says.\n\nThe gods had asked for a body, not tears. Both men weep."
+    },
+    {
+      "label": "Twelve days",
+      "text": "They eat together. Then Achilles asks how many days the funeral will take, so that he can hold back the army.\n\nNine to mourn, says Priam. Burial on the tenth, a mound on the eleventh, “and on the twelfth, if there be need, we will fight.” Achilles agrees.\n\nThe poem ends with Hector’s funeral. The war isn’t over. The truce hasn’t run out."
+    }
+  ],
+  "closing": "Why would a war poem stop in the middle of a truce?",
+  "related": [
+    {
+      "id": "MD000011",
+      "why": "The other poem in Homer’s name: one of the Greeks tries to get home."
+    },
+    {
+      "id": "MD000276",
+      "why": "Plutarch says he slept with a copy of the Iliad under his pillow."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The night Priam came: a close reading of the scene (Dickinson College)",
+      "url": "https://dcc.dickinson.edu/node/31989"
+    },
+    {
+      "kind": "read",
+      "title": "The Iliad in Samuel Butler’s plain English (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/2199"
+    }
+  ],
+  "spoiler": true,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Guide to the classics: Homer’s Iliad",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-homers-iliad-80968",
+      "accessed": "2026-12-28",
+      "supports": "Body: a short period in the tenth year"
+    },
+    {
+      "title": "Guide to the classics: Homer’s Iliad",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-homers-iliad-80968",
+      "accessed": "2026-12-28",
+      "supports": "Body: the Wooden Horse and the fall of Troy"
+    },
+    {
+      "title": "Guide to the classics: Homer’s Iliad",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-homers-iliad-80968",
+      "accessed": "2026-12-28",
+      "supports": "Date: around 700 BC"
+    },
+    {
+      "title": "Guide to the classics: Homer’s Iliad",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-homers-iliad-80968",
+      "accessed": "2026-12-28",
+      "supports": "Related (Alexander): the copy under his pillow"
+    },
+    {
+      "title": "Guide to the classics: Homer’s Iliad",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-homers-iliad-80968",
+      "accessed": "2026-12-28",
+      "supports": "Related (Odyssey): the other poem in his name"
+    },
+    {
+      "title": "The Iliad: A New Translation by Peter Green, Introduction (PDF)",
+      "publisher": "University of California Press",
+      "url": "https://content.ucpress.edu/chapters/12726.intro.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Headline, body: a few weeks of a ten-year war (one count: 51 days)"
+    },
+    {
+      "title": "How many days does Homer’s Iliad cover?, by Mark Erickson",
+      "publisher": "Homer in the Laboratory, University of Brighton",
+      "url": "https://blogs.brighton.ac.uk/homer/?p=23",
+      "accessed": "2026-12-28",
+      "supports": "Body, drawing label: about fifty days, because the counts differ"
+    },
+    {
+      "title": "How many days does Homer’s Iliad cover?, by Mark Erickson",
+      "publisher": "Homer in the Laboratory, University of Brighton",
+      "url": "https://blogs.brighton.ac.uk/homer/?p=23",
+      "accessed": "2026-12-28",
+      "supports": "Body, drawing label: about fifty days"
+    },
+    {
+      "title": "The Iliad: A New Translation by Peter Green, Introduction (PDF)",
+      "publisher": "University of California Press",
+      "url": "https://content.ucpress.edu/chapters/12726.intro.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: Agamemnon commands, Achilles is his warrior"
+    },
+    {
+      "title": "A sampling of comments on Iliad Rhapsody 1, by Gregory Nagy",
+      "publisher": "Classical Inquiries, Center for Hellenic Studies, Harvard University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://classical-inquiries.chs.harvard.edu/a-sampling-of-comments-on-iliad-scroll-1/",
+      "accessed": "2026-12-28",
+      "supports": "Turn, body: the first word is anger"
+    },
+    {
+      "title": "A sampling of comments on Iliad Rhapsody 1, by Gregory Nagy",
+      "publisher": "Classical Inquiries, Center for Hellenic Studies, Harvard University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://classical-inquiries.chs.harvard.edu/a-sampling-of-comments-on-iliad-scroll-1/",
+      "accessed": "2026-12-28",
+      "supports": "Body: damaged honor"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "A father refused: the priest and his ransom"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "A father refused: sent away"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "A father refused: the plague"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "A father refused: Briseis instead"
+    },
+    {
+      "title": "The Iliad: A New Translation by Peter Green, Introduction (PDF)",
+      "publisher": "University of California Press",
+      "url": "https://content.ucpress.edu/chapters/12726.intro.pdf",
+      "accessed": "2026-12-28",
+      "supports": "A father refused: Achilles leaves the war; Patroclus"
+    },
+    {
+      "title": "The Iliad: A New Translation by Peter Green, Introduction (PDF)",
+      "publisher": "University of California Press",
+      "url": "https://content.ucpress.edu/chapters/12726.intro.pdf",
+      "accessed": "2026-12-28",
+      "supports": "A father refused: Achilles leaves the war"
+    },
+    {
+      "title": "The Iliad: A New Translation by Peter Green, Introduction (PDF)",
+      "publisher": "University of California Press",
+      "url": "https://content.ucpress.edu/chapters/12726.intro.pdf",
+      "accessed": "2026-12-28",
+      "supports": "A father refused: back to kill Hector"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "The hands: he drags the body"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "The hands: the gods’ order"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "The hands: unseen; the kiss"
+    },
+    {
+      "title": "Guide to the classics: Homer’s Iliad",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-homers-iliad-80968",
+      "accessed": "2026-12-28",
+      "supports": "The hands: old, and at night"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "The hands: think of your father"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "The hands: both weep"
+    },
+    {
+      "title": "Iliad 24.468–506, commentary",
+      "publisher": "Dickinson College Commentaries",
+      "url": "https://dcc.dickinson.edu/node/31989",
+      "accessed": "2026-12-28",
+      "supports": "The hands: the kiss as the emotional centre"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "Twelve days: they eat"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "Twelve days: Achilles’ question"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "Twelve days: Priam’s answer"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "Twelve days: Achilles agrees"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "Twelve days, closing: still inside the truce"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "Twelve days, closing: the poem ends on the eleventh day"
+    },
+    {
+      "title": "The Iliad of Homer, translated by Samuel Butler",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+      "accessed": "2026-12-28",
+      "supports": "Image description: the line about Achilles’ anger (Book II, 768–769)"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000176.jpg",
+    "render": "original",
+    "description": "Papyrus fragment of Homer’s Iliad, Book II, lines 757–775, 2nd century CE (Oxford, Bodleian Library, Papyrus Hawara 24–28). One of its lines says who was best of the Greeks while Achilles stayed angry.",
+    "creator": "Unknown scribe",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Homer,_Iliad,_Papyrus_Hawara_24-28.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Homer%2C_Iliad%2C_Papyrus_Hawara_24-28.jpg/1920px-Homer%2C_Iliad%2C_Papyrus_Hawara_24-28.jpg",
+    "license": "Public domain (per Wikimedia Commons file page)",
+    "credit": "Iliad papyrus, Papyrus Hawara 24–28, Bodleian Library. Public domain, via Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Wikimedia's original-file server returned HTTP 429 (rate limit) during this session; its own 1920px thumbnail (a downscale of the 2653px original) was used instead, unedited, no crop",
+    "restrictions": null,
+    "sha256": "fcb59efcbce3cc1e0167a15fe464318e64068be46b5c5efee6ff7d9057e8dae9",
+    "width": 1920,
+    "height": 1188,
+    "bytes": 858809
+  },
+  "drawing": {
+    "file": "MD000176-drawing.svg",
+    "description": "A ten-year timeline with its final sliver magnified into a short bold stroke"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

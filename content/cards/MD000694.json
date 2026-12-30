@@ -1,0 +1,374 @@
+{
+  "id": "MD000694",
+  "subject": {
+    "title": "Great Smoky Mountains — USA",
+    "canon_ref": "canon.txt:921 Great Smoky Mountains — USA"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": {
+    "display": "1934",
+    "kind": "founded",
+    "start": 1934,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The Smokies look untouched. People lived here.",
+  "turn": "Who had to leave, and who was let back in?",
+  "body": "Great Smoky Mountains National Park covers more than 500,000 acres of Tennessee and North Carolina. It was Cherokee homeland, then farms and timber land, and making it a park meant moving families out. In 2019, after generations, some Cherokee could again legally gather a spring green here, by permit.",
+  "story": [
+    {
+      "label": "Homeland",
+      "text": "The Cherokee had lived in this region for centuries. Forced to cede land, they lost the last of it here in 1819.\n\nIn 1838 soldiers drove out 14,000 people or more. No one knows how many died in camps and on the way west; one doctor estimated over 4,000. Some hid in these mountains. With others permitted to stay, they became the Eastern Band, still the park’s neighbors."
+    },
+    {
+      "label": "Bought, then empty",
+      "text": "Congress approved the park in 1926. The land had to be bought, from hundreds of small farmers and a handful of timber and paper companies. Some families sold willingly. John W. Oliver of Cades Cove went to court several times, and lost.\n\nCataloochee, the largest community in the Smokies, had about 1,251 people in 1910. By 1938 few were left. Forest took back much of the farmland.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000694-b2.jpg",
+        "description": "An old apple orchard in long grass at Big Creek in 1935, with a log building at the foot of the hill behind.",
+        "creator": "National Park Service",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Big_Creek_Apple_Orchard,_1935_(c97ccbca-6ea7-4de3-9aaf-93ea87bb3c91).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Big_Creek_Apple_Orchard%2C_1935_%28c97ccbca-6ea7-4de3-9aaf-93ea87bb3c91%29.jpg",
+        "license": "Public domain (US National Park Service)",
+        "credit": "National Park Service (NPGallery), via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Downscaled from 6000 px to 2000 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "4e5763c15b3e1f2e39883aa0ba1bd923572a9273a94232ae8f2ec7dea4883c08",
+        "width": 2000,
+        "height": 1185,
+        "bytes": 593602
+      }
+    },
+    {
+      "label": "Five sisters",
+      "text": "The Walker sisters held out until 1940. They got $4,750 for 122 acres and, as they had insisted, a lease for life on their childhood cabin. But hunting, woodcutting and grazing were over.\n\nTourists came, so they sold them fried apple pies and Louisa’s handwritten poems. The last two, old and tired, asked for the “visitors welcome” sign to come down. Louisa stayed until she died, in 1964."
+    },
+    {
+      "label": "Sochan",
+      "text": "May 2019. Tommy Cabe, of the Eastern Band, prays on a park hillside, then gathers sochan, a Cherokee green. His family escaped removal by hiding in the Appalachians. Picking it here had been forbidden.\n\nIn 2022 two fellow members, Lavita Hill and Mary Crowe, moved to restore the highest peak’s name. In 2024 a federal board agreed: Clingmans Dome became Kuwohi, “mulberry place.” To the Cherokee, it always had been."
+    }
+  ],
+  "closing": "What would these woods look like to someone whose family once farmed them?",
+  "related": [
+    {
+      "id": "MD000642",
+      "why": "Another park whose first people were driven out, and the woman who came back to see what had changed"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Walker Sisters (National Park Service)",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Gathering sochan in the park, 2019 (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/science-nature/cherokee-indians-harvest-sochan-national-park-180973089/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: families were asked to leave when the park was made"
+    },
+    {
+      "title": "Cherokee Indians Can Now Harvest Sochan Within a National Park",
+      "publisher": "Smithsonian Magazine, by Leigh Ann Henion",
+      "url": "https://www.smithsonianmag.com/science-nature/cherokee-indians-harvest-sochan-national-park-180973089/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Cherokee land, now more than 500,000 acres of park in two states"
+    },
+    {
+      "title": "Cherokee Indians Can Now Harvest Sochan Within a National Park",
+      "publisher": "Smithsonian Magazine, by Leigh Ann Henion",
+      "url": "https://www.smithsonianmag.com/science-nature/cherokee-indians-harvest-sochan-national-park-180973089/",
+      "accessed": "2026-12-27",
+      "supports": "Turn and cover: legal gathering again after generations"
+    },
+    {
+      "title": "Park, Tribe sign sochan agreement",
+      "publisher": "Cherokee One Feather",
+      "url": "https://theonefeather.com/2019/03/25/park-tribe-sign-sochan-agreement/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: by permit, for some members of the tribe"
+    },
+    {
+      "title": "Smoky Mountain Timeline",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/timeline.htm",
+      "accessed": "2026-12-27",
+      "supports": "Date: established in 1934"
+    },
+    {
+      "title": "Smoky Mountain Timeline",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/timeline.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: in the region for centuries"
+    },
+    {
+      "title": "Cherokee",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/cherokee.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: forced to cede land over time"
+    },
+    {
+      "title": "Smoky Mountain Timeline",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/timeline.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: the last land claim given up in 1819"
+    },
+    {
+      "title": "Cherokee",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/cherokee.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: some 14,000 driven out in 1838"
+    },
+    {
+      "title": "What Happened on the Trail of Tears?",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/000/what-happened-on-the-trail-of-tears.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: soldiers rounded them up"
+    },
+    {
+      "title": "What Happened on the Trail of Tears?",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/000/what-happened-on-the-trail-of-tears.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: the number may be higher, and people died in the camps"
+    },
+    {
+      "title": "What Happened on the Trail of Tears?",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/000/what-happened-on-the-trail-of-tears.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: the toll is one doctor’s estimate"
+    },
+    {
+      "title": "What Happened on the Trail of Tears?",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/000/what-happened-on-the-trail-of-tears.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: Dr. Butler’s estimate"
+    },
+    {
+      "title": "Qualla Boundary (P-7)",
+      "publisher": "North Carolina Department of Natural and Cultural Resources",
+      "url": "https://www.dncr.nc.gov/blog/2024/01/19/qualla-boundary-p-7",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: some hid in the Smokies"
+    },
+    {
+      "title": "Cherokee",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/cherokee.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: a group permitted to stay"
+    },
+    {
+      "title": "Qualla Boundary (P-7)",
+      "publisher": "North Carolina Department of Natural and Cultural Resources",
+      "url": "https://www.dncr.nc.gov/blog/2024/01/19/qualla-boundary-p-7",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: the Eastern Band recognized"
+    },
+    {
+      "title": "Sochan Gathering: A Cherokee Tradition",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/sochan-gathering-a-cherokee-tradition.htm",
+      "accessed": "2026-12-27",
+      "supports": "Homeland: the Eastern Band’s land borders the park"
+    },
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Bought, then empty: Congress, 1926"
+    },
+    {
+      "title": "Stories: Creating a National Park",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/stories.htm",
+      "accessed": "2026-12-27",
+      "supports": "Cover and Bought, then empty: who owned the land"
+    },
+    {
+      "title": "History of Cades Cove",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/cades-cove-history.htm",
+      "accessed": "2026-12-27",
+      "supports": "Bought, then empty: some sold willingly; Oliver in court"
+    },
+    {
+      "title": "History of Cataloochee",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/cataloochee-history.htm",
+      "accessed": "2026-12-27",
+      "supports": "Bought, then empty: Cataloochee in 1910"
+    },
+    {
+      "title": "History of Cataloochee",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/cataloochee-history.htm",
+      "accessed": "2026-12-27",
+      "supports": "Bought, then empty: few left by 1938; the forest returned"
+    },
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Five sisters: held out until 1940"
+    },
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Five sisters: 122 acres"
+    },
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Five sisters: the price, the lease, the new rules"
+    },
+    {
+      "title": "The Walker Sisters Home: Historic Structures Report",
+      "publisher": "National Park Service (npshistory.com)",
+      "url": "https://www.npshistory.com/publications/grsm/walker-sisters-home/sec1.htm",
+      "accessed": "2026-12-27",
+      "supports": "Five sisters: the lease was their own condition"
+    },
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Five sisters: what was forbidden"
+    },
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Five sisters: pies and poems"
+    },
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Five sisters: the sign"
+    },
+    {
+      "title": "The Walker Sisters",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/walker-sisters.htm",
+      "accessed": "2026-12-27",
+      "supports": "Five sisters: Louisa’s death"
+    },
+    {
+      "title": "Cherokee Indians Can Now Harvest Sochan Within a National Park",
+      "publisher": "Smithsonian Magazine, by Leigh Ann Henion",
+      "url": "https://www.smithsonianmag.com/science-nature/cherokee-indians-harvest-sochan-national-park-180973089/",
+      "accessed": "2026-12-27",
+      "supports": "Sochan: Cabe in the park, May 2019"
+    },
+    {
+      "title": "Cherokee Indians Can Now Harvest Sochan Within a National Park",
+      "publisher": "Smithsonian Magazine, by Leigh Ann Henion",
+      "url": "https://www.smithsonianmag.com/science-nature/cherokee-indians-harvest-sochan-national-park-180973089/",
+      "accessed": "2026-12-27",
+      "supports": "Sochan: his prayer"
+    },
+    {
+      "title": "Cherokee Indians Can Now Harvest Sochan Within a National Park",
+      "publisher": "Smithsonian Magazine, by Leigh Ann Henion",
+      "url": "https://www.smithsonianmag.com/science-nature/cherokee-indians-harvest-sochan-national-park-180973089/",
+      "accessed": "2026-12-27",
+      "supports": "Sochan: his family’s escape"
+    },
+    {
+      "title": "Sochan Gathering: A Cherokee Tradition",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/grsm/learn/historyculture/sochan-gathering-a-cherokee-tradition.htm",
+      "accessed": "2026-12-27",
+      "supports": "Sochan: forbidden until 2019"
+    },
+    {
+      "title": "Kuwohi name restored to the highest peak in the Smokies",
+      "publisher": "National Park Service (news release)",
+      "url": "https://www.nps.gov/grsm/learn/news/kuwohi-name-restored-to-the-highest-peak-in-the-smokies.htm",
+      "accessed": "2026-12-27",
+      "supports": "Sochan: who began it, in 2022"
+    },
+    {
+      "title": "Kuwohi name restored to the highest peak in the Smokies",
+      "publisher": "National Park Service (news release)",
+      "url": "https://www.nps.gov/grsm/learn/news/kuwohi-name-restored-to-the-highest-peak-in-the-smokies.htm",
+      "accessed": "2026-12-27",
+      "supports": "Sochan: the 2024 name change"
+    },
+    {
+      "title": "Kuwohi name restored to the highest peak in the Smokies",
+      "publisher": "National Park Service (news release)",
+      "url": "https://www.nps.gov/grsm/learn/news/kuwohi-name-restored-to-the-highest-peak-in-the-smokies.htm",
+      "accessed": "2026-12-27",
+      "supports": "Sochan: the meaning of the name"
+    },
+    {
+      "title": "Kuwohi name restored to the highest peak in the Smokies",
+      "publisher": "National Park Service (news release)",
+      "url": "https://www.nps.gov/grsm/learn/news/kuwohi-name-restored-to-the-highest-peak-in-the-smokies.htm",
+      "accessed": "2026-12-27",
+      "supports": "Sochan: always Kuwohi to the Cherokee; mapped as Clingmans Dome after 1859"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000694.jpg",
+    "render": "original",
+    "description": "Blue ridges and forest under tall clouds, seen from the trailhead at Kuwohi on 19 September 2024, the day after the peak’s Cherokee name was officially restored.",
+    "creator": "APK",
+    "source_page": "https://commons.wikimedia.org/wiki/File:View_from_the_Kuwohi_(also_known_as_Clingmans_Dome)_trailhead_parking_lot_-_3.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/View_from_the_Kuwohi_%28also_known_as_Clingmans_Dome%29_trailhead_parking_lot_-_3.jpg",
+    "license": "CC BY 4.0",
+    "credit": "APK, CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 4032 × 3024 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "c430c993cdf5c2748acd7e4a88ca185343e6eb04c1a094de95670885e8dfeccd",
+    "bytes": 866163,
+    "width": 2000,
+    "height": 1500
+  },
+  "drawing": {
+    "file": "MD000694-drawing.svg",
+    "description": "Under two soft ridgelines, a stone chimney stands alone among the trees; dotted lines trace the house that was once around it, and a sapling grows where a room was. Labelled SOMEONE LIVED HERE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

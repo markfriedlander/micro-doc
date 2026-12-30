@@ -1,0 +1,433 @@
+{
+  "id": "MD000276",
+  "subject": {
+    "title": "Alexander the Great’s conquests",
+    "canon_ref": "canon.txt:983 3.\tAlexander the Great’s Conquests (4th c. BCE)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "334–323 BCE",
+    "kind": "era",
+    "start": -334,
+    "end": -323,
+    "approximate": false,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "In 326 BCE, Alexander’s own army refused to go any farther.",
+  "turn": "In Arrian’s telling, only his own men ever conquered Alexander.",
+  "body": "Alexander of Macedon crossed into Asia in 334 BCE, conquered the Persian Empire and marched to the Indus valley. In 326, at the Hyphasis River, his exhausted men refused to go on, and he turned back. He died at Babylon in 323, not yet 33.",
+  "story": [
+    {
+      "label": "Twenty years old",
+      "text": "Philip II of Macedon dies, and his son Alexander, about twenty, takes the throne. When Thebes revolts in 335, he punishes the city. He also announces he will carry out his father’s plan: war on Persia.\n\nIn the spring of 334 BCE he marches for the Hellespont and crosses into Asia with not much over 30,000 infantry and more than 5,000 cavalry."
+    },
+    {
+      "label": "The knot",
+      "text": "At Gordium stands an old wagon, its yoke tied with a cord of cornel bark, no end or beginning to be seen. Whoever loosens it, people say, will rule Asia.\n\nSome say Alexander cut it with his sword. Aristobulus, who served on the campaign, says he pulled out the pin of the wagon-pole. Arrian, writing over four centuries later, admits he cannot say which.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000276-b2.svg",
+        "description": "A tangled knot binding a yoke to a wagon-pole, shown two ways: on one side a sword stroke through the cord, on the other a peg drawn out of the pole. Labelled SWORD OR PIN."
+      }
+    },
+    {
+      "label": "Persia falls",
+      "text": "Darius III’s armies, mostly draftees from subject peoples, collapse before him twice: at Issus, then at Gaugamela. In 330 BCE his forces sack and burn Persepolis, the jewel of the empire. That year Persian nobles murder Darius, and Alexander claims his throne, asking subjects to prostrate themselves.\n\nThen, for four years, he pushes east: deep into central Asia and down to the Indus valley."
+    },
+    {
+      "label": "The Hyphasis",
+      "text": "Summer, 326 BCE. Beyond the Hyphasis River, reports say, the land is fertile and its people brave, with more elephants than other Indians. Alexander burns to go on. Some declare they will not follow him any farther.\n\nHe calls his officers together and urges them forward. A long silence follows. At last an officer, Coenus, speaks."
+    },
+    {
+      "label": "Coenus speaks",
+      "text": "He speaks, he says, for the ranks. Few are left of the many who set out, and most of the dead, he says, died of disease. The rest long for parents, wives, children, home. “Do not lead us now against our will.”\n\nGo home, he urges, and start afresh later. “Self-control in the midst of success is the noblest of all virtues.” The officers applaud. Many weep."
+    },
+    {
+      "label": "Three days",
+      "text": "Alexander dismisses them, annoyed. Next day he says he will go on with volunteers; the rest may go home and report that they left their king among enemies. Then he shuts himself in his tent for three days.\n\nThe camp stays silent. Ptolemy says the omens for crossing were bad. Alexander announces the return. His men weep for joy and bless him."
+    },
+    {
+      "label": "Babylon",
+      "text": "The road back is long. In 323 BCE, at Babylon, he falls into a fever and dies, in the eighth month of his thirty-third year.\n\nRumors follow: poison, sent by Antipater, and even procured by Aristotle. Arrian records them only so as not to seem ignorant of them. Arrian reports the fever, not a diagnosis, and puts little faith in the poison tales."
+    }
+  ],
+  "meaning": "Alexander’s eastward advance ended not in defeat but in a meeting: a veteran’s plea, a long silence, a king alone in his tent. Even that scene reaches us secondhand, through the memoirs of men who marched with him, sifted by a writer four centuries on.",
+  "closing": "What made a king who wanted the Ganges listen to one tired officer?",
+  "related": [
+    {
+      "id": "MD000176",
+      "why": "Alexander compared himself to Achilles, its hero, and claimed descent from him through his mother."
+    },
+    {
+      "id": "MD000273",
+      "why": "Petra’s garden pool belongs to a fashion for ornamental gardens that, Leigh-Ann Bedal writes, followed Alexander’s eastern campaigns."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Body and Persia falls: Alexander conquered the Persian Empire"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Body and Persia falls: east to central Asia and the Indus valley, 330–326"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Body and The Hyphasis: in 326 his exhausted troops refused to advance"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Body and Babylon: back to Babylon, died in 323 at thirty-three"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Twenty years old: a twenty-year-old son succeeds Philip"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Twenty years old: he announced his father’s plan to wage war against Persia"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Persia falls: Issus and Gaugamela"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Persia falls: Persepolis sacked and burned in 330"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Persia falls: Darius killed by nobles; Alexander claims the throne; prostration"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Related (Iliad): Alexander compared himself to Achilles"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Body and Twenty years old: spring 334, towards the Hellespont, with his army"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Body and Twenty years old: he crossed and landed in Asia"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "The knot: the cord of cornel bark and the prophecy"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "The knot: the sword version, and Aristobulus’s pin version"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "The knot: Arrian cannot say which"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "The knot and meaning: Aristobulus and Ptolemy served on the expedition; Arrian’s chief sources"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "The knot and meaning: Arrian born near the end of the first century CE (over four centuries after Alexander)"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "The Hyphasis: reports of fertile land and more elephants"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "The Hyphasis: the men flagging; some refuse to follow"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "The Hyphasis: a long silence, then Coenus"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Coenus speaks: most perished of disease"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Coenus speaks: the men long for family and home; start afresh"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Coenus speaks: do not lead us against our will"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Coenus speaks: self-control in success"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Coenus speaks: applause and tears"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Three days: tears of joy; they blessed him"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Turn: by them alone he let himself be conquered"
+    },
+    {
+      "title": "Arrian on the mutiny at the Hyphasis",
+      "publisher": "Livius.org (tr. M. M. Austin)",
+      "url": "https://www.livius.org/sources/content/arrian/anabasis/mutiny-at-the-hyphasis",
+      "accessed": "2026-12-17",
+      "supports": "The Hyphasis: summer 326; Coenus spoke for the soldiers"
+    },
+    {
+      "title": "Arrian on the mutiny at the Hyphasis",
+      "publisher": "Livius.org (tr. M. M. Austin)",
+      "url": "https://www.livius.org/sources/content/arrian/anabasis/mutiny-at-the-hyphasis",
+      "accessed": "2026-12-17",
+      "supports": "Three days: annoyed, he dismissed the meeting"
+    },
+    {
+      "title": "Arrian on the mutiny at the Hyphasis",
+      "publisher": "Livius.org (tr. M. M. Austin)",
+      "url": "https://www.livius.org/sources/content/arrian/anabasis/mutiny-at-the-hyphasis",
+      "accessed": "2026-12-17",
+      "supports": "Three days: volunteers only; the rest may go home"
+    },
+    {
+      "title": "Arrian on the mutiny at the Hyphasis",
+      "publisher": "Livius.org (tr. M. M. Austin)",
+      "url": "https://www.livius.org/sources/content/arrian/anabasis/mutiny-at-the-hyphasis",
+      "accessed": "2026-12-17",
+      "supports": "Three days: withdrew to his tent for that day and two more"
+    },
+    {
+      "title": "Arrian on the mutiny at the Hyphasis",
+      "publisher": "Livius.org (tr. M. M. Austin)",
+      "url": "https://www.livius.org/sources/content/arrian/anabasis/mutiny-at-the-hyphasis",
+      "accessed": "2026-12-17",
+      "supports": "Three days: silence; Ptolemy says the omens were unfavourable"
+    },
+    {
+      "title": "Arrian on the mutiny at the Hyphasis",
+      "publisher": "Livius.org (tr. M. M. Austin)",
+      "url": "https://www.livius.org/sources/content/arrian/anabasis/mutiny-at-the-hyphasis",
+      "accessed": "2026-12-17",
+      "supports": "Three days: he announced the return"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Babylon: the fever"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Body and Babylon: in the eighth month of his thirty-third year"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Babylon: the poison rumours, Antipater and Aristotle"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Babylon: Arrian records them so as not to seem ignorant"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "Related (Petra): ornamental gardens followed Alexander’s eastern campaigns"
+    },
+    {
+      "title": "Silver Tetradrachm of Lysimachus, Amphipolis, 288 BCE–281 BCE. 1944.100.81281",
+      "publisher": "American Numismatic Society",
+      "url": "https://numismatics.org/collection/1944.100.81281",
+      "accessed": "2026-12-17",
+      "supports": "Image: deified Alexander wearing the horn of Ammon, on a coin of Lysimachus"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Twenty years old: Thebes revolts against Alexander"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Twenty years old: the Theban revolt dates to September 335"
+    },
+    {
+      "title": "The Anabasis of Alexander (tr. E. J. Chinnock, 1884)",
+      "publisher": "Arrian, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "accessed": "2026-12-17",
+      "supports": "Twenty years old: Alexander punished the Thebans for the rebellion"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Persia falls: the Persian forces collapsed against the Macedonians"
+    },
+    {
+      "title": "6.3 The Hellenistic Era",
+      "publisher": "OpenStax, World History Volume 1 (Rice University)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+      "accessed": "2026-12-17",
+      "supports": "Persia falls: draftees from subject peoples"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Arrian, The Anabasis of Alexander (full text)",
+      "url": "https://www.gutenberg.org/ebooks/46976"
+    },
+    {
+      "kind": "read",
+      "title": "The Hellenistic Era (OpenStax World History)",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era"
+    },
+    {
+      "kind": "see",
+      "title": "Map of Alexander’s empire (1893), via OpenStax",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000276.jpg",
+    "render": "original",
+    "description": "Alexander, deified and wearing the ram’s horn of the god Ammon, on a silver tetradrachm struck by his former general Lysimachus, 288–281 BCE, after Alexander’s death.",
+    "creator": "Mint of Lysimachus at Amphipolis; photograph by the American Numismatic Society",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Silver_Tetradrachm_of_Lysimachus,_Amphipolis,_288_BCE%E2%80%93281_BCE._1944.100.81281_(Obverse).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Silver_Tetradrachm_of_Lysimachus%2C_Amphipolis%2C_288_BCE%E2%80%93281_BCE._1944.100.81281_%28Obverse%29.jpg",
+    "license": "Public domain (Public Domain Mark 1.0, American Numismatic Society)",
+    "credit": "American Numismatic Society, 1944.100.81281",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 3059 × 3338 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "9e41d73ad5a23bea073af2116258c1b38a5750bf1489470604e56582dd27fc9b",
+    "width": 1833,
+    "height": 2000,
+    "bytes": 1212051
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000276-drawing.svg",
+    "description": "A route running east from a dot to a wavy river, where it loops and turns back west. Labelled THE HYPHASIS."
+  },
+  "revision": 2
+}

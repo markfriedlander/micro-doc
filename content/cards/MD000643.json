@@ -1,0 +1,241 @@
+{
+  "id": "MD000643",
+  "subject": {
+    "title": "Medina of Fez — Morocco",
+    "canon_ref": "canon.txt:939 Medina of Fez — Morocco"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "founded c. 789–808",
+    "kind": "founded",
+    "start": 789,
+    "end": 808,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In the medina of Fez, the delivery trucks have hooves.",
+  "turn": "What keeps a city running when cars can’t get down its lanes?",
+  "body": "The old walled city of Fez, in Morocco, began between 789 and 808. Most of its lanes are still too narrow for cars, so what people can’t carry or push goes in by donkey or mule. Since 1927 the animals have had a free hospital of their own.",
+  "story": [
+    {
+      "label": "The lanes",
+      "text": "Fez began as two walled quarters on either side of a river, and grew into what UNESCO calls one of the best conserved historic towns of the Arab-Muslim world.\n\nSome lanes are about two feet wide. Few reach sixteen, and rarely for long. In 2002 some 156,000 people lived along them, with hardly a car or truck. Near the gates, freight moves from truck to donkey, handcart or shoulder."
+    },
+    {
+      "label": "The fleet",
+      "text": "The writer Susan Orlean met a donkey here with six television sets strapped to it, taking a corner and climbing a lane so steep it had steps. Donkeys bring in lumber and propane, and take the garbage out. Their drivers shout “Balak!”: make way.\n\nShe asked one man why his donkey had no name. “He doesn’t need a name,” he said. “He’s a taxi.”"
+    },
+    {
+      "label": "The repair shop",
+      "text": "In 1927 Amy Bend Bishop, an American traveler, was distressed by the state of the 40,000 pack animals in and around Fez. She gave $8,000 to start a refuge.\n\nIt became the American Fondouk, from the Arabic for “inn,” and it’s laid out like one: a great wooden gate, stalls around a courtyard. Just outside the medina, it still treats working animals free, with a blacksmith on staff."
+    }
+  ],
+  "closing": "What would your street sound like if everything arrived on four feet?",
+  "related": [
+    {
+      "id": "MD000140",
+      "why": "Another old city left largely intact while a new one grew beside it."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/"
+    },
+    {
+      "kind": "read",
+      "title": "How a carless city works (Carfree Cities)",
+      "url": "https://www.carfree.com/fes"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, Body: what people can’t carry or push goes by animal"
+    },
+    {
+      "title": "Medina of Fez",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/170/",
+      "accessed": "2026-12-27",
+      "supports": "Body, date: founded between 789 and 808"
+    },
+    {
+      "title": "Medina of Fez",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/170/",
+      "accessed": "2026-12-27",
+      "supports": "The lanes: two quarters across a river"
+    },
+    {
+      "title": "Medina of Fez",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/170/",
+      "accessed": "2026-12-27",
+      "supports": "The lanes: one of the best conserved"
+    },
+    {
+      "title": "The Medina, Fes-al-Bali, Morocco",
+      "publisher": "Carfree Cities (J.H. Crawford)",
+      "url": "https://www.carfree.com/fes",
+      "accessed": "2026-12-27",
+      "supports": "The lanes: widths"
+    },
+    {
+      "title": "The Medina, Fes-al-Bali, Morocco",
+      "publisher": "Carfree Cities (J.H. Crawford)",
+      "url": "https://www.carfree.com/fes",
+      "accessed": "2026-12-27",
+      "supports": "The lanes: 156,000 people in 2002"
+    },
+    {
+      "title": "The Medina, Fes-al-Bali, Morocco",
+      "publisher": "Carfree Cities (J.H. Crawford)",
+      "url": "https://www.carfree.com/fes",
+      "accessed": "2026-12-27",
+      "supports": "Turn, The lanes: hardly any cars or trucks"
+    },
+    {
+      "title": "The Medina, Fes-al-Bali, Morocco",
+      "publisher": "Carfree Cities (J.H. Crawford)",
+      "url": "https://www.carfree.com/fes",
+      "accessed": "2026-12-27",
+      "supports": "The lanes: freight changes over near the gates"
+    },
+    {
+      "title": "Room at the inn for Morocco’s sick animals",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/world/africa/room-at-the-inn-for-morocco-s-sick-animals-1.493176",
+      "accessed": "2026-12-27",
+      "supports": "Body: narrow streets, animal transport"
+    },
+    {
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/",
+      "accessed": "2026-12-27",
+      "supports": "The fleet: six televisions"
+    },
+    {
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/",
+      "accessed": "2026-12-27",
+      "supports": "The fleet: the steep lane with steps"
+    },
+    {
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/",
+      "accessed": "2026-12-27",
+      "supports": "The fleet: lumber; garbage"
+    },
+    {
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/",
+      "accessed": "2026-12-27",
+      "supports": "The fleet: garbage"
+    },
+    {
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/",
+      "accessed": "2026-12-27",
+      "supports": "The fleet: Balak; propane"
+    },
+    {
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/",
+      "accessed": "2026-12-27",
+      "supports": "The fleet: He’s a taxi"
+    },
+    {
+      "title": "Our History",
+      "publisher": "American Fondouk",
+      "url": "https://www.fondouk.org/our-history",
+      "accessed": "2026-12-27",
+      "supports": "Body, The repair shop: 1927, Bishop distressed"
+    },
+    {
+      "title": "Our History",
+      "publisher": "American Fondouk",
+      "url": "https://www.fondouk.org/our-history",
+      "accessed": "2026-12-27",
+      "supports": "The repair shop: 40,000 animals in and around Fez"
+    },
+    {
+      "title": "Our History",
+      "publisher": "American Fondouk",
+      "url": "https://www.fondouk.org/our-history",
+      "accessed": "2026-12-27",
+      "supports": "The repair shop: $8,000 for a refuge"
+    },
+    {
+      "title": "Our History",
+      "publisher": "American Fondouk",
+      "url": "https://www.fondouk.org/our-history",
+      "accessed": "2026-12-27",
+      "supports": "The repair shop: a blacksmith on staff"
+    },
+    {
+      "title": "Room at the inn for Morocco’s sick animals",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/world/africa/room-at-the-inn-for-morocco-s-sick-animals-1.493176",
+      "accessed": "2026-12-27",
+      "supports": "The repair shop: means inn; gate, stalls, courtyard"
+    },
+    {
+      "title": "Morocco’s Extraordinary Donkeys, by Susan Orlean",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/moroccos-extraordinary-donkeys-40973739/",
+      "accessed": "2026-12-27",
+      "supports": "The repair shop: just outside the medina"
+    },
+    {
+      "title": "Student blog: Working equids in Fez, Morocco",
+      "publisher": "Cornell University College of Veterinary Medicine",
+      "url": "https://www.vet.cornell.edu/about-us/news/20240904/student-blog-working-equids-fez-morocco",
+      "accessed": "2026-12-27",
+      "supports": "Body, The repair shop: still free, treating working animals (2024)"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000643.jpg",
+    "render": "original",
+    "description": "A mule loaded high with animal hides comes down a lane in the Fez medina, its handler beside it and a cart of eggs against the wall.",
+    "creator": "just_a_cheeseburger (Flickr)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mule,_Fes_Medina_(8755027698).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Mule%2C_Fes_Medina_%288755027698%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "just_a_cheeseburger, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 2592 × 3872 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "c8fd6812cb36f1da552203506039b4cf5c9656b99237f8676fbfe26e8f93c617",
+    "bytes": 598509,
+    "width": 1339,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000643-drawing.svg",
+    "description": "A donkey facing us in a lane barely wider than itself, with six boxy televisions on its back and sides and plain house walls rising on both sides. Labelled MAKE WAY."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M74 22H118L126 30V112H74z"/>
+    <path d="M118 22V30H126"/>
+    <path d="M82 40H112M82 48H118M82 56H114M82 82H118M82 90H110M82 98H116" stroke-width="0.8"/>
+    <path d="M82 69H118" stroke-width="4"/>
+    <path d="M70 69H50M130 69H146" stroke-width="1" stroke-dasharray="1 4"/>
+    <path d="M22 48H40M28 56H40M18 64H40M25 72H40M14 82H42M14 85H42M20 94H40" stroke-width="1.500"/>
+    <path d="M14 56H19M16.500 53.500V58.500" stroke-width="1"/>
+    <g transform="rotate(-35 168 64)">
+      <rect x="156" y="56" width="24" height="14" rx="1.500"/>
+      <path d="M160 56V70M176 56V70"/>
+      <path d="M166.500 70V98H169.500V70"/>
+    </g>
+    <path d="M150 90H172V95H150zM146 95H176"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1">ARTICLE 231</text>
+</svg>

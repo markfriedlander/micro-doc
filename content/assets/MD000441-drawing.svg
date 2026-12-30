@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="56" cy="80" rx="30" ry="9"/>
+    <ellipse cx="56" cy="79" rx="20" ry="5" stroke-width="1"/>
+    <path d="M42 76l28 0-10-18z"/>
+    <path d="M42 76v-4l18-14M70 76v-4l-10-14" stroke-width="1"/>
+    <circle cx="56" cy="70" r="1.6" stroke-width="1"/>
+    <circle cx="63" cy="67" r="1.2" stroke-width="1"/>
+    <path d="M94 78h22M110 72l6 6-6 6"/>
+    <ellipse cx="148" cy="80" rx="30" ry="9"/>
+    <ellipse cx="148" cy="79" rx="20" ry="5" stroke-width="1"/>
+    <circle cx="140" cy="79" r="0.8" fill="currentColor" stroke="none"/>
+    <circle cx="153" cy="78" r="0.8" fill="currentColor" stroke="none"/>
+    <circle cx="147" cy="81" r="0.6" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHO MOVED IT?</text>
+</svg>

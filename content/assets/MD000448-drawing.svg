@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 78h88a12 12 0 0 1 0 24H56a12 12 0 0 1 0-24z"/>
+    <circle cx="58" cy="90" r="2.5"/><circle cx="142" cy="90" r="2.5"/>
+    <path d="M94 86v8M90 90h8" stroke-width="2"/>
+    <path d="M142 86l34-40c3-3 6 0 4 3l-30 41"/>
+    <path d="M58 86L36 52l4-3 22 33"/>
+    <path d="M142 94l30 20M148 102l-2 6" stroke-width="1.2"/>
+    <path d="M58 94L30 108c-4 2-6-1-2-3l26-13" stroke-width="1.2"/>
+    <path d="M140 78l2-6 6-3-6-3 6-3-6-3 6-3-6-3" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">OFFIZIERSMESSER</text>
+</svg>

@@ -1,0 +1,340 @@
+{
+  "id": "MD000751",
+  "subject": {
+    "title": "Cabo Verde",
+    "canon_ref": "canon.txt:1329"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "He sang to her until she boarded the ship.",
+  "turn": "She never saw him again. The world came to know the song.",
+  "body": "Cabo Verde, an archipelago off West Africa, has sent out so many people that its diaspora outnumbers those at home. One of its most famous songs, *Sodade*, is about that leaving. The word means longing for someone or something absent.",
+  "story": [
+    {
+      "label": "The port",
+      "text": "São Nicolau island, 1954. Mariana dos Santos, eighteen, has a contract to pick coffee, coconut and cocoa on São Tomé, another Portuguese colony, nine days away by ship. Her boyfriend, João, takes his guitar to the port.\n\nAs she remembers it, he sang a song that asks who showed her that faraway road. She wanted a better life, she said later. But “I was very sad to leave.”"
+    },
+    {
+      "label": "The long road",
+      "text": "The historian Edson Brito says the country was “born out of the experience of forced migration”: Portuguese settlers made it a slave-trading post.\n\nLater, hunger drove people out. In the 1940s, in two long droughts, over a third of the islanders died. From 1900 to 1970 about 80,000 were “more or less forced” to leave for São Tomé and Príncipe. How far they were forced is debated."
+    },
+    {
+      "label": "The song",
+      "text": "Armando Zeferino Soares said he made the song the day he saw off islanders bound for São Tomé. By another account he wrote it down, with changes. Others claimed it; in 2006 a court ruled it his. His old home is now a museum of morna, the islands’ music of longing.\n\nCesária Évora sang it on a 1992 album. In Japan, a bandmate recalled, people cried without knowing the words.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000751-b3.jpg",
+        "description": "Cesária Évora singing into a hand-held microphone in April 2008, her eyes lowered, a musician blurred in the dark behind her.",
+        "creator": "Silvio Tanaka",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2458627860).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ces%C3%A1ria_%C3%89vora_%282458627860%29.jpg",
+        "license": "CC BY-SA 2.0",
+        "credit": "Silvio Tanaka / As fotos da Virada!, CC BY-SA 2.0, via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Downscaled from 3872 × 2592 to 2000 px on the long edge with sips. No crop.",
+        "restrictions": "Attribution and share-alike required (CC BY-SA 2.0).",
+        "sha256": "59042ba687d5aa52be189c018e758a73954d23f3b2fd322d3299deb4da0f7111",
+        "width": 2000,
+        "height": 1339,
+        "bytes": 822294
+      }
+    },
+    {
+      "label": "The return",
+      "text": "Mariana stayed ten years and four months. The pay was “very little.” She was happy to come home, but never saw João again. Not long before she told her story, she learned he had died.\n\nAt 85 she still preferred his version to the famous one. “When I remember that song today, my heart is happy,” she said, “it reminds me of a time when I was younger.”"
+    }
+  ],
+  "closing": "What song would bring back one particular goodbye?",
+  "related": [
+    {
+      "id": "MD000639",
+      "why": "Another country that counts the people who left: a lamp in a window for the Irish abroad."
+    },
+    {
+      "id": "MD000678",
+      "why": "Another much-loved song with a story behind the name on its credit."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The story of morna, with Mariana’s memories (Al Jazeera)",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return"
+    },
+    {
+      "kind": "read",
+      "title": "One contract labourer’s own, prouder memory of São Tomé (Etnográfica)",
+      "url": "https://journals.openedition.org/etnografica/4178"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The port: Mariana dos Santos, eighteen"
+    },
+    {
+      "title": "Cape Verde: Towards the End of Emigration?",
+      "publisher": "Migration Policy Institute",
+      "url": "https://www.migrationpolicy.org/article/cape-verde-towards-end-emigration",
+      "accessed": "2026-12-28",
+      "supports": "Body: an archipelago off West Africa"
+    },
+    {
+      "title": "Cape Verde: Towards the End of Emigration?",
+      "publisher": "Migration Policy Institute",
+      "url": "https://www.migrationpolicy.org/article/cape-verde-towards-end-emigration",
+      "accessed": "2026-12-28",
+      "supports": "Body: the diaspora outnumbers residents"
+    },
+    {
+      "title": "Narrating São Tomé: Cape Verdean memories of contract labour in the Portuguese empire (Lisa Åkesson)",
+      "publisher": "Etnográfica",
+      "url": "https://journals.openedition.org/etnografica/4178",
+      "accessed": "2026-12-28",
+      "supports": "Body: the song is about the leaving"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "Body: one of the most famous songs"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "Body: what sodade means"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The port: 1954, a contract to pick coffee, coconut and cocoa"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "Headline and The port: João, his guitar, singing until she boarded"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The port: nine days by ship, from São Nicolau; sad to leave"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The port and The return: a better life; aged 85 when she told it"
+    },
+    {
+      "title": "Cape Verde: Towards the End of Emigration?",
+      "publisher": "Migration Policy Institute",
+      "url": "https://www.migrationpolicy.org/article/cape-verde-towards-end-emigration",
+      "accessed": "2026-12-28",
+      "supports": "The port: São Tomé was a Portuguese island colony"
+    },
+    {
+      "title": "Narrating São Tomé: Cape Verdean memories of contract labour in the Portuguese empire (Lisa Åkesson)",
+      "publisher": "Etnográfica",
+      "url": "https://journals.openedition.org/etnografica/4178",
+      "accessed": "2026-12-28",
+      "supports": "The port: the song asks who showed the way to São Tomé"
+    },
+    {
+      "title": "Narrating São Tomé: Cape Verdean memories of contract labour in the Portuguese empire (Lisa Åkesson)",
+      "publisher": "Etnográfica",
+      "url": "https://journals.openedition.org/etnografica/4178",
+      "accessed": "2026-12-28",
+      "supports": "The long road: two droughts in the 1940s, more than a third died"
+    },
+    {
+      "title": "Narrating São Tomé: Cape Verdean memories of contract labour in the Portuguese empire (Lisa Åkesson)",
+      "publisher": "Etnográfica",
+      "url": "https://journals.openedition.org/etnografica/4178",
+      "accessed": "2026-12-28",
+      "supports": "The long road: about 80,000, 1900 to 1970, more or less forced"
+    },
+    {
+      "title": "Narrating São Tomé: Cape Verdean memories of contract labour in the Portuguese empire (Lisa Åkesson)",
+      "publisher": "Etnográfica",
+      "url": "https://journals.openedition.org/etnografica/4178",
+      "accessed": "2026-12-28",
+      "supports": "The long road: the debate over force"
+    },
+    {
+      "title": "Narrating São Tomé: Cape Verdean memories of contract labour in the Portuguese empire (Lisa Åkesson)",
+      "publisher": "Etnográfica",
+      "url": "https://journals.openedition.org/etnografica/4178",
+      "accessed": "2026-12-28",
+      "supports": "The long road: famine did much of the work"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The song: the other account, that Soares wrote it down, with changes"
+    },
+    {
+      "title": "Quem compôs ‘Sodade’?",
+      "publisher": "Correio da Manhã",
+      "url": "https://www.cmjornal.pt/cultura/detalhe/quem-compos-sodade",
+      "accessed": "2026-12-28",
+      "supports": "The song: others held the registration; Soares claimed it in court (in Portuguese: “registered in the names of Amândio Cabral and Luís Morais”)"
+    },
+    {
+      "title": "Quem compôs ‘Sodade’?",
+      "publisher": "Correio da Manhã",
+      "url": "https://www.cmjornal.pt/cultura/detalhe/quem-compos-sodade",
+      "accessed": "2026-12-28",
+      "supports": "The song: Soares went to court over the authorship (in Portuguese)"
+    },
+    {
+      "title": "Morreu Armando Zeferino Soares, pai da morna “Sodade”",
+      "publisher": "A Semana (archived)",
+      "url": "https://web.archive.org/web/20071031040759/http://www.asemana.cv/article.php3?id_article=23465",
+      "accessed": "2026-12-28",
+      "supports": "The song: in December 2006 a court confirmed Soares as the author (in Portuguese; the article is dated 4 April 2007)"
+    },
+    {
+      "title": "Morreu Armando Zeferino Soares, pai da morna “Sodade”",
+      "publisher": "A Semana (archived)",
+      "url": "https://web.archive.org/web/20071031040759/http://www.asemana.cv/article.php3?id_article=23465",
+      "accessed": "2026-12-28",
+      "supports": "The song: his own account, made the day he said goodbye to a group leaving for São Tomé (in Portuguese)"
+    },
+    {
+      "title": "Cape Verdean Island immortalised by Cesária Évora's song",
+      "publisher": "Africanews",
+      "url": "https://www.africanews.com/2022/09/12/cape-verdean-island-immortalised-by-cesaria-evoras-song/",
+      "accessed": "2026-12-28",
+      "supports": "The song: his old home is now a morna museum, on São Nicolau"
+    },
+    {
+      "title": "Cape Verdean Island immortalised by Cesária Évora's song",
+      "publisher": "Africanews",
+      "url": "https://www.africanews.com/2022/09/12/cape-verdean-island-immortalised-by-cesaria-evoras-song/",
+      "accessed": "2026-12-28",
+      "supports": "The song: the house is a museum of morna"
+    },
+    {
+      "title": "Morna, musical practice of Cabo Verde",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/morna-musical-practice-of-cabo-verde-01469",
+      "accessed": "2026-12-28",
+      "supports": "The song: what mornas are about"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The song: tears in Japan (Armando Tito, who toured with Évora)"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The return: she never saw João again, and learned he had died; she prefers his version"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The return: what the song does now"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The long road: Edson Brito, historian, on forced migration, and the trading post"
+    },
+    {
+      "title": "The story of morna: Cape Verde’s music of displacement and return",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2021/5/23/morna-the-music-of-displacement-and-return",
+      "accessed": "2026-12-28",
+      "supports": "The return: ten years and four months, very little pay, happy to come home"
+    },
+    {
+      "title": "Cesária Évora: memories of a journey",
+      "publisher": "PAM – Pan African Music",
+      "url": "https://pan-african-music.com/en/cesaria-evora-ten-years/",
+      "accessed": "2026-12-28",
+      "supports": "The song: Évora’s 1992 album"
+    },
+    {
+      "title": "Cesária Évora: memories of a journey",
+      "publisher": "PAM – Pan African Music",
+      "url": "https://pan-african-music.com/en/cesaria-evora-ten-years/",
+      "accessed": "2026-12-28",
+      "supports": "The long road: hunger and poverty behind the contracts"
+    },
+    {
+      "title": "Cidade Velha, Historic Centre of Ribeira Grande",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1310/",
+      "accessed": "2026-12-28",
+      "supports": "The long road: the islands’ place in the slave trade"
+    }
+  ],
+  "experience": [
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=ku_WZoTtT8Q",
+      "label": "Cesária Évora sings Sodade"
+    },
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/sodade/1857941789?i=1857941790",
+      "label": "Sodade, from Miss Perfumado"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000751.jpg",
+    "render": "original",
+    "description": "Early morning in the harbour at Tarrafal on São Nicolau, seen over the rail of a ship: fishing boats at the quay, sun on the water, dry hills behind the town.",
+    "creator": "Herbert wie",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Porto_do_Tarrafal_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Porto_do_Tarrafal_S%C3%A3o_Nicolau%2C_Cabo_Verde.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Herbert wie, CC BY-SA 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 2048 × 1536 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution and share-alike required (CC BY-SA 4.0).",
+    "sha256": "9dcad77d3131303c5301aa2e0ae761208828188bce6cf27eee18ae00539d9895",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 843126
+  },
+  "drawing": {
+    "file": "MD000751-drawing.svg",
+    "description": "A guitar on a quay, its strings running off the end of the neck and out across the water to a small ship on the horizon. An invented scene. Labelled SODADE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

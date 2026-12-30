@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="40" width="140" height="18"/>
+    <path d="M50 40v18M70 40v18M90 40v18M110 40v18M130 40v18M150 40v18" stroke-width="1"/>
+    <path d="M54 44l12 10M54 50l8 6M60 42l10 8M74 44l12 10M74 50l8 6M80 42l10 8M94 44l12 10M94 50l8 6M100 42l10 8M114 44l12 10M114 50l8 6M120 42l10 8M134 44l12 10M134 50l8 6M140 42l10 8M154 44l12 10M154 50l8 6M160 42l10 8" stroke-width="0.6"/>
+    <rect x="30" y="82" width="140" height="18"/>
+    <path d="M50 82v18M70 82v18M90 82v18M110 82v18M130 82v18M150 82v18" stroke-width="1"/>
+    <path d="M34 86l12 10M34 92l8 6M40 84l10 8" stroke-width="0.6"/>
+    <path d="M30 32v-4M170 32v-4M30 30h140" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE HOUR OF PAIN</text>
+</svg>

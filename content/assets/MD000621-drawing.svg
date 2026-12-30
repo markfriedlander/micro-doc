@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+
+    <circle cx="100" cy="34.700" r="3" fill="currentColor"/>
+    <path d="M91 76V38C91 29 109 29 109 38V70"/>
+    <path d="M83 82V38C83 20 117 20 117 38V70"/>
+    <path d="M83 76H91M109 70H117"/>
+    <path d="M84 40L90 44L84 48L90 52L84 56L90 60L84 64L90 68L84 72M110 40L116 44L110 48L116 52L110 56L116 60L110 64" stroke-width="0.9"/>
+    <path d="M84 76L82.500 84M87 76V85M90 76L91.500 84M110 70L108.500 78M113 70V79M116 70L117.500 78" stroke-width="1"/>
+    <path d="M66 90V121H93C94 114 90 110 85 109C82 108 81 106 81 103V90M66 118H92.500"/><ellipse cx="73.500" cy="90" rx="7.500" ry="2.200"/>
+    <path d="M106 90V121H133C134 114 130 110 125 109C122 108 121 106 121 103V90M106 118H132.500"/><ellipse cx="113.500" cy="90" rx="7.500" ry="2.200"/>
+    <path d="M30 121H170" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1">HIS LITTLE SASH</text>
+</svg>

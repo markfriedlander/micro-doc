@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 18v52M100 18v52M140 18v52" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M56 64l4 6 4-6M96 64l4 6 4-6M136 64l4 6 4-6" stroke-width="1"/>
+    <path d="M30 40h140"/>
+    <path d="M30 50h140" stroke-width="1"/>
+    <path d="M30 60h140" stroke-width="1"/>
+    <path d="M30 72h140v10H30z"/>
+    <path d="M34 74l4 6M42 74l4 6M50 74l4 6M58 74l4 6M66 74l4 6M74 74l4 6M82 74l4 6M90 74l4 6M98 74l4 6M106 74l4 6M114 74l4 6M122 74l4 6M130 74l4 6M138 74l4 6M146 74l4 6M154 74l4 6M162 74l4 6" stroke-width="0.8"/>
+    <path d="M30 90h140" stroke-width="1"/>
+    <path d="M30 98h140" stroke-width="1"/>
+    <path d="M30 106h140"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">OPACIFIER</text>
+</svg>

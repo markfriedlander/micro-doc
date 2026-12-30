@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 112h152"/>
+    <path d="M36 112V44M52 112V44M68 112V44M84 112V44M100 112V44M116 112V44M132 112V44"/>
+    <path d="M148 112V86M164 112V86"/>
+    <path d="M24 40h152" stroke-width="1" stroke-dasharray="2 4"/>
+    <circle cx="36" cy="44" r="1.8" fill="currentColor" stroke="none"/>
+    <circle cx="52" cy="44" r="1.8" fill="currentColor" stroke="none"/>
+    <circle cx="68" cy="44" r="1.8" fill="currentColor" stroke="none"/>
+    <circle cx="84" cy="44" r="1.8" fill="currentColor" stroke="none"/>
+    <circle cx="100" cy="44" r="1.8" fill="currentColor" stroke="none"/>
+    <circle cx="116" cy="44" r="1.8" fill="currentColor" stroke="none"/>
+    <circle cx="132" cy="44" r="1.8" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SEVEN OF NINE</text>
+</svg>

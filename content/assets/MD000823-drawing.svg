@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 70c5-5 13-5 16 0l8 3-8 3c-3 9-14 15-28 14-12-1-22-4-34-3l-20 8 6-10-8-6 20 0c10 0 16-2 24-6 9-4 16-1 24-3z"/>
+    <path d="M118 74C112 52 98 36 78 26c0 14 4 32 18 50"/>
+    <path d="M110 58c-6-9-13-16-22-22M104 66c-5-8-11-14-19-18" stroke-width="1"/>
+    <path d="M124 71c4-18 0-32-10-44-6 7-9 15-9 24"/>
+  </g>
+  <circle cx="141" cy="71.500" r="1.500" fill="currentColor"/>
+  <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+    <path d="M186 60c-14-1-22-8-34-8M188 74h-26M186 88c-14 1-22 10-40 12-26 3-50-2-78 4M56 74c-10 0-18-2-28 0M60 60c-10-1-20-1-30 1M178 104c-20 4-40 8-60 8"/>
+  </g>
+  <text x="101" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE AIR</text>
+</svg>

@@ -1,0 +1,331 @@
+{
+  "id": "MD000426",
+  "subject": {
+    "title": "William Faulkner – The Sound and the Fury",
+    "canon_ref": "canon.txt:427 William Faulkner – The Sound and the Fury"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1929",
+    "kind": "published",
+    "start": 1929,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Faulkner wanted his novel’s opening printed in colored ink.",
+  "turn": "How do you follow a mind where past and present are one?",
+  "body": "*The Sound and the Fury* (1929) opens inside Benjy Compson, a 33-year-old man with severe mental disabilities, whose memories of many times weave together. Faulkner wanted colored inks to mark the jumps. Color cost too much, so it appeared in black, with italics. A 2012 edition used fourteen colors.",
+  "story": [
+    {
+      "label": "A snag",
+      "text": "April Seventh, 1928. Benjy and Luster crawl through a broken place in a fence. “You snagged on that nail again,” Luster says.\n\nThen the type turns italic: “Caddy uncaught me and we crawled through.” Now it is cold, and Caddy is talking about Christmas. One nail, two days, and the italics mark the jump. Faulkner said the title, Macbeth’s tale “told by an idiot,” came from this section."
+    },
+    {
+      "label": "Colored ink",
+      "text": "In 1929 an editor, Ben Wasson, swapped the italics for gaps between lines. Faulkner put the italics back. The gaps made “a most dull and poorly articulated picture to my eye.”\n\n“I wish publishing was advanced enough to use colored ink,” he wrote. Later he marked a copy in crayon for a special edition that never came. By 1955 he had “no desire to see the novel so printed.”"
+    },
+    {
+      "label": "Fourteen colors",
+      "text": "In 2012 the Folio Society printed Benjy’s section in inks of 14 colors, with a bookmark key to date passages. The society says over 1,000 of its 1,480 copies sold within weeks.\n\nScholars never settled how many time periods it holds, co-editor Ross wrote; the 14 he and Noel Polk chose are “defensible.” Miles Orvell of Temple asked: “Shouldn’t we preserve a degree of confusion?”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000426-b3.svg",
+        "description": "A page of text lines, each drawn in a different dash pattern: a monochrome stand-in for one page printed in several colors, one per time."
+      }
+    }
+  ],
+  "meaning": "Faulkner called the book his “most splendid failure,” because he worked at it “the longest and the hardest”: Benjy first, then three more tellings, then an appendix some twenty years later. Read that way, the colored ink was one more try.",
+  "closing": "Should a reader be guided through Benjy’s confusion, or left inside it?",
+  "related": [
+    {
+      "id": "MD000425",
+      "why": "The title is Macbeth’s: life as a tale “told by an idiot, full of sound and fury.”"
+    },
+    {
+      "id": "MD000303",
+      "why": "The Inquirer says Benjy’s section is often compared to the work of Virginia Woolf or James Joyce; Mrs Dalloway also moves through a mind slipping into the past."
+    },
+    {
+      "id": "MD000094",
+      "why": "Joyce’s Ulysses, the other experiment the Inquirer names alongside Faulkner’s."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modernist-novel",
+      "name": "The Modernist Novel"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Faulkner now full of sound and fury … and color (Philadelphia Inquirer, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html"
+    },
+    {
+      "kind": "read",
+      "title": "Faulkner on writing the book four times (Faulkner at Virginia, 1957)",
+      "url": "https://faulkner.lib.virginia.edu/display/wfaudio07_2.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Turn: Benjy, 33, with severe mental disabilities; for him past and present are one"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Turn and Body: past and present are one; references to many times weave together"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and A snag: italics traditionally mark the back-and-forth through time"
+    },
+    {
+      "title": "William Faulkner and the Materials of Writing (excerpt: Introduction)",
+      "publisher": "Cambridge University Press, by Jonathan Berliner",
+      "url": "https://assets.cambridge.org/97810092/22327/excerpt/9781009222327_excerpt.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: published in 1929 by Cape and Smith in black ink only, given the cost of color"
+    },
+    {
+      "title": "The Sound and the Fury, by William Faulkner",
+      "publisher": "Project Gutenberg (eBook #75170)",
+      "url": "https://www.gutenberg.org/cache/epub/75170/pg75170.txt",
+      "accessed": "2026-12-19",
+      "supports": "A snag: the section is dated April Seventh, 1928"
+    },
+    {
+      "title": "The Sound and the Fury, by William Faulkner",
+      "publisher": "Project Gutenberg (eBook #75170)",
+      "url": "https://www.gutenberg.org/cache/epub/75170/pg75170.txt",
+      "accessed": "2026-12-19",
+      "supports": "A snag: Benjy and Luster go through the broken place in the fence"
+    },
+    {
+      "title": "The Sound and the Fury, by William Faulkner",
+      "publisher": "Project Gutenberg (eBook #75170)",
+      "url": "https://www.gutenberg.org/cache/epub/75170/pg75170.txt",
+      "accessed": "2026-12-19",
+      "supports": "A snag: Luster on the nail"
+    },
+    {
+      "title": "The Sound and the Fury, by William Faulkner",
+      "publisher": "Project Gutenberg (eBook #75170)",
+      "url": "https://www.gutenberg.org/cache/epub/75170/pg75170.txt",
+      "accessed": "2026-12-19",
+      "supports": "A snag: the italic passage that follows"
+    },
+    {
+      "title": "The Sound and the Fury, by William Faulkner",
+      "publisher": "Project Gutenberg (eBook #75170)",
+      "url": "https://www.gutenberg.org/cache/epub/75170/pg75170.txt",
+      "accessed": "2026-12-19",
+      "supports": "A snag: cold, and Caddy mentions Christmas"
+    },
+    {
+      "title": "Faulkner at Virginia: Virginia Colleges Conference, tape 2 (15 April 1957)",
+      "publisher": "University of Virginia, Faulkner at Virginia audio archive",
+      "url": "https://faulkner.lib.virginia.edu/display/wfaudio07_2.html",
+      "accessed": "2026-12-19",
+      "supports": "A snag: the title came from Benjy’s section"
+    },
+    {
+      "title": "Macbeth, by William Shakespeare",
+      "publisher": "Project Gutenberg (eBook #1533)",
+      "url": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "accessed": "2026-12-19",
+      "supports": "A snag: Macbeth’s line “told by an idiot”"
+    },
+    {
+      "title": "William Faulkner and the Materials of Writing (excerpt: Introduction)",
+      "publisher": "Cambridge University Press, by Jonathan Berliner",
+      "url": "https://assets.cambridge.org/97810092/22327/excerpt/9781009222327_excerpt.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the color was for the opening section"
+    },
+    {
+      "title": "William Faulkner and the Materials of Writing (excerpt: Introduction)",
+      "publisher": "Cambridge University Press, by Jonathan Berliner",
+      "url": "https://assets.cambridge.org/97810092/22327/excerpt/9781009222327_excerpt.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Colored ink: the 1929 letter to Ben Wasson"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Colored ink: the letter’s wording"
+    },
+    {
+      "title": "William Faulkner and the Materials of Writing (excerpt: Introduction)",
+      "publisher": "Cambridge University Press, by Jonathan Berliner",
+      "url": "https://assets.cambridge.org/97810092/22327/excerpt/9781009222327_excerpt.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Colored ink: the wording “a most dull and poorly articulated picture to my eye” (Meriwether, below, shows it was aimed at the breaks, not the italics)"
+    },
+    {
+      "title": "Notes on the Textual History of The Sound and the Fury",
+      "publisher": "University of Saskatchewan (James B. Meriwether)",
+      "url": "https://drc.usask.ca/projects/faulkner/main/criticism/meriwether.html",
+      "accessed": "2026-12-27",
+      "supports": "Colored ink: Wasson replaced the italics with wider spacing between lines"
+    },
+    {
+      "title": "Notes on the Textual History of The Sound and the Fury",
+      "publisher": "University of Saskatchewan (James B. Meriwether)",
+      "url": "https://drc.usask.ca/projects/faulkner/main/criticism/meriwether.html",
+      "accessed": "2026-12-27",
+      "supports": "Colored ink: Faulkner restored his italics in proof"
+    },
+    {
+      "title": "Notes on the Textual History of The Sound and the Fury",
+      "publisher": "University of Saskatchewan (James B. Meriwether)",
+      "url": "https://drc.usask.ca/projects/faulkner/main/criticism/meriwether.html",
+      "accessed": "2026-12-27",
+      "supports": "Colored ink: it was the breaks he found dull and disjointed"
+    },
+    {
+      "title": "Notes on the Textual History of The Sound and the Fury",
+      "publisher": "University of Saskatchewan (James B. Meriwether)",
+      "url": "https://drc.usask.ca/projects/faulkner/main/criticism/meriwether.html",
+      "accessed": "2026-12-27",
+      "supports": "Colored ink: in 1955 he no longer wanted the colors"
+    },
+    {
+      "title": "William Faulkner and the Materials of Writing (excerpt: Introduction)",
+      "publisher": "Cambridge University Press, by Jonathan Berliner",
+      "url": "https://assets.cambridge.org/97810092/22327/excerpt/9781009222327_excerpt.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Colored ink: the crayon-marked copy for a special edition"
+    },
+    {
+      "title": "William Faulkner and the Materials of Writing (excerpt: Introduction)",
+      "publisher": "Cambridge University Press, by Jonathan Berliner",
+      "url": "https://assets.cambridge.org/97810092/22327/excerpt/9781009222327_excerpt.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Colored ink: the special edition never happened"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Fourteen colors: the Folio Society printed it in inks of 14 colors"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-27",
+      "supports": "Fourteen colors: the colors are for Benjy’s section"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Fourteen colors: a bookmark with a color/time key"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Fourteen colors: over 1,000 of 1,480 copies sold within weeks"
+    },
+    {
+      "title": "Scholars Add Color, New Reading Options to Faulkner Classic",
+      "publisher": "Mississippi State University, via Newswise",
+      "url": "https://www.newswise.com/articles/scholars-add-color-new-reading-options-to-faulkner-classic",
+      "accessed": "2026-12-19",
+      "supports": "Fourteen colors: Noel Polk and Ross edited the color-coded Folio Society edition"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Fourteen colors: Ross on the 14 episodes"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Fourteen colors: Miles Orvell, professor of English at Temple"
+    },
+    {
+      "title": "Faulkner now full of sound and fury ... and color",
+      "publisher": "The Philadelphia Inquirer, by John Timpane (July 15, 2012)",
+      "url": "https://www.inquirer.com/philly/entertainment/literature/20120715_Faulkner_now_full_of_sound_and_fury_____and_color.html",
+      "accessed": "2026-12-19",
+      "supports": "Fourteen colors: Orvell’s question"
+    },
+    {
+      "title": "Faulkner at Virginia: Virginia Colleges Conference, tape 2 (15 April 1957)",
+      "publisher": "University of Virginia, Faulkner at Virginia audio archive",
+      "url": "https://faulkner.lib.virginia.edu/display/wfaudio07_2.html",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: his most splendid failure, because he worked at it longest and hardest"
+    },
+    {
+      "title": "Faulkner at Virginia: Virginia Colleges Conference, tape 2 (15 April 1957)",
+      "publisher": "University of Virginia, Faulkner at Virginia audio archive",
+      "url": "https://faulkner.lib.virginia.edu/display/wfaudio07_2.html",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Benjy first, then Quentin, Jason and Faulkner"
+    },
+    {
+      "title": "Faulkner at Virginia: Virginia Colleges Conference, tape 2 (15 April 1957)",
+      "publisher": "University of Virginia, Faulkner at Virginia audio archive",
+      "url": "https://faulkner.lib.virginia.edu/display/wfaudio07_2.html",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: an appendix about twenty years afterwards"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000426.jpg",
+    "render": "original",
+    "description": "William Faulkner photographed by Carl Van Vechten on 11 December 1954, against a brick wall.",
+    "creator": "Carl Van Vechten; digital restoration by Adam Cuerden",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Van_Vechten_-_William_Faulkner.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Carl_Van_Vechten_-_William_Faulkner.jpg",
+    "license": "No known copyright restrictions (Library of Congress, Van Vechten Collection); public domain per Wikimedia Commons",
+    "credit": "Carl Van Vechten, 1954. Library of Congress, Prints and Photographs Division, Van Vechten Collection (LC-DIG-ppmsca-10445); restoration by Adam Cuerden",
+    "accessed": "2026-12-19",
+    "modifications": "downscaled from 2507 × 3526 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "8973fdd3d08000a4a5c817ab075164cdb96a2bbff5f473e1c2a0124b7bc4744b",
+    "width": 1422,
+    "height": 2000,
+    "bytes": 428701
+  },
+  "drawing": {
+    "file": "MD000426-drawing.svg",
+    "description": "A fence with one nail; from the nail the line splits in two, one solid and one dashed: one snag, two days."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

@@ -1,0 +1,445 @@
+{
+  "id": "MD000715",
+  "subject": {
+    "title": "Louis Pasteur – Germ Theory",
+    "canon_ref": "canon.txt:195"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1881",
+    "kind": "event",
+    "start": 1881,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A doubting vet shook Pasteur’s tube to keep the test fair.",
+  "turn": "The test held up. Much later, his notebooks told more.",
+  "body": "In 1881 Louis Pasteur put germ theory on trial in a French farmyard: two flocks, one vaccinated, both given deadly anthrax microbes. The vaccinated sheep lived; the others died. The idea that germs cause disease had many builders. The vaccine did too, and that part he kept quiet.",
+  "story": [
+    {
+      "label": "An old idea",
+      "text": "Many people still blamed disease on bad air. In the early 1860s Pasteur boiled broths in flasks with long, curved necks. Air could get in, but its germs settled in the bend, and the liquid kept. Tilt it until it touched the dust, and it spoiled.\n\nHe wasn’t the first to say germs cause disease. His experiments gave the idea strong support.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000715-b1.svg",
+        "description": "A round flask of liquid with a long neck bent like a swan’s. The open end lets air in; specks of dust rest in the low bend and go no further."
+      }
+    },
+    {
+      "label": "Many hands",
+      "text": "In 1847, in Vienna, Ignaz Semmelweis had doctors disinfect their hands, and deaths in his ward fell sharply. He suspected matter from corpses. In 1867 the surgeon Joseph Lister, crediting Pasteur, described dressing wounds with carbolic acid.\n\nIn the 1870s Robert Koch, a young German district doctor, showed that a spore-forming bacterium causes anthrax. Pasteur, not convinced, ran his own experiments. They confirmed Koch."
+    },
+    {
+      "label": "The dare",
+      "text": "Hippolyte Rossignol, a vet who didn’t believe in germ theory, offered his farm for a public test. Pasteur’s programme left no way out: “The twenty-five unvaccinated sheep will all perish.”\n\nOn May 31, 1881, every animal got the deadly culture. Another sceptical vet, Biot, first shook the tube hard, so that no part would be weaker than the rest. He asked for bigger doses too. They were tripled.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000715-b3.jpg",
+        "description": "An old engraving of a sheep being inoculated in a farmyard: one man holds it up by the forelegs while another kneels to inject the inner thigh. The Wellcome Collection titles it “Pasteur inoculating sheep against anthrax.”",
+        "creator": "Signed “Jacquemin”; Wellcome Collection",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pasteur_inoculating_sheep_against_anthrax._Wellcome_L0003758.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Pasteur_inoculating_sheep_against_anthrax._Wellcome_L0003758.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Wellcome Collection, CC BY 4.0, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "none",
+        "restrictions": "attribution required if redistributed",
+        "sha256": "d9526b7bc16cf08623fde913c23c9b79b23a1b84477da68ed6c514c1121da272",
+        "width": 1412,
+        "height": 1362,
+        "bytes": 1153500
+      }
+    },
+    {
+      "label": "Two days",
+      "text": "First came word that a few vaccinated sheep had fevers. Pasteur’s “faith staggered for a time,” his assistant Émile Roux recalled.\n\nOn June 2 he walked into the farmyard. Twenty-one unvaccinated sheep and a goat lay dead, side by side. The rest were dying. The vaccinated ones were in perfect health. One, a pregnant ewe, died the next day; the post-mortem did not blame the vaccine."
+    },
+    {
+      "label": "The notebooks",
+      "text": "Pasteur had told his family to keep his notebooks private forever. In 1964 his grandson gave them to France’s national library. The historian Gerald Geison spent a year learning to read the tiny handwriting.\n\nThe farm vaccine, they showed, wasn’t the kind Pasteur had announced, weakened by air. It was his colleagues Chamberland and Roux’s, weakened with a chemical, potassium bichromate. A rival, Toussaint, had already used carbolic acid."
+    },
+    {
+      "label": "Two verdicts",
+      "text": "Geison saw “deception,” though he ranked Pasteur among the greatest scientists who ever lived. Max Perutz, a scientist himself, was indignant: Pasteur never claimed the farm vaccine was made with air, he wrote, and both methods work by oxidizing. So, no deception.\n\nPasteur’s 1881 report names neither air nor the chemical. But it says his anthrax vaccines came from the method behind his chicken cholera vaccine. That one used air."
+    }
+  ],
+  "meaning": "The farmyard answered a question about nature: a weakened microbe could protect against a deadly one. The notebooks raise a question about people: whose vaccine was it, and who was told? Neither answer cancels the other.",
+  "closing": "If the vaccine worked, why does it matter how he said it was made?",
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Pioneer Defended: Max Perutz’s case for Pasteur",
+      "url": "https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/"
+    },
+    {
+      "kind": "read",
+      "title": "Geison answers Perutz, and Perutz replies",
+      "url": "https://www.nybooks.com/articles/1996/04/04/pasteur-and-the-culture-wars-an-exchange/"
+    }
+  ],
+  "related": [
+    {
+      "id": "MD000580",
+      "why": "The earlier vaccine that Pasteur’s generation set out to go beyond: Jenner’s cowpox test on a boy."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Louis Pasteur",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/scientific-bios/historical-profile-louis-pasteur",
+      "accessed": "2026-12-27",
+      "supports": "Turn / The notebooks: the notebooks show a chemically weakened vaccine"
+    },
+    {
+      "title": "Louis Pasteur",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/scientific-bios/historical-profile-louis-pasteur",
+      "accessed": "2026-12-27",
+      "supports": "Body / An old idea: not the first, but his experiments gave the theory strong support"
+    },
+    {
+      "title": "Louis Pasteur",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/scientific-bios/historical-profile-louis-pasteur",
+      "accessed": "2026-12-27",
+      "supports": "An old idea: many blamed bad air"
+    },
+    {
+      "title": "Louis Pasteur",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/scientific-bios/historical-profile-louis-pasteur",
+      "accessed": "2026-12-27",
+      "supports": "An old idea: the early 1860s"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "An old idea: the curved-neck flasks, and tilting them"
+    },
+    {
+      "title": "Ignaz Semmelweis",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/",
+      "accessed": "2026-12-27",
+      "supports": "Many hands: Semmelweis’s rule and the fall in deaths"
+    },
+    {
+      "title": "Ignaz Semmelweis",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/",
+      "accessed": "2026-12-27",
+      "supports": "Many hands: deaths fell"
+    },
+    {
+      "title": "Ignaz Semmelweis",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/",
+      "accessed": "2026-12-27",
+      "supports": "Many hands: he suspected matter from corpses (1847)"
+    },
+    {
+      "title": "Antiseptic Principle of the Practice of Surgery, 1867 (Joseph Lister)",
+      "publisher": "Fordham University, Internet Modern History Sourcebook",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1867lister.asp",
+      "accessed": "2026-12-27",
+      "supports": "Many hands: Lister credits Pasteur, 1867"
+    },
+    {
+      "title": "Antiseptic Principle of the Practice of Surgery, 1867 (Joseph Lister)",
+      "publisher": "Fordham University, Internet Modern History Sourcebook",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1867lister.asp",
+      "accessed": "2026-12-27",
+      "supports": "Many hands: carbolic acid"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Many hands: Koch, 1876"
+    },
+    {
+      "title": "Pasteur et Koch: un duel de géants dans le monde des microbes (Maxime Schwartz and Annick Perrot)",
+      "publisher": "Académie des sciences",
+      "url": "https://www.academie-sciences.fr/pdf/hse/ress_Schwartz2.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Many hands: Koch showed anthrax is caused by a spore-forming bacterium"
+    },
+    {
+      "title": "Pasteur et Koch: un duel de géants dans le monde des microbes (Maxime Schwartz and Annick Perrot)",
+      "publisher": "Académie des sciences",
+      "url": "https://www.academie-sciences.fr/pdf/hse/ress_Schwartz2.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Many hands: Pasteur, not convinced, confirmed Koch"
+    },
+    {
+      "title": "Scrutiny or public spectacle? How Louis Pasteur put the anthrax vaccine on trial",
+      "publisher": "Gavi, the Vaccine Alliance",
+      "url": "https://www.gavi.org/vaccineswork/scrutiny-or-public-spectacle-how-louis-pasteur-put-anthrax-vaccine-trial",
+      "accessed": "2026-12-27",
+      "supports": "The dare: Rossignol doubted germ theory; it was his farm"
+    },
+    {
+      "title": "About the Cover: Experimentation du virus charbonneux",
+      "publisher": "CDC, Emerging Infectious Diseases",
+      "url": "https://wwwnc.cdc.gov/eid/article/8/2/AC-0802",
+      "accessed": "2026-12-27",
+      "supports": "Body / The dare: the public challenge"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "The dare: the programme"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Headline / The dare: Biot shook the tube"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Headline / The dare: why he shook it"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "The dare: Biot’s scepticism"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "The dare: the triple dose"
+    },
+    {
+      "title": "About the Cover: Experimentation du virus charbonneux",
+      "publisher": "CDC, Emerging Infectious Diseases",
+      "url": "https://wwwnc.cdc.gov/eid/article/8/2/AC-0802",
+      "accessed": "2026-12-27",
+      "supports": "The dare: May 31"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Two days: the fevers"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Two days: Roux on Pasteur’s doubt"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Body / Two days: the farmyard on June 2, the bodies side by side (its count of sheep includes the goat)"
+    },
+    {
+      "title": "Compte rendu sommaire des expériences faites à Pouilly-le-Fort (Louis Pasteur, 1881), Comptes rendus vol. 92, pp. 1378–1383",
+      "publisher": "Académie des sciences, via Internet Archive",
+      "url": "https://archive.org/download/ComptesRendusAcademieDesSciences0092/ComptesRendusAcadmieDesSciences-Tome092-Janvier-juin1881_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two days: twenty-one sheep and the goat"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Two days: the last unvaccinated sheep"
+    },
+    {
+      "title": "Compte rendu sommaire des expériences faites à Pouilly-le-Fort (Louis Pasteur, 1881), Comptes rendus vol. 92, pp. 1378–1383",
+      "publisher": "Académie des sciences, via Internet Archive",
+      "url": "https://archive.org/download/ComptesRendusAcademieDesSciences0092/ComptesRendusAcadmieDesSciences-Tome092-Janvier-juin1881_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two days: the ewe died the next day, June 3"
+    },
+    {
+      "title": "Compte rendu sommaire des expériences faites à Pouilly-le-Fort (Louis Pasteur, 1881), Comptes rendus vol. 92, pp. 1378–1383",
+      "publisher": "Académie des sciences, via Internet Archive",
+      "url": "https://archive.org/download/ComptesRendusAcademieDesSciences0092/ComptesRendusAcadmieDesSciences-Tome092-Janvier-juin1881_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two days: the post-mortem did not blame the vaccine"
+    },
+    {
+      "title": "The Pioneer Defended (M.F. Perutz)",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/",
+      "accessed": "2026-12-27",
+      "supports": "Two days: one goat in each group"
+    },
+    {
+      "title": "Examining Louis Pasteur’s “Private Science”",
+      "publisher": "The Chronicle of Higher Education",
+      "url": "https://www.chronicle.com/article/examining-louis-pasteurs-private-science/",
+      "accessed": "2026-12-27",
+      "supports": "The notebooks: to be kept private"
+    },
+    {
+      "title": "Bicentenaire de la naissance de Pasteur (1822–1895): bibliographie",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/fr/bicentenaire-de-la-naissance-de-pasteur-1822-1895-bibliographie-novembre-2022",
+      "accessed": "2026-12-27",
+      "supports": "The notebooks: the grandson’s gift, 1964"
+    },
+    {
+      "title": "Bicentenaire de la naissance de Pasteur (1822–1895): bibliographie",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/fr/bicentenaire-de-la-naissance-de-pasteur-1822-1895-bibliographie-novembre-2022",
+      "accessed": "2026-12-27",
+      "supports": "The notebooks: the gift included laboratory registers"
+    },
+    {
+      "title": "Examining Louis Pasteur’s “Private Science”",
+      "publisher": "The Chronicle of Higher Education",
+      "url": "https://www.chronicle.com/article/examining-louis-pasteurs-private-science/",
+      "accessed": "2026-12-27",
+      "supports": "Body: the substitution kept quiet"
+    },
+    {
+      "title": "Examining Louis Pasteur’s “Private Science”",
+      "publisher": "The Chronicle of Higher Education",
+      "url": "https://www.chronicle.com/article/examining-louis-pasteurs-private-science/",
+      "accessed": "2026-12-27",
+      "supports": "The notebooks: learning to read them"
+    },
+    {
+      "title": "Pasteur’s “Private Science” (letters and Perutz’s reply)",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1997/02/06/pasteurs-private-science/",
+      "accessed": "2026-12-27",
+      "supports": "The notebooks: not the vaccine he had announced"
+    },
+    {
+      "title": "The Pioneer Defended (M.F. Perutz)",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/",
+      "accessed": "2026-12-27",
+      "supports": "The notebooks: Chamberland and Roux’s bichromate vaccine"
+    },
+    {
+      "title": "Louis Pasteur",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/scientific-bios/historical-profile-louis-pasteur",
+      "accessed": "2026-12-27",
+      "supports": "The notebooks: a rival already had a vaccine"
+    },
+    {
+      "title": "The Pioneer Defended (M.F. Perutz)",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/",
+      "accessed": "2026-12-27",
+      "supports": "The notebooks: Toussaint’s carbolic acid"
+    },
+    {
+      "title": "The Pioneer Defended (M.F. Perutz)",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/",
+      "accessed": "2026-12-27",
+      "supports": "Two verdicts: Geison’s charge, quoted by Perutz"
+    },
+    {
+      "title": "Pasteur and the Culture Wars: An Exchange (Geison and Perutz)",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1996/04/04/pasteur-and-the-culture-wars-an-exchange/",
+      "accessed": "2026-12-27",
+      "supports": "Two verdicts: Geison’s praise"
+    },
+    {
+      "title": "The Pioneer Defended (M.F. Perutz)",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/",
+      "accessed": "2026-12-27",
+      "supports": "Two verdicts: Perutz, no public statement either way"
+    },
+    {
+      "title": "The Pioneer Defended (M.F. Perutz)",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/12/21/the-pioneer-defended/",
+      "accessed": "2026-12-27",
+      "supports": "Two verdicts: Perutz, same effect, no deception"
+    },
+    {
+      "title": "Compte rendu sommaire des expériences faites à Pouilly-le-Fort (Louis Pasteur, 1881), Comptes rendus vol. 92, pp. 1378–1383",
+      "publisher": "Académie des sciences, via Internet Archive",
+      "url": "https://archive.org/download/ComptesRendusAcademieDesSciences0092/ComptesRendusAcadmieDesSciences-Tome092-Janvier-juin1881_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two verdicts: what the 1881 report says of the method (the whole report was read: no mention of air, oxygen or a chemical)"
+    },
+    {
+      "title": "De l’atténuation des virus et de leur retour à la virulence (Louis Pasteur, February 28, 1881), Comptes rendus vol. 92, p. 429",
+      "publisher": "Académie des sciences, via Internet Archive",
+      "url": "https://archive.org/download/ComptesRendusAcademieDesSciences0092/ComptesRendusAcadmieDesSciences-Tome092-Janvier-juin1881_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two verdicts: the chicken cholera vaccine used air, in his own words"
+    },
+    {
+      "title": "The Life of Pasteur (René Vallery-Radot, Pasteur’s son-in-law), translated by Mrs. R. L. Devonshire",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/60956/old/60956-h/60956-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Two verdicts: the chicken cholera vaccine used air"
+    },
+    {
+      "title": "Scrutiny or public spectacle? How Louis Pasteur put the anthrax vaccine on trial",
+      "publisher": "Gavi, the Vaccine Alliance",
+      "url": "https://www.gavi.org/vaccineswork/scrutiny-or-public-spectacle-how-louis-pasteur-put-anthrax-vaccine-trial",
+      "accessed": "2026-12-27",
+      "supports": "Two verdicts: the report does not name the chemical"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000715.jpg",
+    "render": "original",
+    "description": "Louis Pasteur, painted by Albert Edelfelt in 1885: in a dark coat among bottles and flasks, he holds a glass jar up to the light and a paper in his other hand.",
+    "creator": "Albert Edelfelt (painting); photograph by Ondra Havala",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg",
+    "license": "Public domain",
+    "credit": "Albert Edelfelt, Louis Pasteur (1885), via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px with sips; no crop by us (the Commons uploader corrected the perspective and cropped out the frame)",
+    "restrictions": null,
+    "sha256": "14f7c34d1dfb68c9b353d72348bcac8c4f6bf5ee0fa2844e2e15163510fe3314",
+    "width": 1644,
+    "height": 2000,
+    "bytes": 914617
+  },
+  "drawing": {
+    "file": "MD000715-drawing.svg",
+    "description": "Two pens side by side, five rows of five sheep in each. On the left every sheep stands; on the right every sheep lies on its back, legs up. Labelled ONE NEEDLE APART. A diagram of the test, not a head count of the day: one animal in each group was a goat."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

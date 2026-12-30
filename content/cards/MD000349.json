@@ -1,0 +1,284 @@
+{
+  "id": "MD000349",
+  "subject": {
+    "title": "Galen – Anatomy & Physiology",
+    "canon_ref": "canon.txt:164"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "2nd century CE",
+    "kind": "discovered",
+    "start": 101,
+    "end": 200,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Galen cut a nerve, and a squealing pig went silent.",
+  "turn": "His own rule, to look for yourself, would one day undo him.",
+  "body": "Galen (129–c. 216), a Greek physician in Rome, treated anatomy as the foundation of medicine and tested it on living animals, showing that the brain controls the voice. But he never dissected a human. In 1543 Vesalius showed that parts of his anatomy were more animal than human.",
+  "story": [
+    {
+      "label": "The squealing pig",
+      "text": "Galen moved to Rome in 162 and rose fast on public demonstrations of anatomy. Before the elders of Rome, he cut a nerve in a live pig’s neck, and it stopped squealing.\n\nThe Stoics put the mind’s ruling part in the heart. Galen described a nerve running from the brain, down toward the heart, then back up to the larynx. Cut it, the voice went. The brain controlled it."
+    },
+    {
+      "label": "Apes, not people",
+      "text": "Galen dissected Barbary apes, pigs, sheep and goats, and he was an accurate observer. He showed, Britannica notes, that arteries carry blood, not air, as had been taught for 400 years.\n\nBut the traditions of Rome did not allow dissecting a human. So he inferred human anatomy from animals, and the inferences often led him into errors. His account of the uterus, Britannica says, is largely a dog’s."
+    },
+    {
+      "label": "The book, not the body",
+      "text": "Galen’s books outlived Rome. Cities like Baghdad translated and studied them, and from the late 11th century, Britannica says, Europeans put those versions into Latin and built medical training on them.\n\nProfessors, the UC Museum of Paleontology says, read Galen to students while a surgeon dissected an executed criminal. Why look, if it was all in the book? Lost along the way was Galen’s own emphasis on observing for oneself."
+    },
+    {
+      "label": "Three, not seven",
+      "text": "Renaissance physicians went back to Galen, first printed whole in Greek in 1525, and did as he urged: they set out to repeat his experiments and observations. At Padua, Andreas Vesalius dissected corpses himself.\n\nThe human breastbone has three segments; Galen said seven. Galen had never dissected a human, Vesalius realized. His *Fabrica* of 1543 set out what he found. Following Galen’s advice had toppled him as an anatomist.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000349-b4.svg",
+        "description": "Two breastbones side by side, a schematic comparison: on the left one divided into seven segments, as Galen described it; on the right the human breastbone in three. Labelled SEVEN OR THREE."
+      }
+    }
+  ],
+  "meaning": null,
+  "closing": "Is the best thing a teacher leaves the method that proves him wrong?",
+  "related": [
+    {
+      "id": "MD000313",
+      "why": "Britannica says Galen revered Hippocrates as the fount of all medical learning."
+    },
+    {
+      "id": "MD000022",
+      "why": "Galen served Marcus Aurelius as a physician."
+    },
+    {
+      "id": "MD000157",
+      "why": "Galen’s physiology, Britannica says, mixed ideas from Aristotle and Plato with Hippocrates."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    },
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Body: Galen, 129–c. 216, a Greek physician"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Body: made anatomy the foundation of medicine; Apes, not people: dissected Barbary apes, pigs, sheep and goats"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Body and The squealing pig: experiments on living animals showed the brain controls the voice"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "The squealing pig: moved to Rome in 162 and rose through public demonstrations of anatomy"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Apes, not people: an accurate observer; arteries carry blood, not air, as taught for 400 years"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Apes, not people: inferences from animals often led him into errors; the uterus largely a dog’s"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Three, not seven: printed in Greek in full in 1525; physicians repeated his experiments; this overthrew his authority as an anatomist (turn and closing)"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Three, not seven: first printed whole in Greek in 1525"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Body: in 1543 Vesalius showed parts of Galen’s anatomy were more animal than human"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Related: Galen served Marcus Aurelius as physician"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "Related: Galen’s physiology mixed Plato, Aristotle and Hippocrates, whom he revered"
+    },
+    {
+      "title": "History of the Recurrent Laryngeal Nerve: From Galen to Lahey (World Journal of Surgery, 2009; abstract)",
+      "publisher": "Springer Medicine (Kaplan, Salti, Roncella, Fulton and Kadowaki)",
+      "url": "https://www.springermedicine.com/history-of-the-recurrent-laryngeal-nerve-from-galen-to-lahey/20776454",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The squealing pig: before the elders of Rome, cutting the nerve in the neck silenced a live pig"
+    },
+    {
+      "title": "History of the Recurrent Laryngeal Nerve: From Galen to Lahey (World Journal of Surgery, 2009; abstract)",
+      "publisher": "Springer Medicine (Kaplan, Salti, Roncella, Fulton and Kadowaki)",
+      "url": "https://www.springermedicine.com/history-of-the-recurrent-laryngeal-nerve-from-galen-to-lahey/20776454",
+      "accessed": "2026-12-19",
+      "supports": "The squealing pig: the nerve ran from the brain, down toward the heart, then back up to the larynx"
+    },
+    {
+      "title": "Galen (Stanford Encyclopedia of Philosophy)",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galen/",
+      "accessed": "2026-12-19",
+      "supports": "The squealing pig: the Stoics placed the ruling part of the soul in the heart; Galen argued for the brain"
+    },
+    {
+      "title": "Galen (Stanford Encyclopedia of Philosophy)",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galen/",
+      "accessed": "2026-12-19",
+      "supports": "The squealing pig: public anatomical demonstrations in Rome"
+    },
+    {
+      "title": "Comparative Anatomy: Andreas Vesalius",
+      "publisher": "Understanding Evolution, UC Museum of Paleontology",
+      "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/comparative-anatomy-andreas-vesalius",
+      "accessed": "2026-12-19",
+      "supports": "Body and Three, not seven: Galen had never dissected a human; Apes, not people: the traditions of Rome did not allow it"
+    },
+    {
+      "title": "Comparative Anatomy: Andreas Vesalius",
+      "publisher": "Understanding Evolution, UC Museum of Paleontology",
+      "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/comparative-anatomy-andreas-vesalius",
+      "accessed": "2026-12-19",
+      "supports": "The book, not the body: translated and studied in Baghdad"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "The book, not the body: translated into Latin from the late 11th century"
+    },
+    {
+      "title": "Galen | Biography, Achievements, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Galen",
+      "accessed": "2026-12-19",
+      "supports": "The book, not the body: the Latin versions became the basis of medical training"
+    },
+    {
+      "title": "Comparative Anatomy: Andreas Vesalius",
+      "publisher": "Understanding Evolution, UC Museum of Paleontology",
+      "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/comparative-anatomy-andreas-vesalius",
+      "accessed": "2026-12-19",
+      "supports": "The book, not the body: his emphasis on observing for oneself was lost"
+    },
+    {
+      "title": "Comparative Anatomy: Andreas Vesalius",
+      "publisher": "Understanding Evolution, UC Museum of Paleontology",
+      "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/comparative-anatomy-andreas-vesalius",
+      "accessed": "2026-12-19",
+      "supports": "The book, not the body: a professor read Galen while a surgeon dissected an executed criminal; no point looking"
+    },
+    {
+      "title": "Comparative Anatomy: Andreas Vesalius",
+      "publisher": "Understanding Evolution, UC Museum of Paleontology",
+      "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/comparative-anatomy-andreas-vesalius",
+      "accessed": "2026-12-19",
+      "supports": "Three, not seven: Vesalius at Padua dissected corpses himself"
+    },
+    {
+      "title": "Comparative Anatomy: Andreas Vesalius",
+      "publisher": "Understanding Evolution, UC Museum of Paleontology",
+      "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/comparative-anatomy-andreas-vesalius",
+      "accessed": "2026-12-19",
+      "supports": "Three, not seven (and its drawing): the human breastbone has three segments; Galen said seven"
+    },
+    {
+      "title": "Comparative Anatomy: Andreas Vesalius",
+      "publisher": "Understanding Evolution, UC Museum of Paleontology",
+      "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/comparative-anatomy-andreas-vesalius",
+      "accessed": "2026-12-19",
+      "supports": "Three, not seven: the Fabrica of 1543 set out his discoveries"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Galen, physician and philosopher (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/galen/"
+    },
+    {
+      "kind": "read",
+      "title": "How Vesalius found the animal in Galen (UC Museum of Paleontology)",
+      "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/pre-1800/comparative-anatomy-andreas-vesalius"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000349.jpg",
+    "render": "original",
+    "description": "Woodcut from the title page of Galen’s collected works, printed by the Giunta press in Venice in 1565: Galen, labelled GALENVS, works over a pig tied to a table, surrounded by a crowd of named onlookers.",
+    "creator": "Unknown woodcut artist, for the Giunta edition of Galen’s Opera omnia (Venice, 1565)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Galen,_Opera_omnia,_dissection_of_a_pig._Wellcome_L0020565.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Galen%2C_Opera_omnia%2C_dissection_of_a_pig._Wellcome_L0020565.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Wellcome Collection, CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 5338 × 3312 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "950857cea5312efd9811ffb9ac87c5cd40cf019d51e369bd84433634b7c60eb9",
+    "width": 2000,
+    "height": 1241,
+    "bytes": 1258584
+  },
+  "drawing": {
+    "file": "MD000349-drawing.svg",
+    "description": "A schematic of the recurrent nerve: a dashed line runs down from the brain, turns under beside the heart and climbs back up to the larynx, crossed by a small cut mark. Labelled GALEN'S NERVE, SCHEMATIC."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 58H182" stroke-width="1"/>
+    <path d="M20.0 50v8 M33.5 50v8 M47.0 50v8 M60.5 50v8 M74.0 50v8 M87.5 50v8 M101.0 50v8 M114.5 50v8 M128.0 50v8 M141.5 50v8 M155.0 50v8 M168.5 50v8"/>
+    <path d="M182 58V34l-11 4.5 11 4.5"/>
+    <path d="M14 108H76" stroke-width="1"/>
+    <path d="M20.0 100v8 M24.2 100v8 M28.4 100v8 M32.6 100v8 M36.8 100v8 M41.0 100v8 M45.2 100v8 M49.4 100v8 M53.6 100v8 M57.8 100v8 M62.0 100v8 M66.2 100v8"/>
+    <path d="M76 108V76l16 6.5-16 6.5"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWELVE WEEKS</text>
+</svg>

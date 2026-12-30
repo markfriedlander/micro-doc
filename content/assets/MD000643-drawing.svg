@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M66 8V122M134 8V122"/>
+<path d="M66 22L74 28V122M134 22L126 28V122" stroke-width="0.8"/>
+<path d="M26 122H66M134 122H174M74 122H126"/>
+<path d="M36 122V94C36 82 56 82 56 94V122M40 122V95C40 87 52 87 52 95V122" stroke-width="1.1"/>
+<rect x="40" y="40" width="12" height="14"/><path d="M46 40V54M40 47H52" stroke-width="1"/>
+<rect x="148" y="58" width="12" height="14"/><path d="M154 58V72M148 65H160" stroke-width="1"/>
+<path d="M144 122V98H164V122M150 110H151" stroke-width="1.1"/>
+<rect x="83" y="36" width="16" height="13" rx="1"/><rect x="101" y="36" width="16" height="13" rx="1"/>
+<rect x="85.500" y="38.500" width="8" height="8" rx="1" stroke-width="0.9"/><rect x="103.500" y="38.500" width="8" height="8" rx="1" stroke-width="0.9"/>
+<rect x="83" y="50" width="16" height="13" rx="1"/><rect x="101" y="50" width="16" height="13" rx="1"/>
+<rect x="85.500" y="52.500" width="8" height="8" rx="1" stroke-width="0.9"/><rect x="103.500" y="52.500" width="8" height="8" rx="1" stroke-width="0.9"/>
+<rect x="77" y="75" width="10" height="14" rx="1"/><rect x="113" y="75" width="10" height="14" rx="1"/>
+<path d="M88 72C86 80 86 92 89 98M112 72C114 80 114 92 111 98M88 71V67H112V71"/>
+<path d="M89 97V120H93V100M111 97V120H107V100M93 100H107"/>
+<path d="M95 80C91 76 90 71 92 67C96 70 98 74 98 79M105 80C109 76 110 71 108 67C104 70 102 74 102 79" fill="none"/>
+<path d="M95 80C94 88 95 94 97 98C98 101 102 101 103 98C105 94 106 88 105 80C103 78 97 78 95 80Z"/>
+<circle cx="97.500" cy="86" r="0.8" fill="currentColor"/><circle cx="102.500" cy="86" r="0.8" fill="currentColor"/>
+<path d="M98.500 96.500H98.600M101.400 96.500H101.500"/>
+<text x="100" y="139" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2" text-anchor="middle">MAKE WAY</text>
+</svg>

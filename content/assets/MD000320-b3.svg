@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 92q20-4 40 0t40 0 40 0 40 0 12 0" stroke-width="1"/>
+    <path d="M70 86h60q-6 12-24 12H90q-16 0-20-12z"/>
+    <path d="M104 86l-26 20M74 109l6-5" />
+    <circle cx="100" cy="74" r="4"/>
+    <path d="M100 78v8M100 81l-6 6" stroke-width="1"/>
+    <path d="M36 92q0-8 7-8t7 8"/><circle cx="40" cy="87" r="1" fill="currentColor"/><circle cx="46" cy="87" r="1" fill="currentColor"/>
+    <path d="M146 92q0-8 7-8t7 8"/><circle cx="150" cy="87" r="1" fill="currentColor"/><circle cx="156" cy="87" r="1" fill="currentColor"/>
+    <path d="M58 110q0-7 6-7t6 7" stroke-width="1"/><circle cx="62" cy="106" r="0.9" fill="currentColor"/><circle cx="67" cy="106" r="0.9" fill="currentColor"/>
+    <path d="M20 104q16-3 32 0M130 106q16-3 32 0" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">KO-AX</text>
+</svg>

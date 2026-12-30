@@ -1,0 +1,237 @@
+{
+  "id": "MD000013",
+  "subject": {
+    "title": "Apple iPhone",
+    "canon_ref": "canon.txt:855 Apple iPhone (2007) — Jony Ive"
+  },
+  "kind": "work",
+  "category": "Design",
+  "date": {
+    "display": "2007",
+    "kind": "released",
+    "start": 2007,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The changing face of a phone",
+  "turn": "Its keys were too small to hit. So it guessed what you meant.",
+  "body": "On Apple’s first iPhone, designed by a team that included Jony Ive, the touchscreen took over the work of a fixed keyboard. It could show letters for typing and music controls for listening. With one button below the screen, the face changed with the task.",
+  "story": [
+    {
+      "label": "The contest",
+      "text": "Late 2005. Inside Apple, the software team has a rule: anything you tap must be big enough for a finger. On this screen, the keys of an ordinary keyboard are not.\n\nSo everyone stops work to invent one that is. They try “all kinds of radically crazy keyboards.” Ken Kocienda wins by joining letters up: Q, W and E share one big key, and software works out the word."
+    },
+    {
+      "label": "The bucket",
+      "text": "It had a flaw. You couldn’t type a word the phone didn’t know, such as a friend’s unusual surname. So the letters got their own small keys again, and Kocienda hid the groups underneath.\n\nTap Q on the first iPhone, and its neighbours W, E and A went into a “bucket” with it. Then software chose the best word: “what could you have meant, rather than what you did.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000013-b2.svg",
+        "description": "Part of a keyboard. A fingertip’s circle marks the Q key, and a dashed line gathers in its neighbours W, E and A. Schematic."
+      }
+    }
+  ],
+  "closing": "Mistype a word on purpose. Watch the phone work out what you meant.",
+  "related": [
+    {
+      "id": "MD000545",
+      "why": "The pocket problem before this one: a thousand songs, and no room for a thousand buttons"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "design-icons",
+      "name": "Design Icons"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Ken Kocienda on what happened to his winning keyboard (book excerpt, 9to5Mac)",
+      "url": "https://9to5mac.com/2018/08/08/excerpt-iphone-software-keyboard-design/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: hidden groups of letters under single keys on the first iPhone"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The contest: late 2005"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The contest: the rule about tap size"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The contest: everyone stopped other work"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The contest: the strange entries"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The contest: Kocienda won"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The contest: letters joined on shared keys"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The contest: Q, W and E on one key"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The contest: software worked out the word"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: the flaw"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: Q’s hidden neighbours"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: hidden from the user"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: it shipped on the first iPhone"
+    },
+    {
+      "title": "Oral History of Kenneth Kocienda and Richard Williamson, part 1",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/07/102740223-05-01-acc.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The bucket: the best word"
+    },
+    {
+      "title": "Exclusive excerpt from upcoming book by ex-Apple engineer explores first iPhone software keyboard design process",
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2018/08/08/excerpt-iphone-software-keyboard-design/",
+      "accessed": "2026-12-27",
+      "supports": "The contest: work paused in late 2005 for keyboard ideas"
+    },
+    {
+      "title": "Apple Reinvents the Phone with iPhone",
+      "publisher": "Apple",
+      "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: typing moved to the touchscreen"
+    },
+    {
+      "title": "Apple Reinvents the Phone with iPhone",
+      "publisher": "Apple",
+      "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the touchscreen also serves as music controls"
+    },
+    {
+      "title": "iPhone, 1st generation",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O1328358",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Jony Ive among the designers"
+    },
+    {
+      "title": "iPhone, 1st generation",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O1328358",
+      "accessed": "2026-12-27",
+      "supports": "Cover: launched in 2007"
+    },
+    {
+      "title": "iPhone, 1st generation",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O1328358",
+      "accessed": "2026-12-27",
+      "supports": "Cover: one button below the screen"
+    },
+    {
+      "title": "Electronic device, US design patent D593087",
+      "publisher": "United States Patent and Trademark Office / Google Patents",
+      "url": "https://patents.google.com/patent/USD593087S1/en",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Ive listed among several designers"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000013.jpg",
+    "render": "original",
+    "description": "First-generation iPhone in its dock, with the Apple logo visible on the glass display",
+    "creator": "Andrew from London, UK",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Original_iPhone_docked.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Original_iPhone_docked.jpg",
+    "license": "CC BY-SA 2.0",
+    "credit": "Andrew from London, UK — First-generation iPhone in its dock, with the Apple logo visible on the glass display",
+    "sha256": "5abf76b03e018b74ed95b1f8bcdb318e95e4ad4db5ec25c6014429af23e56fce",
+    "accessed": "2026-11-30",
+    "modifications": "Not recorded by writer (batch-0001); compare file with file_url if needed",
+    "restrictions": "Attribution required if redistributed; share-alike",
+    "bytes": 615394,
+    "width": 1496,
+    "height": 2256
+  },
+  "drawing": {
+    "file": "MD000013-drawing.svg",
+    "description": "Three identical phones with one round button: one face shows a keyboard, one shows music controls, one is blank glass."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

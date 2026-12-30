@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="52" cy="58" r="25" stroke-width="1.8"/><circle cx="52" cy="58" r="15" stroke-width="1.5"/>
+    <path d="M62.6 68.6L69.7 75.7M41.4 68.6L34.3 75.7M41.4 47.4L34.3 40.3M62.6 47.4L69.7 40.3" stroke-width="1"/>
+    <path d="M43.0 50H61.0M40.5 54H63.5M39.7 58H64.3M40.5 62H63.5M43.0 66H61.0" stroke-width="0.9"/>
+    <path d="M52 83V108M34 114Q36 108 44 108H60Q68 108 70 114Z" stroke-width="1.8"/>
+    <path d="M70 112Q82 110 84 118T100 124" stroke-width="1.2"/>
+    <path d="M92.0 46H107.5M112.5 46H119.3M124.3 46H145.6M92.0 58H124.9M129.9 58H154.1M159.1 58H168.8M92.0 70H95.9M100.9 70H125.1M130.1 70H148.5" stroke-width="2.4"/>
+    <path d="M92.0 82h.1M99.0 82h.1M106.0 82h.1M113.0 82h.1M120.0 82h.1M127.0 82h.1M134.0 82h.1M141.0 82h.1M148.0 82h.1M155.0 82h.1M162.0 82h.1M169.0 82h.1M92.0 94h.1M99.0 94h.1M106.0 94h.1M113.0 94h.1M120.0 94h.1M127.0 94h.1M134.0 94h.1M141.0 94h.1" stroke-width="1.2"/>
+  </g>
+  <text x="112" y="126" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NINE WORDS</text>
+</svg>

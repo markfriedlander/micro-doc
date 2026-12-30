@@ -1,0 +1,294 @@
+{
+  "id": "MD000484",
+  "subject": {
+    "title": "Notre-Dame Cathedral (Paris) — France",
+    "canon_ref": "canon.txt:900"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "1163–c. 1345",
+    "kind": "built",
+    "start": 1163,
+    "end": 1345,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Notre-Dame has lost its spire twice.",
+  "turn": "The one that fell in 2019 was itself a 19th-century replacement.",
+  "body": "Notre-Dame de Paris was begun in 1163. Its medieval spire was taken down in the 18th century as unstable, a loss Victor Hugo mourned. Viollet-le-Duc raised a new one from 1859. That spire fell in the fire of 2019, and France rebuilt it as it was.",
+  "story": [
+    {
+      "label": "A pot cover",
+      "text": "Paris, 1831. In *Notre-Dame de Paris*, Victor Hugo stops his story to grieve for the building. It is hard, he writes, “not to sigh, not to wax indignant” at what time and men have done to it.\n\nWhat became of the slender bell tower over the crossing? An architect “amputated it (1787),” Hugo complains, and covered the wound with lead that looks like a pot cover."
+    },
+    {
+      "label": "The architect’s face",
+      "text": "The writer was heard, says France’s tourism agency: a great restoration began in 1845. Two architects led it, Jean-Baptiste Lassus and Eugène Viollet-le-Duc. Lassus died in 1857. From 1859 Viollet-le-Duc raised a new spire of oak, sheathed in lead.\n\nAt its foot stand sixteen copper statues: twelve apostles and the Evangelists’ four symbols. Saint Thomas, patron of architects, wears Viollet-le-Duc’s face. His is the only statue that faces the spire.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000484-b2.jpg",
+        "description": "The copper statue of Saint Thomas from the foot of the spire, with Viollet-le-Duc’s features, head tilted back and shading his eyes, an architect’s rule at his side; photographed on display at the Cité de l’architecture in Paris after restoration, 2022.",
+        "creator": "Frédéric Neupont",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Paris_-_fleche_de_Notre-Dame_-_Statue_de_saint_Thomas.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Paris_-_fleche_de_Notre-Dame_-_Statue_de_saint_Thomas.jpg",
+        "license": "CC0 1.0 (public domain dedication)",
+        "credit": "Frédéric Neupont, CC0, via Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "Downscaled from 2832 × 4256 to 2000 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "7bdaca7c381918d268531abef507165ff192f0716b685ef8a99ce5e0b22c9d87",
+        "width": 1331,
+        "height": 2000,
+        "bytes": 514609
+      }
+    },
+    {
+      "label": "Four days",
+      "text": "By 2017 the statues’ copper showed cracks and dents, and a restoration of the spire was launched, statues included. On 11 April 2019 the sixteen figures came down.\n\nFour days later, on 15 April, fire broke out in the cathedral’s attic. It destroyed most of the roof, some of the vaulting and Viollet-le-Duc’s spire. The statues, already gone, survived: the ones up there today are the originals."
+    },
+    {
+      "label": "As it was",
+      "text": "What should replace it? The prime minister proposed an international competition: “we should endow Notre-Dame with a new spire.” Designers floated a crystal spire, a golden flame.\n\nIn July 2020, President Macron chose the chief architect’s plan: rebuild Viollet-le-Duc’s spire identically. A thousand oaks went into it and the transept roof. The cathedral reopened in December 2024. Saint Thomas went back up last, on 24 July 2025."
+    }
+  ],
+  "meaning": "The Notre-Dame mourned in 2019 was partly a 19th-century answer to Hugo’s grief. In rebuilding the spire exactly, France kept that answer on the skyline, with the architect still looking up at his work.",
+  "closing": "Find Saint Thomas at the spire’s foot: the one apostle turned toward it.",
+  "related": [
+    {
+      "id": "MD000210",
+      "why": "Another French Gothic cathedral shaped by fire: at Chartres, glass that survived the blaze of 1194 still shines in the rebuilt church."
+    },
+    {
+      "id": "MD000042",
+      "why": "Another cathedral whose crowning feature is the work of one named architect: Brunelleschi’s dome in Florence."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Victor Hugo, Notre-Dame de Paris, Book Third, chapter I “Notre-Dame” (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/2610/pg2610-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "Reconstruction of the frameworks and spire (Rebâtir Notre-Dame de Paris)",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration/reconstruction-of-the-frameworks-and-spire"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Restoring the statues of the spire",
+      "publisher": "Rebâtir Notre-Dame de Paris (public establishment for the restoration)",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration/restoring-statues-spire",
+      "accessed": "2026-12-19",
+      "supports": "The architect’s face: sixteen copper statues, apostles and Evangelist symbols, designed by Viollet-le-Duc"
+    },
+    {
+      "title": "Restoring the statues of the spire",
+      "publisher": "Rebâtir Notre-Dame de Paris (public establishment for the restoration)",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration/restoring-statues-spire",
+      "accessed": "2026-12-19",
+      "supports": "The architect’s face: Saint Thomas has Viollet-le-Duc’s likeness and is the only statue facing the spire; As it was: last statue reinstalled 24 July 2025"
+    },
+    {
+      "title": "Restoring the statues of the spire",
+      "publisher": "Rebâtir Notre-Dame de Paris (public establishment for the restoration)",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration/restoring-statues-spire",
+      "accessed": "2026-12-19",
+      "supports": "Four days: cracks and impacts in the statues’ metal"
+    },
+    {
+      "title": "Restoring the statues of the spire",
+      "publisher": "Rebâtir Notre-Dame de Paris (public establishment for the restoration)",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration/restoring-statues-spire",
+      "accessed": "2026-12-19",
+      "supports": "Four days: restoration project launched in 2017 including the statues"
+    },
+    {
+      "title": "Restoring the statues of the spire",
+      "publisher": "Rebâtir Notre-Dame de Paris (public establishment for the restoration)",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration/restoring-statues-spire",
+      "accessed": "2026-12-19",
+      "supports": "Four days: statues removed 11 April 2019, days before the fire; the ones there today are the originals"
+    },
+    {
+      "title": "Notre-Dame de Paris",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Notre-Dame-de-Paris",
+      "accessed": "2026-12-21",
+      "supports": "Date and body: begun in 1163"
+    },
+    {
+      "title": "The builders",
+      "publisher": "Friends of Notre-Dame de Paris",
+      "url": "https://friendsofnotredamedeparis.org/notre-dame-cathedral/history/the-builders",
+      "accessed": "2026-12-21",
+      "supports": "Date: built from 1163 to about 1345"
+    },
+    {
+      "title": "Notre-Dame de Paris",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Notre-Dame-de-Paris",
+      "accessed": "2026-12-19",
+      "supports": "Headline and body: the original spire was removed in the 18th century because of instability; the 19th-century spire replaced it"
+    },
+    {
+      "title": "Notre-Dame de Paris",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Notre-Dame-de-Paris",
+      "accessed": "2026-12-19",
+      "supports": "Four days: the fire of 15 April 2019 in the attic destroyed most of the roof, the spire and some vaulting"
+    },
+    {
+      "title": "Notre-Dame de Paris",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Notre-Dame-de-Paris",
+      "accessed": "2026-12-19",
+      "supports": "As it was: reopened in December 2024"
+    },
+    {
+      "title": "Notre-Dame de Paris, by Victor Hugo (trans. Isabel F. Hapgood)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2610/pg2610-images.html",
+      "accessed": "2026-12-19",
+      "supports": "A pot cover: Hugo’s lament"
+    },
+    {
+      "title": "Notre-Dame de Paris, by Victor Hugo (trans. Isabel F. Hapgood)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2610/pg2610-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and A pot cover: Hugo mourns the bell tower over the crossing, amputated in 1787 and covered with lead like a pot cover"
+    },
+    {
+      "title": "Notre-Dame de Paris, by Victor Hugo (trans. Isabel F. Hapgood)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2610/pg2610-images.html",
+      "accessed": "2026-12-19",
+      "supports": "A pot cover: amputated in 1787, the wound masked with lead like a pot cover"
+    },
+    {
+      "title": "Notre-Dame de Paris in 7 secrets",
+      "publisher": "France.fr (Atout France, the French tourism agency)",
+      "url": "https://www.france.fr/en/article/notre-dame-de-paris-in-7-secrets/",
+      "accessed": "2026-12-19",
+      "supports": "The architect’s face: Hugo’s novel campaigned for the cathedral; the restoration of 1845"
+    },
+    {
+      "title": "Le Journal des travaux de Notre-Dame de Paris (1844-1865) ou l’intimité d’un chantier",
+      "publisher": "Presses universitaires du Septentrion (OpenEdition Books)",
+      "url": "https://books.openedition.org/septentrion/134592",
+      "accessed": "2026-12-21",
+      "supports": "The architect’s face: Lassus and Viollet-le-Duc were given the restoration together"
+    },
+    {
+      "title": "Le Journal des travaux de Notre-Dame de Paris (1844-1865) ou l’intimité d’un chantier",
+      "publisher": "Presses universitaires du Septentrion (OpenEdition Books)",
+      "url": "https://books.openedition.org/septentrion/134592",
+      "accessed": "2026-12-21",
+      "supports": "The architect’s face: Lassus died in 1857"
+    },
+    {
+      "title": "Reconstruction of the frameworks and spire",
+      "publisher": "Rebâtir Notre-Dame de Paris",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration/reconstruction-of-the-frameworks-and-spire",
+      "accessed": "2026-12-19",
+      "supports": "Body and The architect’s face: the spire erected 1859–1864 by Viollet-le-Duc"
+    },
+    {
+      "title": "Reconstruction of the frameworks and spire",
+      "publisher": "Rebâtir Notre-Dame de Paris",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration/reconstruction-of-the-frameworks-and-spire",
+      "accessed": "2026-12-19",
+      "supports": "The architect’s face: the spire was covered with lead sheets"
+    },
+    {
+      "title": "The restoration work",
+      "publisher": "Rebâtir Notre-Dame de Paris",
+      "url": "https://rebatirnotredamedeparis.fr/en/restoration",
+      "accessed": "2026-12-19",
+      "supports": "As it was: a thousand oaks for the spire and transept frameworks, rebuilt exactly as before"
+    },
+    {
+      "title": "Notre-Dame spire will be reconstructed \"identically\" to how it was before 2019 fire",
+      "publisher": "Dezeen",
+      "url": "https://www.dezeen.com/2020/07/13/notre-dame-cathedral-spire-reconstruction-macron/",
+      "accessed": "2026-12-19",
+      "supports": "Body and As it was: Macron chose to rebuild the spire as it was, a replica of Viollet-le-Duc’s spire of 1859"
+    },
+    {
+      "title": "Notre-Dame spire will be reconstructed \"identically\" to how it was before 2019 fire",
+      "publisher": "Dezeen",
+      "url": "https://www.dezeen.com/2020/07/13/notre-dame-cathedral-spire-reconstruction-macron/",
+      "accessed": "2026-12-19",
+      "supports": "As it was: the chief architect’s plan to reconstruct identically"
+    },
+    {
+      "title": "Notre-Dame spire will be reconstructed \"identically\" to how it was before 2019 fire",
+      "publisher": "Dezeen",
+      "url": "https://www.dezeen.com/2020/07/13/notre-dame-cathedral-spire-reconstruction-macron/",
+      "accessed": "2026-12-19",
+      "supports": "As it was: the prime minister announced an international competition"
+    },
+    {
+      "title": "Notre-Dame spire will be reconstructed \"identically\" to how it was before 2019 fire",
+      "publisher": "Dezeen",
+      "url": "https://www.dezeen.com/2020/07/13/notre-dame-cathedral-spire-reconstruction-macron/",
+      "accessed": "2026-12-19",
+      "supports": "As it was: the prime minister’s words"
+    },
+    {
+      "title": "Notre-Dame spire will be reconstructed \"identically\" to how it was before 2019 fire",
+      "publisher": "Dezeen",
+      "url": "https://www.dezeen.com/2020/07/13/notre-dame-cathedral-spire-reconstruction-macron/",
+      "accessed": "2026-12-19",
+      "supports": "As it was: crystal spire and golden flame proposals"
+    },
+    {
+      "title": "Notre-Dame spire will be reconstructed \"identically\" to how it was before 2019 fire",
+      "publisher": "Dezeen",
+      "url": "https://www.dezeen.com/2020/07/13/notre-dame-cathedral-spire-reconstruction-macron/",
+      "accessed": "2026-12-19",
+      "supports": "As it was: July 2020 (article date)"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000484.jpg",
+    "render": "original",
+    "description": "Viollet-le-Duc’s spire over the crossing of Notre-Dame de Paris in 2011, eight years before the fire, with the green copper statues climbing its base and the south rose window at right.",
+    "creator": "Jebulon",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fl%C3%A8che_Notre-Dame_de_Paris.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Fl%C3%A8che_Notre-Dame_de_Paris.jpg",
+    "license": "CC0 1.0 (public domain dedication)",
+    "credit": "Jebulon, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 2004 × 3052 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "989193e311fcb9df98c80b4a642bfb993b266000b4bebe6f6e2cbe392f347dae",
+    "width": 1313,
+    "height": 2000,
+    "bytes": 449567
+  },
+  "drawing": {
+    "file": "MD000484-drawing.svg",
+    "description": "The cathedral in profile: two square towers at the west end, the long roof, and a slender spire at the crossing, with small figures stepping down the roof on either side of its base."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

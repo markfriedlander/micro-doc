@@ -1,0 +1,155 @@
+{
+  "id": "MD000034",
+  "subject": {
+    "title": "Pet Sounds — The Beach Boys (1966)",
+    "canon_ref": "canon.txt:568"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1966",
+    "kind": "released",
+    "start": 1966,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A studio you can hear",
+  "turn": "The man who mixed it was deaf in one ear.",
+  "body": "For the Beach Boys’ *Pet Sounds*, Brian Wilson built instrumental tracks with Los Angeles session players. The band added its harmonies over them. The studio let him work on those layers separately, then bring them together into a sound you can take apart with your ears.",
+  "story": [
+    {
+      "label": "One ear",
+      "text": "Brian Wilson couldn’t hear with his right ear, and he mixed *Pet Sounds* in mono. He also disliked stereo, says the engineer Mark Linett: a producer can’t know where your speakers are. “There’s one behind the couch.”\n\nThe 40th-anniversary set included a stereo mix. What did Wilson get out of it? “I don’t get to hear it!” He hoped listeners would enjoy it “with their two ears.”"
+    }
+  ],
+  "closing": "Try listening to the track beneath the voices.",
+  "related": [
+    {
+      "id": "MD000114",
+      "why": "A Beatles song from the year before, its piano break sped up on tape"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Brian Wilson on Pet Sounds, forty years on (The A.V. Club)",
+      "url": "https://www.avclub.com/brian-wilson-1798308284"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "“Pet Sounds”—The Beach Boys (1966)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/PetSounds.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Wilson built the tracks with Los Angeles session players"
+    },
+    {
+      "title": "“Pet Sounds”—The Beach Boys (1966)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/PetSounds.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the band added harmonies over them"
+    },
+    {
+      "title": "“Pet Sounds”—The Beach Boys (1966)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/PetSounds.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: recorded in layers, then mixed"
+    },
+    {
+      "title": "“Pet Sounds”—The Beach Boys (1966)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/PetSounds.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the studio as his instrument"
+    },
+    {
+      "title": "Brian Wilson",
+      "publisher": "The A.V. Club",
+      "url": "https://www.avclub.com/brian-wilson-1798308284",
+      "accessed": "2026-12-27",
+      "supports": "Turn, One ear: deaf in his right ear"
+    },
+    {
+      "title": "Brian Wilson",
+      "publisher": "The A.V. Club",
+      "url": "https://www.avclub.com/brian-wilson-1798308284",
+      "accessed": "2026-12-27",
+      "supports": "Turn, One ear: he mixed the album in mono (Wilson: “Right.”)"
+    },
+    {
+      "title": "Brian Wilson",
+      "publisher": "The A.V. Club",
+      "url": "https://www.avclub.com/brian-wilson-1798308284",
+      "accessed": "2026-12-27",
+      "supports": "One ear: the 40th-anniversary set, with stereo"
+    },
+    {
+      "title": "Brian Wilson",
+      "publisher": "The A.V. Club",
+      "url": "https://www.avclub.com/brian-wilson-1798308284",
+      "accessed": "2026-12-27",
+      "supports": "One ear: he couldn’t hear the stereo"
+    },
+    {
+      "title": "Brian Wilson",
+      "publisher": "The A.V. Club",
+      "url": "https://www.avclub.com/brian-wilson-1798308284",
+      "accessed": "2026-12-27",
+      "supports": "One ear: his wish for listeners"
+    },
+    {
+      "title": "Brian’s Song: the Beach Boys Remastered in Stereo, page 2",
+      "publisher": "Stereophile",
+      "url": "https://stereophile.com/content/brians-song-beach-boys-remastered-stereo-page-2",
+      "accessed": "2026-12-27",
+      "supports": "One ear: why Wilson disliked stereo, as Linett tells it"
+    },
+    {
+      "title": "Brian’s Song: the Beach Boys Remastered in Stereo, page 2",
+      "publisher": "Stereophile",
+      "url": "https://stereophile.com/content/brians-song-beach-boys-remastered-stereo-page-2",
+      "accessed": "2026-12-27",
+      "supports": "One ear: where are the speakers?"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/pet-sounds/1440841241?uo=4",
+      "label": "Play on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://music.apple.com/us/album/pet-sounds/1440841241?uo=4",
+    "description": "Cover of Pet Sounds by The Beach Boys",
+    "creator": "Cover creator not credited in Apple’s listing",
+    "credit": "The Beach Boys, Pet Sounds. Artwork via Apple Music.",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000034-drawing.svg",
+    "description": "Four separate lanes of sound - a smooth wave, staccato dashes, a square pulse and a slow swell - converging into one rich combined waveform."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 5
+}

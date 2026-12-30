@@ -1,0 +1,307 @@
+{
+  "id": "MD000817",
+  "subject": {
+    "title": "Great Barrier Reef — Australia",
+    "canon_ref": "canon.txt:931 55.\tGreat Barrier Reef — Australia"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": null,
+  "format": 2,
+  "headline": "People once walked where the Great Barrier Reef is now.",
+  "turn": "Could a story remember it?",
+  "body": "The Great Barrier Reef, off northeast Australia, is the world’s largest coral reef ecosystem. In the last ice age, this was dry land, with hills, rivers and people. Yidinji stories from the coast near Cairns tell of a time when an island there was still part of the mainland.",
+  "story": [
+    {
+      "label": "Dry land",
+      "text": "In the last ice age the sea stood 120 metres lower. Old reefs were left as flat-topped limestone hills, UNESCO says, with large rivers winding between them. Aboriginal people lived out there.\n\nThen the sea returned. An earlier reef died about 10,000 years ago, and over the next one or two thousand years the shallow reef moved landward to become the one we know."
+    },
+    {
+      "label": "The stingray",
+      "text": "Meringie Fourmile, of the Yidinji Dancers, tells it this way. A hunter and his wife are out in their canoe. He sees a shadow, takes it for a fish and throws his spear. It is Guu-yu, the stingray.\n\nGuu-yu beats his wings, harder and harder, and the waves don’t stop coming. Back on land, the couple heave boulders down the hills to hold back the sea."
+    },
+    {
+      "label": "Named places",
+      "text": "Decades ago, linguists wrote down another version. Yidinji ancestors lived out “where the Great Barrier Reef now stands”. Fitzroy Island was part of the mainland, and Green Island was four times larger.\n\nIt names places that are now under water. Another name survives too: Mudaga, for a pine tree. It marks a spot, now sea, between Fitzroy Island and the shore, where such trees grew when the water was lower."
+    },
+    {
+      "label": "How old?",
+      "text": "The geographer Patrick Nunn and the linguist Nick Reid set the stories beside charts of the rising sea. Even cautiously, they wrote, this one could be about 10,000 years old. “Quite gobsmacking,” said Reid, who credits a family duty to tell it accurately.\n\nOthers doubt that any story lasts so long. In 2009 David Henige called his essay on such claims “Impossible to disprove yet impossible to believe.”"
+    },
+    {
+      "label": "Forty years",
+      "text": "The scientists’ count is 40 years old. In August 2026 the Australian Institute of Marine Science found hard coral cover up or steady on 2025: 26 to 35 percent, by region. But it counted six mass bleachings between 2016 and 2025, and called the reef’s capacity to recover “limited”.\n\nReefs here have drowned and reformed before. Today’s climate change, says the scientist Jody Webster, is expected to be much faster."
+    }
+  ],
+  "closing": "What would a story have to contain for you to believe it was 10,000 years old?",
+  "related": [
+    {
+      "id": "MD000415",
+      "why": "How people first reached this continent: by crossing the sea."
+    },
+    {
+      "id": "MD000562",
+      "why": "Another barrier reef, and the vote its people held about it."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Ancient Aboriginal stories preserve history of a rise in sea level (Nick Reid and Patrick Nunn, 2015)",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/ancient-aboriginal-stories-preserve-history-of-a-rise-in-sea-level-36010",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body and Named places: people lived where the reef now is"
+    },
+    {
+      "title": "Ancient Aboriginal stories preserve history of a rise in sea level (Nick Reid and Patrick Nunn, 2015)",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/ancient-aboriginal-stories-preserve-history-of-a-rise-in-sea-level-36010",
+      "accessed": "2026-12-29",
+      "supports": "Body and Named places: Fitzroy Island joined to the mainland, Green Island larger; the Cairns area"
+    },
+    {
+      "title": "Great Barrier Reef",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/154/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the world’s largest coral reef ecosystem; off northeast Australia"
+    },
+    {
+      "title": "Great Barrier Reef",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/154/",
+      "accessed": "2026-12-29",
+      "supports": "Body: where it is"
+    },
+    {
+      "title": "Ancient Aboriginal stories preserve history of a rise in sea level (Nick Reid and Patrick Nunn, 2015)",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/ancient-aboriginal-stories-preserve-history-of-a-rise-in-sea-level-36010",
+      "accessed": "2026-12-29",
+      "supports": "Dry land: the ice-age sea was 120 metres lower"
+    },
+    {
+      "title": "Great Barrier Reef",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/154/",
+      "accessed": "2026-12-29",
+      "supports": "Body and Dry land: old reefs as limestone hills, rivers between them"
+    },
+    {
+      "title": "Walking the Reef: Birriniy, the story of Guu-yu the Sting Ray, told by Meringie Fourmile",
+      "publisher": "Australian National Maritime Museum",
+      "url": "https://sea.museum/deep-time/land/walking-the-reef",
+      "accessed": "2026-12-29",
+      "supports": "Dry land: Aboriginal people lived on land now under the sea"
+    },
+    {
+      "title": "Geological time capsule highlights Great Barrier Reef’s resilience (2025)",
+      "publisher": "University of Sydney",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2025/06/03/geological-time-capsule-highlights-great-barrier-reefs-resilience.html",
+      "accessed": "2026-12-29",
+      "supports": "Dry land: the earlier reef died about 10,000 years ago"
+    },
+    {
+      "title": "Geological time capsule highlights Great Barrier Reef’s resilience (2025)",
+      "publisher": "University of Sydney",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2025/06/03/geological-time-capsule-highlights-great-barrier-reefs-resilience.html",
+      "accessed": "2026-12-29",
+      "supports": "Dry land: today’s reef formed over the next one to two thousand years"
+    },
+    {
+      "title": "Walking the Reef: Birriniy, the story of Guu-yu the Sting Ray, told by Meringie Fourmile",
+      "publisher": "Australian National Maritime Museum",
+      "url": "https://sea.museum/deep-time/land/walking-the-reef",
+      "accessed": "2026-12-29",
+      "supports": "The stingray: the hunter and the spear"
+    },
+    {
+      "title": "Walking the Reef: Birriniy, the story of Guu-yu the Sting Ray, told by Meringie Fourmile",
+      "publisher": "Australian National Maritime Museum",
+      "url": "https://sea.museum/deep-time/land/walking-the-reef",
+      "accessed": "2026-12-29",
+      "supports": "The stingray: the rocks"
+    },
+    {
+      "title": "Walking the Reef: Birriniy, the story of Guu-yu the Sting Ray, told by Meringie Fourmile",
+      "publisher": "Australian National Maritime Museum",
+      "url": "https://sea.museum/deep-time/land/walking-the-reef",
+      "accessed": "2026-12-29",
+      "supports": "The stingray: who tells it, and what it is about"
+    },
+    {
+      "title": "Ancient Aboriginal stories preserve history of a rise in sea level (Nick Reid and Patrick Nunn, 2015)",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/ancient-aboriginal-stories-preserve-history-of-a-rise-in-sea-level-36010",
+      "accessed": "2026-12-29",
+      "supports": "Named places: recorded by linguists several decades ago"
+    },
+    {
+      "title": "Ancient Aboriginal stories preserve history of a rise in sea level (Nick Reid and Patrick Nunn, 2015)",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/ancient-aboriginal-stories-preserve-history-of-a-rise-in-sea-level-36010",
+      "accessed": "2026-12-29",
+      "supports": "Named places: landmarks now under water"
+    },
+    {
+      "title": "Island tales: culturally-filtered narratives about island creation (Nunn and Cook, World Archaeology, 2022)",
+      "publisher": "Griffith Research Online",
+      "url": "https://research-repository.griffith.edu.au/server/api/core/bitstreams/b02e6277-1098-49a3-88d8-cf0e59071b96/content",
+      "accessed": "2026-12-29",
+      "supports": "Named places: Mudaga"
+    },
+    {
+      "title": "Ancient Aboriginal stories preserve history of a rise in sea level (Nick Reid and Patrick Nunn, 2015)",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/ancient-aboriginal-stories-preserve-history-of-a-rise-in-sea-level-36010",
+      "accessed": "2026-12-29",
+      "supports": "How old?: the cautious estimate"
+    },
+    {
+      "title": "Ancient Sea Rise Tale Told Accurately for 10,000 Years (2015)",
+      "publisher": "Scientific American / Climate Central",
+      "url": "https://www.scientificamerican.com/article/ancient-sea-rise-tale-told-accurately-for-10-000-years/",
+      "accessed": "2026-12-29",
+      "supports": "How old?: the method"
+    },
+    {
+      "title": "Ancient Sea Rise Tale Told Accurately for 10,000 Years (2015)",
+      "publisher": "Scientific American / Climate Central",
+      "url": "https://www.scientificamerican.com/article/ancient-sea-rise-tale-told-accurately-for-10-000-years/",
+      "accessed": "2026-12-29",
+      "supports": "How old?: Reid’s words"
+    },
+    {
+      "title": "Ancient Sea Rise Tale Told Accurately for 10,000 Years (2015)",
+      "publisher": "Scientific American / Climate Central",
+      "url": "https://www.scientificamerican.com/article/ancient-sea-rise-tale-told-accurately-for-10-000-years/",
+      "accessed": "2026-12-29",
+      "supports": "How old?: the duty to tell it right"
+    },
+    {
+      "title": "Marine transgression and the creation of Yorke Peninsula/Guuranda, South Australia (Roberts et al., 2019)",
+      "publisher": "White Rose Research Online",
+      "url": "https://eprints.whiterose.ac.uk/id/document/1481550",
+      "accessed": "2026-12-29",
+      "supports": "How old?: doubters, with Henige 2009"
+    },
+    {
+      "title": "Marine transgression and the creation of Yorke Peninsula/Guuranda, South Australia (Roberts et al., 2019)",
+      "publisher": "White Rose Research Online",
+      "url": "https://eprints.whiterose.ac.uk/id/document/1481550",
+      "accessed": "2026-12-29",
+      "supports": "How old?: the title of Henige’s essay"
+    },
+    {
+      "title": "Relief for recovering Reef as monsoon cools waters (10 August 2026)",
+      "publisher": "Australian Institute of Marine Science, via EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1139103",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: the length of the record"
+    },
+    {
+      "title": "Relief for recovering Reef as monsoon cools waters (10 August 2026)",
+      "publisher": "Australian Institute of Marine Science, via EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1139103",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: the top of the range, 35.1 percent in the north"
+    },
+    {
+      "title": "Relief for recovering Reef as monsoon cools waters (10 August 2026)",
+      "publisher": "Australian Institute of Marine Science, via EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1139103",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: within the range, 31.6 percent in the centre"
+    },
+    {
+      "title": "Relief for recovering Reef as monsoon cools waters (10 August 2026)",
+      "publisher": "Australian Institute of Marine Science, via EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1139103",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: the bottom of the range, 26.4 percent in the south"
+    },
+    {
+      "title": "Relief for recovering Reef as monsoon cools waters (10 August 2026)",
+      "publisher": "Australian Institute of Marine Science, via EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1139103",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: up or steady on 2025"
+    },
+    {
+      "title": "Relief for recovering Reef as monsoon cools waters (10 August 2026)",
+      "publisher": "Australian Institute of Marine Science, via EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1139103",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: six mass bleachings"
+    },
+    {
+      "title": "Relief for recovering Reef as monsoon cools waters (10 August 2026)",
+      "publisher": "Australian Institute of Marine Science, via EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1139103",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: the capacity to recover"
+    },
+    {
+      "title": "How a landmark study revealed the Great Barrier Reef’s survival over 30,000 years (2026)",
+      "publisher": "University of Sydney",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2026/06/30/landmark-study-iodp-325-expedition-great-barrier-reef.html",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: reefs here have drowned and reformed"
+    },
+    {
+      "title": "How a landmark study revealed the Great Barrier Reef’s survival over 30,000 years (2026)",
+      "publisher": "University of Sydney",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2026/06/30/landmark-study-iodp-325-expedition-great-barrier-reef.html",
+      "accessed": "2026-12-29",
+      "supports": "Forty years: Webster on the speed of today’s change"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Ancient Aboriginal stories preserve history of a rise in sea level (The Conversation)",
+      "url": "https://theconversation.com/ancient-aboriginal-stories-preserve-history-of-a-rise-in-sea-level-36010"
+    },
+    {
+      "kind": "watch",
+      "title": "Birriniy: the story of Guu-yu the Sting Ray, danced by the Yidinji Dancers (Australian National Maritime Museum)",
+      "url": "https://sea.museum/deep-time/land/walking-the-reef"
+    },
+    {
+      "kind": "read",
+      "title": "How the reef survived 30,000 years (University of Sydney)",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2026/06/30/landmark-study-iodp-325-expedition-great-barrier-reef.html"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000817.jpg",
+    "render": "original",
+    "description": "Satellite view north of Cairns in false colour: bright green coast on the left, dark sea over the shallow shelf, scattered blue reefs, and a line of ribbon-like reefs far offshore on the right.",
+    "creator": "USGS Landsat (Landsat 5, 3 October 2006)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_2006.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Great_Barrier_Reef_2006.jpg",
+    "license": "CC BY 2.0",
+    "credit": "USGS Landsat, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 2565 × 2025 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "5eddf848fefa853c73eef681477b7630a62355effe7408fab05a9431595b602d",
+    "width": 2000,
+    "height": 1579,
+    "bytes": 522599
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000817-drawing.svg",
+    "description": "A schematic slice through the sea between a shore and an island. On the seabed stand pine trees, and a stingray glides above them. Labelled MUDAGA."
+  }
+}

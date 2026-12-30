@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 88H190"/>
+    <path d="M52 36V108M58 36V108M142 36V108M148 36V108"/>
+    <path d="M52 44H58M52 70H58M142 44H148M142 70H148" stroke-width="1"/>
+    <path d="M12 84Q36 70 52 40M58 40Q100 112 142 40M148 40Q164 70 188 84"/>
+    <path d="M66 52.4V88M74 62.2V88M82 69.4V88M90 74.0V88M98 75.9V88M106 75.3V88M130 57.6V88M138 46.5V88" stroke-width="0.8"/>
+    <path d="M66 93h14v4h-14zM82 93h14v4h-14zM98 93h14v4h-14z" stroke-width="1"/>
+    <path d="M10 99H190" stroke-width="1"/>
+    <circle cx="118" cy="78.5" r="2"/>
+    <path d="M118 80.8v3.8m0 0l-2 3.4m2-3.4l2 3.4"/>
+    <path d="M119.6 80l1.6 1.4v3q0 1.8 1.8 1.1l1.2-1.1" stroke-width="1"/>
+    <path d="M14 118q4-2 8 0t8 0M44 122q4-2 8 0t8 0M100 120q4-2 8 0t8 0M170 117q4-2 8 0t8 0" stroke-width="1"/>
+    <path d="M150 113h16l-3 4h-10z"/>
+    <path d="M158 113v-5" stroke-width="1"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">A PLACE TO PRACTICE</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 14h140v108H30z"/>
+    <path d="M100 14v108M30 68h140" stroke-width="1"/>
+    <path d="M38 98h124" stroke-width="1"/>
+    <path d="M38 104c10-2 18 2 28 0s18-2 28 0M110 106c10-2 18 2 28 0s14-2 22 0M50 112c12-2 22 2 34 0M118 114c10-2 20 2 30 0" stroke-width="1"/>
+    <path d="M40 92c20-14 100-14 120 0"/>
+    <path d="M40 92v6M68 84v14M100 81v17M132 84v14M160 92v6" stroke-width="1"/>
+    <circle cx="146" cy="52" r="7" stroke-width="1"/>
+    <path d="M134 60h24" stroke-width="1"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="86" cy="79.5" r="1.4"/><path d="M85 81h2l.6 5h-3.2z"/>
+    <circle cx="91" cy="79.2" r="1.4"/><path d="M90 81h2l.6 5h-3.2z"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FROM THE WINDOW</text>
+</svg>

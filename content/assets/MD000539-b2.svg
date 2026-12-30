@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 24h140v82H30z"/>
+    <path d="M50 24v82M70 24v82M90 24v82M110 24v82M130 24v82M150 24v82" stroke-width="0.8"/>
+    <path d="M32 84h16v12h-16z" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+    <path d="M52 44h16v12h-16z" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+    <path d="M72 88h16v12h-16z" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+    <path d="M92 40h16v12h-16z" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+    <path d="M112 82h16v18h-16z" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+    <path d="M132 36h16v16h-16z" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+    <path d="M152 26h16v78h-16z" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+    <path d="M34 32h12M34 66h12" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M54 32h12M54 66h12" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M74 32h12M74 66h12" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M94 32h12M94 66h12" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M114 32h12M114 66h12" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M134 32h12M134 66h12" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M36 46l3 3 6-7" stroke-width="1.6"/>
+    <path d="M36 56l3 3 6-7" stroke-width="1.6"/>
+    <path d="M56 78l3 3 6-7" stroke-width="1.6"/>
+    <path d="M76 48l3 3 6-7" stroke-width="1.6"/>
+    <path d="M76 56l3 3 6-7" stroke-width="1.6"/>
+    <path d="M96 84l3 3 6-7" stroke-width="1.6"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PLAY FIRST</text>
+</svg>

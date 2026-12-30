@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="28" r="11"/><path d="M100 28v-7M100 28l5 3"/>
+    <path d="M14 116H186" stroke-width="1"/>
+    <path d="M30 54v62M30 88h48M78 88v28M36 54v34M30 54h6"/>
+    <path d="M170 54v62M170 88h-48M122 88v28M164 54v34M164 54h6"/>
+    <path d="M42 86l5-25h34l-5 25z"/>
+    <g stroke-width="1"><path d="M51 82v-9M57 82v-11M63 82v-6M68.500 82v-5M73.500 82v-3"/><circle cx="51.500" cy="70.500" r="2"/><circle cx="57.500" cy="68" r="2"/><circle cx="63.500" cy="73.500" r="1.800"/><circle cx="69" cy="74.500" r="1.700"/><circle cx="74" cy="77" r="1.400"/></g>
+    <path d="M124 64h34v22h-34zM136 64v-3h10v3M124 72h34"/>
+    <path d="M129 64c-4-8-4-16-1-17c3 0 4 9 4 17M150 64c0-8 1-17 4-17c3 1 3 9-1 17" stroke-width="1.200"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WAITING ROOM</text>
+</svg>

@@ -1,0 +1,244 @@
+{
+  "id": "MD000201",
+  "subject": {
+    "title": "I Want to Hold Your Hand — The Beatles (1963)",
+    "canon_ref": "canon.txt:682"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1963",
+    "kind": "released",
+    "start": 1963,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A small request, a big arrival",
+  "turn": "The other small request came from a ninth-grader.",
+  "body": "The Beatles’ *I Want to Hold Your Hand* was their first record to reach number one in both Britain and the United States. The welcome still feels delightfully out of proportion to the small thing the singer asks for. In America, another small request got it out early.",
+  "story": [
+    {
+      "label": "The letter",
+      "text": "December 10, 1963. Marsha Albert, of Silver Spring, Maryland, sees a report on the Beatles on the CBS Evening News and can’t get the sound out of her mind. She writes to WWDC, the one station her “crummy little radio” picks up. Could they get a record?\n\nDisc jockey Carroll James had seen it too. The station tried the airline BOAC, and a flight attendant brought a British copy."
+    },
+    {
+      "label": "On the air",
+      "text": "December 17. James has Marsha announce it herself: “Ladies and gentlemen, for the first time on the air in the United States…” The switchboard lights up.\n\nHe sends a tape to a disc jockey friend in Chicago, who sends one on to St. Louis. Capitol Records was holding the single for January 13. It moved the date up to December 26, with schools out and Christmas money to spend."
+    },
+    {
+      "label": "The asterisk",
+      "text": "When the Beatles landed in February, the record was already number one. In Washington, James told them who had written the letter, and they thanked her on the air. He gave her the British copy.\n\nForty years on, the *Washington Post* found her. She asked it not to print her married name. She was, she said, “kind of a footnote, a little asterisk.” She still had the record."
+    }
+  ],
+  "closing": "Listen for how much excitement fits inside that one request.",
+  "related": [
+    {
+      "id": "MD000109",
+      "why": "Meet the man at Capitol who had kept saying no"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Marsha’s letter and what followed (WETA, Washington)",
+      "url": "https://blogs.weta.org/2018/09/18/they-got-here-little-help-their-friends"
+    },
+    {
+      "kind": "read",
+      "title": "The disc jockey, and his interview with the Beatles (Princeton Alumni Weekly)",
+      "url": "https://paw.princeton.edu/article/how-cj-dj-gave-beatles-their-big-break-america"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "They Got Here With a Little Help from Their Friends",
+      "publisher": "Boundary Stones, WETA",
+      "url": "https://blogs.weta.org/2018/09/18/they-got-here-little-help-their-friends",
+      "accessed": "2026-12-28",
+      "supports": "Headline and turn: a ninth-grader’s letter"
+    },
+    {
+      "title": "I Want To Hold Your Hand",
+      "publisher": "The Beatles",
+      "url": "https://www.thebeatles.com/i-want-hold-your-hand-0",
+      "accessed": "2026-12-28",
+      "supports": "Body: first to top both charts"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "Body: her request brought the release forward"
+    },
+    {
+      "title": "How CJ the DJ Gave the Beatles Their Big Break in America",
+      "publisher": "Princeton Alumni Weekly",
+      "url": "https://paw.princeton.edu/article/how-cj-dj-gave-beatles-their-big-break-america",
+      "accessed": "2026-12-28",
+      "supports": "The letter: Marsha Albert, Silver Spring, wrote to the station"
+    },
+    {
+      "title": "Girl Who ‘Found’ The Beatles In U.S.",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/girl-who-found-beatles-in-us/",
+      "accessed": "2026-12-28",
+      "supports": "The letter: she could not get it out of her mind"
+    },
+    {
+      "title": "Girl Who ‘Found’ The Beatles In U.S.",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/girl-who-found-beatles-in-us/",
+      "accessed": "2026-12-28",
+      "supports": "The letter: could they get a record"
+    },
+    {
+      "title": "They Got Here With a Little Help from Their Friends",
+      "publisher": "Boundary Stones, WETA",
+      "url": "https://blogs.weta.org/2018/09/18/they-got-here-little-help-their-friends",
+      "accessed": "2026-12-28",
+      "supports": "The letter: WWDC and the crummy little radio"
+    },
+    {
+      "title": "They Got Here With a Little Help from Their Friends",
+      "publisher": "Boundary Stones, WETA",
+      "url": "https://blogs.weta.org/2018/09/18/they-got-here-little-help-their-friends",
+      "accessed": "2026-12-28",
+      "supports": "The letter: James had watched the December 10 report too"
+    },
+    {
+      "title": "They Got Here With a Little Help from Their Friends",
+      "publisher": "Boundary Stones, WETA",
+      "url": "https://blogs.weta.org/2018/09/18/they-got-here-little-help-their-friends",
+      "accessed": "2026-12-28",
+      "supports": "The letter and On the air: BOAC, a flight attendant, December 17"
+    },
+    {
+      "title": "How CJ the DJ Gave the Beatles Their Big Break in America",
+      "publisher": "Princeton Alumni Weekly",
+      "url": "https://paw.princeton.edu/article/how-cj-dj-gave-beatles-their-big-break-america",
+      "accessed": "2026-12-28",
+      "supports": "On the air: broadcast on December 17"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "On the air: her announcement"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "On the air: the switchboard"
+    },
+    {
+      "title": "They Got Here With a Little Help from Their Friends",
+      "publisher": "Boundary Stones, WETA",
+      "url": "https://blogs.weta.org/2018/09/18/they-got-here-little-help-their-friends",
+      "accessed": "2026-12-28",
+      "supports": "On the air: Chicago, then St. Louis"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "On the air: Capitol’s January 13 date"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "On the air: moved up to December 26"
+    },
+    {
+      "title": "They Got Here With a Little Help from Their Friends",
+      "publisher": "Boundary Stones, WETA",
+      "url": "https://blogs.weta.org/2018/09/18/they-got-here-little-help-their-friends",
+      "accessed": "2026-12-28",
+      "supports": "On the air: schools out, Christmas money"
+    },
+    {
+      "title": "Girl Who ‘Found’ The Beatles In U.S.",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/girl-who-found-beatles-in-us/",
+      "accessed": "2026-12-28",
+      "supports": "The asterisk: already number one when they landed"
+    },
+    {
+      "title": "They Got Here With a Little Help from Their Friends",
+      "publisher": "Boundary Stones, WETA",
+      "url": "https://blogs.weta.org/2018/09/18/they-got-here-little-help-their-friends",
+      "accessed": "2026-12-28",
+      "supports": "The asterisk: James told them who wrote the letter"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "The asterisk: they thanked her on the air"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "The asterisk: her married name left out"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "The asterisk: how she saw herself"
+    },
+    {
+      "title": "Beatles’ ‘Helping Hand’ Shuns Fame",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/beatles-helping-hand-shuns-fame",
+      "accessed": "2026-12-28",
+      "supports": "The asterisk: James gave her the record; she still had it in 2004"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/i-want-to-hold-your-hand/1440833098?i=1440833542",
+      "label": "Play I Want to Hold Your Hand on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:I_Want_to_Hold_Your_Hand_US_picture_sleeve.jpg",
+    "description": "Capitol Records US picture sleeve for the Beatles’ I Want to Hold Your Hand single.",
+    "credit": "Photograph by Dezo Hoffmann / Capitol Records, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000201-drawing.svg",
+    "description": "Two hands coming together."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

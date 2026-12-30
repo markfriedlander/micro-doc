@@ -1,0 +1,375 @@
+{
+  "id": "MD000250",
+  "subject": {
+    "title": "Raging Bull",
+    "canon_ref": "canon.txt:469 4.\tRaging Bull (1980)"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1980",
+    "kind": "released",
+    "start": 1980,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Martin Scorsese never cared for sports.",
+  "turn": "Robert De Niro spent years urging him to film a boxer.",
+  "body": "*Raging Bull* (1980) is Scorsese’s black-and-white portrait of the Bronx middleweight Jake La Motta, a project Robert De Niro pressed on him for years. Scorsese gave every fight its own story, and every punch up to eleven sounds. De Niro won the Oscar for Best Actor.",
+  "story": [
+    {
+      "label": "The book",
+      "text": "1974. While Scorsese is directing *Alice Doesn’t Live Here Anymore*, De Niro shows him Jake La Motta’s memoir, *Raging Bull: My Story*.\n\nScorsese isn’t interested. He has never cared for sports. De Niro doesn’t let go. Two years later, on the set of *New York, New York*, he is still carrying a copy around, reading it in the breaks."
+    },
+    {
+      "label": "The hospital",
+      "text": "September 1978. Scorsese collapses on a trip to the Telluride Film Festival and ends up in a New York hospital, very ill. Doctors tell De Niro he is in danger of a brain hemorrhage.\n\nDe Niro sits with him, holds his hand and talks about the thing that matters most to him: directing. As Scorsese recovers, his passion for La Motta’s story finally matches De Niro’s."
+    },
+    {
+      "label": "Black and white",
+      "text": "Scorsese shoots in black and white. Colour stock faded, which deeply worried him. Other boxing films due around then would be in colour. And black and white looked like televised boxing and the movies of La Motta’s prime.\n\nThe cinematographer, Michael Chapman, buys vintage Speed Graphic press cameras, whose flash lingers. They go off during several fights, and for the opening credits he moves around the ring firing them himself."
+    },
+    {
+      "label": "Each fight",
+      "text": "In producer Irwin Winkler’s telling, La Motta trains De Niro for months, until De Niro fights a couple of professional bouts. His opponents never recognize the film star.\n\nScorsese refuses to repeat himself. Every fight must have its own story and a new way to shoot the punches. Makeup and blood are reapplied again and again, and the shooting runs slower than normal."
+    },
+    {
+      "label": "The weight",
+      "text": "Then the production stops, for La Motta’s later years. De Niro chooses real weight over a fat suit; it would change how he moved, breathed and spoke. He eats his way around Europe. Accounts of the gain run from forty pounds to sixty.\n\nWhen he walks into Winkler’s office, Winkler needs a couple of beats to recognize a man he has known for ten years."
+    },
+    {
+      "label": "New punches",
+      "text": "Sound editor Frank Warner won’t reuse anything from *Rocky*. Each landed punch becomes seven to eleven sounds, among them water, breaking bones and a side of beef being hit. An elephant’s bray goes into the boxers’ breathing.\n\nSometimes, he knows, the most powerful thing is to cut off all sound. After the mix he destroys most of his ring effects, so no one can use them again.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000250-b7.svg",
+        "description": "Five small separate sound traces merging into one sharp spike, followed by a long flat line of silence."
+      }
+    }
+  ],
+  "meaning": "*Raging Bull* came from a director who didn’t care about boxing and an actor who wouldn’t let the book go. Perhaps that is why its fights are not about sport: each is built, sound by sound, to show a man.",
+  "closing": "Why did it take a director who never cared for sports to make this boxing film?",
+  "related": [
+    {
+      "id": "MD000103",
+      "why": "Scorsese and De Niro’s earlier film, written by Paul Schrader"
+    },
+    {
+      "id": "MD000193",
+      "why": "De Niro twice: young Vito Corleone, then Jake La Motta"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The book: New York, New York in 1976"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "Turn; The book: De Niro showed him the memoir in 1974, during Alice Doesn't Live Here Anymore"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "The book: in 1974, during Alice Doesn't Live Here Anymore"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "Headline; The book: Scorsese never cared for sports"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "Turn: it wasn't until 1978 that he found a way in"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The book: De Niro carrying the book on the New York, New York set"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The hospital: collapse at Telluride, September 1978; danger of brain hemorrhage"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The hospital: De Niro at the hospital; the doctors' warning"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The hospital: held his hand; Scorsese's passion matched De Niro's"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The cockroach: Schrader's draft"
+    },
+    {
+      "title": "Brutal Attraction: The Making of Raging Bull",
+      "publisher": "Vanity Fair",
+      "url": "https://www.vanityfair.com/news/2010/03/raging-bull-201003",
+      "accessed": "2026-12-03",
+      "supports": "The cockroach: a balmy Caribbean island"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The cockroach: United Artists said no"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The cockroach: the rewrite in St. Martin"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The cockroach: the executive's verdict"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The cockroach: no Rocky II without Raging Bull"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The cockroach; Black and white: Heaven's Gate kept UA away"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "Black and white: fading colour stock, other boxing films"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "Black and white: other boxing movies in colour"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "Black and white: like televised boxing and the films of La Motta's prime"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "Black and white: Speed Graphic cameras"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://web.archive.org/web/20231201131340/https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-27",
+      "supports": "Black and white: flashed during several fights; Chapman set them off himself for the opening credits"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "Each fight: trained for months; a couple of professional bouts"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "Body; Each fight: each fight its own story; new ways to shoot punches; slower shooting"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "Each fight: makeup and blood reapplied; slower shooting"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The weight: production shut down; forty pounds; fat suit rejected"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The weight: real weight would change movement, breathing, voice"
+    },
+    {
+      "title": "Brutal Attraction: The Making of Raging Bull",
+      "publisher": "Vanity Fair",
+      "url": "https://www.vanityfair.com/news/2010/03/raging-bull-201003",
+      "accessed": "2026-12-03",
+      "supports": "The weight: some 60 pounds, gained eating in Europe"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "The weight: Winkler took a couple of beats to recognize him"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "New punches: nothing from Rocky; new punches; destroyed the effects"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "New punches: destroyed the ring effects"
+    },
+    {
+      "title": "10 Things I Learned: Raging Bull",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/7904-10-things-i-learned-raging-bull",
+      "accessed": "2026-12-03",
+      "supports": "Body; New punches: seven to eleven sounds per punch"
+    },
+    {
+      "title": "Brutal Attraction: The Making of Raging Bull",
+      "publisher": "Vanity Fair",
+      "url": "https://www.vanityfair.com/news/2010/03/raging-bull-201003",
+      "accessed": "2026-12-03",
+      "supports": "New punches: an elephant's bray for the breathing"
+    },
+    {
+      "title": "Brutal Attraction: The Making of Raging Bull",
+      "publisher": "Vanity Fair",
+      "url": "https://www.vanityfair.com/news/2010/03/raging-bull-201003",
+      "accessed": "2026-12-03",
+      "supports": "New punches: cutting off all the sound"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "Opening night: months of mixing, seven days a week"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "Opening night: the Sutton, November 13, 1980"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "Opening night: Radio Shack speakers; a million dollars on sound"
+    },
+    {
+      "title": "Book excerpt: Irwin Winkler’s A Life in Movies",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "Body; Opening night: mixed reviews, eight nominations, two wins"
+    },
+    {
+      "title": "Cinema: Animal House",
+      "publisher": "TIME",
+      "url": "https://time.com/3833629/raging-bull-martin-scorsese-robert-de-niro-review/",
+      "accessed": "2026-12-03",
+      "supports": "Body: the Bronx Bull, a middleweight"
+    },
+    {
+      "title": "Cinema: Animal House",
+      "publisher": "TIME",
+      "url": "https://time.com/3833629/raging-bull-martin-scorsese-robert-de-niro-review/",
+      "accessed": "2026-12-03",
+      "supports": "Body: Scorsese's black and white"
+    },
+    {
+      "title": "A Life in Movies: Raging Bull (book excerpt)",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/book-excerpt-irwin-winkler-a-life-in-movies-raging-bull-martin-scorsese-and-robert-de-niro/",
+      "accessed": "2026-12-03",
+      "supports": "Each fight: the fighters never recognized him as the movie star"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.criterion.com/films/29158-raging-bull",
+    "description": "Criterion release cover for Raging Bull.",
+    "creator": "Eric Skillman / The Criterion Collection",
+    "credit": "Eric Skillman / The Criterion Collection",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000250-drawing.svg",
+    "description": "Empty boxing ropes seen from a corner, with a fading sound trace above them."
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 5,
+  "constellations": [
+    {
+      "id": "new-hollywood",
+      "name": "New Hollywood"
+    }
+  ]
+}

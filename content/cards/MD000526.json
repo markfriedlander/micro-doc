@@ -1,0 +1,262 @@
+{
+  "id": "MD000526",
+  "subject": {
+    "title": "Chinatown (1974)",
+    "canon_ref": "canon.txt:486 Chinatown (1974)"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1974",
+    "kind": "released",
+    "start": 1974,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A cop told Robert Towne how little he did in Chinatown.",
+  "turn": "He couldn’t tell whether he was helping or hurting.",
+  "body": "Towne gave a version of the cop’s answer to his private eye. In *Chinatown* (1974), directed by Roman Polanski, Jake Gittes goes from an infidelity case into a conspiracy over water in 1930s Los Angeles. For Towne, Chinatown was a metaphor: a place where you can’t know if you’re helping.",
+  "story": [
+    {
+      "label": "The vice cop",
+      "text": "In Sam Wasson’s telling, it began with guard dogs. After the 1969 Tate-LaBianca murders, Towne went looking for one, and an undercover vice officer, Tony Silas, had a litter of Komondors.\n\nWhat did Silas do in Chinatown? “Nothing.” Police there couldn’t tell whether they were helping someone commit a crime or prevent one. The Writers Guild calls it a police friend’s joke, the root of Gittes’s “As little as possible.”"
+    },
+    {
+      "label": "At his shoulder",
+      "text": "Polanski wanted the story told from Gittes’s point of view, his cinematographer, John Alonzo, recalled. Nearly all of the film is seen that way.\n\nAlonzo asked to keep to lenses close to what he felt the human eye sees. So we learn things about when Gittes does, and we can misread them along with him. Watch what he’s sure of, and when."
+    },
+    {
+      "label": "The real water",
+      "text": "The water came from history. The Los Angeles Aqueduct, completed in 1913, drew on the Owens Valley, more than 190 miles north, and devastated its farmers and ranchers.\n\nThe film sets its own version in the 1930s, decades after the fact. USC historian William Deverell calls it brilliant, and “entirely fictional.” Yet LAist finds it so rooted in memory that it’s almost hard to separate from the truth.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000526-b3.jpg",
+        "description": "Crowds line the Cascades, a pale concrete channel curving down a hillside, at the Los Angeles Aqueduct celebration on November 5, 1913.",
+        "creator": "S. A. Smythe (copyright claimant), 1913",
+        "source_page": "https://commons.wikimedia.org/wiki/File:L._A._Aqueduct_celebration,_Nov._5th,_1913._at_the_Cascades_LCCN2011661015.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/L._A._Aqueduct_celebration%2C_Nov._5th%2C_1913._at_the_Cascades_LCCN2011661015.jpg",
+        "license": "Public domain (Library of Congress: no known restrictions on publication)",
+        "credit": "S. A. Smythe, 1913; Library of Congress, via Wikimedia Commons",
+        "accessed": "2026-12-21",
+        "modifications": "none",
+        "restrictions": null,
+        "sha256": "951039a195f248151e55ba82535346def5c3ba7c701fff1d578cdfa377a5626e",
+        "width": 1536,
+        "height": 1233,
+        "bytes": 336849
+      }
+    }
+  ],
+  "closing": "How would you know whether you were helping?",
+  "related": [
+    {
+      "id": "MD000251",
+      "why": "An earlier Los Angeles noir, written with Raymond Chandler"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "new-hollywood",
+      "name": "New Hollywood"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Dirty water: Los Angeles has a rich history of battles for control of the rivers, lakes and ocean around the city",
+      "publisher": "USC Dornsife",
+      "url": "https://dornsife.usc.edu/news/stories/dirty-water/",
+      "accessed": "2026-12-21",
+      "supports": "The real water: the aqueduct, 1913, and its effect on residents"
+    },
+    {
+      "title": "Dirty water: Los Angeles has a rich history of battles for control of the rivers, lakes and ocean around the city",
+      "publisher": "USC Dornsife",
+      "url": "https://dornsife.usc.edu/news/stories/dirty-water/",
+      "accessed": "2026-12-21",
+      "supports": "The real water: residents were mostly farmers and ranchers"
+    },
+    {
+      "title": "Dirty water: Los Angeles has a rich history of battles for control of the rivers, lakes and ocean around the city",
+      "publisher": "USC Dornsife",
+      "url": "https://dornsife.usc.edu/news/stories/dirty-water/",
+      "accessed": "2026-12-21",
+      "supports": "The real water: distance to the Owens Valley"
+    },
+    {
+      "title": "Dirty water: Los Angeles has a rich history of battles for control of the rivers, lakes and ocean around the city",
+      "publisher": "USC Dornsife",
+      "url": "https://dornsife.usc.edu/news/stories/dirty-water/",
+      "accessed": "2026-12-21",
+      "supports": "Body; The real water: set in the 1930s, rooted in events decades earlier"
+    },
+    {
+      "title": "Dirty water: Los Angeles has a rich history of battles for control of the rivers, lakes and ocean around the city",
+      "publisher": "USC Dornsife",
+      "url": "https://dornsife.usc.edu/news/stories/dirty-water/",
+      "accessed": "2026-12-21",
+      "supports": "Body: set in the 1930s"
+    },
+    {
+      "title": "101 Greatest Screenplays: Chinatown",
+      "publisher": "Writers Guild of America West",
+      "url": "https://origin.www.wga.org/writers-room/101-best-lists/101-greatest-screenplays/chinatown",
+      "accessed": "2026-12-21",
+      "supports": "Headline, Body; The vice cop: the Writers Guild’s version, a police friend’s joke behind Gittes’s line"
+    },
+    {
+      "title": "101 Greatest Screenplays: Chinatown",
+      "publisher": "Writers Guild of America West",
+      "url": "https://origin.www.wga.org/writers-room/101-best-lists/101-greatest-screenplays/chinatown",
+      "accessed": "2026-12-21",
+      "supports": "Turn, Body: helping or hurting"
+    },
+    {
+      "title": "101 Greatest Screenplays: Chinatown",
+      "publisher": "Writers Guild of America West",
+      "url": "https://origin.www.wga.org/writers-room/101-best-lists/101-greatest-screenplays/chinatown",
+      "accessed": "2026-12-21",
+      "supports": "Body: Chinatown as a metaphor"
+    },
+    {
+      "title": "How Raymond Chandler and the Tate-LaBianca Murders Inspired the Making of Chinatown (excerpt from Sam Wasson, The Big Goodbye)",
+      "publisher": "CrimeReads",
+      "url": "https://crimereads.com/how-raymond-chandler-and-the-tate-labianca-murders-inspired-the-making-of-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "The vice cop: looking for a guard dog"
+    },
+    {
+      "title": "How Raymond Chandler and the Tate-LaBianca Murders Inspired the Making of Chinatown (excerpt from Sam Wasson, The Big Goodbye)",
+      "publisher": "CrimeReads",
+      "url": "https://crimereads.com/how-raymond-chandler-and-the-tate-labianca-murders-inspired-the-making-of-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "The vice cop: Tony Silas and the Komondors"
+    },
+    {
+      "title": "How Raymond Chandler and the Tate-LaBianca Murders Inspired the Making of Chinatown (excerpt from Sam Wasson, The Big Goodbye)",
+      "publisher": "CrimeReads",
+      "url": "https://crimereads.com/how-raymond-chandler-and-the-tate-labianca-murders-inspired-the-making-of-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "Headline; The vice cop: “Nothing,” in Wasson’s telling"
+    },
+    {
+      "title": "How Raymond Chandler and the Tate-LaBianca Murders Inspired the Making of Chinatown (excerpt from Sam Wasson, The Big Goodbye)",
+      "publisher": "CrimeReads",
+      "url": "https://crimereads.com/how-raymond-chandler-and-the-tate-labianca-murders-inspired-the-making-of-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "Turn; The vice cop: why"
+    },
+    {
+      "title": "How Raymond Chandler and the Tate-LaBianca Murders Inspired the Making of Chinatown (excerpt from Sam Wasson, The Big Goodbye)",
+      "publisher": "CrimeReads",
+      "url": "https://crimereads.com/how-raymond-chandler-and-the-tate-labianca-murders-inspired-the-making-of-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "The vice cop: 1969, after the murders"
+    },
+    {
+      "title": "How Raymond Chandler and the Tate-LaBianca Murders Inspired the Making of Chinatown (excerpt from Sam Wasson, The Big Goodbye)",
+      "publisher": "CrimeReads",
+      "url": "https://crimereads.com/how-raymond-chandler-and-the-tate-labianca-murders-inspired-the-making-of-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "The vice cop: Tate-LaBianca murders"
+    },
+    {
+      "title": "The Photography of Chinatown",
+      "publisher": "American Cinematographer (ASC)",
+      "url": "https://theasc.com/article/flashback-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "At his shoulder: Polanski wanted Gittes’s point of view"
+    },
+    {
+      "title": "The Photography of Chinatown",
+      "publisher": "American Cinematographer (ASC)",
+      "url": "https://theasc.com/article/flashback-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "At his shoulder: nearly all seen that way"
+    },
+    {
+      "title": "The Photography of Chinatown",
+      "publisher": "American Cinematographer (ASC)",
+      "url": "https://theasc.com/article/flashback-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "At his shoulder: lenses and the eye (“strictly my own concept”)"
+    },
+    {
+      "title": "The Photography of Chinatown",
+      "publisher": "American Cinematographer (ASC)",
+      "url": "https://theasc.com/article/flashback-chinatown/",
+      "accessed": "2026-12-21",
+      "supports": "At his shoulder: the lenses he proposed"
+    },
+    {
+      "title": "LA's water wars fictionalized in the iconic 1974 film 'Chinatown'",
+      "publisher": "LAist",
+      "url": "https://laist.com/shows/take-two/las-water-wars-fictionalized-in-the-iconic-1974-film-chinatown",
+      "accessed": "2026-12-21",
+      "supports": "The real water: Deverell’s view"
+    },
+    {
+      "title": "LA's water wars fictionalized in the iconic 1974 film 'Chinatown'",
+      "publisher": "LAist",
+      "url": "https://laist.com/shows/take-two/las-water-wars-fictionalized-in-the-iconic-1974-film-chinatown",
+      "accessed": "2026-12-21",
+      "supports": "The real water: hard to separate from the truth"
+    },
+    {
+      "title": "Chinatown (1974)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://tcm.com/articles/afi-top-100/28063/chinatown-1974",
+      "accessed": "2026-12-21",
+      "supports": "Body: the suspected infidelity case"
+    },
+    {
+      "title": "Chinatown (1974)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://tcm.com/articles/afi-top-100/28063/chinatown-1974",
+      "accessed": "2026-12-21",
+      "supports": "Body: the water conspiracy"
+    },
+    {
+      "title": "Chinatown (1974)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://tcm.com/articles/afi-top-100/28063/chinatown-1974",
+      "accessed": "2026-12-21",
+      "supports": "Body: directed by Polanski, written by Towne"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Dirty water: the history behind the film (USC Dornsife)",
+      "url": "https://dornsife.usc.edu/news/stories/dirty-water/"
+    },
+    {
+      "kind": "read",
+      "title": "The guard dog, the vice cop and the script (CrimeReads, from Sam Wasson’s book)",
+      "url": "https://crimereads.com/how-raymond-chandler-and-the-tate-labianca-murders-inspired-the-making-of-chinatown/"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://en.wikipedia.org/wiki/File:Chinatownposter1.jpg",
+    "description": "The film’s 1974 poster.",
+    "creator": "Paramount Pictures",
+    "credit": "Paramount Pictures, via Wikipedia (non-free, linked only)",
+    "accessed": "2026-12-21"
+  },
+  "drawing": {
+    "file": "MD000526-drawing.svg",
+    "description": "Seen from behind, a man in a fedora looks toward a dry channel winding out of the hills. A thin line of water runs in it."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

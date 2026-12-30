@@ -1,0 +1,264 @@
+{
+  "id": "MD000532",
+  "subject": {
+    "title": "Napoleon Crowned Emperor (1804)",
+    "canon_ref": "canon.txt:1006 Napoleon Crowned Emperor (1804)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1804",
+    "kind": "event",
+    "start": 1804,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Napoleon put the crown on his own head.",
+  "turn": "So why does the famous painting show something else?",
+  "body": "On 2 December 1804, in Notre-Dame, with Pope Pius VII present, Napoleon crowned himself emperor of France. Then he crowned his wife, Josephine. Jacques-Louis David first planned to paint that bold self-crowning. The vast canvas now in the Louvre shows the second crown instead.",
+  "story": [
+    {
+      "label": "The day",
+      "text": "Napoleon wanted the pope himself to consecrate him, as a pope had consecrated Charlemagne a thousand years before. He also wanted to show that he was independent of the Church. So the pope came, and Napoleon did the crowning.\n\nHe swore an oath, too: to preserve the gains of the Revolution. David, commissioned that October to paint the event, was there to see it."
+    },
+    {
+      "label": "First idea",
+      "text": "Three of David’s sketches for the whole scene are known. In all of them Napoleon crowns himself, which is what happened. In a drawing described by the Getty, he holds his sword to his heart as he does it, and the pope sits behind him.\n\nBut the gesture came to look haughty. François Gérard, a portrait painter at court, suggested a change: show him crowning Josephine."
+    },
+    {
+      "label": "Corrections",
+      "text": "Napoleon was pleased; David, he said, had made him a “French knight.” But he asked for changes. An 1805 sketch showed the pope giving his blessing. David dropped it; in January 1808 Napoleon had it painted back.\n\nHe also wanted his mother in the picture. She had disapproved of the ceremony and stayed away. David seated her in the gallery, at the centre of the scene, looking on.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000532-b3.jpg",
+        "description": "Detail of the painting: Napoleon lifts a crown above the kneeling Josephine. At right the seated pope raises his hand in blessing. Above, in the gallery, Napoleon’s mother sits in white, though she was not there that day.",
+        "creator": "Jacques-Louis David, with Georges Rouget",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+        "license": "Public domain (PD-Art; David died 1825)",
+        "credit": "Jacques-Louis David, Musée du Louvre; public domain, via Wikimedia Commons",
+        "accessed": "2026-12-21",
+        "modifications": "Detail cropped (2560 × 1840) from the 6000 × 3773 original and downscaled to 2000 px wide with sips.",
+        "restrictions": null,
+        "sha256": "1106c373ddcb39c650f1b627cea307687e99c75cf87ce883d6a5bcdbd1e2de60",
+        "width": 2000,
+        "height": 1437,
+        "bytes": 968524
+      }
+    }
+  ],
+  "meaning": "The painting doesn’t invent Josephine’s crown; that really came next. It chooses the gentler moment. The blessing and the mother are there because Napoleon wanted them. One reading: the ceremony was staged twice, once in the cathedral and once on canvas.",
+  "closing": "Which past events do you know only through a picture someone approved?",
+  "related": [
+    {
+      "id": "MD000366",
+      "why": "The coronation Napoleon had in mind, a thousand years earlier, and a different argument about the pope’s part in it."
+    },
+    {
+      "id": "MD000484",
+      "why": "The cathedral where it happened."
+    },
+    {
+      "id": "MD000221",
+      "why": "1815: Europe’s powers at work rearranging the continent."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "age-of-revolutions",
+      "name": "The Age of Revolutions"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Napoleon Crowning Himself, with Pope Pius VII (Jacques-Louis David: Empire to Exile)",
+      "publisher": "J. Paul Getty Museum",
+      "url": "https://getty.edu/art/exhibitions/david/extra_bonaparte_crowning.html",
+      "accessed": "2026-12-21",
+      "supports": "Headline, body: he crowned himself, then Josephine"
+    },
+    {
+      "title": "A close-up on: the coronation of Napoleon I",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-coronation-of-napoleon-i",
+      "accessed": "2026-12-21",
+      "supports": "Body: 2 December 1804, Notre-Dame, in the presence of Pius VII"
+    },
+    {
+      "title": "Napoleon Crowning Himself, with Pope Pius VII (Jacques-Louis David: Empire to Exile)",
+      "publisher": "J. Paul Getty Museum",
+      "url": "https://getty.edu/art/exhibitions/david/extra_bonaparte_crowning.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: the self-crowning was David’s first idea"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "Body: a vast canvas, 6.21 by 9.79 m"
+    },
+    {
+      "title": "The Consecration of the Emperor Napoleon and the Coronation of the Empress Joséphine",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/visitor-trails/beyonce-and-jay-z-s-louvre-highlights/the-consecration-of-the-emperor-napoleon-and-the-coronation-of-the-empress-josephine",
+      "accessed": "2026-12-21",
+      "supports": "The day: consecrated by the pope himself, as Charlemagne had been"
+    },
+    {
+      "title": "The Consecration of the Emperor Napoleon and the Coronation of the Empress Joséphine",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/visitor-trails/beyonce-and-jay-z-s-louvre-highlights/the-consecration-of-the-emperor-napoleon-and-the-coronation-of-the-empress-josephine",
+      "accessed": "2026-12-21",
+      "supports": "The day: showing independence, he crowned himself and Josephine"
+    },
+    {
+      "title": "A close-up on: the coronation of Napoleon I",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-coronation-of-napoleon-i",
+      "accessed": "2026-12-21",
+      "supports": "The day: the oath"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "The day: commissioned in October 1804, before the ceremony"
+    },
+    {
+      "title": "The Consecration of the Emperor Napoleon and the Coronation of the Empress Joséphine",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/visitor-trails/beyonce-and-jay-z-s-louvre-highlights/the-consecration-of-the-emperor-napoleon-and-the-coronation-of-the-empress-josephine",
+      "accessed": "2026-12-21",
+      "supports": "The day: David attended"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "First idea: three known sketches, all showing the self-crowning"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "First idea: it matched what happened"
+    },
+    {
+      "title": "Napoleon Crowning Himself, with Pope Pius VII (Jacques-Louis David: Empire to Exile)",
+      "publisher": "J. Paul Getty Museum",
+      "url": "https://getty.edu/art/exhibitions/david/extra_bonaparte_crowning.html",
+      "accessed": "2026-12-21",
+      "supports": "First idea: the sword at his heart, the pope behind him"
+    },
+    {
+      "title": "Napoleon Crowning Himself, with Pope Pius VII (Jacques-Louis David: Empire to Exile)",
+      "publisher": "J. Paul Getty Museum",
+      "url": "https://getty.edu/art/exhibitions/david/extra_bonaparte_crowning.html",
+      "accessed": "2026-12-21",
+      "supports": "First idea: it came to seem haughty; the composition revised"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "First idea: Gérard’s suggestion"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "Corrections: praised as a “French knight”"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "Corrections: the pope’s blessing, in the sketch, dropped, then put back in January 1808"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "Corrections: the sketch is dated 1805"
+    },
+    {
+      "title": "Napoleon Crowning Himself, with Pope Pius VII (Jacques-Louis David: Empire to Exile)",
+      "publisher": "J. Paul Getty Museum",
+      "url": "https://getty.edu/art/exhibitions/david/extra_bonaparte_crowning.html",
+      "accessed": "2026-12-21",
+      "supports": "Corrections, meaning: the blessing, on Napoleon’s instructions"
+    },
+    {
+      "title": "Le Sacre ou le Couronnement de Napoleon (David’s 1805 sketch), by Sylvain Laveissière",
+      "publisher": "Fondation Napoléon (napoleon.org)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/",
+      "accessed": "2026-12-21",
+      "supports": "Corrections: his mother, absent and disapproving; Napoleon had her painted in"
+    },
+    {
+      "title": "The Consecration of the Emperor Napoleon and the Coronation of the Empress Joséphine",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/visitor-trails/beyonce-and-jay-z-s-louvre-highlights/the-consecration-of-the-emperor-napoleon-and-the-coronation-of-the-empress-josephine",
+      "accessed": "2026-12-21",
+      "supports": "Corrections and picture: his mother looks down from the gallery, an invention"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "David’s sketch, and how the scene was changed (Fondation Napoléon)",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/le-sacre-ou-le-couronnement-de-napoleon-napoleons-consecration-or-coronation/"
+    },
+    {
+      "kind": "see",
+      "title": "David’s first idea: Napoleon crowning himself (Getty)",
+      "url": "https://getty.edu/art/exhibitions/david/extra_bonaparte_crowning.html"
+    },
+    {
+      "kind": "read",
+      "title": "The painting at the Louvre",
+      "url": "https://www.louvre.fr/en/explore/visitor-trails/beyonce-and-jay-z-s-louvre-highlights/the-consecration-of-the-emperor-napoleon-and-the-coronation-of-the-empress-josephine"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000532.jpg",
+    "render": "original",
+    "description": "Jacques-Louis David’s painting of the ceremony in Notre-Dame, 1805–07, in the Louvre. In a crowded cathedral, Napoleon, already wearing a gold laurel wreath, raises a crown over the kneeling Josephine, while the pope sits behind him.",
+    "creator": "Jacques-Louis David, with Georges Rouget, 1805–1807",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+    "license": "Public domain (PD-Art; David died 1825)",
+    "credit": "Jacques-Louis David, Musée du Louvre; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "Downscaled from 6000 × 3773 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "9966a5fd55c85edce16254624b625fabe13bd8ee717ef7ac7bbb989f54351247",
+    "bytes": 814529,
+    "width": 2000,
+    "height": 1257
+  },
+  "drawing": {
+    "file": "MD000532-drawing.svg",
+    "description": "A canvas on an easel. In solid lines a standing figure holds a crown over a kneeling one; in dotted lines, an earlier version shows him raising the crown to his own head. Labelled REVISED."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

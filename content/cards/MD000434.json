@@ -1,0 +1,269 @@
+{
+  "id": "MD000434",
+  "format": 2,
+  "subject": {
+    "title": "Columbus Reaches Americas (1492)",
+    "canon_ref": "canon.txt:994"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1492",
+    "kind": "event",
+    "start": 1492,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "2 a.m., 12 October 1492: a sailor on the Pinta sees land.",
+  "turn": "Columbus thought it was Asia. His sums had made the world too small.",
+  "body": "In 1492 Christopher Columbus’s three ships reached Guanahani, a small island in the Bahamas. He had sailed west for Asia on figures that made the Earth about a quarter too small. Unexpected land spared him a punishing lesson, and he never gave up believing he had reached Asia.",
+  "story": [
+    {
+      "label": "A smaller Earth",
+      "text": "Educated Europeans knew the Earth was round; its size was the question. Around 250 BCE Eratosthenes had measured it near 25,000 miles, about right.\n\nColumbus preferred a Persian figure, then misread its miles as shorter Roman ones. Together, IEEE Spectrum notes, they shrank the planet by a quarter. Stretching Asia east, he put the Indies 3,080 nautical miles west of the Canaries. The Far East lay far beyond."
+    },
+    {
+      "label": "Two counts",
+      "text": "At sea, he shrank the distance again. On 9 September, the voyage journal says, he chose to count less than the true number, so the crew “might not be dismayed if the voyage should prove long.”\n\nOn 10 October the ships made 59 leagues; the crew was told 44. The men “lost all patience.” Having come so far, Columbus answered, there was nothing to do but go on."
+    },
+    {
+      "label": "A light",
+      "text": "At ten that night, 11 October, Columbus saw a light, “like the light of a wax candle moving up and down.” He could not be sure it was land.\n\nAt two in the morning a sailor on the Pinta, Rodrigo de Triana, saw land. By day they lay off a small island the people called Guanahani. Columbus went ashore and took possession of it for the King and Queen."
+    },
+    {
+      "label": "Good servants",
+      "text": "People gathered on the shore. They traded parrots and balls of cotton thread for glass beads and hawk’s bells. Shown swords, they grasped the blades and cut themselves.\n\nColumbus judged them ingenious and wrote that they “would be good servants.” He planned to carry six home. The editor of the Fordham sourcebook names what this and later voyages brought: most of the Native people died, of ill-treatment and disease."
+    }
+  ],
+  "closing": "Would anyone have sailed if Columbus’s numbers had been right?",
+  "related": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Christopher Columbus: Extracts from Journal (Internet Medieval Sourcebook, Fordham University)",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp"
+    },
+    {
+      "kind": "read",
+      "title": "Columbus’s Geographical Miscalculations, by Douglas McCormick (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Christopher Columbus: Man and Myth (1492: An Ongoing Voyage)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/exhibits/1492/columbus.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: he sought a westward route to Asia"
+    },
+    {
+      "title": "Christopher Columbus: Man and Myth (1492: An Ongoing Voyage)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/exhibits/1492/columbus.html",
+      "accessed": "2026-12-19",
+      "supports": "Turn and body: he never abandoned the belief that he had reached Asia"
+    },
+    {
+      "title": "Columbus to D'Ailly: Are We There Yet?",
+      "publisher": "California Institute of Technology (Caltech)",
+      "url": "https://www.caltech.edu/about/news/columbus-dailly-are-we-there-yet-36981",
+      "accessed": "2026-12-19",
+      "supports": "Body and A smaller Earth: his estimate was far too short; the Bahamas saved him from learning how far the Far East really is"
+    },
+    {
+      "title": "Columbus to D'Ailly: Are We There Yet?",
+      "publisher": "California Institute of Technology (Caltech)",
+      "url": "https://www.caltech.edu/about/news/columbus-dailly-are-we-there-yet-36981",
+      "accessed": "2026-12-19",
+      "supports": "Body: he never admitted he had not reached the Far East"
+    },
+    {
+      "title": "Columbus’s Geographical Miscalculations",
+      "publisher": "IEEE Spectrum (Douglas McCormick, drawing on Samuel Eliot Morison)",
+      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations",
+      "accessed": "2026-12-19",
+      "supports": "A smaller Earth: it was widely known the Earth is spherical; the question was its size"
+    },
+    {
+      "title": "The History of Geodesy (Global Positioning Tutorial)",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_geodesy/geo02_hist.html",
+      "accessed": "2026-12-19",
+      "supports": "A smaller Earth: around 250 BCE Eratosthenes measured the Earth’s circumference at about 25,000 miles, close to the accepted figure"
+    },
+    {
+      "title": "The History of Geodesy (Global Positioning Tutorial)",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_geodesy/geo02_hist.html",
+      "accessed": "2026-12-19",
+      "supports": "A smaller Earth: 220,000 stades, about 25,000 miles; accepted today about 24,855"
+    },
+    {
+      "title": "Columbus’s Geographical Miscalculations",
+      "publisher": "IEEE Spectrum (Douglas McCormick, drawing on Samuel Eliot Morison)",
+      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations",
+      "accessed": "2026-12-19",
+      "supports": "A smaller Earth: he preferred the medieval Persian geographer’s value"
+    },
+    {
+      "title": "Columbus’s Geographical Miscalculations",
+      "publisher": "IEEE Spectrum (Douglas McCormick, drawing on Samuel Eliot Morison)",
+      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations",
+      "accessed": "2026-12-19",
+      "supports": "A smaller Earth: he took Arabic miles for shorter Roman miles"
+    },
+    {
+      "title": "Columbus’s Geographical Miscalculations",
+      "publisher": "IEEE Spectrum (Douglas McCormick, drawing on Samuel Eliot Morison)",
+      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations",
+      "accessed": "2026-12-19",
+      "supports": "Body and A smaller Earth: together the errors shrank the planet by about a quarter (25 percent)"
+    },
+    {
+      "title": "Columbus’s Geographical Miscalculations",
+      "publisher": "IEEE Spectrum (Douglas McCormick, drawing on Samuel Eliot Morison)",
+      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations",
+      "accessed": "2026-12-19",
+      "supports": "A smaller Earth: he stretched Asia eastward"
+    },
+    {
+      "title": "Columbus’s Geographical Miscalculations",
+      "publisher": "IEEE Spectrum (Douglas McCormick, drawing on Samuel Eliot Morison)",
+      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations",
+      "accessed": "2026-12-19",
+      "supports": "A smaller Earth: he put the Indies 3,080 nautical miles west of the Canaries"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Two counts: on 9 September he decided to count less than the true number"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Two counts: 10 October, 59 leagues made, 44 reckoned to the crew; the men lost all patience"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Two counts: having come so far, there was nothing to do but go on"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "A light: at ten in the evening he saw a light, too small to affirm it was land"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "A light: like the light of a wax candle"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Headline and A light: the Pinta discovered land; first seen by Rodrigo de Triana"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Headline, body and A light: land at two in the morning; by day a small island called Guanahani"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Body and A light: by day, a small island called Guanahani"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "A light: Columbus took possession of the island for the King and Queen"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Good servants: parrots and cotton thread traded for glass beads and hawk’s bells"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Good servants: they grasped swords by the blades"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Good servants: ingenious, would be good servants; to carry six home"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Good servants: he intended to carry six home"
+    },
+    {
+      "title": "Christopher Columbus: Extracts from Journal",
+      "publisher": "Internet Medieval Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+      "accessed": "2026-12-19",
+      "supports": "Good servants: the editor on the result of this and later voyages"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000434.jpg",
+    "render": "original",
+    "description": "Woodcut from the Basel edition of Columbus’s letter on the islands newly found (1493), headed Insula hyspana (Hispaniola): islanders on a hilly shore, Europeans reaching toward them from a boat, and a galley offshore. The artist, probably Swiss, is unknown.",
+    "creator": "Unknown artist, probably Swiss; from Epistola de insulis nuper inventis, Basel, 1493",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Columbus_Letter_(Basel_1493)_Illustration_1.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Columbus_Letter_%28Basel_1493%29_Illustration_1.jpg",
+    "license": "Public domain (1493), via Wikimedia Commons",
+    "credit": "Woodcut, Basel edition of Columbus’s letter, 1493 (public domain), via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "none; the largest file offered is 556 × 808 px, kept at that size",
+    "restrictions": null,
+    "sha256": "559cc1b4ee8dded2df56ca069992f7c99fe44dc9b368302f911b83128252f032",
+    "width": 556,
+    "height": 808,
+    "bytes": 228263
+  },
+  "drawing": {
+    "file": "MD000434-drawing.svg",
+    "description": "Two circles, one inside the other: the real Earth, and the dashed smaller Earth of Columbus’s sums, about a quarter smaller around, with a tiny ship on it."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 112h180"/>
+    <path d="M128 112V14M132 112V14M128 14h4"/>
+    <path d="M104 24h52M110 38h40"/>
+    <path d="M108 24v-4M118 24v-4M142 24v-4M152 24v-4M114 38v-4M146 38v-4" />
+    <path d="M10 30Q60 34 108 20M10 40Q64 42 118 20M10 54Q66 56 114 34" stroke-width="1"/>
+    <path d="M152 20Q172 28 190 28M142 20Q168 38 190 38M146 34Q170 50 190 50" stroke-width="1"/>
+    <path d="M124 44h12v14h-12z"/>
+    <path d="M124 52C116 60 122 76 118 90C116 102 113 112 108 120" stroke-width="1"/>
+    <circle cx="66" cy="80" r="5"/>
+    <path d="M61 79c0-8 10-8 10 0M71 78l1 7"/>
+    <path d="M66 85v4M62 89h8l4 13H58zM63 102v10M69 102v10M62 90l-4 9M70 90l4 9"/>
+  </g>
+  <path d="M63 113.500L69 113.500L84 117L100 118L100 125L78 121Z" fill="currentColor"/>
+  <ellipse cx="108" cy="121.500" rx="7" ry="3.500" fill="currentColor"/>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE WIRED</text>
+</svg>

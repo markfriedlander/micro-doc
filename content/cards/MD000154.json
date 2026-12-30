@@ -1,0 +1,297 @@
+{
+  "id": "MD000154",
+  "subject": {
+    "title": "Watson & Crick (with Rosalind Franklin) – DNA Structure",
+    "canon_ref": "canon.txt:216"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1953",
+    "kind": "published",
+    "start": 1953,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The sentence that wasn’t shouted",
+  "turn": "A sentence plainly crediting Franklin and Wilkins came a year late.",
+  "body": "In April 1953 Watson and Crick published DNA’s double-helix structure in *Nature*, adding an understated remark: the pairing suggests a possible copying mechanism. Their model drew on unpublished work by Rosalind Franklin at King’s College London. The 1962 Nobel Prize went to Crick, Watson and Maurice Wilkins.",
+  "story": [
+    {
+      "label": "The photograph",
+      "text": "The famous version is a theft. In January 1953 Wilkins showed Watson an X-ray image of DNA, Photograph 51, taken by Franklin and her student Raymond Gosling. She didn’t know. “My mouth fell open,” Watson wrote in 1968.\n\nThe historians Matthew Cobb and Nathaniel Comfort say it told him little: that this form of DNA was probably some kind of helix, which nobody doubted. King’s College calls its role crucial."
+    },
+    {
+      "label": "The report",
+      "text": "Her measurements mattered more, say Cobb and Comfort, for checking the model. Cambridge’s Max Perutz handed Watson and Crick a report containing them.\n\nDid she mind? That January a colleague invited Crick to a talk by Franklin and Gosling, who said Perutz “already knows more about it than they are likely to get across.” The historians think she expected him to share, but say Watson and Crick should have asked."
+    },
+    {
+      "label": "The late sentence",
+      "text": "In *Nature* they said they were “stimulated” by the King’s results in general, but “not aware of the details” printed alongside.\n\nA longer 1954 paper credited Wilkins and Franklin: without the King’s data, the structure would have been “most unlikely, if not impossible.” Franklin died in 1958.\n\nAt the Eagle, the Cambridge pub where Watson remembered Crick announcing “the secret of life,” the blue plaque named her only in 2023."
+    }
+  ],
+  "meaning": null,
+  "closing": "Whose name belongs beside a discovery built on shared evidence?",
+  "related": [
+    {
+      "id": "MD000055",
+      "why": "Reading the double helix, then learning to cut it"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "A Twist of Fate (Michael Lemonick, 17 February 2003)",
+      "publisher": "Time",
+      "url": "https://time.com/archive/6668209/a-twist-of-fate",
+      "accessed": "2026-12-28",
+      "supports": "The late sentence: the Eagle; it is Watson's memory, and Crick's differs"
+    },
+    {
+      "title": "A Twist of Fate (Michael Lemonick, 17 February 2003)",
+      "publisher": "Time",
+      "url": "https://time.com/archive/6668209/a-twist-of-fate",
+      "accessed": "2026-12-28",
+      "supports": "The late sentence: 'the secret of life', the Eagle"
+    },
+    {
+      "title": "Revised plaque acknowledges Franklin’s DNA role",
+      "publisher": "Newnham College, Cambridge",
+      "url": "https://newn.cam.ac.uk/newnham-news/revised-blue-plaque-acknowledges-franklins-dna-role",
+      "accessed": "2026-12-28",
+      "supports": "The late sentence: the 2003 plaque left Franklin out"
+    },
+    {
+      "title": "Replacement plaque celebrates Rosalind Franklin’s DNA role",
+      "publisher": "Varsity",
+      "url": "https://varsity.co.uk/news/26012",
+      "accessed": "2026-12-28",
+      "supports": "The late sentence: named on the blue plaque in 2023"
+    },
+    {
+      "title": "Watson and Crick’s 1953 paper, annotated",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/origins/coldspring/printit.html",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the understated remark, a possible copying mechanism"
+    },
+    {
+      "title": "Watson and Crick’s 1953 paper, annotated",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/origins/coldspring/printit.html",
+      "accessed": "2026-12-28",
+      "supports": "Cover and The late sentence: 'stimulated', general nature only"
+    },
+    {
+      "title": "Watson and Crick’s 1953 paper, annotated",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/origins/coldspring/printit.html",
+      "accessed": "2026-12-28",
+      "supports": "The late sentence: 'not aware of the details'"
+    },
+    {
+      "title": "The DNA Riddle: King's College, London, 1951-1953",
+      "publisher": "U.S. National Library of Medicine, Profiles in Science",
+      "url": "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the model drew on Franklin's unpublished work"
+    },
+    {
+      "title": "The DNA Riddle: King's College, London, 1951-1953",
+      "publisher": "U.S. National Library of Medicine, Profiles in Science",
+      "url": "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna",
+      "accessed": "2026-12-28",
+      "supports": "The photograph: shown to Watson by Wilkins without Franklin's knowledge"
+    },
+    {
+      "title": "The DNA Riddle: King's College, London, 1951-1953",
+      "publisher": "U.S. National Library of Medicine, Profiles in Science",
+      "url": "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna",
+      "accessed": "2026-12-28",
+      "supports": "The report: passed on by Perutz"
+    },
+    {
+      "title": "The DNA Riddle: King's College, London, 1951-1953",
+      "publisher": "U.S. National Library of Medicine, Profiles in Science",
+      "url": "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna",
+      "accessed": "2026-12-28",
+      "supports": "The report: it held details of Franklin's work"
+    },
+    {
+      "title": "The story behind Photograph 51 (Brian Sutton)",
+      "publisher": "King’s College London",
+      "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51",
+      "accessed": "2026-12-28",
+      "supports": "The photograph: Franklin and her student Raymond Gosling"
+    },
+    {
+      "title": "The story behind Photograph 51 (Brian Sutton)",
+      "publisher": "King’s College London",
+      "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51",
+      "accessed": "2026-12-28",
+      "supports": "The photograph: January 1953"
+    },
+    {
+      "title": "The story behind Photograph 51 (Brian Sutton)",
+      "publisher": "King’s College London",
+      "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51",
+      "accessed": "2026-12-28",
+      "supports": "The photograph: King's College's own account calls its role crucial"
+    },
+    {
+      "title": "Doing Someone Else’s Crossword (Angela N. H. Creager, on Matthew Cobb’s Crick)",
+      "publisher": "Los Angeles Review of Books",
+      "url": "https://lareviewofbooks.org/article/francis-crick-james-watson-double-helix-dna-biography",
+      "accessed": "2026-12-28",
+      "supports": "The photograph: Watson's own words"
+    },
+    {
+      "title": "Doing Someone Else’s Crossword (Angela N. H. Creager, on Matthew Cobb’s Crick)",
+      "publisher": "Los Angeles Review of Books",
+      "url": "https://lareviewofbooks.org/article/francis-crick-james-watson-double-helix-dna-biography",
+      "accessed": "2026-12-28",
+      "supports": "The photograph: a eureka moment in Watson's memoir, judged misleading"
+    },
+    {
+      "title": "What Rosalind Franklin truly contributed to the discovery of DNA’s structure (M. Cobb and N. Comfort, 2023; Internet Archive copy)",
+      "publisher": "Nature",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5",
+      "accessed": "2026-12-28",
+      "supports": "The photograph: Watson's memoir, 1968"
+    },
+    {
+      "title": "What Rosalind Franklin truly contributed to the discovery of DNA’s structure (M. Cobb and N. Comfort, 2023; Internet Archive copy)",
+      "publisher": "Nature",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5",
+      "accessed": "2026-12-28",
+      "supports": "The photograph: the two historians think it told him little"
+    },
+    {
+      "title": "What Rosalind Franklin truly contributed to the discovery of DNA’s structure (M. Cobb and N. Comfort, 2023; Internet Archive copy)",
+      "publisher": "Nature",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5",
+      "accessed": "2026-12-28",
+      "supports": "The report: the historians rank it above the photograph, as confirmation"
+    },
+    {
+      "title": "What Rosalind Franklin truly contributed to the discovery of DNA’s structure (M. Cobb and N. Comfort, 2023; Internet Archive copy)",
+      "publisher": "Nature",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5",
+      "accessed": "2026-12-28",
+      "supports": "The report: a check on the model"
+    },
+    {
+      "title": "What Rosalind Franklin truly contributed to the discovery of DNA’s structure (M. Cobb and N. Comfort, 2023; Internet Archive copy)",
+      "publisher": "Nature",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5",
+      "accessed": "2026-12-28",
+      "supports": "The report: Cowan's letter, January 1953, reporting what Franklin and Gosling said"
+    },
+    {
+      "title": "What Rosalind Franklin truly contributed to the discovery of DNA’s structure (M. Cobb and N. Comfort, 2023; Internet Archive copy)",
+      "publisher": "Nature",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5",
+      "accessed": "2026-12-28",
+      "supports": "The report: what the historians infer"
+    },
+    {
+      "title": "What Rosalind Franklin truly contributed to the discovery of DNA’s structure (M. Cobb and N. Comfort, 2023; Internet Archive copy)",
+      "publisher": "Nature",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5",
+      "accessed": "2026-12-28",
+      "supports": "The report: they should have asked"
+    },
+    {
+      "title": "The complementary structure of deoxyribonucleic acid (F. H. C. Crick and J. D. Watson, 1954, footnote on p. 82; Internet Archive copy)",
+      "publisher": "Proceedings of the Royal Society A",
+      "url": "https://web.archive.org/web/20220123202756if_/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1954.0101",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The late sentence: Wilkins and Franklin credited, with the King's group"
+    },
+    {
+      "title": "The complementary structure of deoxyribonucleic acid (F. H. C. Crick and J. D. Watson, 1954, footnote on p. 82; Internet Archive copy)",
+      "publisher": "Proceedings of the Royal Society A",
+      "url": "https://web.archive.org/web/20220123202756if_/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1954.0101",
+      "accessed": "2026-12-28",
+      "supports": "The late sentence: 'most unlikely, if not impossible' without the King's group's data"
+    },
+    {
+      "title": "What Rosalind Franklin truly contributed to the discovery of DNA’s structure (M. Cobb and N. Comfort, 2023; Internet Archive copy)",
+      "publisher": "Nature",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5",
+      "accessed": "2026-12-28",
+      "supports": "The late sentence: Franklin died in 1958"
+    },
+    {
+      "title": "Credit and debt",
+      "publisher": "Understanding Science, UC Museum of Paleontology, Berkeley",
+      "url": "https://undsci.berkeley.edu/the-structure-of-dna-cooperation-and-competition/credit-and-debt/",
+      "accessed": "2026-12-28",
+      "supports": "The report: Franklin gave no permission"
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 1962",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1962/summary/",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the 1962 prize"
+    },
+    {
+      "title": "Rosalind Franklin’s role revealed on the 70th anniversary of the DNA double helix breakthrough (Roger Highfield)",
+      "publisher": "Science Museum, London",
+      "url": "https://blog.sciencemuseum.org.uk/rosalind-franklins-role-revealed-on-the-70th-anniversary-of-the-dna-double-helix-breakthrough/",
+      "accessed": "2026-12-28",
+      "supports": "Picture: the model in the Science Museum"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The 1953 paper, about a page long, with notes",
+      "url": "https://annex.exploratorium.edu/origins/coldspring/printit.html"
+    },
+    {
+      "kind": "read",
+      "title": "King’s College London: how to read Photograph 51",
+      "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51"
+    },
+    {
+      "kind": "read",
+      "title": "Cobb and Comfort on what Franklin contributed",
+      "url": "https://web.archive.org/web/2023/https://www.nature.com/articles/d41586-023-01313-5"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000154.jpg",
+    "render": "original",
+    "description": "The Crick and Watson DNA model on display at the Science Museum, London. The museum describes its model as a reconstruction that uses some of the original metal plates.",
+    "creator": "User:Alkivar",
+    "source_page": "https://commons.wikimedia.org/wiki/File:DNA_Model_Crick-Watson.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/DNA_Model_Crick-Watson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "credit": "User:Alkivar / Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Original 960x1280, unmodified",
+    "restrictions": null,
+    "sha256": "02f633ab33a2a704a57b5408e228a89cfbceec11243ee7c68505604f21125f96",
+    "bytes": 643855,
+    "width": 960,
+    "height": 1280
+  },
+  "drawing": {
+    "file": "MD000154-drawing.svg",
+    "description": "Two evenly intertwined strands joined by rungs, and a small X-ray diffraction cross pattern beside them"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

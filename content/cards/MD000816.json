@@ -1,0 +1,319 @@
+{
+  "id": "MD000816",
+  "subject": {
+    "title": "Chad",
+    "canon_ref": "canon.txt:1334 34.\tChad"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "Chad is named after a lake said to be vanishing.",
+  "turn": "So why do scientists keep saying it isn’t?",
+  "body": "Chad, in north-central Africa, takes its name from Lake Chad. The lake shrank drastically in the droughts of the 1970s and 1980s, and its end is often predicted. But in 2020 a satellite study found it had held steady for two decades. It has long swelled and shrunk.",
+  "story": [
+    {
+      "label": "The giant",
+      "text": "Around 6,000 years ago, much of what is now desert in Chad lay under water. Researchers followed the old shorelines on satellite images and found a lake of about 360,000 square kilometres. They call it Mega-Chad.\n\nThen, in just a few hundred years, the southern Sahara dried. The northern basin finally dried about 1,000 years ago. Its bed is now the world’s greatest single source of dust.",
+      "picture": {
+        "kind": "image",
+        "license": "Public domain (NASA)",
+        "accessed": "2026-12-29",
+        "restrictions": null,
+        "file": "MD000816-b1.jpg",
+        "description": "NASA map of ancient Lake Mega-Chad: a huge dark shape across what is now Chad, Niger, Nigeria and Cameroon, with today’s Lake Chad a small patch at its southwest end.",
+        "creator": "Joshua Stevens, NASA Earth Observatory",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mega-Chad.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mega-Chad.jpg",
+        "credit": "Joshua Stevens, NASA Earth Observatory",
+        "modifications": "Downscaled from 5304 × 4096 to 2000 px on the long edge with sips. No crop.",
+        "sha256": "5ed697b94d003108ea534d01afd6ab07bc4d5baee372470a1f4df02b54d5aa94",
+        "width": 2000,
+        "height": 1544,
+        "bytes": 588829
+      }
+    },
+    {
+      "label": "Ninety percent",
+      "text": "The gloomy sum goes like this: 25,000 square kilometres in 1963, under 1,500 in 2001. In 2009 the UN’s food agency warned the lake could be gone in about twenty years.\n\nThe geographer Géraud Magrin objects. The first figure, he says, is the 20th-century high; the second is the low of 1973 and 1985, dry years, counting open water only. Much of the lake now lies under plants.",
+      "picture": {
+        "kind": "image",
+        "license": "Public domain (NASA)",
+        "accessed": "2026-12-29",
+        "restrictions": null,
+        "file": "MD000816-b2.jpg",
+        "description": "Lake Chad from NASA’s Terra satellite, 16 January 2017: a green, plant-covered lake with a pale patch of open water near its southeastern end, in tan desert.",
+        "creator": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Chad_(MODIS_2017-01-20).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Lake_Chad_%28MODIS_2017-01-20%29.jpg",
+        "credit": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+        "modifications": "Saved at 2000 × 1552 with sips. No crop.",
+        "sha256": "79462212e5ee60f943d1baa80e52ea1bc1b4b0828cd059939d28f587a9fe874c",
+        "width": 2000,
+        "height": 1552,
+        "bytes": 439709
+      }
+    },
+    {
+      "label": "The minister",
+      "text": "December 2015, the Paris climate talks. The French institute IRD holds an event on the lake. As it closes, Magrin reports, the environment minister, Ségolène Royal, says: “I will tell the researchers of IRD to stop saying that Lake Chad is not disappearing.”\n\nMagrin argues the tale survives because it is useful, not least for raising money. In 2020 a satellite study said it again: “Lake Chad is not shrinking.”"
+    },
+    {
+      "label": "The shore",
+      "text": "The region suffers floods and armed conflict. But the lake feeds people. From shallow pools at its edge, Kanembu women have long gathered dihé, the alga sold elsewhere as spirulina, to dry into thin cakes for a bitter sauce.\n\nWhere the water drew back, it left fertile ground to plant. Over 2 million people lived around the lake in 2014, up from 700,000 in 1980."
+    }
+  ],
+  "closing": "Why is a changing lake a harder story to tell than a dying one?",
+  "related": [
+    {
+      "id": "MD000234",
+      "why": "Another famous tale of a place running out, and what researchers now make of it."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Lake Chad isn’t shrinking — but climate change is causing other problems",
+      "publisher": "Mongabay (28 February 2025)",
+      "url": "https://news.mongabay.com/2025/02/lake-chad-isnt-shrinking-but-climate-change-is-causing-other-problems/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: the lake is widely thought to be shrinking, and is not"
+    },
+    {
+      "title": "Toponymic Factfile: Chad",
+      "publisher": "UK Permanent Committee on Geographical Names",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1005154/Chad_Toponymic_Factfile.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline and body: the country is named after the lake; landlocked, north-central Africa"
+    },
+    {
+      "title": "Toponymic Factfile: Chad",
+      "publisher": "UK Permanent Committee on Geographical Names",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1005154/Chad_Toponymic_Factfile.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: where Chad is"
+    },
+    {
+      "title": "Lake Chad isn’t shrinking — but climate change is causing other problems",
+      "publisher": "Mongabay (28 February 2025)",
+      "url": "https://news.mongabay.com/2025/02/lake-chad-isnt-shrinking-but-climate-change-is-causing-other-problems/",
+      "accessed": "2026-12-29",
+      "supports": "Body: it shrank in the droughts of the 1970s and 1980s"
+    },
+    {
+      "title": "The Lake Chad hydrology under current climate change (Pham-Duc et al., Scientific Reports, 2020)",
+      "publisher": "UNCCD Library",
+      "url": "https://www.unccd.int/resources/unccd-library/lake-chad-hydrology-under-current-climate-change",
+      "accessed": "2026-12-29",
+      "supports": "Body: the 2020 satellite study"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "Body: the lake has long risen and fallen"
+    },
+    {
+      "title": "Largest freshwater lake on Earth was reduced to desert dunes in just a few hundred years",
+      "publisher": "Royal Holloway, University of London, via ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2015/06/150629162542.htm",
+      "accessed": "2026-12-29",
+      "supports": "The giant: shorelines mapped by satellite"
+    },
+    {
+      "title": "Largest freshwater lake on Earth was reduced to desert dunes in just a few hundred years",
+      "publisher": "Royal Holloway, University of London, via ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2015/06/150629162542.htm",
+      "accessed": "2026-12-29",
+      "supports": "The giant: about 6,000 years ago, 360,000 square kilometres"
+    },
+    {
+      "title": "Largest freshwater lake on Earth was reduced to desert dunes in just a few hundred years",
+      "publisher": "Royal Holloway, University of London, via ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2015/06/150629162542.htm",
+      "accessed": "2026-12-29",
+      "supports": "The giant: the drying took a few hundred years"
+    },
+    {
+      "title": "Study shows Lake Mega-Chad dried up far more quickly than thought (with the abstract of Armitage et al., PNAS, 2015)",
+      "publisher": "Phys.org",
+      "url": "https://phys.org/news/2015-06-lake-mega-chad-dried-quickly-thought.html",
+      "accessed": "2026-12-29",
+      "supports": "The giant: the northern basin dried out about 1,000 years ago"
+    },
+    {
+      "title": "Study shows Lake Mega-Chad dried up far more quickly than thought (with the abstract of Armitage et al., PNAS, 2015)",
+      "publisher": "Phys.org",
+      "url": "https://phys.org/news/2015-06-lake-mega-chad-dried-quickly-thought.html",
+      "accessed": "2026-12-29",
+      "supports": "The giant: now the greatest single dust source"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "Ninety percent: the figures and the warning in FAO’s 2009 notice"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "Ninety percent: the notice is FAO’s, 15 October 2009"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "Ninety percent: a maximum compared with a minimum"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "Ninety percent: the minimum, open water only, in the dry years 1973 and 1985"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "Ninety percent: water under the plants"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "The minister: Paris, December 2015"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "The minister: Royal’s words, as Magrin reports them"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "The minister: what IRD is, and its event"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "The minister: Magrin’s view of why the story lasts"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "The minister: raising funds"
+    },
+    {
+      "title": "The Lake Chad hydrology under current climate change (Pham-Duc et al., Scientific Reports, 2020)",
+      "publisher": "UNCCD Library",
+      "url": "https://www.unccd.int/resources/unccd-library/lake-chad-hydrology-under-current-climate-change",
+      "accessed": "2026-12-29",
+      "supports": "The minister: the 2020 finding in the authors’ words"
+    },
+    {
+      "title": "Nutrient-rich algae can boost Chadian women’s incomes and tackle malnutrition",
+      "publisher": "UN News",
+      "url": "https://news.un.org/en/story/2010/07/346222",
+      "accessed": "2026-12-29",
+      "supports": "Green cakes: dihé gathered from pools at the lake’s edge"
+    },
+    {
+      "title": "Nutrient-rich algae can boost Chadian women’s incomes and tackle malnutrition",
+      "publisher": "UN News",
+      "url": "https://news.un.org/en/story/2010/07/346222",
+      "accessed": "2026-12-29",
+      "supports": "Green cakes: thin biscuit, bitter sauce"
+    },
+    {
+      "title": "Harvest of hope: spirulina from Lake Chad",
+      "publisher": "European Commission",
+      "url": "https://international-partnerships.ec.europa.eu/news-and-events/stories/harvest-hope-spirulina-lake-chad_en",
+      "accessed": "2026-12-29",
+      "supports": "Green cakes: traditionally Kanembu women’s work; spirulina"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "Green cakes: fertile land left by the water, planted"
+    },
+    {
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin, 2016)",
+      "publisher": "Journal of Political Ecology 23",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view",
+      "accessed": "2026-12-29",
+      "supports": "Green cakes: the lakeside population"
+    },
+    {
+      "title": "Lake Chad isn’t shrinking — but climate change is causing other problems",
+      "publisher": "Mongabay (28 February 2025)",
+      "url": "https://news.mongabay.com/2025/02/lake-chad-isnt-shrinking-but-climate-change-is-causing-other-problems/",
+      "accessed": "2026-12-29",
+      "supports": "Green cakes: conflict and insecurity; floods"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Lake Chad isn’t shrinking — but climate change is causing other problems (Mongabay)",
+      "url": "https://news.mongabay.com/2025/02/lake-chad-isnt-shrinking-but-climate-change-is-causing-other-problems/"
+    },
+    {
+      "kind": "read",
+      "title": "The disappearance of Lake Chad: history of a myth (Géraud Magrin)",
+      "url": "https://journals.librarypublishing.arizona.edu/jpe/article/1962/galley/2221/view"
+    },
+    {
+      "kind": "read",
+      "title": "Chad’s other lakes: the 18 lakes of Ounianga, in the Sahara (UNESCO)",
+      "url": "https://whc.unesco.org/en/list/1400"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000816.jpg",
+    "render": "original",
+    "description": "Lake Chad nearly full, deep blue in tan desert, photographed from the Gemini IX spacecraft on 6 June 1966, looking north. Part of the spacecraft shows at the lower left.",
+    "creator": "NASA (Gemini IX crew)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:S66-38444_Lake_Chad.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/S66-38444_Lake_Chad.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA, Gemini IX, 6 June 1966",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 5731 × 5747 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "48fd4deca574dab30fe18db0cbe10ce5ddf97d61265d61c11be62390a64e4bee",
+    "width": 1994,
+    "height": 2000,
+    "bytes": 986928
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000816-drawing.svg",
+    "description": "A schematic outline, not to scale: a vast ancient lake in dashed line, a smaller lake inside it, and a small solid lake inside that. Labelled ONE LAKE, THREE SIZES."
+  }
+}

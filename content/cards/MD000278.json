@@ -1,0 +1,393 @@
+{
+  "id": "MD000278",
+  "subject": {
+    "title": "World War I",
+    "canon_ref": "canon.txt:1019 37.\tWorld War I (1914–1918)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1914–18",
+    "kind": "era",
+    "start": 1914,
+    "end": 1918,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "November 11, 1918: signed in the early hours, silent at 11.",
+  "body": "World War I ended on the Western Front with an armistice signed in a railway carriage near Compiègne at about 5 a.m. The guns were to stop at 11, so the news could reach the troops. In those six hours the fighting went on, and so did the dying.",
+  "closing": "Why would anyone order an attack on a morning when the war’s last hour was known?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "Body, The stillness: after more than four years, the guns on the Western Front fell silent on Nov. 11, 1918"
+    },
+    {
+      "title": "Official Art - Armistice, November 1918",
+      "publisher": "Canadian War Museum",
+      "url": "https://www.warmuseum.ca/firstworldwar/objects-and-photos/art-and-culture/official-art/armistice-november-1918/",
+      "accessed": "2026-12-17",
+      "supports": "Body: signed in a railway car near Compiègne early on the morning of 11 November 1918"
+    },
+    {
+      "title": "Cabinet meeting minutes, 11 November 1918",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/cabinet-meeting-11-November-1918/",
+      "accessed": "2026-12-17",
+      "supports": "Body, Six hours: signed at 5 a.m., hostilities to cease six hours later at 11 a.m. (War Cabinet minutes)"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "Body, Six hours: the 11 a.m. start was chosen to let the news reach the troops"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "Six hours: agreed at 5.10 a.m. (hence 'about 5 a.m.')"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "Four years: few expected the war to last beyond Christmas"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "Four years: it spread beyond Europe, into colonies in Africa and Asia"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "Four years: Italy, the Ottoman Empire, Japan and others joined"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "Four years: armistices with Bulgaria (September), the Ottomans (October), Austria-Hungary (November)"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "Four years: the German army's imminent collapse led Germany to seek an armistice"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The carriage: the railcar in the Forest of Compiègne where the armistice was negotiated (photo caption)"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The carriage: the Allies, led by Foch, left no room for negotiation"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The carriage: 72 hours; terms severe on purpose so Germany could not resume fighting"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The carriage: disarm and evacuate France, Belgium and Alsace-Lorraine"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The carriage: on Nov. 10, word of the Kaiser's abdication and the new government's instruction to sign"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "Six hours: Foch's order to stop hostilities on the entire front at 11"
+    },
+    {
+      "title": "Cabinet meeting minutes, 11 November 1918",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/cabinet-meeting-11-November-1918/",
+      "accessed": "2026-12-17",
+      "supports": "Six hours: the War Cabinet met at 9.45 a.m."
+    },
+    {
+      "title": "Cabinet meeting minutes, 11 November 1918",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/cabinet-meeting-11-November-1918/",
+      "accessed": "2026-12-17",
+      "supports": "Six hours: the Cabinet had to decide how to announce the end of the war"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "The last morning: Pershing did not approve of the armistice"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "The last morning: no instruction to suspend new offensives; commanders decided"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "The last morning: fierce fighting up to 11"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "The last morning: nearly 11,000 casualties on 11 November, more than D-Day"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "The last morning: Pershing faced a Congressional hearing"
+    },
+    {
+      "title": "Records Shed Light on Last American Killed in World War I",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/news/articles/last-american-death-wwi",
+      "accessed": "2026-12-17",
+      "supports": "10:58: Gunther, 313th Infantry, killed charging a German roadblock at Chaumont-devant-Damvillers"
+    },
+    {
+      "title": "Records Shed Light on Last American Killed in World War I",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/news/articles/last-american-death-wwi",
+      "accessed": "2026-12-17",
+      "supports": "10:58: the 313th was 'Baltimore's own'"
+    },
+    {
+      "title": "Records Shed Light on Last American Killed in World War I",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/news/articles/last-american-death-wwi",
+      "accessed": "2026-12-17",
+      "supports": "10:58: a war diary gives 10:58; he stood up, charged and was shot by a machine gun"
+    },
+    {
+      "title": "Records Shed Light on Last American Killed in World War I",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/news/articles/last-american-death-wwi",
+      "accessed": "2026-12-17",
+      "supports": "10:58: demoted from sergeant for a letter encouraging a friend to avoid the draft; speculation about why he charged"
+    },
+    {
+      "title": "Records Shed Light on Last American Killed in World War I",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/news/articles/last-american-death-wwi",
+      "accessed": "2026-12-17",
+      "supports": "10:58: the National Archives calls him the last American killed (its text adds 'and the last combatant from any nation'; the card does not repeat that)"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The stillness: Robert Casey, 124th Field Artillery (an artilleryman), November 11, 1918"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The stillness: Casey's words that morning"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The stillness: he supposed he ought to be cheering; apathetic and incredulous"
+    },
+    {
+      "title": "Armistice",
+      "publisher": "National WWI Museum and Memorial",
+      "url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+      "accessed": "2026-12-17",
+      "supports": "The stillness: 'We cannot comprehend the stillness'"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "Not everywhere: word travelled slowly to East Africa"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "Not everywhere: von Lettow-Vorbeck had evaded the Allies for four years"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "Not everywhere: clash on 12 November; he learned of the end only later"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "Not everywhere: formal surrender on 25 November"
+    },
+    {
+      "title": "The war that did not end at 11am on 11 November",
+      "publisher": "History of Government blog (GOV.UK)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/",
+      "accessed": "2026-12-17",
+      "supports": "Not everywhere: an armistice is a ceasefire, not an end to war"
+    },
+    {
+      "title": "Terms of the Armistice With Germany, and the conventions prolonging it",
+      "publisher": "Office of the Historian, U.S. Department of State (FRUS 1919, Paris Peace Conference, vol. II)",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv02/d1",
+      "accessed": "2026-12-17",
+      "supports": "Not everywhere: armistice prolonged by agreements of 13 December, 16 January and 16 February"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000278.jpg",
+    "render": "original",
+    "description": "Marshal Foch’s railway carriage, Compagnie Internationale des Wagons-Lits dining car No. 2419 D, in which the armistice was signed. U.S. Army Signal Corps photograph.",
+    "creator": "U.S. Army Signal Corps (photographer not recorded)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Foch_train.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Foch_train.jpg",
+    "license": "Public domain (U.S. Army Signal Corps photograph, work of the U.S. government)",
+    "credit": "U.S. Army Signal Corps / U.S. Army Military History Institute, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 2032 × 1550 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "5d22ea4b1471bff51e0df8e7593d32b04daa839dd3637558fc9a8360c7063103",
+    "width": 2000,
+    "height": 1525,
+    "bytes": 537178
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000278-drawing.svg",
+    "description": "Two plain clocks, one at five and one at eleven, joined by a dotted line. Labelled SIX HOURS."
+  },
+  "format": 2,
+  "turn": "So why were men still dying at 10:58?",
+  "story": [
+    {
+      "label": "Four years",
+      "text": "August 1914. Few expect the war to last beyond Christmas, the National WWI Museum notes. Instead it spreads beyond Europe, into colonies in Africa and Asia, and draws in Italy, the Ottoman Empire, Japan and more.\n\nBy the autumn of 1918, Germany’s allies are dropping out: Bulgaria in September, the Ottomans in October, Austria-Hungary in November. Germany’s army is near collapse. It asks for an armistice."
+    },
+    {
+      "label": "The carriage",
+      "text": "The talks take place in a railway carriage in the Forest of Compiègne. The Allies, led by Marshal Ferdinand Foch, leave no room for negotiation. The Germans get 72 hours to accept terms made severe on purpose, so Germany cannot fight again: disarm, and leave France, Belgium and Alsace-Lorraine.\n\nOn November 10 word comes that the Kaiser has abdicated. The new government says sign.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000278-b2.jpg",
+        "render": "original",
+        "description": "Allied officers, Marshal Foch second from the right, outside Foch’s railway carriage in the Forest of Compiègne after the armistice was agreed, 11 November 1918.",
+        "creator": "Unknown press photographer",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Armisticetrain.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Armisticetrain.jpg",
+        "license": "Public domain (anonymous 1918 press photograph)",
+        "credit": "Unknown photographer, 1918; public domain, via Wikimedia Commons",
+        "accessed": "2026-12-17",
+        "modifications": "None; the largest file offered is 545 × 719 px, used as is.",
+        "restrictions": null,
+        "sha256": "6ed305f0d9f4ed8b69fd2109f97b3755520c82825b070d7ed10245b95b67dcfd",
+        "bytes": 70429,
+        "width": 545,
+        "height": 719
+      }
+    },
+    {
+      "label": "Six hours",
+      "text": "They sign at about 5 a.m. on November 11. Foch’s order goes out: “Hostilities will be stopped on the entire front beginning at 11 o’clock.” The gap is meant to give the news time to reach the men.\n\nIn London the War Cabinet meets at 9.45 to decide how to tell the public. Its minutes say hostilities are “to cease six hours later, viz., 11 a.m.”"
+    },
+    {
+      "label": "The last morning",
+      "text": "But the six hours are not quiet. General John Pershing, who commands the Americans and disapproves of the armistice, gives no order to suspend new offensives, so each commander decides. In places the fighting is fierce right up to 11.\n\nThe UK government’s history blog counts nearly 11,000 dead, missing and wounded on November 11 alone, more than on D-Day. Pershing later had to explain the deaths to Congress."
+    },
+    {
+      "label": "10:58",
+      "text": "At Chaumont-devant-Damvillers, Private Henry Gunther of Baltimore’s 313th Infantry stands up and charges a German roadblock. A machine gun cuts him down. He had been a sergeant, demoted for a letter urging a friend to avoid the draft.\n\nA war diary puts it at 10:58. The U.S. National Archives calls him the last American killed in the war. Why he charged is still speculation."
+    },
+    {
+      "label": "The stillness",
+      "text": "At 11 the guns on the Western Front fall silent. That morning an American artilleryman, Robert Casey, had written: “In three hours the war will be over. It seems incredible even as I write it.”\n\nHe supposed he ought to be cheering. Instead he felt “merely apathetic and incredulous.” “For months we have slept under the guns,” he wrote. “We cannot comprehend the stillness.”"
+    },
+    {
+      "label": "Not everywhere",
+      "text": "Word travels slowly. In East Africa the German commander Paul von Lettow-Vorbeck, who had evaded the Allies for four years, clashes with Allied forces again on November 12 and learns only later that the war is over. He surrenders on November 25.\n\nAnd an armistice is a ceasefire, not a peace. This one had to be prolonged again in December, January and February while peace was still unsettled."
+    }
+  ],
+  "meaning": "World War I did not end in an instant. It ended on paper at about 5 a.m., on the Western Front at 11, in East Africa with a surrender two weeks later. In between, men fought on where word was slow or orders allowed.",
+  "related": [
+    {
+      "id": "MD000145",
+      "why": "Where the road to the war began: Sarajevo, June 1914."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The war that did not end at 11am (History of Government blog)",
+      "url": "https://history.blog.gov.uk/2018/11/09/the-war-that-did-not-end-at-11am-on-11-november/"
+    },
+    {
+      "kind": "read",
+      "title": "The War Cabinet’s minutes for 11 November 1918 (The National Archives)",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/cabinet-meeting-11-November-1918/"
+    },
+    {
+      "kind": "read",
+      "title": "Records on Henry Gunther, the last American killed (U.S. National Archives)",
+      "url": "https://www.archives.gov/news/articles/last-american-death-wwi"
+    }
+  ]
+}

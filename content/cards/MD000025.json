@@ -1,0 +1,390 @@
+{
+  "id": "MD000025",
+  "subject": {
+    "title": "Atomic Habits",
+    "canon_ref": "canon.txt:278 Atomic Habits — James Clear"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2018",
+    "kind": "published",
+    "start": 2018,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "After I pour my coffee, I will meditate for one minute.",
+  "turn": "Could one plain sentence start a habit?",
+  "body": "In *Atomic Habits* (2018), James Clear argues that tiny habits compound, and that tying a new one to something you already do each day is one of the best ways to start. Research on if-then plans backs the cue-and-action idea. Expect weeks or months, not 21 days.",
+  "story": [
+    {
+      "label": "The bat",
+      "text": "2002. James Clear is in high school when a classmate’s bat slips and strikes him between the eyes. After a seizure, doctors put him in a medically induced coma overnight. For nine months he can’t drive.\n\nRecovery, he says, was the first time he was really forced to start small: one small win at physical therapy each day."
+    },
+    {
+      "label": "One percent",
+      "text": "Clear’s arithmetic: get one percent better each day for a year and you end up thirty-seven times better. (1.01 multiplied by itself 365 times is about 37.8.)\n\nA single 1 percent gain, he admits, is not notable, sometimes not even noticeable. Over time the small choices compound. Treat the figure as a picture of compounding, not a measured result."
+    },
+    {
+      "label": "Four laws",
+      "text": "Clear sorts a habit into four stages: cue, craving, response, reward. Readers of Charles Duhigg will know the terms; Clear says he means to pick up where Duhigg left off.\n\nEach stage gets a law: make it obvious, attractive, easy, satisfying. To break a habit, invert them: make it invisible, unattractive, difficult, unsatisfying. The first law, the cue, holds his most practical tool."
+    },
+    {
+      "label": "Habit stacking",
+      "text": "Clear credits the idea to BJ Fogg. The formula: “After [current habit], I will [new habit].”\n\nHis own first try was vague: “When I take a break for lunch, I will do ten push-ups.” Before lunch or after? Where? After a few inconsistent days he rewrote it: “When I close my laptop for lunch, I will do ten push-ups next to my desk.”"
+    },
+    {
+      "label": "If-then plans",
+      "text": "The research behind the tool is older than the book. Psychologists call such plans implementation intentions: if-then plans that link a cue to an action.\n\nA 2006 meta-analysis by the psychologists Peter Gollwitzer and Paschal Sheeran found a medium-to-large effect on reaching goals across 94 studies. The plans help, they argue, because people are better placed to see and seize the moment to act."
+    },
+    {
+      "label": "Not 21 days",
+      "text": "Where does “21 days” come from? UCL psychologists think they traced it to a 1960 book by Maxwell Maltz, a plastic surgeon: patients took about 21 days to get used to a new face.\n\nIn a UCL study, people repeated one daily behaviour for 84 days. Estimates of when each would level off ran from 18 days to a forecast 254; the average was 66. A missed day mattered little.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000025-b6.svg",
+        "description": "Schematic, not data: two curves of how automatic a repeated behaviour feels over time, one rising fast, one slowly, each levelling off at a plateau. Labelled REPEAT, THEN PLATEAU."
+      }
+    },
+    {
+      "label": "Try it",
+      "text": "Pick one habit and one cue that already happens every day. Make the cue exact: not “at lunch” but “when I close my laptop.” Keep the new action small.\n\nThen give it time: people in that study varied widely, from weeks to many months. Plans that link a cue to an action have good support. Clear’s stacking recipe itself was not tested directly in any study cited here."
+    }
+  ],
+  "meaning": "Because the sentence names a moment. Habits, as UCL’s researchers describe them, form by repeating an action in the same situation until the situation starts it. A precise cue gives repetition something to hold on to.",
+  "closing": "What do you already do every day that could carry one more small thing?",
+  "related": [
+    {
+      "id": "MD000084",
+      "why": "Cue, routine, reward: Clear builds on Duhigg's habit loop"
+    },
+    {
+      "id": "MD000290",
+      "why": "Aristotle’s much older case that we become just by doing just acts, as builders become builders by building."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "habits-productivity",
+      "name": "Habits and Productivity"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Where “21 days” came from, and what habits really take (UCL)",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/"
+    },
+    {
+      "kind": "read",
+      "title": "The research on if-then plans, by Gollwitzer and Sheeran (National Cancer Institute)",
+      "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "How to Build New Habits by Taking Advantage of Old Ones (excerpt from Atomic Habits, chapter 4)",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/habit-stacking",
+      "accessed": "2026-12-17",
+      "supports": "Headline and Habit stacking: Clear's example sentence"
+    },
+    {
+      "title": "How to Build New Habits by Taking Advantage of Old Ones (excerpt from Atomic Habits, chapter 4)",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/habit-stacking",
+      "accessed": "2026-12-17",
+      "supports": "Body: stacking on a current habit is one of the best ways to build a new one"
+    },
+    {
+      "title": "Atomic Habits",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/543993/atomic-habits-by-james-clear/9780735211292/",
+      "accessed": "2026-12-17",
+      "supports": "Date: published October 16, 2018"
+    },
+    {
+      "title": "Building atomic habits with James Clear (transcript)",
+      "publisher": "ReThinking with Adam Grant, TED Audio Collective",
+      "url": "https://www.ted.com/podcasts/rethinking-with-adam-grant/building-atomic-habits-with-james-clear-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bat: hit in the face in high school; the bat slipped from a classmate's hands"
+    },
+    {
+      "title": "Building atomic habits with James Clear (transcript)",
+      "publisher": "ReThinking with Adam Grant, TED Audio Collective",
+      "url": "https://www.ted.com/podcasts/rethinking-with-adam-grant/building-atomic-habits-with-james-clear-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bat: it was 2002"
+    },
+    {
+      "title": "Building atomic habits with James Clear (transcript)",
+      "publisher": "ReThinking with Adam Grant, TED Audio Collective",
+      "url": "https://www.ted.com/podcasts/rethinking-with-adam-grant/building-atomic-habits-with-james-clear-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bat: a seizure, then a medically induced coma overnight"
+    },
+    {
+      "title": "Building atomic habits with James Clear (transcript)",
+      "publisher": "ReThinking with Adam Grant, TED Audio Collective",
+      "url": "https://www.ted.com/podcasts/rethinking-with-adam-grant/building-atomic-habits-with-james-clear-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bat: a seizure before surgery"
+    },
+    {
+      "title": "Building atomic habits with James Clear (transcript)",
+      "publisher": "ReThinking with Adam Grant, TED Audio Collective",
+      "url": "https://www.ted.com/podcasts/rethinking-with-adam-grant/building-atomic-habits-with-james-clear-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bat: could not drive for nine months"
+    },
+    {
+      "title": "Building atomic habits with James Clear (transcript)",
+      "publisher": "ReThinking with Adam Grant, TED Audio Collective",
+      "url": "https://www.ted.com/podcasts/rethinking-with-adam-grant/building-atomic-habits-with-james-clear-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bat: forced to start small; a small win at physical therapy"
+    },
+    {
+      "title": "Building atomic habits with James Clear (transcript)",
+      "publisher": "ReThinking with Adam Grant, TED Audio Collective",
+      "url": "https://www.ted.com/podcasts/rethinking-with-adam-grant/building-atomic-habits-with-james-clear-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bat: a small win today"
+    },
+    {
+      "title": "Continuous Improvement: How It Works and How to Master It",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/continuous-improvement",
+      "accessed": "2026-12-17",
+      "supports": "One percent: thirty-seven times better"
+    },
+    {
+      "title": "Continuous Improvement: How It Works and How to Master It",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/continuous-improvement",
+      "accessed": "2026-12-17",
+      "supports": "One percent: a 1 percent change isn't even noticeable"
+    },
+    {
+      "title": "Continuous Improvement: How It Works and How to Master It",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/continuous-improvement",
+      "accessed": "2026-12-17",
+      "supports": "One percent: small choices compound over time"
+    },
+    {
+      "title": "How to Build a New Habit: This is Your Strategy Guide",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/three-steps-habit-change",
+      "accessed": "2026-12-17",
+      "supports": "Four laws: the four laws"
+    },
+    {
+      "title": "How to Build a New Habit: This is Your Strategy Guide",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/three-steps-habit-change",
+      "accessed": "2026-12-17",
+      "supports": "Four laws: invert them to break a bad habit"
+    },
+    {
+      "title": "How to Build a New Habit: This is Your Strategy Guide",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/three-steps-habit-change",
+      "accessed": "2026-12-17",
+      "supports": "Four laws: readers of Duhigg will recognise the terms"
+    },
+    {
+      "title": "How to Build a New Habit: This is Your Strategy Guide",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/three-steps-habit-change",
+      "accessed": "2026-12-17",
+      "supports": "Four laws: Duhigg readers will recognise the terms; picking up where he left off"
+    },
+    {
+      "title": "How to Build a New Habit: This is Your Strategy Guide",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/three-steps-habit-change",
+      "accessed": "2026-12-17",
+      "supports": "Four laws: Clear's own hedge"
+    },
+    {
+      "title": "How to Build New Habits by Taking Advantage of Old Ones (excerpt from Atomic Habits, chapter 4)",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/habit-stacking",
+      "accessed": "2026-12-17",
+      "supports": "Habit stacking: credit to BJ Fogg"
+    },
+    {
+      "title": "How to Build New Habits by Taking Advantage of Old Ones (excerpt from Atomic Habits, chapter 4)",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/habit-stacking",
+      "accessed": "2026-12-17",
+      "supports": "Habit stacking: the formula"
+    },
+    {
+      "title": "How to Build New Habits by Taking Advantage of Old Ones (excerpt from Atomic Habits, chapter 4)",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/habit-stacking",
+      "accessed": "2026-12-17",
+      "supports": "Habit stacking: his first, vague push-up stack"
+    },
+    {
+      "title": "How to Build New Habits by Taking Advantage of Old Ones (excerpt from Atomic Habits, chapter 4)",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/habit-stacking",
+      "accessed": "2026-12-17",
+      "supports": "Habit stacking: the revised stack after a few inconsistent days"
+    },
+    {
+      "title": "Implementation Intentions (Gollwitzer and Sheeran)",
+      "publisher": "National Cancer Institute, Division of Cancer Control and Population Sciences",
+      "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+      "accessed": "2026-12-17",
+      "supports": "If-then plans: implementation intentions link cues to responses"
+    },
+    {
+      "title": "Implementation Intentions (Gollwitzer and Sheeran)",
+      "publisher": "National Cancer Institute, Division of Cancer Control and Population Sciences",
+      "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+      "accessed": "2026-12-17",
+      "supports": "If-then plans: Gollwitzer and Sheeran's 2006 meta-analysis"
+    },
+    {
+      "title": "Implementation Intentions (Gollwitzer and Sheeran)",
+      "publisher": "National Cancer Institute, Division of Cancer Control and Population Sciences",
+      "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+      "accessed": "2026-12-17",
+      "supports": "If-then plans: medium-to-large effect across 94 studies"
+    },
+    {
+      "title": "Implementation Intentions (Gollwitzer and Sheeran)",
+      "publisher": "National Cancer Institute, Division of Cancer Control and Population Sciences",
+      "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+      "accessed": "2026-12-17",
+      "supports": "If-then plans: why they work, seeing and seizing opportunities"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days: tracked to Maxwell Maltz's 1960 book"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days: 'We think we have tracked down the source'"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days: plastic surgery patients and 21 days"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days: participants tracked for 84 days with a once-daily cue"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Body and Not 21 days: the best estimate is 66 days; 21 days is a myth"
+    },
+    {
+      "title": "How to form a habit",
+      "publisher": "British Psychological Society Research Digest",
+      "url": "https://bps.org.uk/research-digest/how-form-habit",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days: a single missed day had little impact"
+    },
+    {
+      "title": "How to form a habit",
+      "publisher": "British Psychological Society Research Digest",
+      "url": "https://bps.org.uk/research-digest/how-form-habit",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days and picture: average time to peak automaticity, 66 days"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days picture: automaticity rises quickly then plateaus"
+    },
+    {
+      "title": "How to Build New Habits by Taking Advantage of Old Ones (excerpt from Atomic Habits, chapter 4)",
+      "publisher": "JamesClear.com",
+      "url": "https://jamesclear.com/habit-stacking",
+      "accessed": "2026-12-17",
+      "supports": "Try it: the cue should be specific"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: habits form through context-dependent repetition"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: the situation comes to prompt the action"
+    },
+    {
+      "title": "How to form a habit (BPS Research Digest)",
+      "publisher": "British Psychological Society",
+      "url": "https://bps.org.uk/research-digest/how-form-habit",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days and Try it: average estimate 66 days, varying greatly from 18 days to a predicted 254"
+    },
+    {
+      "title": "Busting the 21 days habit formation myth",
+      "publisher": "UCL Research Department of Behavioural Science and Health",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "accessed": "2026-12-17",
+      "supports": "Not 21 days: 18 days for one person, forecast 254 for another"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000025.svg",
+    "render": "template",
+    "description": "An established cue linked by an arrow to a new action",
+    "creator": "MicroDoc (original)",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original work",
+    "credit": "MicroDoc",
+    "sha256": "dab28466177e091ac4163199b07a3b4c80e37acd7c161a1b6dcc9fb828b8a3f4",
+    "bytes": 445,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "drawing": {
+    "file": "MD000025-drawing.svg",
+    "description": "A steaming coffee cup, an arrow, then a small figure sitting cross-legged to meditate. Labelled HABIT STACK."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 5
+}

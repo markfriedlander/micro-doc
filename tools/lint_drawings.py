@@ -16,14 +16,23 @@ import glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 fix = "--fix" in sys.argv
+# --v2 lints the studio's staging folder (content/v2), including story-page drawings (-bN.svg).
+V2 = "--v2" in sys.argv
+CARDS_DIR, ASSETS_DIR = ("content/v2/cards", "content/v2/assets") if V2 else ("content/cards", "content/assets")
+PATTERNS = ["*-drawing.svg", "*-b[0-9].svg"] if V2 else ["*-drawing.svg"]
 bad = 0
 import json
 diagram_files = set()
-for cf in glob.glob(os.path.join(ROOT, "content/cards/*.json")):
+for cf in glob.glob(os.path.join(ROOT, CARDS_DIR, "*.json")):
     im = json.load(open(cf, encoding="utf-8")).get("image") or {}
     if im.get("status") == "diagram" and (im.get("file") or "").endswith(".svg"):
-        diagram_files.add(os.path.join(ROOT, "content/assets", im["file"]))
-for p in sorted(set(glob.glob(os.path.join(ROOT, "content/assets/*-drawing.svg"))) | diagram_files):
+        diagram_files.add(os.path.join(ROOT, ASSETS_DIR, im["file"]))
+FILES = {f for pat in PATTERNS for f in glob.glob(os.path.join(ROOT, ASSETS_DIR, pat))}
+for p in sorted(FILES | diagram_files):
+    if not os.path.exists(p):   # a card names a diagram that isn't there (yet): report it, don't crash (2026-12-19)
+        bad += 1
+        print(f"{os.path.basename(p)}: MISSING (named by a card's image block)")
+        continue
     s = open(p, encoding="utf-8").read()
     probs = []
     vb = re.search(r'viewBox="([^"]+)"', s)
@@ -60,4 +69,4 @@ for p in sorted(set(glob.glob(os.path.join(ROOT, "content/assets/*-drawing.svg")
     if probs:
         bad += 1
         print(f"{os.path.basename(p)}: " + "; ".join(probs))
-print(f"\n{len(set(glob.glob(os.path.join(ROOT, 'content/assets/*-drawing.svg'))) | diagram_files)} drawings+diagrams, {bad} with style issues" + (" (label fonts normalised)" if fix else ""))
+print(f"\n{len(FILES | diagram_files)} drawings+diagrams, {bad} with style issues" + (" (label fonts normalised)" if fix else ""))

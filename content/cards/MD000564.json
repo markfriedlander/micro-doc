@@ -1,0 +1,351 @@
+{
+  "id": "MD000564",
+  "subject": {
+    "title": "The Revolutions of 1848 in Europe",
+    "canon_ref": "canon.txt:1010 29.\t1848 Revolutions in Europe"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1848–49",
+    "kind": "event",
+    "start": 1848,
+    "end": 1849,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Notices in Palermo gave the date of a revolution.",
+  "turn": "By August 1849 it was crushed. Had it failed?",
+  "body": "There was no plot behind them. But on 12 January 1848 crowds came to look, fighting began, and that spring revolution leapt from city to city. The historian Christopher Clark calls 1848 “the only truly European revolution that there has ever been.” Armies ended it. Some of its laws stayed.",
+  "story": [
+    {
+      "label": "The notices",
+      "text": "Early January 1848. Printed notices on Palermo’s walls announce a revolution for the 12th. No conspiracy is behind them; one person, acting alone, has put them up.\n\nOn the day, crowds gather, many just curious. Troops are sent out to face them. Then something, a stone, a panicked shot, a hasty barricade, sets off the violence. Within two weeks the insurgents hold the city."
+    },
+    {
+      "label": "Spring",
+      "text": "In February, Paris drives out its king. In March, Metternich, architect of Europe’s post-1815 order, flees Vienna. Troops are withdrawn from Berlin. Kings issue constitutions. In Milan, complete strangers embrace in the street.\n\nThese were not dominoes, Clark argues. The cities shared one connected economy and similar politics, so upheaval could break out in many of them at once."
+    },
+    {
+      "label": "Read or feed",
+      "text": "Then the winners found they wanted different things. Liberals prized a free press, *Pressefreiheit*. German radicals answered with a pun: *Fressefreiheit*, the freedom to feed.\n\nIn Paris, the sudden closing of the National Workshops put a hundred thousand unemployed men back on the streets. In June, barricades went up; men from the workshops held the one on the cover. At least three thousand insurgents died."
+    },
+    {
+      "label": "The armies",
+      "text": "The rebels had built networks across borders. The old powers had armies whose loyalty, Clark writes, had never been seriously in question.\n\nThat autumn, troops returned to the streets of Berlin and Vienna, and parliaments were shut. Austria’s new emperor asked the tsar for help, and a vast Russian and Austrian force poured into Hungary. Its army surrendered on 13 August 1849."
+    },
+    {
+      "label": "Kudlich’s law",
+      "text": "But go back to Vienna in July 1848, and Austria’s first freely elected parliament. A young deputy, the peasant’s son Hans Kudlich, moves to end the peasants’ subjection to their lords. By 7 September it is law.\n\nThe parliament was soon dissolved. Kudlich fled to America, sentenced to death in his absence. The reform went ahead without him, though many peasants could not afford to buy their farms."
+    }
+  ],
+  "meaning": "Clark argues that 1848 was “not a failure at all”: in many countries it brought lasting constitutional change. France’s new republic decreed the end of slavery in its colonies, this time for good. In Martinique, enslaved people had won their freedom before the decree arrived.",
+  "closing": "Why might rulers who crushed a revolution keep some of its laws?",
+  "related": [
+    {
+      "id": "MD000361",
+      "why": "An earlier Paris barricade, from 1830, painted as if Liberty herself had come"
+    },
+    {
+      "id": "MD000221",
+      "why": "The settlement of 1815, which Metternich helped to build"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "age-of-revolutions",
+      "name": "The Age of Revolutions"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "Body: Clark’s judgement"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "Body and Spring: from city to city; Metternich, Berlin, constitutions"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "Spring: Metternich, Berlin and the kings’ constitutions"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "Spring: Milan"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "Read or feed: the German pun"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "Read or feed: the closing of the workshops"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "Read or feed: the dead"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "The armies: loyalty never in question"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "The armies: autumn 1848"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: not a failure"
+    },
+    {
+      "title": "Did the Revolution of 1848 Fail?",
+      "publisher": "Commonweal (James J. Sheehan)",
+      "url": "https://commonwealmagazine.org/node/38671",
+      "accessed": "2026-12-21",
+      "supports": "Headline and The notices: the date, and no plan behind it"
+    },
+    {
+      "title": "Did the Revolution of 1848 Fail?",
+      "publisher": "Commonweal (James J. Sheehan)",
+      "url": "https://commonwealmagazine.org/node/38671",
+      "accessed": "2026-12-21",
+      "supports": "The notices: curiosity, troops, and what set it off"
+    },
+    {
+      "title": "Did the Revolution of 1848 Fail?",
+      "publisher": "Commonweal (James J. Sheehan)",
+      "url": "https://commonwealmagazine.org/node/38671",
+      "accessed": "2026-12-21",
+      "supports": "The notices: how the violence began"
+    },
+    {
+      "title": "Did the Revolution of 1848 Fail?",
+      "publisher": "Commonweal (James J. Sheehan)",
+      "url": "https://commonwealmagazine.org/node/38671",
+      "accessed": "2026-12-21",
+      "supports": "The notices: within two weeks"
+    },
+    {
+      "title": "Did the Revolution of 1848 Fail?",
+      "publisher": "Commonweal (James J. Sheehan)",
+      "url": "https://commonwealmagazine.org/node/38671",
+      "accessed": "2026-12-21",
+      "supports": "Spring: not dominoes, but one interconnected economic space"
+    },
+    {
+      "title": "Kings grew pale (review of Clark’s Revolutionary Spring)",
+      "publisher": "London Review of Books (Neal Ascherson)",
+      "url": "https://lrb.co.uk/the-paper/v45/n11/neal-ascherson/kings-grew-pale",
+      "accessed": "2026-12-21",
+      "supports": "Headline and The notices: notices on Palermo’s walls"
+    },
+    {
+      "title": "Kings grew pale (review of Clark’s Revolutionary Spring)",
+      "publisher": "London Review of Books (Neal Ascherson)",
+      "url": "https://lrb.co.uk/the-paper/v45/n11/neal-ascherson/kings-grew-pale",
+      "accessed": "2026-12-21",
+      "supports": "Spring: Paris drives out its king"
+    },
+    {
+      "title": "Kings grew pale (review of Clark’s Revolutionary Spring)",
+      "publisher": "London Review of Books (Neal Ascherson)",
+      "url": "https://lrb.co.uk/the-paper/v45/n11/neal-ascherson/kings-grew-pale",
+      "accessed": "2026-12-21",
+      "supports": "Spring and Related (Congress of Vienna): Metternich as architect of the post-1815 order"
+    },
+    {
+      "title": "Kings grew pale (review of Clark’s Revolutionary Spring)",
+      "publisher": "London Review of Books (Neal Ascherson)",
+      "url": "https://lrb.co.uk/the-paper/v45/n11/neal-ascherson/kings-grew-pale",
+      "accessed": "2026-12-21",
+      "supports": "Turn and The armies: the tsar’s help, Hungary, 13 August 1849"
+    },
+    {
+      "title": "Dans l’œil du daguerréotype: La rue du Faubourg-du-Temple, juin 1848",
+      "publisher": "Études photographiques (Olivier Ihl)",
+      "url": "https://journals.openedition.org/etudesphotographiques/3597",
+      "accessed": "2026-12-21",
+      "supports": "Read or feed: who held the barricade in the cover photograph"
+    },
+    {
+      "title": "Das war das erste demokratisch beschlossene Gesetz Österreichs",
+      "publisher": "Austrian Parliament",
+      "url": "https://www.parlament.gv.at/aktuelles/news/Das-war-das-erste-demokratisch-beschlossene-Gesetz-Oesterreichs",
+      "accessed": "2026-12-21",
+      "supports": "Kudlich’s law: first freely elected parliament"
+    },
+    {
+      "title": "Das war das erste demokratisch beschlossene Gesetz Österreichs",
+      "publisher": "Austrian Parliament",
+      "url": "https://www.parlament.gv.at/aktuelles/news/Das-war-das-erste-demokratisch-beschlossene-Gesetz-Oesterreichs",
+      "accessed": "2026-12-21",
+      "supports": "Kudlich’s law: his motion of 26 July 1848"
+    },
+    {
+      "title": "Das war das erste demokratisch beschlossene Gesetz Österreichs",
+      "publisher": "Austrian Parliament",
+      "url": "https://www.parlament.gv.at/aktuelles/news/Das-war-das-erste-demokratisch-beschlossene-Gesetz-Oesterreichs",
+      "accessed": "2026-12-21",
+      "supports": "Kudlich’s law: law on 7 September"
+    },
+    {
+      "title": "Das war das erste demokratisch beschlossene Gesetz Österreichs",
+      "publisher": "Austrian Parliament",
+      "url": "https://www.parlament.gv.at/aktuelles/news/Das-war-das-erste-demokratisch-beschlossene-Gesetz-Oesterreichs",
+      "accessed": "2026-12-21",
+      "supports": "Kudlich’s law: parliament dissolved, Kudlich in exile, the reform carried out without him"
+    },
+    {
+      "title": "Das war das erste demokratisch beschlossene Gesetz Österreichs",
+      "publisher": "Austrian Parliament",
+      "url": "https://www.parlament.gv.at/aktuelles/news/Das-war-das-erste-demokratisch-beschlossene-Gesetz-Oesterreichs",
+      "accessed": "2026-12-21",
+      "supports": "Kudlich’s law: death sentence in his absence"
+    },
+    {
+      "title": "The peasant is free",
+      "publisher": "The World of the Habsburgs (Schönbrunn Group)",
+      "url": "https://www.habsburger.net/en/chapter/peasant-free",
+      "accessed": "2026-12-21",
+      "supports": "Kudlich’s law: a peasant’s son"
+    },
+    {
+      "title": "The peasant is free",
+      "publisher": "The World of the Habsburgs (Schönbrunn Group)",
+      "url": "https://www.habsburger.net/en/chapter/peasant-free",
+      "accessed": "2026-12-21",
+      "supports": "Kudlich’s law: many could not afford their farms"
+    },
+    {
+      "title": "Kings grew pale (review of Clark’s Revolutionary Spring)",
+      "publisher": "London Review of Books (Neal Ascherson)",
+      "url": "https://lrb.co.uk/the-paper/v45/n11/neal-ascherson/kings-grew-pale",
+      "accessed": "2026-12-21",
+      "supports": "The armies: Franz Joseph asks the tsar for help"
+    },
+    {
+      "title": "Why should we think about the Revolutions of 1848 now?",
+      "publisher": "London Review of Books (Christopher Clark)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now",
+      "accessed": "2026-12-21",
+      "supports": "The armies: the rebels’ networks"
+    },
+    {
+      "title": "Did the Revolution of 1848 Fail?",
+      "publisher": "Commonweal (James J. Sheehan)",
+      "url": "https://commonwealmagazine.org/node/38671",
+      "accessed": "2026-12-21",
+      "supports": "Body and closing: reforms that survived"
+    },
+    {
+      "title": "Deux figures du combat pour l’abolition de l’esclavage",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/fr/deux-figures-du-combat-pour-labolition-de-lesclavage-ressources-en-ligne",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: the 1848 decree abolished slavery definitively"
+    },
+    {
+      "title": "Abolition de l'esclavage, 1848",
+      "publisher": "Digithèque MJP, Université de Perpignan",
+      "url": "https://mjp.univ-perp.fr/france/1848esclavage.htm",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Bonaparte had restored slavery in 1802, after a first abolition"
+    },
+    {
+      "title": "Abolition de l'esclavage, 1848",
+      "publisher": "Digithèque MJP, Université de Perpignan",
+      "url": "https://mjp.univ-perp.fr/france/1848esclavage.htm",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: slavery abolished in the French colonies, decree of 27 April 1848"
+    },
+    {
+      "title": "The abolition of slavery. 1848, by Jessica Balguy",
+      "publisher": "Bibliothèque nationale de France (Patrimoines Partagés: France Amériques)",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/abolition-slavery-1848",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Martinique, abolition forced before the decree arrived"
+    },
+    {
+      "title": "The abolition of slavery. 1848, by Jessica Balguy",
+      "publisher": "Bibliothèque nationale de France (Patrimoines Partagés: France Amériques)",
+      "url": "https://heritage.bnf.fr/france-ameriques/en/abolition-slavery-1848",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: enslaved people seizing their own freedom"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why think about 1848 now? Christopher Clark (London Review of Books)",
+      "url": "https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now"
+    },
+    {
+      "kind": "read",
+      "title": "Did the Revolution of 1848 fail? (Commonweal)",
+      "url": "https://commonwealmagazine.org/node/38671"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000564.jpg",
+    "render": "original",
+    "description": "A framed daguerreotype of an empty Paris street, crossed by barricades of paving stones. The label reads: Barricades in the Faubourg du Temple, 25 June 1848, half past seven in the morning.",
+    "creator": "Charles-François Thibault",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Barricades_dans_le_Faub.g_du_Temple_le_25_juin_1848,_%C3%A0_7h12_du_matin,_PH2861(1).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Barricades_dans_le_Faub.g_du_Temple_le_25_juin_1848%2C_%C3%A0_7h12_du_matin%2C_PH2861%281%29.jpg",
+    "license": "CC0",
+    "credit": "Charles-François Thibault, 1848. Musée Carnavalet, Paris Musées, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "downscaled from 4419 px to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "4b15318148df2b90e60429323b508862daf528b67a4cc9d760e345481d86924f",
+    "bytes": 626119,
+    "width": 2000,
+    "height": 1647
+  },
+  "drawing": {
+    "file": "MD000564-drawing.svg",
+    "description": "A row of onlookers, seen from behind, gazing up at one printed notice on a bare wall. Labelled 12 JANUARY."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

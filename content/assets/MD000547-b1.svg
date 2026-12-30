@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104.9 67.4L97.4 74.9L86.6 74.9L79.1 67.4L79.1 56.6L86.6 49.1L97.4 49.1L104.9 56.6z" stroke-width="2"/>
+    <path d="M138.2 66.2L132.2 72.2L123.8 72.2L117.8 66.2L117.8 57.8L123.8 51.8L132.2 51.8L138.2 57.8z"/>
+    <path d="M111.5 81.5h12v12h-12z"/>
+    <path d="M102.2 102.2L96.2 108.2L87.8 108.2L81.8 102.2L81.8 93.8L87.8 87.8L96.2 87.8L102.2 93.8z"/>
+    <path d="M60.5 81.5h12v12h-12z"/>
+    <path d="M66.2 66.2L60.2 72.2L51.8 72.2L45.8 66.2L45.8 57.8L51.8 51.8L60.2 51.8L66.2 57.8z"/>
+    <path d="M60.5 30.5h12v12h-12z"/>
+    <path d="M102.2 30.2L96.2 36.2L87.8 36.2L81.8 30.2L81.8 21.8L87.8 15.8L96.2 15.8L102.2 21.8z"/>
+    <path d="M111.5 30.5h12v12h-12z"/>
+    <path d="M132 24h20v16h-20z" fill="currentColor" fill-opacity="0.35"/>
+    <path d="M34 4M40 10h100" stroke="none"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NINE, THEN ONE</text>
+</svg>

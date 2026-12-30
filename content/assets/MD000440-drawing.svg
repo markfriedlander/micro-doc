@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="56" cy="64" r="26"/>
+    <path d="M56 41v4M56 83v4M33 64h4M75 64h4M44.5 44l1.5 2.6M67.5 84l-1.5-2.6M36 52.5l2.6 1.5M76 75.5l-2.6-1.5M36 75.5l2.6-1.5M76 52.5l-2.6 1.5M44.5 84l1.5-2.6M67.5 44l-1.5 2.6" stroke-width="1"/>
+    <path d="M56 64l-3.4-12.6" stroke-width="2"/>
+    <path d="M56 64v19"/>
+    <circle cx="56" cy="64" r="1.2" fill="currentColor"/>
+    <rect x="104" y="28" width="74" height="60" rx="1.5"/>
+    <path d="M113 40h56M113 52h48M113 66h52M113 78h40" stroke-width="1"/>
+    <path d="M111 52.5c4-3 6 3 10 0s6 3 10 0 6 3 10 0 6 3 10 0 6 3 10 0" stroke-width="1"/>
+    <path d="M116 59c6-2 12 1 18-1s10 0 16-1" stroke-width="1" stroke-dasharray="2 2"/>
+    <path d="M132 88c-1 4 0 7 3 8M138 88c0 3 1 6 3 7M144 88c0 3 1 5 3 6M140 96l4 22M136 97l2 21" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">READY OR NOT</text>
+</svg>

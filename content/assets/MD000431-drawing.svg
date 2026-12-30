@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 72H180"/>
+    <path d="M100 16V136"/>
+    <path d="M44 128L156 16"/>
+    <circle cx="100" cy="72" r="5"/>
+    <path d="M36 72v-5M52 72v-5M68 72v-5M84 72v-5M116 72v-5M132 72v-5M148 72v-5M164 72v-5"/>
+    <path d="M100 28h5M100 44h5M100 104h5M100 120h5"/>
+    <path d="M60 112l3.5 3.5M76 96l3.5 3.5M124 48l3.5 3.5M140 32l3.5 3.5"/>
+  </g>
+  <text x="150" y="112" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">NOT TO SCALE</text>
+</svg>

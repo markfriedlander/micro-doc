@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 48l10 16 12-4 12 4 10-16 2 24-12 20-12 6-12-6-12-20z"/>
+    <path d="M52 74l4 2m12-2l-4 2"/>
+    <path d="M56 92l4 3 4-3"/>
+    <path d="M100 52v44" stroke-dasharray="2 4"/>
+    <path d="M174.0 74.0Q179.9 82.0 170.8 86.0Q171.9 95.9 162.0 94.8Q158.0 103.9 150.0 98.0Q142.0 103.9 138.0 94.8Q128.1 95.9 129.2 86.0Q120.1 82.0 126.0 74.0Q120.1 66.0 129.2 62.0Q128.1 52.1 138.0 53.2Q142.0 44.1 150.0 50.0Q158.0 44.1 162.0 53.2Q171.9 52.1 170.8 62.0Q179.9 66.0 174.0 74.0z"/>
+    <path d="M136 62q0-8 6-6m22 6q0-8-6-6"/>
+    <path d="M136 64q-2 14 6 22q8 6 16 0q8-8 6-22"/>
+    <path d="M143 70l3 1m11-1l-3 1"/>
+    <path d="M146 80l4 3 4-3m-4 3v3"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FOX + LION</text>
+</svg>

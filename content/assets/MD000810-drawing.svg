@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 116h172"/>
+    <path d="M18 116V88q0 -6 6 -6h20q6 0 6 6v28M52 116V88q0 -6 6 -6h20q6 0 6 6v28M86 116V88q0 -6 6 -6h20q6 0 6 6v28M120 116V88q0 -6 6 -6h20q6 0 6 6v28M154 116V88q0 -6 6 -6h20q6 0 6 6v28"/>
+    <circle cx="34" cy="62" r="13"/><circle cx="68" cy="60" r="13"/><circle cx="102" cy="64" r="13"/><circle cx="136" cy="60" r="13"/><circle cx="170" cy="62" r="13"/>
+    <path d="M27 65h14q-1 7 -7 7t-7 -7zM61 63h14q-1 7 -7 7t-7 -7zM129 63h14q-1 7 -7 7t-7 -7zM163 65h14q-1 7 -7 7t-7 -7z" stroke-width="1.2"/>
+    <path d="M27 59q2.500 -3 5 0M36 59q2.500 -3 5 0M61 57q2.500 -3 5 0M70 57q2.500 -3 5 0M129 57q2.500 -3 5 0M138 57q2.500 -3 5 0M163 59q2.500 -3 5 0M172 59q2.500 -3 5 0" stroke-width="1.2"/>
+    <circle cx="97.500" cy="61" r="1.500" fill="currentColor" stroke-width="0.8"/><circle cx="106.500" cy="61" r="1.500" fill="currentColor" stroke-width="0.8"/>
+    <path d="M98 70h8" stroke-width="1.2"/>
+    <path d="M89 66q-4 -16 6 -19q8 -3 15 2q8 6 5 17" />
+    <path d="M100 14L20 40M100 14l80 26" stroke-width="0.8" stroke-dasharray="3 4"/>
+    <path d="M95 9h10v7H95z" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IT’S A COMEDY</text>
+</svg>

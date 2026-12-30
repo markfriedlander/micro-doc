@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M148.5 34H154c9 0 16 7 16 16v34c0 9-7 16-16 16H82l-20 18l3-18H46c-9 0-16-7-16-16V50c0-9 7-16 16-16H131.5"/>
+    <path d="M150 12l10 8L112 74l-14 10l7-16z" fill="none"/>
+    <path d="M153 19L110 69" stroke-width="0.8"/>
+    <path d="M144 18l10 9M139 24l10 9" stroke-width="1"/>
+    <path d="M98 84l-7 5M98 84l1 9M98 84l-9-2" stroke-width="1"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HUSH</text>
+</svg>

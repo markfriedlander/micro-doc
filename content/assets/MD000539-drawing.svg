@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 112h152"/>
+    <path d="M44 84h62l-7 28H51z"/>
+    <path d="M47 92c5-3 9-3 14 0s9 3 14 0 9-3 14 0 9 3 14 0" stroke-width="1.2"/>
+    <path d="M62 30v48c0 5-3 8-8 10M74 30v55M82 30v55M94 30v48c0 5 3 8 8 10" />
+    <path d="M58 30h40" stroke-width="2"/>
+    <path d="M54 72c1-5-3-6-1-11M103 72c1-5-3-6-1-11" stroke-width="1"/>
+    <path d="M126 102h42v10h-42zM130 92h36v10h-36zM124 82h40v10h-40zM131 72h34v10h-34zM128 62h38v10h-38z"/>
+    <path d="M132 102v10M136 92v10M130 82v10M137 72v10M134 62v10" stroke-width="1"/>
+    <path d="M136 62l14-8 14 8" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BEFORE MIDTERMS</text>
+</svg>

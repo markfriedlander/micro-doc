@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="66" r="46"/>
+    <circle cx="100" cy="66" r="42" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <path d="M100 74c-8-5-12-9-12-14a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 5-4 9-12 14z" fill="currentColor"/>
+    <path d="M88 62L70 50M112 62L130 50M92 72L72 88M108 72L128 88M100 76v18M100 52V38" stroke-width="0.8"/>
+    <rect x="62" y="42" width="9" height="8"/><rect x="129" y="42" width="9" height="8"/>
+    <rect x="64" y="87" width="9" height="8"/><rect x="127" y="87" width="9" height="8"/>
+    <rect x="96" y="94" width="9" height="8"/><rect x="96" y="30" width="9" height="8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE VIRTUOUS CITY</text>
+</svg>

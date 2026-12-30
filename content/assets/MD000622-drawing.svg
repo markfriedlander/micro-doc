@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 72L25 118H55L62 72"/>
+    <ellipse cx="40" cy="72" rx="22" ry="5"/>
+    <path d="M27 69L33 38L59 43L54 70"/>
+    <path d="M59 43L62 45L58 70M33 38L36 36L62 41V45"/>
+    <path d="M37 47L52 50M36 53L51 56M34 59L49 62"/>
+    <path d="M29 84L32 110M40 85V111M51 84L48 110"/>
+    <path d="M88 118L98 34H168L182 118Z"/>
+    <path d="M100 118C118 98 150 94 144 78C140 68 128 70 132 60"/>
+    <path d="M138 118C146 104 166 96 158 78C152 66 134 68 136 60"/>
+    <path d="M119 111L124 106M133 98L139 94M150 86L149 80" stroke-width="1.1"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+    <path d="M125 53V44H137V53ZM137 47H142L145 50V53H137Z" />
+    <path d="M125 44L128 40H135L137 44"/>
+  </g>
+  <circle cx="129" cy="54.5" r="2" fill="currentColor"/><circle cx="141" cy="54.5" r="2" fill="currentColor"/>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE SECOND BOOK</text>
+</svg>

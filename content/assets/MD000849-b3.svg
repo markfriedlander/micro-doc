@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 66V16M100 66L56 96M100 66L144 96"/>
+    <path d="M100 16C64 10 36 34 38 66c1 14 8 24 18 30"/>
+    <path d="M100 16c36-6 64 18 62 50-1 14-8 24-18 30"/>
+    <path d="M56 96c6 20 24 30 44 30s38-10 44-30"/>
+    <g stroke-width="0.9">
+      <ellipse cx="68" cy="52" rx="10" ry="13"/><ellipse cx="68" cy="52" rx="19" ry="24" stroke-dasharray="3 3"/>
+      <ellipse cx="132" cy="52" rx="10" ry="13"/><ellipse cx="132" cy="52" rx="19" ry="24" stroke-dasharray="3 3"/>
+      <ellipse cx="100" cy="100" rx="13" ry="8"/><ellipse cx="100" cy="100" rx="25" ry="16" stroke-dasharray="3 3"/>
+    </g>
+    <circle cx="100" cy="66" r="6"/>
+  </g>
+  <circle cx="100" cy="66" r="2.6" fill="currentColor"/>
+  <text x="100" y="143" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TRIPLE POINT</text>
+</svg>

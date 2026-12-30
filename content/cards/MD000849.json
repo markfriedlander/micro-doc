@@ -1,0 +1,401 @@
+{
+  "id": "MD000849",
+  "subject": {
+    "title": "Sagrada Família — Spain",
+    "canon_ref": "canon.txt:828"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "Begun 1882",
+    "kind": "built",
+    "start": 1882,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1936 Gaudí’s plans burned. His models were smashed.",
+  "turn": "How do you go on building from a room of broken plaster?",
+  "body": "When Antoni Gaudí died in 1926, only a quarter of his Barcelona church was built. Others have carried on from mended models, photographs and his rules of geometry. The outside of its tallest tower was completed in February 2026. In September its main entrance façade was still to come.",
+  "story": [
+    {
+      "label": "The rules",
+      "text": "It became clear that Gaudí wouldn’t live to finish the church. From 1914 he worked on nothing else, designing in plaster models.\n\nHis later shapes had rules. Many are surfaces you can form by sweeping a straight edge through wet plaster. Mark Burry, an architect who worked on the church for decades, and Jane Burry call the result a codex: forms that can be repeated, and varied without end."
+    },
+    {
+      "label": "The pieces",
+      "text": "In July 1936, as civil war broke out, anarchists smashed the models and burned drawings. Collecting and mending the fragments took a decade.\n\nIn 1979 Burry, visiting as a student, met the two old architects in charge. They had known Gaudí. What gave them the authority to go on, he asked, without his plans? They showed him a room full of broken plaster. Then they asked for his help."
+    },
+    {
+      "label": "Three curves meet",
+      "text": "Burry stopped thinking like an architect and began mapping, like a geographer. The fragments held triple points, places where three curved surfaces meet. With enough of those, and photographs of the lost models, he could work back to the shapes.\n\nBy hand, each version took him months. Later, software of the kind used to design aircraft could rework a window in hours, then minutes.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000849-b3.svg",
+        "description": "Schematic: three curved, bowl-like surfaces, each with an opening at its centre, meet along three lines. The single point all three share is ringed. Labelled TRIPLE POINT."
+      }
+    },
+    {
+      "label": "Not his hand",
+      "text": "For the upper colonnade of the Passion Façade no model by Gaudí survived. The builders had a photograph of his drawing, and judged its depth from the shadows.\n\nThe angular figures below are Josep Maria Subirachs’s, in his own style. “I have never wanted to imitate Gaudí,” he said. In 1965 he had signed an open letter against going on with the church at all."
+    },
+    {
+      "label": "Glory",
+      "text": "September 2026. The Glory Façade has foundations, but not its four towers. The chief architect, Jordi Faulí, estimates some ten years, more a wish than a reality, he says.\n\nGaudí planned a great stair up to it. Homes would have to go: one building; two blocks, with some 200 neighbors; or three, with a thousand families and businesses, by different counts. The church offers a nearby site; nothing is agreed."
+    }
+  ],
+  "closing": "If you were handed the pieces, how would you know which choices were his?",
+  "related": [
+    {
+      "id": "MD000484",
+      "why": "Another great church rebuilt by later hands, where the choice was to copy the lost spire exactly."
+    },
+    {
+      "id": "MD000042",
+      "why": "Brunelleschi wouldn’t say how he meant to build his dome. Here the builder’s explanation was broken up."
+    },
+    {
+      "id": "MD000781",
+      "why": "A Spanish building that explains itself, in poems carved on its walls."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Resurrecting Gaudí’s vision (Building Design)",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article"
+    },
+    {
+      "kind": "read",
+      "title": "The church’s own year-by-year history (Sagrada Família)",
+      "url": "https://sagradafamilia.org/en/history-of-the-temple"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "image": {
+    "status": "obtained",
+    "file": "MD000849.jpg",
+    "render": "original",
+    "description": "The Sagrada Família from the Plaça de Gaudí in November 2026: the Nativity Façade’s four towers, the taller central towers behind them with the cross on the tower of Jesus Christ, and cranes on both sides.",
+    "creator": "ProtoplasmaKid",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+    "license": "CC BY 4.0",
+    "credit": "ProtoplasmaKid, CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 3712 × 5568 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "da2f34d9eaf9980d125cc3544614f15cd2cda38be0e22ad97ccfe58182af83b9",
+    "width": 1333,
+    "height": 2000,
+    "bytes": 977037
+  },
+  "drawing": {
+    "file": "MD000849-drawing.svg",
+    "description": "Three slender towers broken off partway up, with fragments on the ground beside them. Dashed lines carry their outlines on to the missing tips. Labelled FROM THE PIECES."
+  },
+  "sources": [
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "The pieces and Three curves meet: Burry shown the room of fragments; the geometry as a grammar"
+    },
+    {
+      "title": "History of the Temple",
+      "publisher": "Sagrada Família",
+      "url": "https://sagradafamilia.org/en/history-of-the-temple",
+      "accessed": "2026-12-29",
+      "supports": "Headline: plans burned and models smashed in 1936"
+    },
+    {
+      "title": "Gaudí’s Sagrada Família finally shakes off its ‘incompletable’ tag, as Pope prepares to inaugurate its tallest tower",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/06/04/gaudis-sagrada-familia-finally-shakes-off-its-incompletable-tag-as-pope-prepares-to-inaugurate-tallest-and-final-tower",
+      "accessed": "2026-12-29",
+      "supports": "Body: a quarter built when Gaudí died in 1926"
+    },
+    {
+      "title": "History of the Temple",
+      "publisher": "Sagrada Família",
+      "url": "https://sagradafamilia.org/en/history-of-the-temple",
+      "accessed": "2026-12-29",
+      "supports": "Body: work went on from saved material, published plans and photographs"
+    },
+    {
+      "title": "History of the Temple",
+      "publisher": "Sagrada Família",
+      "url": "https://sagradafamilia.org/en/history-of-the-temple",
+      "accessed": "2026-12-29",
+      "supports": "Body: the outside of the tallest tower completed in February 2026"
+    },
+    {
+      "title": "History of the Temple",
+      "publisher": "Sagrada Família",
+      "url": "https://sagradafamilia.org/en/history-of-the-temple",
+      "accessed": "2026-12-29",
+      "supports": "Date: the cornerstone laid in 1882"
+    },
+    {
+      "title": "La Sagrada Familia ve cerca la fachada de la Gloria a la espera de un acuerdo con el Ayuntamiento",
+      "publisher": "Libertad Digital",
+      "url": "https://www.libertaddigital.com/cultura/arte/2026-09-22/la-sagrada-familia-ve-cerca-la-fachada-de-la-gloria-a-la-espera-de-un-acuerdo-con-el-ayuntamiento-7463883/",
+      "accessed": "2026-12-29",
+      "supports": "Body and Glory: Glory is to be the main entrance; still to be built"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The rules: clear the church would outlive him"
+    },
+    {
+      "title": "History of the Temple",
+      "publisher": "Sagrada Família",
+      "url": "https://sagradafamilia.org/en/history-of-the-temple",
+      "accessed": "2026-12-29",
+      "supports": "The rules: only the church from 1914"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The rules: designing in plaster models"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The rules: surfaces formed by a straight edge in wet plaster"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The rules: a codex, repeatable and infinitely varied"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "The rules: Burry’s decades on the project"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "The pieces: July 1936, anarchists, burned drawings and smashed models"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pieces: a decade of collecting and mending"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "The pieces: Burry’s 1979 trip"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "The pieces: the architects had known Gaudí"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "The pieces: his question about authority"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "The pieces: they asked him to help"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "Three curves meet: thinking as a geographer"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "Three curves meet: triple points and photographs"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "Three curves meet: months by hand"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three curves meet: aeronautical software"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three curves meet: hours, then minutes"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Not his hand: no model for the upper colonnade, only a photograph"
+    },
+    {
+      "title": "Gaudí and CAD",
+      "publisher": "Journal of Information Technology in Construction (Jane Burry and Mark Burry)",
+      "url": "https://www.itcon.org/papers/2006_32.content.04070.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Not his hand: depth from shadows"
+    },
+    {
+      "title": "Information Booklet 7: Passion façade, cloister and sacristy",
+      "publisher": "Sagrada Família",
+      "url": "https://sagradafamilia.org/documents/20142/1000561/Booklet_07.pdf/1d9c8f31-1c73-d9bd-4eee-024a935ecac4",
+      "accessed": "2026-12-29",
+      "supports": "Not his hand: Subirachs’s own angular style"
+    },
+    {
+      "title": "The year of ‘God’s architect’: divisive Sagrada Família finally nears completion on the centenary of Gaudí’s death",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/art/2026/05/23/the-year-of-gods-architect-divisive-sagrada-familia-finally-nears-completion-on-the-centenary-of-gaudis-death/",
+      "accessed": "2026-12-29",
+      "supports": "Not his hand: Subirachs on imitation"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "Not his hand: Subirachs had signed the letter"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "Not his hand: the letter of 1965"
+    },
+    {
+      "title": "La Sagrada Familia ve cerca la fachada de la Gloria a la espera de un acuerdo con el Ayuntamiento",
+      "publisher": "Libertad Digital",
+      "url": "https://www.libertaddigital.com/cultura/arte/2026-09-22/la-sagrada-familia-ve-cerca-la-fachada-de-la-gloria-a-la-espera-de-un-acuerdo-con-el-ayuntamiento-7463883/",
+      "accessed": "2026-12-29",
+      "supports": "Glory: the foundations were built years ago; the towers to start"
+    },
+    {
+      "title": "La Sagrada Familia ve cerca la fachada de la Gloria a la espera de un acuerdo con el Ayuntamiento",
+      "publisher": "Libertad Digital",
+      "url": "https://www.libertaddigital.com/cultura/arte/2026-09-22/la-sagrada-familia-ve-cerca-la-fachada-de-la-gloria-a-la-espera-de-un-acuerdo-con-el-ayuntamiento-7463883/",
+      "accessed": "2026-12-29",
+      "supports": "Glory: the towers’ construction still to start"
+    },
+    {
+      "title": "La Sagrada Família calcula que podrá acabar la fachada de la Gloria en unos diez años",
+      "publisher": "Metrópoli Abierta",
+      "url": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20260922/sagrada-familia-calcula-podra-acabar-fachada-gloria-anos/1003742796328_0.html",
+      "accessed": "2026-12-29",
+      "supports": "Glory: there will be four towers, on eight columns"
+    },
+    {
+      "title": "La Sagrada Família calcula que podrá acabar la fachada de la Gloria en unos diez años",
+      "publisher": "Metrópoli Abierta",
+      "url": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20260922/sagrada-familia-calcula-podra-acabar-fachada-gloria-anos/1003742796328_0.html",
+      "accessed": "2026-12-29",
+      "supports": "Glory: about ten years, more a wish than a reality"
+    },
+    {
+      "title": "La Sagrada Família calcula que podrá acabar la fachada de la Gloria en unos diez años",
+      "publisher": "Metrópoli Abierta",
+      "url": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20260922/sagrada-familia-calcula-podra-acabar-fachada-gloria-anos/1003742796328_0.html",
+      "accessed": "2026-12-29",
+      "supports": "Glory: Gaudí’s stair, and the building in its place"
+    },
+    {
+      "title": "La Sagrada Família calcula que podrá acabar la fachada de la Gloria en unos diez años",
+      "publisher": "Metrópoli Abierta",
+      "url": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20260922/sagrada-familia-calcula-podra-acabar-fachada-gloria-anos/1003742796328_0.html",
+      "accessed": "2026-12-29",
+      "supports": "Glory: a site offered, no agreement closed"
+    },
+    {
+      "title": "La Sagrada Familia ve cerca la fachada de la Gloria a la espera de un acuerdo con el Ayuntamiento",
+      "publisher": "Libertad Digital",
+      "url": "https://www.libertaddigital.com/cultura/arte/2026-09-22/la-sagrada-familia-ve-cerca-la-fachada-de-la-gloria-a-la-espera-de-un-acuerdo-con-el-ayuntamiento-7463883/",
+      "accessed": "2026-12-29",
+      "supports": "Glory: the block is housing; the church has a site for it"
+    },
+    {
+      "title": "La Sagrada Familia ve cerca la fachada de la Gloria a la espera de un acuerdo con el Ayuntamiento",
+      "publisher": "Libertad Digital",
+      "url": "https://www.libertaddigital.com/cultura/arte/2026-09-22/la-sagrada-familia-ve-cerca-la-fachada-de-la-gloria-a-la-espera-de-un-acuerdo-con-el-ayuntamiento-7463883/",
+      "accessed": "2026-12-29",
+      "supports": "Glory: the block is housing"
+    },
+    {
+      "title": "Gaudí’s Sagrada Família finally shakes off its ‘incompletable’ tag, as Pope prepares to inaugurate its tallest tower",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/06/04/gaudis-sagrada-familia-finally-shakes-off-its-incompletable-tag-as-pope-prepares-to-inaugurate-tallest-and-final-tower",
+      "accessed": "2026-12-29",
+      "supports": "Glory: one count, two blocks"
+    },
+    {
+      "title": "Gaudí’s Sagrada Família finally shakes off its ‘incompletable’ tag, as Pope prepares to inaugurate its tallest tower",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/06/04/gaudis-sagrada-familia-finally-shakes-off-its-incompletable-tag-as-pope-prepares-to-inaugurate-tallest-and-final-tower",
+      "accessed": "2026-12-29",
+      "supports": "Glory: some 200 neighbors"
+    },
+    {
+      "title": "Resurrecting Gaudi’s vision: How generations of architects worked to realise La Sagrada Família",
+      "publisher": "Building Design",
+      "url": "https://bdonline.co.uk/briefing/resurrecting-gaudis-vision-how-generations-of-architects-worked-to-realise-la-sagrada-familia/5130377.article",
+      "accessed": "2026-12-29",
+      "supports": "Glory: another count, three blocks and a thousand families and businesses"
+    }
+  ],
+  "experience": [],
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

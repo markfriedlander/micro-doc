@@ -1,0 +1,256 @@
+{
+  "id": "MD000640",
+  "subject": {
+    "title": "Poland",
+    "canon_ref": "canon.txt:1440"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "Poland’s anthem begins: Poland has not yet perished.",
+  "turn": "When it was written, Poland was not on the map.",
+  "body": "Poland’s anthem was written in Italy in 1797, for Polish soldiers serving beside Napoleon. Two years earlier, Russia, Prussia and Austria had divided up the last of their country. The song’s answer: Poland hasn’t died, as long as we live. It waited 130 years to become the anthem.",
+  "story": [
+    {
+      "label": "Erased",
+      "text": "In 1795 a third partition took what was left of Poland off the map of Europe. Two years later the three powers sealed it with a secret clause.\n\nThey would abolish everything that could “revive the memory” of the Kingdom of Poland. Its name would “remain suppressed as from the present and forever.”\n\nThat same year, Polish legions were forming in Italy."
+    },
+    {
+      "label": "Reggio",
+      "text": "Polish volunteers had come to serve beside Napoleon, believing he would help them win back their country. In July 1797, in Reggio Emilia, the politician Józef Wybicki saw them parade in Polish uniforms. Most scholars think the song dates from then.\n\nHe wrote “has not died.” It later became “has not perished.” Poland hadn’t died, a museum curator explains, because there were still Poles.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000640-b2.jpg",
+        "description": "General Dąbrowski on horseback, sabre raised, leads the Polish legions past Italian mountains: an illustration for the song’s refrain, “March, march, Dąbrowski,” by Juliusz Kossak, from a postcard of 1920.",
+        "creator": "Juliusz Kossak (1824–1899)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Piesn_Legionow_-_Marsz,_marsz_Dabrowski_(76123362)_(cropped).jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Piesn_Legionow_-_Marsz%2C_marsz_Dabrowski_%2876123362%29_%28cropped%29.jpg/1920px-Piesn_Legionow_-_Marsz%2C_marsz_Dabrowski_%2876123362%29_%28cropped%29.jpg",
+        "license": "Public domain (per Wikimedia Commons file page)",
+        "credit": "Juliusz Kossak; National Library of Poland, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Commons’ 1920-pixel-wide rendering, downscaled to 2000 px on the long edge with sips; no further crop",
+        "restrictions": null,
+        "sha256": "8a757d97cb3be28f6e11eb54ac0db3d61fdc9c7b80e9a887abe90de20abfa0d4",
+        "width": 1431,
+        "height": 2000,
+        "bytes": 1748555
+      }
+    },
+    {
+      "label": "In three parts",
+      "text": "By 1798 all three partitions knew it. In the Kingdom of Poland, created in 1815 under Russia’s tsar, it was barred from official ceremonies. The rebels of 1830 put their own generals’ names in the refrain. Croatians put their country in the first line.\n\nIn 1918 Poland was independent again. A 1921 commission judged that an old music box held the original tune. In 1927 the song became the anthem."
+    }
+  ],
+  "closing": "What is a country, while it isn’t on the map?",
+  "related": [
+    {
+      "id": "MD000532",
+      "why": "The man in the anthem’s second verse, seven years later, taking a crown."
+    },
+    {
+      "id": "MD000578",
+      "why": "Another tune that carries Polish history, played every hour from a tower."
+    }
+  ],
+  "links": [
+    {
+      "kind": "listen",
+      "title": "Hear the anthem and read its history (Songbook of Independence)",
+      "url": "https://www.spiewnikniepodleglosci.pl/en/polish-national-anthem/"
+    },
+    {
+      "kind": "read",
+      "title": "The Dąbrowski Mazurka, with the full text in English (USC Polish Music Center)",
+      "url": "https://polishmusic.usc.edu/?p=3915"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Dąbrowski’s Mazurka",
+      "publisher": "Śpiewnik Niepodległości (Songbook of Independence)",
+      "url": "https://www.spiewnikniepodleglosci.pl/en/polish-national-anthem/",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the opening, in the anthem’s later wording"
+    },
+    {
+      "title": "Dąbrowski Mazurka: Polish National Anthem",
+      "publisher": "Polish Music Center, University of Southern California",
+      "url": "https://polishmusic.usc.edu/?p=3915",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body: the opening line"
+    },
+    {
+      "title": "225. rocznica powstania Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Institute of National Remembrance",
+      "url": "https://ipn.gov.pl/pl/aktualnosci/168092,225-rocznica-powstania-Mazurka-Dabrowskiego-Reggio-Emilia-19-lipca-2022.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn: not on the map when it was written, July 1797 (Polish)"
+    },
+    {
+      "title": "National Anthems: introduction",
+      "publisher": "Polish Music Center, University of Southern California",
+      "url": "https://polishmusic.usc.edu/research/national-anthems/",
+      "accessed": "2026-12-27",
+      "supports": "Body, Erased: the 1795 partition"
+    },
+    {
+      "title": "Od Pieśni Legionów do hymnu Rzeczpospolitej. Historia Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Przystanek Historia, Institute of National Remembrance",
+      "url": "https://przystanekhistoria.pl/pa2/teksty/99067,Od-Piesni-Legionow-do-hymnu-Rzeczpospolitej-Historia-Mazurka-Dabrowskiego.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: 130 years to become the anthem (Polish)"
+    },
+    {
+      "title": "Poland-Lithuania in the Age of Atlantic Revolutions: Dilemmas of Liberty (Richard Butterwick-Pawlikowski)",
+      "publisher": "UCL Discovery (book chapter)",
+      "url": "https://discovery.ucl.ac.uk/10183178/1/Butterwick%20-%20Pawlikowski_polandlithuania_in_the_age_of_atlantic_revolutions_dilemmas_of_liberty.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Erased: the secret clause; the same year, legions in Italy"
+    },
+    {
+      "title": "Austria, Prussia, and Russia Divide Poland in the Third Partition",
+      "publisher": "History Atlas (quoting Norman Davies, God’s Playground)",
+      "url": "https://www.historyatlas.com/events/the-polish-masses-outraged-with-the-further/",
+      "accessed": "2026-12-27",
+      "supports": "Erased: the clause’s wording"
+    },
+    {
+      "title": "Austria, Prussia, and Russia Divide Poland in the Third Partition",
+      "publisher": "History Atlas (quoting Norman Davies, God’s Playground)",
+      "url": "https://www.historyatlas.com/events/the-polish-masses-outraged-with-the-further/",
+      "accessed": "2026-12-27",
+      "supports": "Erased: revive the memory"
+    },
+    {
+      "title": "215 lat temu po raz pierwszy publicznie wykonano „Mazurka Dąbrowskiego” (in Polish)",
+      "publisher": "Dzieje.pl (Polish Press Agency and Polish History Museum)",
+      "url": "https://dzieje.pl/node/10684",
+      "accessed": "2026-12-27",
+      "supports": "Body, Reggio: volunteers beside Napoleon, hoping to win their country back (Polish)"
+    },
+    {
+      "title": "Od Pieśni Legionów do hymnu Rzeczpospolitej. Historia Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Przystanek Historia, Institute of National Remembrance",
+      "url": "https://przystanekhistoria.pl/pa2/teksty/99067,Od-Piesni-Legionow-do-hymnu-Rzeczpospolitej-Historia-Mazurka-Dabrowskiego.html",
+      "accessed": "2026-12-27",
+      "supports": "Reggio: Wybicki at the parade, 16 July 1797; the uniforms (Polish)"
+    },
+    {
+      "title": "Od Pieśni Legionów do hymnu Rzeczpospolitej. Historia Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Przystanek Historia, Institute of National Remembrance",
+      "url": "https://przystanekhistoria.pl/pa2/teksty/99067,Od-Piesni-Legionow-do-hymnu-Rzeczpospolitej-Historia-Mazurka-Dabrowskiego.html",
+      "accessed": "2026-12-27",
+      "supports": "Reggio: most scholars place the song then (Polish)"
+    },
+    {
+      "title": "Dąbrowski’s Mazurka",
+      "publisher": "Śpiewnik Niepodległości (Songbook of Independence)",
+      "url": "https://www.spiewnikniepodleglosci.pl/en/polish-national-anthem/",
+      "accessed": "2026-12-27",
+      "supports": "Reggio: Wybicki a lawyer, politician and journalist"
+    },
+    {
+      "title": "215 lat temu po raz pierwszy publicznie wykonano „Mazurka Dąbrowskiego” (in Polish)",
+      "publisher": "Dzieje.pl (Polish Press Agency and Polish History Museum)",
+      "url": "https://dzieje.pl/node/10684",
+      "accessed": "2026-12-27",
+      "supports": "Reggio: the first line changed from “died” to “perished” (Polish)"
+    },
+    {
+      "title": "Obchody 216. rocznicy powstania Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Dzieje.pl (Polish Press Agency and Polish History Museum)",
+      "url": "https://dzieje.pl/node/13301",
+      "accessed": "2026-12-27",
+      "supports": "Reggio: the museum curator’s reading (Polish)"
+    },
+    {
+      "title": "Od Pieśni Legionów do hymnu Rzeczpospolitej. Historia Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Przystanek Historia, Institute of National Remembrance",
+      "url": "https://przystanekhistoria.pl/pa2/teksty/99067,Od-Piesni-Legionow-do-hymnu-Rzeczpospolitej-Historia-Mazurka-Dabrowskiego.html",
+      "accessed": "2026-12-27",
+      "supports": "In three parts: known in all three partitions in 1798 (Polish)"
+    },
+    {
+      "title": "Od Pieśni Legionów do hymnu Rzeczpospolitej. Historia Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Przystanek Historia, Institute of National Remembrance",
+      "url": "https://przystanekhistoria.pl/pa2/teksty/99067,Od-Piesni-Legionow-do-hymnu-Rzeczpospolitej-Historia-Mazurka-Dabrowskiego.html",
+      "accessed": "2026-12-27",
+      "supports": "In three parts: not allowed at official ceremonies of the Kingdom created in 1815 (Polish)"
+    },
+    {
+      "title": "Congress Kingdom of Poland",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Congress-Kingdom-of-Poland",
+      "accessed": "2026-12-27",
+      "supports": "In three parts: the new Kingdom of 1815, ruled by the tsar"
+    },
+    {
+      "title": "Dąbrowski Mazurka: Polish National Anthem",
+      "publisher": "Polish Music Center, University of Southern California",
+      "url": "https://polishmusic.usc.edu/?p=3915",
+      "accessed": "2026-12-27",
+      "supports": "In three parts: rebels put in their own leaders’ names"
+    },
+    {
+      "title": "Od Pieśni Legionów do hymnu Rzeczpospolitej. Historia Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Przystanek Historia, Institute of National Remembrance",
+      "url": "https://przystanekhistoria.pl/pa2/teksty/99067,Od-Piesni-Legionow-do-hymnu-Rzeczpospolitej-Historia-Mazurka-Dabrowskiego.html",
+      "accessed": "2026-12-27",
+      "supports": "In three parts: Croatians put their own country in the first line (Polish)"
+    },
+    {
+      "title": "National Anthems: introduction",
+      "publisher": "Polish Music Center, University of Southern California",
+      "url": "https://polishmusic.usc.edu/research/national-anthems/",
+      "accessed": "2026-12-27",
+      "supports": "In three parts: independent again in 1918"
+    },
+    {
+      "title": "Od Pieśni Legionów do hymnu Rzeczpospolitej. Historia Mazurka Dąbrowskiego (in Polish)",
+      "publisher": "Przystanek Historia, Institute of National Remembrance",
+      "url": "https://przystanekhistoria.pl/pa2/teksty/99067,Od-Piesni-Legionow-do-hymnu-Rzeczpospolitej-Historia-Mazurka-Dabrowskiego.html",
+      "accessed": "2026-12-27",
+      "supports": "In three parts: the music box, 1921 (Polish)"
+    },
+    {
+      "title": "Dąbrowski’s Mazurka",
+      "publisher": "Śpiewnik Niepodległości (Songbook of Independence)",
+      "url": "https://www.spiewnikniepodleglosci.pl/en/polish-national-anthem/",
+      "accessed": "2026-12-27",
+      "supports": "In three parts: anthem since 1927"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000640.jpg",
+    "render": "original",
+    "description": "“Pieśń Legionów,” Song of the Legions: Juliusz Kossak’s illustration of the anthem’s first line. Soldiers, scythe-bearers and boys gather under a red banner with a white eagle. From a Kraków postcard of 1908–1922.",
+    "creator": "Juliusz Kossak (1824–1899)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Piesn_Legionow_-_Jeszcze_Polska_nie_zginela_(76123473)_(cropped).jpg",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Piesn_Legionow_-_Jeszcze_Polska_nie_zginela_%2876123473%29_%28cropped%29.jpg/1920px-Piesn_Legionow_-_Jeszcze_Polska_nie_zginela_%2876123473%29_%28cropped%29.jpg",
+    "license": "Public domain (per Wikimedia Commons file page)",
+    "credit": "Juliusz Kossak; National Library of Poland, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Commons’ 1920-pixel-wide rendering, downscaled to 2000 px on the long edge with sips; no further crop",
+    "restrictions": null,
+    "sha256": "74ba52cebb76781f6ff86a4e9a6ba9bd6c6c4683a50c090588de9f2daff4118a",
+    "width": 1409,
+    "height": 2000,
+    "bytes": 1711881
+  },
+  "drawing": {
+    "file": "MD000640-drawing.svg",
+    "description": "A schematic, not a real map: a dashed outline of a country, cut into three by dotted lines. Straight through it, drawn solid, runs a line of music. Labelled NOT YET."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88.75 48.75h22.5v22.5h-22.5z"/>
+    <path d="M88.75 30h22.5v18.75h-22.5zM88.75 71.25h22.5v18.75h-22.5zM70 48.75h18.75v22.5H70zM111.25 48.75h18.75v22.5h-18.75z" stroke-width="1.2"/>
+    <path d="M70 30h18.75v18.75H70zM111.25 30h18.75v18.75h-18.75zM70 71.25h18.75v18.75H70zM111.25 71.25h18.75v18.75h-18.75z" stroke-width="1" stroke-dasharray="2 2"/>
+    <path d="M70 100h60M70 97v6M130 97v6" stroke-width="1"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">39 + 25 = 64 = 8 × 8</text>
+</svg>

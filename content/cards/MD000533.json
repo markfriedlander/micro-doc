@@ -1,0 +1,367 @@
+{
+  "id": "MD000533",
+  "subject": {
+    "title": "Leibniz’s binary system",
+    "canon_ref": "canon.txt:180 Gottfried Leibniz – Binary System"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1679",
+    "kind": "discovered",
+    "start": 1679,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Leibniz found a way to count with only 0 and 1.",
+  "turn": "Then a letter from Peking convinced him he wasn’t the first.",
+  "body": "By 1679 Gottfried Wilhelm Leibniz had worked out binary arithmetic: every whole number written with just two digits. He didn’t recommend it for everyday counting. He prized the order it revealed, and in 1703 he announced that he had found the same order in an ancient Chinese diagram.",
+  "story": [
+    {
+      "label": "Counting by twos",
+      "text": "We count by tens: when we reach ten, we start again in a new column. Leibniz started again at two. So two is written 10, four is 100 and eight is 1000.\n\nThirteen is 1101: one eight, one four, no two, one one. Arithmetic becomes so easy, he wrote, that there is nothing to guess and nothing to learn by heart.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000533-b1.png",
+        "description": "A page of Leibniz’s 1703 paper: down the left side, his table of the numbers 0 to 32 in binary; beside it, worked sums.",
+        "creator": "Gottfried Wilhelm Leibniz / Académie royale des sciences, Paris",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Leibniz_binary_system_1703.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Leibniz_binary_system_1703.png",
+        "license": "Public domain",
+        "credit": "Académie des sciences / Gallica, via Wikimedia Commons (public domain)",
+        "accessed": "2026-12-21",
+        "modifications": "none; original size (727 × 979)",
+        "restrictions": null,
+        "sha256": "c7062891688b3d1bce9b91757e38c5e57d99510b7c0131a6adc1cccb46bb0ee8",
+        "width": 727,
+        "height": 979,
+        "bytes": 260362
+      }
+    },
+    {
+      "label": "Rolling balls",
+      "text": "Anything that simple, he saw, could be done by a machine. In a manuscript dated 15 March 1679 he briefly sketched one: balls would roll along channels and drop into boxes.\n\nIt was never built. He published nothing on binary until 1705, when the Paris Academy printed his paper in its volume for 1703."
+    },
+    {
+      "label": "One and nothing",
+      "text": "In letters, he offered something larger than arithmetic. All numbers can be built from 1 and 0, just as, in Christian belief, God made the world out of nothing.\n\nThe thought particularly pleased Duke Rudolph, one of his employers. In February 1701 Leibniz sent it, with the arithmetic, to Joachim Bouvet, a French Jesuit in Peking."
+    },
+    {
+      "label": "The reply",
+      "text": "Bouvet’s answer took well over a year to arrive, by way of England. With it came the figure on this card’s cover: the 64 hexagrams of the *I Ching*, each a stack of six lines, whole or broken.\n\nRead broken as 0 and whole as 1, and they run in perfect order from 0 to 63. Within a week, Leibniz had sent a paper to Paris."
+    },
+    {
+      "label": "Fuxi’s secret",
+      "text": "The figure was credited to Fuxi, a king said to have lived over 4,000 years ago. The Chinese had lost its meaning, Leibniz wrote; Europeans had now recovered it.\n\nThe match is real; the story isn’t. That ordering is usually credited to Shao Yong, in the 11th century, and the diagrams were probably added to his work later. His own account never hints at binary."
+    },
+    {
+      "label": "Who was first",
+      "text": "Someone had been there before Leibniz, much closer to home. Probably between 1601 and 1605, the Englishman Thomas Harriot worked in binary on a handful of pages, after a series of weighing experiments. He never published, and nobody noticed until 1922.\n\nSo it was Leibniz’s binary that reached the computer age. It directly influenced Konrad Zuse’s machines of the 1930s."
+    }
+  ],
+  "closing": "Why is a pattern so easy to mistake for a message?",
+  "related": [
+    {
+      "id": "MD000367",
+      "why": "Where the 0 came from: a dot in India that became a number."
+    },
+    {
+      "id": "MD000502",
+      "why": "Leibniz’s other great notation, and the quarrel with Newton over who came first."
+    },
+    {
+      "id": "MD0002",
+      "why": "What 0 and 1 became: Claude Shannon’s measure of information."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Headline, body and Counting by twos: only 0 and 1; start again at two"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Counting by twos: two is 10, four 100, eight 1000"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Counting by twos: thirteen is 1101"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Counting by twos: nothing to guess, nothing by heart"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Counting by twos: nothing by heart"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body: not recommended for ordinary counting"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body: the order it revealed"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body and Fuxi’s secret: the figures of Fuxi"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "Fuxi’s secret: lost by the Chinese, recovered by Europeans"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "The reply: broken is 0, whole is 1"
+    },
+    {
+      "title": "Gottfried Leibniz biography",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "accessed": "2026-12-21",
+      "supports": "Body: worked out by 1679"
+    },
+    {
+      "title": "Review of Leibniz on Binary (Strickland and Lewis), by Katalin Bimbó",
+      "publisher": "Philosophy in Review, University of Victoria",
+      "url": "https://journals.uvic.ca/index.php/pir/article/download/21242/9681",
+      "accessed": "2026-12-21",
+      "supports": "Rolling balls: simple enough for a machine"
+    },
+    {
+      "title": "Review of Leibniz on Binary (Strickland and Lewis), by Katalin Bimbó",
+      "publisher": "Philosophy in Review, University of Victoria",
+      "url": "https://journals.uvic.ca/index.php/pir/article/download/21242/9681",
+      "accessed": "2026-12-21",
+      "supports": "Rolling balls: balls and boxes"
+    },
+    {
+      "title": "Leibniz Expounds on Binary Arithmetic for Computing",
+      "publisher": "HistoryofInformation.com",
+      "url": "https://www.historyofinformation.com/detail.php?id=395",
+      "accessed": "2026-12-21",
+      "supports": "Rolling balls: manuscript of 15 March 1679"
+    },
+    {
+      "title": "Leibniz Expounds on Binary Arithmetic for Computing",
+      "publisher": "HistoryofInformation.com",
+      "url": "https://www.historyofinformation.com/detail.php?id=395",
+      "accessed": "2026-12-21",
+      "supports": "Rolling balls: never built; nothing published before the Paris paper"
+    },
+    {
+      "title": "Leibniz Expounds on Binary Arithmetic for Computing",
+      "publisher": "HistoryofInformation.com",
+      "url": "https://www.historyofinformation.com/detail.php?id=395",
+      "accessed": "2026-12-21",
+      "supports": "Rolling balls: the Academy’s volume for 1703, printed in 1705"
+    },
+    {
+      "title": "Leibniz Expounds on Binary Arithmetic for Computing",
+      "publisher": "HistoryofInformation.com",
+      "url": "https://www.historyofinformation.com/detail.php?id=395",
+      "accessed": "2026-12-21",
+      "supports": "One and nothing: letter of February 1701 to Bouvet, with the creation analogy"
+    },
+    {
+      "title": "Review of Leibniz on Binary (Strickland and Lewis), by Katalin Bimbó",
+      "publisher": "Philosophy in Review, University of Victoria",
+      "url": "https://journals.uvic.ca/index.php/pir/article/download/21242/9681",
+      "accessed": "2026-12-21",
+      "supports": "One and nothing: creation out of nothing"
+    },
+    {
+      "title": "Review of Leibniz on Binary (Strickland and Lewis), by Katalin Bimbó",
+      "publisher": "Philosophy in Review, University of Victoria",
+      "url": "https://journals.uvic.ca/index.php/pir/article/download/21242/9681",
+      "accessed": "2026-12-21",
+      "supports": "One and nothing: Duke Rudolph"
+    },
+    {
+      "title": "Leibniz: Explanation of Binary Arithmetic (1703), translated from the French",
+      "publisher": "Leibniz Translations (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm",
+      "accessed": "2026-12-21",
+      "supports": "One and nothing: Bouvet, a French Jesuit in Peking"
+    },
+    {
+      "title": "Leibniz Expounds on Binary Arithmetic for Computing",
+      "publisher": "HistoryofInformation.com",
+      "url": "https://www.historyofinformation.com/detail.php?id=395",
+      "accessed": "2026-12-21",
+      "supports": "The reply: written November 1701, arrived 1 April 1703 through England"
+    },
+    {
+      "title": "Leibniz Expounds on Binary Arithmetic for Computing",
+      "publisher": "HistoryofInformation.com",
+      "url": "https://www.historyofinformation.com/detail.php?id=395",
+      "accessed": "2026-12-21",
+      "supports": "The reply: a paper within a week"
+    },
+    {
+      "title": "Review of Leibniz on Binary (Strickland and Lewis), by Katalin Bimbó",
+      "publisher": "Philosophy in Review, University of Victoria",
+      "url": "https://journals.uvic.ca/index.php/pir/article/download/21242/9681",
+      "accessed": "2026-12-21",
+      "supports": "The reply: 64 hexagrams of six lines"
+    },
+    {
+      "title": "Bouvet to Leibniz, Peking, 4 November 1701 (annotated translation)",
+      "publisher": "Leibniz–Bouvet Correspondence, Swarthmore College",
+      "url": "https://archive.swarthmore.edu/leibniz-bouvet/wp-content/uploads/2016/11/Letter-I-4-Nov.-1701-with-FOOTNOTES.web_2.pdf?__raw=1",
+      "accessed": "2026-12-21",
+      "supports": "The reply: they run from 0 to 63"
+    },
+    {
+      "title": "Bouvet to Leibniz, Peking, 4 November 1701 (annotated translation)",
+      "publisher": "Leibniz–Bouvet Correspondence, Swarthmore College",
+      "url": "https://archive.swarthmore.edu/leibniz-bouvet/wp-content/uploads/2016/11/Letter-I-4-Nov.-1701-with-FOOTNOTES.web_2.pdf?__raw=1",
+      "accessed": "2026-12-21",
+      "supports": "Fuxi’s secret: the ordering is attributed to Shao Yong"
+    },
+    {
+      "title": "Bouvet to Leibniz, Peking, 4 November 1701 (annotated translation)",
+      "publisher": "Leibniz–Bouvet Correspondence, Swarthmore College",
+      "url": "https://archive.swarthmore.edu/leibniz-bouvet/wp-content/uploads/2016/11/Letter-I-4-Nov.-1701-with-FOOTNOTES.web_2.pdf?__raw=1",
+      "accessed": "2026-12-21",
+      "supports": "Fuxi’s secret: Shao Yong does not hint at binary numbers"
+    },
+    {
+      "title": "Bouvet to Leibniz, Peking, 4 November 1701 (annotated translation)",
+      "publisher": "Leibniz–Bouvet Correspondence, Swarthmore College",
+      "url": "https://archive.swarthmore.edu/leibniz-bouvet/wp-content/uploads/2016/11/Letter-I-4-Nov.-1701-with-FOOTNOTES.web_2.pdf?__raw=1",
+      "accessed": "2026-12-21",
+      "supports": "Fuxi’s secret: the diagrams were probably added to Shao Yong’s work later"
+    },
+    {
+      "title": "Why Did Thomas Harriot Invent Binary?, by Lloyd Strickland",
+      "publisher": "The Mathematical Intelligencer (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s00283-023-10271-9",
+      "accessed": "2026-12-21",
+      "supports": "Who was first: Harriot, unnoticed until 1922"
+    },
+    {
+      "title": "Why Did Thomas Harriot Invent Binary?, by Lloyd Strickland",
+      "publisher": "The Mathematical Intelligencer (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s00283-023-10271-9",
+      "accessed": "2026-12-21",
+      "supports": "Who was first: 1601"
+    },
+    {
+      "title": "Why Did Thomas Harriot Invent Binary?, by Lloyd Strickland",
+      "publisher": "The Mathematical Intelligencer (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s00283-023-10271-9",
+      "accessed": "2026-12-21",
+      "supports": "Who was first: 1605"
+    },
+    {
+      "title": "Why Did Thomas Harriot Invent Binary?, by Lloyd Strickland",
+      "publisher": "The Mathematical Intelligencer (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s00283-023-10271-9",
+      "accessed": "2026-12-21",
+      "supports": "Who was first: a handful of pages"
+    },
+    {
+      "title": "Why Did Thomas Harriot Invent Binary?, by Lloyd Strickland",
+      "publisher": "The Mathematical Intelligencer (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s00283-023-10271-9",
+      "accessed": "2026-12-21",
+      "supports": "Who was first: weighing experiments"
+    },
+    {
+      "title": "Review of Leibniz on Binary (Strickland and Lewis), by Katalin Bimbó",
+      "publisher": "Philosophy in Review, University of Victoria",
+      "url": "https://journals.uvic.ca/index.php/pir/article/download/21242/9681",
+      "accessed": "2026-12-21",
+      "supports": "Who was first: Zuse"
+    },
+    {
+      "title": "File: Diagram of I Ching hexagrams owned by Gottfried Wilhelm Leibniz, 1701",
+      "publisher": "Wikimedia Commons (citing Franklin Perkins, Leibniz and China, Cambridge UP, 2004)",
+      "url": "https://commons.wikimedia.org/wiki/File:Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg",
+      "accessed": "2026-12-21",
+      "supports": "Cover image: numerals added by Leibniz"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Leibniz’s own explanation, in English (1703)",
+      "url": "https://web.archive.org/web/2018/http://www.leibniz-translations.com/binary.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Why did Thomas Harriot invent binary? (Lloyd Strickland)",
+      "url": "https://link.springer.com/article/10.1007/s00283-023-10271-9"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000533.jpg",
+    "render": "original",
+    "description": "The woodcut Bouvet sent Leibniz from Peking: the 64 hexagrams in a circle and a square. The small numerals were added by Leibniz.",
+    "creator": "Unknown Chinese printmaker; numerals by Gottfried Wilhelm Leibniz",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz%2C_1701.jpg",
+    "license": "Public domain",
+    "credit": "Public domain, via Wikimedia Commons (from Franklin Perkins, Leibniz and China, 2004)",
+    "accessed": "2026-12-21",
+    "modifications": "none; original size (1313 × 1262)",
+    "restrictions": null,
+    "sha256": "8e91a19be102f11b29497cd899921a022cf8cf9929ce2298680e9d93e97bfd68",
+    "width": 1313,
+    "height": 1262,
+    "bytes": 616027
+  },
+  "drawing": {
+    "file": "MD000533-drawing.svg",
+    "description": "A hexagram beside its binary digits: each whole line meets a 1, each broken line a 0. Read from the bottom up, 001101, it is 13. Labelled THIRTEEN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

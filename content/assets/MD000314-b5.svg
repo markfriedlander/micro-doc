@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 58H70Q82 58 84 66Q86 75 84 84Q82 92 70 92H20"/>
+    <path d="M180 58H130Q118 58 116 66Q114 75 116 84Q118 92 130 92H180"/>
+    <path d="M90 66Q92 75 90 84M110 66Q108 75 110 84" stroke-width="0.8" stroke-dasharray="1.5 2.5"/>
+    <path d="M100 28L100 96" stroke-width="1"/>
+    <path d="M97 14H103V28H97Z"/>
+    <path d="M97 28L100 30L103 28"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">THE SPACE BETWEEN</text>
+</svg>

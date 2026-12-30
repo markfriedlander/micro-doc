@@ -1,0 +1,368 @@
+{
+  "id": "MD000555",
+  "subject": {
+    "title": "The Checklist Manifesto — Atul Gawande",
+    "canon_ref": "canon.txt:288 The Checklist Manifesto — Atul Gawande"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2009",
+    "kind": "published",
+    "start": 2009,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1935 a new bomber crashed with its controls locked.",
+  "turn": "Why would an expert need a list of things they already know?",
+  "body": "In *The Checklist Manifesto*, the surgeon Atul Gawande argues that complex work has outgrown memory: even experts miss steps they know. His answer is a short list, an idea he took from fields like aviation. In some hospitals, harm fell sharply afterward. In others, little changed.",
+  "story": [
+    {
+      "label": "The lock",
+      "text": "October 30, 1935, Wright Field, Ohio. Boeing’s four-engine Model 299 is competing to be the Army’s next bomber. It climbs to about 300 feet, stalls and falls in flames. Two of the five aboard die, among them the pilot, Major Ployer Hill, chief of flight testing.\n\nNo part had failed. A lock on the tail controls had never been released."
+    },
+    {
+      "label": "Too much airplane",
+      "text": "The investigators thought it improbable that any pilot, taking off that way, would find the lock in time. A newspaper called the plane “too much airplane for one man to fly.”\n\nMore training? It was hard, Gawande writes, to imagine anyone more expert than Hill. So test pilots wrote a checklist. The Air Corps’ first thirteen bombers went on to fly more than 9,200 hours without a major accident."
+    },
+    {
+      "label": "Five steps",
+      "text": "Johns Hopkins, 2001. Peter Pronovost lists five steps for inserting a line without infection: wash hands, clean skin, drape, wear sterile gear, dress the site.\n\nAll had been taught for years. Yet nurses, watching for a month, saw doctors skip at least one with over a third of patients. Nurses were given power to stop them. Over the next year, the unit’s infection rate went from 11 percent to zero."
+    },
+    {
+      "label": "Eight hospitals",
+      "text": "Gawande’s team tried a 19-item list for surgery in eight cities, from Seattle to Ifakara, Tanzania. In 2009 they reported deaths had fallen from 1.5 to 0.8 percent.\n\nHe used it himself, “because I didn’t want to be a hypocrite.” Did he need it, at Harvard? No, he thought. Then: “I have not gotten through a week of surgery where the checklist has not caught a problem.”"
+    },
+    {
+      "label": "Ontario",
+      "text": "Ontario encouraged all its hospitals to adopt surgical checklists. When researchers compared 101 of them before and after, they found no significant drop in deaths or complications.\n\nA 2016 review of 25 studies called the effects “largely inconsistent” and most of the research weak. It also passed on a warning: a list can turn into ticking boxes, giving staff “a false sense of security.”"
+    },
+    {
+      "label": "Making one",
+      "text": "Pronovost’s list took on one problem, not everything, and spelled out the minimum steps. The World Health Organization asks surgical teams to stop at three set moments and confirm each item aloud, without relying on memory.\n\nTo borrow the idea: choose one task where a missed step really hurts. Write down the few steps that must happen. Then decide exactly when you will stop and read them."
+    }
+  ],
+  "meaning": "Gawande’s answer is humility: “we have to assume we are fallible, even as experts.” One way to read the mixed results is that the paper is the easy part. The hard part is stopping to use it.",
+  "closing": "Which step do you know so well that you might skip it?",
+  "related": [
+    {
+      "id": "MD000072",
+      "why": "Another way to stop trusting your memory: get every loose end out of your head."
+    },
+    {
+      "id": "MD000298",
+      "why": "A computer overloaded at the worst moment, and built to hold on to the essential work."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "habits-productivity",
+      "name": "Habits and Productivity"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Checklist, by Atul Gawande (The New Yorker, 2007)",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist"
+    },
+    {
+      "kind": "read",
+      "title": "The Checklist: how the 1935 crash changed flying (Air & Space Forces Magazine)",
+      "url": "https://www.airandspaceforces.com/article/0813checklist/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Body, The lock: contest at Wright Field, 1935"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "The lock: 300 feet, stall, two of five died"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "The lock: nothing mechanical; the lock not released"
+    },
+    {
+      "title": "The Checklist, by Walter J. Boyne",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/0813checklist/",
+      "accessed": "2026-12-21",
+      "supports": "Headline, The lock: the board’s finding"
+    },
+    {
+      "title": "The Checklist, by Walter J. Boyne",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/0813checklist/",
+      "accessed": "2026-12-21",
+      "supports": "The lock: not structural failure or malfunction"
+    },
+    {
+      "title": "The Checklist, by Walter J. Boyne",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/0813checklist/",
+      "accessed": "2026-12-21",
+      "supports": "Too much airplane: improbable any pilot would find it in time"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Too much airplane: the newspaper’s phrase"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "The lock, Too much airplane: Hill’s expertise and post"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Too much airplane: the pilots’ list"
+    },
+    {
+      "title": "When the Fortress Went Down",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/1004fortress/",
+      "accessed": "2026-12-21",
+      "supports": "Too much airplane: thirteen bombers"
+    },
+    {
+      "title": "When the Fortress Went Down",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/1004fortress/",
+      "accessed": "2026-12-21",
+      "supports": "Too much airplane: 9,200 hours without a major accident"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Five steps: Pronovost, 2001, Johns Hopkins"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Five steps: the steps"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Five steps: known and taught for years"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Five steps: more than a third"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Five steps: nurses authorized to stop doctors"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Five steps: over the following year, 11 percent to zero"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Making one: one problem, not everything"
+    },
+    {
+      "title": "The Checklist, by Atul Gawande",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "accessed": "2026-12-21",
+      "supports": "Making one: minimum steps"
+    },
+    {
+      "title": "The checklist manifesto (excerpt from the book by Atul Gawande)",
+      "publisher": "The Week",
+      "url": "https://theweek.com/articles/497863/checklist-manifesto",
+      "accessed": "2026-12-21",
+      "supports": "Body: knowledge exceeds our ability to apply it"
+    },
+    {
+      "title": "The Checklist Manifesto, by Atul Gawande",
+      "publisher": "Macmillan (publisher)",
+      "url": "https://us.macmillan.com/books/9780805091748/thechecklistmanifesto",
+      "accessed": "2026-12-21",
+      "supports": "Date: the book is © 2009 (on sale 22 December 2009)"
+    },
+    {
+      "title": "Atul Gawande's 'Checklist' For Surgery Success",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2010/01/05/122226184/atul-gawandes-checklist-for-surgery-success",
+      "accessed": "2026-12-21",
+      "supports": "Body: the idea came from other fields such as aviation"
+    },
+    {
+      "title": "A surgical safety checklist to reduce morbidity and mortality in a global population (abstract)",
+      "publisher": "New England Journal of Medicine, via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19144931&retmode=text&rettype=abstract",
+      "accessed": "2026-12-21",
+      "supports": "Eight hospitals: 19 items; the eight cities"
+    },
+    {
+      "title": "A surgical safety checklist to reduce morbidity and mortality in a global population (abstract)",
+      "publisher": "New England Journal of Medicine, via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19144931&retmode=text&rettype=abstract",
+      "accessed": "2026-12-21",
+      "supports": "Eight hospitals: a 19-item list"
+    },
+    {
+      "title": "A surgical safety checklist to reduce morbidity and mortality in a global population (abstract)",
+      "publisher": "New England Journal of Medicine, via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19144931&retmode=text&rettype=abstract",
+      "accessed": "2026-12-21",
+      "supports": "Body, Eight hospitals: 1.5 to 0.8 percent"
+    },
+    {
+      "title": "Atul Gawande's 'Checklist' For Surgery Success",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2010/01/05/122226184/atul-gawandes-checklist-for-surgery-success",
+      "accessed": "2026-12-21",
+      "supports": "Eight hospitals: he started using it; did not think he needed it"
+    },
+    {
+      "title": "Atul Gawande's 'Checklist' For Surgery Success",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2010/01/05/122226184/atul-gawandes-checklist-for-surgery-success",
+      "accessed": "2026-12-21",
+      "supports": "Eight hospitals: it catches problems"
+    },
+    {
+      "title": "Introduction of surgical safety checklists in Ontario, Canada (abstract)",
+      "publisher": "New England Journal of Medicine, via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24620866&retmode=text&rettype=abstract",
+      "accessed": "2026-12-21",
+      "supports": "Ontario: the policy"
+    },
+    {
+      "title": "Introduction of surgical safety checklists in Ontario, Canada (abstract)",
+      "publisher": "New England Journal of Medicine, via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24620866&retmode=text&rettype=abstract",
+      "accessed": "2026-12-21",
+      "supports": "Ontario: 101 hospitals"
+    },
+    {
+      "title": "Introduction of surgical safety checklists in Ontario, Canada (abstract)",
+      "publisher": "New England Journal of Medicine, via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24620866&retmode=text&rettype=abstract",
+      "accessed": "2026-12-21",
+      "supports": "Body, Ontario: no significant reductions"
+    },
+    {
+      "title": "Postoperative Adverse Events Inconsistently Improved by the World Health Organization Surgical Safety Checklist",
+      "publisher": "World Journal of Surgery (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s00268-016-3519-9",
+      "accessed": "2026-12-21",
+      "supports": "Ontario: 25 studies; suboptimal quality"
+    },
+    {
+      "title": "Postoperative Adverse Events Inconsistently Improved by the World Health Organization Surgical Safety Checklist",
+      "publisher": "World Journal of Surgery (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s00268-016-3519-9",
+      "accessed": "2026-12-21",
+      "supports": "Ontario: inconsistent effects"
+    },
+    {
+      "title": "Postoperative Adverse Events Inconsistently Improved by the World Health Organization Surgical Safety Checklist",
+      "publisher": "World Journal of Surgery (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s00268-016-3519-9",
+      "accessed": "2026-12-21",
+      "supports": "Ontario: box-ticking and false security"
+    },
+    {
+      "title": "Safe surgery: Tool and Resources",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources",
+      "accessed": "2026-12-21",
+      "supports": "Making one: three pauses"
+    },
+    {
+      "title": "Safe surgery: Tool and Resources",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources",
+      "accessed": "2026-12-21",
+      "supports": "Making one: aloud, not from memory"
+    },
+    {
+      "title": "Safe surgery: Tool and Resources",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources",
+      "accessed": "2026-12-21",
+      "supports": "Making one: without reliance on memory"
+    },
+    {
+      "title": "Atul Gawande's 'Checklist' For Surgery Success",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2010/01/05/122226184/atul-gawandes-checklist-for-surgery-success",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: fallible, even as experts"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000555.jpg",
+    "render": "original",
+    "description": "Black-and-white photograph of the wrecked Boeing Model 299 at Wright Field in 1935, seen from the side after the fire was put out.",
+    "creator": "U.S. Air Force",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Boeing_Model_299_crash.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Boeing_Model_299_crash.jpg",
+    "license": "Public domain",
+    "credit": "U.S. Air Force; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "None",
+    "restrictions": null,
+    "sha256": "16ca3c2ccc3234416578c8fb535ef1a2e852574614758a3a6a5e67356506fb28",
+    "width": 1741,
+    "height": 1026,
+    "bytes": 359892
+  },
+  "drawing": {
+    "file": "MD000555-drawing.svg",
+    "description": "A checklist with four boxes ticked and the last one empty; a dotted line runs from it to a padlock on an airplane’s tail."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

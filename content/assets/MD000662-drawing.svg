@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 16H176"/>
+    <path d="M94 16V20H106V16"/>
+    <path d="M100 20V40"/>
+    <path d="M92 40H108L105 48H95Z"/>
+    <path d="M92 43L34 39.5V44L92 45"/>
+    <path d="M108 43L166 39.5V44L108 45"/>
+    <g stroke-width="1" stroke-dasharray="1.5 3.2">
+      <path d="M100 48V58"/>
+      <path d="M58 80C60 66 72 58 88 58H112C120 58 124 64 132 67L180 70V75L134 82C128 92 120 96 108 96H76C64 96 57 90 58 80Z"/>
+      <path d="M62 76H84V62"/>
+      <path d="M92 66H110V84H92Z"/>
+      <path d="M178 60L184 84"/>
+      <path d="M80 96L77 105M108 96L111 105M64 105H124"/>
+    </g>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">GHOST HELICOPTER</text>
+</svg>

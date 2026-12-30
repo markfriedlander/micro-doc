@@ -14,59 +14,171 @@
     "approximate": false,
     "era": "CE"
   },
+  "format": 2,
   "headline": "How to say hello to no one yet",
+  "turn": "What else got aboard with the official hello?",
   "body": "Launched in 1977, each Voyager spacecraft carries a copy of the Golden Record, a gold-plated copper disc. Alongside music and natural sounds are spoken greetings in 55 languages. The record makes an odd kind of portrait of Earth, assembled from choices about what a stranger should hear first.",
+  "story": [
+    {
+      "label": "Nine words",
+      "text": "Timothy Ferris, who produced the record, added a dedication, etched by hand: “To the makers of music—all worlds, all times.”\n\nA NASA compliance officer found no inscription in the blueprints. As Ferris tells it, the records were rejected, and NASA prepared to fly blank discs instead. Carl Sagan appealed to the agency’s administrator: this would be the only human handwriting aboard. He got a waiver."
+    },
+    {
+      "label": "An hour of thought",
+      "text": "Ann Druyan, the project’s creative director, had her brain waves recorded for the disc. Perhaps someone, a billion years on, could turn them back into thoughts. She meditated for an hour on a prepared series of them.\n\nBut days earlier, in one phone call, she and Sagan had agreed to marry. “A couple of irrepressible facts of my own life,” she admitted, slipped in."
+    }
+  ],
+  "meaning": "The record was made to speak for a whole planet. Perhaps its most human parts are the smallest: one person’s handwriting, and one person’s hour of thought.",
   "closing": "What sound would you put first?",
+  "related": [
+    {
+      "id": "MD000031",
+      "why": "Carl Sagan's voyages: a record for the stars, a series for TV"
+    },
+    {
+      "id": "MD000497",
+      "why": "One of the songs aboard, which Sagan at first called “awful”"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the record was made, by its producer (The New Yorker)",
+      "url": "https://www.newyorker.com/tech/annals-of-technology/voyager-golden-record-40th-anniversary-timothy-ferris"
+    },
+    {
+      "kind": "read",
+      "title": "A selection of what’s on it (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
     {
-      "title": "Golden Record Overview",
-      "publisher": "NASA Science",
-      "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
-      "accessed": "2026-11-30",
-      "supports": "Both Voyagers, launched in 1977, carry the record",
-      "quote": "Launched in 1977, both Voyager spacecraft carry a unique 'time capsule' along with them into interstellar space."
+      "title": "How the Voyager Golden Record Was Made",
+      "publisher": "The New Yorker (Timothy Ferris)",
+      "url": "https://www.newyorker.com/tech/annals-of-technology/voyager-golden-record-40th-anniversary-timothy-ferris",
+      "accessed": "2026-12-29",
+      "supports": "Nine words: Ferris produced the record"
     },
     {
       "title": "Golden Record Overview",
       "publisher": "NASA Science",
       "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
-      "accessed": "2026-11-30",
-      "supports": "A gold-plated copper disc",
-      "quote": "The Voyager message is carried by a phonograph record, a 12-inch gold-plated copper disk containing sounds and images selected to portray the diversity of life and culture on Earth."
+      "accessed": "2026-12-29",
+      "supports": "Cover: launched in 1977, both spacecraft carry it"
     },
     {
       "title": "Golden Record Overview",
       "publisher": "NASA Science",
       "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
-      "accessed": "2026-11-30",
-      "supports": "Music, natural sounds and spoken greetings in 55 languages",
-      "quote": "The record features images and a variety of natural sounds, such thunder, birds, musical selections from different cultures and eras, and spoken greetings in 55 languages."
+      "accessed": "2026-12-29",
+      "supports": "Cover: a gold-plated copper disc; Meaning: made to portray Earth"
+    },
+    {
+      "title": "Golden Record Overview",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+      "accessed": "2026-12-29",
+      "supports": "Cover: natural sounds, music, greetings in 55 languages"
     },
     {
       "title": "What Is on Voyager’s Golden Record?",
       "publisher": "Smithsonian Magazine",
       "url": "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/",
-      "accessed": "2026-11-30",
-      "supports": "Greetings in 55 languages, sounds and music",
-      "quote": "The Golden Record consists of 115 analog-encoded photographs, greetings in 55 languages, a 12-minute montage of sounds on Earth and 90 minutes of music."
+      "accessed": "2026-12-29",
+      "supports": "Cover: assembled from choices"
+    },
+    {
+      "title": "How the Voyager Golden Record Was Made",
+      "publisher": "The New Yorker (Timothy Ferris)",
+      "url": "https://www.newyorker.com/tech/annals-of-technology/voyager-golden-record-40th-anniversary-timothy-ferris",
+      "accessed": "2026-12-29",
+      "supports": "Nine words: the dedication (nine words by Ferris’s own count)"
+    },
+    {
+      "title": "Making of the Voyager Golden Record",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/voyager/making-of-the-golden-record/",
+      "accessed": "2026-12-29",
+      "supports": "Nine words: NASA confirms the hand-etched inscription"
+    },
+    {
+      "title": "How the Voyager Golden Record Was Made",
+      "publisher": "The New Yorker (Timothy Ferris)",
+      "url": "https://www.newyorker.com/tech/annals-of-technology/voyager-golden-record-40th-anniversary-timothy-ferris",
+      "accessed": "2026-12-29",
+      "supports": "Nine words: the compliance officer and the blueprints"
+    },
+    {
+      "title": "How the Voyager Golden Record Was Made",
+      "publisher": "The New Yorker (Timothy Ferris)",
+      "url": "https://www.newyorker.com/tech/annals-of-technology/voyager-golden-record-40th-anniversary-timothy-ferris",
+      "accessed": "2026-12-29",
+      "supports": "Nine words: rejected; blanks to be substituted"
+    },
+    {
+      "title": "How the Voyager Golden Record Was Made",
+      "publisher": "The New Yorker (Timothy Ferris)",
+      "url": "https://www.newyorker.com/tech/annals-of-technology/voyager-golden-record-40th-anniversary-timothy-ferris",
+      "accessed": "2026-12-29",
+      "supports": "Nine words: Sagan’s appeal and the waiver"
+    },
+    {
+      "title": "Carl Sagan And Ann Druyan's Ultimate Mix Tape",
+      "publisher": "NPR (Radiolab)",
+      "url": "https://www.npr.org/2010/02/12/123534818/carl-sagan-and-ann-druyans-ultimate-mix-tape",
+      "accessed": "2026-12-29",
+      "supports": "An hour of thought: Druyan was creative director"
+    },
+    {
+      "title": "Carl Sagan And Ann Druyan's Ultimate Mix Tape",
+      "publisher": "NPR (Radiolab)",
+      "url": "https://www.npr.org/2010/02/12/123534818/carl-sagan-and-ann-druyans-ultimate-mix-tape",
+      "accessed": "2026-12-29",
+      "supports": "An hour of thought: why record a brain"
     },
     {
       "title": "What Is on Voyager’s Golden Record?",
       "publisher": "Smithsonian Magazine",
       "url": "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/",
-      "accessed": "2026-11-30",
-      "supports": "The contents were a matter of selection and choice (interpretation of the record as a portrait built from choices)",
-      "quote": "There are a thousand worthy pieces of music in the world for every one that is on the record,"
+      "accessed": "2026-12-29",
+      "supports": "An hour of thought: an hour on an EEG, prepared thoughts"
     },
     {
-      "title": "Voyager Golden Record",
-      "publisher": "United Nations (UN Photo)",
-      "url": "https://media.un.org/photo/en/collections/united-nations-history/voyager-golden-record",
-      "accessed": "2026-11-30",
-      "supports": "Assembled to portray life on Earth; greetings in 55 languages",
-      "quote": "The record features spoken greetings in 55 different languages and contains samples of other human sounds like laughter, music and nature sounds such as animal calls and weather patterns."
+      "title": "Carl Sagan And Ann Druyan's Ultimate Mix Tape",
+      "publisher": "NPR (Radiolab)",
+      "url": "https://www.npr.org/2010/02/12/123534818/carl-sagan-and-ann-druyans-ultimate-mix-tape",
+      "accessed": "2026-12-29",
+      "supports": "An hour of thought: the phone call"
+    },
+    {
+      "title": "Carl Sagan And Ann Druyan's Ultimate Mix Tape",
+      "publisher": "NPR (Radiolab)",
+      "url": "https://www.npr.org/2010/02/12/123534818/carl-sagan-and-ann-druyans-ultimate-mix-tape",
+      "accessed": "2026-12-29",
+      "supports": "An hour of thought: only days earlier"
+    },
+    {
+      "title": "What Is on Voyager’s Golden Record?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/",
+      "accessed": "2026-12-29",
+      "supports": "An hour of thought: what slipped in"
+    },
+    {
+      "title": "How the Voyager Golden Record Was Made",
+      "publisher": "The New Yorker (Timothy Ferris)",
+      "url": "https://www.newyorker.com/tech/annals-of-technology/voyager-golden-record-40th-anniversary-timothy-ferris",
+      "accessed": "2026-12-29",
+      "supports": "Related: Johnny B. Goode is aboard; Sagan’s first verdict"
     }
   ],
   "experience": [],
@@ -86,26 +198,17 @@
     "sha256": "dcae15da427acdec93c426fc2d1b82553db710164bf12f75d0e37366726fcdd7",
     "width": 2000,
     "height": 2000,
-    "bytes": 1432472,
-    "notes": "The picture shows the record's protective cover, not the disc itself; the description says so."
+    "bytes": 1432472
   },
-  "revision": 2,
-  "status": "approved",
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli (commission prompt, no repo access)",
-    "model": "GPT-6"
-  },
-  "notes": "Imported from the commissioned Space pack (installed on device as revision 1). Studio pass required: verbatim quotes, full image provenance, fact-check, drawing.",
   "drawing": {
     "file": "MD810201-drawing.svg",
     "description": "A record with grooves and a tonearm, and a dotted path leading away to a faint, dashed circle among a few stars, labelled TO WHOM IT MAY CONCERN."
   },
-  "fix_notes": "Studio pass (Claude, cross-vendor fact-check): claims confirmed against NASA Science, Smithsonian Magazine and UN Photo. Harvard Bok Center source dropped (HTTP 403, could not be verified). Tense corrected: 'In 1977 ... carried' became 'Launched in 1977 ... carries' (the record is still aboard). Verbatim quotes added. Image verified as the record's protective cover (identical to the Commons original); description and provenance completed. Drawing added.",
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-12-01",
-    "review": "content/reports/space-studio-progress.jsonl",
-    "revision_notes": "Studio pass (Claude, cross-vendor fact-check): claims confirmed against NASA Science, Smithsonian Magazine and UN Photo. Harvard Bok Center source dropped (HTTP 403, could not be verified). Tense corrected: 'In 1977 ... carried' became 'Launched in 1977 ... carries' (the record is still aboard). Verbatim quotes added. Image verified as the record's protective cover (identical to the Commons original); description and provenance completed. Drawing added."
+  "revision": 5,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
   }
 }

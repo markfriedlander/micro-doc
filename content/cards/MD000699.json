@@ -1,0 +1,326 @@
+{
+  "id": "MD000699",
+  "subject": {
+    "title": "Flatland — Edwin A. Abbott",
+    "canon_ref": "commissioned:other-minds-constellation:2026-12-27"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1884",
+    "kind": "published",
+    "start": 1884,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A square learns there is such a thing as up.",
+  "turn": "Then the pupil asks his teacher one question too many.",
+  "body": "In *Flatland*, published in 1884 by Edwin Abbott Abbott, a London headmaster, a square lives in a world as flat as a sheet of paper until a sphere lifts him out of it. The sphere knows the square’s world is too small. He won’t hear that his own might be.",
+  "story": [
+    {
+      "label": "Flatland’s ranks",
+      "text": "In the square’s country rank goes by sides. Soldiers and the lowest workmen are thin triangles, gentlemen squares or pentagons, priests all but circles. Women are straight lines, denied schooling.\n\nSome readers missed the irony. The preface to the revised edition pleads that the square wrote as historians do. Ian Stewart, who annotated the book, says it mocks Victorian rank and the low status of women, whose education Abbott championed."
+    },
+    {
+      "label": "A foolish question",
+      "text": "The last evening of 1999, by Flatland’s calendar. The square has been teaching his grandson, a bright young hexagon, that three squared is a square with three-inch sides. Then what shape, asks the boy, is three to the third power?\n\nNone at all, says the square, and sends him to bed. “The boy is a fool,” he says aloud. An unseen voice answers: “The boy is not a fool.”"
+    },
+    {
+      "label": "The visitor",
+      "text": "The voice is a sphere’s. In the flat world he shows only as a circle that shrinks, vanishes and grows back. He takes a tablet from a locked cupboard without opening it. The square still won’t believe, so the sphere pulls him out of the plane.\n\n“Either this is madness or it is Hell,” the square shrieks. “It is neither,” says the sphere. “It is Knowledge; it is Three Dimensions.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000699-b3.svg",
+        "description": "Above, a ball sinking through a flat world seen edge-on, in five steps. Below, the slice of it that lies in that world at each step: a point, a circle, a bigger circle, a smaller one, a point. Labelled PASSING THROUGH."
+      }
+    },
+    {
+      "label": "No such land",
+      "text": "From above, the square sees the inside of every house at once. So he begs to go one higher, to where the insides of solid things lie open too.\n\n“But where is this land of Four Dimensions?” asks the sphere.\n\n“I know not: but doubtless my Teacher knows.”\n\n“Not I. There is no such land. The very idea of it is utterly inconceivable.”"
+    },
+    {
+      "label": "By analogy",
+      "text": "The square appeals to analogy. “Analogy! Nonsense: what analogy?” says the sphere.\n\nHis own. He had taught the square that a moving point makes a line with two ends, a moving line a square with four corners, a moving square a cube with eight. Then a moving cube, says the pupil, must make something with sixteen. Today that something has a name: the [tesseract](MD000700)."
+    }
+  ],
+  "meaning": "One reading: in this book it is easy to see the walls of the world below, and hard to see your own. Abbott dedicated it to us, “the Superior Races of SOLID HUMANITY,” hoping to enlarge our imagination and our modesty.",
+  "closing": "Start with Part II, and see whether the sphere ever changes his mind.",
+  "related": [
+    {
+      "id": "MD000700",
+      "why": "The shape with sixteen corners that the square reasons his way to, in a dimension the sphere calls inconceivable."
+    },
+    {
+      "id": "MD000701",
+      "why": "Another small world, complete to the one inside it. This one belongs to a tick."
+    },
+    {
+      "id": "MD0004",
+      "why": "Plato’s prisoner, too, is dragged out of a flat world of shadows into a larger one."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "other-minds",
+      "name": "Other minds",
+      "hub": true
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover, The visitor: the square is taken out of his plane into three dimensions"
+    },
+    {
+      "title": "Edwin Abbott Abbott (1838–1926)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Abbott/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: published in 1884"
+    },
+    {
+      "title": "Edwin Abbott Abbott (1838–1926)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Abbott/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a London headmaster"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a world as flat as a sheet of paper"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: women, soldiers and workmen"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: gentlemen are squares or pentagons"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: priests all but circles"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: women denied schooling"
+    },
+    {
+      "title": "Aspiring to a Higher Plane, by Ian Stewart",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/aspiring-to-a-higher-plane/",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: some readers missed the irony"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: the preface to the revised edition pleads that he wrote as historians do"
+    },
+    {
+      "title": "Aspiring to a Higher Plane, by Ian Stewart",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/aspiring-to-a-higher-plane/",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: Stewart on what the satire is aimed at"
+    },
+    {
+      "title": "Aspiring to a Higher Plane, by Ian Stewart",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/aspiring-to-a-higher-plane/",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: Abbott championed women’s education"
+    },
+    {
+      "title": "Aspiring to a Higher Plane, by Ian Stewart",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/aspiring-to-a-higher-plane/",
+      "accessed": "2026-12-27",
+      "supports": "Flatland’s ranks: Stewart annotated the book"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "A foolish question: the date"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "A foolish question: the grandson"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "A foolish question: what the boy asks, and the answer"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "A foolish question: sent to bed"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "A foolish question: “The boy is a fool”"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "A foolish question: the voice answers"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The visitor: a circle that shrinks, vanishes and grows back"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The visitor: the tablet and the locked cupboard"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The visitor: the square’s cry and the sphere’s answer"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "No such land: seeing the inside of every house"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "No such land: he begs to go on to the fourth dimension"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "No such land: the exchange, word for word"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "By analogy: the sphere’s retort"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "By analogy: the sphere’s own method"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "By analogy: two, four and eight, as he had taught"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "By analogy: the pupil’s sixteen"
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions, by Edwin A. Abbott (full text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the dedication"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Aspiring to a Higher Plane, by Ian Stewart (gives away the ending)",
+      "url": "https://publicdomainreview.org/essay/aspiring-to-a-higher-plane/"
+    },
+    {
+      "kind": "read",
+      "title": "“A very puzzling book”: the New York Times review, 1885 (Brown University)",
+      "url": "https://www.math.brown.edu/tbanchof/abbott/Flatland/Reviews/1885nytimes.shtml"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000699.jpg",
+    "render": "original",
+    "description": "The worn cover of the first edition, “By A Square,” 1884: the title drifting through clouds, and below it a plan of the square’s five-sided house, with separate doors for men and women.",
+    "creator": "Edwin Abbott Abbott",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Houghton_EC85_Ab264_884f_-_Flatland,_cover.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Houghton_EC85_Ab264_884f_-_Flatland%2C_cover.jpg",
+    "license": "Public domain",
+    "credit": "*EC85 Ab264 884f, Houghton Library, Harvard University, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled to 2000 px with sips; no crop.",
+    "restrictions": null,
+    "sha256": "cb012f0e60d5740aa1114a1afddeeaf615c478e8c5ad05f68d3f3da9c3c034ba",
+    "bytes": 853449,
+    "width": 1634,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000699-drawing.svg",
+    "description": "A square, lifted beside a sphere, hangs above his own flat country and sees straight down into a five-sided house and its rooms. Labelled UPWARD."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 30v70"/>
+    <path d="M100 100v8" stroke-width="1.2"/>
+    <path d="M100 40l16 7M100 90l16-8" stroke-width="2"/>
+    <path d="M128 32v62"/>
+    <path d="M128 32l-10 6 10 3-10 6 10 3-10 6 10 3" stroke-width="1.2"/>
+    <path d="M128 67l-10 6 10 3-10 6 10 3-10 6 10 3" stroke-width="1.2"/>
+    <path d="M128 63h48M176 58v10" stroke-width="1.2"/>
+    <path d="M40 36h120"/>
+    <rect x="46" y="31" width="8" height="10" fill="currentColor"/>
+    <rect x="146" y="31" width="8" height="10" fill="currentColor"/>
+    <path d="M100 30V16M95 16h10" stroke-width="1.2"/>
+    <path d="M58 24c14-8 70-8 84 0M58 24l1-5M58 24l5 1M142 24l-1-5M142 24l-5 1" stroke-width="1"/>
+  </g>
+  <text x="100" y="141" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">VERGE AND FOLIOT</text>
+</svg>

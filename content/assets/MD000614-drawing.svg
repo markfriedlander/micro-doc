@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 62h128"/>
+    <path d="M36 62v9q8 5 16 0q8 5 16 0q8 5 16 0q8 5 16 0q8 5 16 0q8 5 16 0q8 5 16 0q8 5 16 0v-9"/>
+    <path d="M46 75v45M154 75v45"/>
+    <path d="M18 120h164" stroke-width="1"/>
+    <circle cx="58" cy="30" r="8"/><path d="M50 28q8-12 16 0"/><circle cx="50" cy="21" r="3.5"/>
+    <path d="M44 62q0-20 14-20t14 20"/>
+    <circle cx="100" cy="26" r="8"/><path d="M91 30q-1-14 9-14t9 14l-4 8M91 30l4 8"/>
+    <path d="M85 62q0-24 15-24t15 24"/>
+    <circle cx="142" cy="30" r="8"/><path d="M134 27q3-8 9-7t7 9" /><path d="M134 27h16" stroke-width="1"/>
+    <path d="M128 62q0-20 14-20t14 20"/>
+    <path d="M73 24q3-3 6 0t6 0M115 22q3-3 6 0t6 0" stroke-width="1"/>
+    <path d="M75 62v-5h7v5M118 62v-5h7v5" stroke-width="1"/>
+    <circle cx="96" cy="91" r="6.5"/><path d="M90 89q5-7 12-1" stroke-width="1"/>
+    <path d="M94 98q-8 8-7 22h10M98 99l5 9M97 120l9-15 7 15h5M94 106l12 4"/>
+    <path d="M106 86q3 4 0 8M110 83q5 7 0 14" stroke-width="1"/>
+  </g>
+  <text x="101" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">LISTENING</text>
+</svg>

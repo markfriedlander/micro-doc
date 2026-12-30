@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="100" cy="74" rx="27" ry="6"/>
+    <path d="M73 74V78Q73 84 100 84Q127 84 127 78V74"/>
+    <path d="M76 82L80 121Q100 128 120 121L124 82"/>
+    <path d="M88 85L90 123M100 86V125M112 85L110 123" stroke-width="0.800"/>
+    <path d="M75 94Q67 94 68 102Q69 107 77 106M125 94Q133 94 132 102Q131 107 123 106"/>
+    <path d="M96 62V34H104V62Z"/>
+    <path d="M96 57H93V60"/>
+    <path d="M94 34V19H107V34Z"/>
+    <path d="M94 24H107M94 29H107" stroke-width="0.800"/>
+    <path d="M96 19V13Q97 8 103 8L125 6Q130 7 130 12L128 18Q118 17 107 20"/>
+    <path d="M107 22Q117 22 116 30Q113 34 107 32M108 25L112 28"/>
+    <path d="M97 12L92 9"/>
+    <path d="M64 62Q57 72 60 84M52 54Q42 70 46 90M40 46Q27 68 32 96"/>
+    <path d="M136 62Q143 72 140 84M148 54Q158 70 154 90M160 46Q173 68 168 96"/>
+  </g>
+  <text x="101" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">ONE SHOT</text>
+</svg>

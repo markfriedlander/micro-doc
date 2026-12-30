@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 20h26v84H22zM56 28v68M64 34v56"/>
+    <circle cx="36" cy="62" r="5.5" fill="currentColor"/>
+    <path d="M30 47l2.5 5 3.500-6 3.500 6 2.500-5v9H30z" stroke-width="1.2"/>
+    <circle cx="104" cy="62" r="5.500"/>
+    <circle cx="162" cy="34" r="4.6"/><circle cx="162" cy="48" r="4.6"/><circle cx="162" cy="62" r="4.6"/><circle cx="162" cy="76" r="4.6"/><circle cx="162" cy="90" r="4.6"/>
+    <path d="M44 62h28c10 0 12-26 32-26s20 26 34 26h12" stroke-dasharray="1 5" stroke-width="2"/>
+    <path d="M147 58l5 4-5 4"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WALKED PAST</text>
+</svg>

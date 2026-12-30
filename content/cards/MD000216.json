@@ -1,0 +1,231 @@
+{
+  "id": "MD000216",
+  "subject": {
+    "title": "Spain",
+    "canon_ref": "canon.txt:1464"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "Making level ground",
+  "turn": "What happens to the room when the crop dies?",
+  "body": "On Mallorca, in Spain’s Serra de Tramuntana, dry-stone walls hold narrow terraces against steep slopes. Those strips of level ground make room for trees and crops. A hillside that looks striped from far away turns out, up close, to be people finding just enough room to grow things.",
+  "story": [
+    {
+      "label": "The vine",
+      "text": "On the terraces of Banyalbufar, above the sea, the room once went to a grape called Malvasia. Royal families are said to have drunk its wine.\n\nIn 1891 phylloxera, an insect that destroys vines, reached Mallorca. The farmers planted tomatoes instead. By 1995, says the mountains’ own heritage site, one Malvasia vine was left. Others tell of a few, old and hidden."
+    },
+    {
+      "label": "Beyond the sap",
+      "text": "In the 1980s, a few men had tried to revive the grape. Every vine soon died, attacked by phylloxera and three viruses. A vine can’t be cured of a virus.\n\nBut near each bud is a speck of tissue the sap doesn’t reach, nor, usually, the infection. From such specks the biologist Hipólito Medrano raised clean plants. Saving Malvasia, he said, was one of the loveliest things in his life."
+    },
+    {
+      "label": "Room again",
+      "text": "Vines went back where weeds had grown. One small cooperative worked more than fifty terraces, together about a hectare and a half. Tractors could hardly get to them.\n\nIn November 2025 its members agreed to dissolve it. That summer, on a Banyalbufar estate, newly planted terraces had given their first harvest: 2,300 kilos of Malvasia."
+    }
+  ],
+  "meaning": null,
+  "closing": "Follow one wall until the slope takes it out of sight.",
+  "related": [
+    {
+      "id": "MD000433",
+      "why": "Stone laid without mortar again, this time in walls up to 11 meters high."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The wine of the Serra de Tramuntana (Consell de Mallorca)",
+      "url": "https://serradetramuntana.net/en/-/el-vi-de-la-serra"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Dry Stone",
+      "publisher": "Serra de Tramuntana, Consell de Mallorca",
+      "url": "https://www.serradetramuntana.net/en/-/pedra-en-sec",
+      "accessed": "2026-12-29",
+      "supports": "Body: dry-stone walls, without mortar; terraces as steps made to win farmland"
+    },
+    {
+      "title": "Dry Stone",
+      "publisher": "Serra de Tramuntana, Consell de Mallorca",
+      "url": "https://www.serradetramuntana.net/en/-/pedra-en-sec",
+      "accessed": "2026-12-29",
+      "supports": "Body: narrow plots on steep slopes; trees"
+    },
+    {
+      "title": "Dry stone structures (Barranc de Biniaraix leaflet)",
+      "publisher": "Govern de les Illes Balears",
+      "url": "https://www.caib.es/sites/espaisnaturalsprotegits/f/488037",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: dry-stone walls make level ground on steep mountainsides"
+    },
+    {
+      "title": "The wine terraces of Banyalbufar",
+      "publisher": "European Cultural Landscapes (geschichte-doku.de)",
+      "url": "https://www.geschichte-doku.de/archiv/banyalbufar.php?lang=en",
+      "accessed": "2026-12-29",
+      "supports": "Body, The vine: crops on Banyalbufar’s terraces, Malvasia among them"
+    },
+    {
+      "title": "Wine (El vi de la Serra)",
+      "publisher": "Serra de Tramuntana, Consell de Mallorca",
+      "url": "https://serradetramuntana.net/en/-/el-vi-de-la-serra",
+      "accessed": "2026-12-29",
+      "supports": "The vine: said to have been drunk by royal families"
+    },
+    {
+      "title": "Wine (El vi de la Serra)",
+      "publisher": "Serra de Tramuntana, Consell de Mallorca",
+      "url": "https://serradetramuntana.net/en/-/el-vi-de-la-serra",
+      "accessed": "2026-12-29",
+      "supports": "The vine: phylloxera reached Mallorca in 1891"
+    },
+    {
+      "title": "Wine (El vi de la Serra)",
+      "publisher": "Serra de Tramuntana, Consell de Mallorca",
+      "url": "https://serradetramuntana.net/en/-/el-vi-de-la-serra",
+      "accessed": "2026-12-29",
+      "supports": "The vine: one vine left in 1995"
+    },
+    {
+      "title": "In kleinem Bergdorf auf Mallorca: Wie eine Weinsorte wieder auftaucht",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2021/04/25/88007/kleinem-bergdorf-auf-mallorca-wie-eine-weinsorte-wieder-auftaucht.html",
+      "accessed": "2026-12-29",
+      "supports": "The vine: an insect that destroyed the vines on Banyalbufar’s terraces"
+    },
+    {
+      "title": "In kleinem Bergdorf auf Mallorca: Wie eine Weinsorte wieder auftaucht",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2021/04/25/88007/kleinem-bergdorf-auf-mallorca-wie-eine-weinsorte-wieder-auftaucht.html",
+      "accessed": "2026-12-29",
+      "supports": "The vine: another account, of old hidden vines (plural)"
+    },
+    {
+      "title": "Wein an der Nordküste: Banyalbufars altes Gold (Eva Carolin Ulmer)",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2020/04/12/78475/das-alte-gold-von-banyalbufar-weinguter-mit-malvasia-cooperativa-malvasia-banyalbufar-bodega-son-vives-bodega-can-pico-bodega-tomeu-isern.html",
+      "accessed": "2026-12-29",
+      "supports": "The vine: tomatoes instead"
+    },
+    {
+      "title": "Wein an der Nordküste: Banyalbufars altes Gold (Eva Carolin Ulmer)",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2020/04/12/78475/das-alte-gold-von-banyalbufar-weinguter-mit-malvasia-cooperativa-malvasia-banyalbufar-bodega-son-vives-bodega-can-pico-bodega-tomeu-isern.html",
+      "accessed": "2026-12-29",
+      "supports": "Beyond the sap: the 1980s plan"
+    },
+    {
+      "title": "Wein an der Nordküste: Banyalbufars altes Gold (Eva Carolin Ulmer)",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2020/04/12/78475/das-alte-gold-von-banyalbufar-weinguter-mit-malvasia-cooperativa-malvasia-banyalbufar-bodega-son-vives-bodega-can-pico-bodega-tomeu-isern.html",
+      "accessed": "2026-12-29",
+      "supports": "Beyond the sap: every vine died; three viruses"
+    },
+    {
+      "title": "Wein an der Nordküste: Banyalbufars altes Gold (Eva Carolin Ulmer)",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2020/04/12/78475/das-alte-gold-von-banyalbufar-weinguter-mit-malvasia-cooperativa-malvasia-banyalbufar-bodega-son-vives-bodega-can-pico-bodega-tomeu-isern.html",
+      "accessed": "2026-12-29",
+      "supports": "Beyond the sap: viruses can’t be cured (Medrano)"
+    },
+    {
+      "title": "Wein an der Nordküste: Banyalbufars altes Gold (Eva Carolin Ulmer)",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2020/04/12/78475/das-alte-gold-von-banyalbufar-weinguter-mit-malvasia-cooperativa-malvasia-banyalbufar-bodega-son-vives-bodega-can-pico-bodega-tomeu-isern.html",
+      "accessed": "2026-12-29",
+      "supports": "Beyond the sap: tissue near the bud that the sap doesn’t reach, used by Medrano"
+    },
+    {
+      "title": "HTS-Based Monitoring of the Efficiency of Somatic Embryogenesis and Meristem Cultures Used for Virus Elimination in Grapevine (Turcsan et al., 2020)",
+      "publisher": "Plants (Basel), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7765609/",
+      "accessed": "2026-12-29",
+      "supports": "Beyond the sap: viruses usually, not always, stay out of that tissue"
+    },
+    {
+      "title": "El profesor que recuperó la malvasía de Banyalbufar se jubila y construye su propia bodega (Elena Ballestero)",
+      "publisher": "Ultima Hora",
+      "url": "https://www.ultimahora.es/noticias/local/2024/10/01/2249739/vino-mallorca-profesor-recupero-malvasia-banyalbufar-jubila-construye-propia-bodega.html",
+      "accessed": "2026-12-29",
+      "supports": "Beyond the sap: Medrano’s words"
+    },
+    {
+      "title": "Wein an der Nordküste: Banyalbufars altes Gold (Eva Carolin Ulmer)",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2020/04/12/78475/das-alte-gold-von-banyalbufar-weinguter-mit-malvasia-cooperativa-malvasia-banyalbufar-bodega-son-vives-bodega-can-pico-bodega-tomeu-isern.html",
+      "accessed": "2026-12-29",
+      "supports": "Room again: weeds, then tended terraces"
+    },
+    {
+      "title": "Wein an der Nordküste: Banyalbufars altes Gold (Eva Carolin Ulmer)",
+      "publisher": "Mallorca Magazin",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2020/04/12/78475/das-alte-gold-von-banyalbufar-weinguter-mit-malvasia-cooperativa-malvasia-banyalbufar-bodega-son-vives-bodega-can-pico-bodega-tomeu-isern.html",
+      "accessed": "2026-12-29",
+      "supports": "Room again: over 50 terraces, a hectare and a half, hardly reachable by tractor"
+    },
+    {
+      "title": "Dissolució de la societat cooperativa “Sa Malvasia de Banyalbufar”",
+      "publisher": "Butlletí Oficial de les Illes Balears, no. 156",
+      "url": "https://intranet.caib.es/eboibfront/pdf/ca/2025/156/1206253",
+      "accessed": "2026-12-29",
+      "supports": "Room again: the cooperative dissolved, 3 November 2025"
+    },
+    {
+      "title": "La Malvasía de Banyalbufar regresa a las ‘marjades’ de Son Bunyola (Lola Olmo)",
+      "publisher": "Ultima Hora",
+      "url": "https://www.ultimahora.es/xaloc/gastronomia/2026/04/16/2610843/malvasia-banyalbufar-regresa-marjades-son-bunyola.html",
+      "accessed": "2026-12-29",
+      "supports": "Room again: planted 2022–25 on narrow terraces by the sea"
+    },
+    {
+      "title": "La Malvasía de Banyalbufar regresa a las ‘marjades’ de Son Bunyola (Lola Olmo)",
+      "publisher": "Ultima Hora",
+      "url": "https://www.ultimahora.es/xaloc/gastronomia/2026/04/16/2610843/malvasia-banyalbufar-regresa-marjades-son-bunyola.html",
+      "accessed": "2026-12-29",
+      "supports": "Room again: an estate, and its first harvest since replanting"
+    },
+    {
+      "title": "La Malvasía de Banyalbufar regresa a las ‘marjades’ de Son Bunyola (Lola Olmo)",
+      "publisher": "Ultima Hora",
+      "url": "https://www.ultimahora.es/xaloc/gastronomia/2026/04/16/2610843/malvasia-banyalbufar-regresa-marjades-son-bunyola.html",
+      "accessed": "2026-12-29",
+      "supports": "Room again: first harvest, summer 2025, 2,300 kg"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000216.jpg",
+    "render": "original",
+    "description": "Hillside terraces at Banyalbufar in Mallorca’s Serra de Tramuntana.",
+    "creator": "Christoph Strässler",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Terraces_at_Banyalbufar.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Terraces_at_Banyalbufar.jpg",
+    "license": "CC BY-SA 2.0",
+    "credit": "Christoph Strässler / Wikimedia Commons, CC BY-SA 2.0",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
+    "restrictions": "Attribution and share-alike on adapted copies if redistributed",
+    "sha256": "92e1658bc3a919984cda3bcbcd04d133bf893165af12b1693b7f4d7ed1a44a08",
+    "bytes": 865552,
+    "width": 2000,
+    "height": 1125
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000216-drawing.svg",
+    "description": "A cross-section of three dry-stone terraces on a slope."
+  },
+  "revision": 3
+}

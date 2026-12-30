@@ -1,0 +1,356 @@
+{
+  "id": "MD000832",
+  "subject": {
+    "title": "Eiffel Tower — France",
+    "canon_ref": "canon.txt:827 57.\tEiffel Tower — France"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "1887–89",
+    "kind": "built",
+    "start": 1887,
+    "end": 1889,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "When Eiffel first saw his tower, he wasn’t interested.",
+  "turn": "Others called it useless. What could a 300-metre tower be for?",
+  "body": "The Eiffel Tower began in 1884 as a sketch by two of Gustave Eiffel’s engineers. He came round once the architect Stephen Sauvestre had dressed it up, built it for the 1889 World’s Fair, and had the use of it for twenty years. What saved it after that was radio.",
+  "story": [
+    {
+      "label": "The pylon",
+      "text": "Paris, the evening of 6 June 1884. At his table at home, the engineer Maurice Koechlin sketches a 300-metre pylon, an idea he and Émile Nouguier have had for the coming fair.\n\nBeside it, to show the height, he stacks Notre-Dame, the Statue of Liberty and the Arc de Triomphe. Eiffel, he later wrote, “had no inclination to take an interest in it”. But he let them carry on.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000832-b1.jpg",
+        "description": "Koechlin’s first drawing, dated Paris, 6 June 1884: a bare lattice pylon with six levels. At the right, stacked in pencil from the ground up, are Notre-Dame, the Statue of Liberty, a column, the Arc de Triomphe, two more monuments and a townhouse.",
+        "creator": "Maurice Koechlin (with Émile Nouguier)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Maurice_koechlin_pylone.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Maurice_koechlin_pylone.jpg",
+        "license": "Public domain",
+        "credit": "Maurice Koechlin, 1884, via Wikimedia Commons (public domain)",
+        "accessed": "2026-12-29",
+        "modifications": "none (750 × 1086 is the largest on the page)",
+        "restrictions": null,
+        "sha256": "2b5eff1f4140ee0ccb3f902c99fed980d6b3c237c0c9c1ccd6b4c6210c8e03d5",
+        "width": 750,
+        "height": 1086,
+        "bytes": 116984
+      }
+    },
+    {
+      "label": "Useless",
+      "text": "February 1887. Writers, painters and architects, Guy de Maupassant among them, publish a protest against the “useless and monstrous” tower, its shadow an ink stain on Paris for twenty years.\n\nEiffel defended its beauty first: its curves answered the wind. As for usefulness, he said, scientists were the true judges. He promised them astronomy, weather and physics. In wartime, it could keep Paris in touch with the rest of France."
+    },
+    {
+      "label": "The antenna",
+      "text": "1903. Six years are left on Eiffel’s contract, and he is still looking to save his tower. He offers it to Captain Gustave Ferrié, who is studying wireless for the army, and helps to pay.\n\nIn 1904 it becomes the army’s official wireless station. On 1 January 1910 the city renews the contract. Radio, writes the historian Michel Amoudry, was the deciding factor, or at least a major one.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000832-b3.jpg",
+        "description": "An anonymous French drawing of about 1914. Six long antenna wires run from the tower’s top to anchors on the Champ de Mars, with a lead dropping into an underground wireless station.",
+        "creator": "Unknown artist, c. 1914; scanned by F1jmm",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Antenne_tour_Eiffel_1914.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Antenne_tour_Eiffel_1914.jpg",
+        "license": "Public domain (anonymous work, copyright expired)",
+        "credit": "Unknown artist, c. 1914, via Wikimedia Commons (public domain)",
+        "accessed": "2026-12-29",
+        "modifications": "none",
+        "restrictions": null,
+        "sha256": "139ac93226e08b66c596a6a30096772b8fa0ed222601bfcdc198c3bcf5908fc4",
+        "width": 1162,
+        "height": 1181,
+        "bytes": 1059962
+      }
+    },
+    {
+      "label": "Porte Maillot",
+      "text": "Late August 1914. The Germans are closing on Paris, and the tower is picking up their radio messages. The louder the signal, the nearer the enemy.\n\nAmoudry tells what came next. “But they’re at the Porte Maillot!” Ferrié cried, naming a gate of Paris. They were nearly 25 kilometres away. From 2 September, the wireless bureau noticed two German armies sliding south-east. The Battle of the Marne followed."
+    }
+  ],
+  "closing": "In 1889, was the tower useless, or only early?",
+  "related": [
+    {
+      "id": "MD000141",
+      "why": "In the first sketch of the tower, she stands on the roof of Notre-Dame."
+    },
+    {
+      "id": "MD000655",
+      "why": "The invention that gave the tower its job."
+    },
+    {
+      "id": "MD000484",
+      "why": "The bottom of the stack in Koechlin’s sketch, and one of the monuments the protesters feared for."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "The priest who took a radiation meter up the tower (Scientific American)",
+      "url": "https://www.scientificamerican.com/blog/guest-blog/paris-city-of-lights-and-cosmic-rays/"
+    },
+    {
+      "kind": "read",
+      "title": "Eiffel’s own account of his tower, 1889 (Smithsonian report, p. 729)",
+      "url": "https://archive.org/stream/annualreportofbo1889smit/annualreportofbo1889smit_djvu.txt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Swiss ‘magician of iron’ (Helmut Stalder, 2025)",
+      "publisher": "Swiss National Museum",
+      "url": "https://blog.nationalmuseum.ch/en/2025/01/the-swiss-magician-of-iron/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body and The pylon: Eiffel’s first reaction, in Koechlin’s words; he let them continue"
+    },
+    {
+      "title": "The Swiss ‘magician of iron’ (Helmut Stalder, 2025)",
+      "publisher": "Swiss National Museum",
+      "url": "https://blog.nationalmuseum.ch/en/2025/01/the-swiss-magician-of-iron/",
+      "accessed": "2026-12-29",
+      "supports": "The pylon: he let them carry on"
+    },
+    {
+      "title": "The Swiss ‘magician of iron’ (Helmut Stalder, 2025)",
+      "publisher": "Swiss National Museum",
+      "url": "https://blog.nationalmuseum.ch/en/2025/01/the-swiss-magician-of-iron/",
+      "accessed": "2026-12-29",
+      "supports": "The pylon: the evening, the table at home, the 300-metre pylon"
+    },
+    {
+      "title": "The Swiss ‘magician of iron’ (Helmut Stalder, 2025)",
+      "publisher": "Swiss National Museum",
+      "url": "https://blog.nationalmuseum.ch/en/2025/01/the-swiss-magician-of-iron/",
+      "accessed": "2026-12-29",
+      "supports": "The pylon: the monuments stacked beside it"
+    },
+    {
+      "title": "Maurice Koechlin, the engineer without whom the Tower would not exist",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/news/history-and-culture/maurice-koechlin-engineer-without-whom-tower-would-not-exist",
+      "accessed": "2026-12-29",
+      "supports": "The pylon: an idea of Koechlin and Nouguier for the coming fair"
+    },
+    {
+      "title": "Maurice Koechlin, the engineer without whom the Tower would not exist",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/news/history-and-culture/maurice-koechlin-engineer-without-whom-tower-would-not-exist",
+      "accessed": "2026-12-29",
+      "supports": "Body: Sauvestre made it more attractive, and Eiffel was won over"
+    },
+    {
+      "title": "Maurice Koechlin, the engineer without whom the Tower would not exist",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/news/history-and-culture/maurice-koechlin-engineer-without-whom-tower-would-not-exist",
+      "accessed": "2026-12-29",
+      "supports": "Body: Eiffel convinced when the reworked project was shown to him"
+    },
+    {
+      "title": "Maurice Koechlin, the engineer without whom the Tower would not exist",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/news/history-and-culture/maurice-koechlin-engineer-without-whom-tower-would-not-exist",
+      "accessed": "2026-12-29",
+      "supports": "Body and date: adopted and built for the 1889 fair"
+    },
+    {
+      "title": "Maurice Koechlin, the engineer without whom the Tower would not exist",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/news/history-and-culture/maurice-koechlin-engineer-without-whom-tower-would-not-exist",
+      "accessed": "2026-12-29",
+      "supports": "Date: built 1887–89"
+    },
+    {
+      "title": "The Eiffel Tower (Gustave Eiffel, 1889), in the Smithsonian annual report for 1889",
+      "publisher": "Smithsonian Institution, via Internet Archive",
+      "url": "https://archive.org/stream/annualreportofbo1889smit/annualreportofbo1889smit_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Body: Eiffel’s own credit to Nouguier, Koechlin and Sauvestre for the first plans"
+    },
+    {
+      "title": "La tour Eiffel en 1900 (Gustave Eiffel, 1902)",
+      "publisher": "Masson, via Internet Archive",
+      "url": "https://archive.org/stream/latoureiffelen1900eiff/latoureiffelen1900eiff_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Body: he had the use of the tower for twenty years from 1 January 1890"
+    },
+    {
+      "title": "La tour Eiffel en 1900 (Gustave Eiffel, 1902)",
+      "publisher": "Masson, via Internet Archive",
+      "url": "https://archive.org/stream/latoureiffelen1900eiff/latoureiffelen1900eiff_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Body: then it went to the city"
+    },
+    {
+      "title": "Protestation des artistes contre la tour de M. Eiffel, Le Temps, 14 February 1887",
+      "publisher": "Wikisource (transcription of Le Temps)",
+      "url": "https://fr.wikisource.org/wiki/Protestation_des_artistes_contre_la_tour_de_M._Eiffel_du_14_f%C3%A9vrier_1887",
+      "accessed": "2026-12-29",
+      "supports": "Useless: who protested"
+    },
+    {
+      "title": "Protestation des artistes contre la tour de M. Eiffel, Le Temps, 14 February 1887",
+      "publisher": "Wikisource (transcription of Le Temps)",
+      "url": "https://fr.wikisource.org/wiki/Protestation_des_artistes_contre_la_tour_de_M._Eiffel_du_14_f%C3%A9vrier_1887",
+      "accessed": "2026-12-29",
+      "supports": "Turn and Useless: “useless and monstrous”"
+    },
+    {
+      "title": "Protestation des artistes contre la tour de M. Eiffel, Le Temps, 14 February 1887",
+      "publisher": "Wikisource (transcription of Le Temps)",
+      "url": "https://fr.wikisource.org/wiki/Protestation_des_artistes_contre_la_tour_de_M._Eiffel_du_14_f%C3%A9vrier_1887",
+      "accessed": "2026-12-29",
+      "supports": "Useless: over the whole city, for twenty years"
+    },
+    {
+      "title": "Protestation des artistes contre la tour de M. Eiffel, Le Temps, 14 February 1887",
+      "publisher": "Wikisource (transcription of Le Temps)",
+      "url": "https://fr.wikisource.org/wiki/Protestation_des_artistes_contre_la_tour_de_M._Eiffel_du_14_f%C3%A9vrier_1887",
+      "accessed": "2026-12-29",
+      "supports": "Useless: the shadow like an ink stain"
+    },
+    {
+      "title": "Protestation des artistes contre la tour de M. Eiffel, Le Temps, 14 February 1887",
+      "publisher": "Wikisource (transcription of Le Temps)",
+      "url": "https://fr.wikisource.org/wiki/Protestation_des_artistes_contre_la_tour_de_M._Eiffel_du_14_f%C3%A9vrier_1887",
+      "accessed": "2026-12-29",
+      "supports": "Useless: Maupassant signed"
+    },
+    {
+      "title": "La tour Eiffel en 1900 (Gustave Eiffel, 1902)",
+      "publisher": "Masson, via Internet Archive",
+      "url": "https://archive.org/stream/latoureiffelen1900eiff/latoureiffelen1900eiff_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Useless: scientists as the true judges of usefulness"
+    },
+    {
+      "title": "La tour Eiffel en 1900 (Gustave Eiffel, 1902)",
+      "publisher": "Masson, via Internet Archive",
+      "url": "https://archive.org/stream/latoureiffelen1900eiff/latoureiffelen1900eiff_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Useless: curves set by calculation, giving an impression of strength and beauty"
+    },
+    {
+      "title": "La tour Eiffel en 1900 (Gustave Eiffel, 1902)",
+      "publisher": "Masson, via Internet Archive",
+      "url": "https://archive.org/stream/latoureiffelen1900eiff/latoureiffelen1900eiff_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Useless: a wartime link with the rest of France"
+    },
+    {
+      "title": "The Eiffel Tower Laboratory",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science",
+      "accessed": "2026-12-29",
+      "supports": "Useless: the uses he listed"
+    },
+    {
+      "title": "The Eiffel Tower Laboratory",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science",
+      "accessed": "2026-12-29",
+      "supports": "Body and The antenna: radio saved it"
+    },
+    {
+      "title": "The Eiffel Tower Laboratory",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science",
+      "accessed": "2026-12-29",
+      "supports": "The antenna: 1903, six years left, still looking for a way to save it"
+    },
+    {
+      "title": "The Eiffel Tower Laboratory",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science",
+      "accessed": "2026-12-29",
+      "supports": "The antenna: the offer to Ferrié"
+    },
+    {
+      "title": "The Eiffel Tower Laboratory",
+      "publisher": "Official Eiffel Tower website",
+      "url": "https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science",
+      "accessed": "2026-12-29",
+      "supports": "The antenna: the renewal"
+    },
+    {
+      "title": "Le Général Ferrié (1868-1932), un soldat au service de la radioélectricité (Michel Amoudry, 2011)",
+      "publisher": "Bulletin de la Sabix, OpenEdition Journals",
+      "url": "https://journals.openedition.org/sabix/1003",
+      "accessed": "2026-12-29",
+      "supports": "The antenna: Eiffel’s permission and money"
+    },
+    {
+      "title": "Le Général Ferrié (1868-1932), un soldat au service de la radioélectricité (Michel Amoudry, 2011)",
+      "publisher": "Bulletin de la Sabix, OpenEdition Journals",
+      "url": "https://journals.openedition.org/sabix/1003",
+      "accessed": "2026-12-29",
+      "supports": "The antenna: the army’s official station"
+    },
+    {
+      "title": "Le Général Ferrié (1868-1932), un soldat au service de la radioélectricité (Michel Amoudry, 2011)",
+      "publisher": "Bulletin de la Sabix, OpenEdition Journals",
+      "url": "https://journals.openedition.org/sabix/1003",
+      "accessed": "2026-12-29",
+      "supports": "The antenna: how much radio weighed in the decision to keep the tower"
+    },
+    {
+      "title": "Le Général Ferrié (1868-1932), un soldat au service de la radioélectricité (Michel Amoudry, 2011)",
+      "publisher": "Bulletin de la Sabix, OpenEdition Journals",
+      "url": "https://journals.openedition.org/sabix/1003",
+      "accessed": "2026-12-29",
+      "supports": "Porte Maillot: intercepts, loudness and Ferrié’s cry"
+    },
+    {
+      "title": "Le Général Ferrié (1868-1932), un soldat au service de la radioélectricité (Michel Amoudry, 2011)",
+      "publisher": "Bulletin de la Sabix, OpenEdition Journals",
+      "url": "https://journals.openedition.org/sabix/1003",
+      "accessed": "2026-12-29",
+      "supports": "Porte Maillot: the turn south-east"
+    },
+    {
+      "title": "Le Général Ferrié (1868-1932), un soldat au service de la radioélectricité (Michel Amoudry, 2011)",
+      "publisher": "Bulletin de la Sabix, OpenEdition Journals",
+      "url": "https://journals.openedition.org/sabix/1003",
+      "accessed": "2026-12-29",
+      "supports": "Porte Maillot: the Battle of the Marne followed"
+    },
+    {
+      "title": "La tour Eiffel en 1900 (Gustave Eiffel, 1902)",
+      "publisher": "Masson, via Internet Archive",
+      "url": "https://archive.org/stream/latoureiffelen1900eiff/latoureiffelen1900eiff_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Useless: the wind came first in the design"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000832.jpg",
+    "render": "original",
+    "description": "The Eiffel Tower during the Paris Exposition of 1889, looking toward the Trocadéro Palace, which shows through its arch. The original first-floor arcade is still in place.",
+    "creator": "Unknown photographer; Library of Congress Prints and Photographs Division",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_looking_toward_Trocad%C3%A9ro_Palace,_Paris_Exposition,_1889.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Eiffel_Tower%2C_looking_toward_Trocad%C3%A9ro_Palace%2C_Paris_Exposition%2C_1889.jpg",
+    "license": "Public domain",
+    "credit": "Library of Congress, cph.3f03714, via Wikimedia Commons (public domain)",
+    "accessed": "2026-12-29",
+    "modifications": "downscaled to 2400 px high with sips; no crop",
+    "restrictions": null,
+    "sha256": "d66a7aca45bad7e25a1e0dd67bc2df59fa11dd0d22f598a8276b69d7ad04eb78",
+    "bytes": 1136557,
+    "width": 1954,
+    "height": 2400
+  },
+  "drawing": {
+    "file": "MD000832-drawing.svg",
+    "description": "A simplified Eiffel Tower as a radio mast: signal arcs at its tip and antenna wires running down to the ground."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

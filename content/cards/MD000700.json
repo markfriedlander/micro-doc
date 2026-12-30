@@ -1,0 +1,349 @@
+{
+  "id": "MD000700",
+  "subject": {
+    "title": "The Tesseract (the fourth dimension)",
+    "canon_ref": "commissioned:other-minds-constellation:2026-12-27"
+  },
+  "kind": "idea",
+  "category": "Science",
+  "date": {
+    "display": "named 1888",
+    "kind": "published",
+    "start": 1888,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Push a cube in a direction no one can point to.",
+  "turn": "Can a mind at home in three dimensions learn to see a fourth?",
+  "body": "A tesseract is to a cube what a cube is to a square: the same step, taken once more, into a fourth dimension of space. Charles Howard Hinton, whose 1888 book gave it the name, believed a mind could learn to picture it. One teenager he taught apparently managed.",
+  "story": [
+    {
+      "label": "One more step",
+      "text": "Slide a point and it leaves a line. Slide the line sideways: a square. Lift the square: a cube. Now move the cube at right angles to all of those: a direction in space, not time, and one you can’t point to.\n\nYou can still count the result. Corners double at each step: 2, 4, 8, 16. A cube is bounded by six squares, a tesseract by eight cubes."
+    },
+    {
+      "label": "Cube in a cube",
+      "text": "Look straight into a wire cube and you see a square inside a square. The small one is only farther away. Seen the same way, writes the mathematician Thomas Banchoff, a tesseract would look like a cube inside a cube.\n\nThe small cube is really as big as the large one, but farther off, in the direction you can’t point to. The six lopsided blocks between are perfect cubes too.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000700-b2.svg",
+        "description": "Left, a wire cube seen head-on: a small square inside a large one, corners joined. Right, a tesseract seen the same way: a small cube inside a large one, corners joined. Labelled SEEN HEAD-ON."
+      }
+    },
+    {
+      "label": "Unfolded",
+      "text": "Cut open a cardboard cube and it can lie flat as a cross of six squares. A tesseract would open into a solid cross of eight cubes. Salvador Dalí painted that cross in 1954, with Christ before it.\n\nCreatures in a flat world, like those of [Flatland](MD000699), could cut out the six squares but never fold them up. We are in the same position with the eight cubes.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000700-b3.svg",
+        "description": "Left, a cube unfolded into a flat cross of six squares. Right, a tesseract unfolded into a solid cross of eight cubes, one of them hidden inside. Labelled UNFOLDED."
+      }
+    },
+    {
+      "label": "Hinton’s cubes",
+      "text": "Hinton, a schoolmaster, thought the picture would come with practice. By his own account he memorized a block of 46,656 one-inch cubes, each with its own Latin name, to build solid shapes in his head. Then he colored cubes to stand for slices of a tesseract.\n\nIn 1888 he called the problem “completely solved.” A mind could conceive of four dimensions, he wrote, as adequately as of three."
+    },
+    {
+      "label": "Alicia",
+      "text": "Years earlier he tried his cubes on the younger daughters of the logician George Boole. Ethel found them a bore. Alicia, about eighteen and never formally schooled, was inspired. She rediscovered all six convex regular shapes four dimensions allow, and built their cross-sections in cardboard.\n\nThe University of Groningen, which gave her an honorary doctorate in 1914, still has models. We cannot see such shapes, its museum says. She could."
+    }
+  ],
+  "meaning": "In his 1904 book Hinton was more careful about this inner sight: “as may very well be, I am mistaken.” Perhaps Alicia saw a tesseract. Perhaps she knew it so well that the difference stopped mattering.",
+  "closing": "What could she have shown you to prove that she really saw it?",
+  "related": [
+    {
+      "id": "MD000699",
+      "why": "The story of a square who has to be thrown out of his world before he believes in a third dimension."
+    },
+    {
+      "id": "MD000702",
+      "why": "Another case of knowing all the facts and still asking what it is like from the inside."
+    },
+    {
+      "id": "MD000177",
+      "why": "The geometry Alicia Boole worked with: she traced her four-dimensional sections using only Euclid’s constructions."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "other-minds",
+      "name": "Other minds"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Notes on the Fourth Dimension, by Jon Crabb",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/notes-on-the-fourth-dimension/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: his 1888 book gave it the name"
+    },
+    {
+      "title": "A New Era of Thought (1888), by Charles Howard Hinton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/60607/pg60607-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover, One more step: a cube moved in a new direction"
+    },
+    {
+      "title": "A New Era of Thought (1888), by Charles Howard Hinton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/60607/pg60607-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Cover, Hinton’s cubes: “completely solved,” and as adequate as three dimensions"
+    },
+    {
+      "title": "Notes on the Fourth Dimension, by Jon Crabb",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/notes-on-the-fourth-dimension/",
+      "accessed": "2026-12-27",
+      "supports": "One more step: a direction in space, not time"
+    },
+    {
+      "title": "Beyond the Third Dimension: Counting the Edges of Higher-Dimensional Cubes, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter4/section05.html",
+      "accessed": "2026-12-27",
+      "supports": "One more step: point, line, square, cube"
+    },
+    {
+      "title": "Beyond the Third Dimension: Counting the Edges of Higher-Dimensional Cubes, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter4/section05.html",
+      "accessed": "2026-12-27",
+      "supports": "One more step: corners double"
+    },
+    {
+      "title": "Tesseract",
+      "publisher": "Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/Tesseract.html",
+      "accessed": "2026-12-27",
+      "supports": "One more step: 16 corners, 8 cubes"
+    },
+    {
+      "title": "Beyond the Third Dimension: Perspective Views of the Hypercube, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter6/section02.html",
+      "accessed": "2026-12-27",
+      "supports": "Cube in a cube: how it looks head-on"
+    },
+    {
+      "title": "Beyond the Third Dimension: Perspective Views of the Hypercube, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter6/section02.html",
+      "accessed": "2026-12-27",
+      "supports": "Cube in a cube: the small one is farther away"
+    },
+    {
+      "title": "Beyond the Third Dimension: Perspective Views of the Hypercube, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter6/section02.html",
+      "accessed": "2026-12-27",
+      "supports": "Cube in a cube: the six blocks between"
+    },
+    {
+      "title": "Beyond the Third Dimension: Fold-Out Patterns in Different Dimensions, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter5/section10.html",
+      "accessed": "2026-12-27",
+      "supports": "Unfolded: the cube’s flat cross"
+    },
+    {
+      "title": "Beyond the Third Dimension: Fold-Out Patterns in Different Dimensions, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter5/section10.html",
+      "accessed": "2026-12-27",
+      "supports": "Unfolded: the tesseract’s eight cubes"
+    },
+    {
+      "title": "Beyond the Third Dimension: Fold-Out Patterns in Different Dimensions, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter5/section10.html",
+      "accessed": "2026-12-27",
+      "supports": "Unfolded: Dalí’s painting"
+    },
+    {
+      "title": "Beyond the Third Dimension: Fold-Out Patterns in Different Dimensions, by Thomas F. Banchoff",
+      "publisher": "Brown University",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter5/section10.html",
+      "accessed": "2026-12-27",
+      "supports": "Unfolded: Flatlanders could not finish the cube, nor we the tesseract"
+    },
+    {
+      "title": "Introduction to Speculations on the Fourth Dimension: Selected Writings of Charles H. Hinton, by Rudy Rucker",
+      "publisher": "rudyrucker.com",
+      "url": "https://www.rudyrucker.com/pdf/rucker_charles_hinton_intro.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Hinton’s cubes: a schoolmaster"
+    },
+    {
+      "title": "Scientific Romances (First Series), by C. H. Hinton: Casting Out the Self",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/49289/pg49289-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Hinton’s cubes: he memorized a block of one-inch cubes"
+    },
+    {
+      "title": "Scientific Romances (First Series), by C. H. Hinton: Casting Out the Self",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/49289/pg49289-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Hinton’s cubes: a name for every cube"
+    },
+    {
+      "title": "Introduction to Speculations on the Fourth Dimension: Selected Writings of Charles H. Hinton, by Rudy Rucker",
+      "publisher": "rudyrucker.com",
+      "url": "https://www.rudyrucker.com/pdf/rucker_charles_hinton_intro.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Hinton’s cubes: 46,656, with Latin names"
+    },
+    {
+      "title": "Introduction to Speculations on the Fourth Dimension: Selected Writings of Charles H. Hinton, by Rudy Rucker",
+      "publisher": "rudyrucker.com",
+      "url": "https://www.rudyrucker.com/pdf/rucker_charles_hinton_intro.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Hinton’s cubes: colored cubes for slices of a tesseract"
+    },
+    {
+      "title": "Alicia Boole Stott (1860–1940)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Stott/",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: the cubes, Ethel’s boredom, Alicia’s gift"
+    },
+    {
+      "title": "Alicia Boole Stott (1860–1940)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Stott/",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: no formal education, introduced to the cubes by Hinton"
+    },
+    {
+      "title": "Alicia Boole Stott (1860–1940)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Stott/",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: daughter of George Boole"
+    },
+    {
+      "title": "Alicia Boole Stott (1860–1940)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Stott/",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: exactly six regular shapes"
+    },
+    {
+      "title": "Regular Polytope",
+      "publisher": "Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/RegularPolytope.html",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: the six are the convex ones (star figures would add more)"
+    },
+    {
+      "title": "The Princess of Polytopia: Alicia Boole Stott and the 120-cell",
+      "publisher": "Stony Brook University, Department of Mathematics",
+      "url": "https://www.math.stonybrook.edu/~tony/whatsnew/oct06/boole.html",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: she worked them out and modelled their sections in cardboard"
+    },
+    {
+      "title": "Ludwig Schläfli (1814–1895)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Schlafli/",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: rediscovered, because Schläfli had already proved there are six"
+    },
+    {
+      "title": "Alicia Boole Stott (1860–1940)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Stott/",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: honorary doctorate, 1914"
+    },
+    {
+      "title": "The Princess of Polytopia: Alicia Boole Stott and the 120-cell",
+      "publisher": "Stony Brook University, Department of Mathematics",
+      "url": "https://www.math.stonybrook.edu/~tony/whatsnew/oct06/boole.html",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: Groningen still has her models"
+    },
+    {
+      "title": "Tinkering with dimensions",
+      "publisher": "University Museum, University of Groningen",
+      "url": "https://www.rug.nl/university-museum/collections/collection-stories/knutselen-met-dimensies?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "Alicia: we cannot see such shapes; she could"
+    },
+    {
+      "title": "Notes on the Fourth Dimension, by Jon Crabb",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/notes-on-the-fourth-dimension/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: The Fourth Dimension, 1904"
+    },
+    {
+      "title": "The Fourth Dimension, by C. Howard Hinton",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67153/pg67153-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: Hinton’s later caution"
+    },
+    {
+      "title": "Alicia Boole Stott (1860–1940)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Stott/",
+      "accessed": "2026-12-27",
+      "supports": "Related, Euclid: her method"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Princess of Polytopia: Alicia’s models, slice by slice (Stony Brook)",
+      "url": "https://www.math.stonybrook.edu/~tony/whatsnew/oct06/boole.html"
+    },
+    {
+      "kind": "read",
+      "title": "Beyond the Third Dimension, by Thomas Banchoff (the whole book, Brown University)",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3d/"
+    },
+    {
+      "kind": "see",
+      "title": "Dalí’s Corpus Hypercubus and the unfolded tesseract (Scientific American)",
+      "url": "https://www.scientificamerican.com/blog/observations/salvador-dali-and-the-hypercube/"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000700.jpg",
+    "render": "original",
+    "description": "“Views of the Tessaract”: twelve colored cubes from the front of Hinton’s 1904 book The Fourth Dimension, each one a different face or slice of the same four-dimensional shape.",
+    "creator": "Charles Howard Hinton",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hinton-1904-Views_of_the_Tessaract-aka_Tesseract.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Hinton-1904-Views_of_the_Tessaract-aka_Tesseract.jpg",
+    "license": "Public domain",
+    "credit": "Charles Howard Hinton, The Fourth Dimension (1904); public domain, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Turned upright (the file relied on a rotation tag) and re-saved as JPEG at the same size; no crop.",
+    "restrictions": null,
+    "sha256": "b1ecf074e6718bbf64a3673cc56eedc51cf3736d621223d1c7ff891d78e1a380",
+    "bytes": 274193,
+    "width": 1101,
+    "height": 1282
+  },
+  "drawing": {
+    "file": "MD000700-drawing.svg",
+    "description": "Five shapes in a row, each the last one pushed in a new direction: a point, a line, a square, a cube, and two cubes with their corners joined. Labelled ONE MORE STEP."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

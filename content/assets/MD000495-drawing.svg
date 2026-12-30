@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 12v44"/>
+    <path d="M96 56h8v6h-8z" stroke-width="1"/>
+    <path d="M100 62v8c0 12-16 14-18 2 0-4 3-6 6-6"/>
+    <path d="M20 96h56M124 96h56"/>
+    <path d="M28 96v24M48 96v24M68 96v24M132 96v24M152 96v24M172 96v24" stroke-width="1"/>
+    <path d="M14 112c6-3 10-3 16 0s10 3 16 0 10-3 16 0 10 3 16 0 10-3 16 0 10 3 16 0 10-3 16 0 10 3 16 0 10-3 16 0 10 3 16 0 10-3 16 0" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE HOOK</text>
+</svg>

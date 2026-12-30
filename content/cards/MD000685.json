@@ -1,0 +1,420 @@
+{
+  "id": "MD000685",
+  "subject": {
+    "title": "Nuclear Power (and Manhattan Project)",
+    "canon_ref": "canon.txt:1227"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1933–1951",
+    "kind": "era",
+    "start": 1933,
+    "end": 1951,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The idea came to him crossing a London street in 1933.",
+  "turn": "Could the man who thought of it decide what it was for?",
+  "body": "Leo Szilard, a physicist who had fled Hitler, saw how atoms might set off other atoms in a chain: energy for industry, and bombs. He helped launch the Manhattan Project, which built the atomic bomb. Then he tried to stop it being used on Japan without a chance to surrender.",
+  "story": [
+    {
+      "label": "A secret patent",
+      "text": "As Szilard told it, the light turned green, he stepped into the road, and it came to him. Find an element that gives out two neutrons for each one it absorbs, and you might free energy on an industrial scale, “and construct atomic bombs.”\n\nHis guess at the element, beryllium, was wrong. He patented the chain reaction anyway, then assigned the patent to the British Admiralty, to keep it secret."
+    },
+    {
+      "label": "One chain, two speeds",
+      "text": "In December 1938 fission was discovered, in uranium. A neutron splits its nucleus; out come energy and more neutrons, which can split others.\n\nHold the chain level, each split leading on average to just one more, and you have a reactor: steady heat to spin a turbine. Let one split lead to two, two to four, and on, until the energy comes all at once, and you have a bomb.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000685-b2.svg",
+        "description": "Above, a chain of dots, each leading to just one more. Below, one dot leads to two, two to four, four to eight. Schematic. Label: HELD / LET GO."
+      }
+    },
+    {
+      "label": "The letter",
+      "text": "In March 1939 Szilard’s experiment with Walter Zinn found the extra neutrons. That night, he later noted, he had little doubt that “the world was headed for grief.”\n\nGermany might build a bomb first. On 16 July he and Eugene Wigner drove to Albert Einstein’s summer house on Long Island. The letter that followed, signed by Einstein, warned President Roosevelt. It helped begin what became the Manhattan Project."
+    },
+    {
+      "label": "The squash court",
+      "text": "Chicago, 2 December 1942. In a squash court under a football stand is a domed pile of graphite bricks and uranium. A control rod comes out, and the chain keeps itself going, at about half a watt.\n\nThey drink Chianti from paper cups, without a toast. When most have gone, Szilard shakes Enrico Fermi’s hand. This, he says, will go down as a “black day in the history of mankind.”"
+    },
+    {
+      "label": "The petition",
+      "text": "July 1945: Germany was beaten. Szilard and 69 colleagues petitioned the president not to use the bomb unless Japan had been told the terms of surrender and refused them. The project’s military head, General Groves, held it until August. It never reached Truman.\n\nThe bombs fell on Hiroshima on 6 August, Nagasaki on 9 August. An early American estimate: about 110,000 dead. A later, largely Japanese one: 210,000."
+    },
+    {
+      "label": "Four light bulbs",
+      "text": "Idaho, 20 December 1951. Four bulbs on a wire light up, with the first usable electricity from a reactor. Today about 440 reactors make about 9 percent of the world’s electricity.\n\nArgonne, the laboratory that built the Idaho reactor, had turned Szilard away after the war, when he hoped to work there on peaceful uses. He went into biology instead, and pressed for nuclear arms control until his death.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000685-b6.jpg",
+        "description": "Four glowing light bulbs strung on a wire across a machine hall, beside a large generator: lit by the first usable electricity from a nuclear reactor, EBR-I, Idaho, December 1951.",
+        "creator": "Unknown photographer; Argonne National Laboratory",
+        "source_page": "https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/First_four_nuclear_lit_bulbs.jpeg",
+        "license": "Public domain (U.S. Department of Energy; per Wikimedia Commons file page)",
+        "credit": "Photographer unknown; Argonne National Laboratory, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "none; a small original (496 × 373), not enlarged",
+        "restrictions": null,
+        "sha256": "a5a3dda527658b38576b51d6a8acad0cf040574831115217d67d557c28a725fc",
+        "bytes": 48337,
+        "width": 496,
+        "height": 373
+      }
+    }
+  ],
+  "closing": "When you have an idea, how much of what follows is yours?",
+  "related": [
+    {
+      "id": "MD000279",
+      "why": "What happens when a reactor’s chain stops but its heat doesn’t"
+    },
+    {
+      "id": "MD000274",
+      "why": "The city that stood first on the atomic bomb’s target list, and was taken off it"
+    },
+    {
+      "id": "MD000058",
+      "why": "The physics of the man who signed Szilard’s letter"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Leo Szilard’s Fight to Stop the Bomb (Atomic Heritage Foundation)",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/leo-szilards-fight-stop-bomb/"
+    },
+    {
+      "kind": "read",
+      "title": "The petition of 17 July 1945, in full, with its signers",
+      "url": "https://www.dannen.com/decision/45-07-17.html"
+    },
+    {
+      "kind": "read",
+      "title": "Szilard’s chain reaction: visionary or crank? by Alex Wellerstein",
+      "url": "https://blog.nuclearsecrecy.com/?p=5110"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, A secret patent: the London street, September 1933; the chain reaction and the bomb"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: a physicist who fled Hitler"
+    },
+    {
+      "title": "Leo Szilard’s Fight to Stop the Bomb",
+      "publisher": "Atomic Heritage Foundation / National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/leo-szilards-fight-stop-bomb/",
+      "accessed": "2026-12-27",
+      "supports": "Body, The letter: his part in starting the Manhattan Project"
+    },
+    {
+      "title": "Szilard’s chain reaction: visionary or crank?",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5110",
+      "accessed": "2026-12-27",
+      "supports": "A secret patent: the light, as he told it"
+    },
+    {
+      "title": "Szilard’s chain reaction: visionary or crank?",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5110",
+      "accessed": "2026-12-27",
+      "supports": "Body, A secret patent: industrial energy and bombs"
+    },
+    {
+      "title": "The Legacy of Fermi and Szilard, by Herbert L. Anderson",
+      "publisher": "Bulletin of the Atomic Scientists, September 1974 (UC San Diego Library)",
+      "url": "https://library.ucsd.edu/dc/object/bb52575421/_1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A secret patent: his guess, beryllium"
+    },
+    {
+      "title": "The Legacy of Fermi and Szilard, by Herbert L. Anderson",
+      "publisher": "Bulletin of the Atomic Scientists, September 1974 (UC San Diego Library)",
+      "url": "https://library.ucsd.edu/dc/object/bb52575421/_1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A secret patent: the guess was wrong"
+    },
+    {
+      "title": "The Legacy of Fermi and Szilard, by Herbert L. Anderson",
+      "publisher": "Bulletin of the Atomic Scientists, September 1974 (UC San Diego Library)",
+      "url": "https://library.ucsd.edu/dc/object/bb52575421/_1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A secret patent: assigned to the Admiralty to keep it secret"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "One chain, two speeds: fission in uranium, December 1938"
+    },
+    {
+      "title": "Science Behind the Atom Bomb",
+      "publisher": "Atomic Heritage Foundation / National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/science-behind-atom-bomb/",
+      "accessed": "2026-12-27",
+      "supports": "One chain, two speeds: a neutron splits the nucleus; energy and more neutrons"
+    },
+    {
+      "title": "Science Behind the Atom Bomb",
+      "publisher": "Atomic Heritage Foundation / National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/science-behind-atom-bomb/",
+      "accessed": "2026-12-27",
+      "supports": "One chain, two speeds: level means one more split for each; growing means a bomb"
+    },
+    {
+      "title": "Science Behind the Atom Bomb",
+      "publisher": "Atomic Heritage Foundation / National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/science-behind-atom-bomb/",
+      "accessed": "2026-12-27",
+      "supports": "One chain, two speeds: the uncontrolled chain is the explosion"
+    },
+    {
+      "title": "Science Behind the Atom Bomb",
+      "publisher": "Atomic Heritage Foundation / National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/science-behind-atom-bomb/",
+      "accessed": "2026-12-27",
+      "supports": "One chain, two speeds: a bomb releases its energy all at once"
+    },
+    {
+      "title": "NUCLEAR 101: How Does a Nuclear Reactor Work?",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "url": "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work",
+      "accessed": "2026-12-27",
+      "supports": "One chain, two speeds: a reactor controls the chain; heat, steam, turbine"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "The letter: the March 1939 experiments"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "The letter: headed for grief"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "The letter: the drive to Einstein, the warning about a German bomb"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "The letter: what it warned of"
+    },
+    {
+      "title": "The First Reactor",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/default/files/The%20First%20Reactor.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The squash court: the place"
+    },
+    {
+      "title": "The First Reactor",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/default/files/The%20First%20Reactor.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The squash court: the pile’s shape"
+    },
+    {
+      "title": "First Nuclear Chain Reaction Changed the World 75 Years Ago Today",
+      "publisher": "NOVA, PBS",
+      "url": "https://www.pbs.org/wgbh/nova/article/first-nuclear-chain-reaction-changed-the-world-75-years-ago-today/",
+      "accessed": "2026-12-27",
+      "supports": "The squash court: graphite bricks, some with uranium"
+    },
+    {
+      "title": "First Nuclear Chain Reaction Changed the World 75 Years Ago Today",
+      "publisher": "NOVA, PBS",
+      "url": "https://www.pbs.org/wgbh/nova/article/first-nuclear-chain-reaction-changed-the-world-75-years-ago-today/",
+      "accessed": "2026-12-27",
+      "supports": "The squash court: half a watt"
+    },
+    {
+      "title": "The First Reactor",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/default/files/The%20First%20Reactor.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The squash court: the Chianti, poured in silence"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "The squash court: the handshake and the black day"
+    },
+    {
+      "title": "A Petition to the President of the United States, July 17, 1945",
+      "publisher": "U.S. National Archives document, transcribed by Gene Dannen",
+      "url": "https://www.dannen.com/decision/45-07-17.html",
+      "accessed": "2026-12-27",
+      "supports": "The petition: Szilard and 69 co-signers"
+    },
+    {
+      "title": "A Petition to the President of the United States, July 17, 1945",
+      "publisher": "U.S. National Archives document, transcribed by Gene Dannen",
+      "url": "https://www.dannen.com/decision/45-07-17.html",
+      "accessed": "2026-12-27",
+      "supports": "Body, The petition: what it asked"
+    },
+    {
+      "title": "A Petition to the President of the United States, July 17, 1945",
+      "publisher": "U.S. National Archives document, transcribed by Gene Dannen",
+      "url": "https://www.dannen.com/decision/45-07-17.html",
+      "accessed": "2026-12-27",
+      "supports": "The petition: Germany defeated"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "The petition: Groves’s place in the project"
+    },
+    {
+      "title": "Leo Szilard’s Fight to Stop the Bomb",
+      "publisher": "Atomic Heritage Foundation / National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/leo-szilards-fight-stop-bomb/",
+      "accessed": "2026-12-27",
+      "supports": "The petition: Groves held it until August"
+    },
+    {
+      "title": "Leo Szilard’s Fight to Stop the Bomb",
+      "publisher": "Atomic Heritage Foundation / National Museum of Nuclear Science & History",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/leo-szilards-fight-stop-bomb/",
+      "accessed": "2026-12-27",
+      "supports": "The petition: it never reached Truman"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-27",
+      "supports": "The petition: Hiroshima"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-27",
+      "supports": "The petition: Nagasaki"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-27",
+      "supports": "The petition: the two estimates"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-27",
+      "supports": "The petition: who made the low estimate, and when"
+    },
+    {
+      "title": "Counting the dead at Hiroshima and Nagasaki",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/",
+      "accessed": "2026-12-27",
+      "supports": "The petition: who made the high estimate"
+    },
+    {
+      "title": "Early Argonne reactor lit the way for worldwide nuclear industry",
+      "publisher": "Argonne National Laboratory",
+      "url": "https://www.ne.anl.gov/About/hn/news961220.shtml",
+      "accessed": "2026-12-27",
+      "supports": "Four light bulbs: first usable electricity, 20 December 1951; built by Argonne"
+    },
+    {
+      "title": "On This Day in 1951, Four Illuminated Lightbulbs in Idaho…",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/on-this-day-in-1951-four-illuminated-lightbulbs-in-idaho-were-evidence-of-the-first-time-a-nuclear-power-plant-generated-electricity-180985710/",
+      "accessed": "2026-12-27",
+      "supports": "Four light bulbs: bulbs on a wire"
+    },
+    {
+      "title": "Nuclear Power in the World Today",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/current-and-future-generation/nuclear-power-in-the-world-today",
+      "accessed": "2026-12-27",
+      "supports": "Four light bulbs: reactors and share today"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "Four light bulbs: turned away by Argonne"
+    },
+    {
+      "title": "Leo Szilard",
+      "publisher": "U.S. Department of Energy, Manhattan Project: An Interactive History",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html",
+      "accessed": "2026-12-27",
+      "supports": "Four light bulbs: arms control for life, and biology"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000685.jpg",
+    "render": "original",
+    "description": "Drawing of the first nuclear reactor, Chicago Pile-1: a stepped stack of bricks as tall as a room, with a ladder against it, a wooden lift beside it and a cloth canopy above.",
+    "creator": "Melvin A. Miller, Argonne National Laboratory",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Stagg_Field_reactor.jpg",
+    "license": "Public domain (U.S. government work; per Wikimedia Commons file page)",
+    "credit": "Melvin A. Miller, Argonne National Laboratory, 1946, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px with sips; no crop",
+    "restrictions": null,
+    "sha256": "cfe6bdb9c89a91cee4f630ec40d5475dd713df1d8a4c0af6549691f6804c8950",
+    "bytes": 1371014,
+    "width": 2000,
+    "height": 1568
+  },
+  "drawing": {
+    "file": "MD000685-drawing.svg",
+    "description": "A man in a hat steps off a London curb as the light changes; ahead of him one dot becomes two, two become four, and on. Label: ONE, TWO, FOUR."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

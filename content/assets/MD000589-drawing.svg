@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 84h84l14 34H28z"/>
+    <path d="M28 118h112v10H28z"/>
+    <path d="M42 84l-8-34h84l8 34"/>
+    <circle cx="56" cy="104" r="6"/>
+    <path d="M52 102c3 3 6 3 8 0" stroke-width="1"/>
+    <circle cx="74" cy="109" r="5" fill="currentColor"/>
+    <path d="M86 98l22-6 1 4-22 6zM108 92l6 .5-5 3.500"/>
+    <circle cx="116" cy="107" r="7"/>
+    <path d="M116 103v4l3 2M109 107c-5 0-6 5-11 4" stroke-width="1"/>
+    <g fill="currentColor">
+      <ellipse cx="146" cy="76" rx="4" ry="3" transform="rotate(-20 146 76)"/>
+      <ellipse cx="160" cy="56" rx="4" ry="3" transform="rotate(-20 160 56)"/>
+      <ellipse cx="174" cy="36" rx="4" ry="3" transform="rotate(-20 174 36)"/>
+    </g>
+    <path d="M149.800 75V57M163.800 55V37M177.800 35V17"/>
+  </g>
+  <text x="100" y="143" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE NOTE AT A TIME</text>
+</svg>

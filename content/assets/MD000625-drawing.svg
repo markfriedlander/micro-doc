@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="38" r="27"/>
+    <path d="M100 38L98 24" stroke-width="2.200"/>
+    <path d="M100 38L90 18"/>
+    <path d="M100 14v3M124 38h-3M100 62v-3M76 38h3" stroke-width="1"/>
+    <circle cx="100" cy="38" r="1.500" fill="currentColor" stroke="none"/>
+    <path d="M10 112h180"/>
+    <path d="M18 112V84h16v28M46 112V84h16v28M138 112V84h16v28M166 112V84h16v28"/>
+    <path d="M22 88h8v9h-8zM50 88h8v9h-8zM142 88h8v9h-8zM170 88h8v9h-8z" stroke-width="1"/>
+    <circle cx="31" cy="101" r="0.900" fill="currentColor" stroke="none"/><circle cx="59" cy="101" r="0.900" fill="currentColor" stroke="none"/>
+    <circle cx="151" cy="101" r="0.900" fill="currentColor" stroke="none"/><circle cx="179" cy="101" r="0.900" fill="currentColor" stroke="none"/>
+    <circle cx="100" cy="90" r="3" fill="currentColor" stroke="none"/>
+    <path d="M94 88.500h12M97 88l1-3h4l1 3"/>
+    <path d="M100 93v10M100 103l-3.500 9M100 103l3.500 9M100 95l-5 6M100 95l5 6"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NO ANSWER</text>
+</svg>

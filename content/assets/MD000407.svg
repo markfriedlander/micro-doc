@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 86h64c0 18-14 30-32 30s-32-12-32-30z"/>
+    <path d="M46 122h28"/>
+    <path d="M40 92c6-3 12 3 18 0s12 3 18 0s8 2 10 0" stroke-width="1"/>
+    <path d="M112 50h68c4 0 6 2 6 6v30c0 4-2 6-6 6h-40l-14 12v-12h-14c-4 0-6-2-6-6v-30c0-4 2-6 6-6z"/>
+    <path d="M122 64c5-6 9 6 14 0s9 6 14 0s9 6 14 0s6 4 10 0" stroke-width="1"/>
+    <path d="M122 76c5-6 9 6 14 0s9 6 14 0s6 4 10 0" stroke-width="1"/>
+    <path d="M96 98l14-8" stroke-width="1" stroke-dasharray="2 3"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FACT AND STORY</text>
+</svg>

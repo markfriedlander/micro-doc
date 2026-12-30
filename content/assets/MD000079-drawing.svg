@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M52 108V62l48-26 48 26v46z"/>
+    <path d="M44 66l56-34 56 34"/>
+    <path d="M70 108V70M84 108V70M116 108V70M130 108V70"/>
+    <path d="M94 108V86h12v22"/>
+    <path d="M30 108h140"/>
+    <rect x="160" y="97" width="12" height="9" rx="1"/>
+    <path d="M163 97v-3h6v3"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BEL-AIR</text>
+</svg>

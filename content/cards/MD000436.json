@@ -1,0 +1,300 @@
+{
+  "id": "MD000436",
+  "format": 2,
+  "subject": {
+    "title": "Immanuel Kant — Groundwork for the Metaphysics of Morals",
+    "canon_ref": "canon.txt:1117"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1785",
+    "kind": "published",
+    "start": 1785,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A shopkeeper never cheats a child. Kant isn’t impressed.",
+  "turn": "If results don’t give an act moral worth, what does?",
+  "body": "In the *Groundwork for the Metaphysics of Morals* (1785), Immanuel Kant argues only a good will is good without qualification. Moral worth lies in why you act, not how it turns out. His test, the categorical imperative: act only on a rule you could will to be a universal law.",
+  "story": [
+    {
+      "label": "The jewel",
+      "text": "Its first section opens with a bold claim. Nothing in the world can be called good without qualification except a good will.\n\nWit, courage, perseverance: all can turn bad in the service of a bad will. But suppose a good will tries its hardest and achieves nothing at all. Then, Kant writes, “like a jewel, it would still shine by its own light.”"
+    },
+    {
+      "label": "The shopkeeper",
+      "text": "A dealer never overcharges an inexperienced buyer. He keeps one fixed price, so a child is served as well as anyone. People are honestly served.\n\nBut his own advantage required it, Kant says; it shows no good will. Even a dutiful act done from sympathy alone, he argues, shows no good will. Many object, the Stanford Encyclopedia notes, that acts from sympathy seem no worse than acts from duty."
+    },
+    {
+      "label": "The test",
+      "text": "So how do you know your duty? Every action has a maxim, the personal rule behind it. Kant asks you to imagine that rule as a law for everyone.\n\n“Act only on that maxim whereby thou canst at the same time will that it should become a universal law.” This command is categorical, the Stanford Encyclopedia explains: unconditional, binding on every rational agent whatever they happen to want."
+    },
+    {
+      "label": "The false promise",
+      "text": "Kant’s worked example. A man needs money and knows he can never repay it. His maxim: “I will borrow money and promise to repay it, although I know that I never can do so.”\n\nNow make it universal: everyone in difficulty promises what they please, meaning not to keep it. Then promising itself collapses. No one would believe a promise; all would “ridicule all such statements as vain pretences.”"
+    },
+    {
+      "label": "Never merely",
+      "text": "A second formula: treat humanity, in yourself or anyone else, never merely as a means, always also as an end. Things have a price and can be replaced by an equivalent, Kant writes. A person has dignity, which admits of no equivalent.\n\nThe Stanford Encyclopedia’s example: we may use both a horse and a taxi driver to get somewhere. But the driver’s humanity must also be treated as an end."
+    },
+    {
+      "label": "The murderer",
+      "text": "A challenge came from Benjamin Constant, in 1797. A German philosopher, he wrote, holds that lying to a murderer who asks whether your friend has taken refuge in your house “would be a crime.” Such a duty, taken unconditionally, would make society impossible.\n\nKant replied in print, and did not give way. Truthfulness, he wrote, is “a sacred unconditional command of reason.”"
+    }
+  ],
+  "meaning": "Kant’s answer to the turn: an act has moral worth when done from duty, and duty is tested by whether your rule could hold for everyone. The reason he puts in charge, the Stanford Encyclopedia notes, reaches well beyond a Humean slave to the passions.",
+  "closing": "Would you tell the murderer the truth? If not, what rule are you following?",
+  "related": [
+    {
+      "id": "MD000402",
+      "why": "Hume, whom Kant credited with waking him from his dogmatic slumber, and whose reason serves the passions."
+    },
+    {
+      "id": "MD000290",
+      "why": "Aristotle’s ethics asks what a good person is like; Kant asks what duty commands."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Kant’s Moral Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/kant-moral/"
+    },
+    {
+      "kind": "read",
+      "title": "Fundamental Principles of the Metaphysic of Morals, Abbott translation (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the Groundwork holds Kant’s most influential moral positions"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Date: 1785"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Body and The jewel: the only thing good without qualification is a good will"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: moral worth lies not in the purpose attained but in the maxim; what counts is why, not how it turns out"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "The jewel: talents and qualities of temperament can become bad"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "The jewel: these gifts can become bad if the will is not good"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "The jewel: a good will that achieves nothing still shines like a jewel"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "The jewel: it would still shine by its own light"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The shopkeeper: the dealer does not overcharge; a fixed price so a child buys as well as anyone"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The shopkeeper: so that a child buys of him as well as anyone"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The shopkeeper: honestly served, but his own advantage required it"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "The shopkeeper: for Kant, a dutiful action from sympathy, however praiseworthy, does not express a good will"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "The shopkeeper: many object to this"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "The test: a maxim is the subjective principle of volition (the personal rule behind an act)"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and The test: the categorical imperative, universal law formula"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "The test: the CI is unconditional and binds all rational agents despite their desires"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "The false promise: Kant’s example of a promise made for needed money with no intention of keeping it"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "The false promise: the maxim in Kant’s words"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "The false promise: made universal, the promise itself becomes impossible; all would ridicule such statements"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Never merely: never treat humanity, in ourselves or others, as a means only but always as an end"
+    },
+    {
+      "title": "Fundamental Principles of the Metaphysic of Morals, by Immanuel Kant, translated by Thomas Kingsmill Abbott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Never merely: value can be replaced by an equivalent; what admits no equivalent has dignity"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Never merely: the horse and the taxi driver"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Never merely: the driver’s humanity must also be treated as an end"
+    },
+    {
+      "title": "On a Supposed Right to Tell Lies from Benevolent Motives (Kant, trans. T. K. Abbott; Online Library of Liberty edition)",
+      "publisher": "University of British Columbia, PHIL 230 course files",
+      "url": "https://blogs.ubc.ca/phil230/files/2014/08/Online-Library-of-Liberty-Kant%E2%80%99s-Critique-of-Practical-Reason-and-Other-Works-on-the-Theory-of-Ethics-Portable-Library-of-Liberty-Kant_0212_EBk_v6.0-OnSupposedRightToLie.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The murderer: Constant, 1797; unconditional truth-telling would make society impossible; a German philosopher calls lying to the murderer a crime"
+    },
+    {
+      "title": "On a Supposed Right to Tell Lies from Benevolent Motives (Kant, trans. T. K. Abbott; Online Library of Liberty edition)",
+      "publisher": "University of British Columbia, PHIL 230 course files",
+      "url": "https://blogs.ubc.ca/phil230/files/2014/08/Online-Library-of-Liberty-Kant%E2%80%99s-Critique-of-Practical-Reason-and-Other-Works-on-the-Theory-of-Ethics-Portable-Library-of-Liberty-Kant_0212_EBk_v6.0-OnSupposedRightToLie.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The murderer: the case as Constant put it"
+    },
+    {
+      "title": "On a Supposed Right to Tell Lies from Benevolent Motives (Kant, trans. T. K. Abbott; Online Library of Liberty edition)",
+      "publisher": "University of British Columbia, PHIL 230 course files",
+      "url": "https://blogs.ubc.ca/phil230/files/2014/08/Online-Library-of-Liberty-Kant%E2%80%99s-Critique-of-Practical-Reason-and-Other-Works-on-the-Theory-of-Ethics-Portable-Library-of-Liberty-Kant_0212_EBk_v6.0-OnSupposedRightToLie.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The murderer: Constant’s work for the year 1797"
+    },
+    {
+      "title": "On a Supposed Right to Tell Lies from Benevolent Motives (Kant, trans. T. K. Abbott; Online Library of Liberty edition)",
+      "publisher": "University of British Columbia, PHIL 230 course files",
+      "url": "https://blogs.ubc.ca/phil230/files/2014/08/Online-Library-of-Liberty-Kant%E2%80%99s-Critique-of-Practical-Reason-and-Other-Works-on-the-Theory-of-Ethics-Portable-Library-of-Liberty-Kant_0212_EBk_v6.0-OnSupposedRightToLie.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The murderer: Kant’s reply, truthfulness a sacred unconditional command of reason"
+    },
+    {
+      "title": "Kant’s Moral Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Kant’s reason reaches well beyond a Humean slave to the passions"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000436.jpg",
+    "render": "original",
+    "description": "Title page of the first edition of the Grundlegung zur Metaphysik der Sitten, by Immanuel Kant (Riga: Johann Friedrich Hartknoch, 1785).",
+    "creator": "Immanuel Kant (author); Johann Friedrich Hartknoch (publisher)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Kant_Groundwork_Title.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Kant_Groundwork_Title.jpg",
+    "license": "Public domain (1785), via Wikimedia Commons",
+    "credit": "Title page, Grundlegung zur Metaphysik der Sitten, 1785 (public domain), via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "downscaled from 1900 × 3312 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "5751b0b4cdeb5cfe99d2d0134097876f723b2d6a2152c93e4965e3cf126ada76",
+    "width": 1147,
+    "height": 2000,
+    "bytes": 302565
+  },
+  "drawing": {
+    "file": "MD000436-drawing.svg",
+    "description": "One small rule on a card, then an arrow to the same rule copied across a grid of identical cards: a maxim imagined as a law for everyone."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,330 @@
+{
+  "id": "MD000730",
+  "subject": {
+    "title": "ARPANET / Internet Foundations",
+    "canon_ref": "canon.txt:1233"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1969",
+    "kind": "event",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The internet’s rulebook began in a bathroom at 3 a.m.",
+  "turn": "Its authors kept waiting for the professionals to arrive.",
+  "body": "In 1969, graduate students were working out how four different computers would talk over a new network, ARPANET. Afraid of seeming presumptuous, Steve Crocker called their notes Requests for Comments. No professional crew showed up to take over. Internet standards are still published in the series he started.",
+  "story": [
+    {
+      "label": "Four machines",
+      "text": "August 1968. The Pentagon’s research agency, ARPA, wants to link different kinds of computers, starting at four sites. Contracts will cover the routers and phone lines. What the computers should say to each other has no formal plan.\n\nA handful of graduate students and staff meet to discuss it. One student, Steve Crocker, later wrote that they expected “a professional crew would show up eventually.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000730-b1.svg",
+        "description": "Four different shapes, a circle, a triangle, a square and a hexagon, stand for four different computers. Each connects to an identical small box, and lines join the boxes. Labelled FOUR KINDS OF COMPUTER. A schematic, not a map."
+      }
+    },
+    {
+      "label": "The bathroom",
+      "text": "By spring 1969, no crew has come. The students agree to write their ideas down. Crocker worries that they’ll be yelled at for presuming. Staying with friends, unable to sleep, he works in the bathroom so as not to wake them.\n\nHis rules: anyone can say anything, and nothing is official. One sentence is long enough. To stress the point, he takes a colleague’s suggestion, Bill Duvall’s: Request for Comments."
+    },
+    {
+      "label": "L, O, G",
+      "text": "October 29, 1969, 10:30 p.m. At UCLA, Charley Kline tries to log in to a computer at the Stanford Research Institute. L goes through. So does O. At G, it crashes.\n\nAs Crocker tells it, the other machine was being helpful. It recognized the word and sent back the rest all at once. The software expected one letter at a time. About an hour later, they were in."
+    },
+    {
+      "label": "Other networks",
+      "text": "ARPANET was one network. ARPA was also trying others, by radio and satellite, and ARPANET’s rules didn’t suit them. The answer, begun in 1973, was TCP/IP. Each network stays as it is. Gateways pass small packets of data between them. No center runs it all.\n\nARPANET changed over on January 1, 1983. The plan had gone out in the usual way, as Request for Comments number 801."
+    }
+  ],
+  "meaning": "Crocker thought the notes would die off in a year or so. They outlived ARPANET. One reading: they lasted because nobody had the authority to give orders when they began, so a rule had to be something others would agree to.",
+  "closing": "What are you leaving for professionals who may never show up?",
+  "related": [
+    {
+      "id": "MD000656",
+      "why": "What was built on top of it: a web of links that also needs nobody’s permission."
+    },
+    {
+      "id": "MD000698",
+      "why": "An earlier computer, from 1946, that took days to be asked a question."
+    },
+    {
+      "id": "MD000298",
+      "why": "Another computer of 1969 that was sent more than it was ready for, and recovered."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Steve Crocker tells the story of the RFCs (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/todays-internet-still-relies-on-an-arpanetera-protocol-the-request-for-comments"
+    },
+    {
+      "kind": "read",
+      "title": "RFC 3: the rules, one page, April 1969",
+      "url": "https://www.rfc-editor.org/rfc/rfc3.txt"
+    },
+    {
+      "kind": "read",
+      "title": "A Brief History of the Internet, by its builders (Internet Society)",
+      "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+    },
+    {
+      "kind": "see",
+      "title": "The log page for the first message, October 29, 1969",
+      "url": "https://commons.wikimedia.org/wiki/File:The_IMP_Log_The_Very_First_Message_Sent_on_the_Internet_(6293913865).jpg"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Today’s Internet Still Relies on an ARPANET-Era Protocol: The Request for Comments, by Steve Crocker",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/todays-internet-still-relies-on-an-arpanetera-protocol-the-request-for-comments",
+      "accessed": "2026-12-27",
+      "supports": "Body / Four machines: students and staff at the first meeting, August 1968"
+    },
+    {
+      "title": "Today’s Internet Still Relies on an ARPANET-Era Protocol: The Request for Comments, by Steve Crocker",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/todays-internet-still-relies-on-an-arpanetera-protocol-the-request-for-comments",
+      "accessed": "2026-12-27",
+      "supports": "Body / Four machines: completely different kinds of computers, the Pentagon’s agency"
+    },
+    {
+      "title": "Today’s Internet Still Relies on an ARPANET-Era Protocol: The Request for Comments, by Steve Crocker",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/todays-internet-still-relies-on-an-arpanetera-protocol-the-request-for-comments",
+      "accessed": "2026-12-27",
+      "supports": "Four machines, picture: four sites and an identical small computer (IMP) at each"
+    },
+    {
+      "title": "Meet the Man Who Invented the Instructions for the Internet (Steve Crocker, Wired interview)",
+      "publisher": "Internet Hall of Fame",
+      "url": "https://www.internethalloffame.org/?p=245",
+      "accessed": "2026-12-27",
+      "supports": "Four machines: contracts for the routers and lines, no formal plan for the computers"
+    },
+    {
+      "title": "Meet the Man Who Invented the Instructions for the Internet (Steve Crocker, Wired interview)",
+      "publisher": "Internet Hall of Fame",
+      "url": "https://www.internethalloffame.org/?p=245",
+      "accessed": "2026-12-27",
+      "supports": "Four machines: contracts for the routers and the leased lines"
+    },
+    {
+      "title": "RFC 1000: The Request for Comments Reference Guide (Steve Crocker’s account of the origins)",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc1000.txt",
+      "accessed": "2026-12-27",
+      "supports": "Turn / Four machines: they expected professionals to take over"
+    },
+    {
+      "title": "RFC 8700: Fifty Years of RFCs",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc8700.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body / The bathroom: in early 1969 nobody arrived to take over"
+    },
+    {
+      "title": "‘Eureka’ moment as humble graduate offering leads to birth of internet",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/business/technology/eureka-moment-as-humble-graduate-offering-leads-to-birth-of-internet-1.1466322",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the bathroom, 3 a.m., and the rules of the internet"
+    },
+    {
+      "title": "‘Eureka’ moment as humble graduate offering leads to birth of internet",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/business/technology/eureka-moment-as-humble-graduate-offering-leads-to-birth-of-internet-1.1466322",
+      "accessed": "2026-12-27",
+      "supports": "Body / The bathroom: fear of seeming presumptuous"
+    },
+    {
+      "title": "Meet the Man Who Invented the Instructions for the Internet (Steve Crocker, Wired interview)",
+      "publisher": "Internet Hall of Fame",
+      "url": "https://www.internethalloffame.org/?p=245",
+      "accessed": "2026-12-27",
+      "supports": "Headline / The bathroom: 3 a.m., at friends’, unable to sleep"
+    },
+    {
+      "title": "RFC 1000: The Request for Comments Reference Guide (Steve Crocker’s account of the origins)",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc1000.txt",
+      "accessed": "2026-12-27",
+      "supports": "The bathroom: the ground rules"
+    },
+    {
+      "title": "RFC 3: Documentation Conventions, April 1969",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc3.txt",
+      "accessed": "2026-12-27",
+      "supports": "The bathroom: spring 1969; one sentence is enough"
+    },
+    {
+      "title": "RFC 1000: The Request for Comments Reference Guide (Steve Crocker’s account of the origins)",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc1000.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body / The bathroom: the title"
+    },
+    {
+      "title": "Today’s Internet Still Relies on an ARPANET-Era Protocol: The Request for Comments, by Steve Crocker",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/todays-internet-still-relies-on-an-arpanetera-protocol-the-request-for-comments",
+      "accessed": "2026-12-27",
+      "supports": "The bathroom: Bill Duvall suggested the phrase"
+    },
+    {
+      "title": "The Day the Infant Internet Uttered its First Words",
+      "publisher": "Leonard Kleinrock, UCLA",
+      "url": "https://www.lk.cs.ucla.edu/internet_first_words.html",
+      "accessed": "2026-12-27",
+      "supports": "L, O, G: October 29, 1969, 22:30, UCLA to SRI, Charley Kline"
+    },
+    {
+      "title": "The Day the Infant Internet Uttered its First Words",
+      "publisher": "Leonard Kleinrock, UCLA",
+      "url": "https://www.lk.cs.ucla.edu/internet_first_words.html",
+      "accessed": "2026-12-27",
+      "supports": "L, O, G: Charley Kline logging in from UCLA to SRI"
+    },
+    {
+      "title": "Meet the Man Who Invented the Instructions for the Internet (Steve Crocker, Wired interview)",
+      "publisher": "Internet Hall of Fame",
+      "url": "https://www.internethalloffame.org/?p=245",
+      "accessed": "2026-12-27",
+      "supports": "L, O, G: the l and the o came back, the g caused the crash"
+    },
+    {
+      "title": "Meet the Man Who Invented the Instructions for the Internet (Steve Crocker, Wired interview)",
+      "publisher": "Internet Hall of Fame",
+      "url": "https://www.internethalloffame.org/?p=245",
+      "accessed": "2026-12-27",
+      "supports": "L, O, G: the other machine finished the word; the software expected one character at a time"
+    },
+    {
+      "title": "The Day the Infant Internet Uttered its First Words",
+      "publisher": "Leonard Kleinrock, UCLA",
+      "url": "https://www.lk.cs.ucla.edu/internet_first_words.html",
+      "accessed": "2026-12-27",
+      "supports": "L, O, G: logged in about an hour later"
+    },
+    {
+      "title": "RFC 801: NCP/TCP Transition Plan, November 1981",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc801.txt",
+      "accessed": "2026-12-27",
+      "supports": "Other networks: radio and satellite networks; ARPANET’s protocol was inadequate for them"
+    },
+    {
+      "title": "RFC 801: NCP/TCP Transition Plan, November 1981",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc801.txt",
+      "accessed": "2026-12-27",
+      "supports": "Other networks: work began in 1973; the result is IP and TCP"
+    },
+    {
+      "title": "RFC 801: NCP/TCP Transition Plan, November 1981",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc801.txt",
+      "accessed": "2026-12-27",
+      "supports": "Other networks: radio and satellite"
+    },
+    {
+      "title": "A Brief History of the Internet",
+      "publisher": "Internet Society",
+      "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+      "accessed": "2026-12-27",
+      "supports": "Other networks: each network stays as it is"
+    },
+    {
+      "title": "A Brief History of the Internet",
+      "publisher": "Internet Society",
+      "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+      "accessed": "2026-12-27",
+      "supports": "Other networks: gateways between networks"
+    },
+    {
+      "title": "A Brief History of the Internet",
+      "publisher": "Internet Society",
+      "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+      "accessed": "2026-12-27",
+      "supports": "Other networks: no global control"
+    },
+    {
+      "title": "A Brief History of the Internet",
+      "publisher": "Internet Society",
+      "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+      "accessed": "2026-12-27",
+      "supports": "Other networks: January 1, 1983"
+    },
+    {
+      "title": "RFC 801: NCP/TCP Transition Plan, November 1981",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc801.txt",
+      "accessed": "2026-12-27",
+      "supports": "Other networks: the plan was RFC 801"
+    },
+    {
+      "title": "A Brief History of the Internet",
+      "publisher": "Internet Society",
+      "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the notes outlived ARPANET"
+    },
+    {
+      "title": "RFC 2555: 30 Years of RFCs",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc2555.txt",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: he expected the notes to die off"
+    },
+    {
+      "title": "RFC 8700: Fifty Years of RFCs",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc8700.txt",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: nobody in charge at the start"
+    },
+    {
+      "title": "Today’s Internet Still Relies on an ARPANET-Era Protocol: The Request for Comments, by Steve Crocker",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/todays-internet-still-relies-on-an-arpanetera-protocol-the-request-for-comments",
+      "accessed": "2026-12-27",
+      "supports": "Body / Meaning: still in use"
+    },
+    {
+      "title": "‘Eureka’ moment as humble graduate offering leads to birth of internet",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/business/technology/eureka-moment-as-humble-graduate-offering-leads-to-birth-of-internet-1.1466322",
+      "accessed": "2026-12-27",
+      "supports": "Body / Meaning: the series still defines internet standards"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://commons.wikimedia.org/wiki/File:The_IMP_Log_The_Very_First_Message_Sent_on_the_Internet_(6293913865).jpg",
+    "description": "The UCLA log page for October 29, 1969. The entry at 22:30 reads: “Talked to SRI Host to Host.”",
+    "credit": "Photo: Andrew “FastLizard4” Adams, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000730-drawing.svg",
+    "description": "A bathroom at night. A clock says three, a bare bulb is lit, and a sheet of paper and a pencil rest on a board laid across the bathtub. Labelled REQUEST FOR COMMENTS. An imagined scene."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

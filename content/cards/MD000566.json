@@ -1,0 +1,340 @@
+{
+  "id": "MD000566",
+  "subject": {
+    "title": "Charles Sanders Peirce — The Fixation of Belief",
+    "canon_ref": "canon.txt:1128 Charles Sanders Peirce — The Fixation of Belief"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1877",
+    "kind": "published",
+    "start": 1877,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A friend begged Peirce not to read a newspaper.",
+  "turn": "What’s wrong with keeping a belief safe?",
+  "body": "In *The Fixation of Belief* (1877), the American philosopher Charles Sanders Peirce says doubt is an irritation we struggle to end. He compares four ways to end it: cling to what you think, let an authority decide, go by what seems reasonable, or let the facts push back.",
+  "story": [
+    {
+      "label": "Holding on",
+      "text": "It might change Peirce’s mind about free trade, and free trade, said the friend, was right. Why risk it?\n\nPeirce calls this the method of tenacity, and he half admires it. Peirce’s ostrich buries its head, then “calmly says there is no danger.” But we live among others. Sooner or later it strikes us that their opinions are “quite as good” as ours, and the doubt is back."
+    },
+    {
+      "label": "Being told",
+      "text": "Then settle belief for everyone at once. Let an institution teach the correct doctrines and terrify the rest into silence.\n\nThe method of authority works better, Peirce says, and has raised majestic buildings. But cruelties always come with it, and no institution can rule on everything. Some people will notice that other countries and centuries believed otherwise, and that their own beliefs are an accident of upbringing."
+    },
+    {
+      "label": "What seems right",
+      "text": "So let people talk freely, and settle on whatever is “agreeable to reason.” Peirce calls this the a priori method.\n\nPlato found it agreeable that the distances between the heavenly spheres should match the strings that make harmonious chords. Someone else might prefer another pattern. That is the trouble: it turns inquiry into something like taste, and taste is “always more or less a matter of fashion.”"
+    },
+    {
+      "label": "Something outside us",
+      "text": "In all three, something human does the deciding: my will, the state’s, our shared taste. Peirce wants beliefs caused by something “upon which our thinking has no effect.”\n\nThat is the method of science. It supposes there are real things, whatever we think of them, and that anyone inquiring long enough would reach the same conclusion. Of the four, he says, it is the only one you can do wrongly."
+    },
+    {
+      "label": "The swaying stand",
+      "text": "His day job offers an example, though the essay doesn’t use it. For the U.S. Coast Survey, Peirce measured gravity with swinging pendulums. In 1875 he showed that the stand swayed too, throwing off the results.\n\nSwiss and Austrian colleagues insisted their stands were steady. Then the Swiss ran their own tests. In September 1877 they reported that Peirce was right. The essay came out that November.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000566-b5.svg",
+        "description": "A pendulum hanging from a stand. Dotted lines show the pendulum at the other end of its swing, and the stand leaning with it, much exaggerated. Labelled: The stand sways."
+      }
+    },
+    {
+      "label": "The puzzle",
+      "text": "Early on, Peirce says a firm belief satisfies us “whether the belief be false or true.” Later he recommends science because we want our opinions to “coincide with the fact.” The philosopher Bruce Hauptli sees a tension there. If calm is all we’re after, why not be the ostrich?\n\nPeirce ends by calling it a choice, “one of the ruling decisions” of a life."
+    }
+  ],
+  "meaning": "For Peirce, “integrity of belief” matters more than any particular belief. To avoid looking at what holds a belief up, for fear it may be rotten, is “quite as immoral as it is disadvantageous.”",
+  "closing": "Which of your beliefs are you keeping away from the newspaper?",
+  "related": [
+    {
+      "id": "MD000503",
+      "why": "Mill’s case for hearing the other side: an unchallenged truth goes dead"
+    },
+    {
+      "id": "MD000062",
+      "why": "Descartes tries to doubt everything at once. Peirce replies that doubt has to be real."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Fixation of Belief, the full essay (Fordham University)",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp"
+    },
+    {
+      "kind": "read",
+      "title": "Peirce’s life and thought (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/peirce/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Headline, Holding on: the newspaper"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Holding on: the friend’s certainty"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Body: doubt as an irritation"
+    },
+    {
+      "title": "Pragmatism",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "accessed": "2026-12-21",
+      "supports": "Body: tenacity, authority, a priori"
+    },
+    {
+      "title": "Charles Sanders Peirce",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/peirce/",
+      "accessed": "2026-12-21",
+      "supports": "Body, date: the essay, 1877, and its argument"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Holding on: half admiring"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Holding on: the ostrich"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Holding on: other people"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Being told: teach, and silence"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Being told: better than tenacity"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Being told: the buildings"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Being told: cruelties"
+    },
+    {
+      "title": "“The Fixation of Belief”: course notes by Bruce W. Hauptli",
+      "publisher": "Florida International University",
+      "url": "https://faculty.fiu.edu/~hauptli/Peirce'sTheFixationOfBelief.htm",
+      "accessed": "2026-12-21",
+      "supports": "Being told: no institution can rule on everything"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Being told: the accident of upbringing"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "What seems right: Plato"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "What seems right: taste and fashion"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Something outside us: nothing human"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Something outside us: real things"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Something outside us: the same conclusion"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Something outside us: a right and a wrong way"
+    },
+    {
+      "title": "Charles Sanders Peirce",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/peirce/",
+      "accessed": "2026-12-21",
+      "supports": "The swaying stand: his work"
+    },
+    {
+      "title": "Charles Sanders Peirce",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/peirce/",
+      "accessed": "2026-12-21",
+      "supports": "The swaying stand: pendulums"
+    },
+    {
+      "title": "Development of Gravity Pendulums in the 19th Century, by Victor F. Lenzen and Robert P. Multhauf",
+      "publisher": "Smithsonian Institution, via Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/35024/pg35024-images.html",
+      "accessed": "2026-12-21",
+      "supports": "The swaying stand: what he found in 1875"
+    },
+    {
+      "title": "Development of Gravity Pendulums in the 19th Century, by Victor F. Lenzen and Robert P. Multhauf",
+      "publisher": "Smithsonian Institution, via Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/35024/pg35024-images.html",
+      "accessed": "2026-12-21",
+      "supports": "The swaying stand: errors in earlier results"
+    },
+    {
+      "title": "Development of Gravity Pendulums in the 19th Century, by Victor F. Lenzen and Robert P. Multhauf",
+      "publisher": "Smithsonian Institution, via Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/35024/pg35024-images.html",
+      "accessed": "2026-12-21",
+      "supports": "The swaying stand: Swiss and Austrian resistance"
+    },
+    {
+      "title": "Development of Gravity Pendulums in the 19th Century, by Victor F. Lenzen and Robert P. Multhauf",
+      "publisher": "Smithsonian Institution, via Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/35024/pg35024-images.html",
+      "accessed": "2026-12-21",
+      "supports": "The swaying stand: confirmed, 29 September 1877"
+    },
+    {
+      "title": "Development of Gravity Pendulums in the 19th Century, by Victor F. Lenzen and Robert P. Multhauf",
+      "publisher": "Smithsonian Institution, via Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/35024/pg35024-images.html",
+      "accessed": "2026-12-21",
+      "supports": "The swaying stand: Hirsch spoke for the Swiss"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "The puzzle: false or true"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "The puzzle: the fact"
+    },
+    {
+      "title": "“The Fixation of Belief”: course notes by Bruce W. Hauptli",
+      "publisher": "Florida International University",
+      "url": "https://faculty.fiu.edu/~hauptli/Peirce'sTheFixationOfBelief.htm",
+      "accessed": "2026-12-21",
+      "supports": "The puzzle: a tension"
+    },
+    {
+      "title": "“The Fixation of Belief”: course notes by Bruce W. Hauptli",
+      "publisher": "Florida International University",
+      "url": "https://faculty.fiu.edu/~hauptli/Peirce'sTheFixationOfBelief.htm",
+      "accessed": "2026-12-21",
+      "supports": "The puzzle: a ruling decision"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: integrity of belief"
+    },
+    {
+      "title": "The Fixation of Belief, 1877 (full text)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/peirce.asp",
+      "accessed": "2026-12-21",
+      "supports": "Related, Descartes: doubt has to be real"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000566.jpg",
+    "render": "original",
+    "description": "Charles Sanders Peirce in 1891: a man with a long dark beard and a patterned cravat, turned slightly to one side.",
+    "creator": "Napoleon Sarony",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Charles_Sanders_Peirce.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Charles_Sanders_Peirce.jpg",
+    "license": "Public domain",
+    "credit": "Napoleon Sarony, 1891; New York Public Library, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "downscaled from 2342 × 3199 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "235baf9fb5f617adceed49a11c75c07aae117a25edc2263c1daafbc42e637266",
+    "width": 1464,
+    "height": 2000,
+    "bytes": 592922
+  },
+  "drawing": {
+    "file": "MD000566-drawing.svg",
+    "description": "An ostrich with its head in the sand, and beside it a newspaper it hasn’t read. Labelled: Perfectly sure."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

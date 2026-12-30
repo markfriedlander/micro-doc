@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 28H62M138 28H188M12 102H62M138 102H188"/>
+    <path d="M62 28Q100 86 138 28L132 22Q100 70 68 22Z"/>
+    <path d="M62 102Q100 44 138 102L132 108Q100 60 68 108Z"/>
+    <path d="M18 46H44M18 65H44M18 84H44M156 46H182M156 65H182M156 84H182" stroke-width="1.2"/>
+    <path d="M84 65H116M111 61l5 4-5 4" />
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="8" letter-spacing="2">THE NARROW PLACE</text>
+</svg>

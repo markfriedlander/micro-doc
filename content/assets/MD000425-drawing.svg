@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 92H186" stroke-width="1"/>
+    <path d="M40 30c4-8 10-8 12 0s8 8 12 0M70 24c4-8 10-8 12 0s8 8 12 0M100 30c4-8 10-8 12 0s8 8 12 0" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <circle cx="78" cy="58" r="4"/>
+    <path d="M78 62v16M78 78l-4 14M78 78l4 14M72 68l6-3 6 3"/>
+    <circle cx="112" cy="58" r="4"/>
+    <path d="M112 62v16M112 78l-4 14M112 78l4 14M106 68l6-3 6 3"/>
+    <path d="M116 92l44 8" stroke-width="1"/>
+    <path d="M160 100l10 2M163 96l-2 8" stroke-width="1.8"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO PROPHECIES, ONE DAGGER</text>
+</svg>

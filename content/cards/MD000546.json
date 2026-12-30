@@ -1,0 +1,326 @@
+{
+  "id": "MD000546",
+  "subject": {
+    "title": "Belgium",
+    "canon_ref": "canon.txt:1317 17.\tBelgium"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "Belgium once divided a library into odds and evens.",
+  "turn": "The odd numbers stayed. The evens moved to a new town.",
+  "body": "Belgium has three official languages: Dutch, French and German. When its oldest university, in Leuven, split along the language line, most of the library’s books were shared out by shelfmark: odds to one side, evens to the other. From 1970 the country, too, was divided, into communities and regions.",
+  "story": [
+    {
+      "label": "Walloons out",
+      "text": "Leuven lies in Dutch-speaking Flanders, but its Catholic university, re-created in the 1830s, taught in French, bar one course in Flemish literature. More Dutch courses came only from 1911.\n\nBy the 1960s Flemish students were in the streets, chanting “Walen buiten”: Walloons out. In 1968 the dispute brought down the national government. The French-speaking section would leave for Louvain-la-Neuve, a new town built 30 km south, across the language border.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000546-b1.jpg",
+        "description": "A crowd outside a brick house in Leuven, January 1968. A man with a megaphone leans from a window beneath a banner reading “Overheveling naar Wallonië”: transfer to Wallonia.",
+        "creator": "Ron Kroon (Anefo)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Staking_Vlaamse_studenten_te_Leuven,_een_muurkrant_levert_het_laatste_nieuws_-_NA_-_921-0007.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Staking_Vlaamse_studenten_te_Leuven%2C_een_muurkrant_levert_het_laatste_nieuws_-_NA_-_921-0007.jpg",
+        "license": "CC0",
+        "credit": "Ron Kroon / Anefo, Nationaal Archief (Netherlands), CC0, via Wikimedia Commons",
+        "accessed": "2026-12-21",
+        "modifications": "downscaled from 2427 × 3707 to 2000 px on the long edge with sips; no crop",
+        "restrictions": null,
+        "sha256": "8226b38894fdd3755b15d7bb34af20487929a3902eaf3239b5b2ae34aaceb9d4",
+        "bytes": 725293,
+        "width": 1309,
+        "height": 2000
+      }
+    },
+    {
+      "label": "The divorce",
+      "text": "Professors can be hired, says a history co-written by UCLouvain’s chief librarian. But books? As in a divorce, the gifts were sorted from what had been bought together.\n\nDonors who could be found chose a side. Most of the rest went by number. For eight years the two libraries shared one building. In the summer of 1979, nearly 120 trucks carried 23,000 crates of books away."
+    },
+    {
+      "label": "The country too",
+      "text": "Belgium was doing the same to itself. Between 1970 and 2014, six reforms turned it into a federal state.\n\nIt was divided twice over. Three communities, Flemish, French and German-speaking, look after language and culture. Three regions, Flanders, Wallonia and Brussels, grew out of economic interests. Defence, justice and social security stay with the whole."
+    },
+    {
+      "label": "One shelf again",
+      "text": "In 2018 the two universities announced a project to bring the old library back together, as it stood before the split.\n\nThe old books were to stay where they were, some in one town, some in the other, while being scanned into a single shared collection."
+    }
+  ],
+  "closing": "What can a fair division save that forced togetherness can’t?",
+  "related": [
+    {
+      "id": "MD000350",
+      "why": "Erasmus found an intellectual home in Leuven, and its library held his letters"
+    },
+    {
+      "id": "MD000278",
+      "why": "In August 1914 German troops burned the Leuven library"
+    },
+    {
+      "id": "MD000133",
+      "why": "Belgium’s other history: the Congo came under its king, then its state"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "Headline, turn, body and The divorce: most works divided by shelfmark, odds and evens"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "Body: Belgium's oldest university"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "The divorce: donors chose"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "The divorce: Nyns, co-author of the history, is chief librarian"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "Walloons out: the chant"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "Walloons out: more Dutch courses only from 1911"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "Walloons out: Leuven is in Dutch-speaking Flanders"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "Related (Erasmus)"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "Related (World War I)"
+    },
+    {
+      "title": "Inside the Belgian Library That Tore Itself Apart",
+      "publisher": "Atlas Obscura (Matthew Taub, 2019)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided",
+      "accessed": "2026-12-21",
+      "supports": "Walloons out: almost entirely in French, with one exception"
+    },
+    {
+      "title": "What six centuries of higher education say about Belgium",
+      "publisher": "The Brussels Times",
+      "url": "https://brusselstimes.com/1330935/belgiums-higher-education-is-six-centuries-old-my-university-too-2",
+      "accessed": "2026-12-21",
+      "supports": "Walloons out: re-created in the 1830s, in French from the start"
+    },
+    {
+      "title": "What six centuries of higher education say about Belgium",
+      "publisher": "The Brussels Times",
+      "url": "https://brusselstimes.com/1330935/belgiums-higher-education-is-six-centuries-old-my-university-too-2",
+      "accessed": "2026-12-21",
+      "supports": "Walloons out: re-created in the 1830s (this source says 1835; Atlas Obscura dates the bishops’ takeover to 1834)"
+    },
+    {
+      "title": "What six centuries of higher education say about Belgium",
+      "publisher": "The Brussels Times",
+      "url": "https://brusselstimes.com/1330935/belgiums-higher-education-is-six-centuries-old-my-university-too-2",
+      "accessed": "2026-12-21",
+      "supports": "Walloons out: brought down the government in 1968"
+    },
+    {
+      "title": "What six centuries of higher education say about Belgium",
+      "publisher": "The Brussels Times",
+      "url": "https://brusselstimes.com/1330935/belgiums-higher-education-is-six-centuries-old-my-university-too-2",
+      "accessed": "2026-12-21",
+      "supports": "Turn and Walloons out: a new town 30 km south, across the language border"
+    },
+    {
+      "title": "What six centuries of higher education say about Belgium",
+      "publisher": "The Brussels Times",
+      "url": "https://brusselstimes.com/1330935/belgiums-higher-education-is-six-centuries-old-my-university-too-2",
+      "accessed": "2026-12-21",
+      "supports": "Body: two institutions, 1970; most works divided by shelf mark"
+    },
+    {
+      "title": "Les bibliothèques de l’UCL (Jean Germain and Charles-Henri Nyns)",
+      "publisher": "UCLouvain (DIAL research repository)",
+      "url": "https://research.dial.uclouvain.be/bitstreams/97a23a09-6b01-4586-9af9-149912f30e38/download",
+      "accessed": "2026-12-21",
+      "supports": "The divorce: professors can be hired; but books?"
+    },
+    {
+      "title": "Les bibliothèques de l’UCL (Jean Germain and Charles-Henri Nyns)",
+      "publisher": "UCLouvain (DIAL research repository)",
+      "url": "https://research.dial.uclouvain.be/bitstreams/97a23a09-6b01-4586-9af9-149912f30e38/download",
+      "accessed": "2026-12-21",
+      "supports": "The divorce: books received sorted from joint purchases"
+    },
+    {
+      "title": "Les bibliothèques de l’UCL (Jean Germain and Charles-Henri Nyns)",
+      "publisher": "UCLouvain (DIAL research repository)",
+      "url": "https://research.dial.uclouvain.be/bitstreams/97a23a09-6b01-4586-9af9-149912f30e38/download",
+      "accessed": "2026-12-21",
+      "supports": "Turn: evens to the French-speaking UCL, odds to the Dutch-speaking KUL"
+    },
+    {
+      "title": "Les bibliothèques de l’UCL (Jean Germain and Charles-Henri Nyns)",
+      "publisher": "UCLouvain (DIAL research repository)",
+      "url": "https://research.dial.uclouvain.be/bitstreams/97a23a09-6b01-4586-9af9-149912f30e38/download",
+      "accessed": "2026-12-21",
+      "supports": "The divorce: eight years under one roof"
+    },
+    {
+      "title": "Les bibliothèques de l’UCL (Jean Germain and Charles-Henri Nyns)",
+      "publisher": "UCLouvain (DIAL research repository)",
+      "url": "https://research.dial.uclouvain.be/bitstreams/97a23a09-6b01-4586-9af9-149912f30e38/download",
+      "accessed": "2026-12-21",
+      "supports": "The divorce: the last big move, 1979"
+    },
+    {
+      "title": "Les bibliothèques de l’UCL (Jean Germain and Charles-Henri Nyns)",
+      "publisher": "UCLouvain (DIAL research repository)",
+      "url": "https://research.dial.uclouvain.be/bitstreams/97a23a09-6b01-4586-9af9-149912f30e38/download",
+      "accessed": "2026-12-21",
+      "supports": "The divorce: nearly 120 trucks, 23,000 crates"
+    },
+    {
+      "title": "Belgium, a federal state",
+      "publisher": "Belgium.be (Belgian federal government)",
+      "url": "https://www.belgium.be/en/about_belgium/government/federale_staat",
+      "accessed": "2026-12-21",
+      "supports": "Body: three official languages"
+    },
+    {
+      "title": "Belgium, a federal state",
+      "publisher": "Belgium.be (Belgian federal government)",
+      "url": "https://www.belgium.be/en/about_belgium/government/federale_staat",
+      "accessed": "2026-12-21",
+      "supports": "The country too: six reforms, 1970 to 2014"
+    },
+    {
+      "title": "Belgium, a federal state",
+      "publisher": "Belgium.be (Belgian federal government)",
+      "url": "https://www.belgium.be/en/about_belgium/government/federale_staat",
+      "accessed": "2026-12-21",
+      "supports": "Body and The country too: a federal state of communities and regions"
+    },
+    {
+      "title": "Belgium, a federal state",
+      "publisher": "Belgium.be (Belgian federal government)",
+      "url": "https://www.belgium.be/en/about_belgium/government/federale_staat",
+      "accessed": "2026-12-21",
+      "supports": "The country too: three communities, by language and culture"
+    },
+    {
+      "title": "Belgium, a federal state",
+      "publisher": "Belgium.be (Belgian federal government)",
+      "url": "https://www.belgium.be/en/about_belgium/government/federale_staat",
+      "accessed": "2026-12-21",
+      "supports": "The country too: three regions, from economic interests"
+    },
+    {
+      "title": "Belgium, a federal state",
+      "publisher": "Belgium.be (Belgian federal government)",
+      "url": "https://www.belgium.be/en/about_belgium/government/federale_staat",
+      "accessed": "2026-12-21",
+      "supports": "The country too: the regions"
+    },
+    {
+      "title": "Belgium, a federal state",
+      "publisher": "Belgium.be (Belgian federal government)",
+      "url": "https://www.belgium.be/en/about_belgium/government/federale_staat",
+      "accessed": "2026-12-21",
+      "supports": "The country too: what stays federal"
+    },
+    {
+      "title": "La collection de l'ancienne bibliothèque universitaire de Louvain rassemblée en ligne",
+      "publisher": "RTBF (Belga, 2018)",
+      "url": "https://www.rtbf.be/article/la-collection-de-l-ancienne-bibliotheque-universitaire-de-louvain-rassemblee-en-ligne-9819145",
+      "accessed": "2026-12-21",
+      "supports": "One shelf again: the project, announced 2018"
+    },
+    {
+      "title": "La collection de l'ancienne bibliothèque universitaire de Louvain rassemblée en ligne",
+      "publisher": "RTBF (Belga, 2018)",
+      "url": "https://www.rtbf.be/article/la-collection-de-l-ancienne-bibliotheque-universitaire-de-louvain-rassemblee-en-ligne-9819145",
+      "accessed": "2026-12-21",
+      "supports": "One shelf again: the books stay where they are and are digitised into a shared whole"
+    },
+    {
+      "title": "Belgium's independence (1830 - present time)",
+      "publisher": "Belgium.be (Belgian federal government)",
+      "url": "https://www.belgium.be/en/about_belgium/country/history/belgium_from_1830",
+      "accessed": "2026-12-21",
+      "supports": "Related (Congo): Leopold II, then the state"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The library that tore itself apart (Atlas Obscura)",
+      "url": "https://assets.atlasobscura.com/articles/when-was-the-leuven-library-divided"
+    },
+    {
+      "kind": "read",
+      "title": "How the federal state works (Belgium.be)",
+      "url": "https://www.belgium.be/en/about_belgium/government/federale_staat"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000546.jpg",
+    "render": "original",
+    "description": "The university library in Leuven: a long gabled building over an arcade, with a tall bell tower, seen across a wide, nearly empty square.",
+    "creator": "Wouterhagens",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ladeuzeplein_(cropped).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ladeuzeplein_%28cropped%29.jpg",
+    "license": "Public domain (released by the photographer)",
+    "credit": "Wouterhagens, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "none; the Commons file is itself a crop of the photographer’s original",
+    "restrictions": null,
+    "sha256": "f81de076f0c21d532a74b59b784614585a5b68ab51e4b681fc778e0027608345",
+    "bytes": 519649,
+    "width": 1853,
+    "height": 1386
+  },
+  "drawing": {
+    "file": "MD000546-drawing.svg",
+    "description": "Two bookshelves side by side. Every second book is missing from the first and stands on the second, with dotted outlines marking the gaps. Labelled ODDS AND EVENS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

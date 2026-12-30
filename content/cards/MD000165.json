@@ -1,0 +1,161 @@
+{
+  "id": "MD000165",
+  "subject": {
+    "title": "The Ten Commandments (Judaism/Christianity)",
+    "canon_ref": "canon.txt:1165"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": null,
+  "format": 2,
+  "headline": "Two reasons to rest",
+  "turn": "One ancient scribe wrote down both.",
+  "body": "The Ten Commandments give two reasons for keeping the Sabbath. In Exodus, God rests after making the world. In Deuteronomy, the people must remember having been slaves in Egypt. The same weekly pause can be heard as an echo of creation and a reminder of what freedom means.",
+  "story": [
+    {
+      "label": "The small scroll",
+      "text": "Among the Dead Sea Scrolls is a small one, dated to 30–1 BCE, with one of the earliest known copies of the Ten Commandments.\n\nIts Sabbath begins as Deuteronomy’s does, and gives Deuteronomy’s reason: remember that you were a servant in Egypt. Then it keeps going. “For six days the Lord made the heavens and the earth…”\n\nThe scholar Esther Eshel sees the aim as uniting the two versions."
+    },
+    {
+      "label": "One utterance",
+      "text": "The Talmud meets a puzzle like it. One version opens with “Remember” the Sabbath, the other with “Observe” it. Both, it teaches, were spoken in one utterance, as no human mouth can speak and no human ear can hear.\n\nA hymn sung in synagogue on Friday nights, *Lecha Dodi*, still says so. And Kiddush, said over the wine, recalls both reasons: creation, and the Exodus from Egypt."
+    }
+  ],
+  "closing": "Read the two Sabbath passages side by side.",
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Exodus, Deuteronomy and the scroll, side by side (Biblical Archaeology Society)",
+      "url": "https://library.biblicalarchaeology.org/sidebar/one-commandment-three-versions/"
+    },
+    {
+      "kind": "see",
+      "title": "The scroll itself (Leon Levy Dead Sea Scrolls Digital Library)",
+      "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q41-1"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "One Commandment, Three Versions",
+      "publisher": "Biblical Archaeology Society Library",
+      "url": "https://library.biblicalarchaeology.org/sidebar/one-commandment-three-versions/",
+      "accessed": "2026-12-28",
+      "supports": "Headline and body: Exodus and Deuteronomy give different reasons for the Sabbath"
+    },
+    {
+      "title": "Exodus, Chapter 20",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/exodus/20",
+      "accessed": "2026-12-28",
+      "supports": "Body: in Exodus, God rests after making the world"
+    },
+    {
+      "title": "Deuteronomy, Chapter 5 (Jewish Publication Society, 1917)",
+      "publisher": "Mechon Mamre",
+      "url": "https://mechon-mamre.org/e/et/et0505.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body: in Deuteronomy, remember having been slaves in Egypt"
+    },
+    {
+      "title": "Kiddush",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/kiddush/",
+      "accessed": "2026-12-28",
+      "supports": "Body: the Sabbath heard as an echo of creation"
+    },
+    {
+      "title": "Featured Scrolls: The Ten Commandments, 4Q Deuteronomy n",
+      "publisher": "Leon Levy Dead Sea Scrolls Digital Library, Israel Antiquities Authority",
+      "url": "https://www.deadseascrolls.org.il/featured-scrolls",
+      "accessed": "2026-12-28",
+      "supports": "The small scroll: small, 30–1 BCE, one of the earliest known copies"
+    },
+    {
+      "title": "One Commandment, Three Versions",
+      "publisher": "Biblical Archaeology Society Library",
+      "url": "https://library.biblicalarchaeology.org/sidebar/one-commandment-three-versions/",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The small scroll: one scribe’s manuscript combines both reasons"
+    },
+    {
+      "title": "One Commandment, Three Versions",
+      "publisher": "Biblical Archaeology Society Library",
+      "url": "https://library.biblicalarchaeology.org/sidebar/one-commandment-three-versions/",
+      "accessed": "2026-12-28",
+      "supports": "The small scroll: its Sabbath text gives Egypt, then goes on to creation"
+    },
+    {
+      "title": "The Oldest Known Copy of the Decalogue?, by Esther Eshel",
+      "publisher": "TheTorah.com (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.thetorah.com/article/the-oldest-known-copy-of-the-decalogue",
+      "accessed": "2026-12-28",
+      "supports": "The small scroll: Eshel on the aim of the text"
+    },
+    {
+      "title": "Shevuot 20b (Babylonian Talmud, William Davidson edition)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/texts/Shevuot.20b?context=0",
+      "accessed": "2026-12-28",
+      "supports": "One utterance: Remember and Observe, spoken in one utterance"
+    },
+    {
+      "title": "Lecha Dodi",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/lekhah-dodi/",
+      "accessed": "2026-12-28",
+      "supports": "One utterance: the hymn is sung in synagogue on Friday night"
+    },
+    {
+      "title": "Lecha Dodi",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/lekhah-dodi/",
+      "accessed": "2026-12-28",
+      "supports": "One utterance: the hymn repeats the teaching"
+    },
+    {
+      "title": "Kiddush",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/kiddush/",
+      "accessed": "2026-12-28",
+      "supports": "One utterance: Kiddush names both reasons"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000165.jpg",
+    "render": "original",
+    "description": "Moses showing the Tablets of the Law, painted panel, c. 1560–1600, Rijksmuseum SK-A-4487",
+    "creator": "Anonymous painter, Southern Netherlands",
+    "source_page": "https://www.rijksmuseum.nl/en/collection/object/Moses-showing-the-Tables-of-the-Law-with-the-Ten-Commandments-in-Calligraphy--9242ed8919b74eabe764a30a4f46495b",
+    "file_url": "https://iiif.micr.io/VuJNE/full/max/0/default.jpg",
+    "license": "Public domain, per Rijksmuseum",
+    "credit": "Rijksmuseum, SK-A-4487",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "9937996492d6b13684e52b864d0300d1b4b1161deb4cc0b4d3f18de233c1c6ee",
+    "bytes": 1038420,
+    "width": 1349,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000165-drawing.svg",
+    "description": "Seven day boxes, six hatched with work and the seventh empty, with arrows into it from a sun and from a broken chain."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

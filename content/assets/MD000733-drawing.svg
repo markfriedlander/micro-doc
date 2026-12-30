@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112L52 66l12 9 36-61 14 22 10-9 32 50 11-7 21 42" stroke-dasharray="2 5"/>
+    <path d="M10 112h180"/>
+    <path d="M34 112L38 112.0L42 111.9L46 111.8L50 111.5L54 111.1L58 110.3L62 109.1L66 107.2L70 104.5L74 100.9L78 96.5L82 91.5L86 86.4L90 81.7L94 78.2L98 76.2L102 76.2L106 78.2L110 81.7L114 86.4L118 91.5L122 96.5L126 100.9L130 104.5L134 107.2L138 109.1L142 110.3L146 111.1L150 111.5L154 111.8L158 111.9L162 112.0L166 112.0"/>
+    <path d="M54 105.1l-2 5.500M54 105.1l2.500 5M54 105.1v-5M51 103.1l3-2 3 1.500M64 102.2l-2 5.500M64 102.2l2.500 5M64 102.2v-5M61 100.2l3-2 3 1.500M74 94.9l-2 5.500M74 94.9l2.500 5M74 94.9v-5M71 92.9l3-2 3 1.500M97 70.6l-2 5.500M97 70.6l2.500 5M97 70.6v-5M94 68.6l3-2 3 1.500M106 72.2l-2 5.500M106 72.2l2.500 5M106 72.2v-5M103 70.2l3-2 3 1.500" stroke-width="1.300"/>
+    <g transform="translate(86 81.9) rotate(-35)" stroke-width="1.200"><ellipse rx="5" ry="3.800"/><path d="M-2-3.400v6.800M1.500-3.500v7"/></g>
+  </g>
+  <g fill="currentColor"><circle cx="54" cy="97.9" r="1.900"/><circle cx="64" cy="95.0" r="1.900"/><circle cx="74" cy="87.7" r="1.900"/><circle cx="97" cy="63.4" r="1.900"/><circle cx="106" cy="65.0" r="1.900"/><circle cx="80" cy="72" r=".9"/><circle cx="84" cy="66" r=".9"/><circle cx="78" cy="64" r=".9"/><circle cx="89" cy="69" r=".9"/><circle cx="74" cy="70" r=".9"/><circle cx="86" cy="60" r=".9"/><circle cx="92" cy="64" r=".9"/><circle cx="70" cy="77" r=".9"/><circle cx="81" cy="57" r=".9"/></g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">MADE LARGER</text>
+</svg>

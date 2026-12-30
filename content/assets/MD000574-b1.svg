@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 118h172"/>
+    <path d="M34 118V18M34 98.800h5M34 79.600h5M34 60.400h5M34 41.200h5M34 22h5"/>
+    <path d="M44 28.400h40M44 37h84M44 65.200h112" stroke-dasharray="3 4" stroke-width="1"/>
+    <path d="M86 23h15v11H86zM101 26l7-2v9l-7-2M93 34v78M85 118l8-14 8 14"/>
+    <circle cx="137" cy="37" r="8"/><circle cx="134" cy="37" r="1" fill="currentColor"/>
+    <path d="M137 45v36M137 54l-8 16M137 54l8 16M137 81l-6 37M137 81l6 37"/>
+    <path d="M157 65c0-7 5-10 12-10s13 3 13 8-6 8-12 8-13-1-13-6z"/>
+    <circle cx="162" cy="64" r="1.200" fill="currentColor"/>
+    <path d="M170 71c-1 8-1 10-3 14-6 10-6 26-2 31h15c4-8 4-22-2-31-3-4-3-8-3-14M167 88l-8 16"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHOSE EYES</text>
+</svg>

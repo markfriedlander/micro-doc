@@ -1,0 +1,291 @@
+{
+  "id": "MD000854",
+  "subject": {
+    "title": "Max Planck – Quantum Hypothesis",
+    "canon_ref": "canon.txt:206"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1900",
+    "kind": "discovered",
+    "start": 1900,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Planck cut energy into pieces to make a formula work.",
+  "turn": "Did he know what he had found?",
+  "body": "In December 1900, in Berlin, Max Planck explained the glow of hot bodies by dividing energy into finite portions. Their size depended on a new constant, h. Quantum theory grew from it. In 1931 he called the step “a purely formal assumption.”",
+  "story": [
+    {
+      "label": "The fit",
+      "text": "Why does a heated wire turn red, then white? In 1900, physicists in Berlin had measured the glow of hot bodies closely, and the accepted law failed at very low frequencies.\n\nOn October 19, Planck presented a formula that fit. But he soon saw that what lay beneath it was “scarcely more than an inspired guess,” writes the historian Helge Kragh. He wanted a reason."
+    },
+    {
+      "label": "The pieces",
+      "text": "To find one, he adapted a way of counting from Ludwig Boltzmann. Cut the energy into equal portions, then count the ways to share them out. Boltzmann let his portions shrink to zero at the end, and energy ran smooth again.\n\nPlanck’s couldn’t shrink. Each had a definite size: the frequency times a constant, h. Double the frequency and you double the portion. He presented this on December 14.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000854-b2.svg",
+        "description": "Two ways up to the same height: a smooth ramp on the left, and a staircase with equal steps on the right. One step’s height is marked with the letter h and the Greek letter nu, for the constant times the frequency. Schematic."
+      }
+    },
+    {
+      "label": "The letter",
+      "text": "In a letter of 1931 he recalled “a purely formal assumption.” He “really did not give it much thought”; he had to get a result, whatever the cost.\n\nAfter a 1901 paper he published nothing on it until 1906, Kragh notes. Only about 1908 did he accept that h was something classical physics couldn’t explain. By 1911 he was sure: “The hypothesis of quanta will never vanish from the world.”"
+    },
+    {
+      "label": "The walk",
+      "text": "His family told it differently. In 1900, walking in Berlin’s Grunewald, he is said to have told his son Erwin, about seven, that he’d made a discovery as important as Newton’s.\n\nErwin told a friend, who told the physicist Arnold Sommerfeld, who printed it in 1947, after the Nazis had killed Erwin. Planck’s widow (they married in 1911) backed it: he knew, “though of course not in all its consequences.”"
+    }
+  ],
+  "meaning": "Perhaps both are true. In 1900, Kragh writes, the accuracy of the new law and its constants interested Planck far more than the broken-up energy. He may have known he had found something great, and not yet known what.",
+  "closing": "How would you know if you had found something bigger than you were looking for?",
+  "related": [
+    {
+      "id": "MD000155",
+      "why": "What became of the quantum a quarter of a century later, in two forms that agreed and two men who didn’t."
+    },
+    {
+      "id": "MD000333",
+      "why": "Another way to weigh a story: by its chain, who heard it from whom."
+    },
+    {
+      "id": "MD000058",
+      "why": "Einstein’s idea of 1905, from the years when Planck published nothing on his quanta."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Max Planck, the reluctant revolutionary (Helge Kragh, Physics World)",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/"
+    },
+    {
+      "kind": "read",
+      "title": "Planck’s own account: his Nobel lecture of 1920",
+      "url": "https://www.nobelprize.org/prizes/physics/1918/planck/lecture/"
+    },
+    {
+      "kind": "read",
+      "title": "The walk, as Nature printed it in 1948",
+      "url": "https://www.nature.com/articles/161284a0"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body, The pieces: finite portions of energy"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "Body, The pieces: December 14, 1900"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "Body, The letter: the 1931 letter"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "The letter: a result at any cost"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "The fit: the older law failed at low frequencies"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "The fit: October 19"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "The fit: an inspired guess"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "The pieces: borrowed from Boltzmann"
+    },
+    {
+      "title": "On the distribution law of energy in the normal spectrum, by Max Planck (1901), translated by Peter Möck",
+      "publisher": "Portland State University",
+      "url": "https://web.pdx.edu/~pmoeck/pdf/planck-paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The letter: printed in 1901"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "The letter: his silence"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "The letter: what he accepted about 1908 (h is the quantum of action)"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "The letter: 1911"
+    },
+    {
+      "title": "Max Planck: the reluctant revolutionary, by Helge Kragh (December 1, 2000)",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: what interested him in 1900"
+    },
+    {
+      "title": "Energy in packets – What did Planck discover?",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/19252749/what-did-max-planck-discover",
+      "accessed": "2026-12-29",
+      "supports": "Body: the start of quantum theory, though he had not set out to begin it"
+    },
+    {
+      "title": "Energy in packets – What did Planck discover?",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/19252749/what-did-max-planck-discover",
+      "accessed": "2026-12-29",
+      "supports": "The fit: a wire, red then white"
+    },
+    {
+      "title": "Energy in packets – What did Planck discover?",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/19252749/what-did-max-planck-discover",
+      "accessed": "2026-12-29",
+      "supports": "The fit: 1900, the glow measured"
+    },
+    {
+      "title": "Energy in packets – What did Planck discover?",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/19252749/what-did-max-planck-discover",
+      "accessed": "2026-12-29",
+      "supports": "The pieces: Boltzmann’s portions shrink to zero"
+    },
+    {
+      "title": "Energy in packets – What did Planck discover?",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/19252749/what-did-max-planck-discover",
+      "accessed": "2026-12-29",
+      "supports": "Body, The pieces: a definite size, frequency times h"
+    },
+    {
+      "title": "Max Planck, by E. N. da C. Andrade (Nature 161, 284, February 21, 1948)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/161284a0",
+      "accessed": "2026-12-29",
+      "supports": "The walk: what Planck is said to have told his son"
+    },
+    {
+      "title": "Max Planck, by E. N. da C. Andrade (Nature 161, 284, February 21, 1948)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/161284a0",
+      "accessed": "2026-12-29",
+      "supports": "The walk: the chain"
+    },
+    {
+      "title": "Max Planck, by E. N. da C. Andrade (Nature 161, 284, February 21, 1948)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/161284a0",
+      "accessed": "2026-12-29",
+      "supports": "The walk: Planck’s widow"
+    },
+    {
+      "title": "Max Planck (1858–1947): Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Planck/",
+      "accessed": "2026-12-29",
+      "supports": "The walk: married in 1911"
+    },
+    {
+      "title": "Max Planck, by E. N. da C. Andrade (Nature 161, 284, February 21, 1948)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/161284a0",
+      "accessed": "2026-12-29",
+      "supports": "The walk: what the widow said he knew"
+    },
+    {
+      "title": "Erwin Planck: biography",
+      "publisher": "German Resistance Memorial Center, Berlin",
+      "url": "https://www.gdw-berlin.de/en/recess/biographies/index_of_persons/biographie/view-bio/erwin-planck/",
+      "accessed": "2026-12-29",
+      "supports": "The walk: Erwin was born in 1893, so seven for most of 1900"
+    },
+    {
+      "title": "Erwin Planck: biography",
+      "publisher": "German Resistance Memorial Center, Berlin",
+      "url": "https://www.gdw-berlin.de/en/recess/biographies/index_of_persons/biographie/view-bio/erwin-planck/",
+      "accessed": "2026-12-29",
+      "supports": "The walk: killed in January 1945"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000854.jpg",
+    "render": "original",
+    "description": "Max Planck at his desk, in profile, reading a small book or letter. Above the row of books hangs an oval portrait of three children. The news agency’s label on the glass negative misspells his name as “Planeck.”",
+    "creator": "Bain News Service",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Dr._Max_Planeck_(i.e._Planck)_LCCN2014686485.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Dr._Max_Planeck_%28i.e._Planck%29_LCCN2014686485.jpg",
+    "license": "Public domain (Library of Congress, George Grantham Bain Collection: no known copyright restrictions)",
+    "credit": "Bain News Service, Library of Congress, LC-DIG-ggbain-06493, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled to 2000 px with sips; no crop.",
+    "restrictions": null,
+    "sha256": "59239dd10a7cbbe02bc286a906efda643331c9c6ccb3179a1a33da67da7d539e",
+    "width": 2000,
+    "height": 1475,
+    "bytes": 498525
+  },
+  "drawing": {
+    "file": "MD000854-drawing.svg",
+    "description": "A tall man and a small boy walk hand in hand between trees, and their path rises ahead of them in small, even steps. Label: AS IMPORTANT AS NEWTON. An imagined scene."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

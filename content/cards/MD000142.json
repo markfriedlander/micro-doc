@@ -1,0 +1,247 @@
+{
+  "id": "MD000142",
+  "subject": {
+    "title": "Pompeii — Italy",
+    "canon_ref": "canon.txt:882"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "79 CE",
+    "kind": "event",
+    "start": 79,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Not stone, but plaster",
+  "body": "Pompeii’s famous figures are not petrified bodies. When Vesuvius buried the city in AD 79, ash hardened around its victims; the bodies decayed, leaving hollows. In 1863 Giuseppe Fiorelli became the first to succeed in filling them with liquid plaster. About a hundred casts have been made.",
+  "closing": "Every cast began as an empty space in the ash.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The plaster casts of Pompeii: an itinerary through the eruption of AD 79",
+      "publisher": "Pompeii Archaeological Park",
+      "url": "https://pompeiisites.org/en/comunicati/the-plaster-casts-of-pompeii-an-itinerary-through-the-eruption-of-ad-79/",
+      "accessed": "2026-12-28",
+      "supports": "Headline and body: often mistaken for petrified bodies"
+    },
+    {
+      "title": "The plaster casts of Pompeii: an itinerary through the eruption of AD 79",
+      "publisher": "Pompeii Archaeological Park",
+      "url": "https://pompeiisites.org/en/comunicati/the-plaster-casts-of-pompeii-an-itinerary-through-the-eruption-of-ad-79/",
+      "accessed": "2026-12-28",
+      "supports": "Body: ash solidified around the victims"
+    },
+    {
+      "title": "The plaster casts of Pompeii: an itinerary through the eruption of AD 79",
+      "publisher": "Pompeii Archaeological Park",
+      "url": "https://pompeiisites.org/en/comunicati/the-plaster-casts-of-pompeii-an-itinerary-through-the-eruption-of-ad-79/",
+      "accessed": "2026-12-28",
+      "supports": "Body and closing: hollows left in the hardened ash after the bodies decayed"
+    },
+    {
+      "title": "The plaster casts of Pompeii: an itinerary through the eruption of AD 79",
+      "publisher": "Pompeii Archaeological Park",
+      "url": "https://pompeiisites.org/en/comunicati/the-plaster-casts-of-pompeii-an-itinerary-through-the-eruption-of-ad-79/",
+      "accessed": "2026-12-28",
+      "supports": "Body: Fiorelli, 1863, the first to succeed"
+    },
+    {
+      "title": "The plaster casts of Pompeii: an itinerary through the eruption of AD 79",
+      "publisher": "Pompeii Archaeological Park",
+      "url": "https://pompeiisites.org/en/comunicati/the-plaster-casts-of-pompeii-an-itinerary-through-the-eruption-of-ad-79/",
+      "accessed": "2026-12-28",
+      "supports": "Body: about a hundred casts"
+    },
+    {
+      "title": "Ancient Roman Life Preserved at Pompeii",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/pompeii",
+      "accessed": "2026-12-28",
+      "supports": "Body: Vesuvius buried Pompeii in AD 79"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627482/fullTextXML",
+      "accessed": "2026-12-28",
+      "supports": "The mother: found in 1974, taken for a family"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627482/fullTextXML",
+      "accessed": "2026-12-28",
+      "supports": "The mother: three at the foot of a staircase, two adults and a child"
+    },
+    {
+      "title": "Ancient DNA recovered from Pompeii upends long-held assumptions about victims’ final moments",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2024/11/08/science/pompeii-ancient-dna-body-casts",
+      "accessed": "2026-12-28",
+      "supports": "The mother: the child at the bracelet-wearer’s hip"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627482/fullTextXML",
+      "accessed": "2026-12-28",
+      "supports": "The mother: why the adult was read as a woman and mother"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627482/fullTextXML",
+      "accessed": "2026-12-28",
+      "supports": "The mother: the other adult read as the father"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627482/fullTextXML",
+      "accessed": "2026-12-28",
+      "supports": "The mother: a second child, about four, a few meters away"
+    },
+    {
+      "title": "Ancient DNA recovered from Pompeii upends long-held assumptions about victims’ final moments",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2024/11/08/science/pompeii-ancient-dna-body-casts",
+      "accessed": "2026-12-28",
+      "supports": "The mother: believed killed trying to flee"
+    },
+    {
+      "title": "DNA evidence rewrites story of people buried in Pompeii eruption",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/23699890/1106-evan-dna-evidence-rewrites-story-of-people-buried-in-pompeii-eruption-150495-x",
+      "accessed": "2026-12-28",
+      "supports": "The bones: DNA from bone embedded in the casts"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627482/fullTextXML",
+      "accessed": "2026-12-28",
+      "supports": "The bones: all four genetically male"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627482/fullTextXML",
+      "accessed": "2026-12-28",
+      "supports": "The bones: no evidence of kinship among the four"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627482/fullTextXML",
+      "accessed": "2026-12-28",
+      "supports": "The bones: for the “father” (Individual 50) only the maternal line could be tested"
+    },
+    {
+      "title": "Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts",
+      "publisher": "Current Biology, via Europe PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11627482/",
+      "accessed": "2026-12-28",
+      "supports": "The bones: black hair and dark skin, as the likeliest reading of his genetic markers"
+    },
+    {
+      "title": "Ancient DNA recovered from Pompeii upends long-held assumptions about victims’ final moments",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2024/11/08/science/pompeii-ancient-dna-body-casts",
+      "accessed": "2026-12-28",
+      "supports": "The bones: published November 2024"
+    },
+    {
+      "title": "DNA evidence rewrites story of people buried in Pompeii eruption",
+      "publisher": "Max Planck Society",
+      "url": "https://www.mpg.de/23699890/1106-evan-dna-evidence-rewrites-story-of-people-buried-in-pompeii-eruption-150495-x",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The bones: the traditional reading and what the DNA showed"
+    },
+    {
+      "title": "Ancient DNA recovered from Pompeii upends long-held assumptions about victims’ final moments",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2024/11/08/science/pompeii-ancient-dna-body-casts",
+      "accessed": "2026-12-28",
+      "supports": "The bones: Barrett’s words"
+    },
+    {
+      "title": "Ancient DNA recovered from Pompeii upends long-held assumptions about victims’ final moments",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2024/11/08/science/pompeii-ancient-dna-body-casts",
+      "accessed": "2026-12-28",
+      "supports": "The bones: Barrett is a classicist"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000142.jpg",
+    "render": "original",
+    "description": "Plaster cast of a victim of the eruption of Vesuvius in AD 79, Pompeii",
+    "creator": "Kleuske",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pompeii_Plaster_cast_of_a_victim.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pompeii_Plaster_cast_of_a_victim.jpg",
+    "license": "CC BY 3.0 (per Wikimedia Commons file page)",
+    "credit": "Photo: Kleuske, Wikimedia Commons, CC BY 3.0.",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled via Wikimedia thumbnail and sips to at most 2000 px long edge (JPEG quality 85); no crop",
+    "restrictions": "Attribution required if redistributed.",
+    "sha256": "cfc0cb193748687d2fc394b70036f81c515f806714da7cdd083f756288520d12",
+    "bytes": 793605,
+    "width": 1500,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000142-drawing.svg",
+    "description": "A hollow in a block of ash, drawn as a dashed figure, with plaster poured in from above"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "related": [
+    {
+      "id": "MD000209",
+      "why": "Roman life frozen by Vesuvius, Roman spectacle in stone"
+    },
+    {
+      "id": "MD000288",
+      "why": "Another Pompeii find: a building site whose piles and tools helped explain Roman concrete"
+    }
+  ],
+  "revision": 3,
+  "format": 2,
+  "turn": "People poured stories into the hollows, too.",
+  "story": [
+    {
+      "label": "The mother",
+      "text": "In 1974 excavators found three people at the foot of a staircase: two adults, and a small child at the hip of one of them. That adult wore an intricate gold bracelet. A few meters away lay a second child, about four years old.\n\nThe bracelet and the child seemed to settle it. This was the mother, the other adult the father: a family that died trying to escape.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000142-b1.svg",
+        "description": "At the foot of a staircase, an adult with a small child at one hip, both drawn only as dashed outlines. The one thing on the adult drawn solid is a bracelet. Labelled THE BRACELET."
+      }
+    },
+    {
+      "label": "The bones",
+      "text": "Bone survives inside the plaster. In 2024 geneticists published what it held. All four were male and showed no kinship, though the “father” was tested only through the maternal line. The “mother” was a man: black-haired and dark-skinned, his DNA suggests.\n\nWhat he was to the child, the study doesn’t say. “Whatever their relationship was,” said the classicist Caitie Barrett, “this is someone who died trying to protect the child.”"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The DNA study, with photographs of the group (Max Planck Society)",
+      "url": "https://www.mpg.de/23699890/1106-evan-dna-evidence-rewrites-story-of-people-buried-in-pompeii-eruption-150495-x"
+    },
+    {
+      "kind": "read",
+      "title": "The paper in Current Biology, free to read",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11627482/"
+    }
+  ]
+}

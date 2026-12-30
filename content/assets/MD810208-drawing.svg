@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="22" cy="64" rx="5" ry="2.6" fill="currentColor" stroke="none"/>
+    <path d="M27 63C60 46 90 32 100 32C112 32 140 48 170 62" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M27 65C60 82 90 96 100 96C112 96 140 80 170 66" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <circle cx="100" cy="64" r="6" fill="currentColor" stroke="none"/>
+    <circle cx="90" cy="58" r="2.2" fill="currentColor" stroke="none"/><circle cx="110" cy="70" r="2.6" fill="currentColor" stroke="none"/><circle cx="108" cy="55" r="1.6" fill="currentColor" stroke="none"/><circle cx="92" cy="72" r="1.8" fill="currentColor" stroke="none"/>
+    <path d="M67.9 18.1A56 56 0 0 1 95.1 8.2" stroke-width="2.4"/>
+    <path d="M67.9 109.9A56 56 0 0 0 95.1 119.8" stroke-width="2.4"/>
+    <path d="M170 63L84 13M170 65L84 115" stroke-width="0.6" stroke-dasharray="0.8 2.2"/>
+    <path d="M170 64q6-5 12 0q-6 5-12 0z" stroke-width="1.2"/>
+    <circle cx="176" cy="64" r="1.4" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SEEING DOUBLE</text>
+</svg>

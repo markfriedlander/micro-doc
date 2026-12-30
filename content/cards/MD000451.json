@@ -1,0 +1,255 @@
+{
+  "id": "MD000451",
+  "subject": {
+    "title": "Martin Luther’s 95 Theses",
+    "canon_ref": "canon.txt:995 Martin Luther’s 95 Theses (1517, Reformation)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1517",
+    "kind": "event",
+    "start": 1517,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "October 31, 1517: Luther sends 95 theses to an archbishop.",
+  "turn": "Did he nail them to a church door? No known eyewitness says so.",
+  "body": "Martin Luther, a theology lecturer at Wittenberg, wrote 95 theses in Latin against indulgences, for a scholars’ debate, and sent them to his archbishop. Whether he also posted them on a church door is unproven. Printers, at first against his will, carried them far beyond Wittenberg.",
+  "story": [
+    {
+      "label": "The money-box",
+      "text": "Indulgences, which promise release from the penalties of sin, are being sold to pay for building St. Peter’s, under Archbishop Albrecht’s name. The preacher Johannes Tetzel is credited with a jingle: when the coin in the coffer rings, the soul from purgatory springs.\n\nLuther’s answer, thesis 43: whoever gives to the poor or lends to the needy does better than whoever buys indulgences."
+    },
+    {
+      "label": "A letter",
+      "text": "On the eve of All Saints, 1517, Luther writes to Albrecht. He calls himself “the dregs of humanity” and begs the archbishop to give the pardon preachers “another form of preaching.” A postscript adds that he may see “these my Disputations.”\n\nThey are in Latin, set out for a scholars’ debate. Anyone who cannot attend, their heading says, may argue by letter."
+    },
+    {
+      "label": "The door",
+      "text": "And the hammer? No known eyewitness account exists. Luther himself, the writer Joan Acocella notes, was vague: all he was sure of was sending the list to the archbishop.\n\nThe scene spread from Philipp Melanchthon, who told it in 1546. A note by Luther’s aide Georg Rörer agrees. But Melanchthon reached Wittenberg in 1518, Rörer in 1522. Posting debate notices on church doors, the Library of Congress says, was common.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000451-b3.svg",
+        "description": "A church door with a single sheet pinned to it, and the outline of a hammer drawn in dashes beside it: the posting that may or may not have happened. Labelled UNPROVEN."
+      }
+    },
+    {
+      "label": "The printers",
+      "text": "What carried the theses far was the press. Printers in Nuremberg, Leipzig and Basel issued them, at first against Luther’s will, about 300 copies each. Their reach surprised even him.\n\nEarly in 1518 he summed them up in German, in a short Sermon on Indulgence and Grace, for readers without Latin. By 1520 it had run through 22 editions from at least twelve print shops."
+    }
+  ],
+  "meaning": null,
+  "closing": "Does it matter whether the hammer swung, if the presses did?",
+  "related": [
+    {
+      "id": "MD000016",
+      "why": "The Library of Congress credits Gutenberg’s press, about 75 years older, with spreading Luther’s thought."
+    },
+    {
+      "id": "MD000166",
+      "why": "The church whose sale of indulgences the theses challenged."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Martin Luther as priest, heretic and outlaw (Library of Congress)",
+      "url": "https://blogs.loc.gov/international-collections/2017/10/martin-luther-as-priest-heretic-and-outlaw-the-reformation-at-500/"
+    },
+    {
+      "kind": "read",
+      "title": "Luther’s letter to Archbishop Albrecht, 31 October 1517 (Project Wittenberg)",
+      "url": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nine5-albrecht.txt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Martin Luther: Ein Sermon von dem Ablaß und Gnade, Nuremberg 1518",
+      "publisher": "bavarikon (Bavarian State Library)",
+      "url": "https://bavarikon.de/object/bav:BSB-CMS-0000000000001193?lang=en",
+      "accessed": "2026-12-19",
+      "supports": "Headline, body and A letter: sent the theses to the bishop of Brandenburg and the archbishop on 31 October 1517"
+    },
+    {
+      "title": "Martin Luther: Ein Sermon von dem Ablaß und Gnade, Nuremberg 1518",
+      "publisher": "bavarikon (Bavarian State Library)",
+      "url": "https://bavarikon.de/object/bav:BSB-CMS-0000000000001193?lang=en",
+      "accessed": "2026-12-19",
+      "supports": "Body and turn: the posting on the church door is unproven"
+    },
+    {
+      "title": "Martin Luther: Ein Sermon von dem Ablaß und Gnade, Nuremberg 1518",
+      "publisher": "bavarikon (Bavarian State Library)",
+      "url": "https://bavarikon.de/object/bav:BSB-CMS-0000000000001193?lang=en",
+      "accessed": "2026-12-19",
+      "supports": "Body and The printers: printers spread the theses against his will; Nuremberg, Leipzig, Basel; about 300 copies each"
+    },
+    {
+      "title": "Martin Luther: Ein Sermon von dem Ablaß und Gnade, Nuremberg 1518",
+      "publisher": "bavarikon (Bavarian State Library)",
+      "url": "https://bavarikon.de/object/bav:BSB-CMS-0000000000001193?lang=en",
+      "accessed": "2026-12-19",
+      "supports": "The printers: early 1518 German summary, the Sermon on Indulgence and Grace"
+    },
+    {
+      "title": "Martin Luther: Ein Sermon von dem Ablaß und Gnade, Nuremberg 1518",
+      "publisher": "bavarikon (Bavarian State Library)",
+      "url": "https://bavarikon.de/object/bav:BSB-CMS-0000000000001193?lang=en",
+      "accessed": "2026-12-19",
+      "supports": "The printers: for readers without Latin; 22 editions by 1520 from at least twelve shops"
+    },
+    {
+      "title": "Martin Luther as Priest, Heretic, and Outlaw: The Reformation at 500",
+      "publisher": "Library of Congress (4 Corners of the World blog)",
+      "url": "https://blogs.loc.gov/international-collections/2017/10/martin-luther-as-priest-heretic-and-outlaw-the-reformation-at-500/",
+      "accessed": "2026-12-19",
+      "supports": "Body, A letter and The door: written in Latin for a scholarly debate; posting debate notices on church doors was common practice"
+    },
+    {
+      "title": "Martin Luther as Priest, Heretic, and Outlaw: The Reformation at 500",
+      "publisher": "Library of Congress (4 Corners of the World blog)",
+      "url": "https://blogs.loc.gov/international-collections/2017/10/martin-luther-as-priest-heretic-and-outlaw-the-reformation-at-500/",
+      "accessed": "2026-12-19",
+      "supports": "The money-box: Tetzel is credited with the coffer jingle"
+    },
+    {
+      "title": "Martin Luther as Priest, Heretic, and Outlaw: The Reformation at 500",
+      "publisher": "Library of Congress (4 Corners of the World blog)",
+      "url": "https://blogs.loc.gov/international-collections/2017/10/martin-luther-as-priest-heretic-and-outlaw-the-reformation-at-500/",
+      "accessed": "2026-12-19",
+      "supports": "The printers: the reach surprised even Luther; related: Gutenberg’s press about 75 years earlier"
+    },
+    {
+      "title": "Letter to the Archbishop Albrecht of Mainz, October 31, 1517 (Works of Martin Luther, 1915)",
+      "publisher": "Project Wittenberg (Concordia Theological Seminary)",
+      "url": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nine5-albrecht.txt",
+      "accessed": "2026-12-19",
+      "supports": "The money-box: indulgences for building St. Peter’s sold under Albrecht’s name; the promised release from penalty"
+    },
+    {
+      "title": "Letter to the Archbishop Albrecht of Mainz, October 31, 1517 (Works of Martin Luther, 1915)",
+      "publisher": "Project Wittenberg (Concordia Theological Seminary)",
+      "url": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nine5-albrecht.txt",
+      "accessed": "2026-12-19",
+      "supports": "The money-box: what buyers believed indulgences gave them"
+    },
+    {
+      "title": "Letter to the Archbishop Albrecht of Mainz, October 31, 1517 (Works of Martin Luther, 1915)",
+      "publisher": "Project Wittenberg (Concordia Theological Seminary)",
+      "url": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nine5-albrecht.txt",
+      "accessed": "2026-12-19",
+      "supports": "A letter: “the dregs of humanity”"
+    },
+    {
+      "title": "Letter to the Archbishop Albrecht of Mainz, October 31, 1517 (Works of Martin Luther, 1915)",
+      "publisher": "Project Wittenberg (Concordia Theological Seminary)",
+      "url": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nine5-albrecht.txt",
+      "accessed": "2026-12-19",
+      "supports": "A letter: begs him to impose “another form of preaching”"
+    },
+    {
+      "title": "Letter to the Archbishop Albrecht of Mainz, October 31, 1517 (Works of Martin Luther, 1915)",
+      "publisher": "Project Wittenberg (Concordia Theological Seminary)",
+      "url": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nine5-albrecht.txt",
+      "accessed": "2026-12-19",
+      "supports": "A letter: written on the eve of All Saints; the postscript about “these my Disputations”"
+    },
+    {
+      "title": "Martin Luther's 95 Theses",
+      "publisher": "luther.de",
+      "url": "https://www.luther.de/en/95thesen.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and A letter: a lecturer at Wittenberg; the heading invites those who cannot attend to dispute by letter"
+    },
+    {
+      "title": "Martin Luther's 95 Theses",
+      "publisher": "luther.de",
+      "url": "https://www.luther.de/en/95thesen.html",
+      "accessed": "2026-12-19",
+      "supports": "The money-box: thesis 43 (the 43rd item of the page’s numbered list)"
+    },
+    {
+      "title": "Martin Luther Might Not Have Nailed His 95 Theses to the Church Door",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://www.history.com/articles/martin-luther-might-not-have-nailed-his-95-theses-to-the-church-door",
+      "accessed": "2026-12-19",
+      "supports": "Turn and The door: no eyewitnesses reported; Luther was vague (Joan Acocella)"
+    },
+    {
+      "title": "Martin Luther Might Not Have Nailed His 95 Theses to the Church Door",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://www.history.com/articles/martin-luther-might-not-have-nailed-his-95-theses-to-the-church-door",
+      "accessed": "2026-12-19",
+      "supports": "The door: all he was sure of was that he sent it to the archbishop"
+    },
+    {
+      "title": "Exercise: Posting the Ninety-Five Theses",
+      "publisher": "University of Oregon (David M. Luebke, History)",
+      "url": "https://pages.uoregon.edu/dluebke/Reformations441/441Week01--Exercise95Theses-Pro.html",
+      "accessed": "2026-12-19",
+      "supports": "The door: Melanchthon spread the story in 1546"
+    },
+    {
+      "title": "Exercise: Posting the Ninety-Five Theses",
+      "publisher": "University of Oregon (David M. Luebke, History)",
+      "url": "https://pages.uoregon.edu/dluebke/Reformations441/441Week01--Exercise95Theses-Pro.html",
+      "accessed": "2026-12-19",
+      "supports": "The door: Georg Rörer’s handwritten note says the theses were posted on the church doors"
+    },
+    {
+      "title": "Exercise: Posting the Ninety-Five Theses",
+      "publisher": "University of Oregon (David M. Luebke, History)",
+      "url": "https://pages.uoregon.edu/dluebke/Reformations441/441Week01--Exercise95Theses-Pro.html",
+      "accessed": "2026-12-21",
+      "supports": "The door: Rörer was Luther’s aide and reached Wittenberg only in 1522"
+    },
+    {
+      "title": "Philipp Melanchthon",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Philipp-Melanchthon",
+      "accessed": "2026-12-21",
+      "supports": "The door: Melanchthon reached Wittenberg only in 1518"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000451.jpg",
+    "render": "original",
+    "description": "The Ninety-Five Theses as a single printed sheet in Latin, opening “Amore et studio elucidande veritatis” (“Out of love and zeal for clarifying the truth”): the copy printed in Nuremberg in 1517 by Hieronymus Höltzel, now in the Berlin State Library.",
+    "creator": "Martin Luther (text); printed by Hieronymus Höltzel, Nuremberg, 1517",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ninety-Five_Theses_WDL7497.png",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ninety-Five_Theses_WDL7497.png",
+    "license": "Public domain (printed 1517); scan from the World Digital Library",
+    "credit": "Berlin State Library, via the World Digital Library and Wikimedia Commons (public domain)",
+    "accessed": "2026-12-19",
+    "modifications": "Converted from PNG (1024 × 1462) to JPEG at the same size with sips. No crop. The largest file offered.",
+    "restrictions": null,
+    "sha256": "cb4007106b5695c84c28cf2457556ba48b1fb1d7a1029f3e8218b957df077281",
+    "width": 1024,
+    "height": 1462,
+    "bytes": 1027588
+  },
+  "drawing": {
+    "file": "MD000451-drawing.svg",
+    "description": "A folded letter with a wax seal beside a tall church door with one sheet pinned to it: the letter that certainly went, and the door that may not have been used. Labelled 31 OCT 1517."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

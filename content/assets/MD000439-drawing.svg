@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 108V44c14-4 28-4 42 2 14-6 28-6 42-2v64c-14-4-28-4-42 2-14-6-28-6-42-2z"/>
+    <path d="M52 46v64"/>
+    <path d="M106 108V44c14-4 28-4 42 2 14-6 28-6 42-2v64c-14-4-28-4-42 2-14-6-28-6-42-2z" stroke-dasharray="4 3"/>
+    <path d="M148 46v64" stroke-dasharray="4 3"/>
+    <g transform="translate(46 0)" >
+      <path d="M14 84c4-6 14-6 20-4l4-6 2 4-2 6c2 4 0 8-2 10M18 84v10M32 86v8"/>
+      <path d="M24 78v-10l4-4 3 3-1 5M26 70l14-10" stroke-width="1"/>
+      <circle cx="28" cy="62" r="2.5" stroke-width="1"/>
+    </g>
+    <g transform="translate(142 0)" stroke-dasharray="3 2.5">
+      <path d="M14 84c4-6 14-6 20-4l4-6 2 4-2 6c2 4 0 8-2 10M18 84v10M32 86v8"/>
+      <path d="M24 78v-10l4-4 3 3-1 5M26 70l14-10" stroke-width="1"/>
+      <circle cx="28" cy="62" r="2.5" stroke-width="1"/>
+    </g>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHICH ONE?</text>
+</svg>

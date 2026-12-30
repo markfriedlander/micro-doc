@@ -1,0 +1,296 @@
+{
+  "id": "MD000755",
+  "subject": {
+    "title": "Rudolf Virchow – Cellular Pathology",
+    "canon_ref": "canon.txt:198"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1858",
+    "kind": "published",
+    "start": 1858,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Sent to study an epidemic, he prescribed democracy.",
+  "turn": "Then he looked inside the body and found a society there, too.",
+  "body": "In *Cellular Pathology*, his lectures of 1858, Rudolf Virchow argued that disease comes from changes in the body’s own cells. A body, he told his listeners, is “a kind of social arrangement”: many living parts that need one another, each doing its own work.",
+  "story": [
+    {
+      "label": "The prescription",
+      "text": "February 1848. Prussia sends Virchow, a doctor of twenty-six, to Upper Silesia, where typhus and famine have struck together. In one district, he reports, about a tenth of the people died in a single year.\n\nHis answer isn’t a medicine. It’s “full and unlimited democracy,” and education, “with its daughters, liberty and prosperity.” Days after he gets back to Berlin, he’s on the barricades with a pistol."
+    },
+    {
+      "label": "A free state",
+      "text": "The revolution fails. Virchow’s pay is cut, and he loses his lodgings. He takes a post in Würzburg and settles down to pathology.\n\nIn 1855 he describes the living body. It has no ruling spirit, he writes. It’s “a free state of individuals with equal rights, though not equal gifts,” and it holds together because they depend on one another."
+    },
+    {
+      "label": "Every cell",
+      "text": "So where does a tumor come from? One theory had new cells forming out of shapeless fluid. No, says Virchow: a cell comes only from a cell. He thought cancer in bone came from bone cells. Far more often, it has spread there from elsewhere.\n\nRobert Remak had published evidence in 1852 that cells come from cells, by dividing. Virchow’s 1855 essay made the idea famous and didn’t credit him."
+    },
+    {
+      "label": "Permanent guests",
+      "text": "In Silesia, Virchow had written down the lice, “permanent guests” on people’s bodies. He blamed the typhus on a miasma, a poison given off by decay. Remove the poverty, he was sure, and the epidemics wouldn’t return.\n\nIn 1909 Charles Nicolle discovered what carries typhus from person to person. It was the body louse."
+    }
+  ],
+  "meaning": "Virchow read a province and a body in much the same way: as a community whose members depend on one another. It let him see a great deal. It didn’t show him what the louse was doing.",
+  "closing": "When you’re ill, what changes if you picture a community in trouble?",
+  "related": [
+    {
+      "id": "MD000564",
+      "why": "The wider revolution of 1848, the one Virchow joined with a pistol."
+    },
+    {
+      "id": "MD000715",
+      "why": "Germ theory, which Virchow was slow to accept, tested on sheep in a farmyard."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Virchow’s typhus report, in his own words (excerpts)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Decentering Rudolf Virchow, in Medicine on a Larger Scale",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/173ADFE1171A8E60E65C782B0AEED101/core-reader",
+      "accessed": "2026-12-28",
+      "supports": "The prescription: age, 1848"
+    },
+    {
+      "title": "Report on the Typhus Epidemic in Upper Silesia, by Rudolf Virchow (excerpts)",
+      "publisher": "American Journal of Public Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167",
+      "accessed": "2026-12-28",
+      "supports": "The prescription: sent in February 1848"
+    },
+    {
+      "title": "Report on the Typhus Epidemic in Upper Silesia, by Rudolf Virchow (excerpts)",
+      "publisher": "American Journal of Public Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167",
+      "accessed": "2026-12-28",
+      "supports": "The prescription: typhus and famine together"
+    },
+    {
+      "title": "Report on the Typhus Epidemic in Upper Silesia, by Rudolf Virchow (excerpts)",
+      "publisher": "American Journal of Public Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167",
+      "accessed": "2026-12-28",
+      "supports": "The prescription: a tenth, in a single year"
+    },
+    {
+      "title": "Report on the Typhus Epidemic in Upper Silesia, by Rudolf Virchow (longer translation)",
+      "publisher": "Social Medicine",
+      "url": "https://socialmedicine.info/index.php/socialmedicine/article/download/8/15",
+      "accessed": "2026-12-28",
+      "supports": "The prescription: about a tenth in one district (Pless), 1847"
+    },
+    {
+      "title": "Report on the Typhus Epidemic in Upper Silesia, by Rudolf Virchow (excerpts)",
+      "publisher": "American Journal of Public Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167",
+      "accessed": "2026-12-28",
+      "supports": "Headline, The prescription: democracy"
+    },
+    {
+      "title": "Report on the Typhus Epidemic in Upper Silesia, by Rudolf Virchow (excerpts)",
+      "publisher": "American Journal of Public Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167",
+      "accessed": "2026-12-28",
+      "supports": "The prescription: education, liberty, prosperity"
+    },
+    {
+      "title": "Decentering Rudolf Virchow, in Medicine on a Larger Scale",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/173ADFE1171A8E60E65C782B0AEED101/core-reader",
+      "accessed": "2026-12-28",
+      "supports": "The prescription: the barricades"
+    },
+    {
+      "title": "Decentering Rudolf Virchow, in Medicine on a Larger Scale",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/173ADFE1171A8E60E65C782B0AEED101/core-reader",
+      "accessed": "2026-12-28",
+      "supports": "The prescription: a pistol"
+    },
+    {
+      "title": "Decentering Rudolf Virchow, in Medicine on a Larger Scale",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/173ADFE1171A8E60E65C782B0AEED101/core-reader",
+      "accessed": "2026-12-28",
+      "supports": "A free state: the revolution failed"
+    },
+    {
+      "title": "Decentering Rudolf Virchow, in Medicine on a Larger Scale",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/173ADFE1171A8E60E65C782B0AEED101/core-reader",
+      "accessed": "2026-12-28",
+      "supports": "A free state: pay and lodgings"
+    },
+    {
+      "title": "Decentering Rudolf Virchow, in Medicine on a Larger Scale",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/173ADFE1171A8E60E65C782B0AEED101/core-reader",
+      "accessed": "2026-12-28",
+      "supports": "A free state: Würzburg"
+    },
+    {
+      "title": "Cellular-Pathologie, by Rudolf Virchow, 1855 (in German)",
+      "publisher": "Archiv für pathologische Anatomie, via Internet Archive",
+      "url": "https://archive.org/download/1855VirchowCellularPathologieArchPathAnatPhys8339/1855_Virchow_Cellular%20Pathologie_Arch%20Path%20Anat%20Phys_8_3-39_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "A free state: no ruling spirit; a free state (the scan’s text garbles “gleichberechtigter”; translation ours)"
+    },
+    {
+      "title": "Cellular-Pathologie, by Rudolf Virchow, 1855 (in German)",
+      "publisher": "Archiv für pathologische Anatomie, via Internet Archive",
+      "url": "https://archive.org/download/1855VirchowCellularPathologieArchPathAnatPhys8339/1855_Virchow_Cellular%20Pathologie_Arch%20Path%20Anat%20Phys_8_3-39_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "A free state: held together by mutual dependence (the scan’s text has “weii” for “weil”; translation ours)"
+    },
+    {
+      "title": "Cellular Pathology, by Rudolf Virchow, translated by Frank Chance",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/download/cellularpatholog00vircuoft/cellularpatholog00vircuoft_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Turn, body: a social arrangement"
+    },
+    {
+      "title": "Cellular Pathology, by Rudolf Virchow, translated by Frank Chance",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/download/cellularpatholog00vircuoft/cellularpatholog00vircuoft_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Body: mutually dependent, each with its own work"
+    },
+    {
+      "title": "Rudolf Carl Virchow (1821–1902), by Megan Kearl",
+      "publisher": "Embryo Project Encyclopedia, Arizona State University",
+      "url": "https://embryo.asu.edu/pages/rudolf-carl-virchow-1821-1902",
+      "accessed": "2026-12-28",
+      "supports": "Body: disease as changes in cells"
+    },
+    {
+      "title": "Cellular Pathology, by Rudolf Virchow, translated by Frank Chance",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/download/cellularpatholog00vircuoft/cellularpatholog00vircuoft_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Every cell: the older theory of shapeless fluid"
+    },
+    {
+      "title": "Cellular Pathology, by Rudolf Virchow, translated by Frank Chance",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/download/cellularpatholog00vircuoft/cellularpatholog00vircuoft_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Every cell: a cell only from a cell"
+    },
+    {
+      "title": "Cellular Pathology, by Rudolf Virchow, translated by Frank Chance",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/download/cellularpatholog00vircuoft/cellularpatholog00vircuoft_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Every cell: cancer in bone, as Virchow taught it"
+    },
+    {
+      "title": "Primary Bone Cancer",
+      "publisher": "National Cancer Institute",
+      "url": "https://www.cancer.gov/types/bone/bone-fact-sheet",
+      "accessed": "2026-12-28",
+      "supports": "Every cell: cancer in bone has far more often spread from elsewhere"
+    },
+    {
+      "title": "Foundations of Modern Cell Theory",
+      "publisher": "Microbiology (OpenStax text), Lumen Learning",
+      "url": "https://courses.lumenlearning.com/suny-microbiology/chapter/foundations-of-modern-cell-theory/",
+      "accessed": "2026-12-28",
+      "supports": "Every cell: Remak, 1852"
+    },
+    {
+      "title": "Foundations of Modern Cell Theory",
+      "publisher": "Microbiology (OpenStax text), Lumen Learning",
+      "url": "https://courses.lumenlearning.com/suny-microbiology/chapter/foundations-of-modern-cell-theory/",
+      "accessed": "2026-12-28",
+      "supports": "Every cell: no credit"
+    },
+    {
+      "title": "Rudolf Carl Virchow (1821–1902), by Megan Kearl",
+      "publisher": "Embryo Project Encyclopedia, Arizona State University",
+      "url": "https://embryo.asu.edu/pages/rudolf-carl-virchow-1821-1902",
+      "accessed": "2026-12-28",
+      "supports": "Every cell: the 1855 phrase became famous"
+    },
+    {
+      "title": "Report on the Typhus Epidemic in Upper Silesia, by Rudolf Virchow (longer translation)",
+      "publisher": "Social Medicine",
+      "url": "https://socialmedicine.info/index.php/socialmedicine/article/download/8/15",
+      "accessed": "2026-12-28",
+      "supports": "Permanent guests: the lice"
+    },
+    {
+      "title": "Decentering Rudolf Virchow, in Medicine on a Larger Scale",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/173ADFE1171A8E60E65C782B0AEED101/core-reader",
+      "accessed": "2026-12-28",
+      "supports": "Permanent guests: the miasma"
+    },
+    {
+      "title": "Report on the Typhus Epidemic in Upper Silesia, by Rudolf Virchow (excerpts)",
+      "publisher": "American Journal of Public Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167",
+      "accessed": "2026-12-28",
+      "supports": "Permanent guests: remove the poverty"
+    },
+    {
+      "title": "Charles Nicolle: Biographical",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1928/nicolle/biographical/",
+      "accessed": "2026-12-28",
+      "supports": "Permanent guests, meaning: Nicolle, 1909"
+    },
+    {
+      "title": "Rudolf Virchow: Pathologist, Anthropologist, and Social Thinker",
+      "publisher": "Hektoen International",
+      "url": "https://hekint.org/2017/01/29/rudolf-virchow-pathologist-anthropologist-and-social-thinker/",
+      "accessed": "2026-12-28",
+      "supports": "Related: slow to accept germ theory"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000755.jpg",
+    "render": "original",
+    "description": "A page of Virchow’s Cellular Pathology in German. An engraving labelled Fig. 141 shows part of a tumor of the lower lip, magnified 300 times: hundreds of small cells packed side by side around two pale, onion-like globes.",
+    "creator": "Rudolf Virchow; photographed by Wellcome Images",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Rudolf_Virchow;_Die_Cellularpathologie_Wellcome_L0031001.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Rudolf_Virchow%3B_Die_Cellularpathologie_Wellcome_L0031001.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Wellcome Collection (CC BY 4.0), via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 2556 × 4446 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "a7c54150dd253d532c2d57d18856b98b0bc45578c35a912363882d4b40844b34",
+    "bytes": 1295333,
+    "width": 1149,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000755-drawing.svg",
+    "description": "The head and shoulders of a person made entirely of separate cells, each with its own nucleus, fitted together like a crowd. Labelled CITIZENS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": null
+}

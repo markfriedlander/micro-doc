@@ -1,0 +1,188 @@
+{
+  "id": "MD000589",
+  "format": 2,
+  "subject": {
+    "title": "To Kill a Mockingbird (1962)",
+    "canon_ref": "canon.txt:490"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1962",
+    "kind": "released",
+    "start": 1962,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "For six weeks, Elmer Bernstein couldn’t write a note.",
+  "turn": "Then he asked whose eyes the film was looking through.",
+  "body": "*To Kill a Mockingbird*, Robert Mulligan’s 1962 film of Harper Lee’s novel, takes on racism, the Depression, a man falsely accused. Bernstein was stuck until he realized it sees them “through the eyes of children.” So his score begins like a child, one finger on the piano.",
+  "story": [
+    {
+      "label": "One finger",
+      "text": "The obvious route was the South. “Do you want banjos and the blues?” as Bernstein later put it. But he didn’t want to get tied up with geography.\n\nThe children were the clue. He thought of how they pick out a tune: tentative, one finger, one note at a time. That gave him the piano, and with it bells, harps and the sound of a music box."
+    },
+    {
+      "label": "The cigar box",
+      "text": "The opening titles start from the same place. Their designer, Stephen Frankfurt, came from advertising. His goal, he said, was “to find a way to get into the head of a child.”\n\nA child hums. The camera moves slowly, very close, over the things in a cigar box: a crayon, a pocket watch, marbles. One marble rolls until it touches another."
+    }
+  ],
+  "closing": "Start with: the opening titles. Listen for one finger finding a tune.",
+  "related": [
+    {
+      "id": "MD000196",
+      "why": "Another film that turns on judging a man fairly"
+    },
+    {
+      "id": "MD000558",
+      "why": "Another famous novel of the Depression, filmed to look like life"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The opening titles, in stills (Art of the Title)",
+      "url": "https://www.artofthetitle.com/title/to-kill-a-mockingbird/"
+    },
+    {
+      "kind": "read",
+      "title": "Why so quiet an opening works (Design Observer)",
+      "url": "https://designobserver.com/hey/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Elmer Bernstein: An Interview",
+      "publisher": "Elmer Bernstein official site, from The Guardian, by Cynthia Millar",
+      "url": "https://elmerbernstein.com/interviews/elmer-bernstein/",
+      "accessed": "2026-12-27",
+      "supports": "Headline: six weeks without a note"
+    },
+    {
+      "title": "Elmer Bernstein: An Interview",
+      "publisher": "Elmer Bernstein official site, from The Guardian, by Cynthia Millar",
+      "url": "https://elmerbernstein.com/interviews/elmer-bernstein/",
+      "accessed": "2026-12-27",
+      "supports": "Body: racism, the Depression, the South; he was stuck"
+    },
+    {
+      "title": "Elmer Bernstein: An Interview",
+      "publisher": "Elmer Bernstein official site, from The Guardian, by Cynthia Millar",
+      "url": "https://elmerbernstein.com/interviews/elmer-bernstein/",
+      "accessed": "2026-12-27",
+      "supports": "One finger: banjos, the blues and geography"
+    },
+    {
+      "title": "Elmer Bernstein: An Interview",
+      "publisher": "Elmer Bernstein official site, from The Guardian, by Cynthia Millar",
+      "url": "https://elmerbernstein.com/interviews/elmer-bernstein/",
+      "accessed": "2026-12-27",
+      "supports": "Turn and body: seen through the eyes of children"
+    },
+    {
+      "title": "Elmer Bernstein: An Interview",
+      "publisher": "Elmer Bernstein official site, from The Guardian, by Cynthia Millar",
+      "url": "https://elmerbernstein.com/interviews/elmer-bernstein/",
+      "accessed": "2026-12-27",
+      "supports": "Body and One finger: the one-finger piano, bells, music box, harps"
+    },
+    {
+      "title": "To Kill A Mockingbird: Music",
+      "publisher": "Media Literacy Clearinghouse, by Frank W. Baker",
+      "url": "https://www.frankwbaker.com/mlc/mockingbird-music/",
+      "accessed": "2026-12-27",
+      "supports": "One finger: one note at a time"
+    },
+    {
+      "title": "To Kill A Mockingbird (1962)",
+      "publisher": "Art of the Title",
+      "url": "https://www.artofthetitle.com/title/to-kill-a-mockingbird/",
+      "accessed": "2026-12-27",
+      "supports": "The cigar box: Frankfurt’s goal"
+    },
+    {
+      "title": "To Kill A Mockingbird (1962)",
+      "publisher": "Art of the Title",
+      "url": "https://www.artofthetitle.com/title/to-kill-a-mockingbird/",
+      "accessed": "2026-12-27",
+      "supports": "The cigar box: a child hums; the box"
+    },
+    {
+      "title": "To Kill A Mockingbird (1962)",
+      "publisher": "Art of the Title",
+      "url": "https://www.artofthetitle.com/title/to-kill-a-mockingbird/",
+      "accessed": "2026-12-27",
+      "supports": "The cigar box: a pocket watch, a crayon, a marble"
+    },
+    {
+      "title": "To Kill A Mockingbird (1962)",
+      "publisher": "Art of the Title",
+      "url": "https://www.artofthetitle.com/title/to-kill-a-mockingbird/",
+      "accessed": "2026-12-27",
+      "supports": "The cigar box: very close camera"
+    },
+    {
+      "title": "Stephen Frankfurt",
+      "publisher": "Art of the Title",
+      "url": "https://www.artofthetitle.com/designer/stephen-frankfurt/",
+      "accessed": "2026-12-27",
+      "supports": "The cigar box: Frankfurt came from advertising"
+    },
+    {
+      "title": "Hey",
+      "publisher": "Design Observer, by Sean Adams",
+      "url": "https://designobserver.com/hey/",
+      "accessed": "2026-12-27",
+      "supports": "The cigar box: slow camera, one marble meets another"
+    },
+    {
+      "title": "“To Kill a Mockingbird” film premieres in Los Angeles",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/december-25/to-kill-a-mockingbird-debuts",
+      "accessed": "2026-12-27",
+      "supports": "Body: the 1962 film and Harper Lee’s novel"
+    },
+    {
+      "title": "“To Kill a Mockingbird” film premieres in Los Angeles",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/december-25/to-kill-a-mockingbird-debuts",
+      "accessed": "2026-12-27",
+      "supports": "Body: directed by Robert Mulligan"
+    },
+    {
+      "title": "“To Kill a Mockingbird” film premieres in Los Angeles",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/december-25/to-kill-a-mockingbird-debuts",
+      "accessed": "2026-12-27",
+      "supports": "Body: a man falsely accused"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:To_Kill_a_Mockingbird_(1963_US_theatrical_poster).jpg",
+    "description": "The film’s US poster: Gregory Peck in glasses on a torn photograph, above scraps of lined paper with a child’s red crayon drawing, crayons, jacks and marbles on a wooden table.",
+    "credit": "Universal Pictures, 1963; scan by Heritage Auctions, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000589-drawing.svg",
+    "description": "An open cigar box holding two marbles, a crayon and a pocket watch, with three single musical notes rising out of it, one after another."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

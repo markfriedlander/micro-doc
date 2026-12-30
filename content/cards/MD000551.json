@@ -1,0 +1,295 @@
+{
+  "id": "MD000551",
+  "subject": {
+    "title": "The Nicene Creed (Christianity)",
+    "canon_ref": "canon.txt:1166"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": {
+    "display": "c. 381",
+    "kind": "created",
+    "start": 381,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The Nicene Creed isn’t the one written at Nicaea.",
+  "turn": "So who had the right to add a word to it?",
+  "body": "The Nicene Creed, the statement of faith said in churches east and west, was most likely issued at Constantinople in 381, not Nicaea in 325. Western churches later added one Latin word to it, “filioque”: and the Son. The Eastern churches have always rejected the addition.",
+  "story": [
+    {
+      "label": "The other creed",
+      "text": "Nicaea’s bishops were fixed on the Son. Their creed named the Holy Spirit and said nothing more. The later one says more.\n\nThose who say it profess one God, the Father, maker of heaven and earth; Jesus Christ, true God, crucified under Pontius Pilate and risen; and the Holy Spirit, “the giver of life, who proceeds from the Father.” The quarrel would start right there."
+    },
+    {
+      "label": "And the Son",
+      "text": "Toledo, Spain, 589. A council held for the Visigoth king Reccared declares that the Spirit proceeds from the Father and the Son. It binds the two closely together, against the Arian teaching that the Son was created by God.\n\nThe bishops, it appears, believed the words had been in the creed all along. From Spain the longer version spread through Gaul."
+    },
+    {
+      "label": "Silver shields",
+      "text": "Rome, 810. Charlemagne’s envoys ask Pope Leo III to approve the longer creed. Leo accepts the teaching. He will not touch the text: the bishops of 381 had chosen not to include the word, and they were no less inspired than Charlemagne’s.\n\nAround then, a papal chronicle says, he had the creed displayed in St. Peter’s on two heavy silver shields, in Greek and Latin. The word was not there."
+    },
+    {
+      "label": "Two objections",
+      "text": "The Franks went on using it. In 1014, after Henry II was crowned emperor in Rome, the longer creed was sung at a papal Mass for the first time.\n\nThe Eastern churches object twice over: as an error about God, and an unauthorized addition to a venerable text. The dispute figured in the excommunications of 1054. The Orthodox still cite it among the main causes of the break with Rome."
+    },
+    {
+      "label": "Back at Nicaea",
+      "text": "İznik, Turkey, once Nicaea: 28 November 2025, for the council’s 1,700th anniversary. Another Pope Leo, the fourteenth, stands with the Orthodox patriarch Bartholomew and other Christian leaders before the ruins of a basilica.\n\nTogether they say the creed. It is the later one, as it stood before the addition. The Holy Spirit, they say, “proceeds from the Father.”"
+    }
+  ],
+  "meaning": "One way to see it: the churches disagreed about God, and also about something more familiar. When words are said together, a change made by some is felt by all.",
+  "closing": "If words belong to everyone who says them, who gets to change them?",
+  "related": [
+    {
+      "id": "MD000348",
+      "why": "The council itself, and the single Greek word its bishops fought over."
+    },
+    {
+      "id": "MD000166",
+      "why": "Where the creed’s word “catholic” comes from, and what it meant."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why did Leo leave words out of the Creed in Turkey? (Aleteia, 2025)",
+      "url": "https://www.aleteia.org/2025/11/30/why-did-leo-leave-words-out-of-the-creed-in-turkey/"
+    },
+    {
+      "kind": "read",
+      "title": "The Filioque: a Church-Dividing Issue? Catholic and Orthodox scholars tell the history together (PDF)",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Nicene Creed",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Nicene-Creed",
+      "accessed": "2026-12-21",
+      "supports": "Headline, body: most likely Constantinople; not an enlargement of Nicaea’s"
+    },
+    {
+      "title": "Nicene Creed",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Nicene-Creed",
+      "accessed": "2026-12-21",
+      "supports": "Headline, The other creed: a separate document"
+    },
+    {
+      "title": "Nicene Creed",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Nicene-Creed",
+      "accessed": "2026-12-21",
+      "supports": "Body: said east and west"
+    },
+    {
+      "title": "Nicene Creed",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Nicene-Creed",
+      "accessed": "2026-12-21",
+      "supports": "Body, turn: the added word"
+    },
+    {
+      "title": "Nicene Creed",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Nicene-Creed",
+      "accessed": "2026-12-21",
+      "supports": "Body, Two objections: always rejected; an error and an unauthorized addition"
+    },
+    {
+      "title": "Nicene Creed",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Nicene-Creed",
+      "accessed": "2026-12-21",
+      "supports": "The other creed: what it professes about Christ"
+    },
+    {
+      "title": "Nicene Creed",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Nicene-Creed",
+      "accessed": "2026-12-21",
+      "supports": "The other creed: the Holy Spirit"
+    },
+    {
+      "title": "Which Creed Is Which?",
+      "publisher": "Christian History / Christianity Today",
+      "url": "https://www.christianitytoday.com/2008/07/which-creed-is-which/",
+      "accessed": "2026-12-21",
+      "supports": "Headline: a different creed"
+    },
+    {
+      "title": "Which Creed Is Which?",
+      "publisher": "Christian History / Christianity Today",
+      "url": "https://www.christianitytoday.com/2008/07/which-creed-is-which/",
+      "accessed": "2026-12-21",
+      "supports": "The other creed: Nicaea’s creed only names the Spirit"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "And the Son: Toledo, 589, Reccared"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "And the Son: believed original; aimed at Arianism"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "And the Son: spread through Gaul"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Silver shields: Rome, 810"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Silver shields: accepts the teaching, refuses the text"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Silver shields: no less inspired; chose not to include it"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Silver shields: the shields"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Two objections: the Franks went on"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Two objections: 1014"
+    },
+    {
+      "title": "The Filioque: a Church-Dividing Issue? An Agreed Statement of the North American Orthodox-Catholic Theological Consultation (2003)",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Two objections: 1054, the excommunications"
+    },
+    {
+      "title": "Pope: Nicaea invites Christians to unity in face of violence, conflict",
+      "publisher": "Vatican News",
+      "url": "https://www.vaticannews.va/en/pope/news/2025-11/pope-leo-xiv-ecumenical-prayer-turkiye-iznik-nicaea.print.html",
+      "accessed": "2026-12-21",
+      "supports": "Back at Nicaea: said together, without the addition"
+    },
+    {
+      "title": "Arianism",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Arianism",
+      "accessed": "2026-12-21",
+      "supports": "And the Son: the Arian teaching"
+    },
+    {
+      "title": "Why did Leo leave words out of the Creed in Turkey?",
+      "publisher": "Aleteia",
+      "url": "https://www.aleteia.org/2025/11/30/why-did-leo-leave-words-out-of-the-creed-in-turkey/",
+      "accessed": "2026-12-21",
+      "supports": "Back at Nicaea: place, date, anniversary"
+    },
+    {
+      "title": "Why did Leo leave words out of the Creed in Turkey?",
+      "publisher": "Aleteia",
+      "url": "https://www.aleteia.org/2025/11/30/why-did-leo-leave-words-out-of-the-creed-in-turkey/",
+      "accessed": "2026-12-21",
+      "supports": "Back at Nicaea: the ruins, the creed said together"
+    },
+    {
+      "title": "Why did Leo leave words out of the Creed in Turkey?",
+      "publisher": "Aleteia",
+      "url": "https://www.aleteia.org/2025/11/30/why-did-leo-leave-words-out-of-the-creed-in-turkey/",
+      "accessed": "2026-12-21",
+      "supports": "Back at Nicaea: the later text without the addition"
+    },
+    {
+      "title": "Why did Leo leave words out of the Creed in Turkey?",
+      "publisher": "Aleteia",
+      "url": "https://www.aleteia.org/2025/11/30/why-did-leo-leave-words-out-of-the-creed-in-turkey/",
+      "accessed": "2026-12-21",
+      "supports": "Back at Nicaea: Bartholomew"
+    },
+    {
+      "title": "Why did Leo leave words out of the Creed in Turkey?",
+      "publisher": "Aleteia",
+      "url": "https://www.aleteia.org/2025/11/30/why-did-leo-leave-words-out-of-the-creed-in-turkey/",
+      "accessed": "2026-12-21",
+      "supports": "Two objections: the Orthodox view of the break"
+    },
+    {
+      "title": "File: First Nicea Council Icon",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:First_Nicea_Council_Icon.jpg",
+      "accessed": "2026-12-21",
+      "supports": "Linked image: an icon of the First Council of Nicaea"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://commons.wikimedia.org/wiki/File:First_Nicea_Council_Icon.jpg",
+    "description": "An icon of the First Council of Nicaea: Constantine, crowned, stands among rows of haloed bishops who hold up a long scroll of Greek. The words on it are the later creed.",
+    "creator": "Unknown artist",
+    "source_page": "https://commons.wikimedia.org/wiki/File:First_Nicea_Council_Icon.jpg",
+    "file_url": null,
+    "credit": "Unknown artist, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": null,
+    "restrictions": "Rights not established; linked, not kept.",
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000551-drawing.svg",
+    "description": "A silver shield engraved with lines of text. An insertion mark waits in one line, but the small word meant for it stays outside the shield. Labelled LEFT OUT."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

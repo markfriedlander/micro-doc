@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 98H22V20H178V98H140"/>
+    <path d="M27 103H80M144 103H173" stroke-width="1"/>
+    <circle cx="44" cy="50" r="10"/>
+    <path d="M59 50H67M64 47L67 50L64 53" stroke-width="1.1"/>
+    <path d="M137 50H145M142 47L145 50L142 53" stroke-width="1.1"/>
+    <rect x="151" y="40" width="20" height="20"/>
+    <g stroke-dasharray="0.1 4">
+      <path d="M96 58C94 40 102 32 112 32C122 32 130 40 128 58C127 72 120 80 112 80C104 80 97 72 96 58Z"/>
+      <path d="M106 79V88C92 91 80 95 78 126M118 79V88C132 91 144 95 146 126"/>
+      <path d="M106 88L112 97L118 88M112 97V126"/>
+    </g>
+    <rect x="99" y="50" width="11" height="8" rx="2.500"/>
+    <rect x="114" y="50" width="11" height="8" rx="2.500"/>
+    <path d="M110 53H114"/>
+    <path d="M103 71C105 66.500 109 66 112 67.500C115 66 119 66.500 121 71C117 70 115 70.500 112 70C109 70.500 107 70 103 71Z" fill="currentColor" stroke-width="1"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STUDY OF CHANGE</text>
+</svg>

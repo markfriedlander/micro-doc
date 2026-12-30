@@ -1,0 +1,405 @@
+{
+  "id": "MD000887",
+  "subject": {
+    "title": "Artificial Intelligence & Machine Learning (Deep Learning revolution)",
+    "canon_ref": "canon.txt:1246 Artificial Intelligence & Machine Learning (Deep Learning revolution)"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "2012",
+    "kind": "discovered",
+    "start": 2012,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "It was trained in a bedroom at his parents’ house.",
+  "turn": "Nobody told it what to look for. So what did it learn?",
+  "body": "In 2012 three people in Toronto won an image-recognition contest with neural networks that had learned from over a million labelled photos. Before that, almost no leading paper on computer vision used neural networks. Afterwards almost all did. The method, deep learning, is now the foundation of mainstream AI.",
+  "story": [
+    {
+      "label": "Examples",
+      "text": "Most software works like a recipe, says the Nobel Prize’s guide: it follows clear steps. Saying what’s in a picture is too vague for that.\n\nThe other way is to learn from examples. A neural network is a web of simple units whose connections can be made stronger or weaker. Simple ones were built in the 1950s. By the early 1970s most AI researchers had given up on them."
+    },
+    {
+      "label": "The pictures",
+      "text": "From 2006 Fei-Fei Li, now a Stanford professor, set out to collect pictures for every noun in English. They came from the web. Online gig workers labelled them. She called the collection ImageNet.\n\nFrom 2010 it had a yearly contest: sort photos into 1,000 categories. About 1.2 million came with the answers, to learn from. For two years, the best programs barely improved."
+    },
+    {
+      "label": "The bedroom",
+      "text": "Alex Krizhevsky’s network held 60 million adjustable numbers, nearly all set at random. It looked at photos and guessed. The gap between guess and label was used to nudge the numbers. Then more photos.\n\nIt went through all 1.2 million about ninety times. That took five to six days, on two graphics cards in his bedroom. He adjusted it and trained it again, for a year.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000887-b3.svg",
+        "description": "How a network learns. A picture of a cat goes in on the left and passes through three layers of linked circles. The guess, a dog, is marked wrong. The right answer, a cat, is ticked. An arrow runs from there back to the network: nudge, repeat."
+      }
+    },
+    {
+      "label": "The contest",
+      "text": "In 2012 a program got five guesses per photo. The runner-up missed 26.2 percent. The Toronto entry missed 15.3. It averaged seven networks, two first trained on ImageNet’s 15 million photos. One network alone missed 18.2 on a practice test.\n\nKrizhevsky’s teacher, Geoffrey Hinton, says: “Ilya thought we should do it, Alex made it work, and I got the Nobel Prize.” Ilya Sutskever was a fellow student."
+    },
+    {
+      "label": "What it looked for",
+      "text": "The paper prints the network’s first layer: 96 small patches, each a pattern it had learned to pick out. Some are stripes, at one angle or another. Others are blobs of colour. They had begun as random numbers.\n\nThe two graphics cards had also divided the work. One held mostly patterns that ignore colour, the other mostly colour. That happened on every run."
+    },
+    {
+      "label": "The labels",
+      "text": "In 2019 a Berkeley team gathered new photos by ImageNet’s method. A later version of the network, now called AlexNet, got 44 percent right at first guess, against 56.5 on the originals. On the photos people agreed on most, it did as well as before.\n\nThat year Li and colleagues checked the full collection’s 2,832 labels for people. They judged 1,593 potentially offensive. None were contest labels."
+    }
+  ],
+  "meaning": "Nobody told the network to look for stripes. But people had picked the photos, chosen the words and decided which answers were right. It learned from those choices too.",
+  "closing": "What can you recognise at a glance that nobody ever explained to you?",
+  "links": [
+    {
+      "kind": "read",
+      "title": "The story of AlexNet, with a photo of the computer (Computer History Museum)",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/"
+    },
+    {
+      "kind": "read",
+      "title": "The 2012 paper; the learned patterns are in Figure 3",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "How networks learn, for general readers (Nobel Prize)",
+      "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/"
+    }
+  ],
+  "related": [
+    {
+      "id": "MD000703",
+      "why": "The philosopher’s question: can a program that gives the right answers understand them?"
+    },
+    {
+      "id": "MD000698",
+      "why": "When giving a computer its instructions took days"
+    },
+    {
+      "id": "MD000822",
+      "why": "Where the pictures come from: the first portable digital camera"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "Headline and The bedroom: where it was trained"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn and What it looked for: the patterns were learned"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "Body: three people at the University of Toronto, 2012"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body and The pictures: about 1.2 million training photos in 1,000 categories"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body and The contest: the winning error rate and the runner-up’s"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "Body: before and after"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "Body: deep learning is the foundation of most AI now"
+    },
+    {
+      "title": "Popular information: The Nobel Prize in Physics 2024",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+      "accessed": "2026-12-29",
+      "supports": "Examples: ordinary software as a recipe"
+    },
+    {
+      "title": "Popular information: The Nobel Prize in Physics 2024",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+      "accessed": "2026-12-29",
+      "supports": "Examples: too vague for steps; recognising a picture"
+    },
+    {
+      "title": "Popular information: The Nobel Prize in Physics 2024",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
+      "accessed": "2026-12-29",
+      "supports": "Examples: connections made stronger or weaker"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "Examples: simple networks built in the 1950s"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "Examples: largely rejected by the early 1970s"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "The pictures: Li’s plan from 2006"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "The pictures: Li is a Stanford professor"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pictures: photos from the web, labelled by people"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "The pictures: the labelling was gig work"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "The pictures: a contest from 2010, and small gains for two years"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The bedroom: 60 million adjustable numbers"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The bedroom: the weights, nearly all of the 60 million, started at random"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The bedroom: the few that weren’t random, the biases"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "The bedroom: how the error is used to adjust the numbers"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The bedroom: about 90 passes, five to six days, two graphics cards"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "The bedroom: a year of adjusting and retraining"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The contest: what the error rate counts"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The contest: the entry averaged seven networks (two plus five), two of them first trained on the full collection"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The contest: one network alone (on the validation photos, Table 2)"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The contest: why the single network has a score on the validation photos only"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The contest: ImageNet’s full 15 million photos"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "The contest: Hinton’s summary"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "What it looked for: 96 patches in the first layer"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "What it looked for: the two cards divided the work"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks (2012)",
+      "publisher": "Krizhevsky, Sutskever and Hinton; NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "accessed": "2026-12-29",
+      "supports": "What it looked for: the split came back on every run"
+    },
+    {
+      "title": "CHM Releases AlexNet Source Code",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+      "accessed": "2026-12-29",
+      "supports": "The labels: the network’s name"
+    },
+    {
+      "title": "Do ImageNet Classifiers Generalize to ImageNet? (2019)",
+      "publisher": "Recht, Roelofs, Schmidt and Shankar, UC Berkeley; arXiv",
+      "url": "https://arxiv.org/pdf/1902.10811",
+      "accessed": "2026-12-29",
+      "supports": "The labels: new test photos made for ImageNet, by the same method"
+    },
+    {
+      "title": "alexnet (Torchvision documentation)",
+      "publisher": "PyTorch",
+      "url": "https://docs.pytorch.org/vision/main/models/generated/torchvision.models.alexnet.html",
+      "accessed": "2026-12-29",
+      "supports": "The labels: the published AlexNet the Berkeley team tested is a later version, not the 2012 network (their model list names Cadene’s pretrained-models.pytorch, which takes its AlexNet from Torchvision)"
+    },
+    {
+      "title": "Do ImageNet Classifiers Generalize to ImageNet? (2019)",
+      "publisher": "Recht, Roelofs, Schmidt and Shankar, UC Berkeley; arXiv",
+      "url": "https://arxiv.org/pdf/1902.10811",
+      "accessed": "2026-12-29",
+      "supports": "The labels: AlexNet’s first-guess (top-1) accuracy on the original photos (Table 1, ImageNet Top-1, row alexnet)"
+    },
+    {
+      "title": "Do ImageNet Classifiers Generalize to ImageNet? (2019)",
+      "publisher": "Recht, Roelofs, Schmidt and Shankar, UC Berkeley; arXiv",
+      "url": "https://arxiv.org/pdf/1902.10811",
+      "accessed": "2026-12-29",
+      "supports": "The labels: AlexNet’s first-guess (top-1) accuracy on the new photos (Table 1, same row)"
+    },
+    {
+      "title": "Do ImageNet Classifiers Generalize to ImageNet? (2019)",
+      "publisher": "Recht, Roelofs, Schmidt and Shankar, UC Berkeley; arXiv",
+      "url": "https://arxiv.org/pdf/1902.10811",
+      "accessed": "2026-12-29",
+      "supports": "The labels: with the photos people agreed on most, AlexNet’s top-1 score (Table 18, TopImages)"
+    },
+    {
+      "title": "Do ImageNet Classifiers Generalize to ImageNet? (2019)",
+      "publisher": "Recht, Roelofs, Schmidt and Shankar, UC Berkeley; arXiv",
+      "url": "https://arxiv.org/pdf/1902.10811",
+      "accessed": "2026-12-29",
+      "supports": "The labels: how those photos were chosen"
+    },
+    {
+      "title": "Towards Fairer Datasets (2019)",
+      "publisher": "Yang, Qinami, Fei-Fei, Deng and Russakovsky; arXiv",
+      "url": "https://arxiv.org/pdf/1912.07726",
+      "accessed": "2026-12-29",
+      "supports": "The labels: labels for people in the full collection, and how many were judged potentially offensive"
+    },
+    {
+      "title": "Towards Fairer Datasets (2019)",
+      "publisher": "Yang, Qinami, Fei-Fei, Deng and Russakovsky; arXiv",
+      "url": "https://arxiv.org/pdf/1912.07726",
+      "accessed": "2026-12-29",
+      "supports": "The labels: none of the offensive labels were among the contest’s 1,000 categories"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+    "description": "The home computer, with its graphics cards, that was used to create AlexNet. The photograph is part-way down the museum’s page.",
+    "creator": "University of Toronto",
+    "source_page": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+    "file_url": null,
+    "credit": "Photo: University of Toronto, at the Computer History Museum",
+    "accessed": "2026-12-29",
+    "modifications": null,
+    "restrictions": null,
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000887-drawing.svg",
+    "description": "Two rows of small squares, an impression of the network’s first layer: stripes at different angles above, blobs and rings below. Underneath: what it looked for."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

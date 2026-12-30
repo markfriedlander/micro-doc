@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="25" cy="86.700" r="5.400"/><path d="M16.8 102.700C18.5 98 21.5 95 25 95S31.5 98 33.2 102.700"/><circle cx="40" cy="86.700" r="5.400"/><path d="M31.8 102.700C33.5 98 36.5 95 40 95S46.5 98 48.2 102.700"/><circle cx="55" cy="86.700" r="5.400"/><path d="M46.8 102.700C48.5 98 51.5 95 55 95S61.5 98 63.2 102.700"/>
+    <path d="M80 41.700V106.700M78.300 63.300H81.700M78.300 86.700H81.700"/>
+    <circle cx="98" cy="67" r="4.200"/><path d="M95 63.700L95.300 60L97.700 62.900M99.300 62.900L101 60L101.400 64.200"/>
+    <ellipse cx="106.700" cy="73.300" rx="7.800" ry="5.600"/>
+    <path d="M113.500 70.500C113 65 114.500 61 117 61Q118 61 118.900 62M114.400 74Q115 75 116.400 75.600M106.700 79V106.700"/>
+    <path d="M131.700 50V100" stroke-dasharray="4.300 2.700"/>
+    <path d="M150 72.400L84.300 68.300M150 75H84.300M150 77.600L84.300 81.700" stroke-width="0.9" stroke-dasharray="0.900 4.200"/>
+    <path d="M158.300 66.700L164.200 76.700L162.200 84L158.300 86L154.600 84L152.700 76.700ZM158.300 86V106.700M151.700 106.700H165"/>
+    <path d="M16.700 120H183.300" stroke-width="0.900"/>
+  </g>
+  <text x="100" y="139.5" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="1">ZINC, GLASS, FLAME</text>
+</svg>

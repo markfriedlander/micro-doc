@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 22h164v98H18z" stroke-width="1.5"/>
+    <path d="M26 96c14-40 30 10 44-26s22 30 38-6 26 24 40-14 20 20 28 4" stroke-width="1"/>
+    <path d="M30 40c22 18 30-8 52 10s30-16 50 4 26-10 40 2" stroke-width="0.8"/>
+    <path d="M24 70c18-6 26 22 48 8s20-24 46-6 30 10 54-10" stroke-width="1.2"/>
+    <path d="M40 110c10-30 40-50 60-30s30 20 52-8" stroke-width="0.8"/>
+    <path d="M150 30c-4 6 2 10-2 16M164 50c4 4-2 8 2 12" stroke-width="0.8"/>
+    <g transform="translate(152 44) scale(1)" stroke-width="1.20">
+      <ellipse cx="0" cy="0" rx="6" ry="7"/>
+      <path d="M-4.5-5.5L-6-14M-1.5-6.8L-2-17M1.8-6.8L2.5-16M4.8-5L6.5-12.5M-6 1L-12-4"/>
+    </g>
+    <g transform="translate(168 70) scale(1)" stroke-width="1.20">
+      <ellipse cx="0" cy="0" rx="6" ry="7"/>
+      <path d="M-4.5-5.5L-6-14M-1.5-6.8L-2-17M1.8-6.8L2.5-16M4.8-5L6.5-12.5M-6 1L-12-4"/>
+    </g>
+    <g transform="translate(42 66) scale(0.8)" stroke-width="1.50" stroke-dasharray="1.5 2">
+      <ellipse cx="0" cy="0" rx="6" ry="7"/>
+      <path d="M-4.5-5.5L-6-14M-1.5-6.8L-2-17M1.8-6.8L2.5-16M4.8-5L6.5-12.5M-6 1L-12-4"/>
+    </g>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HANDS FIRST</text>
+</svg>

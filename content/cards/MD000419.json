@@ -1,0 +1,224 @@
+{
+  "id": "MD000419",
+  "subject": {
+    "title": "Montesquieu — The Spirit of Laws",
+    "canon_ref": "canon.txt:1114 Montesquieu — The Spirit of Laws"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1748",
+    "kind": "published",
+    "start": 1748,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "For Montesquieu, liberty was a mind at peace.",
+  "turn": "Strange but true, he wrote: even virtue needs limits.",
+  "body": "In *The Spirit of the Laws* (1748), Montesquieu called political liberty a tranquillity of mind: confidence in your own safety. Since anyone with power tends to abuse it, he argued, power must check power, with making laws, carrying them out and judging held in separate hands.",
+  "story": [
+    {
+      "label": "A quiet mind",
+      "text": "Liberty, Montesquieu wrote, is not unlimited freedom. It is the right to do whatever the laws permit; if one citizen could do what they forbid, every other citizen could too.\n\nWhat it feels like is calm: “a tranquillity of mind arising from the opinion each person has of his safety.” A free government is built so that “one man need not be afraid of another.”"
+    },
+    {
+      "label": "Power against power",
+      "text": "Why not trust good rulers? “Constant experience shows us that every man invested with power is apt to abuse it.” Then: “Is it not strange, though true, to say that virtue itself has need of limits?”\n\nSo power must check power. A body that both made and carried out laws could enact tyrannical laws and execute them tyrannically. Courts should leave people to “fear the office, but not the magistrate.”"
+    },
+    {
+      "label": "The oracle",
+      "text": "His model was England, where he had lived two years; Book 11 holds a chapter “Of the Constitution of England.”\n\nIn February 1788, defending the new American Constitution in *The Federalist* No. 47, James Madison called Montesquieu “the oracle who is always consulted and cited on this subject.” But even in England, Madison noted, the powers overlapped. What Montesquieu forbade, he argued, was one hand holding the whole of two."
+    }
+  ],
+  "closing": "If virtue itself needs limits, whose power would you trust unchecked?",
+  "related": [
+    {
+      "id": "MD000049",
+      "why": "The Constitution Madison defended in No. 47 by reading Montesquieu closely: separate powers that still check one another."
+    },
+    {
+      "id": "MD000388",
+      "why": "In The Federalist, Madison calls Montesquieu “the oracle” on separating powers."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montesquieu/",
+      "accessed": "2026-12-19",
+      "supports": "Cover: The Spirit of the Laws, published 1748"
+    },
+    {
+      "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montesquieu/",
+      "accessed": "2026-12-19",
+      "supports": "Cover, A quiet mind: liberty as tranquillity of mind (SL 11.6)"
+    },
+    {
+      "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montesquieu/",
+      "accessed": "2026-12-19",
+      "supports": "Cover: power must check power through separate legislative, executive and judicial powers"
+    },
+    {
+      "title": "Montesquieu, Spirit of Laws, bk. 6, ch. 2; bk. 11, chs. 1–7, 20",
+      "publisher": "The Founders’ Constitution, University of Chicago Press",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html",
+      "accessed": "2026-12-19",
+      "supports": "A quiet mind: political liberty is not unlimited freedom"
+    },
+    {
+      "title": "Montesquieu, Spirit of Laws, bk. 6, ch. 2; bk. 11, chs. 1–7, 20",
+      "publisher": "The Founders’ Constitution, University of Chicago Press",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html",
+      "accessed": "2026-12-19",
+      "supports": "A quiet mind: the right of doing whatever the laws permit"
+    },
+    {
+      "title": "Montesquieu, Spirit of Laws, bk. 6, ch. 2; bk. 11, chs. 1–7, 20",
+      "publisher": "The Founders’ Constitution, University of Chicago Press",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html",
+      "accessed": "2026-12-19",
+      "supports": "A quiet mind: tranquillity of mind; one man need not be afraid of another"
+    },
+    {
+      "title": "Montesquieu, Spirit of Laws, bk. 6, ch. 2; bk. 11, chs. 1–7, 20",
+      "publisher": "The Founders’ Constitution, University of Chicago Press",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html",
+      "accessed": "2026-12-19",
+      "supports": "Turn and Power against power: every man invested with power is apt to abuse it; virtue needs limits"
+    },
+    {
+      "title": "Montesquieu, Spirit of Laws, bk. 6, ch. 2; bk. 11, chs. 1–7, 20",
+      "publisher": "The Founders’ Constitution, University of Chicago Press",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html",
+      "accessed": "2026-12-19",
+      "supports": "Power against power: power should be a check to power"
+    },
+    {
+      "title": "Montesquieu, Spirit of Laws, bk. 6, ch. 2; bk. 11, chs. 1–7, 20",
+      "publisher": "The Founders’ Constitution, University of Chicago Press",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html",
+      "accessed": "2026-12-19",
+      "supports": "Power against power: legislative and executive united means tyrannical laws executed tyrannically"
+    },
+    {
+      "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montesquieu/",
+      "accessed": "2026-12-19",
+      "supports": "Power against power: fear the office, not the magistrate (judicial power)"
+    },
+    {
+      "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montesquieu/",
+      "accessed": "2026-12-19",
+      "supports": "Power against power: separate bodies can each check the others"
+    },
+    {
+      "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montesquieu/",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: lived in England two years; impressed by its political system"
+    },
+    {
+      "title": "Montesquieu, Spirit of Laws, bk. 6, ch. 2; bk. 11, chs. 1–7, 20",
+      "publisher": "The Founders’ Constitution, University of Chicago Press",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: Book 11, chapter 6, Of the Constitution of England"
+    },
+    {
+      "title": "The Federalist Papers: No. 47",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed47.asp",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: No. 47, New York Packet, 1 February 1788, by Madison"
+    },
+    {
+      "title": "The Federalist Papers: No. 47",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed47.asp",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: Madison’s ‘oracle’ line"
+    },
+    {
+      "title": "The Federalist Papers: No. 47",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed47.asp",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: English departments not totally separate"
+    },
+    {
+      "title": "The Federalist Papers: No. 47",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed47.asp",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: Madison’s reading, the WHOLE power of one department in the same hands as the WHOLE of another"
+    },
+    {
+      "title": "Baron de Montesquieu, Charles-Louis de Secondat",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montesquieu/",
+      "accessed": "2026-12-19",
+      "supports": "Related (Constitution): the theory’s impact on the U.S. framers"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Montesquieu (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/montesquieu/"
+    },
+    {
+      "kind": "read",
+      "title": "The Spirit of Laws, Book 11: on liberty and the Constitution of England (The Founders’ Constitution)",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000419.jpg",
+    "render": "original",
+    "description": "Title page of volume one of the first edition of De l’Esprit des loix, printed in Geneva by Barrillot & Fils in 1748. The subtitle promises the relation laws should have to each government’s constitution, customs, climate, religion and commerce. An owner has signed his name at the top.",
+    "creator": "Montesquieu (text); photograph of an original copy by Smuconlaw",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Montesquieu,_De_l%27Esprit_des_loix_(1st_ed,_1748,_vol_1,_title_page).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Montesquieu%2C_De_l%27Esprit_des_loix_%281st_ed%2C_1748%2C_vol_1%2C_title_page%29.jpg",
+    "license": "Public domain",
+    "credit": "De l’Esprit des loix, Geneva, 1748, vol. 1, title page; photograph by Smuconlaw, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 1866 × 2502 px to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "ca0ce5ac837b34c79956604ea43ef7313a822a9126d3dab54b102851abce2174",
+    "width": 1491,
+    "height": 2000,
+    "bytes": 487904
+  },
+  "drawing": {
+    "file": "MD000419-drawing.svg",
+    "description": "Three circles in a ring, each holding a small emblem: a quill for making laws, a sword for carrying them out, scales for judging. Curved arrows run from each to the next, so every power presses on another and none stands outside the circle. The label reads POWER CHECKS POWER."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

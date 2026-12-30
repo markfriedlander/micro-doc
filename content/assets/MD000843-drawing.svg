@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 94L44 82M168 94L156 82"/>
+    <path d="M44 82H156V122H44Z"/>
+    <path d="M78 82H58V46H78"/>
+    <path d="M124 52H146V82"/>
+    <path d="M78 82V18H124V82"/>
+    <g stroke-width="0.800">
+      <path d="M62 52H74M62 57H74M62 62H74M62 67H71"/>
+      <path d="M129 58H141M129 63H141M129 68H141M129 73H137"/>
+      <path d="M84 66H118M84 71H118M84 76H108"/>
+    </g>
+    <path d="M92 56C86 46 87 30 98 27C107 25 113 29 117 36L108 58C106 52 101 50 97 51C94 52 93 54 92 56Z"/>
+    <path stroke-width="0.800" d="M98 27C94 34 94 44 97 51"/>
+  </g>
+  <text x="101" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">BACKUP</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 30v74M84 104h32M46 44h108"/>
+    <path d="M100 26l-3 4h6z" fill="currentColor"/>
+    <path d="M46 44 20 80M46 44l26 36M154 44l-26 36M154 44l26 36" stroke-width="1"/>
+    <path d="M18 80h56M126 80h56"/>
+    <path d="M33 68h11v11H33z"/>
+    <path d="M48 67v12M50 67v12M52 67v12M54 67v12M56 67v12M58 67v12M60 67v12M62 67v12M64 67v12M66 67v12" stroke-width="0.8"/>
+    <path d="M143 78h22M144 74h20M143 70h22M144 66h20M145 62h18" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">A SQUARE AND TEN ROOTS</text>
+</svg>

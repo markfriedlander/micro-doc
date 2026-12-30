@@ -1,0 +1,217 @@
+{
+  "id": "MD810205",
+  "subject": {
+    "title": "Olympus Mons",
+    "canon_ref": "commissioned:space:2026-11-30"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "A mountain with a rim",
+  "turn": "In 1969 it was taken for a crater.",
+  "body": "Olympus Mons on Mars is a shield volcano about 600 kilometers across at its base. A steep escarpment surrounds it, and in places lava flows drape over that edge. From orbit, the cliff helps you see where a mountain this broad gives way to the plains.",
+  "story": [
+    {
+      "label": "The storm",
+      "text": "November 1971. Mariner 9 arrives at Mars to find dust over nearly the whole planet. “We could in effect see nothing,” said the team’s Hal Masursky. Just a few dark spots.\n\nOne of them matched Nix Olympica, the “crater” of 1969. Radar had already marked it as high ground. Now it stood above the dust. So did three neighbours: four summits, all enormous volcanoes. This one was renamed Olympus Mons.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD810205-b1.svg",
+        "description": "A schematic Mars, blank with dust except for four dark spots: three small ones in a slanting row and a larger one set apart, labelled ABOVE THE DUST."
+      }
+    }
+  ],
+  "closing": "Find the outer cliff before you look for the summit.",
+  "related": [
+    {
+      "id": "MD810209",
+      "why": "A later arrival at Mars: a rover lowered on ropes"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The dark spot in the dust, November 1971 (NASA)",
+      "url": "https://science.nasa.gov/photojournal/nix-olympica-identified-by-mariner-9-on-mars-approach"
+    },
+    {
+      "kind": "see",
+      "title": "The western cliff from Mars Express (ESA)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Escarpment_and_landslides_of_Olympus_Mons"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Olympus Mons (PIA00300)",
+      "publisher": "NASA Science Photojournal",
+      "url": "https://science.nasa.gov/photojournal/olympus-mons/",
+      "accessed": "2026-12-29",
+      "supports": "Cover: over 600 km at the base; a scarp all round; lava drapes over it"
+    },
+    {
+      "title": "Escarpment and landslides of Olympus Mons",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Escarpment_and_landslides_of_Olympus_Mons",
+      "accessed": "2026-12-29",
+      "supports": "Cover: a shield volcano on Mars"
+    },
+    {
+      "title": "Escarpment and landslides of Olympus Mons",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Escarpment_and_landslides_of_Olympus_Mons",
+      "accessed": "2026-12-29",
+      "supports": "Cover: the cliff rises above the plains"
+    },
+    {
+      "title": "Olympus Mons - highest volcano in the Solar System",
+      "publisher": "German Aerospace Center (DLR)",
+      "url": "https://www.dlr.de/en/images/2011/1/olympus-mons-highest-volcano-in-the-solar-system_655",
+      "accessed": "2026-12-29",
+      "supports": "Cover: about 600 km across at the base"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 6, p. 176",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn and The storm: taken for a crater from Mariner 6’s pictures"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 6, p. 176",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn: Mariner 6 flew in the 1969 mission"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 289",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: dust over nearly the whole planet"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 288",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: Mariner 9 arrives, November 1971"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 290",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: a few dark spots; Masursky’s words"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 290",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: one spot matched Nix Olympica"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 290",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: radar had already shown high ground"
+    },
+    {
+      "title": "Nix Olympica Identified by Mariner 9 on Mars Approach",
+      "publisher": "NASA Science Photojournal",
+      "url": "https://science.nasa.gov/photojournal/nix-olympica-identified-by-mariner-9-on-mars-approach",
+      "accessed": "2026-12-29",
+      "supports": "The storm: the dark spot was Nix Olympica, seen in 1969; radar had already shown high ground"
+    },
+    {
+      "title": "Nix Olympica Identified by Mariner 9 on Mars Approach",
+      "publisher": "NASA Science Photojournal",
+      "url": "https://science.nasa.gov/photojournal/nix-olympica-identified-by-mariner-9-on-mars-approach",
+      "accessed": "2026-12-29",
+      "supports": "The storm: standing above the dust"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 290",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: standing above the dust"
+    },
+    {
+      "title": "Mariner 9",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/mariner-9/",
+      "accessed": "2026-12-29",
+      "supports": "The storm: the dust hid the surface for weeks"
+    },
+    {
+      "title": "Mariner 9",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/mariner-9/",
+      "accessed": "2026-12-29",
+      "supports": "The storm: later named Olympus Mons; its size"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 290",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: four summits"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 290",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: enormous volcanoes"
+    },
+    {
+      "title": "On Mars: Exploration of the Red Planet, 1958–1978, chapter 9, p. 292",
+      "publisher": "NASA History (Edward and Linda Ezell)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4212.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: renamed"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD810205.jpg",
+    "render": "original",
+    "description": "Viking Orbiter 1 digital mosaic of Olympus Mons, Mars, showing the summit caldera and the scarp that rings the volcano (NASA Photojournal PIA00300).",
+    "creator": "NASA/JPL/USGS (Viking Orbiter 1)",
+    "source_page": "https://science.nasa.gov/photojournal/olympus-mons/",
+    "file_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00300/PIA00300.jpg",
+    "license": "Public domain (NASA/JPL imagery; JPL image use policy)",
+    "credit": "NASA/JPL/USGS",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled from the 4511×4172 Photojournal JPEG to 2000 px long edge with sips (JPEG quality 85); no crop",
+    "restrictions": "NASA/JPL guidelines: credit NASA/JPL/USGS; do not imply endorsement.",
+    "sha256": "9a3098c74200a0cc539798207f08051160fc74cb92fb2efec581f93580bab543",
+    "width": 2000,
+    "height": 1849,
+    "bytes": 1008830
+  },
+  "drawing": {
+    "file": "MD810205-drawing.svg",
+    "description": "A side profile of a very broad, low volcano that ends in a sheer cliff on each side, with a dotted measuring line under its base, labelled 600 KM OF MOUNTAIN."
+  },
+  "revision": 4,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
+}

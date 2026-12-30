@@ -1,0 +1,165 @@
+{
+  "id": "MD000065",
+  "subject": {
+    "title": "Iron Smelting & Iron Age Tools",
+    "canon_ref": "canon.txt:1200"
+  },
+  "kind": "origin",
+  "category": "Technology",
+  "date": null,
+  "format": 2,
+  "headline": "Iron came out like a sponge",
+  "turn": "One king asks another for good iron. The answer: not yet.",
+  "body": "Iron is common in the earth, but early smiths couldn’t melt it. A bloomery, a furnace burning charcoal, turns ore into a spongy lump called a bloom, and hammering makes that usable. In the Near East, nearly a thousand years passed between the first smelted iron and its wide use.",
+  "story": [
+    {
+      "label": "Out of stock",
+      "text": "In the 13th century BCE, an Assyrian king has asked for good iron. A Hittite king, probably Hattušili III, writes back from what is now Turkey.\n\nHis storehouse has run out, and this is a bad time for making iron. His people will make some, he promises, and he will send it when they have finished. For now, he encloses an iron blade."
+    }
+  ],
+  "closing": "What lies all around us now, waiting for someone to learn the work?",
+  "related": [
+    {
+      "id": "MD000370",
+      "why": "The metal iron joined, and its own supply problem: where the tin came from"
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why iron took so long to catch on (Penn Museum)",
+      "url": "https://www.penn.museum/sites/expedition/the-innovation-of-iron/"
+    },
+    {
+      "kind": "read",
+      "title": "The king’s letter, and another royal gift of iron (Kiel University)",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/ta_2_1.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Innovation of Iron",
+      "publisher": "Expedition Magazine, Penn Museum",
+      "url": "https://www.penn.museum/sites/expedition/the-innovation-of-iron/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: when iron came into wide use"
+    },
+    {
+      "title": "Iron smelting (bloomery)",
+      "publisher": "Material Insights",
+      "url": "https://www.materialinsights.org/technologies/iron_smelting/",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: charcoal furnace, spongy bloom, hammering"
+    },
+    {
+      "title": "Iron smelting (bloomery)",
+      "publisher": "Material Insights",
+      "url": "https://www.materialinsights.org/technologies/iron_smelting/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: iron made without melting"
+    },
+    {
+      "title": "The Innovation and Adoption of Iron in the Ancient Near East (Nathaniel L. Erb-Satullo, 2019)",
+      "publisher": "Journal of Archaeological Research (copy at Kiel University)",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/articles/literature_evaluations_old_swords/general_2019_erb-satullo_iron_neareast_review.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: early Near Eastern iron never melted"
+    },
+    {
+      "title": "The Innovation and Adoption of Iron in the Ancient Near East (Nathaniel L. Erb-Satullo, 2019)",
+      "publisher": "Journal of Archaeological Research (copy at Kiel University)",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/articles/literature_evaluations_old_swords/general_2019_erb-satullo_iron_neareast_review.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Out of stock: the letter, its date, sender (named here as Hattušili III) and recipient"
+    },
+    {
+      "title": "The Innovation and Adoption of Iron in the Ancient Near East (Nathaniel L. Erb-Satullo, 2019)",
+      "publisher": "Journal of Archaeological Research (copy at Kiel University)",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/articles/literature_evaluations_old_swords/general_2019_erb-satullo_iron_neareast_review.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Out of stock: the store has run out; a bad time for making iron"
+    },
+    {
+      "title": "The Innovation and Adoption of Iron in the Ancient Near East (Nathaniel L. Erb-Satullo, 2019)",
+      "publisher": "Journal of Archaeological Research (copy at Kiel University)",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/articles/literature_evaluations_old_swords/general_2019_erb-satullo_iron_neareast_review.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Out of stock: they will make some, not finished yet; he will send it; an iron blade meanwhile"
+    },
+    {
+      "title": "Antique Texts Concerning Iron",
+      "publisher": "Kiel University, Faculty of Engineering",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/ta_2_1.html",
+      "accessed": "2026-12-27",
+      "supports": "Out of stock: the sender’s name is less certain here, hence “probably”"
+    },
+    {
+      "title": "Antique Texts Concerning Iron",
+      "publisher": "Kiel University, Faculty of Engineering",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/ta_2_1.html",
+      "accessed": "2026-12-27",
+      "supports": "Out of stock: a bad time for making iron; good iron out of stock"
+    },
+    {
+      "title": "Antique Texts Concerning Iron",
+      "publisher": "Kiel University, Faculty of Engineering",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/ta_2_1.html",
+      "accessed": "2026-12-27",
+      "supports": "Out of stock: another translation, with the iron he sends read as a dagger-blade"
+    },
+    {
+      "title": "Antique Texts Concerning Iron",
+      "publisher": "Kiel University, Faculty of Engineering",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/ta_2_1.html",
+      "accessed": "2026-12-27",
+      "supports": "Out of stock: the Hittite empire’s place, Asia Minor (now Turkey)"
+    },
+    {
+      "title": "The Innovation and Adoption of Iron in the Ancient Near East (Nathaniel L. Erb-Satullo, 2019)",
+      "publisher": "Journal of Archaeological Research (copy at Kiel University)",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/articles/literature_evaluations_old_swords/general_2019_erb-satullo_iron_neareast_review.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: iron is more common than copper and tin"
+    },
+    {
+      "title": "The Innovation and Adoption of Iron in the Ancient Near East (Nathaniel L. Erb-Satullo, 2019)",
+      "publisher": "Journal of Archaeological Research (copy at Kiel University)",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/articles/literature_evaluations_old_swords/general_2019_erb-satullo_iron_neareast_review.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the long delay in the Near East (its causes still unclear)"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "render": "original",
+    "description": "A bloom of sponge iron just taken from a bloomery, about to be shingled (hammered); experimental archaeology project, University of Mary Washington, 2006",
+    "creator": "Morgan Riley",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Iron_bloom.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Iron_bloom.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Morgan Riley via Wikimedia Commons. CC BY-SA 3.0.",
+    "accessed": "2026-11-30",
+    "modifications": "original 1701x1417, unmodified",
+    "restrictions": "Attribution and share-alike apply to redistribution under the licence.",
+    "file": "MD000065.jpg",
+    "sha256": "14d089012e8c78067603b010f23f57fe3aeac2b64ce551cd659c8d51033e18b7",
+    "bytes": 2098332,
+    "width": 1701,
+    "height": 1417
+  },
+  "drawing": {
+    "file": "MD000065-drawing.svg",
+    "description": "A pitted, spongy iron bloom on an anvil under a swinging hammer, with an arrow to the clean smooth bar it will become."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

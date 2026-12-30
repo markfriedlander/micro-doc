@@ -1,0 +1,373 @@
+{
+  "id": "MD000644",
+  "format": 2,
+  "subject": {
+    "title": "Meiji Restoration",
+    "canon_ref": "canon.txt:1014 Meiji Restoration (1868–1912)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1868–1912",
+    "kind": "era",
+    "start": 1868,
+    "end": 1912,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Samurai made a revolution. Then it abolished the samurai.",
+  "turn": "Why would a ruling class take itself apart?",
+  "body": "In January 1868 a movement led by young samurai ended the shogun’s rule in the name of a fifteen-year-old emperor. They called it a restoration. Within ten years the lords’ domains were gone, commoners were soldiers, and the samurai had lost their privileges, their stipends and their swords.",
+  "story": [
+    {
+      "label": "The threat",
+      "text": "In 1853 American warships sail into Edo Bay and demand trade. The shogunate gives way, and signs unequal treaties. Reformers, many of them young samurai from the southwest, have watched China lose the Opium Wars. Japan, they decide, must modernize fast or lose its independence.\n\nOn 3 January 1868, in Kyoto, their side stages a coup and proclaims the emperor ruler. In practice a small group of reformers governs."
+    },
+    {
+      "label": "“I accept that”",
+      "text": "The lords still run their domains, with their own warriors. In August 1871 a few officials secretly plan to abolish all 261. One of them sounds out Saigō Takamori, who controls the samurai of Satsuma. “That is acceptable, I think,” Saigō says. Warned of “bloody uproar,” he says: “I accept that.”\n\nOn 29 August the governors are summoned and told. Seven centuries of domains end. The lords do not resist."
+    },
+    {
+      "label": "The notice",
+      "text": "In 1872 the government explains why every man of twenty, “irrespective of class,” must register for the army. It describes the old warriors: men who “carried two swords,” “living presumptuously without working,” at worst “cutting down people in cold blood.”\n\nNow, it says, farmer and soldier will be one. In 1876 wearing the swords is banned."
+    },
+    {
+      "label": "The last stand",
+      "text": "Some samurai fight back. In 1877 the greatest rising is led by Saigō himself. He had quit the government in 1873, after losing an argument over Korea.\n\nFormer samurai scorned the new army as “conscripted farmers.” It held Kumamoto against them for fifty days. By September Saigō had a few hundred men left. On the 24th government troops stormed their hill, and he died there."
+    },
+    {
+      "label": "Two answers",
+      "text": "Why did samurai lead this? One reason, says the historian Hiroki Ochiai, was rank. A low-born samurai, however able, could rise only so far, and Saigō was one. To use its talent, the elite had to tear down the system it stood on.\n\nWhy did most go quietly? The state’s promise to pay their stipends probably helped. Under the shoguns, Hidehiro Sonoda argues, warriors had already become “civil servants.”"
+    }
+  ],
+  "closing": "What would you give up to save the thing your privilege rests on?",
+  "related": [
+    {
+      "id": "MD000516",
+      "why": "Another old order coming apart: France, 1789."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the domains were abolished in secret (Nippon.com)",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/"
+    },
+    {
+      "kind": "read",
+      "title": "Whatever happened to the samurai? (JSTOR Daily)",
+      "url": "https://daily.jstor.org/whatever-happened-to-the-samurai"
+    },
+    {
+      "kind": "read",
+      "title": "The 1872 conscription notice, in full (University of Texas)",
+      "url": "https://laits.utexas.edu/~mr56267/HIST_341K/Meiji_pages/Military_Conscription_Ordi.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Meiji Restoration",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Meiji-Restoration",
+      "accessed": "2026-12-27",
+      "supports": "Body, The threat: the political revolution of 1868"
+    },
+    {
+      "title": "The Charter Oath (of the Meiji Restoration), 1868",
+      "publisher": "Asia for Educators, Columbia University",
+      "url": "https://afe.easia.columbia.edu/ps/japan/charter_oath_1868.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Body: led by young samurai"
+    },
+    {
+      "title": "The Charter Oath (of the Meiji Restoration), 1868",
+      "publisher": "Asia for Educators, Columbia University",
+      "url": "https://afe.easia.columbia.edu/ps/japan/charter_oath_1868.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: the emperor was fifteen"
+    },
+    {
+      "title": "Saigo Takamori, Portraits of Modern Japanese Historical Figures",
+      "publisher": "National Diet Library, Japan",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/85/",
+      "accessed": "2026-12-27",
+      "supports": "Body: the coup was called a restoration"
+    },
+    {
+      "title": "Satsuma Rebellion (James Stanlaw)",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/satsuma-rebellion",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Body: the class was abolished and lost its privileges, stipends and swords"
+    },
+    {
+      "title": "Meiji Restoration",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Meiji-Restoration",
+      "accessed": "2026-12-27",
+      "supports": "The threat: Perry in Edo Bay, 1853"
+    },
+    {
+      "title": "Meiji Restoration",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Meiji-Restoration",
+      "accessed": "2026-12-27",
+      "supports": "The threat: the treaties"
+    },
+    {
+      "title": "Meiji Restoration",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Meiji-Restoration",
+      "accessed": "2026-12-27",
+      "supports": "The threat: China and independence"
+    },
+    {
+      "title": "Meiji Restoration",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Meiji-Restoration",
+      "accessed": "2026-12-27",
+      "supports": "The threat: modernize to stay independent"
+    },
+    {
+      "title": "Meiji Restoration",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Meiji-Restoration",
+      "accessed": "2026-12-27",
+      "supports": "The threat: the coup in Kyoto"
+    },
+    {
+      "title": "Meiji Restoration",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Meiji-Restoration",
+      "accessed": "2026-12-27",
+      "supports": "The threat: who governed in practice"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: the lords stayed in control, as governors"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: planned in secret by a few officials"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: secrecy"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: Saigō’s position"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: Saigō’s first answer"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: the warning and his reply"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: the number of domains"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: 29 August, seven centuries"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "“I accept that”: the domains did not resist"
+    },
+    {
+      "title": "Military Conscription Ordinance of 1872 (from Sources of Japanese Tradition)",
+      "publisher": "University of Texas at Austin",
+      "url": "https://laits.utexas.edu/~mr56267/HIST_341K/Meiji_pages/Military_Conscription_Ordi.html",
+      "accessed": "2026-12-27",
+      "supports": "The notice: every man of twenty"
+    },
+    {
+      "title": "Military Conscription Ordinance of 1872 (from Sources of Japanese Tradition)",
+      "publisher": "University of Texas at Austin",
+      "url": "https://laits.utexas.edu/~mr56267/HIST_341K/Meiji_pages/Military_Conscription_Ordi.html",
+      "accessed": "2026-12-27",
+      "supports": "The notice: how it describes the old warriors"
+    },
+    {
+      "title": "Military Conscription Ordinance of 1872 (from Sources of Japanese Tradition)",
+      "publisher": "University of Texas at Austin",
+      "url": "https://laits.utexas.edu/~mr56267/HIST_341K/Meiji_pages/Military_Conscription_Ordi.html",
+      "accessed": "2026-12-27",
+      "supports": "The notice: farmer and soldier"
+    },
+    {
+      "title": "Whatever Happened to the Samurai? (Matthew Wills)",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/whatever-happened-to-the-samurai",
+      "accessed": "2026-12-27",
+      "supports": "The notice: the sword ban"
+    },
+    {
+      "title": "Meiji Restoration",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Meiji-Restoration",
+      "accessed": "2026-12-27",
+      "supports": "The last stand: samurai rebellions; Saigō’s the best known"
+    },
+    {
+      "title": "Saigo Takamori, Portraits of Modern Japanese Historical Figures",
+      "publisher": "National Diet Library, Japan",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/85/",
+      "accessed": "2026-12-27",
+      "supports": "The last stand: Saigō’s resignation"
+    },
+    {
+      "title": "Satsuma Rebellion (James Stanlaw)",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/satsuma-rebellion",
+      "accessed": "2026-12-27",
+      "supports": "The last stand: the largest rising"
+    },
+    {
+      "title": "Satsuma Rebellion (James Stanlaw)",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/satsuma-rebellion",
+      "accessed": "2026-12-27",
+      "supports": "Body and The last stand: the new army, as former samurai saw it"
+    },
+    {
+      "title": "Satsuma Rebellion (James Stanlaw)",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/satsuma-rebellion",
+      "accessed": "2026-12-27",
+      "supports": "The last stand: Kumamoto"
+    },
+    {
+      "title": "Satsuma Rebellion (James Stanlaw)",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/satsuma-rebellion",
+      "accessed": "2026-12-27",
+      "supports": "The last stand: a few hundred men left by September"
+    },
+    {
+      "title": "西郷隆盛の最後の戦いは372人vs.5万人という悲愴すぎる戦いだった",
+      "publisher": "サライ (Serai)",
+      "url": "https://serai.jp/hobby/301929/3",
+      "accessed": "2026-12-27",
+      "supports": "The last stand: government troops storm the hill, Shiroyama"
+    },
+    {
+      "title": "Saigo Takamori, Portraits of Modern Japanese Historical Figures",
+      "publisher": "National Diet Library, Japan",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/85/",
+      "accessed": "2026-12-27",
+      "supports": "The last stand: Saigō died on 24 September 1877"
+    },
+    {
+      "title": "Meiji Ishin was accomplished by the painstaking hard work of many Sego-don (Ochiai Hiroki)",
+      "publisher": "Meiji University",
+      "url": "https://www.meiji.ac.jp/cip/english/research/opinion/Hiroki_Ochiai.html",
+      "accessed": "2026-12-27",
+      "supports": "Turn and Two answers: a ruling class dismantling itself"
+    },
+    {
+      "title": "Meiji Ishin was accomplished by the painstaking hard work of many Sego-don (Ochiai Hiroki)",
+      "publisher": "Meiji University",
+      "url": "https://www.meiji.ac.jp/cip/english/research/opinion/Hiroki_Ochiai.html",
+      "accessed": "2026-12-27",
+      "supports": "Two answers: rank set the ceiling"
+    },
+    {
+      "title": "Meiji Ishin was accomplished by the painstaking hard work of many Sego-don (Ochiai Hiroki)",
+      "publisher": "Meiji University",
+      "url": "https://www.meiji.ac.jp/cip/english/research/opinion/Hiroki_Ochiai.html",
+      "accessed": "2026-12-27",
+      "supports": "Two answers: Saigō’s low rank"
+    },
+    {
+      "title": "Meiji Ishin was accomplished by the painstaking hard work of many Sego-don (Ochiai Hiroki)",
+      "publisher": "Meiji University",
+      "url": "https://www.meiji.ac.jp/cip/english/research/opinion/Hiroki_Ochiai.html",
+      "accessed": "2026-12-27",
+      "supports": "Two answers: tearing down their own system"
+    },
+    {
+      "title": "Whatever Happened to the Samurai? (Matthew Wills)",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/whatever-happened-to-the-samurai",
+      "accessed": "2026-12-27",
+      "supports": "Two answers: Sonoda’s explanation"
+    },
+    {
+      "title": "Whatever Happened to the Samurai? (Matthew Wills)",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/whatever-happened-to-the-samurai",
+      "accessed": "2026-12-27",
+      "supports": "Two answers: most went quietly"
+    },
+    {
+      "title": "Prefectures, Power, and Centralization: Japan’s Abolition of the Feudal Domains (Kawai Atsushi)",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-topics/g01159/",
+      "accessed": "2026-12-27",
+      "supports": "Two answers: stipends promised when the domains were abolished"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000644.jpg",
+    "render": "original",
+    "description": "Civil and Military Officers, a print of December 1877, three months after Saigō Takamori’s death. Around him stand men in Western uniforms and plumed hats. He sits at the front of the centre panel in patterned robes, gripping a sword. His label reads “former army general.”",
+    "creator": "Toshimasa",
+    "source_page": "https://commons.wikimedia.org/wiki/File:MET_DP147660.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/MET_DP147660.jpg",
+    "license": "CC0 1.0",
+    "credit": "Toshimasa, Civil and Military Officers, December 1877; The Metropolitan Museum of Art, gift of Lincoln Kirstein, 1959 (JP3254a–c)",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px with sips; no crop",
+    "restrictions": null,
+    "sha256": "c9ef3faa850041dd71c32204e1fb39df037d1de037a3b7d1364ab69c352baabd",
+    "width": 2000,
+    "height": 957,
+    "bytes": 899212
+  },
+  "drawing": {
+    "file": "MD000644-drawing.svg",
+    "description": "A samurai sword bent into a ring, so that the point of the blade comes round to its own handle. The label reads: the ruling class."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 62H170"/>
+    <path d="M30 18V62M170 18V62" stroke-width="1"/>
+    <path d="M62 44h28M66 44v14M86 44v14"/>
+    <path d="M112 30h16v28h-16zM112 40h16"/>
+    <path d="M140 30h20v18h-20zM150 30v18M140 39h20" stroke-width="1"/>
+    <circle cx="74" cy="38" r="3"/><path d="M74 41v10"/>
+    <path d="M40 74h16v10H40zM56 77l6-3v10l-6-3M44 74a4 4 0 1 1 8 0" />
+    <path d="M92 74h16v10H92zM108 77l6-3v10l-6-3M96 74a4 4 0 1 1 8 0" />
+    <path d="M144 74h16v10h-16zM160 77l6-3v10l-6-3M148 74a4 4 0 1 1 8 0" />
+    <path d="M48 84v8M100 84v8M152 84v8" stroke-width="1"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="40" cy="104" r="1.2"/><circle cx="52" cy="104" r="1.2"/><circle cx="64" cy="104" r="1.2"/><circle cx="76" cy="104" r="1.2"/><circle cx="88" cy="104" r="1.2"/><circle cx="100" cy="104" r="1.2"/><circle cx="112" cy="104" r="1.2"/><circle cx="124" cy="104" r="1.2"/><circle cx="136" cy="104" r="1.2"/><circle cx="148" cy="104" r="1.2"/><circle cx="160" cy="104" r="1.2"/>
+    <circle cx="34" cy="112" r="1.2"/><circle cx="46" cy="112" r="1.2"/><circle cx="58" cy="112" r="1.2"/><circle cx="70" cy="112" r="1.2"/><circle cx="82" cy="112" r="1.2"/><circle cx="94" cy="112" r="1.2"/><circle cx="106" cy="112" r="1.2"/><circle cx="118" cy="112" r="1.2"/><circle cx="130" cy="112" r="1.2"/><circle cx="142" cy="112" r="1.2"/><circle cx="154" cy="112" r="1.2"/><circle cx="166" cy="112" r="1.2"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">LIVE, ON FILM</text>
+</svg>

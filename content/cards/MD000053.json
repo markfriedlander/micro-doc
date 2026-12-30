@@ -1,0 +1,287 @@
+{
+  "id": "MD000053",
+  "subject": {
+    "title": "Microscope (Leeuwenhoek, Hooke)",
+    "canon_ref": "canon.txt:1213"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1665–1677",
+    "kind": "era",
+    "start": 1665,
+    "end": 1677,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Hooke’s microscope showed a flea in “sable Armour.”",
+  "turn": "A Delft draper with one tiny lens would see far more.",
+  "body": "Robert Hooke’s *Micrographia* of 1665, made with one of the best compound microscopes of its day, was a best-seller. But Antony van Leeuwenhoek, a draper in Delft, saw further with a single lens held to his eye: by 1676, little animals in his infusions.",
+  "story": [
+    {
+      "label": "Micrographia",
+      "text": "Robert Hooke, curator of experiments at the new Royal Society, devised one of the best compound microscopes of his time. His *Micrographia* (1665) was a best-seller; Samuel Pepys sat up until 2 a.m. reading it.\n\nIn a thin slice of cork Hooke saw pores like a honeycomb, and called them cells: “the first microscopical pores I ever saw, and perhaps, that were ever seen.”",
+      "picture": {
+        "kind": "image",
+        "file": "MD000053-b1.png",
+        "description": "Hooke’s Scheme XI from Micrographia (1665): two slices of cork seen through his microscope, full of little boxes he called cells, with a sprig of a sensitive plant below.",
+        "creator": "Robert Hooke",
+        "source_page": "https://www.gutenberg.org/cache/epub/15491/pg15491-images.html",
+        "file_url": "https://www.gutenberg.org/cache/epub/15491/images/scheme-11.png",
+        "license": "Public domain",
+        "credit": "Robert Hooke, Micrographia (1665), Scheme XI. Public domain; scan from Project Gutenberg eBook #15491.",
+        "accessed": "2026-12-19",
+        "modifications": "None; kept at the 811 × 1170 px Project Gutenberg provides.",
+        "restrictions": null,
+        "sha256": "1ba2212286e0804d0583233040001b56a6305daba9bd09bc86b6f9340174679a",
+        "width": 811,
+        "height": 1170,
+        "bytes": 210488
+      }
+    },
+    {
+      "label": "One lens",
+      "text": "In Delft, Antony van Leeuwenhoek sold cloth. He seems to have been inspired by Hooke’s book. His microscopes had one lens, set in a small brass plate: the whole instrument was only three or four inches long, held close to the eye.\n\nEarly compound microscopes, hard to build well, managed about twenty or thirty times. With skilled lens-grinding, sharp eyes and careful lighting, Leeuwenhoek’s magnified over 200, clearer and brighter."
+    },
+    {
+      "label": "Little animals",
+      "text": "On 9 October 1676 he wrote to the Royal Society about microbes in his infusions. He was probably the first to describe bacteria. A year later the Society asked Hooke to repeat Leeuwenhoek’s observations. Only when he showed members the microbes did they accept the discovery.\n\nHooke granted the simple microscope gave clearer images. But it was “offensive to my eye,” he complained, and “much strained and weakened the sight.”"
+    }
+  ],
+  "meaning": "The simpler instrument saw further, though Hooke found it hard on the eye. Leeuwenhoek’s were not the compound type used today, as Hooke’s were. For a while, one lens and a patient eye counted for more.",
+  "closing": "How much of seeing is the instrument, and how much the patience behind it?",
+  "related": [
+    {
+      "id": "MD000169",
+      "why": "The other lens instrument of the age, turned on the sky instead of a drop of water."
+    },
+    {
+      "id": "MD000119",
+      "why": "Delft in the 1600s: the microscope and the painter of light"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    },
+    {
+      "id": "dutch-golden-age",
+      "name": "The Dutch Golden Age"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Antony van Leeuwenhoek (UC Museum of Paleontology, Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html"
+    },
+    {
+      "kind": "read",
+      "title": "Micrographia, Observation XVIII: the cork and its cells (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/15491/pg15491-images.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Antony van Leeuwenhoek (1632-1723)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and One lens: a tradesman of Delft; a draper"
+    },
+    {
+      "title": "Antony van Leeuwenhoek (1632-1723)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+      "accessed": "2026-12-19",
+      "supports": "One lens: seems to have been inspired by Micrographia"
+    },
+    {
+      "title": "Antony van Leeuwenhoek (1632-1723)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+      "accessed": "2026-12-19",
+      "supports": "One lens: one lens in a brass plate; 3-4 inches; held close to the eye"
+    },
+    {
+      "title": "Antony van Leeuwenhoek (1632-1723)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+      "accessed": "2026-12-19",
+      "supports": "One lens: 3-4 inches, held up close to the eye"
+    },
+    {
+      "title": "Antony van Leeuwenhoek (1632-1723)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+      "accessed": "2026-12-19",
+      "supports": "One lens: compound microscopes limited to about twenty or thirty times by technical difficulties"
+    },
+    {
+      "title": "Antony van Leeuwenhoek (1632-1723)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+      "accessed": "2026-12-19",
+      "supports": "One lens: lens-grinding, eyesight, lighting; over 200 times; clearer and brighter"
+    },
+    {
+      "title": "Antony van Leeuwenhoek (1632-1723)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+      "accessed": "2026-12-19",
+      "supports": "One lens: clearer and brighter images"
+    },
+    {
+      "title": "Antony van Leeuwenhoek (1632-1723)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: today’s microscopes are compound"
+    },
+    {
+      "title": "Robert Hooke (1635-1703)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/hooke.html",
+      "accessed": "2026-12-19",
+      "supports": "Micrographia: curator of experiments at the Royal Society"
+    },
+    {
+      "title": "Robert Hooke (1635-1703)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/hooke.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Micrographia: one of the best compound microscopes of his time; Micrographia 1665"
+    },
+    {
+      "title": "Robert Hooke (1635-1703)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/hooke.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Micrographia: a best-seller; Pepys up until 2 a.m."
+    },
+    {
+      "title": "Robert Hooke (1635-1703)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/hooke.html",
+      "accessed": "2026-12-19",
+      "supports": "Micrographia: Hooke coined the term cells"
+    },
+    {
+      "title": "Robert Hooke (1635-1703)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/hooke.html",
+      "accessed": "2026-12-19",
+      "supports": "Micrographia: Pepys"
+    },
+    {
+      "title": "Robert Hooke (1635-1703)",
+      "publisher": "University of California Museum of Paleontology (UC Berkeley)",
+      "url": "https://ucmp.berkeley.edu/history/hooke.html",
+      "accessed": "2026-12-19",
+      "supports": "Little animals: Hooke on the simple microscope: clearer images but offensive to the eye"
+    },
+    {
+      "title": "Robert Hooke",
+      "publisher": "Lens on Leeuwenhoek",
+      "url": "https://www.lensonleeuwenhoek.net/content/robert-hooke",
+      "accessed": "2026-12-19",
+      "supports": "Little animals: the Royal Society asked Hooke to replicate, October 1677"
+    },
+    {
+      "title": "Robert Hooke",
+      "publisher": "Lens on Leeuwenhoek",
+      "url": "https://www.lensonleeuwenhoek.net/content/robert-hooke",
+      "accessed": "2026-12-19",
+      "supports": "Little animals: the Society accepted the discoveries only when Hooke replicated them"
+    },
+    {
+      "title": "Robert Hooke",
+      "publisher": "Lens on Leeuwenhoek",
+      "url": "https://www.lensonleeuwenhoek.net/content/robert-hooke",
+      "accessed": "2026-12-19",
+      "supports": "Little animals: date of the request"
+    },
+    {
+      "title": "The Royal Society published part of Leeuwenhoek's Letter L-040 of 9 October 1676 reporting little animals in infusions",
+      "publisher": "Lens on Leeuwenhoek",
+      "url": "https://www.lensonleeuwenhoek.net/node/4916",
+      "accessed": "2026-12-19",
+      "supports": "Body and Little animals: the letter of 9 October 1676 on microbes in infusions"
+    },
+    {
+      "title": "The Royal Society published part of Leeuwenhoek's Letter L-040 of 9 October 1676 reporting little animals in infusions",
+      "publisher": "Lens on Leeuwenhoek",
+      "url": "https://www.lensonleeuwenhoek.net/node/4916",
+      "accessed": "2026-12-19",
+      "supports": "Body: little animals in infusions"
+    },
+    {
+      "title": "Micrographia, by Robert Hooke (1665)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15491/pg15491-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline: the flea’s sable armour"
+    },
+    {
+      "title": "Micrographia, by Robert Hooke (1665)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15491/pg15491-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Micrographia: cork like a honeycomb"
+    },
+    {
+      "title": "Micrographia, by Robert Hooke (1665)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15491/pg15491-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Micrographia: pores, or cells; the first ever seen"
+    },
+    {
+      "title": "Micrographia, by Robert Hooke (1665)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15491/pg15491-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Micrographia: the first microscopical pores"
+    },
+    {
+      "title": "A Dutch Pioneer: Antoni van Leeuwenhoek | Whipple Museum of the History of Science",
+      "publisher": "Whipple Museum, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/microscopes/dutch-pioneer-antoni-van-leeuwenhoek",
+      "supports": "Little animals: probably the first person to observe and describe bacteria",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000053.png",
+    "render": "original",
+    "description": "Hooke’s flea, Scheme XXXIV of Micrographia (1665): an engraving of the whole insect seen through his microscope, its body plated like armour, bristles and clawed legs drawn hair by hair.",
+    "creator": "Robert Hooke",
+    "source_page": "https://www.gutenberg.org/cache/epub/15491/pg15491-images.html",
+    "file_url": "https://www.gutenberg.org/cache/epub/15491/images/scheme-34.png",
+    "license": "Public domain",
+    "credit": "Robert Hooke, Micrographia (1665), Scheme XXXIV. Public domain; scan from Project Gutenberg eBook #15491.",
+    "accessed": "2026-12-19",
+    "modifications": "None; kept at the 1740 × 1368 px Project Gutenberg provides.",
+    "restrictions": null,
+    "sha256": "4b58fd252236ed03088b6b8716a0d55ba08c4fa0175e1d21a9409fdcaf4598e6",
+    "width": 1740,
+    "height": 1368,
+    "bytes": 517801
+  },
+  "drawing": {
+    "file": "MD000053-drawing.svg",
+    "description": "Schematic: a tall compound microscope on its stand at left; at right, a small plate with a single lens and a specimen pin, held up beside an eye."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 6
+}

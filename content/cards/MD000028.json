@@ -1,0 +1,272 @@
+{
+  "id": "MD000028",
+  "format": 2,
+  "subject": {
+    "title": "The Sopranos",
+    "canon_ref": "canon.txt:29"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1999",
+    "kind": "premiered",
+    "start": 1999,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A mob boss in the waiting room",
+  "turn": "One network wanted the psychiatry taken out.",
+  "body": "*The Sopranos* opens with Tony Soprano in a therapist’s waiting room. The sessions make a mob boss’s private life part of the drama, even as what he says about himself invites doubt. The Guardian credits the series with setting the tone for the later boom in high-quality, binge-ready television.",
+  "story": [
+    {
+      "label": "The phone call",
+      "text": "Years before the show, David Chase phoned his mother to say his wife’s sister had died of a brain aneurysm. “You see David?” she said. “She was too smart.”\n\nOn the plane back from the funeral, with his wife grieving, all Chase could talk about was his parents. “You need help,” she told him. He was 31. He found a therapist, and stayed in therapy on and off for years."
+    },
+    {
+      "label": "The pitch",
+      "text": "It was his wife, too, who said he should do a show about his mother: she was hysterically funny. Chase couldn’t think of a network that would want it. He made the son a mobster, and gave him a therapist.\n\nFox passed. CBS, Chase says, wanted the psychiatry cut; he assumed they thought it made the lead look weak. HBO took it."
+    },
+    {
+      "label": "The audition",
+      "text": "More than 200 women, by Chase’s count, tried for Livia, Tony’s mother. Then Nancy Marchand came in, and he heard his own mother: the cadence, the attitude. His family went nuts, he says.\n\nMarchand worked out where the part came from. As Chase remembers it, she said: “I trust that this creature I’m playing is deceased.”\n\nShe was. Chase doubts he could have written the show otherwise."
+    }
+  ],
+  "closing": "Listen for the gap between a confession and an excuse.",
+  "related": [
+    {
+      "id": "MD000033",
+      "why": "TV's mob saga and cinema's"
+    },
+    {
+      "id": "MD000226",
+      "why": "A mob boss on the couch: talk therapy as the engine of a drama"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "peak-tv",
+      "name": "Peak TV",
+      "hub": true
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "David Chase on the mother behind the show (The Guardian)",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century"
+    },
+    {
+      "kind": "read",
+      "title": "The Sopranos Sessions: Chase on pitching and casting (Rolling Stone)",
+      "url": "https://www.rollingstone.com/tv/tv-features/exclusive-excerpt-sopranos-sessions-david-chase-interview-774981/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "Cover: opens in a therapist's waiting room"
+    },
+    {
+      "title": "Emmy Rewind: David Chase on Making The Sopranos",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/david-chase-sopranos-interview",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the sessions and his private life are part of the drama"
+    },
+    {
+      "title": "David Chase interview",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/interviews/david-chase",
+      "accessed": "2026-12-27",
+      "supports": "Cover: what he says about himself invites doubt"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "Cover: set the tone for the later boom"
+    },
+    {
+      "title": "‘The Sopranos Sessions’ book excerpt: interview with David Chase",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/tv/tv-features/exclusive-excerpt-sopranos-sessions-david-chase-interview-774981/",
+      "accessed": "2026-12-27",
+      "supports": "Date: first broadcast 1999"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: his sister-in-law's death"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: his mother's reply"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: all he could talk about was his parents"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: on the way back from the funeral"
+    },
+    {
+      "title": "How David Chase and The Sopranos Changed Television Forever",
+      "publisher": "Vanity Fair",
+      "url": "https://www.vanityfair.com/news/2007/04/sopranos200704",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: on the plane back"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: his wife's advice"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: therapy at 31"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: therapy for years"
+    },
+    {
+      "title": "‘The Sopranos Sessions’ book excerpt: interview with David Chase",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/tv/tv-features/exclusive-excerpt-sopranos-sessions-david-chase-interview-774981/",
+      "accessed": "2026-12-27",
+      "supports": "The pitch: his wife's suggestion"
+    },
+    {
+      "title": "‘The Sopranos Sessions’ book excerpt: interview with David Chase",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/tv/tv-features/exclusive-excerpt-sopranos-sessions-david-chase-interview-774981/",
+      "accessed": "2026-12-27",
+      "supports": "The pitch: no network for it"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The pitch: the mother came first"
+    },
+    {
+      "title": "David Chase interview",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/interviews/david-chase",
+      "accessed": "2026-12-27",
+      "supports": "The pitch: Fox passed"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The pitch: a mobster with a therapist"
+    },
+    {
+      "title": "‘The Sopranos Sessions’ book excerpt: interview with David Chase",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/tv/tv-features/exclusive-excerpt-sopranos-sessions-david-chase-interview-774981/",
+      "accessed": "2026-12-27",
+      "supports": "The pitch: CBS wanted the psychiatry out"
+    },
+    {
+      "title": "‘The Sopranos Sessions’ book excerpt: interview with David Chase",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/tv/tv-features/exclusive-excerpt-sopranos-sessions-david-chase-interview-774981/",
+      "accessed": "2026-12-27",
+      "supports": "The pitch: Chase's guess at why"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The pitch: HBO took it"
+    },
+    {
+      "title": "‘The Sopranos Sessions’ book excerpt: interview with David Chase",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/tv/tv-features/exclusive-excerpt-sopranos-sessions-david-chase-interview-774981/",
+      "accessed": "2026-12-27",
+      "supports": "The audition: over 200 women"
+    },
+    {
+      "title": "As ‘The Sopranos’ gets new life, Buffalo’s Nancy Marchand is celebrated anew",
+      "publisher": "The Buffalo News, via tucson.com",
+      "url": "https://thisistucson.com/entertainment/books-and-literature/article_6dd601ba-b925-5136-ac26-c1c7aa21fc0d.html",
+      "accessed": "2026-12-27",
+      "supports": "The audition: he heard his own mother"
+    },
+    {
+      "title": "As ‘The Sopranos’ gets new life, Buffalo’s Nancy Marchand is celebrated anew",
+      "publisher": "The Buffalo News, via tucson.com",
+      "url": "https://thisistucson.com/entertainment/books-and-literature/article_6dd601ba-b925-5136-ac26-c1c7aa21fc0d.html",
+      "accessed": "2026-12-27",
+      "supports": "The audition: cadence, attitude, family's reaction"
+    },
+    {
+      "title": "As ‘The Sopranos’ gets new life, Buffalo’s Nancy Marchand is celebrated anew",
+      "publisher": "The Buffalo News, via tucson.com",
+      "url": "https://thisistucson.com/entertainment/books-and-literature/article_6dd601ba-b925-5136-ac26-c1c7aa21fc0d.html",
+      "accessed": "2026-12-27",
+      "supports": "The audition: Marchand’s line, as Chase tells it"
+    },
+    {
+      "title": "David Chase on why he wrote The Sopranos: ‘I needed help. I needed therapy’",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/tv-and-radio/2019/sep/16/david-chase-the-sopranos-best-tv-21st-century",
+      "accessed": "2026-12-27",
+      "supports": "The audition: his mother was dead when he wrote it, and he doubts he could have otherwise"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.bestbuy.com/product/the-sopranos-the-complete-series-dvd-new-box-art-dvd-standard-30-discs/J3KZRPJV7R/sku/10461941",
+    "description": "Front cover of The Sopranos complete-series DVD set",
+    "creator": "HBO Home Video",
+    "credit": "HBO Home Video, via Best Buy.",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000028-drawing.svg",
+    "description": "A heavy-set man sits alone among empty waiting-room chairs beside a clock and a closed office door."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 5
+}

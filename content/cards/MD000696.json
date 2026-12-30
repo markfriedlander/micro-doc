@@ -1,0 +1,352 @@
+{
+  "id": "MD000696",
+  "subject": {
+    "title": "James Clerk Maxwell – Electromagnetic Theory",
+    "canon_ref": "canon.txt:194"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1861–65",
+    "kind": "discovered",
+    "start": 1861,
+    "end": 1865,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The speed of light turned up in a jar of electricity.",
+  "turn": "The only light used was to see the instruments.",
+  "body": "In 1861 James Clerk Maxwell worked out how fast an electric and magnetic ripple should cross space, from a charge measured twice: at rest, by its push; moving, by its magnetism. The answer came within two percent of light’s measured speed. Light, he concluded by 1865, is an electromagnetic wave.",
+  "story": [
+    {
+      "label": "Rows of wheels",
+      "text": "How does a magnet act across empty space? Maxwell pictures that space packed with tiny spinning cells, and between them smaller particles, like the idle wheels in a machine.\n\nHe doesn’t claim it exists. It is a way to think. But make the cells slightly springy, and a shake in one place is passed along to the next. How fast would the shake travel?",
+      "picture": {
+        "kind": "image",
+        "file": "MD000696-b1.png",
+        "description": "Maxwell’s own figure of 1861: six-sided cells, each marked with the direction it spins, separated by rows of small round particles.",
+        "creator": "James Clerk Maxwell",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MaxwellPhys1-10.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/MaxwellPhys1-10.png",
+        "license": "Public domain",
+        "credit": "James Clerk Maxwell, On Physical Lines of Force, Philosophical Magazine, 1861; via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Cropped to Fig. 2 of the plate; fragments of the neighbouring figures painted out at the lower corners; not resized.",
+        "restrictions": null,
+        "sha256": "b5a4066af13524db427d4074b019ad85749306359505dd3f13bd12e254b0395e",
+        "width": 880,
+        "height": 840,
+        "bytes": 25730
+      }
+    },
+    {
+      "label": "The jar",
+      "text": "The answer hung on one number. In Germany, Wilhelm Weber and Rudolf Kohlrausch had measured it.\n\nThey charged a small Leyden jar, which stores electricity, and gauged its charge by how hard two charged balls pushed apart. Then the jar drained through a coil, and a magnetic needle kicked. The same electricity, measured twice: at rest, by its push; moving, by its magnetism. The ratio is a speed."
+    },
+    {
+      "label": "The match",
+      "text": "Maxwell did the algebra “in the country,” he told Michael Faraday, before seeing Weber’s number. The number gave 193,088 miles a second. For light itself, his paper used Hippolyte Fizeau’s measurement: 195,647.\n\nWe can “scarcely avoid the inference,” he wrote, that light is a ripple in the medium behind electricity and magnetism. His friend C. J. Monro thought it brilliant, the “rows of wheels” a hard sell."
+    },
+    {
+      "label": "Twenty, then four",
+      "text": "In his paper of 1865 Maxwell left the wheels out. What stayed was mathematics: twenty equations. He told a cousin he held it “to be great guns.”\n\nThe four “Maxwell’s equations” in today’s textbooks came later. Oliver Heaviside, a former telegraph operator who taught himself advanced mathematics, published the condensed version in 1885. The result, he argued, “may well be called Maxwell’s.”"
+    },
+    {
+      "label": "The spark",
+      "text": "Maxwell died in 1879, at 48. No one had yet shown that his waves could be made, or caught.\n\nIn Karlsruhe, Heinrich Hertz made a spark jump a gap in one loop of wire, and a weaker spark answered in a second loop nearby. By late 1888 he had shown that invisible waves moved at about light’s speed and could be reflected and bent like it. We call them radio."
+    }
+  ],
+  "meaning": "The wheels were scaffolding, and they came down. What lasted was a coincidence Maxwell refused to treat as one: two speeds, measured by people looking at different things, that agreed because, he saw, the things were not different.",
+  "closing": "What else have we measured twice without seeing it was one thing?",
+  "related": [
+    {
+      "id": "MD000282",
+      "why": "The needle that kicked only when something changed: the experiment behind the fields Maxwell put into mathematics"
+    },
+    {
+      "id": "MD000668",
+      "why": "How light was caught behaving like a wave, with a slip of card"
+    },
+    {
+      "id": "MD000655",
+      "why": "What Hertz’s invisible waves did next: cross an ocean"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "Body: from the near match with the speed of light, Maxwell concluded light is an electromagnetic wave"
+    },
+    {
+      "title": "A Dynamical Theory of the Electromagnetic Field, Part VI (James Clerk Maxwell, 1865)",
+      "publisher": "Wikisource, from the Philosophical Transactions of the Royal Society",
+      "url": "https://en.wikisource.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field/Part_VI",
+      "accessed": "2026-12-27",
+      "supports": "Body: by 1865, light is an electromagnetic wave"
+    },
+    {
+      "title": "James Clerk Maxwell to Faraday, 19 October 1861",
+      "publisher": "Ɛpsilon: The Michael Faraday Collection",
+      "url": "https://epsilon.ac.uk/view/faraday/letters/Faraday4081",
+      "accessed": "2026-12-27",
+      "supports": "Body and The match: the 1861 result, deduced from electrical and magnetic experiments"
+    },
+    {
+      "title": "A Dynamical Theory of the Electromagnetic Field, Part VI (James Clerk Maxwell, 1865)",
+      "publisher": "Wikisource, from the Philosophical Transactions of the Royal Society",
+      "url": "https://en.wikisource.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field/Part_VI",
+      "accessed": "2026-12-27",
+      "supports": "Turn: how the number was measured, and the only use made of light"
+    },
+    {
+      "title": "On Physical Lines of Force (James Clerk Maxwell, 1861–62)",
+      "publisher": "Wikisource, from the Philosophical Magazine",
+      "url": "https://en.wikisource.org/wiki/On_Physical_Lines_of_Force",
+      "accessed": "2026-12-27",
+      "supports": "Rows of wheels: particles between the spinning cells act as idle wheels"
+    },
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "Rows of wheels: spinning vortices, each surrounded by small particles"
+    },
+    {
+      "title": "On Physical Lines of Force (James Clerk Maxwell, 1861–62)",
+      "publisher": "Wikisource, from the Philosophical Magazine",
+      "url": "https://en.wikisource.org/wiki/On_Physical_Lines_of_Force",
+      "accessed": "2026-12-27",
+      "supports": "Rows of wheels: he does not claim it exists in nature"
+    },
+    {
+      "title": "James Clerk Maxwell to Faraday, 19 October 1861",
+      "publisher": "Ɛpsilon: The Michael Faraday Collection",
+      "url": "https://epsilon.ac.uk/view/faraday/letters/Faraday4081",
+      "accessed": "2026-12-27",
+      "supports": "Rows of wheels: the springiness (elasticity) of the medium gives the speed of its vibrations"
+    },
+    {
+      "title": "On the First Electromagnetic Measurement of the Velocity of Light by Wilhelm Weber and Rudolf Kohlrausch (A. K. T. Assis, 2003, with the 1856 report in translation)",
+      "publisher": "Universidade Estadual de Campinas",
+      "url": "https://www.ifi.unicamp.br/~assis/Weber-Kohlrausch(2003).pdf",
+      "accessed": "2026-12-27",
+      "supports": "The jar: Weber and Kohlrausch measured the ratio first, in 1855"
+    },
+    {
+      "title": "On the First Electromagnetic Measurement of the Velocity of Light by Wilhelm Weber and Rudolf Kohlrausch (A. K. T. Assis, 2003, with the 1856 report in translation)",
+      "publisher": "Universidade Estadual de Campinas",
+      "url": "https://www.ifi.unicamp.br/~assis/Weber-Kohlrausch(2003).pdf",
+      "accessed": "2026-12-27",
+      "supports": "The jar: the ratio of the two units of charge is a velocity"
+    },
+    {
+      "title": "On the First Electromagnetic Measurement of the Velocity of Light by Wilhelm Weber and Rudolf Kohlrausch (A. K. T. Assis, 2003, with the 1856 report in translation)",
+      "publisher": "Universidade Estadual de Campinas",
+      "url": "https://www.ifi.unicamp.br/~assis/Weber-Kohlrausch(2003).pdf",
+      "accessed": "2026-12-27",
+      "supports": "The jar: the small Leyden jar"
+    },
+    {
+      "title": "On the First Electromagnetic Measurement of the Velocity of Light by Wilhelm Weber and Rudolf Kohlrausch (A. K. T. Assis, 2003, with the 1856 report in translation)",
+      "publisher": "Universidade Estadual de Campinas",
+      "url": "https://www.ifi.unicamp.br/~assis/Weber-Kohlrausch(2003).pdf",
+      "accessed": "2026-12-27",
+      "supports": "The jar: charge gauged with a torsion balance holding two charged balls at a set distance"
+    },
+    {
+      "title": "On the First Electromagnetic Measurement of the Velocity of Light by Wilhelm Weber and Rudolf Kohlrausch (A. K. T. Assis, 2003, with the 1856 report in translation)",
+      "publisher": "Universidade Estadual de Campinas",
+      "url": "https://www.ifi.unicamp.br/~assis/Weber-Kohlrausch(2003).pdf",
+      "accessed": "2026-12-27",
+      "supports": "The jar: discharged through a coil (a ‘multiplier’), deflecting a magnetic needle"
+    },
+    {
+      "title": "A Dynamical Theory of the Electromagnetic Field, Part VI (James Clerk Maxwell, 1865)",
+      "publisher": "Wikisource, from the Philosophical Transactions of the Royal Society",
+      "url": "https://en.wikisource.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field/Part_VI",
+      "accessed": "2026-12-27",
+      "supports": "The jar: Maxwell’s own summary: a charged condenser discharged through a galvanometer"
+    },
+    {
+      "title": "James Clerk Maxwell to Faraday, 19 October 1861",
+      "publisher": "Ɛpsilon: The Michael Faraday Collection",
+      "url": "https://epsilon.ac.uk/view/faraday/letters/Faraday4081",
+      "accessed": "2026-12-27",
+      "supports": "The match: formulae worked out in the country before seeing Weber’s number"
+    },
+    {
+      "title": "On Physical Lines of Force (James Clerk Maxwell, 1861–62)",
+      "publisher": "Wikisource, from the Philosophical Magazine",
+      "url": "https://en.wikisource.org/wiki/On_Physical_Lines_of_Force",
+      "accessed": "2026-12-27",
+      "supports": "Body and The match: 193,088 miles per second"
+    },
+    {
+      "title": "On Physical Lines of Force (James Clerk Maxwell, 1861–62)",
+      "publisher": "Wikisource, from the Philosophical Magazine",
+      "url": "https://en.wikisource.org/wiki/On_Physical_Lines_of_Force",
+      "accessed": "2026-12-27",
+      "supports": "Body and The match: Fizeau’s 195,647 miles per second, as given in the paper; the gap is 1.3%, within two percent"
+    },
+    {
+      "title": "On Physical Lines of Force (James Clerk Maxwell, 1861–62)",
+      "publisher": "Wikisource, from the Philosophical Magazine",
+      "url": "https://en.wikisource.org/wiki/On_Physical_Lines_of_Force",
+      "accessed": "2026-12-27",
+      "supports": "The match: the inference"
+    },
+    {
+      "title": "The Life of James Clerk Maxwell (Lewis Campbell and William Garnett)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/79044/pg79044-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The match: C. J. Monro’s letter of 23 October 1861: brilliant"
+    },
+    {
+      "title": "The Life of James Clerk Maxwell (Lewis Campbell and William Garnett)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/79044/pg79044-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The match: Monro’s doubt"
+    },
+    {
+      "title": "A Dynamical Theory of the Electromagnetic Field, Part III (James Clerk Maxwell, 1865)",
+      "publisher": "Wikisource, from the Philosophical Transactions of the Royal Society",
+      "url": "https://en.wikisource.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field/Part_III",
+      "accessed": "2026-12-27",
+      "supports": "Twenty, then four and Meaning: the 1865 paper leaves the mechanical model out"
+    },
+    {
+      "title": "A Dynamical Theory of the Electromagnetic Field, Part III (James Clerk Maxwell, 1865)",
+      "publisher": "Wikisource, from the Philosophical Transactions of the Royal Society",
+      "url": "https://en.wikisource.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field/Part_III",
+      "accessed": "2026-12-27",
+      "supports": "Twenty, then four: twenty equations"
+    },
+    {
+      "title": "The Life of James Clerk Maxwell (Lewis Campbell and William Garnett)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/79044/pg79044-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Twenty, then four: ‘great guns’"
+    },
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "Twenty, then four: Heaviside’s condensed version, 1885"
+    },
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "Twenty, then four: Heaviside taught himself"
+    },
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "Twenty, then four: Heaviside had worked as a telegrapher"
+    },
+    {
+      "title": "Electromagnetic Theory, vol. 1 (Oliver Heaviside, 1893)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/electromagnetict01heavuoft/electromagnetict01heavuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Twenty, then four: Heaviside’s argument for the name"
+    },
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "The spark: died 1879 at 48"
+    },
+    {
+      "title": "Heinrich Hertz",
+      "publisher": "National High Magnetic Field Laboratory",
+      "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/heinrich-hertz/",
+      "accessed": "2026-12-27",
+      "supports": "The spark: Hertz’s two loops"
+    },
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "The spark: speed close to that of light"
+    },
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "The spark: by 1888; reflection and refraction"
+    },
+    {
+      "title": "The Long Road to Maxwell’s Equations",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877",
+      "accessed": "2026-12-27",
+      "supports": "The spark: Hertz, in 1888, was the one who confirmed the waves; until then they were only predicted"
+    },
+    {
+      "title": "Heinrich Hertz",
+      "publisher": "National High Magnetic Field Laboratory",
+      "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/heinrich-hertz/",
+      "accessed": "2026-12-27",
+      "supports": "The spark: radio"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Long Road to Maxwell’s Equations, and who walked it (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/amp/the-long-road-to-maxwells-equations-2650271877"
+    },
+    {
+      "kind": "read",
+      "title": "Maxwell’s letter to Faraday (it gives Fizeau’s speed as 193,118, not 195,647)",
+      "url": "https://epsilon.ac.uk/view/faraday/letters/Faraday4081"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000696.jpg",
+    "render": "original",
+    "description": "James Clerk Maxwell as a young man, seated, looking off to the left, a hand on his colour top: a spinning disc that showed how colours mix to white.",
+    "creator": "Unknown photographer",
+    "source_page": "https://commons.wikimedia.org/wiki/File:YoungJamesClerkMaxwell.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/YoungJamesClerkMaxwell.jpg",
+    "license": "Public domain",
+    "credit": "Unknown photographer; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px with sips; no crop",
+    "restrictions": null,
+    "sha256": "bed2f11a1f5d368f7390bf448017578ebdb76f5e58487203012141096e79903f",
+    "width": 1611,
+    "height": 2000,
+    "bytes": 704276
+  },
+  "drawing": {
+    "file": "MD000696-drawing.svg",
+    "description": "Two ripples run side by side to the same finish line, one leaving a small Leyden jar, the other a candle flame. Labelled SAME SPEED."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

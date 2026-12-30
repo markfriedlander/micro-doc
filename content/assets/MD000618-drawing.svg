@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 112h62"/>
+    <path d="M72 112V92h17V72h17V52h14c20 0 34 10 41 27 5 12 5 23 1 33z"/>
+    <path d="M128 52h62" stroke-dasharray="4 4"/>
+    <path d="M140 74l8 9-3 10M126 92l7 6" stroke-width="1"/>
+    <circle cx="36" cy="80" r="5"/>
+    <path d="M36 85v14M36 99l-6 13M36 99l6 13M36 89l-7 6M36 89l8 4"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THREE STEPS</text>
+</svg>

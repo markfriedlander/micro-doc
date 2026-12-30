@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 108h108v14H24z"/>
+    <path d="M42 108v14M60 108v14M78 108v14M96 108v14M114 108v14" stroke-width="0.8"/>
+    <path d="M136 115h36" stroke-width="1" stroke-dasharray="2 4"/>
+    <path d="M29 96V28a4 4 0 0 1 8 0v68"/>
+    <path d="M65 96V28a4 4 0 0 1 8 0v68"/>
+    <path d="M119 96V28a4 4 0 0 1 8 0v68"/>
+    <path d="M147 96V28a4 4 0 0 1 8 0v68"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="33" cy="98" r="5.5"/><circle cx="69" cy="98" r="5.5"/><circle cx="123" cy="98" r="5.5"/><circle cx="151" cy="98" r="5.5"/>
+    <path d="M31.5 98V82h3v16zM67.5 98V74h3v24zM121.5 98V50h3v48zM149.5 98V38h3v60z"/>
+  </g>
+  <text x="101" y="139" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PAST THE RED</text>
+</svg>

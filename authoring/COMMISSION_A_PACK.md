@@ -6,7 +6,9 @@ Read first: `authoring/AUTHORING.md` (the rulebook) and `docs/CONTENT_STRATEGY.m
 ## 1. Plan the subjects
 - List existing cards and subjects so nothing is duplicated:
   `python3 -c "import json,glob;[print(json.load(open(f))['id'],json.load(open(f))['subject']['title']) for f in sorted(glob.glob('content/cards/*.json'))]"`
-- Choose subjects with a unique **angle** each. A big subject can get several cards with different angles; never write near-duplicates. Mix card kinds (work, idea, discovery, place, person, moment, practice, story, myth, origin).
+- **One card per subject** (owner ruling, 2026-12-19). A big subject gets one card that holds its best angle; it never gets a second card from another angle. Mix card kinds (work, idea, discovery, place, person, moment, practice, story, myth, origin).
+- **Duplicates are settled once, not per batch (owner, 2026-12-28).** Every open canon line was read for repeats on 2026-12-28: `content/assignments/canon-review.json` (decisions, and each line's neighbours) and `skipped-duplicates.json` (the repeats, by line). `tools/pick_subjects.py` uses both and never compares titles; it puts a subject's neighbours in the assignment, so its writer reads those cards and tells another story. His rule: only the same subject twice is a repeat; two works by one person, a song and its album, a book and its film, a place and its country are not. Still in force: the writer's library check (writer brief, step 0), and `tools/validate_cards.py`, which refuses a second card on one canon line, a card on a skipped line, and any link to a retired ID (`content/registry/retired.json`). For a subject that is NOT from the canon, search the library by hand.
+- **If a duplicate gets through anyway:** merge it into the older ID (it has been on the phone longest), fold in anything only the other card had, repoint every link, add the freed canon line to the skip list and the retired ID to `retired.json`. Example: `content/assignments/merge-2026-12-19.json`.
 - Subjects from the owner's canon get `canon_ref: "canon.txt:<line>"`. New subjects get `canon_ref: "commissioned:<topic>:<date>"`.
 
 ## 2. Allocate IDs and write the assignment

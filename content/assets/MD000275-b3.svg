@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 40h76M104 40h76"/>
+    <path d="M100 38V12M100 14c-4-4-9-4-12 0M100 14c4-4 9-4 12 0" stroke-width="1.2"/>
+    <path d="M96 40c0 4 2 8 2 12C88 58 84 70 90 82s-8 22-4 36"/>
+    <path d="M104 40c0 4-2 8-2 12 10 6 14 18 8 30s8 22 4 36"/>
+    <circle cx="100" cy="60" r="2.5" stroke-width="1"/><circle cx="94" cy="67" r="2" stroke-width="1"/><circle cx="106" cy="68" r="2" stroke-width="1"/><circle cx="99" cy="75" r="1.5" stroke-width="1"/>
+    <path d="M62 128l6-6M74 128l6-6M86 128l6-6M98 128l6-6M110 128l6-6M122 128l6-6M134 128l6-6" stroke-width="1"/>
+  </g>
+  <text x="100" y="144" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE CONSTRICTION</text>
+</svg>

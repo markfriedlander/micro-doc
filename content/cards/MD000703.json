@@ -1,0 +1,407 @@
+{
+  "id": "MD000703",
+  "subject": {
+    "title": "The Chinese Room — John Searle",
+    "canon_ref": "commissioned:other-minds-constellation:2026-12-27"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1980",
+    "kind": "published",
+    "start": 1980,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "He thought of it on a plane, between cocktails and dinner.",
+  "turn": "If every answer is right, has anyone understood the question?",
+  "body": "In 1980 the philosopher John Searle (1932–2025) imagined someone who knows no Chinese, alone in a room, matching Chinese symbols by an English rule book. The answers read like a native speaker’s. The person understands none of it. Nor, Searle argued, does a computer merely following a program.",
+  "story": [
+    {
+      "label": "The flight",
+      "text": "Searle, who taught at Berkeley, was to lecture at Yale, where a program was answering questions about stories. He knew nothing of the work, so he bought a book for the flight. “I thought of the Chinese room example on United Airlines,” he said in 1987.\n\nA story from his paper: a man orders a hamburger. It arrives burned to a crisp, and he storms out. Did he eat it?"
+    },
+    {
+      "label": "The room",
+      "text": "Now you are the computer. You’re locked in a room with heaps of Chinese writing: to you, squiggles. An English rule book says that when these shapes come in, those shapes go out. You match, copy and pass papers back.\n\nOutside, people read fluent answers in Chinese. They were asking about the man in the restaurant. You never knew there was a hamburger."
+    },
+    {
+      "label": "What he meant",
+      "text": "Searle wasn’t saying that machines can’t think. Brains are machines, he said, and brains think. Nor did he mind using computers as tools to study the mind.\n\nHis target was one claim: that the right program, simply by running, is a mind. A program sorts symbols by their shape. However well it sorts, he argued, shape alone never adds up to meaning."
+    },
+    {
+      "label": "The whole system",
+      "text": "Wrong place to look, said Ned Block and others. The person is only one part. What understands is the whole: person, rules, notes, symbols.\n\nThen memorize it all, Searle replied, and walk outside. You’re the whole system now, and still lost. Or, say some, your head now holds two minds, and only one is lost."
+    },
+    {
+      "label": "A body",
+      "text": "You know what hamburgers are from seeing them, perhaps making or tasting them. So give the computer a body, others say, with cameras and arms, to learn as a child does. Then its symbols could mean things.\n\nSearle put himself inside the robot. The camera sends more squiggles. That shows only that a little man is the wrong link to the world, Jerry Fodor answered, not that every link is.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000703-b5.svg",
+        "description": "A robot reaches for a hamburger. Inside its head a small person is handed a sheet of squiggles from the robot’s camera. Labelled STILL INSIDE."
+      }
+    },
+    {
+      "label": "Still open",
+      "text": "The programs Searle had in mind could answer a few questions about a restaurant. Today’s chatbots will chat at length about what a hamburger is. Some say they understand part of what they write; others, that computers can only simulate a mind.\n\nThe *Stanford Encyclopedia of Philosophy* finds no consensus on whether the argument is sound. Settling it, the entry suggests, may take agreement on what meaning is."
+    }
+  ],
+  "closing": "How would you prove, from inside your own room, that you understand?",
+  "links": [
+    {
+      "kind": "read",
+      "title": "Searle’s own paper, Minds, Brains, and Programs (1980 draft)",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html"
+    }
+  ],
+  "related": [
+    {
+      "id": "MD000702",
+      "why": "The other famous question about reaching a mind from outside, asked of an animal"
+    },
+    {
+      "id": "MD000533",
+      "why": "Leibniz, who worked out counting with only 0 and 1, also imagined walking inside a thinking machine and finding only moving parts"
+    },
+    {
+      "id": "MD000704",
+      "why": "A novel in which human beings are the baffled ones"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "other-minds",
+      "name": "Other minds"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Body and date: published in 1980"
+    },
+    {
+      "title": "Interview with John Searle (1987)",
+      "publisher": "Iowa Journal of Literary Studies, University of Iowa",
+      "url": "https://pubs.lib.uiowa.edu/ijls/article/2399/galley/111389/view",
+      "accessed": "2026-12-27",
+      "supports": "Headline: thought of on a plane, between cocktails and dinner"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Body: a person who knows no Chinese follows English instructions for matching symbols"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: the answers cannot be told from a native speaker’s"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Body: Searle’s conclusion about programs"
+    },
+    {
+      "title": "John Searle (1932-2025)",
+      "publisher": "Daily Nous",
+      "url": "https://dailynous.com/2025/09/28/john-searle-1932-2025/",
+      "accessed": "2026-12-27",
+      "supports": "Body: Searle died in 2025"
+    },
+    {
+      "title": "John Searle (1932-2025)",
+      "publisher": "Daily Nous",
+      "url": "https://dailynous.com/2025/09/28/john-searle-1932-2025/",
+      "accessed": "2026-12-27",
+      "supports": "The flight: Searle taught at Berkeley"
+    },
+    {
+      "title": "Interview with John Searle (1987)",
+      "publisher": "Iowa Journal of Literary Studies, University of Iowa",
+      "url": "https://pubs.lib.uiowa.edu/ijls/article/2399/galley/111389/view",
+      "accessed": "2026-12-27",
+      "supports": "The flight: lectures at Yale, a book bought for the trip"
+    },
+    {
+      "title": "Interview with John Searle (1987)",
+      "publisher": "Iowa Journal of Literary Studies, University of Iowa",
+      "url": "https://pubs.lib.uiowa.edu/ijls/article/2399/galley/111389/view",
+      "accessed": "2026-12-27",
+      "supports": "The flight: he knew nothing of what they were doing at Yale"
+    },
+    {
+      "title": "Interview with John Searle (1987)",
+      "publisher": "Iowa Journal of Literary Studies, University of Iowa",
+      "url": "https://pubs.lib.uiowa.edu/ijls/article/2399/galley/111389/view",
+      "accessed": "2026-12-27",
+      "supports": "The flight: where the example came to him"
+    },
+    {
+      "title": "Interview with John Searle (1987)",
+      "publisher": "Iowa Journal of Literary Studies, University of Iowa",
+      "url": "https://pubs.lib.uiowa.edu/ijls/article/2399/galley/111389/view",
+      "accessed": "2026-12-27",
+      "supports": "The flight: the interview dates from 1987"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The flight: the work at Yale and the ability to understand stories"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The flight: the burned hamburger story"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The flight: the question asked"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The room: locked in with Chinese writing"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The room: the writing is squiggles to him"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The room: rules in English"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The room: symbols are told apart only by shape"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The room: he does not know that these are stories and questions"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "What he meant: he does not say machines cannot think"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "What he meant: no quarrel with computers as tools for studying the mind"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "What he meant: the target, that the right program is a mind"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "What he meant: meaning does not come from sorting symbols"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "The whole system: the person is one part, the system understands"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "The whole system: Ned Block and others made this reply"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The whole system: Searle’s answer, memorise it all"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "The whole system: and work outdoors"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "The whole system: the comeback, two minds in one head"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "The whole system: his unawareness proves nothing about the other mind"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "A body: how we know what a hamburger is"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "A body: a computer in a robot body with sensors"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "A body: learning as a child does"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "A body: such a robot could attach meanings to symbols"
+    },
+    {
+      "title": "Minds, Brains, and Programs (draft of the 1980 paper)",
+      "publisher": "John R. Searle, Behavioral and Brain Sciences; copy at the University at Buffalo",
+      "url": "https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/Searle/searle80.html",
+      "accessed": "2026-12-27",
+      "supports": "A body: Searle puts himself inside the robot"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "A body: Fodor’s objection"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Still open: Schank’s programs could answer only a few restaurant questions"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Still open: a chatbot explains what a hamburger is"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Still open: some think understanding has arrived"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Still open: others think computers only simulate"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Still open: no consensus"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Still open: it may wait on agreement about meaning"
+    },
+    {
+      "title": "The Chinese Room Argument",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "accessed": "2026-12-27",
+      "supports": "Related, Leibniz: inside the enlarged machine, only parts"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000703.svg",
+    "render": "template",
+    "description": "An open rule book. Each line pairs one shape with another by an arrow, and nothing says what any of them means. The shapes are schematic, not a real text.",
+    "creator": "MicroDoc (original)",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original work",
+    "credit": null,
+    "accessed": "2026-12-27",
+    "modifications": null,
+    "restrictions": null,
+    "sha256": "562fa9d946913ad1e735235c033e20307d20b5e1cc4d9ab49762d8ad890b7c50",
+    "bytes": 1267,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "drawing": {
+    "file": "MD000703-drawing.svg",
+    "description": "A person outside a closed room thinks of a hamburger and passes in a slip of paper. The person inside, beside an open rule book, sees only a squiggle. Labelled SQUIGGLES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

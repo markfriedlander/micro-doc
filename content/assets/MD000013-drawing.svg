@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="33" y="24" width="34" height="64" rx="6"/>
+    <rect x="36" y="31" width="28" height="47" rx="1" stroke-width="1"/>
+    <circle cx="50" cy="83" r="2.3" stroke-width="1"/>
+    <rect x="37.2" y="60" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="42.6" y="60" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="48.0" y="60" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="53.400000000000006" y="60" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="58.800000000000004" y="60" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="37.2" y="66" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="42.6" y="66" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="48.0" y="66" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="53.400000000000006" y="66" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="58.800000000000004" y="66" width="4" height="4" rx="0.6" stroke-width="0.8"/><rect x="42.6" y="72" width="15" height="3.6" rx="0.6" stroke-width="0.8"/>
+    <path d="M38 39H54" stroke-width="0.8"/><path d="M56 36.5V41.5" stroke-width="1"/>
+    <rect x="83" y="24" width="34" height="64" rx="6"/>
+    <rect x="86" y="31" width="28" height="47" rx="1" stroke-width="1"/>
+    <circle cx="100" cy="83" r="2.3" stroke-width="1"/>
+    <rect x="92" y="36" width="16" height="16" stroke-width="1"/>
+    <path d="M90 60H110" stroke-width="0.8"/><circle cx="96" cy="60" r="1.2" fill="currentColor" stroke="none"/>
+    <path d="M98.5 66.5L103 69.5L98.5 72.5Z" fill="currentColor" stroke="none"/>
+    <path d="M92 66.8V72.2M95.5 66.8L92.5 69.5L95.5 72.2M108 66.8V72.2M104.5 66.8L107.5 69.5L104.5 72.2" stroke-width="1"/>
+    <rect x="133" y="24" width="34" height="64" rx="6"/>
+    <rect x="136" y="31" width="28" height="47" rx="1" stroke-width="1"/>
+    <circle cx="150" cy="83" r="2.3" stroke-width="1"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">CHANGING FACE</text>
+</svg>

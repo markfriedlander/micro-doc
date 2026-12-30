@@ -11,14 +11,36 @@ Rules it enforces so we never hammer a site:
 - On 429/503: honour Retry-After if given, else exponential backoff with jitter
   (15 s, 30 s, 60 s, 120 s…), up to 6 tries, then give up and say so (exit 3) —
   never tight-loop retries (that resets rate-limit cooldowns).
-- Identifies itself honestly with a descriptive User-Agent.
+- Identifies itself honestly: MicroDoc, with its public page as contact.
 Stdlib only.
 """
-import fcntl, os, random, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
+import fcntl, os, random, re, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, signal
 
-UA = "MicroDoc/1.0 (+https://markfriedlander.github.io/micro-doc/; non-commercial reading app; polite single-request fetcher)"
+# Says who is asking, with the public page as contact, as Wikimedia's policy wants (owner, 2026-12-27:
+# "being a good citizen means putting your name on it"). The page only: never an email address.
+UA = "MicroDoc/1.0 (+https://markfriedlander.github.io/micro-doc/; non-commercial; one request at a time per site)"
 STATE = os.path.join(tempfile.gettempdir(), "microdoc-fetch")
 os.makedirs(STATE, exist_ok=True)
+# Every page printed with "-" is also kept here, so tools/check_quotes.py can verify
+# quotes against exactly what the writer saw, without fetching again.
+CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".page-cache")
+
+
+def _too_long(*_):
+    raise TimeoutError("no complete answer within 90 seconds")
+
+
+def cache_path(url):
+    import hashlib
+    return os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".bin")
+
+
+def is_wall(data):
+    """A "prove you're human" page instead of the article (2026-12-27: PMC sent one, and it
+    replaced a good copy in the cache)."""
+    text = re.sub(rb"(?is)<(script|style)\b.*?</\1>|<[^>]+>", b" ", data)
+    return len(text.split()) < 120 and re.search(
+        rb"(?i)checking your browser|captcha|are you a robot|verify you are (a )?human|just a moment", text) is not None
 
 
 def fetch(url, out):
@@ -39,11 +61,20 @@ def fetch(url, out):
                 time.sleep(wait)
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             try:
-                with urllib.request.urlopen(req, timeout=60) as r:
-                    data = r.read()
+                # The socket timeout restarts with every byte, so a site that trickles could hang us for
+                # good (2026-12-21: four fetches from one museum did). The alarm caps the whole request.
+                signal.signal(signal.SIGALRM, _too_long); signal.alarm(90)
+                try:
+                    with urllib.request.urlopen(req, timeout=30) as r:
+                        data = r.read()
+                finally:
+                    signal.alarm(0)
                 open(stamp_path, "w").write(str(time.time()))
                 if out == "-":
                     sys.stdout.buffer.write(data)
+                    if not is_wall(data):         # never keep a "prove you're human" page over the real one
+                        os.makedirs(CACHE, exist_ok=True)
+                        open(cache_path(url), "wb").write(data)
                 else:
                     open(out, "wb").write(data)
                     print(f"saved {out} ({len(data)} bytes) from {host}", file=sys.stderr)

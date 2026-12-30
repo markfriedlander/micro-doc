@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 66h88"/>
+    <path d="M104 66l4-14h72l4 14M108 52v-4h72v4"/>
+    <path d="M116 60v-3h5v3zM130 60v-3h5v3zM144 60v-3h5v3zM158 60v-3h5v3zM171 60v-3h5v3z" stroke-width="1"/>
+    <path d="M144 48V22M144 23h17l-4 4.500 4 4.500h-17"/>
+    <path d="M28 104c4 9 10 12 18 12h30c8 0 14-3 18-12z"/>
+    <path d="M40 104v-9c0-4 7-4 7 0v9M57 104v-9c0-4 7-4 7 0v9M74 104v-9c0-4 7-4 7 0v9"/>
+    <path d="M43.500 83a3.300 3.300 0 1 0 .01 0M60.500 83a3.300 3.300 0 1 0 .01 0M77.500 83a3.300 3.300 0 1 0 .01 0" fill="currentColor"/>
+    <path d="M64 98l8 2M69 97l-17 25" stroke-width="1.200"/>
+    <path d="M12 121c5-3 9-3 14 0s9 3 14 0 9-3 14 0 9 3 14 0 9-3 14 0 9 3 14 0 9-3 14 0" stroke-width="1"/>
+    <path d="M106 104c4-2 8-2 12 0M118 92c3.500-1.500 7-1.500 10 0M130 82c3-1.200 6-1.200 8 0M140 74c2-1 4-1 6 0" stroke-width="1"/>
+    <circle cx="35" cy="34" r="9" stroke-width="1.200"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">MAY 23, 1861</text>
+</svg>

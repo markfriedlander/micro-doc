@@ -1,0 +1,243 @@
+{
+  "id": "MD000368",
+  "subject": {
+    "title": "Thomas Hobbes — Leviathan",
+    "canon_ref": "canon.txt:1108 Thomas Hobbes — Leviathan"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1651",
+    "kind": "published",
+    "start": 1651,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A crowned giant whose body is made of people.",
+  "turn": "Why would free people hand almost all their power to one sovereign?",
+  "body": "In *Leviathan* (1651), Thomas Hobbes argues that without a power to keep everyone in awe, people live in a war of every man against every man. So they should give up their right to govern themselves to one sovereign: the giant on his title page.",
+  "story": [
+    {
+      "label": "Every man’s enemy",
+      "text": "Hobbes lived through the English Civil War. In *Leviathan* he asks what people are like with no power over them.\n\nWithout “a common Power to keep them all in awe,” he answers, they are at war, every man against every man. War is not only fighting but the known will to fight, as foul weather is not a shower or two but many days inclined to rain."
+    },
+    {
+      "label": "Locked doors",
+      "text": "In that war there is no farming, no shipping, no arts, no letters, only “continuall feare,” and life is “solitary, poore, nasty, brutish, and short.”\n\nToo bleak? Then why, Hobbes asks, does the doubter lock his doors at night, and his chests at home, though laws and armed officers protect him? “Does he not there as much accuse mankind by his actions, as I do by my words?”"
+    },
+    {
+      "label": "The bargain",
+      "text": "The way out is a covenant. Every man says to every man, in effect: I authorise and give up my right of governing myself to this man, or this assembly, on condition that you do the same.\n\nThe many become one person, a commonwealth. Hobbes calls it “that great LEVIATHAN,” or, more reverently, a “Mortall God,” to which we owe our peace and defence."
+    },
+    {
+      "label": "The giant",
+      "text": "The title page makes the bargain visible. Historians now agree its engraver was the French printmaker Abraham Bosse, whose Paris workshop stood near where Hobbes was living in exile.\n\nThe sovereign is a crowned colossus made of tiny people. In the printed version, writes the political theorist Teresa Bejan, a crowd of hatted men stand with their backs to us, looking up toward the sovereign’s face.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000368-b4.jpg",
+        "description": "Detail of the title page: the giant’s torso and arms, made of hundreds of tiny standing people, most seen from behind, looking up toward his head.",
+        "creator": "Abraham Bosse (engraver), 1651",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg",
+        "license": "CC0 1.0 (public domain, from the British Library’s collections)",
+        "credit": "Abraham Bosse, frontispiece of Leviathan (1651), British Library; CC0, via Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "Cropped to the giant’s torso (1100 × 620 px from the 1930 × 3078 original) with sips; no scaling.",
+        "restrictions": null,
+        "sha256": "323155f323f210efd4d883c43e5e68b170a51ed0b00a3f91017b8a9bdaefbd9b",
+        "width": 1100,
+        "height": 620,
+        "bytes": 414112
+      }
+    }
+  ],
+  "meaning": "Hobbes’s answer: because the alternative, as he saw it, is fear without end, and almost any government beats civil war. Yet even he, the Stanford Encyclopedia notes, let subjects disobey or resist when their lives are in danger.",
+  "closing": "How much of your freedom would you trade to sleep with the door unlocked?",
+  "related": [
+    {
+      "id": "MD000236",
+      "why": "Locke also begins with people before government, free and equal, and asks what gives authority its right."
+    },
+    {
+      "id": "MD000052",
+      "why": "An earlier book on power, written as advice to a ruler rather than as a bargain among subjects."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Hobbes’s Moral and Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Every man’s enemy and meaning: lived through the English Civil War; almost any government better than civil war"
+    },
+    {
+      "title": "Hobbes’s Moral and Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Date: Leviathan published in 1651"
+    },
+    {
+      "title": "Hobbes’s Moral and Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Body: people ought to submit to an absolute authority"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body and Every man’s enemy: without a common power, war of every man against every man"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Every man’s enemy: war is the known will to fight, like weather"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Every man’s enemy: foul weather"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Locked doors: no farming, shipping, arts, letters; continual fear"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Locked doors: solitary, poor, nasty, brutish and short"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Locked doors: locks doors and chests, though there are laws and armed officers"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Locked doors: the quoted question"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The bargain: the covenant of every man with every man"
+    },
+    {
+      "title": "Leviathan, by Thomas Hobbes (1651)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The bargain: the multitude united in one person, a commonwealth; Leviathan, a mortal god"
+    },
+    {
+      "title": "Hobbes and Hats (Teresa M. Bejan, American Political Science Review, 2023)",
+      "publisher": "Cambridge University Press / American Political Science Review",
+      "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/9F602CA6FDC91CF10A8CAA00DDD0155F/S0003055422001356a.pdf/hobbes-and-hats.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The giant: historians agree the artist was Abraham Bosse, whose workshop was near where Hobbes lived in exile"
+    },
+    {
+      "title": "Hobbes and Hats (Teresa M. Bejan, American Political Science Review, 2023)",
+      "publisher": "Cambridge University Press / American Political Science Review",
+      "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/9F602CA6FDC91CF10A8CAA00DDD0155F/S0003055422001356a.pdf/hobbes-and-hats.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The giant: the giant is made of tiny figures"
+    },
+    {
+      "title": "Hobbes and Hats (Teresa M. Bejan, American Political Science Review, 2023)",
+      "publisher": "Cambridge University Press / American Political Science Review",
+      "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/9F602CA6FDC91CF10A8CAA00DDD0155F/S0003055422001356a.pdf/hobbes-and-hats.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The giant: in the printed frontispiece, hatted men with backs to the reader look up toward the sovereign’s face"
+    },
+    {
+      "title": "Hobbes’s Moral and Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: subjects keep a right to disobey or resist when their lives are in danger"
+    },
+    {
+      "title": "Hobbes’s Moral and Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: virtually any government would be better than civil war"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Hobbes’s Moral and Political Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+    },
+    {
+      "kind": "read",
+      "title": "Leviathan, chapter 13: the natural condition of mankind (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Hobbes and Hats, on the people inside the giant (Teresa M. Bejan)",
+      "url": "https://doi.org/10.1017/S0003055422001356"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000368.jpg",
+    "render": "original",
+    "description": "The title page of Leviathan (1651): a crowned giant holding a sword and a crozier rises over a landscape and a town, above the book’s title on a hanging curtain.",
+    "creator": "Abraham Bosse (engraver), 1651",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg",
+    "license": "CC0 1.0 (public domain, from the British Library’s collections)",
+    "credit": "Abraham Bosse, frontispiece of Leviathan (1651), British Library; CC0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 1930 × 3078 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "b1bf167efa2349f1cde1ca392be5584196e32f9ece0c25f688ad70ab7e9a51e7",
+    "width": 1254,
+    "height": 2000,
+    "bytes": 1378875
+  },
+  "drawing": {
+    "file": "MD000368-drawing.svg",
+    "description": "A crowned giant with raised arms, his torso filled with rows of small circles: a body made of many people."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

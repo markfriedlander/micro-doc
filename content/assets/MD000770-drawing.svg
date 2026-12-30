@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 42H40V102H12Z"/>
+    <path d="M12 42L18 36H46V96L40 102M40 42L46 36"/>
+    <g stroke-dasharray="1.500 4">
+      <path d="M52 52H78"/>
+      <path d="M52 63H78"/>
+      <path d="M52 90H86"/>
+      <path d="M125 52H154"/>
+      <path d="M125 63H154"/>
+    </g>
+    <path d="M84 36H108V76H84Z"/>
+    <path d="M89 36V76"/>
+    <path d="M94 44H103M94 48H101" stroke-width="1.1"/>
+    <path d="M84 36L94 29H118L108 36M118 29V69L108 76"/>
+    <path d="M110.500 34.500V74M113 32.800V72.300M115.500 31V70.500" stroke-width="0.700"/>
+    <path d="M91 84H107V97H91Z" fill="currentColor"/>
+    <path d="M160 40L170 33V97L160 104Z"/>
+    <path d="M175 48L183 44M176 58H185M175 68L183 72"/>
+  </g>
+  <text x="101" y="127" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">X</text>
+</svg>

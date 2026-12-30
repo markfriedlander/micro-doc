@@ -1,0 +1,319 @@
+{
+  "id": "MD000593",
+  "format": 2,
+  "subject": {
+    "title": "St. Peter’s Basilica — Vatican City",
+    "canon_ref": "canon.txt:912"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "begun 1506",
+    "kind": "built",
+    "start": 1506,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "To build St. Peter’s, Constantine buried a cemetery.",
+  "turn": "Why not just build somewhere easier?",
+  "body": "In the 300s, the emperor Constantine had Roman tombs on the Vatican hill unroofed and packed with earth, to carry a church. It had to stand over one particular grave, believed to be the apostle Peter’s. Today’s basilica, begun in 1506, is centered on the same spot.",
+  "story": [
+    {
+      "label": "The slope",
+      "text": "The ground was hilly and uneven, and a street of brick mausoleums ran through it, painted and stuccoed inside. Sacred law protected them.\n\nSo they were not cleared away. The roofs came off, the vaults were broken and the rooms were filled with earth. Over them went a platform nearly 800 feet long. The bones stayed buried beneath the new church."
+    },
+    {
+      "label": "The grave",
+      "text": "Church tradition says Peter was martyred here under Nero. His first tomb was probably simple, almost anonymous.\n\nIn the second century a small monument went up over it: two niches, one above the other, against a wall. Around the year 200 a churchman named Gaius wrote that the apostles’ “trophies” could be seen in Rome, one of them at the Vatican. Pilgrims came, the basilica says, even before Constantine."
+    },
+    {
+      "label": "The line",
+      "text": "By the 1400s the thousand-year-old church needed replacing. The architect, Bramante, wanted to turn the new one to face south and move the tomb, the writer James Lees-Milne says. Pope Julius II refused. It would be planned around the grave.\n\nMichelangelo, in charge from 1547, died before the dome was built. But the line held. Dome, bronze canopy, altar and the grave believed to be Peter’s stand one above another."
+    },
+    {
+      "label": "The digging",
+      "text": "In 1939, workers lowering the floor beneath the basilica struck Roman tombs. Digging on through the 1940s, archaeologists found the little monument directly under the altar.\n\nIn 1950 Pope Pius XII announced Peter’s tomb found, but said the bones beside it couldn’t be proved his with certainty. In 1968 Paul VI said Peter’s relics had been identified in a “convincing” way, and that the arguments weren’t over. They aren’t."
+    }
+  ],
+  "meaning": "Whose bones these are is still argued over. But the belief itself can be measured in stone: two great churches, more than eleven centuries apart, both aimed at one small grave.",
+  "closing": "What else stands exactly where it does because of who is buried there?",
+  "related": [
+    {
+      "id": "MD000264",
+      "why": "Michelangelo’s early sculpture, which stands in the basilica today"
+    },
+    {
+      "id": "MD000347",
+      "why": "The dome Bramante seems to have had in mind"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why there is still some doubt about the tomb (National Geographic)",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican"
+    },
+    {
+      "kind": "read",
+      "title": "The buried cemetery and its painted tombs (City of Rome)",
+      "url": "https://www.turismoroma.it/en/node/1092"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body, The slope: roofs off, vaults broken, filled with earth"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The slope: hilly ground; the platform"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The slope: tombs protected by sacred law"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The grave: the first tomb probably simple, almost anonymous"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The grave: Gaius, around 200, and the “trophies”"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The line: altar under the dome and canopy, over the monument"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The digging: 1939, lowering the floor, Roman tombs"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The grave and The digging: the monument found under the altar, two niches, a wall"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The digging: Pius XII on the bones, 23 December 1950"
+    },
+    {
+      "title": "St. Peter’s Basilica contains his tomb... right? Why there’s still some doubt",
+      "publisher": "National Geographic, by Elena Castillo",
+      "url": "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican",
+      "accessed": "2026-12-27",
+      "supports": "The digging and meaning: still debated"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "Body and meaning: both basilicas centered on one grave, believed to be Peter’s"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "Body: Constantine believed it was Peter’s tomb; he began the first basilica"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "Body: the first basilica begun about 324"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "The line: the old church had to be replaced"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "Body and The line: foundation stone, 1506"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "The line: the new church planned around the tomb"
+    },
+    {
+      "title": "Saint Peter’s, by James Lees-Milne: the Renaissance basilica",
+      "publisher": "James Lees-Milne, via stpetersbasilica.info",
+      "url": "https://mail.stpetersbasilica.info/Docs/JLM/SaintPeters-6.htm",
+      "accessed": "2026-12-27",
+      "supports": "The line: Bramante wanted to turn the church and move the tomb"
+    },
+    {
+      "title": "Saint Peter’s, by James Lees-Milne: the Renaissance basilica",
+      "publisher": "James Lees-Milne, via stpetersbasilica.info",
+      "url": "https://mail.stpetersbasilica.info/Docs/JLM/SaintPeters-6.htm",
+      "accessed": "2026-12-27",
+      "supports": "The line: Julius II refused"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "The line: Michelangelo from 1547 to his death in 1564"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "The line: the dome built later"
+    },
+    {
+      "title": "St. Peter’s Basilica",
+      "publisher": "New Catholic Encyclopedia, via Encyclopedia.com, by P. Murray",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/st-peters-basilica",
+      "accessed": "2026-12-27",
+      "supports": "Related: Bramante’s dome and the Pantheon"
+    },
+    {
+      "title": "St. Peter’s Tomb, Vatican Necropolis (pre-Constantinian) and Constantinian Basilica",
+      "publisher": "Turismo Roma (City of Rome)",
+      "url": "https://www.turismoroma.it/en/node/1092",
+      "accessed": "2026-12-27",
+      "supports": "The slope: brick mausoleums along a street"
+    },
+    {
+      "title": "St. Peter’s Tomb, Vatican Necropolis (pre-Constantinian) and Constantinian Basilica",
+      "publisher": "Turismo Roma (City of Rome)",
+      "url": "https://www.turismoroma.it/en/node/1092",
+      "accessed": "2026-12-27",
+      "supports": "The slope: painted and stuccoed inside"
+    },
+    {
+      "title": "St. Peter’s Tomb, Vatican Necropolis (pre-Constantinian) and Constantinian Basilica",
+      "publisher": "Turismo Roma (City of Rome)",
+      "url": "https://www.turismoroma.it/en/node/1092",
+      "accessed": "2026-12-27",
+      "supports": "The grave: martyred near here under Nero"
+    },
+    {
+      "title": "The tomb of Saint Peter",
+      "publisher": "Basilica of Saint Peter, The Holy See",
+      "url": "https://basilicas.vatican.va/en/podcast/riflessioni-sulla-bellezza/st-peter-tomb.html",
+      "accessed": "2026-12-27",
+      "supports": "The grave: the small monument, a hundred years after the martyrdom"
+    },
+    {
+      "title": "The tomb of Saint Peter",
+      "publisher": "Basilica of Saint Peter, The Holy See",
+      "url": "https://basilicas.vatican.va/en/podcast/riflessioni-sulla-bellezza/st-peter-tomb.html",
+      "accessed": "2026-12-27",
+      "supports": "The grave: pilgrims before Constantine"
+    },
+    {
+      "title": "Udienza generale, 26 giugno 1968 (Pope Paul VI, in Italian)",
+      "publisher": "The Holy See",
+      "url": "https://www.vatican.va/content/paul-vi/it/audiences/1968/documents/hf_p-vi_aud_19680626.html",
+      "accessed": "2026-12-27",
+      "supports": "The digging: the excavations of the 1940s"
+    },
+    {
+      "title": "Udienza generale, 26 giugno 1968 (Pope Paul VI, in Italian)",
+      "publisher": "The Holy See",
+      "url": "https://www.vatican.va/content/paul-vi/it/audiences/1968/documents/hf_p-vi_aud_19680626.html",
+      "accessed": "2026-12-27",
+      "supports": "The digging: Pius XII announces the tomb found, 1950 (quoted by Paul VI)"
+    },
+    {
+      "title": "Udienza generale, 26 giugno 1968 (Pope Paul VI, in Italian)",
+      "publisher": "The Holy See",
+      "url": "https://www.vatican.va/content/paul-vi/it/audiences/1968/documents/hf_p-vi_aud_19680626.html",
+      "accessed": "2026-12-27",
+      "supports": "The digging: “The tomb of the Prince of the Apostles has been found”"
+    },
+    {
+      "title": "Udienza generale, 26 giugno 1968 (Pope Paul VI, in Italian)",
+      "publisher": "The Holy See",
+      "url": "https://www.vatican.va/content/paul-vi/it/audiences/1968/documents/hf_p-vi_aud_19680626.html",
+      "accessed": "2026-12-27",
+      "supports": "The digging: Paul VI on the relics (“convincente”: convincing)"
+    },
+    {
+      "title": "Udienza generale, 26 giugno 1968 (Pope Paul VI, in Italian)",
+      "publisher": "The Holy See",
+      "url": "https://www.vatican.va/content/paul-vi/it/audiences/1968/documents/hf_p-vi_aud_19680626.html",
+      "accessed": "2026-12-27",
+      "supports": "The digging: Paul VI: the research and arguments will not end here"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000593.jpg",
+    "render": "original",
+    "description": "The front of St. Peter’s Basilica at dusk: a wide stone facade with giant columns and rooftop statues, the lit lantern of the dome rising behind it.",
+    "creator": "Jebulon",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Basilica_Sancti_Petri_blue_hour.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Basilica_Sancti_Petri_blue_hour.jpg",
+    "license": "CC0",
+    "credit": "Jebulon, CC0, via Wikimedia Commons",
+    "modifications": "downscaled from 3530 × 2514 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "accessed": "2026-12-27",
+    "sha256": "52239656fefde404db4bbff723419bd0ab501a1bd526383026236158a6c14f16",
+    "width": 2000,
+    "height": 1424,
+    "bytes": 586553
+  },
+  "drawing": {
+    "file": "MD000593-drawing.svg",
+    "description": "A schematic slice through St. Peter’s, not to scale: the dome, the canopy and altar beneath it, and below the floor a small two-niche monument over a grave, with earth-filled tombs on either side."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

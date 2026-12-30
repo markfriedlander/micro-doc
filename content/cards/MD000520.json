@@ -1,0 +1,291 @@
+{
+  "id": "MD000520",
+  "subject": {
+    "title": "Spinning Jenny (Textile Revolution)",
+    "canon_ref": "canon.txt:1215"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "c. 1764",
+    "kind": "created",
+    "start": 1764,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "An illiterate weaver put a row of spindles on one wheel.",
+  "turn": "Why did his machine catch on in England, and barely in France?",
+  "body": "In the 1760s James Hargreaves, a Lancashire weaver, built the spinning jenny: one wheel driving a row of spindles, so one person could spin many threads. It was simple, and a mob smashed it. Yet Britain soon had thousands, while France, which got hold of one, hardly used it.",
+  "story": [
+    {
+      "label": "One wheel",
+      "text": "The jenny ran a row of spindles off a single wheel. A sliding bar with clamps drew out the fibers, on many threads at once.\n\nThe story goes that Hargreaves saw a toppled spinning wheel keep turning, its spindle upright. It may be apocryphal. The economist Robert Allen points to something slower: Hargreaves, it seems, spent three years perfecting his simple machine."
+    },
+    {
+      "label": "Smashed",
+      "text": "At first only Hargreaves and his children used it, to spin yarn for his own loom. Then he sold a few. Spinners took alarm. Attackers wrecked his home and his jenny; by one account, a mob later struck his new works too. He left for Nottingham. His 1770 patent failed: he had already sold machines.\n\nThe jenny spread anyway. By 1788, reportedly, Britain had 20,070 spinning cotton."
+    },
+    {
+      "label": "France gets one",
+      "text": "In 1771 John Holker, a French inspector of manufactures, sent his son to Lancashire for a jenny. It was copied and promoted. Yet by 1790 France used only about 900.\n\nAllen’s answer is arithmetic. Wheels were rarely valued above a shilling; a 24-spindle jenny, he reckons, cost 70. That paid only where the labor it saved was dear. He estimates a 38 percent return in England, 2.5 in France."
+    },
+    {
+      "label": "The doubt",
+      "text": "But was a spinner’s labor dear? Jane Humphries and Benjamin Schneider gathered more than 2,500 records of hand spinners’ earnings. They found a low-wage job, done largely by women and children, whose pay had not risen much before the jenny came.\n\nThe motive for the machines, they conclude, “must be sought elsewhere.” The jenny was simple. Why it took hold where it did, economists dispute."
+    }
+  ],
+  "closing": "What else might be simple to invent, but not yet worth the trouble?",
+  "related": [
+    {
+      "id": "MD000505",
+      "why": "Another invention of the 1760s: Watt conceived his separate condenser in 1765."
+    },
+    {
+      "id": "MD000453",
+      "why": "Adam Smith’s book on how work gets divided and paid came out in 1776, as jennies were spreading."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "James Hargreaves",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/james-hargreaves",
+      "accessed": "2026-12-21",
+      "supports": "Headline: illiterate"
+    },
+    {
+      "title": "Hargreaves, James (d. 1778)",
+      "publisher": "Dictionary of National Biography (1885–1900), via Wikisource",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Hargreaves,_James_(d.1778)",
+      "accessed": "2026-12-21",
+      "supports": "Headline / body: a Lancashire weaver"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "Headline / body / One wheel / The doubt: a simple machine, many spindles off one wheel"
+    },
+    {
+      "title": "James Hargreaves",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/james-hargreaves",
+      "accessed": "2026-12-21",
+      "supports": "Body / date: 1764; one operator, many threads"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "One wheel: the sliding bar with clamps"
+    },
+    {
+      "title": "Hargreaves, James (d. 1778)",
+      "publisher": "Dictionary of National Biography (1885–1900), via Wikisource",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Hargreaves,_James_(d.1778)",
+      "accessed": "2026-12-21",
+      "supports": "One wheel: many threads at once"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "One wheel: the toppled wheel, perhaps apocryphal"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "One wheel: about three years of work"
+    },
+    {
+      "title": "Hargreaves, James (d. 1778)",
+      "publisher": "Dictionary of National Biography (1885–1900), via Wikisource",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Hargreaves,_James_(d.1778)",
+      "accessed": "2026-12-21",
+      "supports": "Smashed: first used at home"
+    },
+    {
+      "title": "Hargreaves, James (d. 1778)",
+      "publisher": "Dictionary of National Biography (1885–1900), via Wikisource",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Hargreaves,_James_(d.1778)",
+      "accessed": "2026-12-21",
+      "supports": "Smashed: he sold some"
+    },
+    {
+      "title": "Hargreaves, James (d. 1778)",
+      "publisher": "Dictionary of National Biography (1885–1900), via Wikisource",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Hargreaves,_James_(d.1778)",
+      "accessed": "2026-12-21",
+      "supports": "Body / Smashed: the attack on his home"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "Body / Smashed: the attack on his home, in Allen's telling"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "Smashed: a second attack, by Allen's account; then Nottingham"
+    },
+    {
+      "title": "James Hargreaves",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/james-hargreaves",
+      "accessed": "2026-12-21",
+      "supports": "Smashed: Nottingham"
+    },
+    {
+      "title": "James Hargreaves",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/james-hargreaves",
+      "accessed": "2026-12-21",
+      "supports": "Smashed: the patent failed"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "Body / Smashed: 20,070 jennies by 1788"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "Body / France gets one: Holker's son, 1771"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "France gets one: promoted in France"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "Turn / body / France gets one: about 900 in 1790"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "France gets one: what a jenny cost"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "France gets one: the jenny's price is Allen's own estimate"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "France gets one: what wheels were valued at (quoting Muldrew)"
+    },
+    {
+      "title": "The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India (Robert C. Allen, working paper)",
+      "publisher": "University of Oxford (Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc/files/m1096d8598ae96f4375ef7aa8bb8b9f8a",
+      "accessed": "2026-12-21",
+      "supports": "France gets one: the estimated returns"
+    },
+    {
+      "title": "Spinning the Industrial Revolution (Jane Humphries and Benjamin Schneider)",
+      "publisher": "Economic History Society",
+      "url": "https://ehs.org.uk/spinning-the-industrial-revolution/",
+      "accessed": "2026-12-21",
+      "supports": "The doubt: 2,500 records"
+    },
+    {
+      "title": "Spinning the Industrial Revolution (Jane Humphries and Benjamin Schneider)",
+      "publisher": "Economic History Society",
+      "url": "https://ehs.org.uk/spinning-the-industrial-revolution/",
+      "accessed": "2026-12-21",
+      "supports": "The doubt: women and children"
+    },
+    {
+      "title": "Spinning the Industrial Revolution (Jane Humphries and Benjamin Schneider)",
+      "publisher": "Economic History Society",
+      "url": "https://ehs.org.uk/spinning-the-industrial-revolution/",
+      "accessed": "2026-12-21",
+      "supports": "The doubt: the disagreement with Allen"
+    },
+    {
+      "title": "Spinning the industrial revolution (abstract)",
+      "publisher": "EconPapers / Economic History Review, 2019",
+      "url": "https://econpapers.repec.org/RePEc:bla:ehsrev:v:72:y:2019:i:1:p:126-155",
+      "accessed": "2026-12-21",
+      "supports": "The doubt: low wages, no substantial rise"
+    },
+    {
+      "title": "Spinning the industrial revolution (abstract)",
+      "publisher": "EconPapers / Economic History Review, 2019",
+      "url": "https://econpapers.repec.org/RePEc:bla:ehsrev:v:72:y:2019:i:1:p:126-155",
+      "accessed": "2026-12-21",
+      "supports": "The doubt: the motive lies elsewhere"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Spinning the Industrial Revolution (Economic History Society)",
+      "url": "https://ehs.org.uk/spinning-the-industrial-revolution/"
+    },
+    {
+      "kind": "see",
+      "title": "An early jenny at Helmshore Mills Textile Museum (photo, Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Early_spinning_Jenny_Helmshore_6153.JPG"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000520.jpg",
+    "render": "original",
+    "description": "An improved spinning jenny in a woodcut from the Penny Magazine, 9 July 1836: a long wooden frame with one large hand-cranked wheel at the right and a row of upright spindles at the left.",
+    "creator": "Unknown artist, Penny Magazine",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Penny_Magazine_1836_269_Hargreaves%27_Spinning_Jenny.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Penny_Magazine_1836_269_Hargreaves%27_Spinning_Jenny.jpg",
+    "license": "Public domain (published 1836)",
+    "credit": "Penny Magazine, 1836, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "None: original 1340 × 980 px kept; no crop.",
+    "restrictions": null,
+    "sha256": "93340b72f9605d2fdd98871be845a2f6a6762ada1cc7c1fcb82f737d6ce5c521",
+    "width": 1340,
+    "height": 980,
+    "bytes": 374713
+  },
+  "drawing": {
+    "file": "MD000520-drawing.svg",
+    "description": "A schematic of the jenny’s idea: one hand-cranked wheel at the left, and a belt running from it under a row of eight upright spindles. Labelled ONE WHEEL."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

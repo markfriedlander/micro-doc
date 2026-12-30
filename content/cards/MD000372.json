@@ -1,0 +1,180 @@
+{
+  "id": "MD000372",
+  "subject": {
+    "title": "All in the Family",
+    "canon_ref": "canon.txt:10 All in the Family"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1971",
+    "kind": "premiered",
+    "start": 1971,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Before the first episode, CBS ran a warning.",
+  "turn": "Why did a sitcom bigot turn out so easy to like?",
+  "body": "Norman Lear’s *All in the Family*, which premiered on CBS in January 1971, put a bigot at the head of a working-class Queens household: Archie Bunker. Lear patterned Archie in many ways after his own father, and many viewers saw Archie in a favourable light.",
+  "story": [
+    {
+      "label": "The warning",
+      "text": "January 12, 1971. Before the first episode, CBS told viewers the show “seeks to throw a humorous spotlight on our frailties, prejudices and concerns.” Laughter, it hoped, would show “just how absurd they are.”\n\nThe premiere drew a poor 15% share. Then it caught on. It became the top-rated show in prime time and stayed there for the next five seasons."
+    },
+    {
+      "label": "Lear’s father",
+      "text": "Lear adapted a British hit, *Till Death Us Do Part*, whose bigoted dock worker was generally unlikable. For America he softened the character, patterning him in many ways after his own father.\n\nThat father went to jail for white-collar crime. “I can’t get past calling him a rascal,” Lear said. Even “Meathead,” Archie’s name for his son-in-law, came from what Lear’s father used to call him."
+    },
+    {
+      "label": "Two audiences",
+      "text": "The show set off a national debate: was comedy a fit way to fight prejudice?\n\nA 1974 study by the psychologists Neil Vidmar and Milton Rokeach, as Emily Nussbaum recounts in *The New Yorker*, found that, among their subjects, most bigoted viewers saw no satire. They identified with Archie."
+    }
+  ],
+  "meaning": "One reading: the warmth that made Archie a portrait of a real father is what let him argue in America’s living rooms, and it is also what let some viewers take his side.",
+  "closing": "Can you laugh at a man’s ideas and still love the man?",
+  "related": [
+    {
+      "id": "MD000318",
+      "why": "Another CBS sitcom drawn from its creator’s own life: Carl Reiner’s, where Lear drew on his father’s."
+    },
+    {
+      "id": "MD000238",
+      "why": "An earlier working-class couple at home, a Brooklyn bus driver and his wife, for comparison with the Bunkers."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "All in the Family, from the Museum of Broadcast Communications Encyclopedia of Television (Television Academy Interviews)",
+      "url": "https://interviews.televisionacademy.com/shows/all-in-the-family"
+    },
+    {
+      "kind": "read",
+      "title": "From His Tattered Chair, TV’s Archie Bunker Caricatured America’s Divides (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/his-tattered-chair-tvs-archie-bunker-caricatured-americas-divides-180976733/"
+    },
+    {
+      "kind": "watch",
+      "title": "Norman Lear on the All in the Family disclaimer (PBS American Masters clip)",
+      "url": "https://www.pbs.org/wnet/americanmasters/norman-lear-family-disclaimer/7668"
+    }
+  ],
+  "sources": [
+    {
+      "title": "All in the Family (Museum of Broadcast Communications Encyclopedia of Television, 1997, by David Gunzerath)",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/shows/all-in-the-family",
+      "accessed": "2026-12-19",
+      "supports": "Body and Lear's father: Lear softened Alf Garnett, patterning Archie after his own father; many viewers saw Archie favourably"
+    },
+    {
+      "title": "All in the Family (Museum of Broadcast Communications Encyclopedia of Television, 1997, by David Gunzerath)",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/shows/all-in-the-family",
+      "accessed": "2026-12-19",
+      "supports": "Body and meaning: many viewers saw Archie in a favourable light"
+    },
+    {
+      "title": "All in the Family (Museum of Broadcast Communications Encyclopedia of Television, 1997, by David Gunzerath)",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/shows/all-in-the-family",
+      "accessed": "2026-12-19",
+      "supports": "Lear's father: adapted from the British series; Alf Garnett a bigoted dock worker"
+    },
+    {
+      "title": "All in the Family (Museum of Broadcast Communications Encyclopedia of Television, 1997, by David Gunzerath)",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/shows/all-in-the-family",
+      "accessed": "2026-12-19",
+      "supports": "The warning: the first episode drew a poor 15% share"
+    },
+    {
+      "title": "All in the Family (Museum of Broadcast Communications Encyclopedia of Television, 1997, by David Gunzerath)",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/shows/all-in-the-family",
+      "accessed": "2026-12-19",
+      "supports": "The warning: after the May 1971 Emmys it became top-rated and held that place for five seasons"
+    },
+    {
+      "title": "All in the Family (Museum of Broadcast Communications Encyclopedia of Television, 1997, by David Gunzerath)",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/shows/all-in-the-family",
+      "accessed": "2026-12-19",
+      "supports": "Two audiences: a national debate on whether comedy was a fit way to combat prejudice"
+    },
+    {
+      "title": "All in the Family (Television Academy Interviews: clip list)",
+      "publisher": "Television Academy Foundation, The Interviews",
+      "url": "https://interviews.televisionacademy.com/shows/all-in-the-family",
+      "accessed": "2026-12-19",
+      "supports": "Lear's father: Meathead came from what Lear's father used to call him (Rob Reiner interview clip)"
+    },
+    {
+      "title": "Norman Lear – All in The Family Disclaimer",
+      "publisher": "PBS, American Masters",
+      "url": "https://www.pbs.org/wnet/americanmasters/norman-lear-family-disclaimer/7668",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The warning: the CBS disclaimer's wording"
+    },
+    {
+      "title": "From His Tattered Chair, TV’s Archie Bunker Caricatured America’s Divides",
+      "publisher": "Smithsonian Magazine (Roger Catlin)",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/his-tattered-chair-tvs-archie-bunker-caricatured-americas-divides-180976733/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The warning: the first episode, on January 12, 1971, was prefaced with a disclaimer"
+    },
+    {
+      "title": "From His Tattered Chair, TV’s Archie Bunker Caricatured America’s Divides",
+      "publisher": "Smithsonian Magazine (Roger Catlin)",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/his-tattered-chair-tvs-archie-bunker-caricatured-americas-divides-180976733/",
+      "accessed": "2026-12-19",
+      "supports": "Body: a working-class family from Queens, with Archie as bigoted patriarch"
+    },
+    {
+      "title": "From His Tattered Chair, TV’s Archie Bunker Caricatured America’s Divides",
+      "publisher": "Smithsonian Magazine (Roger Catlin)",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/his-tattered-chair-tvs-archie-bunker-caricatured-americas-divides-180976733/",
+      "accessed": "2026-12-19",
+      "supports": "Body: working-class family from Queens"
+    },
+    {
+      "title": "TV Giant Norman Lear Shares Gems From 92 Years Of Experience (transcript)",
+      "publisher": "NPR, All Things Considered",
+      "url": "https://www.npr.org/transcripts/354650309",
+      "accessed": "2026-12-19",
+      "supports": "Lear's father: jailed for white-collar crime; Lear calls him a rascal"
+    },
+    {
+      "title": "Television’s Original ‘Bad Fan’ Crisis: Archie Bunker (excerpt of Emily Nussbaum, The New Yorker, 2014)",
+      "publisher": "Longreads",
+      "url": "https://longreads.com/?p=171899",
+      "accessed": "2026-12-19",
+      "supports": "Two audiences: Vidmar and Rokeach's 1974 study; among its subjects, most bigoted viewers didn't see satire and identified with Archie"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Carroll_O%27Connor_Jean_Stapleton_Archie_and_Edith_Bunker_1971.JPG",
+    "description": "Carroll O’Connor and Jean Stapleton as Archie and Edith Bunker, in a CBS publicity photo dated 19 January 1971, a week after the premiere.",
+    "credit": "CBS Television, public domain, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000372-drawing.svg",
+    "description": "A big, sagging wing chair beside a smaller chair, with a curl of cigar smoke rising from the big one."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

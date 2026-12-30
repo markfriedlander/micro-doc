@@ -1,0 +1,312 @@
+{
+  "id": "MD000133",
+  "subject": {
+    "title": "Congo, Democratic Republic of the",
+    "canon_ref": "canon.txt:1339"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "The river that swallows rivers",
+  "turn": "Its music was carried out to sea, and came back on records.",
+  "body": "The Congo is the deepest river on record, and it crosses the equator twice. In 1971 its country took the river’s other name, Zaire, from a Kikongo word one source translates as “river that swallows all rivers.” The name lasted until 1997. The country’s rumba has lasted longer.",
+  "story": [
+    {
+      "label": "Over there",
+      "text": "UNESCO traces rumba to nkumba, a dance of the old kingdom of Kongo. Enslaved Africans took its rhythms to Cuba.\n\nFrom 1933 a British label sold Cuban records abroad, especially in Africa. Sailors brought discs home through Matadi, the Congo’s river port. Only later, a woman in Kinshasa recalled, did listeners learn that the singers descended from Africans, “but we could feel they were like us.”"
+    },
+    {
+      "label": "One night’s work",
+      "text": "In January 1960 Congolese leaders were in Brussels, negotiating the end of Belgian rule. A Congolese band flew in to play for them. On 31 January its singer, Joseph Kabasele, was handed the delegates’ names and asked for a song.\n\nThey played “Indépendance Cha Cha” the next evening: a Cuban step, sung partly in Lingala. Independence came on 30 June. Other African countries took up the song.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000133-b2.jpg",
+        "description": "Joseph Kabasele, eyes closed, and Vicky Longomba, leaning in close, sing at one microphone in dinner jackets. A newspaper photograph from Brussels, February 1960.",
+        "creator": "Unknown photographer, Actualités Africaines",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Kabasele_and_Vicky_Longomba_performing_at_the_Round_Table_Conference.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Joseph_Kabasele_and_Vicky_Longomba_performing_at_the_Round_Table_Conference.jpg",
+        "license": "Public domain (per Wikimedia Commons file page)",
+        "credit": "Actualités Africaines, Léopoldville, 8 February 1960. Public domain, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "None; original file used as downloaded",
+        "restrictions": null,
+        "sha256": "c5738fbaef0b1a5d0f20017d24c5ce5a824e77774d1a1499db64d5894823905b",
+        "width": 348,
+        "height": 480,
+        "bytes": 51548
+      }
+    },
+    {
+      "label": "Until dawn",
+      "text": "In 2021 both Congos, either side of the river, had rumba added to UNESCO’s heritage list. In November 2026 a reporter described it at La Crèche, a Kinshasa bar: weekends until dawn, between power cuts. That December, war went on in the country’s east.\n\nMany young people prefer Afropop. But rumba is danced at weddings, baptisms and funerals. “It accompanies us from birth to death,” says rumba teacher Jean-Romain Malwengo."
+    }
+  ],
+  "closing": "Listen for Cuba in it. Then listen for what Cuba was remembering.",
+  "related": [
+    {
+      "id": "MD000047",
+      "why": "Marlow's river is the Congo"
+    },
+    {
+      "id": "MD000214",
+      "why": "Neighbours in the Congo Basin rainforest"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The other heroes of the Round Table: how the independence song was made (Pan African Music)",
+      "url": "https://pan-african-music.com/en/round-table-independence-cha-cha/"
+    },
+    {
+      "kind": "read",
+      "title": "New life for Congolese rumba (UNESCO Courier, November 2026)",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Deepest river",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/113299-deepest-river",
+      "accessed": "2026-12-27",
+      "supports": "Body: at least 220 m deep, measured in 2008"
+    },
+    {
+      "title": "The Congo River Basin: Home of the deepest river in the world",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/congo-river.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: the deepest recorded"
+    },
+    {
+      "title": "The Congo River Basin: Home of the deepest river in the world",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/congo-river.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: crosses the equator twice"
+    },
+    {
+      "title": "Zaire Republic: How Now, Diogo Co? (8 November 1971)",
+      "publisher": "TIME",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,877380,00.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: country and river renamed in 1971"
+    },
+    {
+      "title": "Indépendance! Congolese Tell Their Stories of 50 Years of Independence (exhibition texts)",
+      "publisher": "Royal Museum for Central Africa",
+      "url": "https://independance.africamuseum.be/sites/independance.africamuseum.be/files/files/booklet_independance_en.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: the country’s name, Zaire, ended in 1997"
+    },
+    {
+      "title": "The Congo River Basin: Home of the deepest river in the world",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/congo-river.html",
+      "accessed": "2026-12-27",
+      "supports": "Body, headline: one translation of the name"
+    },
+    {
+      "title": "Congolese rumba",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/congolese-rumba-01711",
+      "accessed": "2026-12-27",
+      "supports": "Over there: nkumba"
+    },
+    {
+      "title": "New life for Congolese rumba (Sophie Douce, 2 November 2026)",
+      "publisher": "The UNESCO Courier",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba",
+      "accessed": "2026-12-27",
+      "supports": "Over there, turn: the kingdom of Kongo"
+    },
+    {
+      "title": "New life for Congolese rumba (Sophie Douce, 2 November 2026)",
+      "publisher": "The UNESCO Courier",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba",
+      "accessed": "2026-12-27",
+      "supports": "Over there, turn: to Cuba, and mixed"
+    },
+    {
+      "title": "Congolese Rumba and Other Cosmopolitanisms (Bob W. White, 2002)",
+      "publisher": "Cahiers d’études africaines",
+      "url": "https://journals.openedition.org/etudesafricaines/161",
+      "accessed": "2026-12-27",
+      "supports": "Over there: the label, 1933"
+    },
+    {
+      "title": "Congolese Rumba and Other Cosmopolitanisms (Bob W. White, 2002)",
+      "publisher": "Cahiers d’études africaines",
+      "url": "https://journals.openedition.org/etudesafricaines/161",
+      "accessed": "2026-12-27",
+      "supports": "Over there: made for export"
+    },
+    {
+      "title": "Congolese Rumba and Other Cosmopolitanisms (Bob W. White, 2002)",
+      "publisher": "Cahiers d’études africaines",
+      "url": "https://journals.openedition.org/etudesafricaines/161",
+      "accessed": "2026-12-27",
+      "supports": "Over there, turn: Matadi and the sailors"
+    },
+    {
+      "title": "Congolese Rumba and Other Cosmopolitanisms (Bob W. White, 2002)",
+      "publisher": "Cahiers d’études africaines",
+      "url": "https://journals.openedition.org/etudesafricaines/161",
+      "accessed": "2026-12-27",
+      "supports": "Over there: what the woman in Kinshasa remembered"
+    },
+    {
+      "title": "The other heroes of the Round Table (Alan Brain, 2021)",
+      "publisher": "Pan African Music",
+      "url": "https://pan-african-music.com/en/round-table-independence-cha-cha/",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work: Brussels, January 1960"
+    },
+    {
+      "title": "The other heroes of the Round Table (Alan Brain, 2021)",
+      "publisher": "Pan African Music",
+      "url": "https://pan-african-music.com/en/round-table-independence-cha-cha/",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work: the band flew in"
+    },
+    {
+      "title": "The other heroes of the Round Table (Alan Brain, 2021)",
+      "publisher": "Pan African Music",
+      "url": "https://pan-african-music.com/en/round-table-independence-cha-cha/",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work: the night of 31 January"
+    },
+    {
+      "title": "The other heroes of the Round Table (Alan Brain, 2021)",
+      "publisher": "Pan African Music",
+      "url": "https://pan-african-music.com/en/round-table-independence-cha-cha/",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work: the list and the request"
+    },
+    {
+      "title": "The other heroes of the Round Table (Alan Brain, 2021)",
+      "publisher": "Pan African Music",
+      "url": "https://pan-african-music.com/en/round-table-independence-cha-cha/",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work: played the next evening"
+    },
+    {
+      "title": "Le Grand Kallé and African Jazz: “Indépendance Cha Cha” (Simon Zagorski-Thomas, 2022)",
+      "publisher": "University of West London repository",
+      "url": "https://repository.uwl.ac.uk/id/eprint/9671/2/1_Independence%20Cha%20Cha%20Chapter%20SZT-v4.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work: the languages and the Cuban step"
+    },
+    {
+      "title": "Indépendance! Congolese Tell Their Stories of 50 Years of Independence (exhibition texts)",
+      "publisher": "Royal Museum for Central Africa",
+      "url": "https://independance.africamuseum.be/sites/independance.africamuseum.be/files/files/booklet_independance_en.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work: 30 June 1960"
+    },
+    {
+      "title": "Indépendance! Congolese Tell Their Stories of 50 Years of Independence (exhibition texts)",
+      "publisher": "Royal Museum for Central Africa",
+      "url": "https://independance.africamuseum.be/sites/independance.africamuseum.be/files/files/booklet_independance_en.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work: other countries took it up"
+    },
+    {
+      "title": "File:Joseph Kabasele and Vicky Longomba performing at the Round Table Conference.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Joseph_Kabasele_and_Vicky_Longomba_performing_at_the_Round_Table_Conference.jpg",
+      "accessed": "2026-12-27",
+      "supports": "One night’s work, picture"
+    },
+    {
+      "title": "New life for Congolese rumba (Sophie Douce, 2 November 2026)",
+      "publisher": "The UNESCO Courier",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba",
+      "accessed": "2026-12-27",
+      "supports": "Until dawn: listed in 2021 by both Congos"
+    },
+    {
+      "title": "The Congo River Basin: Home of the deepest river in the world",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/congo-river.html",
+      "accessed": "2026-12-27",
+      "supports": "Until dawn: the two Congos, either side of the river"
+    },
+    {
+      "title": "New life for Congolese rumba (Sophie Douce, 2 November 2026)",
+      "publisher": "The UNESCO Courier",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba",
+      "accessed": "2026-12-27",
+      "supports": "Until dawn: La Crèche at weekends"
+    },
+    {
+      "title": "New life for Congolese rumba (Sophie Douce, 2 November 2026)",
+      "publisher": "The UNESCO Courier",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba",
+      "accessed": "2026-12-27",
+      "supports": "Until dawn: the power cuts"
+    },
+    {
+      "title": "UN extends peacekeeping mission in DR Congo for a year (19 December 2026)",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year",
+      "accessed": "2026-12-27",
+      "supports": "Until dawn: the war in the east, December 2026"
+    },
+    {
+      "title": "New life for Congolese rumba (Sophie Douce, 2 November 2026)",
+      "publisher": "The UNESCO Courier",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba",
+      "accessed": "2026-12-27",
+      "supports": "Until dawn: what the young prefer"
+    },
+    {
+      "title": "New life for Congolese rumba (Sophie Douce, 2 November 2026)",
+      "publisher": "The UNESCO Courier",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba",
+      "accessed": "2026-12-27",
+      "supports": "Until dawn: weddings, baptisms, funerals"
+    },
+    {
+      "title": "New life for Congolese rumba (Sophie Douce, 2 November 2026)",
+      "publisher": "The UNESCO Courier",
+      "url": "https://courier.unesco.org/en/articles/new-life-congolese-rumba",
+      "accessed": "2026-12-27",
+      "supports": "Until dawn: Malwengo"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000133.jpg",
+    "render": "original",
+    "description": "People on the rocky bank of the Congo River at Kinshasa: two sit working among broken stones, others stand by the pools, and plastic tables and chairs are set out on the rock.",
+    "creator": "Serein",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fleuve_Congo_Kinshasa_9.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Fleuve_Congo_Kinshasa_9.JPG",
+    "license": "CC BY-SA 3.0 (per Wikimedia Commons file page)",
+    "credit": "Photo: Serein, Wikimedia Commons, CC BY-SA 3.0.",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled via Wikimedia thumbnail and sips to at most 2000 px long edge (JPEG quality 85); no crop",
+    "restrictions": "Attribution and share-alike required if redistributed.",
+    "sha256": "6c282b0bd4e633c13634176d0d7110c4a8ac861d9c95c9f41ba1ba10c41c5e4b",
+    "bytes": 541505,
+    "width": 2000,
+    "height": 1025
+  },
+  "drawing": {
+    "file": "MD000133-drawing.svg",
+    "description": "A river line crossing a dashed equator twice. Labelled EQUATOR x2."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

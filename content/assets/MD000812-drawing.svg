@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="44" width="78" height="48" rx="3"/>
+<rect x="24" y="52" width="58" height="22" rx="2" stroke-width="1.100"/>
+<circle cx="37" cy="63" r="7"/><circle cx="69" cy="63" r="7"/>
+<path d="M37 59.500V66.500M33.500 63H40.500M69 59.500V66.500M65.500 63H72.500" stroke-width="1"/>
+<path d="M47 57H59M47 69H59" stroke-width="0.900"/>
+<path d="M53 77.500L54.800 81.400L59 81.900L55.900 84.700L56.700 88.900L53 86.800L49.300 88.900L50.100 84.700L47 81.900L51.200 81.400Z" stroke-width="1"/>
+<path d="M26 92C26 106 40 108 54 106C76 103 84 112 104 112C124 112 130 104 143 104"/>
+<path d="M32 92C32 100 42 102.500 54 100.500C78 97 86 107 104 106.500C116 106 120 101 126 97" stroke-width="1"/>
+<circle cx="146" cy="68" r="36"/>
+<circle cx="146" cy="68" r="30" stroke-width="0.800"/><circle cx="146" cy="68" r="25" stroke-width="0.800"/><circle cx="146" cy="68" r="20" stroke-width="0.800"/>
+<circle cx="146" cy="68" r="11" stroke-width="1.200"/>
+<circle cx="146" cy="68" r="1.800" fill="currentColor" stroke="none"/>
+</g>
+<text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE NIGHT THEY LOST</text>
+</svg>

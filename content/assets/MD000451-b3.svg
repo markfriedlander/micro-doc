@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 122V50a30 30 0 0 1 60 0v72z"/>
+    <path d="M100 122V20"/>
+    <circle cx="94" cy="90" r="2"/>
+    <circle cx="106" cy="90" r="2"/>
+    <path d="M106 54h18v24h-18z" stroke-width="1.2"/>
+    <path d="M109 60h12M109 65h12M109 70h8" stroke-width="0.8"/>
+    <circle cx="115" cy="55" r="1.2" fill="currentColor"/>
+    <g stroke-dasharray="3 3" stroke-width="1.2">
+      <path d="M150 52h22v10h-22z"/>
+      <path d="M161 62v36"/>
+    </g>
+    <path d="M56 122h88"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">UNPROVEN</text>
+</svg>

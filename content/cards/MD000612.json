@@ -1,0 +1,309 @@
+{
+  "id": "MD000612",
+  "subject": {
+    "title": "Automobile (Ford Model T, assembly line)",
+    "canon_ref": "canon.txt:1223"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1913",
+    "kind": "created",
+    "start": 1913,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1913, Ford made the work move and the men stand still.",
+  "turn": "The cars came faster than ever. Why did so many men quit?",
+  "body": "At Highland Park, Michigan, Ford tried sending the Model T’s parts, then its whole chassis, past men who each did one small job. Within about a year, assembling a chassis fell from over twelve hours to 93 minutes. Prices dropped. But workers disliked the line, and many quit.",
+  "story": [
+    {
+      "label": "One flywheel",
+      "text": "About April 1, 1913, Ford tries a moving line on a single part, the flywheel magneto. One man doing the whole job took about twenty minutes. Split into 29 operations, it took thirteen minutes, ten seconds. Raise the line eight inches: seven. Adjust the speed: five.\n\nThe idea came “in a general way,” Ford wrote, from the overhead trolley Chicago’s meatpackers used in dressing beef."
+    },
+    {
+      "label": "Rope and windlass",
+      "text": "Next, the chassis. A rope and windlass drags it down a 250-foot line while six assemblers walk alongside, picking up parts from piles. Twelve hours twenty-eight minutes becomes five hours fifty.\n\nIn 1914 the line is raised to waist height and the work divided again: one hour thirty-three. The result, Ford wrote, is a man who “does as nearly as possible only one thing with only one movement.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000612-b2.svg",
+        "description": "A bare car chassis seen from the side, drawn by a taut rope toward a windlass, with small piles of parts waiting along the line. Labelled ROPE AND WINDLASS."
+      }
+    },
+    {
+      "label": "963 for 100",
+      "text": "The men disliked it, says The Henry Ford museum, and showed it by taking jobs elsewhere. By late 1913, before lines ran throughout the shop, turnover had reached some 370 to 380 percent.\n\nPeople quit so often that to add 100 men, the company had to hire 963."
+    },
+    {
+      "label": "Five dollars",
+      "text": "In January 1914 the company announced five dollars for an eight-hour day. It had been $2.34 for nine. Crowds came to the plant.\n\nThere were strings. Much of it was a bonus, and inspectors visited homes to see who qualified: no alcohol, no boarders, regular savings. Still, by Ford’s figures, hiring fell from a rate of about 53,000 a year to 6,508 in 1915."
+    },
+    {
+      "label": "A letter",
+      "text": "On January 23, 1914, the wife of a final assembler wrote to Ford. Her husband was working while ill, she said, and could not go to the toilet during work. “The chain system you have is a slave driver!” The pay was a blessing, “but oh they earn it.”\n\nIn 1922 Ford wrote that he had “not been able to discover that repetitive labour injures a man in any way.”"
+    }
+  ],
+  "meaning": "The line helped put some 15 million Model Ts on the road, some for as little as $260. It also remade the job. One reading of the five-dollar day: some of what the line saved, Ford had to pay to keep people standing at it.",
+  "closing": "What would you ask for in return for making one movement all day?",
+  "related": [
+    {
+      "id": "MD000253",
+      "why": "Chaplin’s Tramp tightens bolts on a conveyor belt until he can’t stop."
+    },
+    {
+      "id": "MD000520",
+      "why": "An earlier machine that multiplied one worker’s output, and what the workers did about it."
+    },
+    {
+      "id": "MD000482",
+      "why": "Another car meant for everyone, with a much darker beginning."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The wife’s letter to Henry Ford, in full",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/75234"
+    },
+    {
+      "kind": "read",
+      "title": "Ford’s Five-Dollar Day (The Henry Ford)",
+      "url": "https://thehenryford.org/explore/blog/fords-five-dollar-day"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Ford Methods and the Ford Shops",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/explore/blog/ford-methods-and-the-ford-shops",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Body: the line comes to Highland Park in stages from April 1913; chassis in August"
+    },
+    {
+      "title": "Working at Ford’s Factory",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/-gallery-henryford",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Body: each worker stays in one spot, doing one task"
+    },
+    {
+      "title": "Ford Methods and the Ford Shops",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/explore/blog/ford-methods-and-the-ford-shops",
+      "accessed": "2026-12-27",
+      "supports": "Body: 93 minutes against 12½ hours"
+    },
+    {
+      "title": "Ford Methods and the Ford Shops",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/explore/blog/ford-methods-and-the-ford-shops",
+      "accessed": "2026-12-27",
+      "supports": "Body: lower prices"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "One flywheel: the first experiment"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "One flywheel: twenty minutes by one man"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "One flywheel: 29 operations, 13 minutes 10 seconds"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "One flywheel: eight inches higher, seven minutes; speed, five minutes"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "One flywheel: the Chicago packers"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "Rope and windlass: the starting point"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "Rope and windlass: the 250-foot line, six assemblers"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "Rope and windlass: five hours fifty"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "Rope and windlass: waist-high, subdivided, 1 hour 33"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "Rope and windlass: one thing, one movement"
+    },
+    {
+      "title": "Crowd of Applicants outside Highland Park Plant after Five Dollar Day Announcement, January 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/35765",
+      "accessed": "2026-12-27",
+      "supports": "Turn, Body and 963 for 100: workers disliked the line and left"
+    },
+    {
+      "title": "Crowd of Applicants outside Highland Park Plant after Five Dollar Day Announcement, January 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/35765",
+      "accessed": "2026-12-27",
+      "supports": "963 for 100: the higher figure, 380 percent; 963 hired to add 100"
+    },
+    {
+      "title": "Crowd of Applicants outside Highland Park Plant after Five Dollar Day Announcement, January 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/35765",
+      "accessed": "2026-12-27",
+      "supports": "Five dollars: the announcement and the old rate"
+    },
+    {
+      "title": "Crowd of Applicants outside Highland Park Plant after Five Dollar Day Announcement, January 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/35765",
+      "accessed": "2026-12-27",
+      "supports": "Five dollars: crowds at the plant"
+    },
+    {
+      "title": "Ford’s Five-Dollar Day",
+      "publisher": "The Henry Ford",
+      "url": "https://thehenryford.org/explore/blog/fords-five-dollar-day",
+      "accessed": "2026-12-27",
+      "supports": "Five dollars: a bonus"
+    },
+    {
+      "title": "Ford’s Five-Dollar Day",
+      "publisher": "The Henry Ford",
+      "url": "https://thehenryford.org/explore/blog/fords-five-dollar-day",
+      "accessed": "2026-12-27",
+      "supports": "Five dollars: the conditions"
+    },
+    {
+      "title": "Ford’s Five-Dollar Day",
+      "publisher": "The Henry Ford",
+      "url": "https://thehenryford.org/explore/blog/fords-five-dollar-day",
+      "accessed": "2026-12-27",
+      "supports": "Five dollars: home visits"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "Five dollars: hiring falls"
+    },
+    {
+      "title": "Letter to Henry Ford from the Wife of an Assembly Line Worker, 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/75234",
+      "accessed": "2026-12-27",
+      "supports": "A letter: the writer"
+    },
+    {
+      "title": "Letter to Henry Ford from the Wife of an Assembly Line Worker, 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/75234",
+      "accessed": "2026-12-27",
+      "supports": "A letter: the toilet, and the chain system"
+    },
+    {
+      "title": "Letter to Henry Ford from the Wife of an Assembly Line Worker, 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/75234",
+      "accessed": "2026-12-27",
+      "supports": "A letter: working while ill"
+    },
+    {
+      "title": "Letter to Henry Ford from the Wife of an Assembly Line Worker, 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/75234",
+      "accessed": "2026-12-27",
+      "supports": "A letter: a blessing, but they earn it"
+    },
+    {
+      "title": "My Life and Work, by Henry Ford with Samuel Crowther (1922)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213.html",
+      "accessed": "2026-12-27",
+      "supports": "A letter: Ford’s view in 1922"
+    },
+    {
+      "title": "Ford Methods and the Ford Shops",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/explore/blog/ford-methods-and-the-ford-shops",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: 15 million cars, as little as $260"
+    },
+    {
+      "title": "Crowd of Applicants outside Highland Park Plant after Five Dollar Day Announcement, January 1914",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/35765",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the pay made people willing to do the work"
+    },
+    {
+      "title": "Ford’s Five-Dollar Day",
+      "publisher": "The Henry Ford",
+      "url": "https://thehenryford.org/explore/blog/fords-five-dollar-day",
+      "accessed": "2026-12-27",
+      "supports": "963 for 100: the lower figure, 370 percent"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg",
+    "description": "Workers on the first moving assembly line put together magnetos and flywheels for Ford cars, Highland Park, Michigan, 1913.",
+    "credit": "Magneto assembly line, Ford Highland Park plant, 1913; National Archives, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000612-drawing.svg",
+    "description": "Four people stand still behind a waist-high line while a wheel passes along it, gaining a few spokes at each place until it is complete. Labelled THE WORK MOVES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

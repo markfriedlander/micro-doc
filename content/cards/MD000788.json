@@ -1,0 +1,234 @@
+{
+  "id": "MD000788",
+  "subject": {
+    "title": "Mobile Phones (Motorola, 1980s)",
+    "canon_ref": "canon.txt:1237"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1983",
+    "kind": "event",
+    "start": 1983,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "America’s first commercial cell call came from a parked car.",
+  "turn": "Motorola had bet on the person walking away from it.",
+  "body": "On October 13, 1983, fourteen people raced in a Chicago parking lot to make the country’s first commercial cell call. Their phones were installed in their cars. Motorola had spent ten years and $100 million on another idea: a phone you could carry.",
+  "story": [
+    {
+      "label": "The sidewalk",
+      "text": "Manhattan, April 3, 1973. AT&T is developing a cellular system built around car phones. Motorola wants portables. Leave your car and you leave its phone behind, its engineer Martin Cooper pointed out, “but you can take your portable with you.”\n\nWith a prototype of about 2½ pounds, he calls his rival at Bell Labs, Joel Engel. That, at least, is Cooper’s story. Engel, he says, doesn’t remember it."
+    },
+    {
+      "label": "The race",
+      "text": "Soldier Field, 1983. A Cubs announcer gives the play-by-play. Technicians run across the lot, fit a chip and wake up the radio in each trunk.\n\nDavid Meilahn, an insurance agent, waits for the lights on his phone to stop flashing. Then he hits send. In another car in the same lot, the president of the cellular company picks up. “Hello, congratulations,” Meilahn remembers him saying."
+    },
+    {
+      "label": "The brick",
+      "text": "Three weeks before the race, regulators had approved Motorola’s portable, the DynaTAC 8000X. In 1984 it was in the shops: two pounds, half an hour of talk on a charge, $3,995. People lined up for it.\n\nThe president in the other car, Robert Barnett, saw business users as his customers. At that point, he said, he didn’t see cell service replacing the ordinary phone at home."
+    }
+  ],
+  "closing": "When you call someone now, are you calling a place or a person?",
+  "related": [
+    {
+      "id": "MD000583",
+      "why": "The telephone’s famous first message went only as far as another room."
+    },
+    {
+      "id": "MD000013",
+      "why": "What happened to the keys when the phone became a screen."
+    },
+    {
+      "id": "MD000786",
+      "why": "The waves that carry a cell call, and why a voice needs a fast one to ride on."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Great Cellular Race, 40 years on (Chicago Tribune)",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html"
+    },
+    {
+      "kind": "read",
+      "title": "How Motorola built the portable",
+      "url": "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/cell-phone-development.html"
+    },
+    {
+      "kind": "read",
+      "title": "Martin Cooper on the 1973 call (WNYC)",
+      "url": "https://wnyc.org/story/198063-first-mobile-cell-phone-call/transcript/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "Headline, Body, The race: the contest, the car phones, the Soldier Field lot"
+    },
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: October 13, 1983; the first commercial service"
+    },
+    {
+      "title": "Cell Phone Development",
+      "publisher": "Motorola Solutions",
+      "url": "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/cell-phone-development.html",
+      "accessed": "2026-12-28",
+      "supports": "Turn, Body: ten years and $100 million"
+    },
+    {
+      "title": "Cell Phone Development",
+      "publisher": "Motorola Solutions",
+      "url": "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/cell-phone-development.html",
+      "accessed": "2026-12-28",
+      "supports": "Turn, The sidewalk: AT&T’s car phones, Motorola’s portables"
+    },
+    {
+      "title": "Cell Phone Development",
+      "publisher": "Motorola Solutions",
+      "url": "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/cell-phone-development.html",
+      "accessed": "2026-12-28",
+      "supports": "Turn, The sidewalk: Cooper on leaving the car"
+    },
+    {
+      "title": "1st cell phone call successfully made 50 years ago by Motorola engineer Martin Cooper, by Jennifer Korn (2023)",
+      "publisher": "ABC7 Chicago / CNN",
+      "url": "https://abc7chicago.com/post/martin-cooper-first-cell-phone-call-motorola-april-3/13077296/",
+      "accessed": "2026-12-28",
+      "supports": "The sidewalk: Manhattan, April 3, 1973"
+    },
+    {
+      "title": "50 years ago, the first cell phone call was made (2023)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/1167664777",
+      "accessed": "2026-12-28",
+      "supports": "The sidewalk: the prototype’s weight"
+    },
+    {
+      "title": "50 years ago, the first cell phone call was made (2023)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/1167664777",
+      "accessed": "2026-12-28",
+      "supports": "The sidewalk: the call to Engel, in Cooper’s words"
+    },
+    {
+      "title": "The First Cell Phone Call (On the Media, transcript)",
+      "publisher": "WNYC",
+      "url": "https://wnyc.org/story/198063-first-mobile-cell-phone-call/transcript/",
+      "accessed": "2026-12-28",
+      "supports": "The sidewalk: Engel doesn’t remember, Cooper says"
+    },
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "The race: the announcer"
+    },
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "The race: the technicians"
+    },
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "The race: the other car"
+    },
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "The race: the flashing lights"
+    },
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "The race: the first words"
+    },
+    {
+      "title": "Cell Phone Development",
+      "publisher": "Motorola Solutions",
+      "url": "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/cell-phone-development.html",
+      "accessed": "2026-12-28",
+      "supports": "The brick: approved September 21, 1983"
+    },
+    {
+      "title": "First cell phone a true ‘brick’ (Associated Press, 2005)",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/id/wbna7432915",
+      "accessed": "2026-12-28",
+      "supports": "The brick: weight, talk time, price"
+    },
+    {
+      "title": "First cell phone a true ‘brick’ (Associated Press, 2005)",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/id/wbna7432915",
+      "accessed": "2026-12-28",
+      "supports": "The brick: 1984, the lines"
+    },
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "The brick: business users"
+    },
+    {
+      "title": "A suburban Chicago insurance agent won a contest 40 years ago to make the first commercial cellular call, by Robert Channick (2023)",
+      "publisher": "Chicago Tribune, via Yahoo News",
+      "url": "https://news.yahoo.com/suburban-chicago-insurance-agent-won-100000413.html",
+      "accessed": "2026-12-28",
+      "supports": "The brick: not a replacement for the home phone"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000788.jpg",
+    "render": "original",
+    "description": "Two phones held up side by side in front of shelves full of old mobiles: a white Samsung smartphone, and a Motorola DynaTAC, cream-colored, as thick as a brick, with rows of buttons and a black antenna.",
+    "creator": "Umut Çolak, Voice of America",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg",
+    "license": "Public domain (Voice of America)",
+    "credit": "Umut Çolak, Voice of America, 2021; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 6000 × 4000 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "0e33946bec3014ec0e832e09b253f9be92ca885bcb7f1ed45f9d9303cd291afe",
+    "width": 2000,
+    "height": 1333,
+    "bytes": 431308
+  },
+  "drawing": {
+    "file": "MD000788-drawing.svg",
+    "description": "An open car stands parked, a telephone handset left on the seat, tied by a curly cord to something in the trunk. A person walks away from it, talking on a brick-shaped phone with an antenna. Label: PARKED."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

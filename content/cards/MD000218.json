@@ -1,0 +1,255 @@
+{
+  "id": "MD000218",
+  "subject": {
+    "title": "Kremlin and Red Square — Russia",
+    "canon_ref": "canon.txt:909"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": null,
+  "format": 2,
+  "headline": "Two squares in one city",
+  "turn": "Who built the wall between them?",
+  "body": "In Moscow, the Kremlin’s walls enclose Cathedral Square, with several churches around a single space. Saint Basil’s stands outside the walls on Red Square. UNESCO lists the two places as one ensemble, though they are separate spaces. In your mind, try walking from the open square into the walled one.",
+  "story": [
+    {
+      "label": "The fallen church",
+      "text": "On 20 May 1474 Moscow’s new cathedral, almost finished, suddenly collapsed. Ivan III sent to Italy for a builder. His envoy brought back Aristotele Fioravanti of Bologna, about sixty, an engineer who had once moved a whole tower thirteen meters.\n\nHe sank oak piles, made harder bricks and put iron in the walls where Russians had used oak. In 1479 the cathedral was consecrated. It stands on Cathedral Square."
+    },
+    {
+      "label": "Swallowtails",
+      "text": "More Italians came to rebuild the walls. Look along the top: brick teeth notched like a swallow’s tail, a shape typical of Italian fortresses.\n\nOver the gate of the Spasskaya Tower, on Red Square, a Latin plaque names its maker: Petrus Antonius Solarius, Pietro Antonio Solari, of Milan. He built it in 1491."
+    },
+    {
+      "label": "Going home",
+      "text": "Legend says Ivan the Terrible blinded Saint Basil’s builders. The historian William Brumfield finds no reliable evidence.\n\nThe Kremlin’s Italians met something quieter. Bologna’s 1479 plea for Fioravanti’s return apparently failed. In 1483 Ivan III arrested him for trying to leave. Forgiven, he led the artillery in 1485 and perhaps died in Moscow. One Italian was allowed home. Another, Petrok Maly, ran in 1539 and was caught at the border."
+    }
+  ],
+  "meaning": null,
+  "closing": "Did those walls keep enemies out, or builders in?",
+  "related": [
+    {
+      "id": "MD000222",
+      "why": "The Kremlin, seat of the Soviet side in 1962's standoff"
+    },
+    {
+      "id": "MD000547",
+      "why": "The church outside the wall, and the barefoot holy man who gave it his name."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The cathedral by Aristotele Fioravanti (Moscow Kremlin Museums)",
+      "url": "https://web.archive.org/web/2020/https://assumption-cathedral.kreml.ru/en-Us/history/view/sobor-aristotelya-fioravanti/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Kremlin and Red Square, Moscow",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://web.archive.org/web/2024/https://whc.unesco.org/en/list/545",
+      "accessed": "2026-12-29",
+      "supports": "Body: the Kremlin’s main churches are on Cathedral Square"
+    },
+    {
+      "title": "Kremlin and Red Square, Moscow",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://web.archive.org/web/2024/https://whc.unesco.org/en/list/545",
+      "accessed": "2026-12-29",
+      "supports": "Body: Saint Basil’s stands on Red Square"
+    },
+    {
+      "title": "The Moscow Kremlin and Red Square – the cultural heritage sites of the UNESCO",
+      "publisher": "Moscow Kremlin Museums / UNESCO site (unesco.kreml.ru)",
+      "url": "https://unesco.kreml.ru/en/heritage",
+      "accessed": "2026-12-29",
+      "supports": "Body: listed together as one ensemble"
+    },
+    {
+      "title": "Assumption Cathedral: Former Cathedrals",
+      "publisher": "Museums of the Moscow Kremlin (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://assumption-cathedral.kreml.ru/en-Us/history/view/khramy-predshestvenniki-uspenskogo-sobora/",
+      "accessed": "2026-12-29",
+      "supports": "The fallen church: the collapse"
+    },
+    {
+      "title": "Assumption Cathedral: Former Cathedrals",
+      "publisher": "Museums of the Moscow Kremlin (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://assumption-cathedral.kreml.ru/en-Us/history/view/khramy-predshestvenniki-uspenskogo-sobora/",
+      "accessed": "2026-12-29",
+      "supports": "The fallen church: Ivan III’s embassy to Italy"
+    },
+    {
+      "title": "Gli architetti italiani a Mosca nei secoli XV-XVI (E. Karpova Fasce)",
+      "publisher": "Quaderni di Scienza della Conservazione, Università di Bologna",
+      "url": "https://conservation-science.unibo.it/article/download/575/556",
+      "accessed": "2026-12-29",
+      "supports": "The fallen church: Fioravanti, from Bologna, about sixty"
+    },
+    {
+      "title": "Gli architetti italiani a Mosca nei secoli XV-XVI (E. Karpova Fasce)",
+      "publisher": "Quaderni di Scienza della Conservazione, Università di Bologna",
+      "url": "https://conservation-science.unibo.it/article/download/575/556",
+      "accessed": "2026-12-29",
+      "supports": "The fallen church: he had moved a tower 13 meters"
+    },
+    {
+      "title": "Gli architetti italiani a Mosca nei secoli XV-XVI (E. Karpova Fasce)",
+      "publisher": "Quaderni di Scienza della Conservazione, Università di Bologna",
+      "url": "https://conservation-science.unibo.it/article/download/575/556",
+      "accessed": "2026-12-29",
+      "supports": "The fallen church: his brick was more solid than the Russian one"
+    },
+    {
+      "title": "Assumption Cathedral: Cathedral by Aristotele Fioravanti",
+      "publisher": "Museums of the Moscow Kremlin (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://assumption-cathedral.kreml.ru/en-Us/history/view/sobor-aristotelya-fioravanti/",
+      "accessed": "2026-12-29",
+      "supports": "The fallen church: oak piles"
+    },
+    {
+      "title": "Assumption Cathedral: Cathedral by Aristotele Fioravanti",
+      "publisher": "Museums of the Moscow Kremlin (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://assumption-cathedral.kreml.ru/en-Us/history/view/sobor-aristotelya-fioravanti/",
+      "accessed": "2026-12-29",
+      "supports": "The fallen church: iron ties in place of oak"
+    },
+    {
+      "title": "Assumption Cathedral: Cathedral by Aristotele Fioravanti",
+      "publisher": "Museums of the Moscow Kremlin (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://assumption-cathedral.kreml.ru/en-Us/history/view/sobor-aristotelya-fioravanti/",
+      "accessed": "2026-12-29",
+      "supports": "The fallen church: consecrated in 1479"
+    },
+    {
+      "title": "Gli architetti italiani a Mosca nei secoli XV-XVI (E. Karpova Fasce)",
+      "publisher": "Quaderni di Scienza della Conservazione, Università di Bologna",
+      "url": "https://conservation-science.unibo.it/article/download/575/556",
+      "accessed": "2026-12-29",
+      "supports": "Swallowtails: the notched battlements"
+    },
+    {
+      "title": "Gli architetti italiani a Mosca nei secoli XV-XVI (E. Karpova Fasce)",
+      "publisher": "Quaderni di Scienza della Conservazione, Università di Bologna",
+      "url": "https://conservation-science.unibo.it/article/download/575/556",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Swallowtails: Italian masters built the fortress"
+    },
+    {
+      "title": "The Italians Who Built the Third Rome",
+      "publisher": "Russian Life",
+      "url": "https://russianlife.com/magazine/nov-dec-2015/the-italians-who-built-the-third-rome",
+      "accessed": "2026-12-29",
+      "supports": "Swallowtails: the Latin plaque with Solari’s name"
+    },
+    {
+      "title": "Gli architetti italiani a Mosca nei secoli XV-XVI (E. Karpova Fasce)",
+      "publisher": "Quaderni di Scienza della Conservazione, Università di Bologna",
+      "url": "https://conservation-science.unibo.it/article/download/575/556",
+      "accessed": "2026-12-29",
+      "supports": "Swallowtails: the tower facing Red Square, 1491"
+    },
+    {
+      "title": "Russia’s defining monument (William Brumfield)",
+      "publisher": "Russia Beyond",
+      "url": "https://www.rbth.com/articles/2012/07/27/russias_defining_monument_16783.html",
+      "accessed": "2026-12-29",
+      "supports": "Going home: no reliable evidence for the blinding"
+    },
+    {
+      "title": "Fioravanti, Aristotele (Dizionario Biografico degli Italiani)",
+      "publisher": "Treccani",
+      "url": "https://www.treccani.it/enciclopedia/aristotele-fioravanti_(Dizionario-Biografico)/",
+      "accessed": "2026-12-29",
+      "supports": "Going home: Bologna’s request, 26 October 1479, seemingly without result"
+    },
+    {
+      "title": "Fioravanti, Aristotele (Dizionario Biografico degli Italiani)",
+      "publisher": "Treccani",
+      "url": "https://www.treccani.it/enciclopedia/aristotele-fioravanti_(Dizionario-Biografico)/",
+      "accessed": "2026-12-29",
+      "supports": "Going home: the arrest, winter of 1483, for trying to leave"
+    },
+    {
+      "title": "История государства Российского, том VI, глава IV (N. M. Karamzin)",
+      "publisher": "Wikisource (Russian)",
+      "url": "https://ru.wikisource.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_(%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B7%D0%B8%D0%BD)/%D0%A2%D0%BE%D0%BC_VI/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_IV",
+      "accessed": "2026-12-29",
+      "supports": "Going home: Ivan soon forgave him"
+    },
+    {
+      "title": "Fioravanti, Aristotele (Dizionario Biografico degli Italiani)",
+      "publisher": "Treccani",
+      "url": "https://www.treccani.it/enciclopedia/aristotele-fioravanti_(Dizionario-Biografico)/",
+      "accessed": "2026-12-29",
+      "supports": "Going home: head of the artillery, August 1485"
+    },
+    {
+      "title": "Fioravanti, Aristotele (Dizionario Biografico degli Italiani)",
+      "publisher": "Treccani",
+      "url": "https://www.treccani.it/enciclopedia/aristotele-fioravanti_(Dizionario-Biografico)/",
+      "accessed": "2026-12-29",
+      "supports": "Going home: he perhaps died in Moscow"
+    },
+    {
+      "title": "Gli architetti italiani a Mosca nei secoli XV-XVI (E. Karpova Fasce)",
+      "publisher": "Quaderni di Scienza della Conservazione, Università di Bologna",
+      "url": "https://conservation-science.unibo.it/article/download/575/556",
+      "accessed": "2026-12-29",
+      "supports": "Going home: the arrest, from a second source"
+    },
+    {
+      "title": "The Italians Who Built the Third Rome",
+      "publisher": "Russian Life",
+      "url": "https://russianlife.com/magazine/nov-dec-2015/the-italians-who-built-the-third-rome",
+      "accessed": "2026-12-29",
+      "supports": "Going home: one was let go"
+    },
+    {
+      "title": "The Italians Who Built the Third Rome",
+      "publisher": "Russian Life",
+      "url": "https://russianlife.com/magazine/nov-dec-2015/the-italians-who-built-the-third-rome",
+      "accessed": "2026-12-29",
+      "supports": "Going home: Petrok Maly"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000218.jpg",
+    "render": "original",
+    "description": "Aerial photograph of Moscow’s Red Square and adjacent Kremlin.",
+    "creator": "Government of Moscow Press Centre",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Kremlin_and_Red_Square.1.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kremlin_and_Red_Square.1.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Government of Moscow Press Centre / Wikimedia Commons, CC BY 4.0",
+    "accessed": "2026-11-30",
+    "modifications": "None. Original file retained.",
+    "restrictions": "Attribution required if redistributed",
+    "sha256": "f54ade9e632c5cc34d7cbf8ea6b3e20d0969d85fb90c862fbdf10f4b4ba6bb73",
+    "bytes": 724017,
+    "width": 1600,
+    "height": 1063
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000218-drawing.svg",
+    "description": "Several churches within a walled square and domes outside."
+  },
+  "revision": 4
+}

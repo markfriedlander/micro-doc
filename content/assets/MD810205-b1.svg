@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="64" r="48"/>
+    <path d="M62 44C72 40 80 46 90 42M104 32C114 28 122 34 132 31M60 74C70 70 78 76 88 72M106 88C116 84 124 90 134 86M76 96C84 92 92 98 100 94" stroke-width="0.8" stroke-dasharray="2 4"/>
+    <circle cx="82" cy="54" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="121" cy="55" r="2.4" fill="currentColor" stroke="none"/>
+    <circle cx="113" cy="64" r="2.4" fill="currentColor" stroke="none"/>
+    <circle cx="105" cy="73" r="2.4" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="135" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ABOVE THE DUST</text>
+</svg>

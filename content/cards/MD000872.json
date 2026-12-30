@@ -1,0 +1,345 @@
+{
+  "id": "MD000872",
+  "subject": {
+    "title": "Search Engines (Google, etc.)",
+    "canon_ref": "canon.txt:1245"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1989–2000",
+    "kind": "era",
+    "start": 1989,
+    "end": 2000,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Google’s founders once warned about ads in search.",
+  "turn": "Two years later they were selling them. What was the worry?",
+  "body": "A search engine copies as much of the web as it can, sorts the copy into an index, and picks the ten or so pages you see first. The last step is the one people argue about.",
+  "story": [
+    {
+      "label": "Links",
+      "text": "The first internet search engine, Alan Emtage’s Archie, looked up files by name. The web needed something more: an order.\n\nIn 1996, Robin Li says, he hit on one: rank a site by how many others link to it. (He later co-founded Baidu.) At Stanford, Larry Page and Sergey Brin had a similar idea. In their engine, Google, links from important pages counted for more.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000872-b2.svg",
+        "description": "Eight web pages drawn as circles, with arrows for the links between them; a bigger circle means a higher rank. The biggest has six arrows coming in. The next biggest has only one, but it comes from the biggest. Label: EACH ARROW IS A LINK. A made-up example; the sizes follow the 1998 formula."
+      }
+    },
+    {
+      "label": "The appendix",
+      "text": "In 1998 they published how it worked. Appendix A was about ads.\n\nSearch their Google for “cellular phone,” they wrote, and a top result was a study of phones distracting drivers. An engine paid to show phone ads would have trouble defending that to its advertisers. They expected such engines to be “inherently biased towards the advertisers and away from the needs of the consumers.”"
+    },
+    {
+      "label": "The ads",
+      "text": "By October 2000 Google was a company, and it opened AdWords: any business could buy an ad tied to a search word. These sat to the right, marked as sponsored links, “clearly separate from the search results.” Premium sponsors’ ads, offered since August, ran at the top.\n\nFor 2021 its parent company, Alphabet, reported about $149 billion from ads on Google search and some of its other services."
+    },
+    {
+      "label": "The default",
+      "text": "Google pays for a first place of its own. In 2021 it spent over $26 billion to come preset on phones and browsers.\n\nIn August 2024 a judge ruled that it had kept a monopoly illegally, while calling it the industry’s “highest quality search engine.” In September 2025 he banned exclusive deals, but not payments, and ordered some search data shared. In October 2026 both sides’ appeals were still open."
+    }
+  ],
+  "meaning": "The worry was a tilt nobody could see. Even experts, they wrote, find search engines very hard to judge. An ad with a label is easy to spot. A list that leans a little is not.",
+  "closing": "How would you know if the best answer was on page two?",
+  "related": [
+    {
+      "id": "MD000656",
+      "why": "The web these engines copy: links that may break, and no central record of them."
+    },
+    {
+      "id": "MD000730",
+      "why": "The network underneath, which grew into the internet Archie searched."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The 1998 paper; the warning is in Appendix A (Stanford)",
+      "url": "https://web.archive.org/web/2015/http://infolab.stanford.edu/~backrub/google.html"
+    },
+    {
+      "kind": "read",
+      "title": "Alan Emtage and Archie, the engine before the web’s (JSTOR Daily)",
+      "url": "https://daily.jstor.org/alan-emtage-first-internet-search-engine"
+    },
+    {
+      "kind": "read",
+      "title": "The 2024 ruling; page 14 explains how a search engine works (PDF)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine, by Sergey Brin and Lawrence Page",
+      "publisher": "Stanford University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://infolab.stanford.edu/~backrub/google.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline, The appendix: the warning"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine (publication record)",
+      "publisher": "Google Research",
+      "url": "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/",
+      "accessed": "2026-12-29",
+      "supports": "The appendix: published in 1998"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: copying the web"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: the index"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: ranking"
+    },
+    {
+      "title": "Alan Emtage",
+      "publisher": "Internet Hall of Fame",
+      "url": "https://www.internethalloffame.org/inductee/alan-emtage/",
+      "accessed": "2026-12-29",
+      "supports": "Links: Archie, the first"
+    },
+    {
+      "title": "Meet Alan Emtage, the Black Technologist Who Invented ARCHIE, the First Internet Search Engine",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/alan-emtage-first-internet-search-engine",
+      "accessed": "2026-12-29",
+      "supports": "Links: Archie worked by file name"
+    },
+    {
+      "title": "New York Times profile of Robin Li and Baidu (copy in a university text collection)",
+      "publisher": "Hasso Plattner Institute",
+      "url": "https://hpi.de/oldsite/fileadmin/user_upload/fachgebiete/naumann/publications/serendipity-study/1790778.txt",
+      "accessed": "2026-12-29",
+      "supports": "Links: Li’s own account of 1996"
+    },
+    {
+      "title": "New York Times profile of Robin Li and Baidu (copy in a university text collection)",
+      "publisher": "Hasso Plattner Institute",
+      "url": "https://hpi.de/oldsite/fileadmin/user_upload/fachgebiete/naumann/publications/serendipity-study/1790778.txt",
+      "accessed": "2026-12-29",
+      "supports": "Links: what he ranked by"
+    },
+    {
+      "title": "Robin Li",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/biography/robin-li",
+      "accessed": "2026-12-29",
+      "supports": "Links: Baidu"
+    },
+    {
+      "title": "Robin Li",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/biography/robin-li",
+      "accessed": "2026-12-29",
+      "supports": "Links: a similar idea at Stanford"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine, by Sergey Brin and Lawrence Page",
+      "publisher": "Stanford University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://infolab.stanford.edu/~backrub/google.html",
+      "accessed": "2026-12-29",
+      "supports": "Links, drawing: links from important pages count for more"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine, by Sergey Brin and Lawrence Page",
+      "publisher": "Stanford University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://infolab.stanford.edu/~backrub/google.html",
+      "accessed": "2026-12-29",
+      "supports": "The appendix: its place in the paper"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine, by Sergey Brin and Lawrence Page",
+      "publisher": "Stanford University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://infolab.stanford.edu/~backrub/google.html",
+      "accessed": "2026-12-29",
+      "supports": "The appendix: the phone example"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine, by Sergey Brin and Lawrence Page",
+      "publisher": "Stanford University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://infolab.stanford.edu/~backrub/google.html",
+      "accessed": "2026-12-29",
+      "supports": "The appendix: hard to justify to advertisers"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ads: the company"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ads: 1998, two Stanford students"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program (October 23, 2000)",
+      "publisher": "Google press release",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn, The ads: AdWords, October 23, 2000"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program (October 23, 2000)",
+      "publisher": "Google press release",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html",
+      "accessed": "2026-12-29",
+      "supports": "The ads: an earlier program that August"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program (October 23, 2000)",
+      "publisher": "Google press release",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html",
+      "accessed": "2026-12-29",
+      "supports": "The ads: labeled and to the right"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program (October 23, 2000)",
+      "publisher": "Google press release",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html",
+      "accessed": "2026-12-29",
+      "supports": "The ads: premium sponsors at the top"
+    },
+    {
+      "title": "Alphabet Inc., Form 10-K (annual report) for 2021",
+      "publisher": "Alphabet Inc. (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20230107083037id_/https://abc.xyz/investor/static/pdf/20220202_alphabet_10K.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ads: Alphabet’s 2021 revenue table, in millions: Google Search & other (148,951), YouTube ads, Google Network, all Google advertising (209,497)"
+    },
+    {
+      "title": "Alphabet Inc., Form 10-K (annual report) for 2021",
+      "publisher": "Alphabet Inc. (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20230107083037id_/https://abc.xyz/investor/static/pdf/20220202_alphabet_10K.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ads: what the $149 billion counts"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The default: the ruling"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The default: paid to be preset"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The default: the sum for 2021"
+    },
+    {
+      "title": "United States v. Google LLC, Memorandum Opinion (August 5, 2024)",
+      "publisher": "U.S. District Court for the District of Columbia, via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The default: the judge on its quality"
+    },
+    {
+      "title": "In a major antitrust ruling, a judge lets Google keep Chrome but levies other penalties (September 2, 2025)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2025/09/02/nx-s1-5478625/google-chrome-doj-antitrust-ruling",
+      "accessed": "2026-12-29",
+      "supports": "The default: exclusive deals banned, September 2, 2025"
+    },
+    {
+      "title": "In a major antitrust ruling, a judge lets Google keep Chrome but levies other penalties (September 2, 2025)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2025/09/02/nx-s1-5478625/google-chrome-doj-antitrust-ruling",
+      "accessed": "2026-12-29",
+      "supports": "The default: payments still allowed"
+    },
+    {
+      "title": "In a major antitrust ruling, a judge lets Google keep Chrome but levies other penalties (September 2, 2025)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2025/09/02/nx-s1-5478625/google-chrome-doj-antitrust-ruling",
+      "accessed": "2026-12-29",
+      "supports": "The default: some search data shared"
+    },
+    {
+      "title": "Google Makes Last DC Circ. Push Against DOJ’s Search Win (October 20, 2026)",
+      "publisher": "Law360",
+      "url": "https://www.law360.com/articles/2540151",
+      "accessed": "2026-12-29",
+      "supports": "The default: Google’s appeal, October 2026"
+    },
+    {
+      "title": "Google Makes Last DC Circ. Push Against DOJ’s Search Win (October 20, 2026)",
+      "publisher": "Law360",
+      "url": "https://www.law360.com/articles/2540151",
+      "accessed": "2026-12-29",
+      "supports": "The default: the government’s appeal, October 2026"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine, by Sergey Brin and Lawrence Page",
+      "publisher": "Stanford University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://infolab.stanford.edu/~backrub/google.html",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: hard even for experts"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine, by Sergey Brin and Lawrence Page",
+      "publisher": "Stanford University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://infolab.stanford.edu/~backrub/google.html",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: a small unseen lean"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000872.jpg",
+    "render": "original",
+    "description": "A tall open rack of bare circuit boards and hard drives stacked on trays, with thick bundles of beige network cable falling down both sides. Google’s first production server, from about 1999.",
+    "creator": "Steve Jurvetson",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Google%E2%80%99s_First_Production_Server.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Google%E2%80%99s_First_Production_Server.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Steve Jurvetson, 2006, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled to 2000 px with sips; no crop.",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "6a43c3f226a962f27f64a2123319695e8e80cb725020450720fd94b0f7562983",
+    "width": 1208,
+    "height": 2000,
+    "bytes": 745503
+  },
+  "drawing": {
+    "file": "MD000872-drawing.svg",
+    "description": "A search box above a list of results. The top result sits in a frame of its own, and a coin is rushing toward it from the left. Label: WHO COMES FIRST? A schematic drawing, not any real page of results."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

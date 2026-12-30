@@ -1,0 +1,364 @@
+{
+  "id": "MD000568",
+  "subject": {
+    "title": "The Locomotive and the Railway",
+    "canon_ref": "canon.txt:1218 22.\tLocomotive & Railways"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1804–30",
+    "kind": "era",
+    "start": 1804,
+    "end": 1830,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1804 a steam locomotive worked. The rails didn’t.",
+  "turn": "A copy built in 1981 broke its rails too.",
+  "body": "In February 1804 Richard Trevithick’s steam engine hauled ten tons of iron and seventy men along a Welsh tramroad. But at five tons it broke the cast-iron track, and was judged a failure. The first scheduled passenger trains between two cities were another quarter-century away.",
+  "story": [
+    {
+      "label": "The wager",
+      "text": "South Wales, 21 February 1804. By tradition, 500 guineas ride on this: can Trevithick’s engine haul ten tons of iron from Penydarren ironworks down to the canal?\n\nIt can. The trip, over nine miles, takes four hours and five minutes, partly because the men must stop to fell trees and shift rocks. Moving, Trevithick writes, it goes “nearly 5 miles” an hour. Steam can pull on rails.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000568-b1.jpg",
+        "description": "An early engineering drawing of a locomotive built to Trevithick’s plans at Gateshead, 1804–05, not the Penydarren engine itself: a boiler on four wheels, with a great flywheel and gears.",
+        "creator": "Unknown draughtsman, after Richard Trevithick",
+        "source_page": "https://commons.wikimedia.org/wiki/File:WP_Trevithick_-_Newcastle_Locomotive.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/WP_Trevithick_-_Newcastle_Locomotive.jpg",
+        "license": "Public domain",
+        "credit": "Drawing in the Science Museum, London; reproduced in Dickinson and Titley, 1934; via Wikimedia Commons",
+        "accessed": "2026-12-21",
+        "modifications": "none",
+        "restrictions": null,
+        "sha256": "e7e3e3de6430e6405ab85cb9c575e0db6a8e11a7d8a12f99f79e4455d96de044",
+        "width": 1527,
+        "height": 1071,
+        "bytes": 313778
+      }
+    },
+    {
+      "label": "Broken plates",
+      "text": "The track was cast-iron plates, about three feet long. They already cracked under loaded trams of three tons. The engine weighed five, and broke many more.\n\nTrevithick’s patron, Davies Giddy, wrote that “on the whole the Experiment was considered as a failure.” The engine seems to have left the rails for good within months. Museum Wales, which built the 1981 copy from Trevithick’s plans, saw it break its rails too."
+    },
+    {
+      "label": "Better iron",
+      "text": "Cast iron is brittle. Wrought iron made longer rails, far less likely to crack.\n\nGeorge Stephenson, engineer of the Stockton and Darlington line of 1825, held a patent on cast rails. His biographer Smiles has him tell the directors they would earn him £500, but “I can not do so after the experience I have had.” To save money, they asked for half cast anyway. It ended up a third."
+    },
+    {
+      "label": "Rocket",
+      "text": "Now the engine. In 1829 the directors of the Liverpool and Manchester line offered £500 for the best locomotive.\n\nEarlier boilers had one or two tubes carrying hot gas through the water. *Rocket*, built by Stephenson’s son Robert, had 25. More hot surface meant steam made far more efficiently. *Rocket* won."
+    },
+    {
+      "label": "The road",
+      "text": "This time the land itself was reshaped. At Olive Mount, on the cover, at least 480,000 cubic yards of rock were cut away to let the trains through.\n\nThe line opened on 15 September 1830: the first scheduled passenger trains between two cities. A Liverpool newspaper met a man who had left just after seven, and was at a Manchester breakfast table about two hours later."
+    },
+    {
+      "label": "The clocks",
+      "text": "Then the railway remade time. Towns kept their own, by the sun: Bristol ran 11 minutes behind London. That made a muddle of timetables.\n\nIn November 1840 the Great Western Railway told all its stations to use London time. Most public clocks had followed by the mid-1850s. In 1880 one standard time became law."
+    }
+  ],
+  "meaning": "We remember the engine. But Trevithick’s ran in 1804; tougher iron, a better boiler and a road cut through rock all came after it. One way to read it: the invention was the whole system, not the machine.",
+  "closing": "What good idea might be waiting, not for improvement, but for its rails?",
+  "related": [
+    {
+      "id": "MD000505",
+      "why": "The steam engine that stayed put, in mines and mills"
+    },
+    {
+      "id": "MD000478",
+      "why": "Buster Keaton’s film with a real locomotive at its heart"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Richard Trevithick’s steam locomotive",
+      "publisher": "Amgueddfa Cymru – Museum Wales",
+      "url": "https://museum.wales/articles/1012/",
+      "accessed": "2026-12-21",
+      "supports": "Headline, The wager: 21 February 1804, from Penydarren to the canal"
+    },
+    {
+      "title": "Richard Trevithick’s steam locomotive",
+      "publisher": "Amgueddfa Cymru – Museum Wales",
+      "url": "https://museum.wales/articles/1012/",
+      "accessed": "2026-12-21",
+      "supports": "The wager: the bet, by tradition"
+    },
+    {
+      "title": "Richard Trevithick’s steam locomotive",
+      "publisher": "Amgueddfa Cymru – Museum Wales",
+      "url": "https://museum.wales/articles/1012/",
+      "accessed": "2026-12-21",
+      "supports": "Turn and Broken plates: the 1981 replica broke its rails"
+    },
+    {
+      "title": "Richard Trevithick’s steam locomotive",
+      "publisher": "Amgueddfa Cymru – Museum Wales",
+      "url": "https://museum.wales/articles/1012/",
+      "accessed": "2026-12-21",
+      "supports": "Broken plates: built from Trevithick’s plans"
+    },
+    {
+      "title": "The Industrial Railway Record No. 59: locomotives of South Wales",
+      "publisher": "Industrial Railway Society",
+      "url": "https://shop.irsociety.co.uk/Archives/59/Locos.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body and The wager: Trevithick’s letter, the load"
+    },
+    {
+      "title": "The Industrial Railway Record No. 59: locomotives of South Wales",
+      "publisher": "Industrial Railway Society",
+      "url": "https://shop.irsociety.co.uk/Archives/59/Locos.htm",
+      "accessed": "2026-12-21",
+      "supports": "The wager: nine miles, time, trees and rocks"
+    },
+    {
+      "title": "The Industrial Railway Record No. 59: locomotives of South Wales",
+      "publisher": "Industrial Railway Society",
+      "url": "https://shop.irsociety.co.uk/Archives/59/Locos.htm",
+      "accessed": "2026-12-21",
+      "supports": "The wager: speed"
+    },
+    {
+      "title": "The Industrial Railway Record No. 59: locomotives of South Wales",
+      "publisher": "Industrial Railway Society",
+      "url": "https://shop.irsociety.co.uk/Archives/59/Locos.htm",
+      "accessed": "2026-12-21",
+      "supports": "The wager: steam could pull on rails"
+    },
+    {
+      "title": "The Industrial Railway Record No. 59: locomotives of South Wales",
+      "publisher": "Industrial Railway Society",
+      "url": "https://shop.irsociety.co.uk/Archives/59/Locos.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body and Broken plates: three tons, five tons"
+    },
+    {
+      "title": "The Industrial Railway Record No. 59: locomotives of South Wales",
+      "publisher": "Industrial Railway Society",
+      "url": "https://shop.irsociety.co.uk/Archives/59/Locos.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body and Broken plates: Giddy’s verdict"
+    },
+    {
+      "title": "The Industrial Railway Record No. 59: locomotives of South Wales",
+      "publisher": "Industrial Railway Society",
+      "url": "https://shop.irsociety.co.uk/Archives/59/Locos.htm",
+      "accessed": "2026-12-21",
+      "supports": "Broken plates: off the rails within months"
+    },
+    {
+      "title": "The Industrial Railway Record No. 59: locomotives of South Wales",
+      "publisher": "Industrial Railway Society",
+      "url": "https://shop.irsociety.co.uk/Archives/59/Locos.htm",
+      "accessed": "2026-12-21",
+      "supports": "Broken plates: Giddy as patron"
+    },
+    {
+      "title": "First steam locomotive to run on rails",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/454107-first-steam-locomotive-to-run-on-rails",
+      "accessed": "2026-12-21",
+      "supports": "Broken plates: cast-iron plates in three-foot lengths"
+    },
+    {
+      "title": "George Stephenson, the Father of Railways",
+      "publisher": "Heritage Stockton (Stockton-on-Tees Borough Council)",
+      "url": "https://heritage.stockton.gov.uk/articles/people/george-stephenson-the-father-of-railways",
+      "accessed": "2026-12-21",
+      "supports": "Better iron: longer, less liable to crack"
+    },
+    {
+      "title": "George Stephenson, the Father of Railways",
+      "publisher": "Heritage Stockton (Stockton-on-Tees Borough Council)",
+      "url": "https://heritage.stockton.gov.uk/articles/people/george-stephenson-the-father-of-railways",
+      "accessed": "2026-12-21",
+      "supports": "Better iron: brittleness"
+    },
+    {
+      "title": "The Life of George Stephenson and of his Son Robert Stephenson (Samuel Smiles)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/46229/pg46229-images.html",
+      "accessed": "2026-12-21",
+      "supports": "Better iron: Stephenson’s share in the cast-iron patent"
+    },
+    {
+      "title": "The Life of George Stephenson and of his Son Robert Stephenson (Samuel Smiles)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/46229/pg46229-images.html",
+      "accessed": "2026-12-21",
+      "supports": "Better iron: his advice to the directors"
+    },
+    {
+      "title": "The Life of George Stephenson and of his Son Robert Stephenson (Samuel Smiles)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/46229/pg46229-images.html",
+      "accessed": "2026-12-21",
+      "supports": "Better iron: half cast iron asked for, to save money"
+    },
+    {
+      "title": "History of the S&DR",
+      "publisher": "Friends of the Stockton & Darlington Railway",
+      "url": "https://sdr1825.org.uk/?p=1470",
+      "accessed": "2026-12-21",
+      "supports": "Better iron: a third of the finished line was cast iron"
+    },
+    {
+      "title": "George Stephenson, the Father of Railways",
+      "publisher": "Heritage Stockton (Stockton-on-Tees Borough Council)",
+      "url": "https://heritage.stockton.gov.uk/articles/people/george-stephenson-the-father-of-railways",
+      "accessed": "2026-12-21",
+      "supports": "Better iron: the line opened in 1825"
+    },
+    {
+      "title": "The Life of George Stephenson and of his Son Robert Stephenson (Samuel Smiles)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/46229/pg46229-images.html",
+      "accessed": "2026-12-21",
+      "supports": "Rocket: the prize"
+    },
+    {
+      "title": "The Life of George Stephenson and of his Son Robert Stephenson (Samuel Smiles)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/46229/pg46229-images.html",
+      "accessed": "2026-12-21",
+      "supports": "The road: rock removed at Olive Mount"
+    },
+    {
+      "title": "Rocket: The Story of a Railway Pioneer",
+      "publisher": "National Railway Museum, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/IAWRLyn_ivR7wg",
+      "accessed": "2026-12-21",
+      "supports": "Rocket: one or two tubes before"
+    },
+    {
+      "title": "Rocket: The Story of a Railway Pioneer",
+      "publisher": "National Railway Museum, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/IAWRLyn_ivR7wg",
+      "accessed": "2026-12-21",
+      "supports": "Rocket: 25 tubes"
+    },
+    {
+      "title": "Rocket: The Story of a Railway Pioneer",
+      "publisher": "National Railway Museum, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/IAWRLyn_ivR7wg",
+      "accessed": "2026-12-21",
+      "supports": "Rocket: more surface, more efficient"
+    },
+    {
+      "title": "15 September 1830",
+      "publisher": "University of Warwick",
+      "url": "https://warwick.ac.uk/fac/arts/history/ecc/archive/emforum/projects/adayinhistory/15september1830",
+      "accessed": "2026-12-21",
+      "supports": "Rocket: built by Robert, son of George; it won"
+    },
+    {
+      "title": "15 September 1830",
+      "publisher": "University of Warwick",
+      "url": "https://warwick.ac.uk/fac/arts/history/ecc/archive/emforum/projects/adayinhistory/15september1830",
+      "accessed": "2026-12-21",
+      "supports": "The road: opening date"
+    },
+    {
+      "title": "15 September 1830",
+      "publisher": "University of Warwick",
+      "url": "https://warwick.ac.uk/fac/arts/history/ecc/archive/emforum/projects/adayinhistory/15september1830",
+      "accessed": "2026-12-21",
+      "supports": "Body, The road: first scheduled passenger service between two cities"
+    },
+    {
+      "title": "The opening of the Liverpool and Manchester Railway",
+      "publisher": "National Museums Liverpool",
+      "url": "https://liverpoolmuseums.org.uk/stories/opening-of-liverpool-and-manchester-railway",
+      "accessed": "2026-12-21",
+      "supports": "The road: the breakfast traveller"
+    },
+    {
+      "title": "180 years of railway time",
+      "publisher": "Network Rail",
+      "url": "https://www.networkrail.co.uk/stories/180-years-of-railway-time/",
+      "accessed": "2026-12-21",
+      "supports": "The clocks: local time by the sun"
+    },
+    {
+      "title": "180 years of railway time",
+      "publisher": "Network Rail",
+      "url": "https://www.networkrail.co.uk/stories/180-years-of-railway-time/",
+      "accessed": "2026-12-21",
+      "supports": "The clocks: Bristol 11 minutes behind"
+    },
+    {
+      "title": "180 years of railway time",
+      "publisher": "Network Rail",
+      "url": "https://www.networkrail.co.uk/stories/180-years-of-railway-time/",
+      "accessed": "2026-12-21",
+      "supports": "The clocks: November 1840"
+    },
+    {
+      "title": "Watching the clock",
+      "publisher": "Friends of the National Railway Museum",
+      "url": "https://www.nrmfriends.org.uk/post/watching-the-clock",
+      "accessed": "2026-12-21",
+      "supports": "The clocks: public clocks by the mid-1850s"
+    },
+    {
+      "title": "Watching the clock",
+      "publisher": "Friends of the National Railway Museum",
+      "url": "https://www.nrmfriends.org.uk/post/watching-the-clock",
+      "accessed": "2026-12-21",
+      "supports": "The clocks: law in 1880"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Trevithick’s locomotive, with film of the replica (Museum Wales)",
+      "url": "https://museum.wales/articles/1012/"
+    },
+    {
+      "kind": "read",
+      "title": "The story of Rocket (National Railway Museum)",
+      "url": "https://artsandculture.google.com/story/IAWRLyn_ivR7wg"
+    },
+    {
+      "kind": "read",
+      "title": "180 years of railway time (Network Rail)",
+      "url": "https://www.networkrail.co.uk/stories/180-years-of-railway-time/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000568.jpg",
+    "render": "original",
+    "description": "Excavation of Olive Mount, a print from an 1833 book of railway views: a small steam train passes through a deep, narrow cutting while workmen still hack at the rock high above it.",
+    "creator": "Henry Pyall, after Thomas Talbot Bury",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Excavation_of_Olive_Mount,_from_Bury%27s_Liverpool_and_Manchester_Railway,_1831_-_artfinder_76057.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Excavation_of_Olive_Mount%2C_from_Bury%27s_Liverpool_and_Manchester_Railway%2C_1831_-_artfinder_76057.jpg",
+    "license": "Public domain",
+    "credit": "Henry Pyall after Thomas Talbot Bury, Coloured Views on the Liverpool and Manchester Railway, 1833 edition; via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "none",
+    "restrictions": null,
+    "sha256": "3dc60d457672a851aa13e736213667b35de6f49c22a6e8ee74604583fdde0198",
+    "bytes": 339349,
+    "width": 826,
+    "height": 1024
+  },
+  "drawing": {
+    "file": "MD000568-drawing.svg",
+    "description": "A small early locomotive, drawn schematically, standing on a row of short rail plates. The plate beneath its front wheel has snapped. Labelled FIVE TONS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

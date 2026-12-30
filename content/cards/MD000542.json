@@ -1,0 +1,181 @@
+{
+  "id": "MD000542",
+  "subject": {
+    "title": "Some Like It Hot (1959)",
+    "canon_ref": "canon.txt:487 Some Like It Hot (1959)"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1959",
+    "kind": "released",
+    "start": 1959,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Two men in dresses walked into a studio ladies’ room.",
+  "turn": "Nobody looked twice. But could the disguise be too good?",
+  "body": "Jack Lemmon and Tony Curtis were testing their looks for *Some Like It Hot* (1959), Billy Wilder’s comedy about two musicians hiding in an all-female band. They touched up their lipstick and said hi. Not one woman, Lemmon recalled, batted an eyeball. Wilder’s verdict: “Don’t touch anything.”",
+  "story": [
+    {
+      "label": "1929, no color",
+      "text": "Wilder’s co-writer, I.A.L. Diamond, thought audiences would accept men in dresses more easily in a period setting. So the story went back to the jazz age.\n\nWilder also wanted black and white. He feared, Turner Classic Movies says, that the made-up men would look ghoulish in color. Marilyn Monroe preferred color, but a color test of the men won her over, reluctantly."
+    },
+    {
+      "label": "Not too perfect",
+      "text": "A professional female impersonator was brought in to teach them. Lemmon frustrated the teacher. Too much regal perfection, he felt, would be wrong for his character, and dangerously unfunny.\n\nHe had found his Daphne closer to home. During the makeup sessions, he said, he unconsciously began imitating things he had seen in his mother. Then he exaggerated them."
+    }
+  ],
+  "closing": "What would the comedy lose if the disguise were perfect?",
+  "related": [
+    {
+      "id": "MD000195",
+      "why": "Another comedy that puts an actor in a dress, and in a second performance"
+    },
+    {
+      "id": "MD000251",
+      "why": "Wilder fifteen years earlier, casting against type in a much darker film"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "In Retrospect: Hollywood Legend Jack Lemmon Looks Back on Making ‘Some Like It Hot’",
+      "publisher": "Front Row Features (Judy Sloane’s 1993 interview)",
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/retrospect-hollywood-legend-jack-lemmon-looks-back-on-making-some-like-it-hot-32368.html",
+      "accessed": "2026-12-21",
+      "supports": "Headline and body: into the ladies' room at the Goldwyn commissary"
+    },
+    {
+      "title": "In Retrospect: Hollywood Legend Jack Lemmon Looks Back on Making ‘Some Like It Hot’",
+      "publisher": "Front Row Features (Judy Sloane’s 1993 interview)",
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/retrospect-hollywood-legend-jack-lemmon-looks-back-on-making-some-like-it-hot-32368.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: lipstick, 'hi honey', nobody batted an eyeball"
+    },
+    {
+      "title": "In Retrospect: Hollywood Legend Jack Lemmon Looks Back on Making ‘Some Like It Hot’",
+      "publisher": "Front Row Features (Judy Sloane’s 1993 interview)",
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/retrospect-hollywood-legend-jack-lemmon-looks-back-on-making-some-like-it-hot-32368.html",
+      "accessed": "2026-12-21",
+      "supports": "Turn: they were accepted"
+    },
+    {
+      "title": "In Retrospect: Hollywood Legend Jack Lemmon Looks Back on Making ‘Some Like It Hot’",
+      "publisher": "Front Row Features (Judy Sloane’s 1993 interview)",
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/retrospect-hollywood-legend-jack-lemmon-looks-back-on-making-some-like-it-hot-32368.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: Wilder's verdict"
+    },
+    {
+      "title": "In Retrospect: Hollywood Legend Jack Lemmon Looks Back on Making ‘Some Like It Hot’",
+      "publisher": "Front Row Features (Judy Sloane’s 1993 interview)",
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/retrospect-hollywood-legend-jack-lemmon-looks-back-on-making-some-like-it-hot-32368.html",
+      "accessed": "2026-12-21",
+      "supports": "1929, no color: the year"
+    },
+    {
+      "title": "In Retrospect: Hollywood Legend Jack Lemmon Looks Back on Making ‘Some Like It Hot’",
+      "publisher": "Front Row Features (Judy Sloane’s 1993 interview)",
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/retrospect-hollywood-legend-jack-lemmon-looks-back-on-making-some-like-it-hot-32368.html",
+      "accessed": "2026-12-21",
+      "supports": "Not too perfect: imitating his mother, then exaggerating"
+    },
+    {
+      "title": "Some Like It Hot (1959)",
+      "publisher": "AFI Catalog of Feature Films (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://catalog.afi.com/Catalog/moviedetails/53017",
+      "accessed": "2026-12-21",
+      "supports": "1929, no color: Diamond on a period setting; the jazz age"
+    },
+    {
+      "title": "Some Like It Hot (1959)",
+      "publisher": "AFI Catalog of Feature Films (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://catalog.afi.com/Catalog/moviedetails/53017",
+      "accessed": "2026-12-21",
+      "supports": "Body and 1929, no color: Diamond co-wrote the film with Wilder"
+    },
+    {
+      "title": "Behind the Camera - Some Like It Hot",
+      "publisher": "Turner Classic Movies (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.tcm.com/articles/71636/behind-the-camera-some-like-it-hot",
+      "accessed": "2026-12-21",
+      "supports": "1929, no color: Wilder feared the men would look ghoulish in color"
+    },
+    {
+      "title": "Behind the Camera - Some Like It Hot",
+      "publisher": "Turner Classic Movies (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.tcm.com/articles/71636/behind-the-camera-some-like-it-hot",
+      "accessed": "2026-12-21",
+      "supports": "1929, no color: Monroe preferred color, then gave in after a color test"
+    },
+    {
+      "title": "Behind the Camera - Some Like It Hot",
+      "publisher": "Turner Classic Movies (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.tcm.com/articles/71636/behind-the-camera-some-like-it-hot",
+      "accessed": "2026-12-21",
+      "supports": "Not too perfect: the impersonator, and Lemmon's objection"
+    },
+    {
+      "title": "Trivia - Some Like It Hot",
+      "publisher": "Turner Classic Movies (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.tcm.com/articles/71639/trivia-some-like-it-hot-trivia-and-fun-facts-about-some-like-it-hot",
+      "accessed": "2026-12-21",
+      "supports": "Headline and body: they were testing the look"
+    },
+    {
+      "title": "Why Some Like It Hot Was Banned In Kansas",
+      "publisher": "SlashFilm",
+      "url": "https://www.slashfilm.com/794146/why-some-like-it-hot-was-banned-in-kansas/",
+      "accessed": "2026-12-21",
+      "supports": "Body: two musicians hiding in an all-female band"
+    }
+  ],
+  "experience": [
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=97TYs2YXbJw",
+      "label": "Watch the trailer"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Jack Lemmon looks back on the making of the film (Front Row Features)",
+      "url": "https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/retrospect-hollywood-legend-jack-lemmon-looks-back-on-making-some-like-it-hot-32368.html"
+    },
+    {
+      "kind": "watch",
+      "title": "Jack Lemmon on making Some Like It Hot (American Film Institute)",
+      "url": "https://www.youtube.com/watch?v=7UX5l9xH8kY"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Some_like_it_hot_film_poster.jpg",
+    "description": "Tony Curtis with a saxophone, Jack Lemmon with a double bass and Marilyn Monroe with a ukulele, crowded together with other members of the band.",
+    "creator": "United Artists (1959)",
+    "credit": "United Artists, 1959, via Wikimedia Commons (linked only)",
+    "accessed": "2026-12-21"
+  },
+  "drawing": {
+    "file": "MD000542-drawing.svg",
+    "description": "A half-height door marked with a figure in a skirt. Beneath it, two pairs of legs in high heels, one pair wobbling. Labelled THE TEST."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

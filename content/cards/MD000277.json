@@ -1,0 +1,442 @@
+{
+  "id": "MD000277",
+  "subject": {
+    "title": "Galileo’s trial",
+    "canon_ref": "canon.txt:998 17.\tGalileo & Trial (1633)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1633",
+    "kind": "event",
+    "start": 1633,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1633, Galileo knelt and swore off the moving Earth.",
+  "turn": "The verdict leaned on a 1616 order that may never have been given.",
+  "body": "On June 22, 1633, the Inquisition made the aging Galileo kneel and abjure the view that the Earth moves. Against him was a 1616 record forbidding him to teach it in any way, an order that may never have been given. He lived out his life under house arrest.",
+  "story": [
+    {
+      "label": "The warning",
+      "text": "1616. Rome is weighing Copernicus’s claim that the Earth moves around the sun. In March his book is suspended until corrected. Galileo is called before Cardinal Robert Bellarmine and admonished not to defend or hold the doctrine.\n\nA stricter order may or may not have followed: not to hold, teach or defend it in any way whatever, orally or in writing. The details are still disputed."
+    },
+    {
+      "label": "A friend as pope",
+      "text": "1623. Galileo’s friend and supporter Maffeo Barberini is elected Pope Urban VIII. Galileo feels free to begin his *Dialogue Concerning the Two Chief World Systems*, setting the Earth-centred cosmos of Ptolemy against Copernicus’s.\n\nThe book favours Copernicus, clearly though not explicitly. Printing is finished in Florence in February 1632. Soon the Inquisition bans its sale and orders Galileo to Rome."
+    },
+    {
+      "label": "The record",
+      "text": "In January 1633 a very ill Galileo makes the hard journey to Rome. From April he is called four times before the Inquisition.\n\nThe trouble is a record of that 1616 case, discovered in 1633. It names the strict order, and so makes Galileo look like a repeat offender who broke an injunction by publishing. He had likely not even known that the Inquisition was investigating him personally.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000277-b3.svg",
+        "description": "Two sheets of paper side by side: one solid, a warning; the other drawn in dashed lines with a question mark, the stricter order that may never have been given. Labelled 1616."
+      }
+    },
+    {
+      "label": "On his knees",
+      "text": "June 22, 1633, at Santa Maria sopra Minerva. Galileo kneels while his condemnation is read: “vehemently suspected of heresy.” The *Dialogue* is banned, and he must recite the seven penitential psalms weekly for three years.\n\nThen he reads and signs his abjuration, swearing never again to “say nor assert in speaking or writing” such things, and to denounce any heretic he knows."
+    },
+    {
+      "label": "Arcetri",
+      "text": "His prison sentence is commuted to house arrest: first with the Archbishop of Siena, then, from December 1633, at his villa at Arcetri, near Florence. In 1634 his eldest daughter dies.\n\nHe returns to the mechanics of his early career. The book that results, *Two New Sciences*, says nothing about the heavens, yet has to be smuggled out of Italy. It is published in Holland in 1638."
+    },
+    {
+      "label": "And yet it moves",
+      "text": "Historian Antonio Favaro traced the famous line. The earliest printing he found is in a 1757 London book: Galileo, freed after six years and torture (both unhistorical), stamps his foot and says “Eppur si move,” still it moves.\n\nA painting said to date from the 1640s seemed earlier proof. Astrophysicist Mario Livio found it sold in 2007, judged 19th-century. The motto, he concludes, is “much more likely to be apocryphal.”",
+      "picture": {
+        "kind": "image",
+        "file": "MD000277-b6.jpg",
+        "description": "Galileo in Prison: the painting once claimed to date from 1643 or 1645 and to show the motto on the cell wall. Photographed for its 2007 sale, when the auction house judged it 19th-century.",
+        "creator": "Unknown painter (presumably 19th century); photograph from Campo & Campo auction house",
+        "source_page": "https://commons.wikimedia.org/wiki/File:E_pur_si_muove.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/E_pur_si_muove.jpg",
+        "license": "Public domain",
+        "credit": "Unknown painter, Galileo in Prison; public domain, via Wikimedia Commons",
+        "accessed": "2026-12-17",
+        "modifications": "None; original file as published (1500 × 1780).",
+        "restrictions": null,
+        "sha256": "2121a051d58975fa9bd428300538c0b268da4df2d6425bb2fb9cd951e44ee581",
+        "width": 1500,
+        "height": 1780,
+        "bytes": 770878
+      }
+    },
+    {
+      "label": "Myth and apology",
+      "text": "Copernicus’s book stayed on the Index of Prohibited Books until 1835. In 1992 Pope John Paul II closed a Vatican commission on the case. Its final report said Galileo’s judges had believed, “quite wrongly,” that Copernicus must be forbidden: a “subjective error of judgment, so clear to us today.”\n\nThe Jesuit astronomer George Coyne, of the Vatican Observatory, found the addresses inadequate: they also faulted Galileo, for lacking proofs."
+    }
+  ],
+  "meaning": "The trial is often told as faith against science, ending in a defiant last word. The record is stranger: a disputed note from 1616, an old man promising silence, and a last word that first turns up in print in 1757.",
+  "closing": "Why does the legend need Galileo to say “And yet it moves” out loud?",
+  "related": [
+    {
+      "id": "MD000152",
+      "why": "The doctrine on trial: Copernicus’s moving Earth, whose book Rome suspended in 1616."
+    },
+    {
+      "id": "MD000224",
+      "why": "The other of the two chief world systems in Galileo’s Dialogue: Ptolemy’s Earth-centred cosmos."
+    },
+    {
+      "id": "MD810203",
+      "why": "What Galileo saw through his telescope, in his own words."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "The warning: Rome weighing Copernicanism"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "The warning: Copernicus’s book suspended in March 1616"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "The warning: called before Cardinal Bellarmine"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "The warning: Bellarmine’s admonition not to defend or hold the doctrine"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "The warning: the details remain disputed"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Turn, body and The warning: a formal injunction may or may not have followed"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Turn and The record: the 1616 record discovered in 1633 made him look a repeat offender"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "The record: Galileo likely unaware of the separate proceeding against him"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "A friend as pope: Barberini elected Urban VIII; Galileo begins the Dialogue"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "A friend as pope: Ptolemaic vs Copernican; favours the latter"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "A friend as pope: printed February 1632; sale banned; ordered to Rome"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "The record: the hard journey in January 1633; four hearings from April"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Body and On his knees: June 22, 1633, Santa Maria sopra Minerva, kneeling"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Body and Arcetri: imprisonment commuted to house arrest; Siena; Arcetri from December 1633"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Arcetri: near Florence"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Arcetri: his eldest daughter died in 1634"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Arcetri: Two New Sciences, from his early mechanics, smuggled out, published in Holland 1638"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Arcetri: based on the mechanics of his early career"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-17",
+      "supports": "Myth and apology: on the Index until 1835"
+    },
+    {
+      "title": "Documents in the Case of Galileo: Indictment, Sentence and Abjuration of 1633",
+      "publisher": "Internet Modern History Sourcebook, via Ohio State University (History Teaching Institute)",
+      "url": "https://hti.osu.edu/sites/default/files/documents_in_the_case_of_galileo.pdf",
+      "accessed": "2026-12-17",
+      "supports": "On his knees: vehemently suspected of heresy"
+    },
+    {
+      "title": "Documents in the Case of Galileo: Indictment, Sentence and Abjuration of 1633",
+      "publisher": "Internet Modern History Sourcebook, via Ohio State University (History Teaching Institute)",
+      "url": "https://hti.osu.edu/sites/default/files/documents_in_the_case_of_galileo.pdf",
+      "accessed": "2026-12-17",
+      "supports": "On his knees: the Dialogue prohibited"
+    },
+    {
+      "title": "Documents in the Case of Galileo: Indictment, Sentence and Abjuration of 1633",
+      "publisher": "Internet Modern History Sourcebook, via Ohio State University (History Teaching Institute)",
+      "url": "https://hti.osu.edu/sites/default/files/documents_in_the_case_of_galileo.pdf",
+      "accessed": "2026-12-17",
+      "supports": "On his knees: the seven penitential psalms weekly for three years"
+    },
+    {
+      "title": "Documents in the Case of Galileo: Indictment, Sentence and Abjuration of 1633",
+      "publisher": "Internet Modern History Sourcebook, via Ohio State University (History Teaching Institute)",
+      "url": "https://hti.osu.edu/sites/default/files/documents_in_the_case_of_galileo.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Headline, body and On his knees: abjuring that the Earth moves"
+    },
+    {
+      "title": "Documents in the Case of Galileo: Indictment, Sentence and Abjuration of 1633",
+      "publisher": "Internet Modern History Sourcebook, via Ohio State University (History Teaching Institute)",
+      "url": "https://hti.osu.edu/sites/default/files/documents_in_the_case_of_galileo.pdf",
+      "accessed": "2026-12-17",
+      "supports": "On his knees: never again to say or write such things"
+    },
+    {
+      "title": "Documents in the Case of Galileo: Indictment, Sentence and Abjuration of 1633",
+      "publisher": "Internet Modern History Sourcebook, via Ohio State University (History Teaching Institute)",
+      "url": "https://hti.osu.edu/sites/default/files/documents_in_the_case_of_galileo.pdf",
+      "accessed": "2026-12-17",
+      "supports": "On his knees: to denounce heretics"
+    },
+    {
+      "title": "Documents in the Case of Galileo: Indictment, Sentence and Abjuration of 1633",
+      "publisher": "Internet Modern History Sourcebook, via Ohio State University (History Teaching Institute)",
+      "url": "https://hti.osu.edu/sites/default/files/documents_in_the_case_of_galileo.pdf",
+      "accessed": "2026-12-17",
+      "supports": "On his knees: he read and signed it"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves: the legend; he certainly did not say it before the inquisitors"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves: Favaro found the earliest mention in print, Baretti, London, 1757"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves: Baretti’s version has torture and six years"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves: stamping his foot, Eppur si move"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves: the six years and torture are unhistorical"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves (and picture): a painting claimed to date from 1643 or 1645 with the motto"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves: Livio found it sold at auction in 2007"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves: much more likely apocryphal"
+    },
+    {
+      "title": "Did Galileo Truly Say, ‘And Yet It Moves’? A Modern Detective Story",
+      "publisher": "Scientific American (Mario Livio, 2020)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/",
+      "accessed": "2026-12-17",
+      "supports": "And yet it moves (picture): the painting sold in 2007, judged 19th-century"
+    },
+    {
+      "title": "The Church’s Most Recent Attempt to Dispel the Galileo Myth",
+      "publisher": "George V. Coyne, S.J., Vatican Observatory",
+      "url": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/Galileo_ed._McMullin.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Myth and apology: 1992 address closing the Commission"
+    },
+    {
+      "title": "The Church’s Most Recent Attempt to Dispel the Galileo Myth",
+      "publisher": "George V. Coyne, S.J., Vatican Observatory",
+      "url": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/Galileo_ed._McMullin.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Myth and apology: the passage comes from the commission’s final report"
+    },
+    {
+      "title": "The Church’s Most Recent Attempt to Dispel the Galileo Myth",
+      "publisher": "George V. Coyne, S.J., Vatican Observatory",
+      "url": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/Galileo_ed._McMullin.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Myth and apology: the final report: the judges believed quite wrongly"
+    },
+    {
+      "title": "The Church’s Most Recent Attempt to Dispel the Galileo Myth",
+      "publisher": "George V. Coyne, S.J., Vatican Observatory",
+      "url": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/Galileo_ed._McMullin.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Myth and apology: subjective error of judgment"
+    },
+    {
+      "title": "The Church’s Most Recent Attempt to Dispel the Galileo Myth",
+      "publisher": "George V. Coyne, S.J., Vatican Observatory",
+      "url": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/Galileo_ed._McMullin.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Myth and apology: Coyne finds inadequacies"
+    },
+    {
+      "title": "The Church’s Most Recent Attempt to Dispel the Galileo Myth",
+      "publisher": "George V. Coyne, S.J., Vatican Observatory",
+      "url": "https://www.vaticanobservatory.org/wp-content/uploads/2017/01/Galileo_ed._McMullin.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Myth and apology: the addresses faulted Galileo for lacking proofs"
+    },
+    {
+      "title": "Galileo Galilei (1564-1642)",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-14174",
+      "accessed": "2026-12-27",
+      "supports": "Cover picture: several versions; this one may be the original"
+    },
+    {
+      "title": "Galileo Galilei (1564-1642)",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-14174",
+      "accessed": "2026-12-27",
+      "supports": "Cover picture: attribution and date"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The sentence and abjuration of 1633, in full (Internet Modern History Sourcebook)",
+      "url": "https://hti.osu.edu/sites/default/files/documents_in_the_case_of_galileo.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Did Galileo truly say “And yet it moves”? (Mario Livio, Scientific American)",
+      "url": "https://www.scientificamerican.com/blog/observations/did-galileo-truly-say-and-yet-it-moves-a-modern-detective-story/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000277.jpg",
+    "render": "original",
+    "description": "Galileo, white-bearded, holding a telescope: portrait attributed to Justus Sustermans, about 1640, after the trial. Several versions exist; this may be the original.",
+    "creator": "Attributed to Justus Sustermans",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg",
+    "license": "Public domain",
+    "credit": "Attributed to Justus Sustermans, Portrait of Galileo Galilei (Royal Museums Greenwich); public domain, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 2500 × 3176 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "d5ccfb79f7f7734e0bc660ed9f46a8c99c7a08ba87baeffaa8ce55c36df88082",
+    "width": 1574,
+    "height": 2000,
+    "bytes": 918020
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000277-drawing.svg",
+    "description": "A small orbit above the lines and signature of a folded legal document."
+  },
+  "revision": 2
+}

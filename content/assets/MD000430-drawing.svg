@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 26L24 12M100 26L176 12"/>
+    <path d="M100 26V32M100 64V128"/>
+    <path d="M100 128L24 142M100 128L176 142"/>
+    <path d="M124 128v-14h10v14M124 121h10M134 114v-12"/>
+  </g>
+  <rect x="84" y="32" width="32" height="32" fill="currentColor"/>
+  <text x="56" y="92" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">THE CORNER</text>
+</svg>

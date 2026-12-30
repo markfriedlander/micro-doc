@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 106h172"/>
+    <path d="M22 106V74h40v32M138 106V74h40v32"/>
+    <path d="M62 106V62h76v44"/>
+    <path d="M58 62h84M18 74h48M134 74h48"/>
+    <ellipse cx="100" cy="80" rx="12" ry="8"/>
+    <circle cx="100" cy="80" r="3"/>
+    <path d="M72 96v10M82 96v10M118 96v10M128 96v10M30 90v10M40 90v10M50 90v10M150 90v10M160 90v10M170 90v10" stroke-width="1"/>
+    <path d="M100 106l-30 30M100 106v30M100 106l30 30" stroke-width="1" stroke-dasharray="2 3"/>
+  </g>
+  <text x="100" y="40" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">VERSAILLES</text>
+</svg>

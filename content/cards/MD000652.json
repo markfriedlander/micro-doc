@@ -1,0 +1,315 @@
+{
+  "id": "MD000652",
+  "subject": {
+    "title": "Michel Foucault — Discipline and Punish",
+    "canon_ref": "canon.txt:1134"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1975",
+    "kind": "published",
+    "start": 1975,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The prisoners can’t tell if anyone is in the tower.",
+  "turn": "Why would an empty tower still work?",
+  "body": "In 1791 Jeremy Bentham published plans for the panopticon: a ring of cells around a tower whose inspector the prisoners could never see. In *Discipline and Punish* (1975), Michel Foucault made it his model of modern power. Never sure when you’re watched, you begin to watch yourself.",
+  "story": [
+    {
+      "label": "Two punishments",
+      "text": "Foucault opens with a public killing. In March 1757 Robert-François Damiens, who had tried to kill Louis XV, is tortured, torn apart and burned before a crowd.\n\nThen, with no transition, come the strict house rules of a prison for young offenders in the next century.\n\nKinder, surely? In part. But Foucault saw another aim in the reform: “not to punish less, but to punish better.”"
+    },
+    {
+      "label": "The tower",
+      "text": "Bentham’s prison was round, with cells along the outer wall and a tower in the middle. He first meant prisoners to be alone, then changed his mind: the 1791 cells were for two to four. Windows, blinds and lights would let the inspector see out, and nobody see in.\n\nHe called it a “new mode of obtaining power of mind over mind.” After years of frustration, it was never built."
+    },
+    {
+      "label": "Your own guard",
+      "text": "No inspector can look into every cell at once. He doesn’t need to. He could be looking, and the prisoner can’t check. So the prisoner has to behave as if he is always seen.\n\nThe watching has moved indoors, into the prisoner’s own head. He becomes, Foucault writes, “the principle of his own subjection.” By then it hardly matters whether the tower is manned."
+    },
+    {
+      "label": "Outside the walls",
+      "text": "Foucault’s real subject is larger than prisons. He calls it discipline, and finds it training soldiers, workers and schoolchildren too.\n\nTake the exam. It watches you and measures you against a norm at the same moment. It turns you into a “case,” something to be known, helped and corrected.\n\nNobody planned all this, he argues. Techniques invented for separate, often harmless purposes slowly converged."
+    },
+    {
+      "label": "The glass tower",
+      "text": "Did it work? Very few true panopticons were ever built, the architecture scholar Philip Steadman points out; he asks why, “despite Foucault,” the plan was so rarely copied.\n\nStateville, in Illinois, was one. Its glazed lookout stood alone in the middle. A former inmate, Paul Warren, saw the flaw: “the cons know all the time where the screw is.” The screw was the guard. The doubt was gone."
+    }
+  ],
+  "meaning": "The idea may outlast the building because it never depended on the building. It depended on the doubt. One reading: Foucault’s book describes less how prisons really worked than how it feels to be measured, recorded, and unsure who is looking.",
+  "closing": "When do you behave as if someone might be looking?",
+  "related": [
+    {
+      "id": "MD000503",
+      "why": "Mill’s earlier worry: that public opinion can rule us more deeply than law."
+    },
+    {
+      "id": "MD000375",
+      "why": "Kafka’s version: a man accused by a court that never explains itself."
+    },
+    {
+      "id": "MD000509",
+      "why": "Orwell’s novel asks whether power can reach all the way into thought."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Foucault, with a clear section on the prison book (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "kind": "read",
+      "title": "The Panopticon, and the prisons that echo it (UCL Bentham Project)",
+      "url": "https://www.ucl.ac.uk/bentham-project/about-jeremy-bentham/panopticon"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, turn, Your own guard: prisoners can’t know, so they act as if always seen"
+    },
+    {
+      "title": "The Panopticon",
+      "publisher": "UCL Bentham Project",
+      "url": "https://www.ucl.ac.uk/bentham-project/about-jeremy-bentham/panopticon",
+      "accessed": "2026-12-27",
+      "supports": "Body, The tower: the layout"
+    },
+    {
+      "title": "The Panopticon",
+      "publisher": "UCL Bentham Project",
+      "url": "https://www.ucl.ac.uk/bentham-project/about-jeremy-bentham/panopticon",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body, The tower: the inspector unseen"
+    },
+    {
+      "title": "The Contradictions of Jeremy Bentham’s Panopticon Penitentiary (Philip Steadman)",
+      "publisher": "Journal of Bentham Studies 9 (2007), UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1324519/1/009_Steadman_2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: published in 1791"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Body: 1975; Foucault’s model of modern power"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Body, Two punishments: published in 1975, on the gentler way of punishing"
+    },
+    {
+      "title": "Surveiller et punir: Notice (Bernard E. Harcourt, Pléiade edition, in French)",
+      "publisher": "Columbia Law School",
+      "url": "https://cooperism.law.columbia.edu/files/2023/12/Harcourt-Notice-SP-Pleiade.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Two punishments: the book opens with Damiens, March 28, 1757 (French)"
+    },
+    {
+      "title": "Il y a 50 ans, Michel Foucault pensait le disciplinaire et sa généalogie (in French)",
+      "publisher": "Librairie Mollat",
+      "url": "https://www.mollat.com/dossiers/il-y-a-50-ans-michel-foucault-pensait-le-disciplinaire-et-sa-genealogie",
+      "accessed": "2026-12-27",
+      "supports": "Two punishments: tortured, cut apart, burned before a crowd (French)"
+    },
+    {
+      "title": "Il y a 50 ans, Michel Foucault pensait le disciplinaire et sa généalogie (in French)",
+      "publisher": "Librairie Mollat",
+      "url": "https://www.mollat.com/dossiers/il-y-a-50-ans-michel-foucault-pensait-le-disciplinaire-et-sa-genealogie",
+      "accessed": "2026-12-27",
+      "supports": "Two punishments: he had tried to kill Louis XV (French)"
+    },
+    {
+      "title": "Il y a 50 ans, Michel Foucault pensait le disciplinaire et sa généalogie (in French)",
+      "publisher": "Librairie Mollat",
+      "url": "https://www.mollat.com/dossiers/il-y-a-50-ans-michel-foucault-pensait-le-disciplinaire-et-sa-genealogie",
+      "accessed": "2026-12-27",
+      "supports": "Two punishments: straight on to the rules of a prison for young offenders (French)"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Two punishments: genuine reform, and a means of control"
+    },
+    {
+      "title": "Foucault on Power, Bodies, and Discipline",
+      "publisher": "Not Even Past, University of Texas at Austin",
+      "url": "https://notevenpast.org/foucault-on-power-bodies-and-discipline/",
+      "accessed": "2026-12-27",
+      "supports": "Two punishments: Foucault’s words on the aim"
+    },
+    {
+      "title": "Panopticon, or the Inspection-House (leaflet)",
+      "publisher": "UCL Bentham Project and UCL Library Services",
+      "url": "https://ucl.ac.uk/bentham-project/sites/bentham_project/files/benthampanopticon.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The tower: windows, blinds and lights"
+    },
+    {
+      "title": "The Contradictions of Jeremy Bentham’s Panopticon Penitentiary (Philip Steadman)",
+      "publisher": "Journal of Bentham Studies 9 (2007), UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1324519/1/009_Steadman_2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The tower: solitary cells first, then a change of mind"
+    },
+    {
+      "title": "The Contradictions of Jeremy Bentham’s Panopticon Penitentiary (Philip Steadman)",
+      "publisher": "Journal of Bentham Studies 9 (2007), UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1324519/1/009_Steadman_2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The tower: shared cells in the 1791 design"
+    },
+    {
+      "title": "The Panopticon",
+      "publisher": "UCL Bentham Project",
+      "url": "https://www.ucl.ac.uk/bentham-project/about-jeremy-bentham/panopticon",
+      "accessed": "2026-12-27",
+      "supports": "The tower: power of mind over mind"
+    },
+    {
+      "title": "Panopticon, or the Inspection-House (leaflet)",
+      "publisher": "UCL Bentham Project and UCL Library Services",
+      "url": "https://ucl.ac.uk/bentham-project/sites/bentham_project/files/benthampanopticon.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The tower: never built; years of frustration"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Your own guard: the guard doesn’t always look"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Your own guard: inner monitoring"
+    },
+    {
+      "title": "“Panopticism,” from Discipline and Punish, trans. Alan Sheridan",
+      "publisher": "Foucault.info (University of Waterloo course copy)",
+      "url": "https://crysp.uwaterloo.ca/courses/survpriv/F20/cache/foucault.info/documents/foucault.disciplineAndPunish.panOpticism/index.html",
+      "accessed": "2026-12-27",
+      "supports": "Your own guard: Foucault’s phrase"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Outside the walls: factories, hospitals, schools"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Outside the walls: soldiers, workers, schoolchildren"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Outside the walls: the examination"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Outside the walls: the individual as a case"
+    },
+    {
+      "title": "Michel Foucault",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "accessed": "2026-12-27",
+      "supports": "Outside the walls: no mastermind; techniques converged"
+    },
+    {
+      "title": "The Contradictions of Jeremy Bentham’s Panopticon Penitentiary (Philip Steadman)",
+      "publisher": "Journal of Bentham Studies 9 (2007), UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1324519/1/009_Steadman_2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The glass tower: very few built"
+    },
+    {
+      "title": "The Contradictions of Jeremy Bentham’s Panopticon Penitentiary (Philip Steadman)",
+      "publisher": "Journal of Bentham Studies 9 (2007), UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1324519/1/009_Steadman_2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The glass tower: Steadman on why it was rarely copied"
+    },
+    {
+      "title": "The Contradictions of Jeremy Bentham’s Panopticon Penitentiary (Philip Steadman)",
+      "publisher": "Journal of Bentham Studies 9 (2007), UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1324519/1/009_Steadman_2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The glass tower: Stateville, Illinois"
+    },
+    {
+      "title": "The Contradictions of Jeremy Bentham’s Panopticon Penitentiary (Philip Steadman)",
+      "publisher": "Journal of Bentham Studies 9 (2007), UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1324519/1/009_Steadman_2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The glass tower: a glazed lookout"
+    },
+    {
+      "title": "The Contradictions of Jeremy Bentham’s Panopticon Penitentiary (Philip Steadman)",
+      "publisher": "Journal of Bentham Studies 9 (2007), UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1324519/1/009_Steadman_2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The glass tower: the former inmate, Paul Warren"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000652.jpg",
+    "render": "original",
+    "description": "Bentham’s panopticon, drawn by the architect Willey Reveley in 1791: half outside view, half section, and below them half the round plan, with cells (A) along the outer wall facing the centre.",
+    "creator": "Willey Reveley, for Jeremy Bentham; engraved in The Works of Jeremy Bentham, vol. IV (1843)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Panopticon.jpg",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Panopticon.jpg/1920px-Panopticon.jpg",
+    "license": "Public domain (per Wikimedia Commons file page)",
+    "credit": "Willey Reveley / Jeremy Bentham, 1791, from The Works of Jeremy Bentham (1843), via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Commons’ 1920-pixel-wide rendering of the file; no crop or resize",
+    "restrictions": null,
+    "sha256": "757640e58769ee626408e11135a76c2db382a4e9393b6fede167d5f4b01f0112",
+    "width": 1920,
+    "height": 2116,
+    "bytes": 752385
+  },
+  "drawing": {
+    "file": "MD000652-drawing.svg",
+    "description": "A person’s head in profile. Inside it, where the thinking goes on, stands a small watchtower with one dark window. Labelled INSIDE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 52V16H116V52M50 74V120H116V74"/>
+    <path d="M50 52H116M50 74H116" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M59 27H107M59 34H107M59 41H92M59 83H107M59 90H88M59 97H107M59 104H107M59 111H80" stroke-width="1.1"/>
+    <path d="M124 52H190V74H124Z"/>
+    <path d="M133 58H181M133 63H181M133 68H166" stroke-width="1.1"/>
+    <path d="M17 45.500L46 57M17 58.500L46 47"/>
+    <circle cx="12.500" cy="43.500" r="5"/>
+    <circle cx="12.500" cy="60.500" r="5"/>
+    <circle cx="33.400" cy="52" r="1.200" fill="currentColor"/>
+  </g>
+  <text x="100" y="137" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.5">ON ONE CONDITION</text>
+</svg>

@@ -1,0 +1,254 @@
+{
+  "id": "MD000427",
+  "subject": {
+    "title": "Star Wars (1977)",
+    "canon_ref": "canon.txt:478 Star Wars (1977)"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1977",
+    "kind": "released",
+    "start": 1977,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The first voice in Star Wars belongs to a panicky robot.",
+  "turn": "Why open a space epic with two lowly, bickering droids?",
+  "body": "George Lucas’s *Star Wars* (1977) opens on two bickering droids, C-3PO and R2-D2. Akira Kurosawa’s *The Hidden Fortress* (1958) begins with two bickering peasants, and the BFI says the peasants became the droids. A Library of Congress essay calls *Star Wars* a sci-fi reworking of Kurosawa’s film.",
+  "story": [
+    {
+      "label": "A history of movies",
+      "text": "*Time* called the film “a subliminal history of the movies.” The opening crawl, the BFI notes, was lifted from the serial *Flash Gordon Conquers the Universe*. Luke’s desert home is shot like a 1950s Technicolor western. Darth Vader’s helmet is modeled on a samurai’s kabuto.\n\nAfter many drafts, Lucas said, he “stumbled across” Joseph Campbell’s *The Hero with a Thousand Faces*, on the hero’s journey in myth."
+    }
+  ],
+  "meaning": "The pieces were old; the mix was new. In an essay the Library of Congress published, Matt Zoller Seitz calls the film’s story and mood “willfully primitive” and its conception “sophisticated.”",
+  "closing": "Why might a film built from old movies have felt so new in 1977?",
+  "related": [
+    {
+      "id": "MD000032",
+      "why": "The BFI says 2001 paved the way for Star Wars’ spaceship effects and persuaded Lucas to use a classical score."
+    },
+    {
+      "id": "MD000192",
+      "why": "One of the films Star Wars nods to, in Matt Zoller Seitz’s Library of Congress essay."
+    },
+    {
+      "id": "MD000393",
+      "why": "Another film Seitz hears echoed in Star Wars."
+    },
+    {
+      "id": "MD000033",
+      "why": "Directed by Lucas’s mentor Francis Coppola: the kind of grown-up hit Star Wars was blamed for crowding out."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "new-hollywood",
+      "name": "New Hollywood"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress (BFI)",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress"
+    },
+    {
+      "kind": "read",
+      "title": "Matt Zoller Seitz’s National Film Registry essay on Star Wars (Library of Congress)",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/"
+    },
+    {
+      "kind": "see",
+      "title": "The 1977 theatrical poster (Wikipedia file page)",
+      "url": "https://en.wikipedia.org/wiki/File:StarWarsMoviePoster1977.jpg"
+    }
+  ],
+  "experience": [
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=vZ734NWnAHA",
+      "label": "Watch the trailer"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "Headline: C-3PO has the first spoken line"
+    },
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "Headline: C-3PO’s panicky temperament"
+    },
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "Body: both films open with these lowly duos"
+    },
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "Body: The Hidden Fortress (1958), by Kurosawa"
+    },
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "Body: two bickering peasants in The Hidden Fortress"
+    },
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "Body: the peasants became R2-D2 and C-3PO; we watch from their perspective"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the Library of Congress essay calls it a reworking of Kurosawa’s Hidden Fortress"
+    },
+    {
+      "title": "Star Wars: The Year’s Best Movie",
+      "publisher": "Time, May 30, 1977 (online reprint, bylined TIME Staff)",
+      "url": "https://time.com/4153583/star-wars-the-years-best-movie",
+      "accessed": "2026-12-27",
+      "supports": "A history of movies: Time’s phrase"
+    },
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "A history of movies: the opening crawl lifted from Flash Gordon Conquers the Universe"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "A history of movies: Luke’s desert home shot like a 1950s Technicolor western"
+    },
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "A history of movies: Vader’s helmet modeled on a samurai’s kabuto"
+    },
+    {
+      "title": "The Mythic Influence on Star Wars",
+      "publisher": "Joseph Campbell Foundation",
+      "url": "https://www.jcf.org/learn/star-wars",
+      "accessed": "2026-12-19",
+      "supports": "A history of movies: Lucas, in a 1985 speech, on stumbling across Campbell’s book after many drafts"
+    },
+    {
+      "title": "The Mythic Influence on Star Wars",
+      "publisher": "Joseph Campbell Foundation",
+      "url": "https://www.jcf.org/learn/star-wars",
+      "accessed": "2026-12-19",
+      "supports": "A history of movies: the book traces the hero’s journey across the world’s myths"
+    },
+    {
+      "title": "Mythic Discovery Within the Inner Reaches of Outer Space: Joseph Campbell Meets George Lucas, Part I",
+      "publisher": "StarWars.com (Lucasfilm)",
+      "url": "https://www.starwars.com/news/mythic-discovery-within-the-inner-reaches-of-outer-space-joseph-campbell-meets-george-lucas-part-i",
+      "accessed": "2026-12-19",
+      "supports": "A history of movies: Lucas used Campbell’s writings as a direct reference"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "A history of movies: references to Lucas’s favorite genres"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: story and mood willfully primitive, conception sophisticated"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Matt Zoller Seitz wrote the essay the Library published"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the two droids bicker"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "Related: nods to The Wizard of Oz and The Searchers"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "Related: Star Wars was blamed for dispelling Hollywood’s adventurous mood"
+    },
+    {
+      "title": "A Big Day Around Here (with Matt Zoller Seitz’s National Film Registry essay on Star Wars)",
+      "publisher": "Library of Congress, Now See Hear! blog",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/05/a-big-day-around-here/",
+      "accessed": "2026-12-19",
+      "supports": "Related: blamed for dispelling the mood that produced films like The Godfather, by Lucas’s mentor Coppola"
+    },
+    {
+      "title": "How Star Wars conquered cinema with help from The Hidden Fortress",
+      "publisher": "British Film Institute, by Graham Hughes",
+      "url": "https://www.bfi.org.uk/features/star-wars-conquered-cinema-hidden-fortress",
+      "accessed": "2026-12-19",
+      "supports": "Related: 2001 paved the way for spaceship effects and persuaded Lucas to use a classical score"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The 1977 theatrical poster for Star Wars.",
+    "credit": "© Lucasfilm / 20th Century Fox; shown on its English Wikipedia file page",
+    "link": "https://en.wikipedia.org/wiki/File:StarWarsMoviePoster1977.jpg"
+  },
+  "drawing": {
+    "file": "MD000427-drawing.svg",
+    "description": "Two small figures in peasant hats, a dotted arrow, then two droids, one tall and one short and round: the same pair of bickering nobodies, 1958 and 1977."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

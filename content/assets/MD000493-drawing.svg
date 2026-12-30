@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 56c-14-16-36-18-38-6s22 12 38 6z"/>
+    <path d="M100 56c14-16 36-18 38-6s-22 12-38 6z"/>
+    <circle cx="100" cy="56" r="3"/>
+    <path d="M98 59c-8 14-20 26-34 34 8 2 12 6 14 12"/>
+    <path d="M102 59c6 16 4 30-4 44 8 0 14 3 18 8"/>
+    <path d="M70 54c6 0 12 1 18 3M130 54c-6 0-12 1-18 3" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE RIBBON</text>
+</svg>

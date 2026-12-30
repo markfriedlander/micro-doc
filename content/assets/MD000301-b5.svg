@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="50" cy="38" r="18"/>
+    <path d="M38 46L48 30L56 40L60 34L64 46Z" stroke-width="1"/>
+    <path d="M48 30V22L54 25L48 28" stroke-width="1"/>
+    <circle cx="44" cy="62" r="2.5" stroke-width="1"/>
+    <circle cx="40" cy="70" r="1.5" stroke-width="1"/>
+    <circle cx="30" cy="86" r="4"/>
+    <path d="M33 89L52 100H72M38 92L46 112M60 100L64 112M20 112H84" />
+    <path d="M110 118L186 52"/>
+    <path d="M186 52V36L196 40L186 44" stroke-width="1"/>
+    <circle cx="153" cy="74" r="6"/>
+    <circle cx="129" cy="86" r="3.5"/>
+    <path d="M130 90L136 100M136 100L132 110M136 100L141 105M132 93L140 92"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PICTURE THE OBSTACLE</text>
+</svg>

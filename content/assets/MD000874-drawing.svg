@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 122V22H152V122Z"/>
+    <path d="M58 122V128M142 122V128"/>
+    <path d="M48 42H152"/>
+    <circle cx="62" cy="32" r="3.500"/>
+    <circle cx="76" cy="32" r="3.500"/>
+    <circle cx="124" cy="32" r="3.500"/>
+    <circle cx="138" cy="32" r="3.500"/>
+    <path d="M58 52H142V114H58Z"/>
+    <path d="M66 47H134" stroke-width="2.400"/>
+    <path d="M66 106C70 100 62 97 66 91M76 106C80 100 72 97 76 91M86 106C90 100 82 97 86 91" stroke-width="1.200"/>
+    <path d="M100 82m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M100 82C95 77 97 73 100 74C103 73 105 77 100 82C105 87 103 91 100 90C97 91 95 87 100 82" stroke-width="1.200"/>
+    <path d="M114 74C118 70 120 78 124 74C128 70 130 78 134 74M114 82C118 78 120 86 124 82C128 78 130 86 134 82M114 90C118 86 120 94 124 90C128 86 130 94 134 90" stroke-width="1.200"/>
+  </g>
+  <text x="101" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">THREE KINDS OF HEAT</text>
+</svg>

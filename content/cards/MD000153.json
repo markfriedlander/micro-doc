@@ -1,0 +1,239 @@
+{
+  "id": "MD000153",
+  "subject": {
+    "title": "John Dalton – Atomic Theory",
+    "canon_ref": "canon.txt:189"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1803",
+    "kind": "event",
+    "start": 1803,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Give the atoms different weights",
+  "turn": "How do you weigh something no one can see?",
+  "body": "John Dalton gave the old idea of atoms something a chemist could work with. He treated atoms of different elements as having different masses and explained compounds as combinations of atoms. A theory about things too small to see could now be tested against measurements made on the bench.",
+  "story": [
+    {
+      "label": "The division",
+      "text": "Manchester, September 1803. Dalton’s notebook fills with circles: atoms. Water, by Lavoisier’s analysis, is 85 percent oxygen, 15 percent hydrogen. Suppose each particle has one atom of each. Then an oxygen atom weighs 5.66 hydrogens.\n\nThe pairing was a guess; the analysis was off. Water has two hydrogens and about 8 times their weight in oxygen, making oxygen about 16. Later chemists replaced his numbers and kept the idea."
+    },
+    {
+      "label": "Round balls of wood",
+      "text": "To show pupils what nobody could see, Dalton had an engineer friend, Peter Ewart, make him wooden balls that fitted together. He remembered them as all alike, “for the sake of illustration.” Five survive in Manchester, in two sizes.\n\nSuch models had their danger, the chemist Henry Roscoe told a Manchester audience in 1887. He well remembered one pupil’s answer: “Atoms are round balls of wood invented by Dr. Dalton.”"
+    }
+  ],
+  "meaning": null,
+  "closing": "Think of a compound as a recipe that counts atoms.",
+  "related": [
+    {
+      "id": "MD000155",
+      "why": "From atoms given weights to the strange mechanics inside them"
+    },
+    {
+      "id": "MD000740",
+      "why": "What the weights made possible: line the elements up, and a pattern appears."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Imagining atoms: A Manchester story of curiosity in chemistry",
+      "publisher": "Science and Industry Museum, Manchester",
+      "url": "https://blog.scienceandindustrymuseum.org.uk/imagining-atoms/",
+      "accessed": "2026-12-28",
+      "supports": "Round balls of wood: Ewart made the balls, about 1810"
+    },
+    {
+      "title": "Imagining atoms: A Manchester story of curiosity in chemistry",
+      "publisher": "Science and Industry Museum, Manchester",
+      "url": "https://blog.scienceandindustrymuseum.org.uk/imagining-atoms/",
+      "accessed": "2026-12-28",
+      "supports": "Round balls of wood: equal balls, as he remembered them in 1842; shown to pupils"
+    },
+    {
+      "title": "Imagining atoms: A Manchester story of curiosity in chemistry",
+      "publisher": "Science and Industry Museum, Manchester",
+      "url": "https://blog.scienceandindustrymuseum.org.uk/imagining-atoms/",
+      "accessed": "2026-12-28",
+      "supports": "Round balls of wood: alike only for illustration, as he remembered it"
+    },
+    {
+      "title": "Imagining atoms: A Manchester story of curiosity in chemistry",
+      "publisher": "Science and Industry Museum, Manchester",
+      "url": "https://blog.scienceandindustrymuseum.org.uk/imagining-atoms/",
+      "accessed": "2026-12-28",
+      "supports": "Round balls of wood: the five that survive are of two sizes"
+    },
+    {
+      "title": "Imagining atoms: A Manchester story of curiosity in chemistry",
+      "publisher": "Science and Industry Museum, Manchester",
+      "url": "https://blog.scienceandindustrymuseum.org.uk/imagining-atoms/",
+      "accessed": "2026-12-28",
+      "supports": "Round balls of wood: they fitted together"
+    },
+    {
+      "title": "Address by Sir H. E. Roscoe, President, Report of the British Association, Manchester, 1887",
+      "publisher": "British Association (Internet Archive)",
+      "url": "https://archive.org/stream/reportofbritisha88brit/reportofbritisha88brit_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Round balls of wood: the pupil's answer, as Roscoe remembered it"
+    },
+    {
+      "title": "Address by Sir H. E. Roscoe, President, Report of the British Association, Manchester, 1887",
+      "publisher": "British Association (Internet Archive)",
+      "url": "https://archive.org/stream/reportofbritisha88brit/reportofbritisha88brit_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Round balls of wood: Roscoe thought such models had their danger"
+    },
+    {
+      "title": "Address by Sir H. E. Roscoe, President, Report of the British Association, Manchester, 1887",
+      "publisher": "British Association (Internet Archive)",
+      "url": "https://archive.org/stream/reportofbritisha88brit/reportofbritisha88brit_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Cover: atoms of different elements have different weights"
+    },
+    {
+      "title": "Address by Sir H. E. Roscoe, President, Report of the British Association, Manchester, 1887",
+      "publisher": "British Association (Internet Archive)",
+      "url": "https://archive.org/stream/reportofbritisha88brit/reportofbritisha88brit_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The division: oxygen is about sixteen times hydrogen"
+    },
+    {
+      "title": "Address by Sir H. E. Roscoe, President, Report of the British Association, Manchester, 1887",
+      "publisher": "British Association (Internet Archive)",
+      "url": "https://archive.org/stream/reportofbritisha88brit/reportofbritisha88brit_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The division: later chemists replaced the numbers and kept the idea"
+    },
+    {
+      "title": "Dalton’s Long Journey from Meteorology to the Chemical Atomic Theory (P. R. Salvi)",
+      "publisher": "Substantia, Firenze University Press",
+      "url": "https://riviste.fupress.net/index.php/subs/article/download/2126/1546/15977",
+      "accessed": "2026-12-28",
+      "supports": "The division: September 1803, circles for atoms"
+    },
+    {
+      "title": "Dalton’s Long Journey from Meteorology to the Chemical Atomic Theory (P. R. Salvi)",
+      "publisher": "Substantia, Firenze University Press",
+      "url": "https://riviste.fupress.net/index.php/subs/article/download/2126/1546/15977",
+      "accessed": "2026-12-28",
+      "supports": "The division and the drawing: circles; hydrogen dotted and oxygen open after the switch"
+    },
+    {
+      "title": "Dalton’s Long Journey from Meteorology to the Chemical Atomic Theory (P. R. Salvi)",
+      "publisher": "Substantia, Firenze University Press",
+      "url": "https://riviste.fupress.net/index.php/subs/article/download/2126/1546/15977",
+      "accessed": "2026-12-28",
+      "supports": "The drawing: compounds shown by joining the symbols (Fig. 9, 12 October 1803, has water as a dotted circle touching an open one)"
+    },
+    {
+      "title": "Dalton’s Long Journey from Meteorology to the Chemical Atomic Theory (P. R. Salvi)",
+      "publisher": "Substantia, Firenze University Press",
+      "url": "https://riviste.fupress.net/index.php/subs/article/download/2126/1546/15977",
+      "accessed": "2026-12-28",
+      "supports": "The division: 85 and 15 percent"
+    },
+    {
+      "title": "Dalton’s Long Journey from Meteorology to the Chemical Atomic Theory (P. R. Salvi)",
+      "publisher": "Substantia, Firenze University Press",
+      "url": "https://riviste.fupress.net/index.php/subs/article/download/2126/1546/15977",
+      "accessed": "2026-12-28",
+      "supports": "The division: when only one compound was known he assumed one to one"
+    },
+    {
+      "title": "Dalton’s Long Journey from Meteorology to the Chemical Atomic Theory (P. R. Salvi)",
+      "publisher": "Substantia, Firenze University Press",
+      "url": "https://riviste.fupress.net/index.php/subs/article/download/2126/1546/15977",
+      "accessed": "2026-12-28",
+      "supports": "The division: 5.66"
+    },
+    {
+      "title": "Atoms of Definite Weight: Dalton (excerpts from A New System of Chemical Philosophy, 1808, with notes)",
+      "publisher": "Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/ea/DALTONann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "The division: the recipes were guesses"
+    },
+    {
+      "title": "Atoms of Definite Weight: Dalton (excerpts from A New System of Chemical Philosophy, 1808, with notes)",
+      "publisher": "Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/ea/DALTONann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "The division: water has two hydrogens"
+    },
+    {
+      "title": "Atoms of Definite Weight: Dalton (excerpts from A New System of Chemical Philosophy, 1808, with notes)",
+      "publisher": "Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/ea/DALTONann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "The division: the analysis was off; oxygen is about 8 times the hydrogen by weight"
+    },
+    {
+      "title": "Atoms of Definite Weight: Dalton (excerpts from A New System of Chemical Philosophy, 1808, with notes)",
+      "publisher": "Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/ea/DALTONann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "Cover: an ancient notion made testable"
+    },
+    {
+      "title": "John Dalton FRS",
+      "publisher": "The Royal Society",
+      "url": "https://royalsociety.org/about-us/who-we-are/diversity-inclusion/case-studies/scientists-with-disabilities/john-dalton/",
+      "accessed": "2026-12-28",
+      "supports": "Cover and date: 1803; distinct masses"
+    },
+    {
+      "title": "John Dalton FRS",
+      "publisher": "The Royal Society",
+      "url": "https://royalsociety.org/about-us/who-we-are/diversity-inclusion/case-studies/scientists-with-disabilities/john-dalton/",
+      "accessed": "2026-12-28",
+      "supports": "Date: 1803"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Science and Industry Museum: Imagining atoms, with photographs of the balls",
+      "url": "https://blog.scienceandindustrymuseum.org.uk/imagining-atoms/"
+    },
+    {
+      "kind": "read",
+      "title": "Dalton in his own words, with notes",
+      "url": "https://web.lemoyne.edu/giunta/ea/DALTONann.HTML"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000153.svg",
+    "render": "template",
+    "description": "Dalton’s sign for water in his notebook, October 1803: a dotted circle for hydrogen touching an open one for oxygen, one atom of each. A schematic drawing.",
+    "creator": "MicroDoc (original)",
+    "license": "Original work",
+    "credit": null,
+    "source_page": null,
+    "file_url": null,
+    "accessed": "2026-12-28",
+    "modifications": "None",
+    "restrictions": null,
+    "sha256": "0fcd549113b5ee83f3a25e5365080056a0eb9f2730be1fab824173923106d86f",
+    "bytes": 495,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

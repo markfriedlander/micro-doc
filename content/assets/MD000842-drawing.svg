@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 104H178M34 104V124M166 104V124"/>
+    <path d="M42 104L48 84H96L102 104"/>
+    <path d="M50 84V74H94V84"/>
+    <path d="M58 74V42H86V74"/>
+    <g stroke-width="0.800"><path d="M63 50H81M63 56H81M63 62H74"/><path d="M54 90H90M52 97H92"/></g>
+    <path d="M118 104V72H168V104"/>
+    <path d="M118 72L143 91L168 72"/>
+    <circle cx="143" cy="40" r="16"/>
+    <path d="M143 30V40L150 44"/>
+  </g>
+  <text x="101" y="141" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">WRITE OR PAY</text>
+</svg>

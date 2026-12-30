@@ -1,0 +1,192 @@
+{
+  "id": "MD000203",
+  "subject": {
+    "title": "I Will Always Love You — Whitney Houston (1992)",
+    "canon_ref": "canon.txt:731"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1992",
+    "kind": "released",
+    "start": 1992,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "First, just the voice",
+  "turn": "The record Houston learned it from was missing a verse.",
+  "body": "Whitney Houston opens Dolly Parton’s *I Will Always Love You* without accompaniment. The sound of one voice in all that space asks you to lean in. When the arrangement fills out, the song can get as big as it likes and still feel addressed to one person.",
+  "story": [
+    {
+      "label": "The goodbye",
+      "text": "In 1973 Dolly Parton wants to leave Porter Wagoner’s television show. All they do is fight, and she’s sure he won’t listen. So she writes him a song, goes back to his office and sings it to him.\n\nHe started crying, she remembered. “That’s the best song you ever wrote,” he told her, “and if you let me produce it, you can go.”"
+    },
+    {
+      "label": "The wrong record",
+      "text": "Nearly twenty years later, Kevin Costner suggests the song for *The Bodyguard*. The producer, David Foster, has never heard it. He sends someone to a record store in Malibu, and the only version they can find is Linda Ronstadt’s, from 1975.\n\nThat’s the version Houston learns. But where the third verse should be, the band plays on without a singer."
+    },
+    {
+      "label": "The phone call",
+      "text": "As Foster told it, he phoned Parton, and she couldn’t wait to hear the third verse. What third verse? They had to record it again, he said.\n\nParton remembered calling him, to make sure the verse went in. In a Library of Congress essay she calls too, and he runs into rehearsal to teach Houston the rest.\n\nIt’s the verse that speaks straight to Wagoner and wishes him well."
+    }
+  ],
+  "closing": "Stay with the quiet at the beginning. Then wait for the third verse.",
+  "related": [
+    {
+      "id": "MD000008",
+      "why": "Another song that changed hands: Otis Redding’s, until Aretha Franklin sang it."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Parton, Wagoner and David Foster tell it: Dolly Parton’s America (audio and transcript)",
+      "url": "https://wnycstudios.org/podcasts/dolly-partons-america/episodes/i-will-always-leave-you"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "I Will Always Love You (essay by Gerrick Kennedy)",
+      "publisher": "Library of Congress, National Recording Preservation Board",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/I-Will-Always-Love-You_Kennedy.pdf#page=1",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: Houston’s voice alone at the start"
+    },
+    {
+      "title": "Whitney Houston’s ‘I Will Always Love You’ Was Released In November 1992",
+      "publisher": "Whitney Houston Official Site",
+      "url": "https://www.whitneyhouston.com/en-ca/news/whitney-houstons-i-will-always-love-you-was-released-30-years-ago-today/",
+      "accessed": "2026-12-29",
+      "supports": "Body, date: Parton’s song, released in 1992 from The Bodyguard"
+    },
+    {
+      "title": "Why Dolly Parton “Will Always Love…” That Song",
+      "publisher": "Garden & Gun",
+      "url": "https://gardenandgun.com/dolly-parton-will-always-love-song",
+      "accessed": "2026-12-29",
+      "supports": "The goodbye: 1973, leaving Porter Wagoner"
+    },
+    {
+      "title": "I Will Always Leave You (Dolly Parton’s America, episode transcript)",
+      "publisher": "WNYC Studios",
+      "url": "https://wnycstudios.org/podcasts/dolly-partons-america/episodes/i-will-always-leave-you",
+      "accessed": "2026-12-29",
+      "supports": "The goodbye: the fighting, and the song sung to him"
+    },
+    {
+      "title": "I Will Always Leave You (Dolly Parton’s America, episode transcript)",
+      "publisher": "WNYC Studios",
+      "url": "https://wnycstudios.org/podcasts/dolly-partons-america/episodes/i-will-always-leave-you",
+      "accessed": "2026-12-29",
+      "supports": "The goodbye: in his office"
+    },
+    {
+      "title": "Dolly Parton Recalls How Porter Wagoner Cried the First Time He Heard “I Will Always Love You”",
+      "publisher": "American Songwriter (quoting CBS Mornings)",
+      "url": "https://americansongwriter.com/dolly-parton-recalls-how-porter-wagoner-cried-the-first-time-he-heard-i-will-always-love-you",
+      "accessed": "2026-12-29",
+      "supports": "The goodbye: Wagoner’s answer, as Parton remembered it"
+    },
+    {
+      "title": "I Will Always Love You (essay by Gerrick Kennedy)",
+      "publisher": "Library of Congress, National Recording Preservation Board",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/I-Will-Always-Love-You_Kennedy.pdf#page=1",
+      "accessed": "2026-12-29",
+      "supports": "The wrong record: Costner’s suggestion; Ronstadt’s version of 1975"
+    },
+    {
+      "title": "I Will Always Leave You (Dolly Parton’s America, episode transcript)",
+      "publisher": "WNYC Studios",
+      "url": "https://wnycstudios.org/podcasts/dolly-partons-america/episodes/i-will-always-leave-you",
+      "accessed": "2026-12-29",
+      "supports": "The wrong record: Foster had never heard it; the record store"
+    },
+    {
+      "title": "I Will Always Love You (essay by Gerrick Kennedy)",
+      "publisher": "Library of Congress, National Recording Preservation Board",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/I-Will-Always-Love-You_Kennedy.pdf#page=1",
+      "accessed": "2026-12-29",
+      "supports": "Turn, The wrong record: Houston learned Ronstadt’s version, which leaves the verse off; The phone call: the essay has Parton calling Foster"
+    },
+    {
+      "title": "I Will Always Leave You (Dolly Parton’s America, episode transcript)",
+      "publisher": "WNYC Studios",
+      "url": "https://wnycstudios.org/podcasts/dolly-partons-america/episodes/i-will-always-leave-you",
+      "accessed": "2026-12-29",
+      "supports": "The wrong record: the third verse is played, not sung, on Ronstadt’s record"
+    },
+    {
+      "title": "I Will Always Leave You (Dolly Parton’s America, episode transcript)",
+      "publisher": "WNYC Studios",
+      "url": "https://wnycstudios.org/podcasts/dolly-partons-america/episodes/i-will-always-leave-you",
+      "accessed": "2026-12-29",
+      "supports": "The phone call: Foster’s surprise, as he told it"
+    },
+    {
+      "title": "I Will Always Leave You (Dolly Parton’s America, episode transcript)",
+      "publisher": "WNYC Studios",
+      "url": "https://wnycstudios.org/podcasts/dolly-partons-america/episodes/i-will-always-leave-you",
+      "accessed": "2026-12-29",
+      "supports": "The phone call: the verse speaks to Wagoner"
+    },
+    {
+      "title": "I Will Always Leave You (Dolly Parton’s America, episode transcript)",
+      "publisher": "WNYC Studios",
+      "url": "https://wnycstudios.org/podcasts/dolly-partons-america/episodes/i-will-always-leave-you",
+      "accessed": "2026-12-29",
+      "supports": "The phone call: recorded again, as Foster told it"
+    },
+    {
+      "title": "I Will Always Love You (essay by Gerrick Kennedy)",
+      "publisher": "Library of Congress, National Recording Preservation Board",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/I-Will-Always-Love-You_Kennedy.pdf#page=1",
+      "accessed": "2026-12-29",
+      "supports": "The phone call: the essay’s account of what Foster did next"
+    },
+    {
+      "title": "Dolly Parton recalls the emotional moment she heard Whitney Houston sing 'I Will Always Love You'",
+      "publisher": "Fox News (quoting The Oprah Conversation)",
+      "url": "https://foxnews.com/entertainment/dolly-parton-first-time-whitney-houston-sing-i-will-always-love-you.amp",
+      "accessed": "2026-12-29",
+      "supports": "The phone call: Parton’s own account, that she called Foster"
+    },
+    {
+      "title": "Dolly Parton Had One Request for Whitney Houston Covering “I Will Always Love You” (Partially Thanks to Linda Ronstadt)",
+      "publisher": "American Songwriter",
+      "url": "https://americansongwriter.com/dolly-parton-had-one-request-for-whitney-houston-covering-i-will-always-love-you-partially-thanks-to-linda-ronstadt/",
+      "accessed": "2026-12-29",
+      "supports": "The phone call: Parton asked for the verse (her BBC Radio 2 account)"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/i-will-always-love-you/388151892?i=388151901&uo=4",
+      "label": "Listen on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.whitneyhouston.com/track/i-will-always-love-you/",
+    "description": "Original single front cover for Whitney Houston’s I Will Always Love You.",
+    "creator": "Arista Records (label; cover photographer and designer uncredited on source page)",
+    "credit": "Arista Records, via the official Whitney Houston site",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000203-drawing.svg",
+    "description": "A lone waveform that opens into a fuller sound."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

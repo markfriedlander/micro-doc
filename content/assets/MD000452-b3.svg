@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 18v86M134 18v86"/>
+    <circle cx="33" cy="46" r="9"/>
+    <path d="M33 30v-5M33 62v5M17 46h-5M49 46h5M22 35l-3-3M44 57l3 3M44 35l3-3M22 57l-3 3"/>
+    <path d="M27 82l4 4 8-9" stroke-width="1.8"/>
+    <path d="M106 38a12 12 0 1 0 0 18a10 10 0 0 1 0-18z"/>
+    <path d="M93 79l12 12M105 79L93 91" stroke-width="1.8"/>
+    <path d="M150 92h8v-12h8v-14h8v-16h8"/>
+    <path d="M150 96h36" stroke-width="1"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">THREE TABLES</text>
+</svg>

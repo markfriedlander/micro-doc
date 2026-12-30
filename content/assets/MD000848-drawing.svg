@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="66" cy="62" r="39"/>
+    <circle cx="66" cy="62" r="13"/>
+    <circle cx="66" cy="62" r="3.500"/>
+    <path d="M66 51V54.500M75.500 67.500L72.500 65.800M56.500 67.500L59.500 65.800"/>
+    <path d="M66 29L58 45A19 19 0 0 1 74 45ZM37.400 78.500L48.500 67.500A19 19 0 0 0 55.500 78ZM94.600 78.500L83.500 67.500A19 19 0 0 1 76.500 78Z"/>
+    <path d="M95 88C104 97 116 90 126 95C134 99 142 95 149 97"/>
+    <path d="M91 30H176V122H28V96"/>
+    <path d="M110 44H166M110 54H166M110 64H166M110 74H166M121 36V80M134 36V80" stroke-width="0.800"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="0.7">
+    <circle cx="66" cy="62" r="36"/><circle cx="66" cy="62" r="33.500"/>
+  </g>
+  <text x="102" y="113" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="8.500" letter-spacing="2">YOU NEED LOVE</text>
+</svg>

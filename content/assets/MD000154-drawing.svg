@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 20C38 32.4 72 41.6 72 54C72 66.4 38 75.6 38 88C38 100.4 72 109.6 72 122"/>
+    <path d="M72 20C72 32.4 38 41.6 38 54C38 66.4 72 75.6 72 88C72 100.4 38 109.6 38 122"/>
+    <path d="M38.1 21h33.9M43.5 29h22.9M42.4 46h25.1M38.0 54h34.0M42.4 62h25.1M42.4 80h25.1M38.0 88h34.0M42.4 96h25.1M43.5 113h22.9M38.1 121h33.9" stroke-width="1"/>
+    <circle cx="140" cy="62" r="26" stroke-width="1"/>
+    <circle cx="140" cy="62" r="4" fill="currentColor"/>
+    <path d="M124 46l32 32M156 46l-32 32" stroke-width="1"/>
+    <path d="M126 52l28 20M154 52l-28 20" stroke-width="0.75"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SHARED EVIDENCE</text>
+</svg>

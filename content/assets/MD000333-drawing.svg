@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="18" y="62" width="26" height="14" rx="7"/>
+    <rect x="36" y="64" width="26" height="10" rx="5"/>
+    <rect x="54" y="62" width="26" height="14" rx="7"/>
+    <rect x="72" y="64" width="26" height="10" rx="5"/>
+    <rect x="90" y="62" width="26" height="14" rx="7"/>
+    <path d="M116 69 L124 69"/>
+    <path d="M130 52 L184 52"/>
+    <path d="M130 62 L180 62"/>
+    <path d="M130 72 L184 72"/>
+    <path d="M130 82 L172 82"/>
+    <path d="M130 92 L178 92"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ISNAD</text>
+</svg>

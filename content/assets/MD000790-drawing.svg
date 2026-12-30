@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-3 100 64)">
+    <rect x="28" y="10" width="144" height="112" rx="1.500"/>
+    <rect x="36" y="18" width="128" height="86" stroke-width="1"/>
+    <path d="M36 82H50M151 82H164" stroke-width="1"/>
+    <!-- parent -->
+    <circle cx="61" cy="43" r="7.500"/>
+    <path d="M50 104V66C50 57 54 54 61 54C68 54 72 57 72 66V104"/>
+    <path d="M53.500 42C53 34 58 32 62 33C67 33 69 37 68.500 42" />
+    <!-- child -->
+    <circle cx="84" cy="66" r="6.500"/>
+    <path d="M75 104V84C75 78 78 75.500 84 75.500C90 75.500 93 78 93 84V104"/>
+    <path d="M81.500 67.500C83 69.500 85 69.500 86.500 67.500" stroke-width="1"/>
+    <!-- the missing one: outline only -->
+    <path d="M100 104V78C100 72 103 69 107 68C103 65 102.500 56 110 55.500C117.500 56 117 65 113 68C117 69 120 72 120 78V104" stroke-dasharray="3.5 3" stroke-width="1.500"/>
+    <!-- parent -->
+    <circle cx="138" cy="40" r="7.500"/>
+    <path d="M126 104V64C126 55 131 51 138 51C145 51 150 55 150 64V104"/>
+    <path d="M131 38C132 32 144 32 145 38" />
+    <!-- stars -->
+    <g fill="currentColor" stroke="none">
+      <circle cx="108" cy="61" r="0.900"/><circle cx="112.500" cy="63.500" r="0.700"/>
+      <circle cx="105" cy="77" r="0.800"/><circle cx="114.500" cy="75" r="1.100"/><circle cx="109" cy="82" r="0.700"/>
+      <circle cx="116" cy="86" r="0.800"/><circle cx="104.500" cy="90" r="1.100"/><circle cx="111" cy="95" r="0.900"/><circle cx="115.500" cy="99.500" r="0.700"/><circle cx="105" cy="100" r="0.700"/>
+    </g>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STILL IN THE PICTURE</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M78 28c0-12 10-18 22-18s22 6 22 18c0 8-6 12-12 12H90c-6 0-12-4-12-12z"/>
+    <path d="M88 22c4-4 8 2 12-2s8 2 12-2M92 30c4-3 8 2 12-1" stroke-width="1"/>
+    <path d="M88 40v10M96 40v10"/>
+    <path d="M85 50h14v10H85z"/>
+    <path d="M88 60v30M96 60v30" stroke-width="1"/>
+    <path d="M92 124c-15-9-21-18-15-25 4-4 9-3 15 3 6-6 11-7 15-3 6 7 0 16-15 25z"/>
+    <path d="M118 40v58c0 8-12 8-12 0V60l-6-3" stroke-dasharray="3 2.5"/>
+    <path d="M101 74l10-3M101 79l10-3" stroke-width="1.2"/>
+    <path d="M115 66l3 4 3-4M103 92l3-4 3 4" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">GALEN'S NERVE, SCHEMATIC</text>
+</svg>

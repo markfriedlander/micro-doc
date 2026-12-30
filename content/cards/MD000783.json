@@ -1,0 +1,273 @@
+{
+  "id": "MD000783",
+  "subject": {
+    "title": "Table Mountain — South Africa",
+    "canon_ref": "canon.txt:929"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": null,
+  "format": 2,
+  "headline": "Almost no rain for 23 days, yet Table Mountain was a swamp.",
+  "turn": "A botanist had said the cloud could do it. He was doubted.",
+  "body": "Table Mountain stands flat-topped above Cape Town, 1,086 metres at its highest. Summers there are dry. But when the south-easter blows, a cloud pours over the top like a tablecloth. In 1905 the botanist Rudolf Marloth measured what reeds up there comb out of it: water, by the inch.",
+  "story": [
+    {
+      "label": "Two gauges",
+      "text": "Marloth stood two rain gauges on the summit, one with a bunch of imitation reeds fixed over it. After rainless cloud it held plenty of water; the bare one, next to none.\n\nCritics doubted such large figures. A lone tuft might strain water from the cloud, but would the reeds behind it? He wished “some of the sceptics would give me the pleasure of their company” in a south-easter."
+    },
+    {
+      "label": "The storm",
+      "text": "So he hid a gauge deep among tall reeds. In late February 1905 a south-easter raged nearly a week. On 3 March, with it still blowing, he went up.\n\nIn six days the ordinary gauge had caught 0.15 inches of rain. The hidden one held 6.1. The lake on top was double its late-summer size. Beside a swollen stream, a few red disa orchids stood partly under water.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000783-b2.jpg",
+        "description": "Marloth’s own photograph, printed with his 1905 paper: a small reed-fringed lake on top of Table Mountain, with a figure in a hat standing at the edge and mirrored in the water.",
+        "creator": "Rudolf Marloth",
+        "source_page": "https://archive.org/details/biostor-167077",
+        "file_url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+        "license": "Public domain (published 1905; Marloth died in 1931)",
+        "credit": "R. Marloth, 1905. Transactions of the South African Philosophical Society, vol. 16, via the Internet Archive",
+        "accessed": "2026-12-28",
+        "modifications": "Plate I rendered from the PDF at 300 dpi and cropped to the photograph.",
+        "restrictions": null,
+        "sha256": "7a994bf39c998e277583097b161a0c7866e85594ace51bf2d1a31ea2a3687e9f",
+        "width": 1779,
+        "height": 1392,
+        "bytes": 579262
+      }
+    }
+  ],
+  "meaning": "Marloth didn’t count it as rainfall for the streams. Do the Cape’s fynbos plants drink fog? In 2012 tests, heaths took in water through their leaves; two protea cousins didn’t, measurably. But for the plants on top, he had written, “Their summer is not dry.”",
+  "closing": "What passes by unnoticed, until something stands in its way?",
+  "related": [
+    {
+      "id": "MD000738",
+      "why": "Another place where the plants have a hand in the water."
+    },
+    {
+      "id": "MD000725",
+      "why": "A farmer who dug pits to catch what rain there was."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Headline: 23 days with almost no rain"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Headline: the swamp"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Turn and Two gauges: he was doubted"
+    },
+    {
+      "title": "Cape Town’s mountains",
+      "publisher": "City of Cape Town",
+      "url": "https://www.capetown.gov.za/Explore%20and%20enjoy/nature-and-outdoors/mountains-and-hiking/cape-towns-mountains",
+      "accessed": "2026-12-28",
+      "supports": "Body: flat-topped, above Cape Town"
+    },
+    {
+      "title": "Cape Town’s mountains",
+      "publisher": "City of Cape Town",
+      "url": "https://www.capetown.gov.za/Explore%20and%20enjoy/nature-and-outdoors/mountains-and-hiking/cape-towns-mountains",
+      "accessed": "2026-12-28",
+      "supports": "Body: 1,086 metres"
+    },
+    {
+      "title": "Mist interception by three species of fynbos, by Christopher Spencer Snow",
+      "publisher": "University of Cape Town",
+      "url": "https://open.uct.ac.za/bitstreams/ddd61300-8dd7-47c1-9452-9f285a11fcc6/download",
+      "accessed": "2026-12-28",
+      "supports": "Body: dry summers"
+    },
+    {
+      "title": "Explore Cape Town and the Iconic Table Mountain",
+      "publisher": "Cape Town Tourism",
+      "url": "https://capetown.travel/explore-cape-towns-iconic-table-mountain",
+      "accessed": "2026-12-28",
+      "supports": "Body: the tablecloth and the south-easter"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Two gauges: the method"
+    },
+    {
+      "title": "Mist interception by three species of fynbos, by Christopher Spencer Snow",
+      "publisher": "University of Cape Town",
+      "url": "https://open.uct.ac.za/bitstreams/ddd61300-8dd7-47c1-9452-9f285a11fcc6/download",
+      "accessed": "2026-12-28",
+      "supports": "Two gauges: the result after cloud"
+    },
+    {
+      "title": "Mist interception by three species of fynbos, by Christopher Spencer Snow",
+      "publisher": "University of Cape Town",
+      "url": "https://open.uct.ac.za/bitstreams/ddd61300-8dd7-47c1-9452-9f285a11fcc6/download",
+      "accessed": "2026-12-28",
+      "supports": "Two gauges: without rain"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Two gauges: the critics’ objection"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Two gauges: the invitation"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The storm: the hidden gauge"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The storm: nearly a week"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The storm: 6.1 inches in the hidden gauge against 0.15 of rain, in six days (checked by eye on the printed page 103; the scan’s text garbles the decimal points)"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The storm: 3 March, still raging"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The storm: the lake"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The storm: the disas"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The storm: the disas stood by the stream, not the lake"
+    },
+    {
+      "title": "Introducing our rare red orchid and her remarkable pollinator",
+      "publisher": "The Table Mountain Fund",
+      "url": "https://www.thetablemountainfund.org.za/introducing-our-rare-red-orchid-and-her-remarkable-pollinator/",
+      "accessed": "2026-12-28",
+      "supports": "The storm: Disa uniflora is the red disa, an orchid"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: not rainfall, as far as the streams are concerned"
+    },
+    {
+      "title": "Results of Further Experiments on Table Mountain for Ascertaining the Amount of Moisture Deposited from the South-East Clouds, by R. Marloth (1905)",
+      "publisher": "Transactions of the South African Philosophical Society, via the Internet Archive",
+      "url": "https://archive.org/download/biostor-167077/biostor-167077.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: their summer is not dry"
+    },
+    {
+      "title": "The effects of cloud moisture on Restios, Ericas and Proteas in the Cape Floristic region, by Myfannwyn Gibson (2012), abstract",
+      "publisher": "University of Cape Town",
+      "url": "https://open.uct.ac.za/items/1a17c20d-5679-4011-bed1-7f6a79a7e2b1",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the 2012 tests, the heaths"
+    },
+    {
+      "title": "The effects of cloud moisture on Restios, Ericas and Proteas in the Cape Floristic region, by Myfannwyn Gibson (2012), abstract",
+      "publisher": "University of Cape Town",
+      "url": "https://open.uct.ac.za/items/1a17c20d-5679-4011-bed1-7f6a79a7e2b1",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the 2012 tests, the two of the protea family"
+    },
+    {
+      "title": "New study investigates fog water use by plants, by Abri de Buys and Rob Skelton",
+      "publisher": "South African Environmental Observation Network (SAEON)",
+      "url": "https://enews.saeon.ac.za/issue-01-2022/new-study-investigates-fog-water-use-by-plants/",
+      "accessed": "2026-12-28",
+      "supports": "Body: plants catch the fog’s water without rain"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The red disa, and the one butterfly she depends on (Table Mountain Fund)",
+      "url": "https://www.thetablemountainfund.org.za/introducing-our-rare-red-orchid-and-her-remarkable-pollinator/"
+    },
+    {
+      "kind": "read",
+      "title": "Marloth’s 1905 paper, sceptics and all",
+      "url": "https://archive.org/details/biostor-167077"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000783.jpg",
+    "render": "original",
+    "description": "The “tablecloth” on Table Mountain, January 2009: a band of white cloud spilling over the long flat summit under a clear blue sky, seen past trees.",
+    "creator": "Iwoelbern",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tablecloth_2009.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Tablecloth_2009.jpg",
+    "license": "Public domain (released by the photographer)",
+    "credit": "Iwoelbern, via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 2592 × 1944 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "5d652287388777868d1a98564ca6054010012767df4b212e0c040512497ed8af",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 867779
+  },
+  "drawing": {
+    "file": "MD000783-drawing.svg",
+    "description": "Two rain gauges on a flat summit as a cloud streams past. The open one is empty. The one with reeds standing in it is filling, drop by drop. Labelled NO RAIN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

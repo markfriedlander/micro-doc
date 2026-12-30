@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112c6-9 16-9 22 0-6 9-16 9-22 0z"/>
+    <circle cx="27" cy="112" r="3.2" fill="currentColor" stroke="none"/>
+    <path d="M186 112c-6-9-16-9-22 0 6 9 16 9 22 0z"/>
+    <circle cx="173" cy="112" r="3.2" fill="currentColor" stroke="none"/>
+    <circle cx="40" cy="22" r="4"/>
+    <circle cx="160" cy="22" r="4"/>
+    <path d="M82 39A45 45 0 0 1 71 54M105 48A70 70 0 0 1 89 72M128 58A95 95 0 0 1 106 90M151 67A120 120 0 0 1 123 108" stroke-width="1.2"/>
+    <path d="M129 54A45 45 0 0 1 118 39M111 72A70 70 0 0 1 95 48M94 90A95 95 0 0 1 72 58M77 108A120 120 0 0 1 49 67" stroke-width="1.2" stroke-dasharray="3 3"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WAVES CROSS</text>
+</svg>

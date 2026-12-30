@@ -1,0 +1,352 @@
+{
+  "id": "MD000330",
+  "subject": {
+    "title": "Fall of the Western Roman Empire (476 CE)",
+    "canon_ref": "canon.txt:985 Fall of the Western Roman Empire (476 CE)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "476 CE",
+    "kind": "event",
+    "start": 476,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "476: a boy emperor is deposed and pensioned off.",
+  "turn": "Was that the fall of Rome, or just another coup?",
+  "body": "In 476 the commander Odoacer deposed Romulus Augustulus, the young emperor in Italy, and senators later carried the imperial insignia to Constantinople. Romans then saw little special in it, Edward Watts argues; the date became an ending afterwards. Scholars still dispute whether the West fell or was transformed.",
+  "story": [
+    {
+      "label": "Ravenna, 476",
+      "text": "Odoacer, one of the chief officers of Orestes, leads the army’s discontented soldiers. A Roman chronicle says he killed Orestes at Placentia.\n\nThen he enters Ravenna and deposes Orestes’ son, the emperor Romulus, nicknamed Augustulus. A Roman chronicle says Odoacer spared him “in pity for his tender years,” gave him an income of six thousand gold pieces and sent him to live free in Campania."
+    },
+    {
+      "label": "Sent east",
+      "text": "Odoacer did not make himself emperor. A deputation of senators, speaking in Romulus’s name, went to the emperor Zeno in Constantinople.\n\nThey no longer needed a separate emperor, they told him; his sole rule would be enough. They asked him to make Odoacer a patrician and let him govern Italy. With them they carried the imperial insignia Romulus had worn."
+    },
+    {
+      "label": "Another coup",
+      "text": "Edward Watts, writing in TIME, argues that Romans saw nothing particularly special in 476. Nine Western emperors had risen and fallen since 455, most toppled by commanders like Odoacer. Romulus himself was a usurper; Nepos, the emperor he replaced, lived on in Dalmatia until 480.\n\nThe Senate kept meeting. Roman law still governed. Odoacer’s coins showed Nepos, then the eastern emperors.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000330-b3.svg",
+        "description": "Schematic: nine small crowns along a line from 455 to 476, the last one tipped over, for the Western emperors who rose and fell in those years. Spacing is not to scale. Labelled NINE SINCE 455."
+      }
+    },
+    {
+      "label": "Named later",
+      "text": "The first known work to say Rome fell in 476 is Marcellinus Comes’s Chronicle, from Constantinople in the late 510s: the “Western Empire of the Roman people … perished.”\n\nHe had been an aide to the future emperor Justinian, and Watts argues the claim helped justify the eastern invasion of Italy in 535. J. B. Bury had put it bluntly in 1923: “No Empire fell in A.D. 476.”"
+    },
+    {
+      "label": "Transformed?",
+      "text": "Since the 1970s a wave of scholarship has looked harder at these centuries. Some recent work argues that the West did not decline or fall but was transformed, as the empire took barbarian newcomers into its own structures.\n\nWalter Goffart summed it up in an aphorism, as Peter Heather quotes it: the fall was “an imaginative experiment that got a little out of hand.”"
+    },
+    {
+      "label": "Or fell",
+      "text": "Two Oxford scholars pushed back in 2005. Heather argued the West’s centre “did not pass away quietly but was fought to extinction over a 70 year period.”\n\nBryan Ward-Perkins, an archaeologist by background, pointed to the ground. In Britain wheel-made pottery vanished in the early fifth century, for almost 300 years. Calling it mere transformation, he said, is “not only wrong, but also dangerous.”"
+    }
+  ],
+  "meaning": "One way to hold both views: in 476 little changed at the top, and Roman forms ran on. Yet over the following centuries the West lost its empire and, the archaeology suggests, much everyday comfort. The fall was real but slow; 476 is its label.",
+  "closing": "Can a civilization fall so slowly that few notice it going?",
+  "related": [
+    {
+      "id": "MD000168",
+      "why": "The roads and aqueducts the western empire left behind."
+    },
+    {
+      "id": "MD000209",
+      "why": "The Colosseum, where, Watts writes, senators inscribed their names on seats renovated under Odoacer or Theoderic."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Turn, Cover, Another coup and Named later: Romans then saw little special in 476; the date was made a turning point later (Watts’s argument)"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Headline and Cover: Odoacer forced the teenaged emperor to resign in 476"
+    },
+    {
+      "title": "J. B. Bury, History of the Later Roman Empire (1923), Vol. I, Chapter 12",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html",
+      "accessed": "2026-12-17",
+      "supports": "Ravenna, 476: discontented soldiers found a leader in Odoacer, one of the chief officers of Orestes"
+    },
+    {
+      "title": "Anonymus Valesianus, Part II (Loeb translation, J. C. Rolfe)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Excerpta_Valesiana/2*.html",
+      "accessed": "2026-12-17",
+      "supports": "Ravenna, 476: Augustulus made emperor by his father Orestes; Orestes killed at Placentia"
+    },
+    {
+      "title": "J. B. Bury, History of the Later Roman Empire (1923), Vol. I, Chapter 12",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html",
+      "accessed": "2026-12-17",
+      "supports": "Ravenna, 476: Romulus nicknamed Augustulus"
+    },
+    {
+      "title": "Anonymus Valesianus, Part II (Loeb translation, J. C. Rolfe)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Excerpta_Valesiana/2*.html",
+      "accessed": "2026-12-17",
+      "supports": "Headline, Ravenna, 476: deposed in Ravenna, spared for his tender years"
+    },
+    {
+      "title": "Anonymus Valesianus, Part II (Loeb translation, J. C. Rolfe)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Excerpta_Valesiana/2*.html",
+      "accessed": "2026-12-17",
+      "supports": "Headline, Ravenna, 476: an income of six thousand gold pieces; sent to live free in Campania"
+    },
+    {
+      "title": "J. B. Bury, History of the Later Roman Empire (1923), Vol. I, Chapter 12",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover and Sent east: deputation of senators to Zeno; no separate emperor needed; Odoacer as patrician; insignia carried"
+    },
+    {
+      "title": "J. B. Bury, History of the Later Roman Empire (1923), Vol. I, Chapter 12",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html",
+      "accessed": "2026-12-17",
+      "supports": "Sent east: no separate emperor needed; sole supremacy sufficient; patrician rank and Italy for Odoacer"
+    },
+    {
+      "title": "J. B. Bury, History of the Later Roman Empire (1923), Vol. I, Chapter 12",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html",
+      "accessed": "2026-12-17",
+      "supports": "Sent east: asked for the patriciate and the administration of Italy for Odoacer"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Another coup: nine Western emperors since 455, most overthrown by barbarian commanders"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Another coup: Romulus a usurper; Nepos still in charge in what is now Croatia"
+    },
+    {
+      "title": "J. B. Bury, History of the Later Roman Empire (1923), Vol. I, Chapter 12",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html",
+      "accessed": "2026-12-17",
+      "supports": "Another coup: Nepos at Salona (Dalmatia), murdered in 480"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Another coup: the Senate kept meeting; Roman law governed"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Another coup: Odoacer’s coins showed Nepos, then eastern emperors"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Named later: Marcellinus’s Chronicle, the first known historical work to claim Rome fell in 476, late 510s"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Named later: Marcellinus’s words"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Named later: Marcellinus was an aide to the future emperor Justinian (Watts’s argument that the claim justified the invasion)"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Named later: the eastern invasion of Italy in 535"
+    },
+    {
+      "title": "J. B. Bury, History of the Later Roman Empire (1923), Vol. I, Chapter 12",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html",
+      "accessed": "2026-12-17",
+      "supports": "Named later: Bury, ‘No Empire fell in A.D. 476’"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Named later: Watts argues the fall of Rome emerged as a way to justify an eastern invasion"
+    },
+    {
+      "title": "J. B. Bury, History of the Later Roman Empire (1923), Vol. I, Chapter 12",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html",
+      "accessed": "2026-12-17",
+      "supports": "Named later: Bury’s book published in 1923"
+    },
+    {
+      "title": "The Fall of Rome: a dialogue between Bryan Ward-Perkins and Peter Heather (part two)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom_2/",
+      "accessed": "2026-12-17",
+      "supports": "Transformed?: a wave of interest in the late Roman period since the 1970s"
+    },
+    {
+      "title": "The Fall of Rome: a dialogue between Bryan Ward-Perkins and Peter Heather (part one)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom/",
+      "accessed": "2026-12-17",
+      "supports": "Transformed?: recent scholarship argues the West was transformed, not fallen"
+    },
+    {
+      "title": "The Fall of Rome: a dialogue between Bryan Ward-Perkins and Peter Heather (part one)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom/",
+      "accessed": "2026-12-17",
+      "supports": "Transformed?: Goffart’s aphorism"
+    },
+    {
+      "title": "The Fall of Rome: a dialogue between Bryan Ward-Perkins and Peter Heather (part one)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom/",
+      "accessed": "2026-12-17",
+      "supports": "Or fell: Ward-Perkins and Heather are Oxford colleagues whose books were published in 2005"
+    },
+    {
+      "title": "The Fall of Rome: a dialogue between Bryan Ward-Perkins and Peter Heather (part one)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom/",
+      "accessed": "2026-12-17",
+      "supports": "Or fell: Heather, fought to extinction over 70 years"
+    },
+    {
+      "title": "The Fall of Rome: a dialogue between Bryan Ward-Perkins and Peter Heather (part two)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom_2/",
+      "accessed": "2026-12-17",
+      "supports": "Or fell: Ward-Perkins’s background mainly in archaeology"
+    },
+    {
+      "title": "A Return to Pre-History? (excerpt from The Fall of Rome by Bryan Ward-Perkins)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/10/a_return_to_pre/",
+      "accessed": "2026-12-17",
+      "supports": "Or fell: the potter’s wheel disappeared from Britain for almost 300 years"
+    },
+    {
+      "title": "The Fall of Rome: a dialogue between Bryan Ward-Perkins and Peter Heather (part two)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom_2/",
+      "accessed": "2026-12-17",
+      "supports": "Or fell: mere transformation view ‘not only wrong, but also dangerous’"
+    },
+    {
+      "title": "The Fall of Rome: a dialogue between Bryan Ward-Perkins and Peter Heather (part two)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom_2/",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: a return to ‘prehistoric’ levels of material comfort (Ward-Perkins)"
+    },
+    {
+      "title": "The End of Complexity (excerpt from The Fall of Rome by Bryan Ward-Perkins)",
+      "publisher": "OUPblog, Oxford University Press",
+      "url": "https://blog.oup.com/2005/09/the_end_of_comp/",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: everyday goods for ordinary buyers vanished in the post-Roman West"
+    },
+    {
+      "title": "Rome Didn’t Fall When You Think It Did. Here’s Why That Fabricated History Still Matters Today (Edward J. Watts)",
+      "publisher": "TIME",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/",
+      "accessed": "2026-12-17",
+      "supports": "Related: senators inscribed their names on renovated Colosseum seats"
+    },
+    {
+      "title": "Gold Solidus of Romulus Augustulus, Mediolanum, 475–476 (1944.100.54897)",
+      "publisher": "American Numismatic Society",
+      "url": "https://numismatics.org/collection/1944.100.54897",
+      "accessed": "2026-12-17",
+      "supports": "Image: the solidus of Romulus Augustulus, Mediolanum, 475–476"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Rome didn’t fall when you think it did (Edward J. Watts, TIME)",
+      "url": "https://time.com/6101964/fabricated-fall-rome-lessons-history/"
+    },
+    {
+      "kind": "read",
+      "title": "Ward-Perkins and Heather debate the fall of Rome (OUPblog)",
+      "url": "https://blog.oup.com/2005/12/the_fall_of_rom/"
+    },
+    {
+      "kind": "read",
+      "title": "Bury on Odoacer and the events of 476 (1923)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/12*.html#4"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000330.jpg",
+    "render": "original",
+    "description": "A gold solidus of Romulus Augustulus, struck at Mediolanum (Milan) in 475–476: the young emperor’s helmeted, armoured bust, facing, with his name around the edge.",
+    "creator": "American Numismatic Society (photograph by Alan Roche); coin issued under Romulus Augustulus",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Romulus_Augustulus.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Gold_Solidus_of_Romulus_Augustulus.jpg",
+    "license": "CC0 on Wikimedia Commons; the ANS record marks the image Public Domain Mark (No Copyright, United States)",
+    "credit": "Alan Roche / American Numismatic Society, 1944.100.54897, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "e83125718aab33058990d714e2b51778e5906fe6d77b228a205ebd9a54ca02ec",
+    "width": 2000,
+    "height": 1943,
+    "bytes": 1301106
+  },
+  "drawing": {
+    "file": "MD000330-drawing.svg",
+    "description": "A crown riding a dotted arc from a small walled city to a domed city: the imperial insignia sent east to Constantinople. Labelled SENT EAST."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

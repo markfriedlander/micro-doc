@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 122H190"/>
+    <path d="M20 122V52H58V122M14 52H64L58 38H20Z"/>
+    <path d="M27 86V70A12 12 0 0 1 51 70V86ZM23 86H55"/>
+    <circle cx="39" cy="70" r="4"/>
+    <path d="M32 86V83A7 7 0 0 1 46 83V86"/>
+    <path d="M65 70A13 12 0 0 1 91 70Q86.7 66 82.3 70Q78 66 73.7 70Q69.3 66 65 70Z"/>
+    <path d="M78 68V97M78 58V55"/>
+    <circle cx="85" cy="81" r="4.500"/>
+    <path d="M78 97L82 92M80 122L82 92Q85 87 89 92L91 122"/>
+    <path d="M92 74A13 12 0 0 1 118 74Q113.7 70 109.3 74Q105 70 100.7 74Q96.3 70 92 74Z"/>
+    <path d="M105 72V101M105 62V59"/>
+    <circle cx="112" cy="85" r="4.500"/>
+    <path d="M105 101L109 96M107 122L109 96Q112 91 116 96L118 122"/>
+    <path d="M119 68A13 12 0 0 1 145 68Q140.7 64 136.3 68Q132 64 127.7 68Q123.3 64 119 68Z"/>
+    <path d="M132 66V95M132 56V53"/>
+    <circle cx="139" cy="79" r="4.500"/>
+    <path d="M132 95L136 90M134 122L136 90Q139 85 143 90L145 122"/>
+    <path d="M146 73A13 12 0 0 1 172 73Q167.7 69 163.3 73Q159 69 154.7 73Q150.3 69 146 73Z"/>
+    <path d="M159 71V100M159 61V58"/>
+    <circle cx="166" cy="84" r="4.500"/>
+    <path d="M159 100L163 95M161 122L163 95Q166 90 170 95L172 122"/>
+    <g stroke-width="0.800">
+      <path d="M76 20L73 29M92 34L89 43M108 16L105 25M122 36L119 45M138 22L135 31M152 38L149 47M168 18L165 27M184 34L181 43M182 58L179 67M92 50L89 59M146 50L143 59"/>
+    </g>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">THE LONGEST LINE</text>
+</svg>

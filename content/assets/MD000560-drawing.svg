@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 52h42l-8 40H12zM60 48h40l-8 40H52zM106 54h38l-8 40H98zM150 50h38v40h-46z"/>
+    <path d="M17 72c4-14 8-14 12 0s8 14 12 0"/>
+    <path d="M61 68l2.500-9 4 18 4-18 4 18 4-18 4 18 3-9"/>
+    <path d="M108 81v-7h6v-7h6v-5h6v9h6v-6"/>
+    <path d="M152 71c8-3 20-3 30 0"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">CUT AND JOINED</text>
+</svg>

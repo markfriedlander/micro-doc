@@ -1,0 +1,313 @@
+{
+  "id": "MD000356",
+  "format": 2,
+  "subject": {
+    "title": "Thucydides – History of the Peloponnesian War",
+    "canon_ref": "canon.txt:371"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "begun 431 BCE",
+    "kind": "created",
+    "start": -431,
+    "end": null,
+    "approximate": false,
+    "era": "BCE"
+  },
+  "headline": "Thucydides caught the plague, and took notes.",
+  "turn": "Why record a plague the physicians couldn’t yet treat?",
+  "body": "Thucydides began his *History of the Peloponnesian War*, he says, the moment war broke out between Athens and Sparta. In its second summer, plague struck Athens. Thucydides caught it and survived. He wrote down its symptoms, he said, so it might be recognized “if it should ever break out again.”",
+  "story": [
+    {
+      "label": "Behind the walls",
+      "text": "Spartan armies are laying waste the farmland of Attica, and country people have crowded into Athens, lodged in the hot season in stifling cabins.\n\nThe plague appears first in the port, Piraeus. Physicians die in the greatest numbers, since they visit the sick most often. Prayers at the temples do no good. Thucydides leaves the causes to others. He will “simply set down its nature.”"
+    },
+    {
+      "label": "Never twice",
+      "text": "He had it himself, and he watched it in others. Heat in the head, red eyes, a bloody throat and tongue. An inner burning so fierce the sick could not bear linen; some plunged into the rain-tanks. Fatal cases mostly ended on the seventh or eighth day.\n\nThe sick found most compassion, he noticed, from those who had recovered. The same man was never attacked twice, never at least fatally."
+    },
+    {
+      "label": "Still unnamed",
+      "text": "Doctors still argue over what it was. In 2006, researchers reported typhoid DNA in teeth from a mass grave in Athens, dated to about 430 BCE, though the disease’s quick onset fits typhoid poorly.\n\nIn 2024 the physician Philip Mackowiak argued instead for smallpox, while calling the evidence not perfect. His key clue was the blistering rash Thucydides described."
+    }
+  ],
+  "meaning": "Thucydides wrote, he said, not to win applause but for readers who want exact knowledge of the past to help interpret a future that will resemble it: “a possession for all time.” One way to read his plague notes: that aim, in miniature.",
+  "closing": "What would you write down now for someone facing the same thing centuries later?",
+  "related": [
+    {
+      "id": "MD000302",
+      "why": "Medea was first staged in Athens in 431 BCE, the year this war began."
+    },
+    {
+      "id": "MD000320",
+      "why": "Aristophanes’ Frogs, in 405 BCE, asks how Athens can be saved, the year before its final defeat."
+    },
+    {
+      "id": "MD000338",
+      "why": "Herodotus's Histories, the other great Greek history, is in the library too."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read the History (Crawley translation, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/7142"
+    },
+    {
+      "kind": "read",
+      "title": "Plague of Athens: cause remains a mystery (NIH Record)",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and date: he began writing the moment the war broke out"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Body / date: Sparta invaded; the war began in 431 BCE"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body: the plague came in the war’s second summer, after its first year ended"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Turn: physicians at first were of no service, not knowing how to treat it"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Behind the walls: Attica laid waste; the plague begins"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Behind the walls: country people retreated behind the city walls"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and Never twice: to be recognized if it broke out again; he had it himself"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Body: a survivor, he described it"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Behind the walls: leaves the causes to others; will simply set down its nature"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Behind the walls: physicians died in greatest numbers, visiting the sick most often"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Behind the walls: supplications in the temples futile"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Behind the walls: it arrived first in the port"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Behind the walls: lodged in the hot season in stifling cabins"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Never twice: headache, inflamed eyes and throat"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Never twice: aversion to clothing; desire to be in water"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Never twice: bloody throat and tongue"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Never twice: could not bear even linen"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Never twice: some plunged into the rain-tanks"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Never twice: fatal cases mostly ended on the seventh or eighth day"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Never twice: compassion from the recovered; never attacked twice, never fatally"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Never twice: survivors developed immunity"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Still unnamed: no diagnosis yet"
+    },
+    {
+      "title": "Ancient Athenian Plague Proves to Be Typhoid",
+      "publisher": "Scientific American (David Biello, 2006)",
+      "url": "https://www.scientificamerican.com/article/ancient-athenian-plague-p/",
+      "accessed": "2026-12-19",
+      "supports": "Still unnamed: typhoid DNA from teeth"
+    },
+    {
+      "title": "Ancient Athenian Plague Proves to Be Typhoid",
+      "publisher": "Scientific American (David Biello, 2006)",
+      "url": "https://www.scientificamerican.com/article/ancient-athenian-plague-p/",
+      "accessed": "2026-12-19",
+      "supports": "Still unnamed: a mass grave in Athens"
+    },
+    {
+      "title": "Ancient Athenian Plague Proves to Be Typhoid",
+      "publisher": "Scientific American (David Biello, 2006)",
+      "url": "https://www.scientificamerican.com/article/ancient-athenian-plague-p/",
+      "accessed": "2026-12-19",
+      "supports": "Still unnamed: vases dated to about 430 BC"
+    },
+    {
+      "title": "Ancient Athenian Plague Proves to Be Typhoid",
+      "publisher": "Scientific American (David Biello, 2006)",
+      "url": "https://www.scientificamerican.com/article/ancient-athenian-plague-p/",
+      "accessed": "2026-12-19",
+      "supports": "Still unnamed: the quick onset does not match typhoid"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Still unnamed: Mackowiak favours smallpox, evidence not perfect"
+    },
+    {
+      "title": "Plague of Athens: Cause Remains a Mystery (NIH Record, 2024; Internet Archive copy)",
+      "publisher": "NIH Record, National Institutes of Health",
+      "url": "https://web.archive.org/web/2024/https://nihrecord.nih.gov/2024/03/29/plague-athens-cause-remains-mystery",
+      "accessed": "2026-12-19",
+      "supports": "Still unnamed: the key clue is the blistering rash"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: useful to those wanting exact knowledge of the past to interpret a future that will resemble it"
+    },
+    {
+      "title": "The History of the Peloponnesian War, by Thucydides, translated by Richard Crawley",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: not for applause but a possession for all time"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000356.jpg",
+    "render": "original",
+    "description": "Marble portrait head of Thucydides, bearded, with short curly hair: a copy, probably late Hellenistic, of a lost Greek portrait, in the Royal Ontario Museum, Toronto. Background removed by the photographer.",
+    "creator": "Unknown sculptor; photograph by Wikimedia Commons user Captmondo (2005)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Thucydides-bust-cutout_ROM.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Thucydides-bust-cutout_ROM.jpg",
+    "license": "Public domain (released by the photographer, PD-self)",
+    "credit": "Photo: Captmondo, public domain, via Wikimedia Commons; Royal Ontario Museum",
+    "accessed": "2026-12-19",
+    "modifications": "None: the original file as uploaded (998 × 1735).",
+    "restrictions": null,
+    "sha256": "4885a9181465df4a19594c63e2c3986e4096655fcc66690bd46c2c983d1044a2",
+    "width": 998,
+    "height": 1735,
+    "bytes": 710154
+  },
+  "drawing": {
+    "file": "MD000356-drawing.svg",
+    "description": "An open scroll with lines of careful writing, a few marks set apart in the margin, and a dot like a full stop: a record kept for later readers."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

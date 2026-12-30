@@ -1,0 +1,264 @@
+{
+  "id": "MD000754",
+  "subject": {
+    "title": "Brexit Referendum (2016)",
+    "canon_ref": "canon.txt:1062"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "2016",
+    "kind": "event",
+    "start": 2016,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The question took three drafts. It ended at sixteen words.",
+  "turn": "It asked whether. It did not ask how.",
+  "body": "On 23 June 2016 the United Kingdom voted to leave the European Union, by 51.9 percent to 48.1. England and Wales chose Leave; Scotland and Northern Ireland chose Remain. Even the wording had been argued over, because an early version seemed to some to lean one way.",
+  "story": [
+    {
+      "label": "Three drafts",
+      "text": "In 2013 a draft asked whether the UK “should be” an EU member. Tests found some did not know it already was. The Electoral Commission offered two fixes: say “remain,” or name both choices.\n\nThe 2015 bill used the first. Answered Yes or No, it named one side, and Yes meant no change. Some felt it leaned. After tests, the Commission asked for the second. The government agreed within minutes."
+    },
+    {
+      "label": "The reasons",
+      "text": "That day Lord Ashcroft’s poll asked 12,369 people who had voted for their main reason.\n\nFor 49 percent of Leave voters it was the principle that decisions about the UK should be taken in the UK; for 33 percent, control over immigration and borders. For 43 percent of Remain voters it was the risk to the economy, jobs and prices; for 31 percent, keeping “the best of both worlds.”"
+    },
+    {
+      "label": "The open word",
+      "text": "What would “leave” mean? The fact-checkers at Full Fact found that key figures on both sides had said it meant leaving the EU’s single market; a few Leave campaigners seemed to suggest otherwise. The customs union was rarely mentioned.\n\nThe UK left the EU on 31 January 2020. It left the single market and customs union that December, four and a half years after the vote."
+    }
+  ],
+  "closing": "How would you word a question so that the losing side trusts the answer?",
+  "related": [
+    {
+      "id": "MD000143",
+      "why": "Another way to let citizens decide: ancient Athens drew lots."
+    },
+    {
+      "id": "MD000562",
+      "why": "A vote campaigners ran themselves, after an official referendum was refused."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the United Kingdom voted, and why (Lord Ashcroft Polls)",
+      "url": "https://lordashcroftpolls.com/2016/06/how-the-united-kingdom-voted-and-why/"
+    },
+    {
+      "kind": "read",
+      "title": "What was promised before the referendum? (Full Fact)",
+      "url": "https://fullfact.org/europe/what-was-promised-about-customs-union-referendum/"
+    },
+    {
+      "kind": "see",
+      "title": "A sample of the 2016 ballot paper (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_EU_Referendum_Ballot_Paper.jpg"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "EU Referendum Results",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/politics/eu_referendum/results",
+      "accessed": "2026-12-28",
+      "supports": "Body: the result, 51.9 to 48.1 percent"
+    },
+    {
+      "title": "EU Referendum Results",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/politics/eu_referendum/results",
+      "accessed": "2026-12-28",
+      "supports": "Body: the exact shares"
+    },
+    {
+      "title": "EU Referendum Results",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/politics/eu_referendum/results",
+      "accessed": "2026-12-28",
+      "supports": "Body: Northern Ireland chose Remain"
+    },
+    {
+      "title": "The European Union Referendum (Date of Referendum etc.) Regulations 2016",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/uksi/2016/278/made",
+      "accessed": "2026-12-28",
+      "supports": "Body: 23 June 2016"
+    },
+    {
+      "title": "European Union Referendum Act 2015, section 1",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/36/section/1",
+      "accessed": "2026-12-28",
+      "supports": "Headline: the sixteen-word question"
+    },
+    {
+      "title": "European Union Referendum Act 2015, section 1",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/36/section/1",
+      "accessed": "2026-12-28",
+      "supports": "Turn: the only two answers offered"
+    },
+    {
+      "title": "Some British voters do not know they are in EU, says electoral commission",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/world/uk/some-british-voters-do-not-know-they-are-in-eu-says-electoral-commission-1.1577172",
+      "accessed": "2026-12-28",
+      "supports": "Headline and Three drafts: the 2013 draft, “should be”"
+    },
+    {
+      "title": "Some British voters do not know they are in EU, says electoral commission",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/world/uk/some-british-voters-do-not-know-they-are-in-eu-says-electoral-commission-1.1577172",
+      "accessed": "2026-12-28",
+      "supports": "Three drafts: some did not know"
+    },
+    {
+      "title": "Some British voters do not know they are in EU, says electoral commission",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/world/uk/some-british-voters-do-not-know-they-are-in-eu-says-electoral-commission-1.1577172",
+      "accessed": "2026-12-28",
+      "supports": "Three drafts: the first fix, “remain”"
+    },
+    {
+      "title": "Electoral Commission recommends change to EU Referendum question",
+      "publisher": "Electoral Commission, via Wired-Gov",
+      "url": "https://www.wired-gov.net/wg/news.nsf/print/Electoral+Commission+recommends+change+to+EU+Referendum+question+02092015160500",
+      "accessed": "2026-12-28",
+      "supports": "Three drafts: two fixes offered in 2013; the 2015 bill used the first, and the Commission then asked for the second"
+    },
+    {
+      "title": "Electoral Commission recommends change to EU Referendum question",
+      "publisher": "Electoral Commission, via Wired-Gov",
+      "url": "https://www.wired-gov.net/wg/news.nsf/print/Electoral+Commission+recommends+change+to+EU+Referendum+question+02092015160500",
+      "accessed": "2026-12-28",
+      "supports": "Headline and Three drafts: the second draft, answered Yes or No"
+    },
+    {
+      "title": "Electoral Commission recommends change to EU Referendum question",
+      "publisher": "Electoral Commission, via Wired-Gov",
+      "url": "https://www.wired-gov.net/wg/news.nsf/print/Electoral+Commission+recommends+change+to+EU+Referendum+question+02092015160500",
+      "accessed": "2026-12-28",
+      "supports": "Body and Three drafts: why some felt it leaned"
+    },
+    {
+      "title": "Electoral Commission recommends change to EU Referendum question",
+      "publisher": "Electoral Commission, via Wired-Gov",
+      "url": "https://www.wired-gov.net/wg/news.nsf/print/Electoral+Commission+recommends+change+to+EU+Referendum+question+02092015160500",
+      "accessed": "2026-12-28",
+      "supports": "Body and Three drafts: understood, but felt by some to be unbalanced"
+    },
+    {
+      "title": "Electoral Commission recommends change to EU Referendum question",
+      "publisher": "Electoral Commission, via Wired-Gov",
+      "url": "https://www.wired-gov.net/wg/news.nsf/print/Electoral+Commission+recommends+change+to+EU+Referendum+question+02092015160500",
+      "accessed": "2026-12-28",
+      "supports": "Three drafts: both choices in full"
+    },
+    {
+      "title": "David Cameron agrees to change wording in EU referendum",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/world/uk/david-cameron-agrees-to-change-wording-in-eu-referendum-1.2336699",
+      "accessed": "2026-12-28",
+      "supports": "Three drafts: agreed within minutes"
+    },
+    {
+      "title": "How the United Kingdom voted on Thursday… and why",
+      "publisher": "Lord Ashcroft Polls",
+      "url": "https://lordashcroftpolls.com/2016/06/how-the-united-kingdom-voted-and-why/",
+      "accessed": "2026-12-28",
+      "supports": "Body and The reasons: a poll of 12,369 people who had voted"
+    },
+    {
+      "title": "How the United Kingdom voted on Thursday… and why",
+      "publisher": "Lord Ashcroft Polls",
+      "url": "https://lordashcroftpolls.com/2016/06/how-the-united-kingdom-voted-and-why/",
+      "accessed": "2026-12-28",
+      "supports": "The reasons: Leave, 49 percent"
+    },
+    {
+      "title": "How the United Kingdom voted on Thursday… and why",
+      "publisher": "Lord Ashcroft Polls",
+      "url": "https://lordashcroftpolls.com/2016/06/how-the-united-kingdom-voted-and-why/",
+      "accessed": "2026-12-28",
+      "supports": "The reasons: Leave, a third"
+    },
+    {
+      "title": "How the United Kingdom voted on Thursday… and why",
+      "publisher": "Lord Ashcroft Polls",
+      "url": "https://lordashcroftpolls.com/2016/06/how-the-united-kingdom-voted-and-why/",
+      "accessed": "2026-12-28",
+      "supports": "The reasons: Remain, 43 percent"
+    },
+    {
+      "title": "How the United Kingdom voted on Thursday… and why",
+      "publisher": "Lord Ashcroft Polls",
+      "url": "https://lordashcroftpolls.com/2016/06/how-the-united-kingdom-voted-and-why/",
+      "accessed": "2026-12-28",
+      "supports": "The reasons: Remain, 31 percent"
+    },
+    {
+      "title": "What was promised about the customs union before the referendum?",
+      "publisher": "Full Fact",
+      "url": "https://fullfact.org/europe/what-was-promised-about-customs-union-referendum/",
+      "accessed": "2026-12-28",
+      "supports": "The open word: key figures on both sides, and the customs union"
+    },
+    {
+      "title": "What was promised about the customs union before the referendum?",
+      "publisher": "Full Fact",
+      "url": "https://fullfact.org/europe/what-was-promised-about-customs-union-referendum/",
+      "accessed": "2026-12-28",
+      "supports": "The open word: some Leave campaigners seemed to suggest otherwise"
+    },
+    {
+      "title": "When did the UK leave the EU?",
+      "publisher": "UK in a Changing Europe",
+      "url": "https://ukandeu.ac.uk/the-facts/when-did-the-uk-leave-the-eu/",
+      "accessed": "2026-12-28",
+      "supports": "The open word: 31 January 2020"
+    },
+    {
+      "title": "Four years after divisive Brexit vote, UK formally leaves the EU",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2020/12/31/four-years-after-brexit-vote-uk-departs-eus-orbit",
+      "accessed": "2026-12-28",
+      "supports": "The open word: the single market and customs union, 31 December 2020"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000754.jpg",
+    "render": "original",
+    "description": "A polling station sign with an arrow, on a pavement beside a brick wall and pink flowers, on the morning of the referendum, 23 June 2016.",
+    "creator": "Ungry Young Man (Flickr)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Brexit_(27240041144).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Brexit_%2827240041144%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Ungry Young Man, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 3264 × 2448 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "4da2a30e8c73bdbd7d31b25faad0689ef54a98853ae3e1522212257223c4ac61",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 1015281
+  },
+  "drawing": {
+    "file": "MD000754-drawing.svg",
+    "description": "A pair of scales standing exactly level. In each pan is a small voting slip with one empty box, the two slips alike. Labelled TWO BOXES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

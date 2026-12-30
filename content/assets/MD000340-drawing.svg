@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 30H186M14 110H186"/>
+    <path d="M24 42H94V98H24zM106 42H176V98H106z"/>
+    <path d="M100 30V110" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M22 35h6M38 35h6M54 35h6M70 35h6M86 35h6M110 35h6M126 35h6M142 35h6M158 35h6M174 35h6" stroke-width="1"/>
+    <path d="M22 105h6M38 105h6M54 105h6M70 105h6M86 105h6M110 105h6M126 105h6M142 105h6M158 105h6M174 105h6" stroke-width="1"/>
+    <path d="M59 92V70"/>
+    <path d="M59 66c-3-3-3-7 0-12c3 5 3 9 0 12z"/>
+    <path d="M110 82H172"/>
+    <path d="M131 82a10 10 0 0 1 20 0"/>
+    <path d="M141 66v-4M130 70l-3-3M152 70l3-3" stroke-width="1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE CUT</text>
+</svg>

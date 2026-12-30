@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 96h168"/>
+    <circle cx="74" cy="34" r="6"/>
+    <path d="M74 40l-2 26M72 66l-8 14-8 16M72 66l14 8 2 -10M73 48l-14-12M73 48l16-8"/>
+    <circle cx="128" cy="36" r="6"/>
+    <path d="M128 42l2 24M130 66l-4 15 2 15M130 66l12 12 8 2M129 50l-16 6M129 50l12-14"/>
+    <path d="M50 30c-4 4-4 10 0 14M152 28c4 4 4 10 0 14" stroke-width="1"/>
+    <path d="M96 22l2-6M104 22l-2-6M100 20v-7" stroke-width="1"/>
+    <path d="M100 132c-8-6-14-10-14-15a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 5-6 9-14 15z" stroke-width="1" stroke-dasharray="2 2.5"/>
+    <path d="M100 113l-3 6 5 3-3 6" stroke-width="1"/>
+  </g>
+  <text x="100" y="146" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HEY YA!</text>
+</svg>

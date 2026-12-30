@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 120H180"/>
+    <path d="M44 82H104V104C104 110 100 113 94 113H54C48 113 44 110 44 104Z"/>
+    <path d="M40 82H108M44 90H37V97H44M104 90H111V97H104"/>
+    <path d="M52 113l-5 7M96 113l5 7"/>
+    <path d="M64 120c-4-3 1-5 0-6M74 120c-5-3 2-5 0-6M84 120c-4-3 1-5 0-6" stroke-width="1"/>
+    <path d="M58 76C50 62 72 54 66 42C62 32 84 24 128 26" stroke-width="0.900"/>
+    <path d="M64 76C56 63 78 56 72 45C68 36 88 30 128 32" stroke-width="0.900"/>
+    <path d="M70 76C62 64 84 58 78 48C75 41 92 36 128 38" stroke-width="0.900"/>
+    <path d="M76 76C69 66 90 60 84 51C82 46 96 42 128 44" stroke-width="0.900"/>
+    <path d="M82 76C76 68 95 63 90 54C89 51 100 48 128 50" stroke-width="0.900"/>
+    <ellipse cx="96" cy="39" rx="3.200" ry="2.400" fill="currentColor" transform="rotate(-20 96 39)"/><path d="M99 38V20"/>
+    <ellipse cx="112" cy="44" rx="3.200" ry="2.400" fill="currentColor" transform="rotate(-20 112 44)"/><path d="M115 43V24"/>
+    <ellipse cx="75" cy="60" rx="3.200" ry="2.400" fill="currentColor" transform="rotate(-20 75 60)"/><path d="M78 59V44"/>
+    <path d="M145 118C135 116 134 104 142 100C146 97 143 92 147 89C151 86 158 88 159 93C160 98 157 101 160 105C164 112 155 120 145 118Z"/>
+    <circle cx="150" cy="100" r="3.200"/>
+    <path d="M144 110l8 2M153 88L163 50M157 89L166 51M162 50L165 39L171 41L167 51Z"/>
+    <path d="M148 111L163 50" stroke-width="0.800"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TATA’S KITCHEN</text>
+</svg>

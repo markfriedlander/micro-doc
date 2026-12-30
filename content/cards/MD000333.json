@@ -1,0 +1,399 @@
+{
+  "id": "MD000333",
+  "subject": {
+    "title": "The Hadith (Islam)",
+    "canon_ref": "canon.txt:1143"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": null,
+  "format": 2,
+  "headline": "A hadith comes with a chain: who heard it from whom.",
+  "turn": "How could scholars tell Muhammad’s words from forgeries?",
+  "body": "Hadith are reports of Muhammad’s sayings and practice. Muslims hold them second only to the Qur’an as a source for law, ritual and belief. Because forgeries spread early, scholars judged reports by their *isnad*, the chain of people who passed them on, and weighed the people in it.",
+  "story": [
+    {
+      "label": "The problem",
+      "text": "*Hadith* means a report, a saying or a tradition. For Muslims, the reports of what Muhammad said and did guide law, ritual and creed, second only to the Qur’an.\n\nBut the Qur’an had been memorized and written down by many before his death. Many reports were known to only one or two of his Companions, and forgery, Britannica notes, was rampant."
+    },
+    {
+      "label": "Name your men",
+      "text": "In his collection, Muslim ibn al-Hajjaj (d. 875) quotes the scholar Ibn Sirin. At first, he says, people did not ask about chains of narration. Then, “when the Fitnah occurred, they said: ‘Name for us your men.’”\n\nBy Islam’s second century a hadith’s characteristic form was the isnad, the chain of narrators in order, followed by the *matn*, the text."
+    },
+    {
+      "label": "The first hadith",
+      "text": "Al-Bukhari’s collection opens with one. Its chain runs back toward Muhammad: al-Humaydi heard it from Sufyan, who had it from Yahya ibn Sa’id al-Ansari, from Muhammad ibn Ibrahim al-Taymi, from Alqama ibn Waqqas, who heard Umar ibn al-Khattab speak from the pulpit.\n\nThen the text. Umar heard the Prophet say, in one translation: “The reward of deeds depends upon the intentions.”"
+    },
+    {
+      "label": "One strand",
+      "text": "Al-Tirmidhi (d. 892) graded this hadith *hasan sahih* and added a striking note. Malik ibn Anas, Sufyan al-Thawri and other leading scholars all narrated it from Yahya ibn Sa’id. Yet “we do not know of it except” through Yahya.\n\nHowever widely it spread afterward, by his account it came through one man. The scholar Abd al-Rahman ibn Mahdi said it belonged “in every chapter.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000333-b4.svg",
+        "description": "Schematic: a single vertical strand of four linked circles, the top of the chain as al-Bukhari gives it, from Umar through Alqama and Muhammad al-Taymi to Yahya. Below Yahya many lines fan out, as al-Tirmidhi describes later scholars narrating from him. Labelled ONE STRAND."
+      }
+    },
+    {
+      "label": "Weighing the men",
+      "text": "So scholars built a science of the transmitters. Biographical dictionaries recorded each narrator’s name, family, home, birth and death dates, teachers and students, and what peers judged of their reliability and memory.\n\nTerms in the chain itself could show whether one narrator had met the next. By the mid-9th century, long journeys in search of religious knowledge were a hallmark of the field."
+    },
+    {
+      "label": "The six books",
+      "text": "Al-Bukhari (d. 870) and Muslim were reputed to be among the strictest compilers. With four other collections, their books became what Sunni Muslims call “the six books,” generally considered the most reliable. Shi’i Muslims hold four other collections most authoritative.\n\nEven so, Britannica notes, the judgments of authenticity in these books are still “understood to be relative.”"
+    },
+    {
+      "label": "Historians’ doubts",
+      "text": "Western scholars since the late 19th century, Ignaz Goldziher (d. 1921) among the first, ask which reports truly go back to Muhammad. A radically skeptical minority says none do. Many accept the broad outline but test reports one by one.\n\nJonathan Brown, a Georgetown professor, argues that Muslim critics themselves flagged suspect reports as forged, and, citing Harald Motzki, that their method worked far better than Goldziher allowed."
+    }
+  ],
+  "meaning": "Muslims believe the sound hadith preserve the Prophet’s example. Historians argue over how many truly do. Either way, the isnad holds a striking idea: ask who carried a saying, man by man, as well as what it says.",
+  "closing": "Which of the things you believe could you trace back, name by name?",
+  "related": [
+    {
+      "id": "MD000147",
+      "why": "The hijra, Muhammad’s emigration to Medina; the first hadith in al-Bukhari weighs why people emigrate."
+    },
+    {
+      "id": "MD000163",
+      "why": "The Hebrew Bible, another scripture whose readers built a tradition of commentary and transmission around it."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Hadith, from transmission to the six books (Britannica)",
+      "url": "https://www.britannica.com/topic/Hadith"
+    },
+    {
+      "kind": "read",
+      "title": "The first hadith of al-Bukhari, with its full Arabic chain (Sunnah.com)",
+      "url": "https://sunnah.com/bukhari:1"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The problem: the sayings or traditions of Muhammad, revered by Muslims as a major source of law and guidance"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The problem: second only to the Qur'an for law, ritual and creed"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "The problem: the word means report, saying or tradition"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The problem: unlike the Qur'an, memorized and written down by many before his death, many reports known to only one or two Companions; forgery rampant"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The problem: forged hadith exist, as Muslim and non-Muslim scholars agree"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "Cover and Meaning: Sunni critics scrutinized both a report's chain and its content"
+    },
+    {
+      "title": "Sahih Muslim, Introduction 27 (Ibn Sirin on the isnad)",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/muslim/introduction/26",
+      "accessed": "2026-12-17",
+      "supports": "Name your men: Ibn Sirin, quoted in Muslim's Introduction, on the start of asking for chains"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Name your men: by the second century, the characteristic form isnad then matn"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Name your men and The six books: Muslim ibn al-Hajjaj died 875; al-Bukhari died 870"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: it is hadith 1 of book 1 of al-Bukhari"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: the isnad, al-Humaydi from Sufyan from Yahya ibn Sa'id al-Ansari (Arabic text)"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: the isnad, Sufyan (Arabic text)"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: the isnad, Alqama ibn Waqqas al-Laythi (Arabic text)"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: the isnad, Umar ibn al-Khattab (Arabic text)"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: the isnad continues, Yahya ibn Sa'id al-Ansari (Arabic text)"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: the isnad continues, Muhammad ibn Ibrahim al-Taymi heard Alqama ibn Waqqas (Arabic text)"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: Alqama heard Umar ibn al-Khattab on the pulpit (Arabic text)"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: the matn, narrated by Umar, on the reward of deeds and intentions"
+    },
+    {
+      "title": "Sahih al-Bukhari 1 (Book of Revelation, hadith 1), Arabic and English",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "accessed": "2026-12-17",
+      "supports": "The first hadith: the matn in the Sunnah.com English"
+    },
+    {
+      "title": "Jami` at-Tirmidhi 1647, with al-Tirmidhi's note",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/tirmidhi:1647",
+      "accessed": "2026-12-17",
+      "supports": "One thread: al-Tirmidhi grades it Hasan Sahih; Malik, Sufyan al-Thawri and others narrated it from Yahya"
+    },
+    {
+      "title": "Jami` at-Tirmidhi 1647, with al-Tirmidhi's note",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/tirmidhi:1647",
+      "accessed": "2026-12-17",
+      "supports": "One thread: known only through Yahya; Ibn Mahdi would put it in every chapter"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "One strand: al-Tirmidhi died 892"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Weighing the men: the science of transmitters"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Weighing the men: biographical dictionaries record name, genealogy, provenance, birth and death dates"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Weighing the men: teachers and students listed"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Weighing the men: peers' judgments of reliability and memory"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Weighing the men: terms in the isnad could show direct contact"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Weighing the men: journeys in search of religious knowledge a hallmark by the mid-9th century"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "The six books: the six books, generally considered most reliable for Sunnis"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "The six books: Shi'is hold four other collections most authoritative"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "The six books: judgments of authenticity understood to be relative"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: Western study from the late 19th century, with Muir"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: Goldziher's systematic study"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: a radically skeptical minority"
+    },
+    {
+      "title": "Hadith",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: many accept the broad outline but evaluate each report"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: Brown is a Georgetown professor"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: Western scholars point to suspect reports; Muslim critics themselves judged these forged"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: Muslim critics themselves judged suspicious reports forged"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: al-Bukhari also used content to expose unreliability"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "Historians' doubts: Motzki and others on the classical method"
+    },
+    {
+      "title": "Blind Spots: The Origins of the Western Method of Critiquing Hadith (Jonathan A. C. Brown)",
+      "publisher": "Yaqeen Institute",
+      "url": "https://yaqeeninstitute.org/read/paper/blind-spots-the-origins-of-the-western-method-of-critiquing-hadith",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: the Muslim view that reports from the Prophet are treated as genuine unless there is strong objection"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000333.jpg",
+    "render": "original",
+    "description": "The opening page of a manuscript of al-Bukhari’s Sahih, described on Wikimedia Commons as about 1400 and containing an ijazah. Read from the page: line after line of names joined by “akhbarana” (“informed us”), the chain through which this copy was handed down, reaching Muhammad ibn Isma’il al-Bukhari near the foot, where the first chapter, on how revelation began, starts.",
+    "creator": "Unknown scribe (text by Muhammad ibn Isma’il al-Bukhari)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Manuscript_of_Sahih_Bukhari_containing_an_Ijazah.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Manuscript_of_Sahih_Bukhari_containing_an_Ijazah.jpg",
+    "license": "CC0 1.0 (Public Domain Dedication), as marked on Wikimedia Commons",
+    "credit": "Princeton University Library, Islamic Manuscripts (dpul.princeton.edu, z029p7338), via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "None; kept at the 831 × 1052 px offered (the largest available on Commons).",
+    "restrictions": null,
+    "sha256": "f38dcfa3eaf05bb641c9bc6f5a92563f0d2ce0ffb6cb85c8e81b3129d6ff2eab",
+    "width": 831,
+    "height": 1052,
+    "bytes": 346683
+  },
+  "drawing": {
+    "file": "MD000333-drawing.svg",
+    "description": "A chain of five interlocking links running from left to right into a short block of text lines: the isnad leading to the matn. Labelled ISNAD."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

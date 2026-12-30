@@ -1,0 +1,335 @@
+{
+  "id": "MD000818",
+  "subject": {
+    "title": "India Gains Independence (1947)",
+    "canon_ref": "canon.txt:1030 48.\tIndia Gains Independence (1947)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1947",
+    "kind": "event",
+    "start": 1947,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "India was free two days before its new border was published.",
+  "turn": "Which country did people think they were in?",
+  "body": "On 15 August 1947, British India became two independent countries, India and Pakistan. The line between them was already drawn. It was kept back until 17 August, so for two days people near it could not be sure which country they were in.",
+  "story": [
+    {
+      "label": "Midnight",
+      "text": "On 14 August 1947 Jawaharlal Nehru, a leader of the Indian National Congress, tells the assembly: “At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom.” The old pledge, he says, is being kept, “not wholly or in full measure, but very substantially”.\n\nMohandas Gandhi isn’t there. He is in Calcutta, a city torn by riots, and he spends Independence Day fasting."
+    },
+    {
+      "label": "Two claims",
+      "text": "The Congress, secular by creed and mostly Hindu, had sought a free India. The Muslim League, led by Muhammad Ali Jinnah and claiming to speak for the region’s Muslims, had campaigned for a state of their own: Pakistan. The British wanted to leave quickly.\n\nWho is to blame for the split is still argued over. In the Punjab, no line could neatly part Hindus, Muslims and Sikhs.",
+      "picture": {
+        "kind": "image",
+        "license": "Public domain (U.S. government work)",
+        "accessed": "2026-12-29",
+        "restrictions": null,
+        "file": "MD000818-b2.jpg",
+        "description": "U.S. State Department map of May 1946, headed India: Pakistan Proposals. Shading marks the Muslim League’s demand and the Congress party’s proposal, in the northwest and in Bengal and Assam.",
+        "creator": "U.S. Department of State, Division of Map Intelligence and Cartography",
+        "source_page": "https://commons.wikimedia.org/wiki/File:India_Pakistan_Proposals_-_DPLA_-_66fd4d7e7716c3e92ca40417aa01d1c8.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/India_Pakistan_Proposals_-_DPLA_-_66fd4d7e7716c3e92ca40417aa01d1c8.jpg",
+        "credit": "U.S. Department of State, 1946; National Archives (NAID 159080999)",
+        "modifications": "Downscaled from 5616 × 5247 to 2000 px on the long edge with sips. No crop.",
+        "sha256": "c29162e7eb51d6fddadb029c46e09ce71d8c1ca815462a3d150495b5ab03b7f1",
+        "width": 2000,
+        "height": 1868,
+        "bytes": 808957
+      }
+    },
+    {
+      "label": "Five weeks",
+      "text": "The line went to Cyril Radcliffe, a barrister who had never been to India. Arriving on 8 July, he was told to finish by 15 August. He protested. The viceroy Mountbatten, Nehru and Jinnah stood firm.\n\nHe handed it in on 12 August. Mountbatten held it back, to avoid spoiling the joy, he said. The historian Lucy Chester finds another motive in the minutes: not looking responsible for what followed."
+    },
+    {
+      "label": "The wrong flag",
+      "text": "In Ulpur, a village in Bengal, they raised India’s flag on the 15th. “We distributed sweets and sang patriotic songs,” Tripti Sircar remembered in old age. On the 18th the newspapers came. Ulpur was in Pakistan.\n\nIn the town of Behrampore, Muslim League volunteers had marched behind a band with Pakistan’s green flag. Behrampore was in India."
+    },
+    {
+      "label": "The road",
+      "text": "Massacres drove Hindus and Sikhs out of Pakistan and Muslims out of India. The historians Ian Talbot and Gurharpal Singh estimate 15 million displaced, and nearly 100,000 women kidnapped, on both sides.\n\nNobody knows how many died. Talbot and Singh cite figures from 200,000 to two million. A 2008 study put losses in the Punjab alone at 2.3 to 3.2 million, by death or unrecorded migration."
+    }
+  ],
+  "closing": "What would you want to be told before a line was drawn through your home?",
+  "related": [
+    {
+      "id": "MD000272",
+      "why": "The other country born that week, and the student pamphlet that named it."
+    },
+    {
+      "id": "MD000624",
+      "why": "A novel whose hero is born at the midnight Nehru spoke of."
+    },
+    {
+      "id": "MD000647",
+      "why": "Another line ruled by a British officer through someone else’s land."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, turn and body: two days without published borders"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Headline and body: people did not know which country they were in"
+    },
+    {
+      "title": "Indian Independence Act 1947",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/enacted",
+      "accessed": "2026-12-29",
+      "supports": "Body: two countries from 15 August 1947"
+    },
+    {
+      "title": "Jawaharlal Nehru: A Tryst with Destiny, 14 August 1947",
+      "publisher": "Fordham University, Internet Modern History Sourcebook",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1947nehru1.asp",
+      "accessed": "2026-12-29",
+      "supports": "Midnight: Nehru’s words"
+    },
+    {
+      "title": "Jawaharlal Nehru: A Tryst with Destiny, 14 August 1947",
+      "publisher": "Fordham University, Internet Modern History Sourcebook",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1947nehru1.asp",
+      "accessed": "2026-12-29",
+      "supports": "Midnight: the pledge kept “very substantially”"
+    },
+    {
+      "title": "Beliaghata, Kolkata",
+      "publisher": "Gandhi Heritage Portal",
+      "url": "https://gandhiheritageportal.org/gandhi_heritage_site/writeup/MjA=",
+      "accessed": "2026-12-29",
+      "supports": "Midnight: Gandhi fasted"
+    },
+    {
+      "title": "Beliaghata, Kolkata",
+      "publisher": "Gandhi Heritage Portal",
+      "url": "https://gandhiheritageportal.org/gandhi_heritage_site/writeup/MjA=",
+      "accessed": "2026-12-29",
+      "supports": "Midnight: Gandhi was in Calcutta, amid violence"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Two claims: Congress"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Two claims: the Muslim League"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Two claims: the British wanted to leave quickly"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Two claims: no clean line in the Punjab"
+    },
+    {
+      "title": "The Partition of India (Ian Talbot and Gurharpal Singh, 2009), excerpt",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97805216/72566/excerpt/9780521672566_excerpt.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Two claims: blame is still argued over; Talbot and Singh’s view"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Five weeks: Radcliffe had never been to India"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Five weeks: a barrister"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Five weeks: Mountbatten was viceroy"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Five weeks: he arrived on 8 July"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Five weeks: he protested; the three leaders stood firm"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Five weeks: submitted 12 August; asked to delay"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Five weeks: Mountbatten’s public reason"
+    },
+    {
+      "title": "The 1947 Partition: Drawing the Indo-Pakistani Boundary (Lucy Chester, 2002)",
+      "publisher": "American Diplomacy, University of North Carolina",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/",
+      "accessed": "2026-12-29",
+      "supports": "Five weeks: Chester’s reading of the minutes"
+    },
+    {
+      "title": "How a Line on a Map Broke, Cut Through Bengal 74 Years Ago (PTI, 2021)",
+      "publisher": "Outlook India",
+      "url": "https://www.outlookindia.com/national/how-a-line-on-a-map-broke-cut-through-bengal-74-years-ago-news-391881",
+      "accessed": "2026-12-29",
+      "supports": "The wrong flag: Ulpur on 15 August, as Tripti Sircar remembered it"
+    },
+    {
+      "title": "How a Line on a Map Broke, Cut Through Bengal 74 Years Ago (PTI, 2021)",
+      "publisher": "Outlook India",
+      "url": "https://www.outlookindia.com/national/how-a-line-on-a-map-broke-cut-through-bengal-74-years-ago-news-391881",
+      "accessed": "2026-12-29",
+      "supports": "The wrong flag: the award made public on 17 August, read on 18 August; Ulpur"
+    },
+    {
+      "title": "How a Line on a Map Broke, Cut Through Bengal 74 Years Ago (PTI, 2021)",
+      "publisher": "Outlook India",
+      "url": "https://www.outlookindia.com/national/how-a-line-on-a-map-broke-cut-through-bengal-74-years-ago-news-391881",
+      "accessed": "2026-12-29",
+      "supports": "The wrong flag: Ulpur went to Pakistan"
+    },
+    {
+      "title": "How a Line on a Map Broke, Cut Through Bengal 74 Years Ago (PTI, 2021)",
+      "publisher": "Outlook India",
+      "url": "https://www.outlookindia.com/national/how-a-line-on-a-map-broke-cut-through-bengal-74-years-ago-news-391881",
+      "accessed": "2026-12-29",
+      "supports": "The wrong flag: Behrampore, 14 August"
+    },
+    {
+      "title": "How a Line on a Map Broke, Cut Through Bengal 74 Years Ago (PTI, 2021)",
+      "publisher": "Outlook India",
+      "url": "https://www.outlookindia.com/national/how-a-line-on-a-map-broke-cut-through-bengal-74-years-ago-news-391881",
+      "accessed": "2026-12-29",
+      "supports": "The wrong flag: Behrampore’s district went to India"
+    },
+    {
+      "title": "The Partition of India (Ian Talbot and Gurharpal Singh, 2009), excerpt",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97805216/72566/excerpt/9780521672566_excerpt.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The road: flight in both directions"
+    },
+    {
+      "title": "The Partition of India (Ian Talbot and Gurharpal Singh, 2009), excerpt",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97805216/72566/excerpt/9780521672566_excerpt.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The road: about 15 million displaced"
+    },
+    {
+      "title": "The Partition of India (Ian Talbot and Gurharpal Singh, 2009), excerpt",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97805216/72566/excerpt/9780521672566_excerpt.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The road: Talbot and Singh’s range of deaths"
+    },
+    {
+      "title": "The Partition of India (Ian Talbot and Gurharpal Singh, 2009), excerpt",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97805216/72566/excerpt/9780521672566_excerpt.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The road: women kidnapped"
+    },
+    {
+      "title": "The demographic impact of Partition in the Punjab in 1947 (K. Hill, W. Seltzer, J. Leaning, S. J. Malik and S. S. Russell, Population Studies, 2008), abstract",
+      "publisher": "PubMed, U.S. National Library of Medicine",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18587692&rettype=abstract&retmode=text",
+      "accessed": "2026-12-29",
+      "supports": "The road: the 2008 estimate, for the Punjab only, of deaths and unrecorded migration together"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Drawing the Indo-Pakistani Boundary (Lucy Chester)",
+      "url": "https://americandiplomacy.web.unc.edu/2002/02/the-1947-partition-drawing-the-indo-pakistani-boundary/"
+    },
+    {
+      "kind": "read",
+      "title": "How a line on a map cut through Bengal: Tripti Sircar’s memories (Outlook India)",
+      "url": "https://www.outlookindia.com/national/how-a-line-on-a-map-broke-cut-through-bengal-74-years-ago-news-391881"
+    },
+    {
+      "kind": "see",
+      "title": "The Punjab line on a British map of 1948: the provisional border in blue, the final one in red (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Map_of_the_partition_boundaries_in_the_Punjab,_Research_Dept.,_F.O.,_September,_1948.jpg"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000818.jpg",
+    "render": "original",
+    "description": "Night view from the International Space Station, 2015. The India–Pakistan border shows as a thin winding orange line of security lights. Karachi glows at lower left; the horizon curves above.",
+    "creator": "NASA, ISS Crew Earth Observations (ISS045-E-27869, 23 September 2015)",
+    "source_page": "https://eol.jsc.nasa.gov/Collections/EarthObservatory/articles/IndiaPakistanBorderatNight.htm",
+    "file_url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS045/ISS045-E-27869.JPG",
+    "license": "Public domain (NASA)",
+    "credit": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 4928 × 3280 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "77c88c8008d38a276b571f8944c34e325e1f27867ba0532731bc73585a94761c",
+    "width": 2000,
+    "height": 1331,
+    "bytes": 565818
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000818-drawing.svg",
+    "description": "A sealed envelope lying across a dashed, winding border line, so that the middle of the line is hidden inside it. Labelled HELD BACK."
+  }
+}

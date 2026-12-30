@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 12h84l12 12v100H52z"/>
+    <path d="M136 12v12h12"/>
+    <path d="M64 28h58M64 36h70M64 108h70M64 116h44" stroke-width="1"/>
+    <path d="M80 72c0-10 9-14 20-14 7 0 12 1 15 4l4-5 2 7c3 2 4 4 5 7l4 1v7l-5 1c-2 3-5 5-9 5v6h-5v-5H92v5h-5v-7c-5-2-7-6-7-12z"/>
+    <path d="M80 70c-4 0-6-3-4-5s4 0 3 2" stroke-width="1"/>
+    <path d="M129 73v3" stroke-width="1"/>
+    <circle cx="120" cy="69" r="1" fill="currentColor" stroke="none"/>
+    <path d="M70 76c-2-18 14-28 36-28 20 0 34 9 33 25-1 17-16 26-36 26-19 0-34-8-32-26"/>
+    <path d="M160 62c0-5 3-8 7-8s7 3 7 7c0 5-7 5-7 12"/>
+    <circle cx="167" cy="79" r="1.2" fill="currentColor" stroke="none"/>
+    <path d="M139 72l16-3" stroke-width="1"/>
+  </g>
+  <text x="100" y="141" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOT PIGS</text>
+</svg>

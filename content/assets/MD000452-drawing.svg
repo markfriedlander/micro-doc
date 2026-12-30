@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 30l86-16 86 16M18 30h164"/>
+    <path d="M18 116h164"/>
+    <path d="M26 48h28v24H26zM62 48h28v24H62zM26 80h28v24H26z"/>
+    <path d="M32 66h16l-2 3H34zM40 66V54l6 9h-6"/>
+    <path d="M68 66h16l-2 3H70zM76 66V54l6 9h-6"/>
+    <path d="M32 98h16l-2 3H34zM40 98V86l6 9h-6"/>
+    <g stroke-dasharray="3 3" stroke-width="1.2">
+      <path d="M110 48h28v24h-28zM146 48h28v24h-28zM110 80h28v24h-28zM146 80h28v24h-28z"/>
+    </g>
+    <path d="M62 80h28v24H62z" stroke-dasharray="3 3" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">ABSENCES</text>
+</svg>

@@ -1,0 +1,274 @@
+{
+  "id": "MD000603",
+  "subject": {
+    "title": "Mr. Smith Goes to Washington (1939)",
+    "canon_ref": "canon.txt:491"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1939",
+    "kind": "released",
+    "start": 1939,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The Senate wouldn’t let Frank Capra film in its chamber.",
+  "turn": "So he built his own. Then the senators came to see it.",
+  "body": "In *Mr. Smith Goes to Washington* (1939), an idealistic scoutmaster, played by James Stewart, is sent to fill an empty Senate seat and finds corruption there. Frank Capra shot the Senate scenes in a replica of its chamber. Some real senators were not amused, but audiences made it a hit.",
+  "story": [
+    {
+      "label": "The copy",
+      "text": "Refused the real chamber, Capra has one built on a Hollywood sound stage. The art director Lionel Banks and a huge team of craftsmen recreate it, and a Los Angeles furniture firm, Angelus, makes a full set of senators’ desks.\n\nCapra called the result “a deep well, open only at the top.” To film the floor, the rostrum and the galleries, his crew ran several cameras at once."
+    },
+    {
+      "label": "The premiere",
+      "text": "October 17, 1939. Constitution Hall, Washington. In the audience, the Senate’s own historians say, sit 45 senators and 250 House members.\n\nMost of the senators, they say, took it with good humor. The film scholar Robert Sklar calls the response in Congress “decidedly negative.” The majority leader, Alben Barkley, called the film “silly and stupid” and said it made the Senate look like “a bunch of crooks.”"
+    },
+    {
+      "label": "The cable",
+      "text": "Europe was at war. On November 12 the American ambassador in London, Joseph P. Kennedy, cabled Will Hays, head of the film industry’s association. To show this film abroad, as if such things could happen in the Senate, was “nothing short of criminal.”\n\nHarry Cohn of Columbia Pictures and Capra wired back with praise from the American press. Their film’s theme, they told him, was “true Americanism.”"
+    },
+    {
+      "label": "The prop desk",
+      "text": "In 1961 Otto Preminger came to film *Advise and Consent*. The chamber was still off limits, so he took Capra’s set out of storage and used that.\n\nThe desks occasionally come up for sale. In 2004 one was given to the Senate, which keeps it in its own collection. You can tell it from a real one: the writing top is false, and there is no inkwell."
+    }
+  ],
+  "closing": "Why might the Senate want a desk from a film its own leader called “silly and stupid”?",
+  "related": [
+    {
+      "id": "MD000510",
+      "why": "Capra and Stewart again, seven years later, with a film that audiences took far longer to find."
+    },
+    {
+      "id": "MD000049",
+      "why": "The four pages that set up the real Senate."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Hollywood on the Hill",
+      "publisher": "U.S. Senate Historical Office",
+      "url": "https://www.senate.gov/artandhistory/senate-stories/hollywood-on-the-hill.htm",
+      "accessed": "2026-12-27",
+      "supports": "Headline and The copy: refused the chamber, Capra built a replica on a sound stage"
+    },
+    {
+      "title": "Hollywood on the Hill",
+      "publisher": "U.S. Senate Historical Office",
+      "url": "https://www.senate.gov/artandhistory/senate-stories/hollywood-on-the-hill.htm",
+      "accessed": "2026-12-27",
+      "supports": "The prop desk: the chamber was still off limits in 1961"
+    },
+    {
+      "title": "Hollywood on the Hill",
+      "publisher": "U.S. Senate Historical Office",
+      "url": "https://www.senate.gov/artandhistory/senate-stories/hollywood-on-the-hill.htm",
+      "accessed": "2026-12-27",
+      "supports": "The prop desk: Preminger reused Capra’s set"
+    },
+    {
+      "title": "Hollywood on the Hill",
+      "publisher": "U.S. Senate Historical Office",
+      "url": "https://www.senate.gov/artandhistory/senate-stories/hollywood-on-the-hill.htm",
+      "accessed": "2026-12-27",
+      "supports": "The prop desk: 1961, Advise and Consent"
+    },
+    {
+      "title": "Desk, Senate (Movie Prop)",
+      "publisher": "U.S. Senate, Office of Senate Curator",
+      "url": "https://www.senate.gov/art-artifacts/decorative-art/furniture/65_00103_000.htm",
+      "accessed": "2026-12-27",
+      "supports": "The copy: a full set of desks by Angelus of Los Angeles"
+    },
+    {
+      "title": "Desk, Senate (Movie Prop)",
+      "publisher": "U.S. Senate, Office of Senate Curator",
+      "url": "https://www.senate.gov/art-artifacts/decorative-art/furniture/65_00103_000.htm",
+      "accessed": "2026-12-27",
+      "supports": "The prop desk: sold occasionally; one given to the Senate in 2004"
+    },
+    {
+      "title": "Desk, Senate (Movie Prop)",
+      "publisher": "U.S. Senate, Office of Senate Curator",
+      "url": "https://www.senate.gov/art-artifacts/decorative-art/furniture/65_00103_000.htm",
+      "accessed": "2026-12-27",
+      "supports": "The prop desk: how to tell it from a real one"
+    },
+    {
+      "title": "“Mr. Smith” Comes to Washington",
+      "publisher": "U.S. Senate Historical Office",
+      "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/mr-smith-comes-to-washington.htm",
+      "accessed": "2026-12-27",
+      "supports": "The premiere: date, place, 45 senators and 250 House members"
+    },
+    {
+      "title": "“Mr. Smith” Comes to Washington",
+      "publisher": "U.S. Senate Historical Office",
+      "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/mr-smith-comes-to-washington.htm",
+      "accessed": "2026-12-27",
+      "supports": "Turn and The premiere: most took it with good humor"
+    },
+    {
+      "title": "“Mr. Smith” Comes to Washington",
+      "publisher": "U.S. Senate Historical Office",
+      "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/mr-smith-comes-to-washington.htm",
+      "accessed": "2026-12-27",
+      "supports": "Body, The premiere and closing: several not amused; Barkley’s words"
+    },
+    {
+      "title": "“Mr. Smith” Comes to Washington",
+      "publisher": "U.S. Senate Historical Office",
+      "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/mr-smith-comes-to-washington.htm",
+      "accessed": "2026-12-27",
+      "supports": "Body: a hit"
+    },
+    {
+      "title": "Mr. Smith Goes to Washington (essay by Robert Sklar)",
+      "publisher": "Library of Congress, National Film Preservation Board",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/mr_smith.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: a scoutmaster sent to fill an empty Senate seat"
+    },
+    {
+      "title": "Mr. Smith Goes to Washington (essay by Robert Sklar)",
+      "publisher": "Library of Congress, National Film Preservation Board",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/mr_smith.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: corruption in the Senate"
+    },
+    {
+      "title": "Mr. Smith Goes to Washington (essay by Robert Sklar)",
+      "publisher": "Library of Congress, National Film Preservation Board",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/mr_smith.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The premiere: the response in Congress"
+    },
+    {
+      "title": "Mr. Smith Goes to Washington (essay by Robert Sklar)",
+      "publisher": "Library of Congress, National Film Preservation Board",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/mr_smith.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The premiere: Sklar, a film scholar"
+    },
+    {
+      "title": "Behind the Camera: Mr. Smith Goes to Washington",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/133569/behind-the-camera",
+      "accessed": "2026-12-27",
+      "supports": "The copy: Lionel Banks and a team of craftsmen"
+    },
+    {
+      "title": "Behind the Camera: Mr. Smith Goes to Washington",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/133569/behind-the-camera",
+      "accessed": "2026-12-27",
+      "supports": "The copy: Capra’s deep well"
+    },
+    {
+      "title": "Behind the Camera: Mr. Smith Goes to Washington",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/133569/behind-the-camera",
+      "accessed": "2026-12-27",
+      "supports": "The copy: several cameras at once"
+    },
+    {
+      "title": "“Mr. Smith Goes to Washington”: Ambassador Joseph P. Kennedy as Movie Critic",
+      "publisher": "U.S. National Archives, The Text Message",
+      "url": "https://text-message.blogs.archives.gov/2014/10/14/mr-smith-goes-to-washington-ambassador-joseph-p-kennedy-as-movie-critic",
+      "accessed": "2026-12-27",
+      "supports": "The cable: Europe at war since September 1939"
+    },
+    {
+      "title": "“Mr. Smith Goes to Washington”: Ambassador Joseph P. Kennedy as Movie Critic",
+      "publisher": "U.S. National Archives, The Text Message",
+      "url": "https://text-message.blogs.archives.gov/2014/10/14/mr-smith-goes-to-washington-ambassador-joseph-p-kennedy-as-movie-critic",
+      "accessed": "2026-12-27",
+      "supports": "The cable: the ambassador cables Will Hays"
+    },
+    {
+      "title": "“Mr. Smith Goes to Washington”: Ambassador Joseph P. Kennedy as Movie Critic",
+      "publisher": "U.S. National Archives, The Text Message",
+      "url": "https://text-message.blogs.archives.gov/2014/10/14/mr-smith-goes-to-washington-ambassador-joseph-p-kennedy-as-movie-critic",
+      "accessed": "2026-12-27",
+      "supports": "The cable: Hays’s position"
+    },
+    {
+      "title": "“Mr. Smith Goes to Washington”: Ambassador Joseph P. Kennedy as Movie Critic",
+      "publisher": "U.S. National Archives, The Text Message",
+      "url": "https://text-message.blogs.archives.gov/2014/10/14/mr-smith-goes-to-washington-ambassador-joseph-p-kennedy-as-movie-critic",
+      "accessed": "2026-12-27",
+      "supports": "The cable: the date"
+    },
+    {
+      "title": "“Mr. Smith Goes to Washington”: Ambassador Joseph P. Kennedy as Movie Critic",
+      "publisher": "U.S. National Archives, The Text Message",
+      "url": "https://text-message.blogs.archives.gov/2014/10/14/mr-smith-goes-to-washington-ambassador-joseph-p-kennedy-as-movie-critic",
+      "accessed": "2026-12-27",
+      "supports": "The cable: Kennedy’s words"
+    },
+    {
+      "title": "“Mr. Smith Goes to Washington”: Ambassador Joseph P. Kennedy as Movie Critic",
+      "publisher": "U.S. National Archives, The Text Message",
+      "url": "https://text-message.blogs.archives.gov/2014/10/14/mr-smith-goes-to-washington-ambassador-joseph-p-kennedy-as-movie-critic",
+      "accessed": "2026-12-27",
+      "supports": "The cable: Cohn and Capra reply"
+    },
+    {
+      "title": "“Mr. Smith Goes to Washington”: Ambassador Joseph P. Kennedy as Movie Critic",
+      "publisher": "U.S. National Archives, The Text Message",
+      "url": "https://text-message.blogs.archives.gov/2014/10/14/mr-smith-goes-to-washington-ambassador-joseph-p-kennedy-as-movie-critic",
+      "accessed": "2026-12-27",
+      "supports": "The cable: the American press quotations"
+    },
+    {
+      "title": "“Mr. Smith Goes to Washington”: Ambassador Joseph P. Kennedy as Movie Critic",
+      "publisher": "U.S. National Archives, The Text Message",
+      "url": "https://text-message.blogs.archives.gov/2014/10/14/mr-smith-goes-to-washington-ambassador-joseph-p-kennedy-as-movie-critic",
+      "accessed": "2026-12-27",
+      "supports": "The cable: true Americanism"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Senate’s page on its movie-prop desk",
+      "url": "https://www.senate.gov/art-artifacts/decorative-art/furniture/65_00103_000.htm"
+    },
+    {
+      "kind": "read",
+      "title": "After you’ve seen it: Robert Sklar’s essay (tells the ending)",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/mr_smith.pdf"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.senate.gov/art-artifacts/decorative-art/furniture/65_00103_000.htm",
+    "description": "The replica Senate desk made for the film’s set, now in the U.S. Senate Collection.",
+    "creator": "Angelus Furniture Manufacturing Company, about 1939",
+    "credit": "U.S. Senate Collection",
+    "accessed": "2026-12-27"
+  },
+  "drawing": {
+    "file": "MD000603-drawing.svg",
+    "description": "A film camera on a tripod faces a columned chamber front that is only scenery, held up from behind by a wooden brace and a sandbag."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

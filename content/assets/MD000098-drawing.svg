@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="45" y="94" width="40" height="6" rx="0.5" stroke-width="1"/>
+    <rect x="48" y="87.8" width="40" height="6" rx="0.5" stroke-width="1"/>
+    <rect x="45" y="81.6" width="40" height="6" rx="0.5" stroke-width="1"/>
+    <rect x="48" y="75.4" width="40" height="6" rx="0.5" stroke-width="1"/>
+    <rect x="45" y="69.2" width="40" height="6" rx="0.5" stroke-width="1"/>
+    <rect x="48" y="63" width="40" height="6" rx="0.5" stroke-width="1"/>
+    <rect x="45" y="56.8" width="40" height="6" rx="0.5" stroke-width="1"/>
+    
+    <rect x="46" y="32.6" width="40" height="24" rx="1"/>
+    <path d="M46 32.6L66 44.6L86 32.6" stroke-width="1"/>
+    <rect x="78" y="35.6" width="5" height="6" stroke-width="0.8"/>
+    <path d="M22 100H180" stroke-width="1"/>
+    <path d="M146 100V72"/>
+    <path d="M132 72V58Q132 48 146 48Q160 48 160 58V72Z"/>
+    <path d="M136 72V59Q136 52 146 52" stroke-width="0.8"/>
+    <path d="M160 64H170V67.5H160" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">UNSENT</text>
+</svg>

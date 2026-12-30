@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="58" cy="76" r="24"/><circle cx="58" cy="76" r="19" stroke-width="0.6"/><circle cx="58" cy="76" r="15" stroke-width="0.6"/><circle cx="58" cy="76" r="7" stroke-width="1"/><circle cx="58" cy="76" r="1.2" fill="currentColor" stroke="none"/>
+    <circle cx="142" cy="76" r="24"/><circle cx="142" cy="76" r="19" stroke-width="0.6"/><circle cx="142" cy="76" r="15" stroke-width="0.6"/><circle cx="142" cy="76" r="7" stroke-width="1"/><circle cx="142" cy="76" r="1.2" fill="currentColor" stroke="none"/>
+    <path d="M38 30h3.5 M43 30h3.5 M48 26h3.5 M53 28h3.5 M58 30h3.5 M63 32h3.5 M68 28h3.5 M73 30h3.5" stroke-width="2.2"/>
+    <path d="M122 30h3.5 M127 30h3.5 M132 26h3.5 M137 28h3.5 M142 30h3.5 M147 32h3.5 M152 28h3.5 M157 30h3.5" stroke-width="2.2"/>
+    <path d="M80 26Q100 14 118 26" stroke-width="0.9" stroke-dasharray="1.5 2.5"/>
+    <path d="M114 22l4 4-5 1" stroke-width="0.9"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">SAME RIFF</text>
+</svg>

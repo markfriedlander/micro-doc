@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 116V62h8v-6h8v6h8v-6h8v6h8v-6h8v6h8v-6h8v6h8v54"/>
+    <path d="M10 116h180"/>
+    <path d="M16 75.500h72M16 89h72M16 102.500h72" stroke-width="1"/>
+    <path d="M30 62v13.500M52 62v13.500M74 62v13.500M22 75.500v13.500M42 75.500v13.500M64 75.500v13.500M84 75.500v13.500M30 89v13.500M52 89v13.500M74 89v13.500M22 102.500v13.500M42 102.500v13.500M64 102.500v13.500M84 102.500v13.500" stroke-width="1"/>
+    <circle cx="44" cy="38" r="3"/>
+    <path d="M44 41v15M44 46l9-4"/>
+    <circle cx="68" cy="40" r="3"/>
+    <path d="M68 43v13M68 47l-5 4"/>
+    <path d="M92 104C118 102 128 84 146 70S186 52 184 74S150 104 104 112" stroke-dasharray="3 3"/>
+    <path d="M106 106l-7 6.500 8 3" stroke-width="1.200"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">URUK</text>
+</svg>

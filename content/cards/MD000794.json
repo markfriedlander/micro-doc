@@ -1,0 +1,190 @@
+{
+  "id": "MD000794",
+  "subject": {
+    "title": "Butch Cassidy and the Sundance Kid (1969)",
+    "canon_ref": "canon.txt:538"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1969",
+    "kind": "released",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "“John Wayne don’t run away,” the studio objected.",
+  "turn": "The real outlaws did. The film had to make that look right.",
+  "body": "*Butch Cassidy and the Sundance Kid* (1969) is a Western about two train robbers who run for it. As its writer, William Goldman, told it, MGM wanted the script if they’d stay and fight the posse instead. But they didn’t do that, he said. MGM didn’t care.",
+  "story": [
+    {
+      "label": "Those guys",
+      "text": "Fox bought it, for a record $400,000. That left Goldman’s problem. Westerns, he said, are “based on confrontations,” and he had to make it okay for heroes to do “something that wasn’t done.”\n\nSo the middle third is a chase, and you hardly see who’s chasing. The director, George Roy Hill, chose that, said his cinematographer. The posse was filmed from a great distance, with radios to coordinate it."
+    },
+    {
+      "label": "What he made up",
+      "text": "Pinkertons and sheriffs did hunt the real gang. The railroad magnate E. H. Harriman also had a special posse; its horses, good for a hundred miles a day, went by train. That one, it seems, never chased these two. By one account they heard about it, and left.\n\nGoldman wouldn’t change history to make them stay. He changed it so you’d see why they didn’t."
+    }
+  ],
+  "closing": "Watch for the posse. How much of it do you ever get to see?",
+  "related": [
+    {
+      "id": "MD000625",
+      "why": "A Western about a man who won’t run, with Gary Cooper, who “doesn’t run away” either, Goldman said."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "new-hollywood",
+      "name": "New Hollywood"
+    }
+  ],
+  "links": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "William Goldman Has No Secrets (interview, March 18, 2003)",
+      "publisher": "Writers Guild of America, west (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2004/http://www.wga.org/craft/interviews/goldman/goldmanlong.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline; Body: MGM’s objection"
+    },
+    {
+      "title": "William Goldman Has No Secrets (interview, March 18, 2003)",
+      "publisher": "Writers Guild of America, west (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2004/http://www.wga.org/craft/interviews/goldman/goldmanlong.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: the offer; “they didn’t do that”"
+    },
+    {
+      "title": "Butch Cassidy and the Sundance Kid (1969)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/afi-top-100/956/butch-cassidy-and-the-sundance-kid-1969",
+      "accessed": "2026-12-29",
+      "supports": "Body: two robbers pursued by a posse"
+    },
+    {
+      "title": "Butch Cassidy and the Sundance Kid (1969)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/afi-top-100/956/butch-cassidy-and-the-sundance-kid-1969",
+      "accessed": "2026-12-29",
+      "supports": "Those guys: Fox; $400,000; the record"
+    },
+    {
+      "title": "William Goldman Has No Secrets (interview, March 18, 2003)",
+      "publisher": "Writers Guild of America, west (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2004/http://www.wga.org/craft/interviews/goldman/goldmanlong.html",
+      "accessed": "2026-12-29",
+      "supports": "Those guys: confrontations; the middle third"
+    },
+    {
+      "title": "William Goldman Has No Secrets (interview, March 18, 2003)",
+      "publisher": "Writers Guild of America, west (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2004/http://www.wga.org/craft/interviews/goldman/goldmanlong.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn; Those guys: his problem"
+    },
+    {
+      "title": "Behind the Camera: Butch Cassidy and the Sundance Kid",
+      "publisher": "Turner Classic Movies (Rob Nixon)",
+      "url": "https://www.tcm.com/articles/220487/behind-the-camera-butch-cassidy-and-the-sundance-kid",
+      "accessed": "2026-12-29",
+      "supports": "Those guys: the director’s choice; distance; radios"
+    },
+    {
+      "title": "The Big Idea: Butch Cassidy and the Sundance Kid",
+      "publisher": "Turner Classic Movies (Rob Nixon)",
+      "url": "https://www.tcm.com/articles/220486/the-big-idea-butch-cassidy-and-the-sundance-kid",
+      "accessed": "2026-12-29",
+      "supports": "Those guys: the chase, and why"
+    },
+    {
+      "title": "Butch Cassidy and the Sundance Kid (transcript)",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/films/butch",
+      "accessed": "2026-12-29",
+      "supports": "What he made up: Pinkertons and sheriffs hunted the gang"
+    },
+    {
+      "title": "Butch Cassidy in Wyoming",
+      "publisher": "WyoHistory.org",
+      "url": "https://www.wyohistory.org/encyclopedia/butch-cassidy-wyoming",
+      "accessed": "2026-12-29",
+      "supports": "What he made up: Cassidy himself was hunted"
+    },
+    {
+      "title": "The Big Idea: Butch Cassidy and the Sundance Kid",
+      "publisher": "Turner Classic Movies (Rob Nixon)",
+      "url": "https://www.tcm.com/articles/220486/the-big-idea-butch-cassidy-and-the-sundance-kid",
+      "accessed": "2026-12-29",
+      "supports": "What he made up: the real posse; Harriman"
+    },
+    {
+      "title": "Butch Cassidy & Sundance Kid",
+      "publisher": "Wyoming Tales and Trails, quoting W. H. Park in George Kennan’s E. H. Harriman (1922)",
+      "url": "https://wyomingtalesandtrails.com/butch2.html",
+      "accessed": "2026-12-29",
+      "supports": "What he made up: the horses, moved by train"
+    },
+    {
+      "title": "The Big Idea: Butch Cassidy and the Sundance Kid",
+      "publisher": "Turner Classic Movies (Rob Nixon)",
+      "url": "https://www.tcm.com/articles/220486/the-big-idea-butch-cassidy-and-the-sundance-kid",
+      "accessed": "2026-12-29",
+      "supports": "What he made up: it never chased them; they left"
+    },
+    {
+      "title": "Butch Cassidy and the Sundance Kid (1969)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/afi-top-100/956/butch-cassidy-and-the-sundance-kid-1969",
+      "accessed": "2026-12-29",
+      "supports": "What he made up: they left before the pursuit"
+    },
+    {
+      "title": "Butch Cassidy and the Sundance Kid (transcript)",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/films/butch",
+      "accessed": "2026-12-29",
+      "supports": "What he made up: the railroad’s man-hunters"
+    },
+    {
+      "title": "William Goldman Has No Secrets (interview, March 18, 2003)",
+      "publisher": "Writers Guild of America, west (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2004/http://www.wga.org/craft/interviews/goldman/goldmanlong.html",
+      "accessed": "2026-12-29",
+      "supports": "Related: Gary Cooper"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://hub.catalogit.app/carbon-county-museum/folder/entry/2496a310-21d4-11ef-bb7d-131824c975fa",
+    "description": "A real posse: men and horses beside a railroad track on the Wyoming sagebrush, after the train robbery at Tipton in August 1900.",
+    "creator": null,
+    "source_page": "https://hub.catalogit.app/carbon-county-museum/folder/entry/2496a310-21d4-11ef-bb7d-131824c975fa",
+    "file_url": null,
+    "credit": "Carbon County Museum, object 1991.179.0001",
+    "accessed": "2026-12-29",
+    "modifications": null,
+    "restrictions": "Rights not stated by the museum; linked, not kept.",
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000794-drawing.svg",
+    "description": "Two men in hats, seen from behind, look over a ledge of rock. Far away across an empty plain, a few tiny riders come on under a trail of dust, below a line of mesas. Label: THOSE GUYS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

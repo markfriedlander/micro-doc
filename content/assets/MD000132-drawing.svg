@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 32L26 29L38 33L52 28L66 31L80 27L96 32L112 28L128 31L144 27L160 30L174 28L186 31"/>
+    <path d="M14 100H186"/>
+    <path d="M44 100V54a11 11 0 0 1 22 0V100"/>
+    <path d="M134 100V50a14 14 0 0 1 28 0V100"/>
+    <path d="M77.5 56v-2.5a2.5 2.5 0 0 1 5 0V56ZM89.5 48v-2.5a2.5 2.5 0 0 1 5 0V48ZM101.5 60v-2.5a2.5 2.5 0 0 1 5 0V60ZM111.5 50v-2.5a2.5 2.5 0 0 1 5 0V50ZM81.5 76v-2.5a2.5 2.5 0 0 1 5 0V76ZM95.5 82v-2.5a2.5 2.5 0 0 1 5 0V82ZM107.5 74v-2.5a2.5 2.5 0 0 1 5 0V74ZM167.5 58v-2.5a2.5 2.5 0 0 1 5 0V58ZM173.5 78v-2.5a2.5 2.5 0 0 1 5 0V78ZM23.5 62v-2.5a2.5 2.5 0 0 1 5 0V62ZM27.5 82v-2.5a2.5 2.5 0 0 1 5 0V82ZM115.5 88v-2.5a2.5 2.5 0 0 1 5 0V88ZM163.5 92v-2.5a2.5 2.5 0 0 1 5 0V92ZM69.5 40v-2.5a2.5 2.5 0 0 1 5 0V40Z" stroke-width="1"/>
+    <path d="M14 108H74Q86 108 88 100L92 92L100 88L96 84" stroke-width="1" stroke-dasharray="2 2.5"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">A PLACE TO STAY</text>
+</svg>

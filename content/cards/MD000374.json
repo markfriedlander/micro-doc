@@ -1,0 +1,298 @@
+{
+  "id": "MD000374",
+  "subject": {
+    "title": "Plato – Apology, Crito, Phaedo",
+    "canon_ref": "canon.txt:372 Plato – Apology, Crito, Phaedo"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "399 BCE",
+    "kind": "event",
+    "start": -399,
+    "end": null,
+    "approximate": false,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "Socrates’ friends offered him an escape. He refused.",
+  "turn": "Why would a man turn down an escape from a death sentence?",
+  "body": "Plato’s *Apology*, *Crito* and *Phaedo* follow Socrates from his trial in Athens in 399 BCE, on charges of corrupting the youth and not honouring the city’s gods, to his execution about a month later. Plato has him turn down chances to save himself, and gives his reasons.",
+  "story": [
+    {
+      "label": "The oracle",
+      "text": "Socrates tells the jury how it began. His friend Chaerephon asked the oracle at Delphi whether anyone was wiser than Socrates. No one, came the answer.\n\nSure he knew nothing, Socrates set out to refute it, questioning men with a reputation for wisdom. He made enemies of them. Plato’s translator Benjamin Jowett thought the story “very likely to have been invented.”"
+    },
+    {
+      "label": "The gadfly",
+      "text": "He would never alter his ways, Plato has him say, “not even if I have to die many times.” He was a gadfly God had attached to Athens, a great, sluggish horse that needed stirring. And “the unexamined life is not worth living.”\n\nThe vote was close. Had thirty votes gone the other way, he said, he would have been acquitted."
+    },
+    {
+      "label": "His due",
+      "text": "His accusers proposed death. Socrates proposed what he thought he deserved: maintenance in the Prytaneum, the reward of an Olympic victor.\n\nThen, at his friends’ urging, he offered a fine of thirty minae, six times his net worth by Xenophon’s account. The jury rejected it. Exile he might have proposed; he said he preferred death."
+    },
+    {
+      "label": "The open door",
+      "text": "Before dawn, near the end, his old friend Crito comes to the prison. The money is ready; there are friends in Thessaly.\n\nSocrates imagines the Laws of Athens replying. He had seventy years to leave if he disliked them, and he stayed. And it is never right, he says, to do wrong, or to return a wrong."
+    },
+    {
+      "label": "The last day",
+      "text": "The *Phaedo* is narrated by a friend who was there. Plato, he thinks, was ill. Socrates spends the day arguing that a true philosopher is “always pursuing death and dying.”\n\nThen he drinks the poison “quite readily and cheerfully.” His last words: “Crito, I owe a cock to Asclepius; will you remember to pay the debt?”"
+    }
+  ],
+  "meaning": "One reading: every refusal follows one rule, that it is never right to do wrong, even in return. Held that firmly, escape costs more than death. A caution from the Stanford Encyclopedia: all our information about Socrates is second-hand.",
+  "closing": "Jowett suggests the cock for Asclepius may thank the god for a recovery. From what?",
+  "related": [
+    {
+      "id": "MD0004",
+      "why": "More of Plato’s Socrates: the cave, and his picture of what education is."
+    },
+    {
+      "id": "MD000060",
+      "why": "Another philosopher awaiting execution, Boethius, finds consolation by talking with Philosophy."
+    },
+    {
+      "id": "MD000143",
+      "why": "The Athenian democracy, whose court tried and condemned him."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Socrates (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    },
+    {
+      "kind": "read",
+      "title": "Apology, translated by Benjamin Jowett (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm"
+    },
+    {
+      "kind": "see",
+      "title": "The Death of Socrates by Jacques Louis David, 1787 (The Met)",
+      "url": "https://www.metmuseum.org/art/collection/search/436105"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body: the indictment: corrupting the youth and not receiving the state's gods"
+    },
+    {
+      "title": "Socrates",
+      "publisher": "Stanford Encyclopedia of Philosophy (Debra Nails and Sean Monahan)",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "accessed": "2026-12-19",
+      "supports": "Body: spring and summer of 399, trial and execution"
+    },
+    {
+      "title": "Socrates",
+      "publisher": "Stanford Encyclopedia of Philosophy (Debra Nails and Sean Monahan)",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "accessed": "2026-12-19",
+      "supports": "Body: executed about a month after the trial; The open door: Crito a day or two before the end"
+    },
+    {
+      "title": "Socrates",
+      "publisher": "Stanford Encyclopedia of Philosophy (Debra Nails and Sean Monahan)",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "accessed": "2026-12-19",
+      "supports": "His due: a fine of thirty minae, six times his net worth per Xenophon; the jury rejected it"
+    },
+    {
+      "title": "Socrates",
+      "publisher": "Stanford Encyclopedia of Philosophy (Debra Nails and Sean Monahan)",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "accessed": "2026-12-19",
+      "supports": "The open door and meaning: never right to do wrong or to return a wrong"
+    },
+    {
+      "title": "Socrates",
+      "publisher": "Stanford Encyclopedia of Philosophy (Debra Nails and Sean Monahan)",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: all our information about him is second-hand"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: Chaerephon asked the oracle whether anyone was wiser; the answer was no"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: he knew he knew nothing and set out to refute the oracle (Jowett's introduction)"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: he questioned men with a reputation for wisdom and made enemies of them"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: he made enemies of them"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The oracle: Jowett thought the oracle story very likely invented"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The gadfly: he will never alter his ways, even if he has to die many times"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The gadfly: the gadfly attached to the state, a great and sluggish steed"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The gadfly: the unexamined life is not worth living"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The gadfly: thirty votes would have acquitted him"
+    },
+    {
+      "title": "Apology, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1656)",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "His due: the accusers proposed death; he proposed maintenance in the Prytaneum, the Olympic victor's reward"
+    },
+    {
+      "title": "Crito, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1657)",
+      "url": "https://www.gutenberg.org/files/1657/1657-h/1657-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "His due: he might have proposed exile but said he preferred death"
+    },
+    {
+      "title": "Crito, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1657)",
+      "url": "https://www.gutenberg.org/files/1657/1657-h/1657-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The open door: Crito visits before dawn; money provided; friends in Thessaly"
+    },
+    {
+      "title": "Crito, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1657)",
+      "url": "https://www.gutenberg.org/files/1657/1657-h/1657-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The open door: Crito, his aged friend, visits before dawn"
+    },
+    {
+      "title": "Crito, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1657)",
+      "url": "https://www.gutenberg.org/files/1657/1657-h/1657-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The open door: the Laws say he had seventy years to leave the city"
+    },
+    {
+      "title": "Phaedo, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1658)",
+      "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The last day: Plato was ill, according to Phaedo"
+    },
+    {
+      "title": "Phaedo, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1658)",
+      "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The last day: Phaedo, the narrator, calls Socrates his friend"
+    },
+    {
+      "title": "Phaedo, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1658)",
+      "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The last day: the true philosopher is always pursuing death and dying"
+    },
+    {
+      "title": "Phaedo, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1658)",
+      "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The last day: he drank the poison readily and cheerfully"
+    },
+    {
+      "title": "Phaedo, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1658)",
+      "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The last day: his last words"
+    },
+    {
+      "title": "Phaedo, by Plato, translated by Benjamin Jowett",
+      "publisher": "Project Gutenberg (EBook #1658)",
+      "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Closing: Jowett reads the cock for Asclepius as the customary offering in token of recovery"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000374.jpg",
+    "render": "original",
+    "description": "The Death of Socrates, painted by Jacques Louis David in 1787: Socrates sits up on his prison bed, reaching for the cup of hemlock and pointing upward, while his friends grieve around him. The Metropolitan Museum of Art, accession 31.45.",
+    "creator": "Jacques Louis David",
+    "source_page": "https://www.metmuseum.org/art/collection/search/436105",
+    "file_url": "https://images.metmuseum.org/CRDImages/ep/original/DP-13139-001.jpg",
+    "license": "Public domain; Met Open Access (CC0)",
+    "credit": "Jacques Louis David, The Death of Socrates (1787), The Metropolitan Museum of Art, Catharine Lorillard Wolfe Collection, Wolfe Fund, 1931; public domain (Met Open Access)",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 4000 × 2663 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "b5341a95fcc782cb97fac52fe0ee4bd71c162ecc7f377eb2804a2cc333a5e5ae",
+    "width": 2000,
+    "height": 1331,
+    "bytes": 351980
+  },
+  "drawing": {
+    "file": "MD000374-drawing.svg",
+    "description": "A prison doorway with its door swung open and light inside, and on the right a cup on a low table, with a dotted path that leads away from the open door to the cup."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

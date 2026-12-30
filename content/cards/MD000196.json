@@ -1,0 +1,202 @@
+{
+  "id": "MD000196",
+  "subject": {
+    "title": "12 Angry Men (1957)",
+    "canon_ref": "canon.txt:552"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1957",
+    "kind": "released",
+    "start": 1957,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A room that seems to shrink",
+  "turn": "The men arguing in it were filmed one chair at a time.",
+  "body": "In *12 Angry Men*, Sidney Lumet moves from wide-angle lenses toward longer ones as the deliberation wears on. He wanted the jury room to feel smaller. The change lets the walls press in quietly, until watching a man listen can feel as consequential as hearing him speak.",
+  "story": [
+    {
+      "label": "Chair by chair",
+      "text": "New York, 1956. Money is tight: $350,000, by Lumet’s account. Once a chair is lit, Lumet shoots nearly everything in it. The crew circles the room three times: for normal light, gathering rain clouds, the overhead lights.\n\nWhen Lee J. Cobb argues with Henry Fonda, Lumet remembered, their shots were made seven or eight days apart. How do you match one man’s anger to a reply from last week?"
+    },
+    {
+      "label": "Two plans",
+      "text": "By rehearsing. After two weeks of it, Lumet wrote, he had “a complete graph in my head” of each level of emotion.\n\nThe room had a plan too. As the lenses grew longer, the walls seemed to close in. The camera sank: above eye level for the first third of the film, at eye level for the second, below it for the last, until the ceiling began to show.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000196-b2.svg",
+        "description": "Three schematic views of a camera facing a man. It looks down from above his eye level, then straight at him, then up from below, where a line of ceiling appears over his head. Label: THE CAMERA SINKS."
+      }
+    }
+  ],
+  "meaning": "The last shot is outdoors, with the camera at its highest and the widest lens in the picture. After all that confinement, Lumet wrote, he wanted “to let us finally breathe.”",
+  "closing": "Pay attention to how much room each face has around it.",
+  "related": [
+    {
+      "id": "MD000143",
+      "why": "Ordinary citizens chosen to judge: Athenian juries and a 1950s jury room"
+    },
+    {
+      "id": "MD000104",
+      "why": "Lumet again, nineteen years later: this time one man does the yelling."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Filming 12 Angry Men on a Single Set, by its cameraman, Boris Kaufman (1956; tells the ending)",
+      "url": "https://theasc.com/articles/filming-12-angry-men"
+    },
+    {
+      "kind": "read",
+      "title": "How 12 Angry Men works, in 25 frames (BFI; tells the ending)",
+      "url": "https://www.bfi.org.uk/features/how-12-angry-men-works-25-frames"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "‘12 Angry Men’: with an excerpt from Sidney Lumet’s Making Movies",
+      "publisher": "Cinephilia & Beyond (excerpt from Sidney Lumet, Making Movies, 1995)",
+      "url": "https://cinephiliabeyond.org/12-angry-men-everlasting-testament-sidney-lumet-reginald-roses-filmmaking-prowess/",
+      "accessed": "2026-12-28",
+      "supports": "Body, Two plans: the room was meant to seem smaller, by way of longer lenses"
+    },
+    {
+      "title": "12 Angry Men, by Joanna E. Rapf",
+      "publisher": "Library of Congress, National Film Preservation Board",
+      "url": "https://lcweb2.loc.gov/static/programs/national-film-preservation-board/documents/12_angry_men.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Headline, body: the shrinking room (the same passage, cited to Making Movies, p. 81); Sidney Lumet directed"
+    },
+    {
+      "title": "How 12 Angry Men works – in 25 frames",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/features/how-12-angry-men-works-25-frames",
+      "accessed": "2026-12-28",
+      "supports": "Body: the film starts with a wide-angle lens"
+    },
+    {
+      "title": "How 12 Angry Men works – in 25 frames",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/features/how-12-angry-men-works-25-frames",
+      "accessed": "2026-12-28",
+      "supports": "Headline: by the later scenes the room seems to have closed in"
+    },
+    {
+      "title": "Filming 12 Angry Men On A Single Set, by Boris Kaufman, ASC",
+      "publisher": "American Cinematographer, Dec. 1956 (American Society of Cinematographers)",
+      "url": "https://theasc.com/articles/filming-12-angry-men",
+      "accessed": "2026-12-28",
+      "supports": "Chair by chair: photographed in New York, reported in December 1956"
+    },
+    {
+      "title": "‘12 Angry Men’: with an excerpt from Sidney Lumet’s Making Movies",
+      "publisher": "Cinephilia & Beyond (excerpt from Sidney Lumet, Making Movies, 1995)",
+      "url": "https://cinephiliabeyond.org/12-angry-men-everlasting-testament-sidney-lumet-reginald-roses-filmmaking-prowess/",
+      "accessed": "2026-12-29",
+      "supports": "Chair by chair: the money, by Lumet’s account"
+    },
+    {
+      "title": "‘12 Angry Men’: with an excerpt from Sidney Lumet’s Making Movies",
+      "publisher": "Cinephilia & Beyond (excerpt from Sidney Lumet, Making Movies, 1995)",
+      "url": "https://cinephiliabeyond.org/12-angry-men-everlasting-testament-sidney-lumet-reginald-roses-filmmaking-prowess/",
+      "accessed": "2026-12-28",
+      "supports": "Turn, Chair by chair: one chair at a time"
+    },
+    {
+      "title": "Preparation Was The Key To Sidney Lumet’s Filmmaking Style (quoting Making Movies)",
+      "publisher": "SlashFilm",
+      "url": "https://www.slashfilm.com/942078/preparation-was-the-key-to-sidney-lumets-filmmaking-style/",
+      "accessed": "2026-12-28",
+      "supports": "Chair by chair: three times around the room"
+    },
+    {
+      "title": "‘12 Angry Men’: with an excerpt from Sidney Lumet’s Making Movies",
+      "publisher": "Cinephilia & Beyond (excerpt from Sidney Lumet, Making Movies, 1995)",
+      "url": "https://cinephiliabeyond.org/12-angry-men-everlasting-testament-sidney-lumet-reginald-roses-filmmaking-prowess/",
+      "accessed": "2026-12-28",
+      "supports": "Chair by chair: Cobb and Fonda argue, filmed seven or eight days apart"
+    },
+    {
+      "title": "‘12 Angry Men’: with an excerpt from Sidney Lumet’s Making Movies",
+      "publisher": "Cinephilia & Beyond (excerpt from Sidney Lumet, Making Movies, 1995)",
+      "url": "https://cinephiliabeyond.org/12-angry-men-everlasting-testament-sidney-lumet-reginald-roses-filmmaking-prowess/",
+      "accessed": "2026-12-28",
+      "supports": "Chair by chair: matching the anger of a week before"
+    },
+    {
+      "title": "‘12 Angry Men’: with an excerpt from Sidney Lumet’s Making Movies",
+      "publisher": "Cinephilia & Beyond (excerpt from Sidney Lumet, Making Movies, 1995)",
+      "url": "https://cinephiliabeyond.org/12-angry-men-everlasting-testament-sidney-lumet-reginald-roses-filmmaking-prowess/",
+      "accessed": "2026-12-28",
+      "supports": "Two plans: two weeks of rehearsal and the graph"
+    },
+    {
+      "title": "12 Angry Men, by Joanna E. Rapf",
+      "publisher": "Library of Congress, National Film Preservation Board",
+      "url": "https://lcweb2.loc.gov/static/programs/national-film-preservation-board/documents/12_angry_men.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Two plans, and its picture: the three camera heights"
+    },
+    {
+      "title": "‘12 Angry Men’: with an excerpt from Sidney Lumet’s Making Movies",
+      "publisher": "Cinephilia & Beyond (excerpt from Sidney Lumet, Making Movies, 1995)",
+      "url": "https://cinephiliabeyond.org/12-angry-men-everlasting-testament-sidney-lumet-reginald-roses-filmmaking-prowess/",
+      "accessed": "2026-12-28",
+      "supports": "Two plans: walls and ceiling close in"
+    },
+    {
+      "title": "12 Angry Men, by Joanna E. Rapf",
+      "publisher": "Library of Congress, National Film Preservation Board",
+      "url": "https://lcweb2.loc.gov/static/programs/national-film-preservation-board/documents/12_angry_men.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the widest lens of the picture"
+    },
+    {
+      "title": "How 12 Angry Men works – in 25 frames",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/features/how-12-angry-men-works-25-frames",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the last shot is outdoors, widest and highest"
+    },
+    {
+      "title": "‘12 Angry Men’: with an excerpt from Sidney Lumet’s Making Movies",
+      "publisher": "Cinephilia & Beyond (excerpt from Sidney Lumet, Making Movies, 1995)",
+      "url": "https://cinephiliabeyond.org/12-angry-men-everlasting-testament-sidney-lumet-reginald-roses-filmmaking-prowess/",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the highest camera, and why"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:12_Angry_Men_(1957_film_poster).jpg",
+    "description": "1957 theatrical release poster for Sidney Lumet’s 12 Angry Men.",
+    "credit": "United Artists Corp.; scan via Heritage Auctions and Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000196-drawing.svg",
+    "description": "A jury table seen through three increasingly tight frames."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

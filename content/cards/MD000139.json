@@ -1,0 +1,234 @@
+{
+  "id": "MD000139",
+  "format": 2,
+  "subject": {
+    "title": "Grand Canyon",
+    "canon_ref": "canon.txt:917"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": null,
+  "headline": "A billion years gone",
+  "turn": "Where would you look for a missing billion years?",
+  "body": "The Grand Canyon displays deep time, but also missing time. At the Great Unconformity, flat Tapeats Sandstone, about 508 million years old, sits directly on vertical layers of Vishnu Schist, about 1.75 billion years old. Roughly 1.2 billion years of record are missing between them.",
+  "story": [
+    {
+      "label": "The open book",
+      "text": "August 18, 1869, nearly three months into a river journey. The bacon has spoiled. Musty flour, dried apples and coffee are left, for about nine days.\n\nWhile his men haul the boats past bad water, John Wesley Powell, who has lost his right arm, climbs past layers of rock. “The book is open,” says his published journal, “and I can read as I run.” But he can’t forget the food."
+    },
+    {
+      "label": "The leaning shelf",
+      "text": "The book’s gap isn’t the same everywhere. In some stretches Powell found another set of rocks wedged between the dark schist and the flat layers, tilted like books leaning on a shelf.\n\nSuch a row may stand ten inches high, he explained, yet hold three feet of books. These beds took up 800 feet of the wall. Measured through the leaves, he reckoned, they were 12,000 feet thick.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000139-b2.svg",
+        "description": "Seven equal books drawn twice on one shelf: leaning in a low row on the left, and stacked flat in a tall pile on the right. A schematic of Powell’s comparison, not to scale. Label: SAME BOOKS, TWICE."
+      }
+    }
+  ],
+  "meaning": "Geologists now call the leaning rocks the Grand Canyon Supergroup. Some are 1,100 to 1,250 million years old, right inside the gap. Lost pages can turn up nearby. Even so, the Park Service says, more time is missing from the canyon than preserved.",
+  "closing": "From Hopi Point, look for the line where steep rock meets flat layers.",
+  "related": [
+    {
+      "id": "MD000054",
+      "why": "Deep time in rock: missing layers and wandering continents"
+    },
+    {
+      "id": "MD000595",
+      "why": "Another boat, another join of tilted and flat rock: Hutton at Siccar Point, 1788"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Colorado: the hunt for what made the gap",
+      "url": "https://www.colorado.edu/today/2021/08/23/geologists-dig-grand-canyons-mysterious-gap-time"
+    },
+    {
+      "kind": "read",
+      "title": "Powell’s own book, Canyons of the Colorado",
+      "url": "https://www.gutenberg.org/ebooks/8082"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Missing Time at Grand Canyon National Park",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/grcatime-missing-time.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body: about 1.2 billion years missing"
+    },
+    {
+      "title": "Missing Time at Grand Canyon National Park",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/grcatime-missing-time.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body and closing: vertical schist below, flat beds above"
+    },
+    {
+      "title": "Numeric Ages of Grand Canyon Rocks",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/grcatime-numeric-ages.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body: the age of the Tapeats Sandstone, in millions of years"
+    },
+    {
+      "title": "Numeric Ages of Grand Canyon Rocks",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/grcatime-numeric-ages.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body: the age of the Vishnu Schist, in millions of years"
+    },
+    {
+      "title": "Geologists dig into Grand Canyon’s mysterious gap in time",
+      "publisher": "University of Colorado Boulder",
+      "url": "https://www.colorado.edu/today/2021/08/23/geologists-dig-grand-canyons-mysterious-gap-time",
+      "accessed": "2026-12-28",
+      "supports": "Headline: more than a billion years"
+    },
+    {
+      "title": "The Great Unconformity or Great Unconformities?",
+      "publisher": "Eos, American Geophysical Union",
+      "url": "https://eos.org/articles/the-great-unconformity-or-great-unconformities",
+      "accessed": "2026-12-28",
+      "supports": "The open book: the journey began on 24 May 1869"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The open book: the food (August 17)"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The open book: what was left (August 17)"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The open book: the climb, past layers of rock (August 18)"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The open book: his arm (preface)"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The open book: Powell’s words"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The open book: a journal published later, and reworked (preface)"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The open book: the food on his mind"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The leaning shelf: a tilted set of rocks between"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The leaning shelf: the comparison with books"
+    },
+    {
+      "title": "Canyons of the Colorado (journal, 17–18 August 1869; preface; chapter XV)",
+      "publisher": "J. W. Powell, 1895 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/8082.txt.utf-8",
+      "accessed": "2026-12-28",
+      "supports": "The leaning shelf: not everywhere"
+    },
+    {
+      "title": "Missing Time at Grand Canyon National Park",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/grcatime-missing-time.htm",
+      "accessed": "2026-12-28",
+      "supports": "The leaning shelf and meaning: present in some places, between the other two sets"
+    },
+    {
+      "title": "The Great Unconformity or Great Unconformities?",
+      "publisher": "Eos, American Geophysical Union",
+      "url": "https://eos.org/articles/the-great-unconformity-or-great-unconformities",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the tilted rocks are now called the Grand Canyon Supergroup"
+    },
+    {
+      "title": "Missing Time at Grand Canyon National Park",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/grcatime-missing-time.htm",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the age of part of the Supergroup"
+    },
+    {
+      "title": "Missing Time at Grand Canyon National Park",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/grcatime-missing-time.htm",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: more missing than preserved"
+    },
+    {
+      "title": "File: Great Unconformity Tapeats Sandstone over Vishnu Schist from Hopi Point",
+      "publisher": "Wikimedia Commons (photographer’s caption)",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_Unconformity_Tapeats_Sandstone_over_Vishnu_Schist_from_Hopi_Point.jpg",
+      "accessed": "2026-12-28",
+      "supports": "Closing: the view from Hopi Point"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000139.jpg",
+    "render": "original",
+    "description": "The Great Unconformity seen from Hopi Point: Tapeats Sandstone over steeply foliated Vishnu basement rocks",
+    "creator": "Mikenorton",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Great_Unconformity_Tapeats_Sandstone_over_Vishnu_Schist_from_Hopi_Point.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Unconformity_Tapeats_Sandstone_over_Vishnu_Schist_from_Hopi_Point.jpg/1920px-Great_Unconformity_Tapeats_Sandstone_over_Vishnu_Schist_from_Hopi_Point.jpg",
+    "license": "CC BY-SA 4.0 (per Wikimedia Commons file page)",
+    "credit": "Mikenorton, Great Unconformity from Hopi Point, CC BY-SA 4.0, via Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Wikimedia's original-file server returned HTTP 429 (rate limit) during this session; its own 1920px thumbnail (a downscale of the 3648px original) was used instead, unedited, no crop",
+    "restrictions": "Attribution required if redistributed; share-alike",
+    "sha256": "581ae1d1be8c56b4882724ade128c804df148c79577c47cbe3501eccf15f625a",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 817063
+  },
+  "drawing": {
+    "file": "MD000139-drawing.svg",
+    "description": "Flat horizontal strata resting on a wavy erosion line above steeply tilted layers"
+  },
+  "revision": 3,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
+}

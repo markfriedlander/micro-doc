@@ -1,0 +1,479 @@
+{
+  "id": "MD000024",
+  "subject": {
+    "title": "Thinking, Fast and Slow",
+    "canon_ref": "canon.txt:296 Thinking, Fast and Slow — Daniel Kahneman"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2011",
+    "kind": "published",
+    "start": 2011,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Bat and ball: $1.10. Bat costs $1 more than ball. Ball?",
+  "turn": "The answer feels obvious. So when should you stop and check?",
+  "body": "In *Thinking, Fast and Slow* (2011), Daniel Kahneman pictures a fast, automatic System 1 and a slower System 2 that usually goes along with its suggestions. His advice: learn where mistakes are likely, and slow down when stakes are high. Some of the book’s own evidence did not survive checking.",
+  "story": [
+    {
+      "label": "Ten cents",
+      "text": "The answer that leaps to mind is 10 cents. It’s wrong: the bat would then cost $1.10, and the pair $1.20. The ball costs 5 cents.\n\nShane Frederick tried the puzzle on students. Half of a Princeton group gave the wrong answer, and 56 percent at the University of Michigan. In his Nobel lecture, Kahneman’s verdict: they “offered a response without checking it.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000024-b1.svg",
+        "description": "The puzzle as bars: the ball is a short bar; the bat is the same short bar plus a long bar for the extra dollar. Labelled 5¢ + $1.05 = $1.10."
+      }
+    },
+    {
+      "label": "Two characters",
+      "text": "Kahneman took the labels from the psychologists Keith Stanovich and Richard West. System 1 works automatically and fast: it sees anger in a face. System 2 does effortful work, like 17 × 24.\n\nWhen all goes smoothly, which he says is most of the time, System 2 adopts System 1’s suggestions with little or no change. Both are “fictitious characters,” with no one part of the brain to call home."
+    },
+    {
+      "label": "The textbook",
+      "text": "Israel, the 1970s. A year into writing a high-school textbook on judgment, Kahneman asks his team to estimate, privately, how long a finished draft will take. The answers cluster around two years.\n\nThen he asks the curriculum expert Seymour Fox how similar teams fared. About 40 percent never finished, Fox says, and none he can think of took under seven years. The book was finished eight years later."
+    },
+    {
+      "label": "Walking slowly",
+      "text": "The book’s fourth chapter tells of a 1996 study by John Bargh. Students who unscrambled sentences containing words like Florida and wrinkle then walked down a hallway more slowly. “Disbelief is not an option,” Kahneman wrote.\n\nIn 2012, Doyen and colleagues repeated it with automated timing and a larger sample. No slowing. In a second experiment they found a slower walk only when the experimenters believed people would walk slower."
+    },
+    {
+      "label": "A train wreck",
+      "text": "Kahneman saw trouble coming. In a 2012 open email to Bargh, he wrote: “I see a train wreck looming.”\n\nIn 2017, Ulrich Schimmack and colleagues analysed the chapter’s studies. Kahneman answered on their blog: “I placed too much faith in underpowered studies.” He saw a special irony in it. His first paper with Amos Tversky had been about trusting results from samples that are too small."
+    },
+    {
+      "label": "What held",
+      "text": "Not everything fell. In 2013, 36 research groups repeated 13 earlier studies. Ten held up, including classic results of Kahneman’s: the framing of gains against losses, and anchoring. In four anchoring tasks from the original study, the effect came out stronger than that study suggested.\n\nSchimmack’s advice is to read the book as the account of an eminent psychologist, not an objective summary of the evidence."
+    },
+    {
+      "label": "Try it",
+      "text": "Kahneman doesn’t promise you can switch System 1 off. His compromise: learn where mistakes are likely, and try harder when the stakes are high.\n\nFor plans, take the outside view. Before setting a deadline, find a few finished projects like yours and check how long they really took. In a 1994 study, people asked to connect past experiences to their predictions lost their optimistic bias."
+    }
+  ],
+  "meaning": "When an answer feels obvious and the stakes are real. Kahneman’s own team, and later his own chapter, suggest how easily even an expert skips it. For plans, his check is to ask how cases like this one actually turned out.",
+  "closing": "Why is it easier to spot other people’s mistakes than your own?",
+  "related": [
+    {
+      "id": "MD000242",
+      "why": "Haidt’s rider and elephant: another picture of the split between fast, automatic thinking and slow, deliberate thought."
+    },
+    {
+      "id": "MD000074",
+      "why": "Biases that steer our choices, from the lab to the sales pitch"
+    },
+    {
+      "id": "MD000182",
+      "why": "Cialdini’s Pre-Suasion also leans on priming findings, which its card notes are debated."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Kahneman tells the textbook story himself (McKinsey Quarterly excerpt)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view"
+    },
+    {
+      "kind": "read",
+      "title": "Kahneman’s reply to the critique of his priming chapter (2017)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/#comment-1454"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Date and body: the book, Farrar, Straus and Giroux, 2011"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Body and Two characters: System 1 automatic and quick"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Body and Two characters: System 2 usually adopts System 1's suggestions"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Body and Try it: learn where mistakes are likely; try harder when stakes are high"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Body: slow down"
+    },
+    {
+      "title": "Maps of Bounded Rationality: A Perspective on Intuitive Judgment and Choice (Prize Lecture)",
+      "publisher": "Nobel Prize (nobelprize.org)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Headline and Ten cents: the bat-and-ball puzzle"
+    },
+    {
+      "title": "Maps of Bounded Rationality: A Perspective on Intuitive Judgment and Choice (Prize Lecture)",
+      "publisher": "Nobel Prize (nobelprize.org)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Ten cents: the answer that comes to mind is 10 cents"
+    },
+    {
+      "title": "Maps of Bounded Rationality: A Perspective on Intuitive Judgment and Choice (Prize Lecture)",
+      "publisher": "Nobel Prize (nobelprize.org)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Ten cents: Frederick's results at Princeton and Michigan"
+    },
+    {
+      "title": "Maps of Bounded Rationality: A Perspective on Intuitive Judgment and Choice (Prize Lecture)",
+      "publisher": "Nobel Prize (nobelprize.org)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Ten cents: Kahneman's verdict"
+    },
+    {
+      "title": "Maps of Bounded Rationality: A Perspective on Intuitive Judgment and Choice (Prize Lecture)",
+      "publisher": "Nobel Prize (nobelprize.org)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Ten cents: Shane Frederick used simple puzzles"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Two characters: labels from Stanovich and West"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Two characters: 17 × 24 as slow thinking"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Two characters: the angry face as fast thinking"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Two characters: fictitious characters"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Two characters: no single part of the brain"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: 1970s, Israel, a curriculum and textbook on judgment"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: each estimate collected privately"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: confidential collection"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: about a year in"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: estimates collected confidentially, centred on two years"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: about 40 percent of similar teams failed to finish"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: none finished in under seven years"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: finished eight years later, never used"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "The textbook: the textbook was never used"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck: How Priming Research Went off the Rails",
+      "publisher": "Replicability-Index (Ulrich Schimmack, Moritz Heene, Kamini Kesavan)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/",
+      "accessed": "2026-12-17",
+      "supports": "Walking slowly: the chapter on priming is Chapter 4"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck: How Priming Research Went off the Rails",
+      "publisher": "Replicability-Index (Ulrich Schimmack, Moritz Heene, Kamini Kesavan)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/",
+      "accessed": "2026-12-17",
+      "supports": "Walking slowly: Bargh's study as told in the book (Florida, wrinkle; walked more slowly)"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck: How Priming Research Went off the Rails",
+      "publisher": "Replicability-Index (Ulrich Schimmack, Moritz Heene, Kamini Kesavan)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/",
+      "accessed": "2026-12-17",
+      "supports": "Walking slowly: they walked more slowly"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck: How Priming Research Went off the Rails",
+      "publisher": "Replicability-Index (Ulrich Schimmack, Moritz Heene, Kamini Kesavan)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/",
+      "accessed": "2026-12-17",
+      "supports": "Walking slowly: 'disbelief is not an option'"
+    },
+    {
+      "title": "Behavioral Priming: It’s All in the Mind, but Whose Mind? (Doyen et al. 2012)",
+      "publisher": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029081",
+      "accessed": "2026-12-17",
+      "supports": "Walking slowly: Bargh, Chen and Burrows 1996"
+    },
+    {
+      "title": "Behavioral Priming: It’s All in the Mind, but Whose Mind? (Doyen et al. 2012)",
+      "publisher": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029081",
+      "accessed": "2026-12-17",
+      "supports": "Walking slowly: automated timing and a larger sample; no priming"
+    },
+    {
+      "title": "Behavioral Priming: It’s All in the Mind, but Whose Mind? (Doyen et al. 2012)",
+      "publisher": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029081",
+      "accessed": "2026-12-17",
+      "supports": "Walking slowly: an effect only when experimenters expected it"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck: How Priming Research Went off the Rails",
+      "publisher": "Replicability-Index (Ulrich Schimmack, Moritz Heene, Kamini Kesavan)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/",
+      "accessed": "2026-12-17",
+      "supports": "Walking slowly and A train wreck: Doyen and colleagues, 2012; Kahneman's open email to Bargh"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck: How Priming Research Went off the Rails",
+      "publisher": "Replicability-Index (Ulrich Schimmack, Moritz Heene, Kamini Kesavan)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/",
+      "accessed": "2026-12-17",
+      "supports": "A train wreck: open email addressed to Bargh"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck: How Priming Research Went off the Rails",
+      "publisher": "Replicability-Index (Ulrich Schimmack, Moritz Heene, Kamini Kesavan)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/",
+      "accessed": "2026-12-17",
+      "supports": "A train wreck: 2017 analysis of the Chapter 4 studies by Schimmack and colleagues"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck: How Priming Research Went off the Rails",
+      "publisher": "Replicability-Index (Ulrich Schimmack, Moritz Heene, Kamini Kesavan)",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/",
+      "accessed": "2026-12-17",
+      "supports": "A train wreck: 'I see a train wreck looming'"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck, comments: Daniel Kahneman’s reply",
+      "publisher": "Replicability-Index",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/",
+      "accessed": "2026-12-17",
+      "supports": "A train wreck: Kahneman's reply, February 2017"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck, comments: Daniel Kahneman’s reply",
+      "publisher": "Replicability-Index",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/",
+      "accessed": "2026-12-17",
+      "supports": "A train wreck: the reply is dated February 14, 2017"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck, comments: Daniel Kahneman’s reply",
+      "publisher": "Replicability-Index",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/",
+      "accessed": "2026-12-17",
+      "supports": "A train wreck: 'I placed too much faith in underpowered studies'"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck, comments: Daniel Kahneman’s reply",
+      "publisher": "Replicability-Index",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/",
+      "accessed": "2026-12-17",
+      "supports": "A train wreck: the special irony; first paper with Tversky on the law of small numbers"
+    },
+    {
+      "title": "Reconstruction of a Train Wreck, comments: Daniel Kahneman’s reply",
+      "publisher": "Replicability-Index",
+      "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/",
+      "accessed": "2026-12-17",
+      "supports": "A train wreck and meaning: evidence weaker than he believed"
+    },
+    {
+      "title": "Dozens of Labs Respond to Call to Bolster Reliability of Psychology Research",
+      "publisher": "Scientific American (from Nature)",
+      "url": "https://www.scientificamerican.com/article/dozens-of-labs-respond-to-bolster-reliability-of-psychology-research/",
+      "accessed": "2026-12-17",
+      "supports": "What held: 10 of 13 past experiments reproduced"
+    },
+    {
+      "title": "Dozens of Labs Respond to Call to Bolster Reliability of Psychology Research",
+      "publisher": "Scientific American (from Nature)",
+      "url": "https://www.scientificamerican.com/article/dozens-of-labs-respond-to-bolster-reliability-of-psychology-research/",
+      "accessed": "2026-12-17",
+      "supports": "What held: 36 groups, 13 studies"
+    },
+    {
+      "title": "Dozens of Labs Respond to Call to Bolster Reliability of Psychology Research",
+      "publisher": "Scientific American (from Nature)",
+      "url": "https://www.scientificamerican.com/article/dozens-of-labs-respond-to-bolster-reliability-of-psychology-research/",
+      "accessed": "2026-12-17",
+      "supports": "What held: ten effects replicated, including Kahneman's framing and anchoring"
+    },
+    {
+      "title": "Dozens of Labs Respond to Call to Bolster Reliability of Psychology Research",
+      "publisher": "Scientific American (from Nature)",
+      "url": "https://www.scientificamerican.com/article/dozens-of-labs-respond-to-bolster-reliability-of-psychology-research/",
+      "accessed": "2026-12-17",
+      "supports": "What held: gain-versus-loss framing and anchoring"
+    },
+    {
+      "title": "Dozens of Labs Respond to Call to Bolster Reliability of Psychology Research",
+      "publisher": "Scientific American (from Nature)",
+      "url": "https://www.scientificamerican.com/article/dozens-of-labs-respond-to-bolster-reliability-of-psychology-research/",
+      "accessed": "2026-12-17",
+      "supports": "What held: anchoring stronger than the original"
+    },
+    {
+      "title": "A Meta-Scientific Perspective on “Thinking: Fast and Slow”",
+      "publisher": "Replicability-Index (Ulrich Schimmack)",
+      "url": "https://replicationindex.com/2020/12/30/a-meta-scientific-perspective-on-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "What held: Schimmack's advice on how to read the book"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Try it: System 1 cannot be turned off"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "Try it: the outside view, from a class of similar cases"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the ‘inside view’ (book excerpt)",
+      "publisher": "McKinsey Quarterly (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250101105917/https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
+      "accessed": "2026-12-17",
+      "supports": "Try it: the outside view gives the ballpark"
+    },
+    {
+      "title": "Exploring the “Planning Fallacy”: Why People Underestimate Their Task Completion Times",
+      "publisher": "Journal of Personality and Social Psychology (hosted at MIT)",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/67_J_Personality_and_Social_Psychology_366%2C_1994.pdf#page=1",
+      "accessed": "2026-12-17",
+      "supports": "Try it: in a 1994 study, connecting past experiences removed the optimistic bias"
+    },
+    {
+      "title": "Of 2 Minds: How Fast and Slow Thinking Shape Perception and Choice [Excerpt]",
+      "publisher": "Scientific American (excerpt of Thinking, Fast and Slow, chapter 1)",
+      "url": "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/",
+      "accessed": "2026-12-17",
+      "supports": "Closing: easier to recognize other people's mistakes"
+    },
+    {
+      "title": "Many Labs Replication Project (Klein et al. 2014)",
+      "publisher": "Social Psychology (Hogrefe), hosted at Stanford",
+      "url": "https://stanford.edu/~knutson/jdm/klein14.pdf#page=6",
+      "accessed": "2026-12-17",
+      "supports": "What held: the replication used four anchoring topics from the original study"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000024.svg",
+    "render": "template",
+    "description": "One short estimate above three longer records of completed work",
+    "creator": "MicroDoc (original)",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original work",
+    "credit": "MicroDoc",
+    "sha256": "46b41ab5ff58b4bb1d0e6d965b44173af498742e0b5762659add2da478d46413",
+    "bytes": 416,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "drawing": {
+    "file": "MD000024-drawing.svg",
+    "description": "A baseball bat and a ball side by side, labelled $1.10."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 5
+}

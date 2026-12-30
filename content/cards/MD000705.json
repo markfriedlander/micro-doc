@@ -1,0 +1,287 @@
+{
+  "id": "MD000705",
+  "subject": {
+    "title": "The Daily Show",
+    "canon_ref": "canon.txt:32"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1996",
+    "kind": "premiered",
+    "start": 1996,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A fake news show with a very good memory.",
+  "turn": "Often the joke was something a politician had already said.",
+  "body": "*The Daily Show* began on Comedy Central in 1996 as a fake newscast. After Jon Stewart became host in 1999, one move became a signature: play a politician saying one thing, then the same politician, on another tape, saying the opposite.",
+  "story": [
+    {
+      "label": "The cue card",
+      "text": "In 1996 Adam Chodikoff read in *USA Today* that Comedy Central wanted a topical show like *SportsCenter*. He wrote to its creators. To the interview he brought a cue card: Conan O’Brien had once told his joke on air.\n\nHe was hired as a researcher and was there from day one. He joked that he wanted it on his gravestone: “Without credibility the jokes mean nothing.”"
+    },
+    {
+      "label": "Fifteen TiVos",
+      "text": "Finding the old clip was the craft. In 2008 new clips came off 15 racked TiVos and were filed on tape. To work one, an ex-employee said, you held the remote against it, or the others obeyed too.\n\nStewart once moderated a debate between two George W. Bushes. The Texas governor of 2000 warned against being seen as “the ugly American.” The president of 2003 extolled exporting democracy to Iraq."
+    },
+    {
+      "label": "Which side?",
+      "text": "Pew studied four months of 2007: the jokes hit Republicans over three times as often as Democrats. Republican guests seemed to get rougher interviews. A liberal show, or a Republican White House? Hard to pin down, Pew said.\n\nBack in February 2024, Stewart took up worries about President Biden’s age, and showed Donald Trump, in depositions, forgetting basic things. As of December 2026 he hosts Mondays, signed through 2028."
+    }
+  ],
+  "closing": "If someone kept tapes of you, which old opinion would they play back?",
+  "related": [
+    {
+      "id": "MD000440",
+      "why": "The other late-night comedy, which goes on live at 11:30, finished or not."
+    },
+    {
+      "id": "MD000104",
+      "why": "A 1976 film about a news anchor whose outburst becomes a ratings opportunity."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Daily Show at 30: The Unlikely Making of a Late-Night Institution",
+      "publisher": "LateNighter, by Bill Carter",
+      "url": "https://latenighter.com/features/daily-show-at-30-unlikely-making-late-night-institution/",
+      "accessed": "2026-12-27",
+      "supports": "Body: first aired on Comedy Central in July 1996"
+    },
+    {
+      "title": "Stumbling Into Brilliance: An Oral History of “The Daily Show”’s Early Years",
+      "publisher": "FLOOD Magazine",
+      "url": "https://floodmagazine.com/37319/stumbling-into-brilliance-an-oral-history-of-the-daily-shows-early-years",
+      "accessed": "2026-12-27",
+      "supports": "Headline and body: conceived as a fake news show"
+    },
+    {
+      "title": "Senior producer, Duke alum Adam Chodikoff reflects on Jon Stewart’s run at “The Daily Show”",
+      "publisher": "The Chronicle, Duke University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/https://www.dukechronicle.com/article/2015/08/senior-producer-duke-alum-adam-chodikoff-reflects-jon-stewarts-run-daily-show",
+      "accessed": "2026-12-27",
+      "supports": "Body: Stewart became host in 1999"
+    },
+    {
+      "title": "Is Jon Stewart the Most Trusted Man in America?",
+      "publisher": "The New York Times, by Michiko Kakutani (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/2008/08/17/arts/television/17kaku.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, turn and body: contradiction by video was a signature"
+    },
+    {
+      "title": "Stream of Consciousness",
+      "publisher": "Columbia Journalism Review",
+      "url": "https://www.cjr.org/the_news_frontier/stream_of_consciousness.php",
+      "accessed": "2026-12-27",
+      "supports": "Turn and body: one thing, then the opposite"
+    },
+    {
+      "title": "Journalism, Satire or Just Laughs? “The Daily Show with Jon Stewart,” Examined",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/journalism/2008/05/08/journalism-satire-or-just-laughs-the-daily-show-with-jon-stewart-examined/",
+      "accessed": "2026-12-27",
+      "supports": "Headline and turn: often used archive video to show contradiction"
+    },
+    {
+      "title": "Adam Chodikoff: Investigative Humorist",
+      "publisher": "Mental Floss (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://www.mentalfloss.com/article/22832/adam-chodikoff-investigative-humorist",
+      "accessed": "2026-12-27",
+      "supports": "The cue card: the USA Today article, and a topical show like SportsCenter"
+    },
+    {
+      "title": "Adam Chodikoff: Investigative Humorist",
+      "publisher": "Mental Floss (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://www.mentalfloss.com/article/22832/adam-chodikoff-investigative-humorist",
+      "accessed": "2026-12-27",
+      "supports": "The cue card: he wrote to the show’s creators and was interviewed"
+    },
+    {
+      "title": "Adam Chodikoff: Investigative Humorist",
+      "publisher": "Mental Floss (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://www.mentalfloss.com/article/22832/adam-chodikoff-investigative-humorist",
+      "accessed": "2026-12-27",
+      "supports": "The cue card: Conan O’Brien told his joke on the air; he brought the card"
+    },
+    {
+      "title": "Adam Chodikoff: Investigative Humorist",
+      "publisher": "Mental Floss (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://www.mentalfloss.com/article/22832/adam-chodikoff-investigative-humorist",
+      "accessed": "2026-12-27",
+      "supports": "The cue card: Conan told his joke on air"
+    },
+    {
+      "title": "Adam Chodikoff: Investigative Humorist",
+      "publisher": "Mental Floss (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2020/https://www.mentalfloss.com/article/22832/adam-chodikoff-investigative-humorist",
+      "accessed": "2026-12-27",
+      "supports": "The cue card: hired as a researcher; there from day one"
+    },
+    {
+      "title": "Senior producer, Duke alum Adam Chodikoff reflects on Jon Stewart’s run at “The Daily Show”",
+      "publisher": "The Chronicle, Duke University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/https://www.dukechronicle.com/article/2015/08/senior-producer-duke-alum-adam-chodikoff-reflects-jon-stewarts-run-daily-show",
+      "accessed": "2026-12-27",
+      "supports": "The cue card: joined when the show launched"
+    },
+    {
+      "title": "Senior producer, Duke alum Adam Chodikoff reflects on Jon Stewart’s run at “The Daily Show”",
+      "publisher": "The Chronicle, Duke University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/https://www.dukechronicle.com/article/2015/08/senior-producer-duke-alum-adam-chodikoff-reflects-jon-stewarts-run-daily-show",
+      "accessed": "2026-12-27",
+      "supports": "The cue card: the gravestone line"
+    },
+    {
+      "title": "Senior producer, Duke alum Adam Chodikoff reflects on Jon Stewart’s run at “The Daily Show”",
+      "publisher": "The Chronicle, Duke University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/https://www.dukechronicle.com/article/2015/08/senior-producer-duke-alum-adam-chodikoff-reflects-jon-stewarts-run-daily-show",
+      "accessed": "2026-12-27",
+      "supports": "Fifteen TiVos: finding the old clip is a craft"
+    },
+    {
+      "title": "Is Jon Stewart the Most Trusted Man in America?",
+      "publisher": "The New York Times, by Michiko Kakutani (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/2008/08/17/arts/television/17kaku.html",
+      "accessed": "2026-12-27",
+      "supports": "Fifteen TiVos: the show used 15 TiVos in 2008"
+    },
+    {
+      "title": "TiVo Working at The Daily Show",
+      "publisher": "Sound & Vision",
+      "url": "https://www.soundandvision.com/content/tivo-working-daily-show",
+      "accessed": "2026-12-27",
+      "supports": "Fifteen TiVos: rack-mounted"
+    },
+    {
+      "title": "How The Daily Show sifts through hundreds of hours of TV to find the funny",
+      "publisher": "Storybench, Northeastern University",
+      "url": "https://www.storybench.org/daily-show-sifts-hundreds-hours-tv-find-funny/",
+      "accessed": "2026-12-27",
+      "supports": "Fifteen TiVos: clips copied from the TiVos to tape for the library"
+    },
+    {
+      "title": "TiVo Working at The Daily Show",
+      "publisher": "Sound & Vision",
+      "url": "https://www.soundandvision.com/content/tivo-working-daily-show",
+      "accessed": "2026-12-27",
+      "supports": "Fifteen TiVos: the remote held against one box, from a former employee"
+    },
+    {
+      "title": "Is Jon Stewart the Most Trusted Man in America?",
+      "publisher": "The New York Times, by Michiko Kakutani (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/2008/08/17/arts/television/17kaku.html",
+      "accessed": "2026-12-27",
+      "supports": "Fifteen TiVos: the Bush debate"
+    },
+    {
+      "title": "Is Jon Stewart the Most Trusted Man in America?",
+      "publisher": "The New York Times, by Michiko Kakutani (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/2008/08/17/arts/television/17kaku.html",
+      "accessed": "2026-12-27",
+      "supports": "Fifteen TiVos: President Bush of 2003"
+    },
+    {
+      "title": "Journalism, Satire or Just Laughs? “The Daily Show with Jon Stewart,” Examined",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/journalism/2008/05/08/journalism-satire-or-just-laughs-the-daily-show-with-jon-stewart-examined/",
+      "accessed": "2026-12-27",
+      "supports": "Which side?: over three times as often, four months of 2007"
+    },
+    {
+      "title": "Journalism, Satire or Just Laughs? “The Daily Show with Jon Stewart,” Examined",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/journalism/2008/05/08/journalism-satire-or-just-laughs-the-daily-show-with-jon-stewart-examined/",
+      "accessed": "2026-12-27",
+      "supports": "Which side?: Republican guests seemed to get rougher interviews"
+    },
+    {
+      "title": "Journalism, Satire or Just Laughs? “The Daily Show with Jon Stewart,” Examined",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/journalism/2008/05/08/journalism-satire-or-just-laughs-the-daily-show-with-jon-stewart-examined/",
+      "accessed": "2026-12-27",
+      "supports": "Which side?: the reason for the rougher interviews is hard to pin down"
+    },
+    {
+      "title": "Jon Stewart’s ‘Daily Show’ Return Is So Smooth, it’s Like He Never Left",
+      "publisher": "KQED / NPR",
+      "url": "https://www.kqed.org/arts/13952134/the-daily-show-with-jon-stewarts-returns-triumph",
+      "accessed": "2026-12-27",
+      "supports": "Which side?: worries about Biden’s age"
+    },
+    {
+      "title": "Jon Stewart’s ‘Daily Show’ Return Is So Smooth, it’s Like He Never Left",
+      "publisher": "KQED / NPR",
+      "url": "https://www.kqed.org/arts/13952134/the-daily-show-with-jon-stewarts-returns-triumph",
+      "accessed": "2026-12-27",
+      "supports": "Which side?: Trump’s depositions"
+    },
+    {
+      "title": "Jon Stewart Re-Ups Daily Show Deal, Will Remain At Desk Through 2028 Presidential Election",
+      "publisher": "TVLine",
+      "url": "https://www.tvline.com/2290499/jon-stewart-daily-show-future-revealed-2028-presidential-election/",
+      "accessed": "2026-12-27",
+      "supports": "Which side?: returned in February 2024; hosts Mondays"
+    },
+    {
+      "title": "Jon Stewart Will Continue Hosting ‘The Daily Show’ Through 2028",
+      "publisher": "TheWrap",
+      "url": "https://thewrap.com/creative-content/tv-shows/jon-stewart-daily-show-contract-renewal-2028",
+      "accessed": "2026-12-27",
+      "supports": "Which side?: signed through December 2028"
+    },
+    {
+      "title": "Jon Stewart Will Continue Hosting ‘The Daily Show’ Through 2028",
+      "publisher": "TheWrap",
+      "url": "https://thewrap.com/creative-content/tv-shows/jon-stewart-daily-show-contract-renewal-2028",
+      "accessed": "2026-12-27",
+      "supports": "Which side?: hosts on Mondays"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "An oral history of the show’s early years (FLOOD)",
+      "url": "https://floodmagazine.com/37319/stumbling-into-brilliance-an-oral-history-of-the-daily-shows-early-years"
+    },
+    {
+      "kind": "read",
+      "title": "Is Jon Stewart the Most Trusted Man in America? (New York Times, 2008)",
+      "url": "https://web.archive.org/web/2016/http://www.nytimes.com/2008/08/17/arts/television/17kaku.html"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000705.jpg",
+    "render": "original",
+    "description": "Jon Stewart leans across the Daily Show desk toward his guest, Admiral Michael Mullen, during a taping on 6 January 2010.",
+    "creator": "Chad J. McNeeley, U.S. Navy",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jon_Stewart_and_Michael_Mullen_on_The_Daily_Show.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Jon_Stewart_and_Michael_Mullen_on_The_Daily_Show.jpg",
+    "license": "Public domain (U.S. Navy photograph)",
+    "credit": "U.S. Navy photo by Chad J. McNeeley, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 2629 × 1753 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "a8a5c22680669e748f1a1ead441a819990344ced629a3e19d2d5772f23312609",
+    "width": 2000,
+    "height": 1333,
+    "bytes": 719523
+  },
+  "drawing": {
+    "file": "MD000705-drawing.svg",
+    "description": "Two old television sets side by side, the same plain head on each. One speaks with an arrow pointing left, the other with an arrow pointing right. Labelled SAME MAN, TWO TAPES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

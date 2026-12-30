@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 30h116M42 112h116"/>
+    <path d="M42 30c-6 0-8 4-8 8s2 8 8 8M158 30c6 0 8 4 8 8s-2 8-8 8"/>
+    <path d="M42 112c-6 0-8-4-8-8s2-8 8-8M158 112c6 0 8-4 8-8s-2-8-8-8"/>
+    <path d="M42 30v82M158 30v82"/>
+    <path d="M54 46h40M98 46h48M54 56h26M84 56h62M54 66h34" stroke-width="1"/>
+    <path d="M92 61h40v10H92z"/>
+    <path d="M136 66h10M54 76h56M114 76h32M54 86h22M80 86h66M54 96h44" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">HOMOOUSIOS</text>
+</svg>

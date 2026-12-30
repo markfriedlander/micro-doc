@@ -1,0 +1,295 @@
+{
+  "id": "MD000649",
+  "subject": {
+    "title": "Charles Babbage – Analytical Engine",
+    "canon_ref": "canon.txt:191"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1834–71",
+    "kind": "designed",
+    "start": 1834,
+    "end": 1871,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Turin, 1840: Babbage describes a machine he’ll never build.",
+  "turn": "One listener asks how it could ever use judgment.",
+  "body": "Charles Babbage’s Analytical Engine, conceived in 1834, was a general-purpose computer designed in gears and punched cards. It had a memory, a processor and a way to change course partway through, depending on its own results. He never built it, but its plan is recognizably that of a modern computer.",
+  "story": [
+    {
+      "label": "Store and mill",
+      "text": "Babbage’s first engine could crunch numbers in only one way, by repeated addition. Work on it stopped in 1833. The next year he conceived something far more general.\n\nThe new engine would keep its numbers in a “store” and work on them in a “mill.” We would say memory and processor. The Computer History Museum says that same split has dominated computer design in the electronic era."
+    },
+    {
+      "label": "Orders on cards",
+      "text": "What tells the mill what to do? Babbage borrowed from weaving. In a Jacquard loom, holes punched in a string of cards set the pattern.\n\nHis engine would read two strings, one for the operations, one for the columns of the store to work on. New cards, new job. It “weaves algebraical patterns,” Ada Lovelace wrote in 1843, “just as the Jacquard-loom weaves flowers and leaves.”"
+    },
+    {
+      "label": "The hard question",
+      "text": "In Turin, Babbage hung his drawings around the room and took questions over several mornings. Professor Mossotti, Babbage recalled in 1864, granted that a mechanism could do arithmetic, even algebra.\n\nBut some calculations fork, he said. Which way to go can depend on results nobody has yet. That calls for an act of judgment, and he had no idea how a machine could perform one.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000649-b3.jpg",
+        "description": "Babbage’s Plan 25, dated 6 August 1840, the engine seen from above: the mill’s wheels ring a large central circle, the store runs off to the right in two rows, and the operation, variable and number cards are drawn at the edges.",
+        "creator": "Charles Babbage (plan, 1840); photograph by ArnoldReinhold",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Babbage_Analytical_Engine_Plan_1840_CHM.agr.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Babbage_Analytical_Engine_Plan_1840_CHM.agr.jpg",
+        "license": "CC BY 4.0 (photograph); the 1840 plan itself is public domain",
+        "credit": "ArnoldReinhold, CC BY 4.0, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Downscaled from 3796 × 2557 to 2000 px on the long edge with sips. No crop.",
+        "restrictions": "Attribution required if redistributed.",
+        "sha256": "bc1031538476b9e201620a0ca2210254ca9a94f98274342d6347694d75539696",
+        "width": 2000,
+        "height": 1347,
+        "bytes": 547441
+      }
+    },
+    {
+      "label": "The arm",
+      "text": "Babbage’s answer is a small one. Let a number on the wheels keep shrinking. When more is taken away than is left, a carry runs off the top wheel and moves an arm.\n\nThe arm, he wrote, can “make any change which has previously been decided upon.” It can turn the cards on to a new set, or back to repeat the old. Programmers now write “if” and “else.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000649-b4.svg",
+        "description": "A schematic in two halves. On the left, an arm on top of a stack of number wheels points to one punched card. On the right, a carry has run up the stack and the arm has swung to a different card. Labelled BELOW ZERO."
+      }
+    },
+    {
+      "label": "Whose judgment?",
+      "text": "“Previously been decided upon” is the catch. The engine could take a fork, but a person had to lay out the paths and the test beforehand.\n\nLovelace said it plainly: the engine “has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform.” Yet she thought it might compose music, if harmony could be put in terms it could work on."
+    }
+  ],
+  "meaning": "Only a small piece was under construction when Babbage died in 1871. But the plan had already shown something strange: a part of what we call judgment can be decided in advance, and left to a wheel and an arm.",
+  "closing": "If every fork was planned beforehand, who is choosing when the arm moves?",
+  "related": [
+    {
+      "id": "MD000298",
+      "why": "Planned choices, made in flight: overloaded during the Moon landing, it cleared its schedule and restored the essential work."
+    },
+    {
+      "id": "MD000533",
+      "why": "Babbage considered binary for his engines, then chose decimal wheels to save moving parts."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "The hard question and turn: Mossotti’s doubt"
+    },
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "The hard question: what he granted"
+    },
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline and The hard question: Turin, the drawings, the mornings"
+    },
+    {
+      "title": "The Analytical Engine: 28 Plans and Counting",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/the-analytical-engine-28-plans-and-counting/",
+      "accessed": "2026-12-27",
+      "supports": "Headline: 1840 and Turin; the plan in the picture"
+    },
+    {
+      "title": "The Analytical Engine: 28 Plans and Counting",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/the-analytical-engine-28-plans-and-counting/",
+      "accessed": "2026-12-27",
+      "supports": "Headline and body: never built"
+    },
+    {
+      "title": "The Engines",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/babbage/engines/",
+      "accessed": "2026-12-27",
+      "supports": "Body and Store and mill: conceived in 1834, general-purpose"
+    },
+    {
+      "title": "The Engines",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/babbage/engines/",
+      "accessed": "2026-12-27",
+      "supports": "Body: changing course; other modern functions"
+    },
+    {
+      "title": "The Engines",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/babbage/engines/",
+      "accessed": "2026-12-27",
+      "supports": "Store and mill: the first engine’s one method"
+    },
+    {
+      "title": "A Brief History",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/babbage/history/",
+      "accessed": "2026-12-27",
+      "supports": "Store and mill: work stopped in 1833"
+    },
+    {
+      "title": "The Engines",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/babbage/engines/",
+      "accessed": "2026-12-27",
+      "supports": "Body and Store and mill: memory and processor; the modern split"
+    },
+    {
+      "title": "Charles Babbage’s Difference Engine",
+      "publisher": "Whipple Museum, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/calculating-devices/charles-babbages-difference-engine",
+      "accessed": "2026-12-27",
+      "supports": "Orders on cards: the Jacquard loom"
+    },
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "Orders on cards: how the loom’s cards work"
+    },
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "Orders on cards: two sets of cards"
+    },
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "Orders on cards: the variables are columns in the store"
+    },
+    {
+      "title": "Sketch of the Analytical Engine, by L. F. Menabrea, with notes by Ada Lovelace",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/sketch.html",
+      "accessed": "2026-12-27",
+      "supports": "Orders on cards: Lovelace on weaving"
+    },
+    {
+      "title": "The Analytical Engine: 28 Plans and Counting",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/the-analytical-engine-28-plans-and-counting/",
+      "accessed": "2026-12-27",
+      "supports": "Orders on cards: 1843"
+    },
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "The arm: a number shrinks past zero"
+    },
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "The arm: the carry moves it"
+    },
+    {
+      "title": "Passages from the Life of a Philosopher, chapter VIII, by Charles Babbage (1864)",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html",
+      "accessed": "2026-12-27",
+      "supports": "The arm: turning the cards on or back"
+    },
+    {
+      "title": "Ada Lovelace’s Endnotes Foretold the Future of Computation",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/ada-lovelaces-180-year-old-notes-previewed-the-future-of-computers/",
+      "accessed": "2026-12-27",
+      "supports": "The arm: if and else today"
+    },
+    {
+      "title": "Sketch of the Analytical Engine, by L. F. Menabrea, with notes by Ada Lovelace",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/sketch.html",
+      "accessed": "2026-12-27",
+      "supports": "Whose judgment?: Lovelace on its limit"
+    },
+    {
+      "title": "Sketch of the Analytical Engine, by L. F. Menabrea, with notes by Ada Lovelace",
+      "publisher": "Fourmilab",
+      "url": "https://www.fourmilab.ch/babbage/sketch.html",
+      "accessed": "2026-12-27",
+      "supports": "Whose judgment?: music"
+    },
+    {
+      "title": "The Engines",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/babbage/engines/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the small piece in 1871"
+    },
+    {
+      "title": "The Engines",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/babbage/engines/",
+      "accessed": "2026-12-27",
+      "supports": "Related (binary): decimal to save parts"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Babbage tells the Turin story himself (Passages from the Life of a Philosopher, 1864)",
+      "url": "https://www.fourmilab.ch/babbage/lpae.html"
+    },
+    {
+      "kind": "read",
+      "title": "Where the ideas came from: 28 plans and counting (Computer History Museum)",
+      "url": "https://computerhistory.org/blog/the-analytical-engine-28-plans-and-counting/"
+    },
+    {
+      "kind": "read",
+      "title": "The “Sketch” of the engine, with Ada Lovelace’s notes",
+      "url": "https://www.fourmilab.ch/babbage/sketch.html"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000649.jpg",
+    "render": "original",
+    "description": "The trial piece of the Analytical Engine at the Science Museum, London: brass pillars around tall stacks of thin metal racks and wheels, with a shaft of cams in front. It is a small part of the machine Babbage planned.",
+    "creator": "Daderot (photograph); made by Charles Babbage",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Analytical_engine_trial_model,_Charles_Babbage,_1834-1871_-_Science_Museum,_London_-_DSC05565.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Analytical_engine_trial_model%2C_Charles_Babbage%2C_1834-1871_-_Science_Museum%2C_London_-_DSC05565.jpg",
+    "license": "CC0 1.0 (public domain dedication)",
+    "credit": "Daderot, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 5472 × 3648 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "fe2ad6808ce2a6d98b18dee24e4bc501301fe6f10d83547fb74f6e1e3cb790c7",
+    "width": 2000,
+    "height": 1333,
+    "bytes": 613558
+  },
+  "drawing": {
+    "file": "MD000649-drawing.svg",
+    "description": "A column of number wheels with an arm on top. The arm points to one of two strings of punched cards; the string not taken is dashed. Labelled WHICH WAY."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

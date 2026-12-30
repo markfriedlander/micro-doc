@@ -99,6 +99,29 @@ struct StoredZip {
     }
 
     func bytes(_ name: String) -> Data? { entries[name].map { data.subdata(in: $0) } }
+
+    /// Write a pack this reader accepts: every entry stored, nothing compressed.
+    static func write(_ files: [(name: String, data: Data)], to url: URL) throws {
+        var out = Data(), directory = Data()
+        func le(_ v: Int, _ bytes: Int) -> Data { Data((0..<bytes).map { UInt8(truncatingIfNeeded: v >> (8 * $0)) }) }
+        for f in files {
+            let name = Data(f.name.utf8), crc = Int(crc32(f.data)), offset = out.count
+            // version, UTF-8 names, stored, 1 January 1980 00:00, checksum, sizes, lengths
+            let common = le(20, 2) + le(0x0800, 2) + le(0, 2) + le(0, 2) + le(0x21, 2) + le(crc, 4)
+                       + le(f.data.count, 4) + le(f.data.count, 4) + le(name.count, 2) + le(0, 2)
+            out += le(0x04034b50, 4) + common + name + f.data
+            directory += le(0x02014b50, 4) + le(20, 2) + common + le(0, 2) + le(0, 2) + le(0, 2) + le(0, 4) + le(offset, 4) + name
+        }
+        let start = out.count
+        out += directory
+        out += le(0x06054b50, 4) + le(0, 2) + le(0, 2) + le(files.count, 2) + le(files.count, 2) + le(directory.count, 4) + le(start, 4) + le(0, 2)
+        try out.write(to: url, options: .atomic)
+    }
+
+    private static let crcTable: [UInt32] = (0..<256).map { i in (0..<8).reduce(UInt32(i)) { c, _ in c & 1 == 1 ? 0xEDB88320 ^ (c >> 1) : c >> 1 } }
+    private static func crc32(_ d: Data) -> UInt32 {
+        ~d.reduce(~UInt32(0)) { crcTable[Int(($0 ^ UInt32($1)) & 0xFF)] ^ ($0 >> 8) }
+    }
 }
 
 // ==== LEGO END: 15 Pack Format (Manifest, Stored-ZIP Reader) ====
@@ -142,6 +165,12 @@ enum PackStore {
     static func packFile(_ id: String) -> URL { root.appendingPathComponent("packs/\(id).microdoc") }
     static func contentDir(_ id: String) -> URL { root.appendingPathComponent("content/\(id)", isDirectory: true) }
 
+    /// By its key; a corrected pack has a new version, so an old key still finds it.
+    static func installed(_ key: String) -> InstalledPack? {
+        let all = installed(), id = key.split(separator: "@").first.map(String.init)
+        return all.first { $0.id == key } ?? all.filter { $0.packID == id }.max { $0.version < $1.version }
+    }
+
     static func installed() -> [InstalledPack] {
         guard let d = try? Data(contentsOf: ledgerURL) else { return [] }
         return (try? JSONDecoder.iso.decode([InstalledPack].self, from: d)) ?? []
@@ -151,8 +180,41 @@ enum PackStore {
         try JSONEncoder.iso.encode(packs).write(to: ledgerURL, options: .atomic)
     }
 
+    /// The cards an installed pack brings: those it holds minus the ones declined or in
+    /// conflict when it was added. Nil if its content can't be read.
+    private static func cards(of pack: InstalledPack) -> [Card]? {
+        guard let d = try? Data(contentsOf: contentDir(pack.id).appendingPathComponent("cards.json")),
+              let cards = try? JSONDecoder().decode(CardsFile.self, from: d).cards else { return nil }
+        let skipped = Set(pack.skipped)
+        return cards.filter { !skipped.contains($0.id) }
+    }
+
+    /// Keep only the newest installed version of each pack (the library ships as one
+    /// pack whose every update used to stay installed beside the last), and let go of an
+    /// added pack once the built-in library carries every one of its cards, at the same
+    /// revision or newer (owner, 2026-12-27: his commissioned packs become part of the whole).
+    static func pruneSuperseded() {
+        let all = installed()
+        var newest: [String: InstalledPack] = [:]
+        for p in all where (newest[p.packID]?.version ?? Int.min) <= p.version { newest[p.packID] = p }
+        var keep = all.filter { newest[$0.packID]?.id == $0.id }
+        if keep.contains(where: { $0.packID != Library.seedPackID }),
+           let seed = newest[Library.seedPackID], let builtIn = cards(of: seed) {
+            let revision = Dictionary(builtIn.map { ($0.id, $0.revision ?? 1) }, uniquingKeysWith: max)
+            keep.removeAll { p in
+                guard p.packID != Library.seedPackID, let own = cards(of: p) else { return false }
+                return own.allSatisfy { (revision[$0.id] ?? 0) >= ($0.revision ?? 1) }
+            }
+        }
+        guard keep.count < all.count else { return }
+        do { try saveLedger(keep) } catch { return }
+        sweepOrphans()
+    }
+
     /// Remove anything an interrupted import left behind (not in the ledger).
     static func sweepOrphans() {
+        // The built-in library's original no longer needs keeping (the app carries it).
+        for p in installed() where p.packID == Library.seedPackID { try? FileManager.default.removeItem(at: packFile(p.id)) }
         let keep = Set(installed().map(\.id))
         let fm = FileManager.default
         for sub in ["content", "packs"] {
@@ -168,30 +230,36 @@ enum PackStore {
     // MARK: Load (merge installed packs in install order)
 
     private(set) static var imageURLs: [String: URL] = [:]
+    /// The added pack a card on the phone comes from; nothing for the built-in library's own.
+    private(set) static var addedPack: [String: InstalledPack] = [:]
 
     static func loadCards() -> [Card] {
-        var byID: [String: Card] = [:]
+        // Each card's newest revision wins (a later install wins a tie). Anything you
+        // declined or that conflicted at import is in that pack's `skipped` list and
+        // never loads, so this is the same result as accepting revisions pack by pack,
+        // and it lets superseded versions of a pack be removed (pruneSuperseded).
+        var byID: [String: (card: Card, dir: URL, pack: InstalledPack)] = [:]
         var order: [String] = []
         var images: [String: URL] = [:]
         for pack in installed() {
             let dir = contentDir(pack.id)
-            guard let d = try? Data(contentsOf: dir.appendingPathComponent("cards.json")),
-                  let cards = try? JSONDecoder().decode(CardsFile.self, from: d).cards else { continue }
-            let accepted = Set(pack.acceptedRevisions), skipped = Set(pack.skipped)
-            for c in cards where !skipped.contains(c.id) {
-                if byID[c.id] == nil { order.append(c.id); byID[c.id] = c }
-                else if accepted.contains(c.id) { byID[c.id] = c }
-                if let f = c.image.file, byID[c.id] == c { images[f] = dir.appendingPathComponent("assets/\(f)") }
-                if byID[c.id] == c {        // story pictures (deep cards)
-                    for b in c.story ?? [] {
-                        if let f = b.picture?.file { images[f] = dir.appendingPathComponent("assets/\(f)") }
-                    }
+            guard let cards = cards(of: pack) else { continue }
+            for c in cards {
+                if let have = byID[c.id] {
+                    if (c.revision ?? 1) >= (have.card.revision ?? 1) { byID[c.id] = (c, dir, pack) }
+                } else {
+                    order.append(c.id); byID[c.id] = (c, dir, pack)
                 }
-                if let d = c.drawing?.file, byID[c.id] == c { images[d] = dir.appendingPathComponent("assets/\(d)") }
             }
         }
+        for (c, dir, _) in byID.values {
+            var files = [c.image.file, c.drawing?.file]
+            files += (c.story ?? []).map { $0.picture?.file }
+            for f in files.compactMap({ $0 }) { images[f] = dir.appendingPathComponent("assets/\(f)") }
+        }
         imageURLs = images
-        return order.compactMap { byID[$0] }
+        addedPack = byID.compactMapValues { $0.pack.packID == Library.seedPackID ? nil : $0.pack }
+        return order.compactMap { byID[$0]?.card }
     }
 
     struct CardsFile: Codable { let cards: [Card] }
@@ -260,7 +328,9 @@ enum PackStore {
                 if let f = b.picture?.file, !files.contains("assets/\(f)") { throw PackError.invalidCard(c.id, "story picture \(f) missing") }
             }
             for s in c.sources where !s.url.hasPrefix("https://") { throw PackError.invalidCard(c.id, "source must be https") }
-            for x in c.experience {
+            for l in c.links ?? [] where !l.url.hasPrefix("https://") { throw PackError.invalidCard(c.id, "link must be https") }
+            if let l = c.image.link, !l.hasPrefix("https://") { throw PackError.invalidCard(c.id, "image link must be https") }
+            for x in c.experience ?? [] {
                 guard ["apple_music", "youtube", "web"].contains(x.type), x.url.hasPrefix("https://") else {
                     throw PackError.invalidCard(c.id, "experience link not allowed")
                 }
@@ -270,7 +340,10 @@ enum PackStore {
 
     // MARK: Commit (atomic: the ledger write is the moment it becomes real)
 
-    static func commit(_ p: ImportPreview, applyRevisions: Bool) throws {
+    /// `keepOriginal`: keep the untouched .microdoc beside its unpacked content. The
+    /// built-in library passes false: the app already carries it, and a second copy
+    /// doubled MicroDoc's storage (owner, 2026-12-07).
+    static func commit(_ p: ImportPreview, applyRevisions: Bool, keepOriginal: Bool = true) throws {
         if p.alreadyInstalled { try? FileManager.default.removeItem(at: p.stagedFile); return }
         let fm = FileManager.default
         let key = "\(p.manifest.pack_id)@\(p.manifest.pack_version)"
@@ -285,14 +358,16 @@ enum PackStore {
             try b.write(to: partial.appendingPathComponent(name), options: .atomic)
         }
         try fm.moveItem(at: partial, to: dir)
-        try fm.moveItem(at: p.stagedFile, to: packDst)
+        if keepOriginal { try fm.moveItem(at: p.stagedFile, to: packDst) } else { try? fm.removeItem(at: p.stagedFile) }
         var ledger = installed()
         ledger.append(InstalledPack(packID: p.manifest.pack_id, version: p.manifest.pack_version, title: p.manifest.title,
                                     fileSHA256: p.fileSHA256, installedAt: Date(), cardIDs: p.cards.map(\.id),
                                     acceptedRevisions: applyRevisions ? p.revisions.map(\.id) : [],
                                     skipped: p.conflicts.map(\.id) + (applyRevisions ? [] : p.revisions.map(\.id))))
         try saveLedger(ledger)   // ← commit point
+        pruneSuperseded()
     }
+
 
     static func discard(_ p: ImportPreview) { try? FileManager.default.removeItem(at: p.stagedFile) }
 }

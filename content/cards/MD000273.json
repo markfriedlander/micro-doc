@@ -1,0 +1,331 @@
+{
+  "id": "MD000273",
+  "subject": {
+    "title": "Petra",
+    "canon_ref": "canon.txt:877 3.\tPetra — Jordan"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "c. 168 BCE–106 CE",
+    "kind": "era",
+    "start": -168,
+    "end": 106,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "A desert city cut into red sandstone cliffs.",
+  "turn": "What kept Petra alive was water, not stone.",
+  "body": "Petra, in southern Jordan, was the rock-cut capital of the Nabataeans, Arab caravan traders. But UNESCO credits the city itself to water: dams, a tunnel, channels and cisterns that civil engineers say could support tens of thousands in a dry land.",
+  "story": [
+    {
+      "label": "No houses",
+      "text": "The Greek historian Diodorus describes the Nabataeans as desert herders with a strict custom: plant no grain, drink no wine, build no house, on pain of death. Owning such things, they believed, let the powerful command you.\n\nThough little more than 10,000, he says, they were richer than other tribes; many carried frankincense and myrrh to the sea. Their refuge: plastered cisterns, hidden, marked by signs only they knew."
+    },
+    {
+      "label": "Turning the flood",
+      "text": "Their capital lay beyond the Siq, a winding cleft in the rock. Against floods off the Wadi Musa, the Nabataeans built a diversion dam and a long tunnel. They cut canals into the rock, laid pipes, and added basins to settle out silt.\n\nCivil engineers estimate it could support 30,000 to 40,000 people.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000273-b2.svg",
+        "description": "A dry riverbed heading for a narrow gorge, stopped by a dam and turned into a tunnel through the hill, so the gorge beyond stays dry. Labelled DAM AND TUNNEL."
+      }
+    },
+    {
+      "label": "The garden pool",
+      "text": "German surveyors mapping the city centre during the First World War took one large open area for a market. In 1998 Leigh-Ann Bedal’s team found a pool there, 43 by 23 meters, with a pavilion on an island.\n\nIt dates from Aretas IV’s reign, around the turn of the era. Bedal doubts there was water to spare. That, she suggests, was the point: an oasis to impress desert-weary merchants.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000273-b3.svg",
+        "description": "A rectangular pool seen from above, with a square pavilion on an island at its centre and an aqueduct channel feeding it along one side. Labelled THE POOL."
+      }
+    },
+    {
+      "label": "After the caravans",
+      "text": "Rome absorbed Petra in 106 CE, and caravans lost out to cheaper sea routes. An earthquake in 363 destroyed many monuments.\n\nThe old water works still need tending. UNESCO warns that Petra’s monuments are vulnerable to flash floods through the Siq unless the Nabataean diversion system is kept in repair."
+    }
+  ],
+  "meaning": "Petra is remembered for its carved cliffs, but the living city was a feat of water: rain hoarded, floods turned aside, a pool filled for show. A people said to shun houses built a city that only its water work made possible.",
+  "closing": "Why might a people said to forbid houses carve a city into stone?",
+  "related": [
+    {
+      "id": "MD000276",
+      "why": "Bedal traces ornamental gardens like Petra’s pool to the Persian parks Alexander’s army found in the East."
+    },
+    {
+      "id": "MD000168",
+      "why": "Roman water engineering, which the Nabataeans, on the trade routes, were able to adopt and adapt."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Petra",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/326/",
+      "accessed": "2026-12-17",
+      "supports": "Body: the rock-cut capital of the Nabataeans, a caravan centre"
+    },
+    {
+      "title": "Petra",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/326/",
+      "accessed": "2026-12-17",
+      "supports": "Turn, body and meaning: UNESCO credits the settlement to the water system"
+    },
+    {
+      "title": "Petra",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/326/",
+      "accessed": "2026-12-17",
+      "supports": "Body and Turning the flood: dams, tunnel, channels and cisterns"
+    },
+    {
+      "title": "Petra",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/326/",
+      "accessed": "2026-12-17",
+      "supports": "Turning the flood: the Siq is a winding cleft, the main entrance"
+    },
+    {
+      "title": "Petra",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/326/",
+      "accessed": "2026-12-17",
+      "supports": "After the caravans: vulnerable to flash floods through the Siq unless the diversion system is maintained"
+    },
+    {
+      "title": "Petra",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/326/",
+      "accessed": "2026-12-17",
+      "supports": "Headline and body: in red sandstone"
+    },
+    {
+      "title": "The Library of History, Book XIX (Loeb Classical Library, 1954)",
+      "publisher": "Diodorus Siculus, via LacusCurtius (University of Chicago)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/19E*.html",
+      "accessed": "2026-12-17",
+      "supports": "No houses: desert herders"
+    },
+    {
+      "title": "The Library of History, Book XIX (Loeb Classical Library, 1954)",
+      "publisher": "Diodorus Siculus, via LacusCurtius (University of Chicago)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/19E*.html",
+      "accessed": "2026-12-17",
+      "supports": "No houses: the custom against grain, wine and houses, on pain of death"
+    },
+    {
+      "title": "The Library of History, Book XIX (Loeb Classical Library, 1954)",
+      "publisher": "Diodorus Siculus, via LacusCurtius (University of Chicago)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/19E*.html",
+      "accessed": "2026-12-17",
+      "supports": "No houses: the reason, as they believed"
+    },
+    {
+      "title": "The Library of History, Book XIX (Loeb Classical Library, 1954)",
+      "publisher": "Diodorus Siculus, via LacusCurtius (University of Chicago)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/19E*.html",
+      "accessed": "2026-12-17",
+      "supports": "No houses: about 10,000, richer than other tribes, carrying frankincense and myrrh to the sea"
+    },
+    {
+      "title": "The Library of History, Book XIX (Loeb Classical Library, 1954)",
+      "publisher": "Diodorus Siculus, via LacusCurtius (University of Chicago)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/19E*.html",
+      "accessed": "2026-12-17",
+      "supports": "No houses: carrying frankincense and myrrh to the sea"
+    },
+    {
+      "title": "The Library of History, Book XIX (Loeb Classical Library, 1954)",
+      "publisher": "Diodorus Siculus, via LacusCurtius (University of Chicago)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/19E*.html",
+      "accessed": "2026-12-17",
+      "supports": "No houses: hidden cisterns, plastered, marked with signs only they knew"
+    },
+    {
+      "title": "The Library of History, Book XIX (Loeb Classical Library, 1954)",
+      "publisher": "Diodorus Siculus, via LacusCurtius (University of Chicago)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/19E*.html",
+      "accessed": "2026-12-17",
+      "supports": "No houses: the cisterns lined with stucco were their refuge"
+    },
+    {
+      "title": "Petra",
+      "publisher": "American Society of Civil Engineers (Historic Civil Engineering Landmarks)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/petra",
+      "accessed": "2026-12-17",
+      "supports": "Turning the flood: dam and tunnel against floods from the Wadi Musa basin"
+    },
+    {
+      "title": "Petra",
+      "publisher": "American Society of Civil Engineers (Historic Civil Engineering Landmarks)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/petra",
+      "accessed": "2026-12-17",
+      "supports": "Turning the flood: canals cut in rock, pipes, settling basins"
+    },
+    {
+      "title": "Petra",
+      "publisher": "American Society of Civil Engineers (Historic Civil Engineering Landmarks)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/petra",
+      "accessed": "2026-12-17",
+      "supports": "Body and Turning the flood: 30,000 to 40,000 people"
+    },
+    {
+      "title": "Petra",
+      "publisher": "American Society of Civil Engineers (Historic Civil Engineering Landmarks)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/petra",
+      "accessed": "2026-12-17",
+      "supports": "Body: Arab caravan traders, originally Arabian nomads"
+    },
+    {
+      "title": "Petra",
+      "publisher": "American Society of Civil Engineers (Historic Civil Engineering Landmarks)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/petra",
+      "accessed": "2026-12-17",
+      "supports": "After the caravans: caravan trade lost out to cheaper sea routes"
+    },
+    {
+      "title": "Petra",
+      "publisher": "American Society of Civil Engineers (Historic Civil Engineering Landmarks)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/petra",
+      "accessed": "2026-12-17",
+      "supports": "After the caravans: Rome absorbed Petra in 106; related: Nabataeans adopted Greek and Roman hydraulic technology"
+    },
+    {
+      "title": "Petra",
+      "publisher": "American Society of Civil Engineers (Historic Civil Engineering Landmarks)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/petra",
+      "accessed": "2026-12-17",
+      "supports": "Related (Roman roads and aqueducts): Nabataean engineers adopted Greek and Roman hydraulic technology"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "Date: capital c. 168 BCE–106 CE"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "The garden pool: the German expedition that mapped the city centre took the area for a marketplace (published 1921)"
+    },
+    {
+      "title": "Ein nabatäisches Heiligtum des 1. Jahrhunderts n. Chr. aus Sabra, Südjordanien (John P. Zeitler)",
+      "publisher": "Naturhistorische Gesellschaft Nürnberg, Natur und Mensch 1992 (via Zobodat)",
+      "url": "https://www.zobodat.at/pdf/Natur-und-Mensch_1992_0053-0092.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The garden pool: the German survey of the city centre was made in 1916/17, during the First World War"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "The garden pool: the 1998 discovery of a pool with an island pavilion"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "The garden pool: 43 by 23 meters, 2.5 meters deep"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "The garden pool: Bedal doubts there was water to spare"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "The garden pool: an oasis to impress merchants arriving from the desert"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "Related (Alexander): ornamental gardens came to the Mediterranean after Alexander’s eastern campaigns"
+    },
+    {
+      "title": "Paradise Found",
+      "publisher": "Expedition Magazine, Penn Museum (Leigh-Ann Bedal, 2000)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/",
+      "accessed": "2026-12-17",
+      "supports": "After the caravans: the earthquake of 363 destroyed many monuments"
+    },
+    {
+      "title": "The Ancient Promise of Water",
+      "publisher": "Archaeology Magazine (Archaeological Institute of America), March/April 2023",
+      "url": "https://archaeology.org/issues/march-april-2023/collection/jordan-petra-monumental-pool/the-ancient-promise-of-water",
+      "accessed": "2026-12-17",
+      "supports": "The garden pool: built under Aretas IV; Bedal’s team; hewn from bedrock, with an island pavilion"
+    },
+    {
+      "title": "The Ancient Promise of Water",
+      "publisher": "Archaeology Magazine (Archaeological Institute of America), March/April 2023",
+      "url": "https://archaeology.org/issues/march-april-2023/collection/jordan-petra-monumental-pool/the-ancient-promise-of-water",
+      "accessed": "2026-12-17",
+      "supports": "The garden pool: excavated by a team led by Leigh-Ann Bedal"
+    },
+    {
+      "title": "The Ancient Promise of Water",
+      "publisher": "Archaeology Magazine (Archaeological Institute of America), March/April 2023",
+      "url": "https://archaeology.org/issues/march-april-2023/collection/jordan-petra-monumental-pool/the-ancient-promise-of-water",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: rain hoarded"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Paradise Found: the pool and garden at Petra (Penn Museum)",
+      "url": "https://www.penn.museum/sites/expedition/paradise-found/"
+    },
+    {
+      "kind": "read",
+      "title": "The man who rediscovered Petra (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/research/news/the-man-who-discovered-a-lost-wonder-of-the-world"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000273.jpg",
+    "render": "original",
+    "description": "Al-Khazneh, the Treasury, carved into the sandstone cliff at Petra, with two visitors at its foot for scale.",
+    "creator": "Vyacheslav Argenberg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury),_Petra,_Jordan.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Al-Khazneh_%28The_Treasury%29%2C_Petra%2C_Jordan.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 2048 × 3072 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "07d9ebb1baf45599aecfdad8cc4a309242dbd997d445da79ec02e23da4dc6845",
+    "width": 1333,
+    "height": 2000,
+    "bytes": 626884
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000273-drawing.svg",
+    "description": "A temple-like facade cut into a cliff, with a water channel running along the rock at its foot into a covered cistern."
+  },
+  "revision": 3
+}

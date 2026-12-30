@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 118H186"/>
+    <path d="M18 118L22 110H178L182 118"/>
+    <path d="M28 117L31 111M40 117L42 111M52 117L54 111M64 117L66 111M76 117L78 111M88 117L90 111M100 117L102 111M112 117L114 111M124 117L126 111M136 117L138 111M148 117L150 111M160 117L162 111M172 117L174 111" stroke-width="0.7"/>
+    <path d="M26 110V102H35V94H44V86H53V78H62V70H71V64H79V58H87V52H113V58H121V64H129V70H138V78H147V86H156V94H165V102H174V110"/>
+    <path d="M26 102V98M35 94V90M44 86V82M53 78V74M62 70V66M174 102V98M165 94V90M156 86V82M147 78V74M138 70V66" stroke-width="1"/>
+    <path d="M72 64a3 3 0 0 1 6 0M80 58a3 3 0 0 1 6 0M122 64a3 3 0 0 1 6 0M114 58a3 3 0 0 1 6 0" stroke-width="1"/>
+    <path d="M89 52Q89 39 100 37Q111 39 111 52M100 37V29"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FORM TO FORMLESS</text>
+</svg>

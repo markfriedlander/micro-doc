@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 106Q48 90 92 106"/>
+    <path d="M108 106Q152 90 192 106"/>
+    <path d="M28 88C28 66 40 56 53 56S78 66 78 88Z"/>
+    <path d="M32 88v9h7v-9M66 88v9h7v-9"/>
+    <path d="M28 82C22 78 18 78 15 81s0 7 5 7 6 0 8-1"/>
+    <path d="M78 86l5 3"/>
+    <path d="M41 60L45 72L38 88M53 56L45 72H62L53 56M66 60L62 72L69 88" stroke-width="0.9"/>
+    <path d="M134 88C132 78 131 70 128 60C136 62 141 68 150 67C163 66 174 74 176 88Z"/>
+    <path d="M138 88v9h7v-9M163 88v9h7v-9"/>
+    <path d="M133 80C127 76 126 64 125 54C124 46 121 43 116 43S109 47 113 50S119 52 120 58C121 68 122 82 133 87"/>
+    <path d="M176 86l5 3"/>
+    <path d="M141 65L146 76L141 88M158 67L162 77L160 88M146 76H162" stroke-width="0.9"/>
+    <circle cx="19" cy="81.500" r="0.900" fill="currentColor"/>
+    <circle cx="116" cy="46.500" r="0.900" fill="currentColor"/>
+    <path d="M10 116q5-4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" stroke-width="1"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHICH ISLAND?</text>
+</svg>

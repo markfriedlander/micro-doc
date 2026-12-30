@@ -1,0 +1,308 @@
+{
+  "id": "MD000266",
+  "subject": {
+    "title": "Borobudur",
+    "canon_ref": "canon.txt:819 49.\tBorobudur — Indonesia"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "c. 800",
+    "kind": "built",
+    "start": 800,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "Borobudur is a temple you read with your feet.",
+  "body": "Borobudur, built in central Java around 800, is a stepped stone mountain of Buddhist teaching. Pilgrims walk clockwise up through walled galleries lined with carved stories, then out onto open circular terraces ringed with latticed stupas. The climb is the lesson: from desire, through form, to formlessness.",
+  "closing": "Why would a temple of carved stories end on open terraces of stupas?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Borobudur Temple Compounds",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and A stone mountain: 8th–9th centuries, central Java; base, five square terraces, three circular platforms, stupa"
+    },
+    {
+      "title": "Borobudur Temple Compounds",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592/",
+      "accessed": "2026-12-09",
+      "supports": "A stone mountain: three circular platforms and a monumental stupa"
+    },
+    {
+      "title": "Borobudur Temple Compounds",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592/",
+      "accessed": "2026-12-09",
+      "supports": "A stone mountain: stepped, unroofed pyramid of ten terraces, bell-shaped dome"
+    },
+    {
+      "title": "Borobudur Temple Compounds",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592/",
+      "accessed": "2026-12-09",
+      "supports": "A stone mountain: built around a hill"
+    },
+    {
+      "title": "Borobudur Temple Compounds",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Into the open: base = desire, square terraces = form, circles and stupa = formlessness"
+    },
+    {
+      "title": "Borobudur Temple Compounds",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592/",
+      "accessed": "2026-12-09",
+      "supports": "Into the open: the three spheres of desire, form and formlessness"
+    },
+    {
+      "title": "Borobudur Temple Compounds",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592/",
+      "accessed": "2026-12-09",
+      "supports": "Lost and rebuilt: rebuilt in two phases from mostly original materials, the second 1973–83"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and A stone mountain: the Śailendra dynasty built it around 800"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "A stone mountain: Śailendra means Lord of the Mountain"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "A stone mountain: a hill raised by its builders; Cover and Walking the walls: clockwise circumambulation upward"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Walking the walls: 1,460 reliefs in the first four galleries; teachings, past lives"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Walking the walls: the reliefs narrate the teachings and past lives"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Walking the walls: the Gandavyuha in the upper galleries"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Walking the walls: Suddhana and the fifty-three teachers"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Turn and The hidden foot: 160 reliefs concealed behind buttresses added after construction"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "The hidden foot: photographed in the late 19th century, then covered again"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "The hidden foot: the base shows the realm of desire"
+    },
+    {
+      "title": "The Borobudur, Mysterious Gold Plates and Singing Maps",
+      "publisher": "BiblioAsia, National Library Board, Singapore",
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-16-issue-3-oct-dec-2020-borobudur/",
+      "accessed": "2026-12-27",
+      "supports": "The hidden foot: four panels at the southeast corner are visible today"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Into the open: 72 latticework stupas with seated Buddhas"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Into the open: the central stupa, a symbol of the enlightened mind"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Turn and Into the open: from the dark galleries into the light of the open circular terraces"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Lost and rebuilt: disuse about a century after completion; rulers moved the centre; Raffles 1814"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Lost and rebuilt: Raffles heard islanders’ reports in 1814"
+    },
+    {
+      "title": "Borobudur",
+      "publisher": "Smarthistory (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20250115013540/https://smarthistory.org/borobudur/",
+      "accessed": "2026-12-09",
+      "supports": "Lost and rebuilt: “discovery” narratives discount the living history"
+    },
+    {
+      "title": "Borobudur: Detail, looking down from the summit at the many small stupas during restoration",
+      "publisher": "University of Notre Dame (Marble)",
+      "url": "https://marble.nd.edu/item/36270d29-24d9-4f84-88f9-7774b3449c62",
+      "accessed": "2026-12-09",
+      "supports": "Walking the walls: scenes of daily life in 8th-century Java, and Jataka tales"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000266.jpg",
+    "render": "original",
+    "description": "Borobudur seen from the northwest plateau: the stepped terraces with the great stupa at the summit.",
+    "creator": "Gunawan Kartapranata",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Borobudur-Nothwest-view.jpg",
+    "license": "Photograph CC BY-SA 3.0 or GFDL (Gunawan Kartapranata, via Wikimedia Commons; user's choice of license)",
+    "credit": "Borobudur from the northwest. Photo: Gunawan Kartapranata, CC BY-SA 3.0, via Wikimedia Commons. Downscaled.",
+    "accessed": "2026-12-09",
+    "modifications": "Downscaled from 2816×1108 to a 2,000 px long edge with sips; no crop.",
+    "restrictions": "Attribution and share-alike required if redistributed (CC BY-SA 3.0)",
+    "sha256": "2136ee44140db1b0763722e33bd2116c5ffdfdbeda1e5fc043c5567d31e0dc91",
+    "width": 2000,
+    "height": 787,
+    "bytes": 579659
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "gpt-6.2-sol + claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000266-drawing.svg",
+    "description": "A square terrace with nested circular walks and a central stupa, seen from above."
+  },
+  "format": 2,
+  "turn": "Near the top, the walls fall away and the sky opens.",
+  "story": [
+    {
+      "label": "A stone mountain",
+      "text": "Central Java, around 800. The Śailendra dynasty, whose name means “Lord of the Mountain,” builds on a natural hill, raising it higher.\n\nUNESCO describes a stepped, unroofed pyramid: a base, five square terraces, then three circular platforms, crowned by a great bell-shaped stupa. The walking route stays open to the sky, even where the galleries have walls. The whole building is a path to walk.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000266-b4.svg",
+        "description": "Borobudur in cross-section: a hatched, encased base, five square terraces with low walls, three rounder terraces with small stupas, and the great stupa on top."
+      }
+    },
+    {
+      "label": "The hidden foot",
+      "text": "The first chapter is mostly out of sight. Around the base run 160 carved reliefs. Soon after the temple was built, they were sealed behind stone buttresses added to carry the monument’s weight.\n\nIn the late 19th century the panels were uncovered and photographed, then covered again to keep the temple stable. Only four, at one corner, can be seen today. The carvings show the realm of desire.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000266-b2.jpg",
+        "description": "Relief O 39 on Borobudur’s hidden foot, photographed by Kassian Cephas in 1890–91 while the base was uncovered.",
+        "creator": "Kassian Cephas (photograph); relief by unknown 8th–9th-century sculptors",
+        "source_page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Reli%C3%ABf_O_39_op_de_verborgen_voet_van_de_Borobudur_TMnr_10015654.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/COLLECTIE_TROPENMUSEUM_Reli%C3%ABf_O_39_op_de_verborgen_voet_van_de_Borobudur_TMnr_10015654.jpg",
+        "license": "Public domain (photograph of 1890–91; Wereldmuseum Amsterdam / Tropenmuseum collection via Wikimedia Commons)",
+        "credit": "Kassian Cephas, Relief O 39 on the hidden foot of Borobudur, 1890–91. Wereldmuseum Amsterdam, via Wikimedia Commons (public domain)",
+        "accessed": "2026-12-09",
+        "modifications": "None; the source file is only 700×253 px and is used as is (no upscaling).",
+        "restrictions": null,
+        "sha256": "13a4467066d903daccccd103c841392857aa8332d581f224588ad083f2431ea9",
+        "width": 700,
+        "height": 253,
+        "bytes": 63666
+      }
+    },
+    {
+      "label": "Walking the walls",
+      "text": "Pilgrims walk clockwise, gallery by gallery, carved walls on either side. The first four galleries hold 1,460 narrative reliefs telling the Buddha’s teachings and his past lives. Some Borobudur reliefs also show scenes of daily life in 8th-century Java.\n\nMuch of the upper galleries tells one story: young Suddhana, who sets out to meet fifty-three teachers in search of the path."
+    },
+    {
+      "label": "Into the open",
+      "text": "Then the walls end. You come out of the dark galleries into the light of the circular terraces, open to the sky. Seventy-two stupas of stone latticework stand in rings, each sheltering a seated Buddha. At the summit is the great stupa, a symbol of the enlightened mind.\n\nBase, squares, circles: desire, form, formlessness."
+    },
+    {
+      "label": "Lost and rebuilt",
+      "text": "Borobudur fell into disuse, perhaps a century after it was finished, when Java’s rulers moved their centre. In 1814 the British lieutenant governor, Thomas Stamford Raffles, heard islanders’ reports of it. Smarthistory warns that such “discovery” stories discount the site’s living history.\n\nIt was rebuilt twice in the 20th century, mostly from its own stones, the second time in 1973–83."
+    }
+  ],
+  "meaning": "Borobudur teaches by moving you. You begin enclosed by stories, eyes on the wall beside you, and end in open air among the stupas, with the carved stories left below. Read this way, the change itself is the building’s argument.",
+  "links": [
+    {
+      "kind": "read",
+      "title": "UNESCO World Heritage: Borobudur Temple Compounds",
+      "url": "https://whc.unesco.org/en/list/592/"
+    },
+    {
+      "kind": "read",
+      "title": "Smarthistory on Borobudur as a path",
+      "url": "https://smarthistory.org/borobudur/"
+    }
+  ],
+  "related": [
+    {
+      "id": "MD000231",
+      "why": "The life of the Buddha, whose teachings and past lives line Borobudur’s galleries."
+    },
+    {
+      "id": "MD000217",
+      "why": "Another Buddhist landscape of temples, built on the mainland a few centuries later."
+    },
+    {
+      "id": "MD000134",
+      "why": "The island nation around it, where Borobudur stands on Java."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "revision": 2
+}

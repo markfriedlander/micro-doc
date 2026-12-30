@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="50" cy="36" rx="24" ry="6"/>
+    <path d="M58 42l10 10"/>
+    <ellipse cx="80" cy="55" rx="15" ry="4.5"/>
+    <path d="M86 51l8-10M80 51l6-10"/>
+    <ellipse cx="104" cy="39" rx="18" ry="3"/>
+    <path d="M118 52c20 6 30 22 28 40" stroke-width="1" stroke-dasharray="3 4"/>
+    <path d="M118 112h42c8 0 14-3 16-6-2-3-8-6-16-6h-30l-8-12h-6l3 12z"/>
+    <path d="M132 112l14 8h10l-6-8" stroke-width="1"/>
+    <path d="M150 104h2M156 104h2" stroke-width="1"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="28" cy="80" r="0.9"/><circle cx="170" cy="30" r="0.9"/><circle cx="150" cy="58" r="0.9"/><circle cx="40" cy="108" r="0.9"/><circle cx="96" cy="88" r="0.9"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SCREEN TO SPACE</text>
+</svg>

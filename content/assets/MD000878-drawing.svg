@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M126 20H34v98h92v-8M126 20v28M126 76v10"/>
+    <path d="M44 34l3 9 4-8 3 9 5-7 2 8 6-8 1 9 6-7 2 8 7-7 0 9 7-7" stroke-width="1.8"/>
+    <path d="M44 54l2 9 6-8 1 10 6-8 3 9 5-7 1 9 7-7" stroke-width="1.8"/>
+    <path d="M44 73l3 9 5-8 2 9 6-7 1 9 7-7 1 9 6-6 3 8 8-6" stroke-width="1.8"/>
+    <!-- fat marker: tip at 90,82 -->
+    <g transform="translate(90 82) rotate(-32)">
+      <path d="M0 0l5-3v6zM5-3l8-5h50v16H13l-8-5M13-8v16M50-8v16"/>
+    </g>
+    <!-- thin pencil: same tip -->
+    <g transform="translate(90 84) rotate(28)">
+      <path d="M0 0l12-3.500h58v7H12zM12-3.500v7M12 0h52M64-3.500v7"/>
+    </g>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHOSE HAND</text>
+</svg>

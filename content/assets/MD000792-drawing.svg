@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 48L34 28L46 37L70 8L92 34L108 21L132 43L152 27L190 52" stroke-width="0.900"/>
+    <path d="M62 18L68 23L72 17L78 21" stroke-width="0.900"/>
+    <!-- far ridge with seven poles -->
+    <path d="M8 86C40 78 70 76 100 76C130 76 160 78 192 86" stroke-width="1"/>
+    <path d="M16 84V54M43 79.500V49M71 77V46M100 76V44M129 77V46M157 79.500V49M184 84V54"/>
+    <path d="M11 58H21M38 53H48M66 50H76M95 48H105M124 50H134M152 53H162M179 58H189" stroke-width="1.200"/>
+    <path d="M16 56C26 62 34 60 43 51C53 58 61 57 71 48C81 55 90 54 100 46C110 54 119 55 129 48C139 57 147 58 157 51C166 60 174 62 184 56" stroke-width="0.900"/>
+    <!-- trail -->
+    <path d="M10 126C50 121 150 121 190 126"/>
+    <!-- mule and rider, facing right -->
+    <g transform="translate(35 29) scale(0.8)" stroke-width="1.800">
+      <path d="M59 100C65 97 78 97 84 99L90 89C91 86.500 95 86.500 97 89L102 95C102 98 99 99 97 97.500L93 96L88 105C87 108 85 109 82 109H64C60 109 58 105 59 100Z"/>
+      <path d="M92 87L91 81M95 87L96 81.500" stroke-width="1.500"/>
+      <circle cx="95.500" cy="91.500" r="0.900" fill="currentColor"/>
+      <path d="M62 108.500V116.500M66 109V116.500M81 109V116.500M85 108V116.500"/>
+      <path d="M59 101C55 103 55 109 56 112" stroke-width="1.500"/>
+      <path d="M72 98C70 90 71 84 75 82C79 84 80 90 79 98M76 87L86 92M75 98L77 107"/>
+      <circle cx="75" cy="77.500" r="3.400"/>
+      <path d="M67.500 75.500C71 73.500 79 73.500 82.500 75.500M71.500 74.300C72 70.500 78 70.500 78.500 74.300" stroke-width="1.500"/>
+    </g>
+  </g>
+  <text x="100" y="143" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SEVEN TOWNS</text>
+</svg>

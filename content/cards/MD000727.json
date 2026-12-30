@@ -1,0 +1,359 @@
+{
+  "id": "MD000727",
+  "subject": {
+    "title": "World War II Begins (1939)",
+    "canon_ref": "canon.txt:1024"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1939",
+    "kind": "event",
+    "start": 1939,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The night before World War II, Germany attacked itself.",
+  "turn": "One man was brought along to be the proof.",
+  "body": "On the evening of 31 August 1939, SS men in civilian clothes seized a German radio station at Gleiwitz, near the Polish border, and posed as Poles. At dawn Germany invaded Poland and claimed to be firing back. On 3 September, Britain and France declared war.",
+  "story": [
+    {
+      "label": "The order",
+      "text": "Nine days earlier, according to unsigned notes, Hitler told his commanders he would supply a propaganda reason for war, “never mind whether it be plausible or not. The victor shall not be asked later on whether we told the truth or not.”\n\nBy then an SS man, Alfred Naujocks, had his orders from the security chief Reinhard Heydrich: fake a Polish attack. “Practical proof is needed,” he recalled Heydrich saying."
+    },
+    {
+      "label": "The proof",
+      "text": "The proof was Franz Honiok (Franciszek in Polish), a farm-machinery salesman from a village nearby. He was a German citizen, but he had fought in an uprising to join the region to Poland. The Gestapo arrested him the day before.\n\nNaujocks later swore that he received an unconscious man at the station, blood on his face. Such men were code-named “Canned Goods.” Honiok was shot and left at the scene."
+    },
+    {
+      "label": "Nine words",
+      "text": "One of the raiders was to read a speech in Polish, calling for a fight against the Germans. Naujocks swore it ran three or four minutes.\n\nHistorians think only the opening went out: “Attention, this is Gliwice. The radio station is in Polish hands.” In Polish, nine words. Perhaps the microphone was badly connected. Two hours later, Berlin radio broadcast its report of Polish provocations anyway. It was already prepared."
+    },
+    {
+      "label": "Morning",
+      "text": "Germany sent nearly 1.5 million men into Poland. Hitler told the Reichstag there had been fourteen frontier incidents in the night. He didn’t name Gleiwitz. “Since 5.45 A.M. we have been returning the fire,” he said.\n\nThe story didn’t keep Poland’s allies out of the war, and in the news of the fighting the radio station was soon forgotten.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000727-b4.jpg",
+        "description": "The German battleship Schleswig-Holstein in the harbor channel at Danzig during the shelling of the Polish post at Westerplatte, smoke drifting across the sky behind it.",
+        "creator": "Unknown photographer",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Schleswig-Holstein_podczas_ostrza%C5%82u_Westerplatte.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Schleswig-Holstein_podczas_ostrza%C5%82u_Westerplatte.jpg",
+        "license": "Public domain",
+        "credit": "Unknown photographer; Institute of National Remembrance (Poland), via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Downscaled from 1861 × 1344 to 1600 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "088f562c5e4e0549681627fae596d161442c33a72fa55e05d99e450c9b4f2aac",
+        "width": 1600,
+        "height": 1155,
+        "bytes": 364756
+      }
+    },
+    {
+      "label": "The question",
+      "text": "Germany lost, so someone did ask. On 20 December 1945, Naujocks’s sworn statement was read out at the Nuremberg trial. It didn’t give the dead man’s name.\n\nHoniok’s body has never been found. In 2021 the city, now Gliwice in Poland, named the square around the old radio mast after him."
+    }
+  ],
+  "closing": "The statement calls him Canned Goods. The square says Franz Honiok.",
+  "related": [
+    {
+      "id": "MD000695",
+      "why": "How Hitler came to power six years earlier."
+    },
+    {
+      "id": "MD000640",
+      "why": "The country that was attacked, and the song it kept."
+    },
+    {
+      "id": "MD000645",
+      "why": "The treaty Hitler blamed in his speech that morning."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Naujocks’s sworn statement, in full (Harvard Law School)",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text"
+    },
+    {
+      "kind": "read",
+      "title": "Invasion of Poland, Fall 1939 (US Holocaust Memorial Museum)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Invasion of Poland, Fall 1939",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+      "accessed": "2026-12-27",
+      "supports": "Headline and body: a phony attack on a German radio station, blamed on Poles"
+    },
+    {
+      "title": "Affidavit of Alfred Helmut Naujocks, 20 November 1945 (2751-PS)",
+      "publisher": "Harvard Law School Library, Nuremberg Trials Project",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body and The order: the order to fake a Polish attack near Gleiwitz"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "Body: SS men in civilian clothes, 31 August 1939, a station then in Germany"
+    },
+    {
+      "title": "Invasion of Poland, Fall 1939",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+      "accessed": "2026-12-27",
+      "supports": "Body and Morning: the invasion at dawn"
+    },
+    {
+      "title": "Invasion of Poland, Fall 1939",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+      "accessed": "2026-12-27",
+      "supports": "Body and Morning: Britain and France declared war on 3 September"
+    },
+    {
+      "title": "Judgment of the International Military Tribunal, 30 September 1946",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/09-30-46.asp",
+      "accessed": "2026-12-27",
+      "supports": "The order: Hitler’s words, as the tribunal quoted them"
+    },
+    {
+      "title": "Judgment of the International Military Tribunal, 30 September 1946",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/09-30-46.asp",
+      "accessed": "2026-12-27",
+      "supports": "The order: the words come from unsigned notes of the speech"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, 26 November 1945",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/11-26-45.asp",
+      "accessed": "2026-12-27",
+      "supports": "The order: the date, and that he was speaking to his commanders"
+    },
+    {
+      "title": "Affidavit of Alfred Helmut Naujocks, 20 November 1945 (2751-PS)",
+      "publisher": "Harvard Law School Library, Nuremberg Trials Project",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+      "accessed": "2026-12-27",
+      "supports": "The order: Naujocks had his orders by about 10 August"
+    },
+    {
+      "title": "Affidavit of Alfred Helmut Naujocks, 20 November 1945 (2751-PS)",
+      "publisher": "Harvard Law School Library, Nuremberg Trials Project",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+      "accessed": "2026-12-27",
+      "supports": "The order: Heydrich’s words, as Naujocks gave them"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "Turn and The proof: Honiok’s death was meant as evidence; a German citizen and former insurgent"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "The proof: both forms of his name"
+    },
+    {
+      "title": "Skwer pod radiostacją otrzymał imię Franza Honioka – ofiary prowokacji gliwickiej",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/124010",
+      "accessed": "2026-12-27",
+      "supports": "The proof: his village, near Gliwice"
+    },
+    {
+      "title": "Skwer pod radiostacją otrzymał imię Franza Honioka – ofiary prowokacji gliwickiej",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/124010",
+      "accessed": "2026-12-27",
+      "supports": "The proof: the uprising, and joining Upper Silesia to Poland"
+    },
+    {
+      "title": "Skwer pod radiostacją otrzymał imię Franza Honioka – ofiary prowokacji gliwickiej",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/124010",
+      "accessed": "2026-12-27",
+      "supports": "The proof: his work"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "The proof: arrested by the Gestapo the day before, and shot at the scene"
+    },
+    {
+      "title": "Affidavit of Alfred Helmut Naujocks, 20 November 1945 (2751-PS)",
+      "publisher": "Harvard Law School Library, Nuremberg Trials Project",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+      "accessed": "2026-12-27",
+      "supports": "The proof: the man at the station"
+    },
+    {
+      "title": "Affidavit of Alfred Helmut Naujocks, 20 November 1945 (2751-PS)",
+      "publisher": "Harvard Law School Library, Nuremberg Trials Project",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+      "accessed": "2026-12-27",
+      "supports": "The proof: the blood"
+    },
+    {
+      "title": "Affidavit of Alfred Helmut Naujocks, 20 November 1945 (2751-PS)",
+      "publisher": "Harvard Law School Library, Nuremberg Trials Project",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+      "accessed": "2026-12-27",
+      "supports": "The proof and closing: the code name"
+    },
+    {
+      "title": "Affidavit of Alfred Helmut Naujocks, 20 November 1945 (2751-PS)",
+      "publisher": "Harvard Law School Library, Nuremberg Trials Project",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+      "accessed": "2026-12-27",
+      "supports": "Nine words: what the speech was to say"
+    },
+    {
+      "title": "Affidavit of Alfred Helmut Naujocks, 20 November 1945 (2751-PS)",
+      "publisher": "Harvard Law School Library, Nuremberg Trials Project",
+      "url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+      "accessed": "2026-12-27",
+      "supports": "Nine words: Naujocks’s own account of the broadcast"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "Nine words: what historians now accept, and what may have gone wrong"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "Nine words: the words that went out, nine in Polish"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "Nine words: the broadcast prepared in Berlin"
+    },
+    {
+      "title": "Invasion of Poland, Fall 1939",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+      "accessed": "2026-12-27",
+      "supports": "Morning: the size of the invasion"
+    },
+    {
+      "title": "Address by Adolf Hitler, September 1, 1939",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/wwii/gp2.asp",
+      "accessed": "2026-12-27",
+      "supports": "Morning: fourteen incidents"
+    },
+    {
+      "title": "Address by Adolf Hitler, September 1, 1939",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/wwii/gp2.asp",
+      "accessed": "2026-12-27",
+      "supports": "Body and Morning: the claim to be firing back"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "Morning: the pretext failed with Poland’s allies"
+    },
+    {
+      "title": "W 81. rocznicę prowokacji gliwickiej przypomniano jej ofiarę – Franza Honioka",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/119089",
+      "accessed": "2026-12-27",
+      "supports": "Morning: the radio station lost among the war news"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, 20 December 1945",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/12-20-45.asp",
+      "accessed": "2026-12-27",
+      "supports": "The question: the statement in court, 20 December 1945"
+    },
+    {
+      "title": "85. rocznica „prowokacji gliwickiej” (in Polish)",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/159656",
+      "accessed": "2026-12-27",
+      "supports": "The question: his body"
+    },
+    {
+      "title": "Skwer pod radiostacją otrzymał imię Franza Honioka – ofiary prowokacji gliwickiej",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/124010",
+      "accessed": "2026-12-27",
+      "supports": "The question and closing: the square and its name"
+    },
+    {
+      "title": "85. rocznica „prowokacji gliwickiej” (in Polish)",
+      "publisher": "dzieje.pl (Polish Press Agency and the Polish History Museum)",
+      "url": "https://dzieje.pl/node/159656",
+      "accessed": "2026-12-27",
+      "supports": "The question: named in 2021"
+    },
+    {
+      "title": "Address by Adolf Hitler, September 1, 1939",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/wwii/gp2.asp",
+      "accessed": "2026-12-27",
+      "supports": "Related, Versailles: Hitler blamed the treaty in the speech"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000727.jpg",
+    "render": "original",
+    "description": "The radio mast at Gliwice, once Gleiwitz, on a gray December day: a tall, dark lattice tower of wood narrowing to a point, with empty benches and bare trees below it.",
+    "creator": "Jagro",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Gliwice_Radio_Tower.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Gliwice_Radio_Tower.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Jagro, CC BY-SA 3.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 3000 × 4000 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution and share-alike required (CC BY-SA 3.0).",
+    "sha256": "ee29ef2c6758a0071aaf4d8297390d0702238c35e6ad8e0c252a98498cb4c108",
+    "width": 1500,
+    "height": 2000,
+    "bytes": 626804
+  },
+  "drawing": {
+    "file": "MD000727-drawing.svg",
+    "description": "A round desk microphone of the period beside nine heavy strokes, one for each Polish word that historians think went out, followed by dots for the rest of the speech. Schematic: the station’s own microphone may have looked different."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

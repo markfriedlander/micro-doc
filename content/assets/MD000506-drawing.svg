@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 96h168v28h-168z"/>
+    <path d="M28 96v28M40 96v28M52 96v28M64 96v28M76 96v28M88 96v28M100 96v28M112 96v28M124 96v28M136 96v28M148 96v28M160 96v28M172 96v28" stroke-width="1"/>
+    <path d="M25.5 113V50L27 30h2L30.5 50V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M37.5 113V36L39 16h2L42.5 36V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M38.5 32l-7 -6M41.5 40l7 -7" stroke-width="1"/>
+    <path d="M61.5 113V44L63 24h2L66.5 44V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M73.5 113V32L75 12h2L78.5 32V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M74.5 28l-7 -6M77.5 36l7 -7" stroke-width="1"/>
+    <path d="M85.5 113V48L87 28h2L90.5 48V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M109.5 113V38L111 18h2L114.5 38V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M113.5 42l7 -7" stroke-width="1"/>
+    <path d="M121.5 113V54L123 34h2L126.5 54V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M145.5 113V34L147 14h2L150.5 34V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M146.5 30l-7 -6M149.5 38l7 -7" stroke-width="1"/>
+    <path d="M157.5 113V46L159 26h2L162.5 46V113z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M169.5 113V40L171 20h2L174.5 40V113z" fill="currentColor" stroke-width="0.8"/>
+    <circle cx="136" cy="70" r="2.6" fill="currentColor"/>
+    <path d="M134.6 74h2.8l3.2 14h-9.2zM134.4 88v7M137.6 88v7" stroke-width="1.2"/>
+    <circle cx="100" cy="30" r="7"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">A DARK WOOD</text>
+</svg>

@@ -3,6 +3,7 @@
 //  no celebration, no pressure: a library you're building, not a score.
 
 import SwiftUI
+import UIKit
 
 // ==== LEGO START: 14 My Canon & Browse (Index, Category, Era, Lists) ====
 
@@ -14,6 +15,8 @@ enum BrowseTarget: Hashable, Identifiable {
     case pack(String)        // installed pack key "<uuid>@<version>"
     case packs               // the list of installed packs
     case guide               // How MicroDoc works
+    case ais                 // Your AIs
+    case drawings            // every drawing, in a new order each time
 
     var id: String {
         switch self {
@@ -23,6 +26,8 @@ enum BrowseTarget: Hashable, Identifiable {
         case .pack(let k): return "pack:\(k)"
         case .packs: return "packs"
         case .guide: return "guide"
+        case .ais: return "ais"
+        case .drawings: return "drawings"
         }
     }
 
@@ -34,15 +39,17 @@ enum BrowseTarget: Hashable, Identifiable {
 struct BrowseView: View {
     let target: BrowseTarget
     @Environment(AppModel.self) private var model
+    @Environment(\.palette) private var p
     @Environment(\.colorScheme) private var scheme
     @State private var path: [BrowseTarget] = []
     @State private var pickingFile = false
     @State private var commissioning = false
+    @State private var openMaking: PackInTheMaking?
+    @State private var startedPack: String?
     @State private var confirmFreshStart = false
     @State private var confirmListUnread: [String]? = nil
 
     var body: some View {
-        let p = Palette.of(scheme)
         NavigationStack(path: $path) {
             page(target, p)
                 .navigationDestination(for: BrowseTarget.self) { page($0, p) }
@@ -57,7 +64,7 @@ struct BrowseView: View {
                 .toolbar {
                     ToolbarItem(placement: .topBarTrailing) {
                         Button("Done") { model.browse = nil }
-                            .font(Typeface.label).tracking(1).textCase(.uppercase).foregroundStyle(p.secondary)
+                            .smallCaps(p).textCase(.uppercase)
                     }
                 }
         } else {
@@ -69,8 +76,16 @@ struct BrowseView: View {
                 case .era(let e): list(title: BrowseTarget.eraLabel(e), cards: model.cards(inEra: e), showYear: false, p)
                 case .packs: packsList(p)
                 case .guide: EmptyView()
+                case .ais: YourAIsView()
+                case .drawings: DrawingWall()
                 case .pack(let k):
-                    list(title: PackStore.installed().first { $0.id == k }?.title ?? "Pack", cards: model.cards(inPack: k), showYear: true, p)
+                    let pack = PackStore.installed(k)
+                    list(title: pack?.title ?? "Pack", cards: model.cards(inPack: k), showYear: true, about: pack.flatMap(model.standing), p) {
+                        openMaking = pack.flatMap(model.reopen)
+                    }
+                    .sheet(item: $openMaking) { m in
+                        MakingView(packID: m.packID).environment(model).environment(\.colorScheme, scheme).environment(\.palette, p)
+                    }
                 }
             }
             .padding(.horizontal, 24).padding(.bottom, 32)
@@ -79,10 +94,28 @@ struct BrowseView: View {
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 Button("Done") { model.browse = nil }
-                    .font(Typeface.label).tracking(1).textCase(.uppercase).foregroundStyle(p.secondary)
+                    .smallCaps(p).textCase(.uppercase)
             }
         }
         .toolbarBackground(p.background, for: .navigationBar)
+        }
+    }
+
+    /// "2 h 40 m", "12 m", or "under a minute".
+    static func duration(_ seconds: Double) -> String {
+        let m = Int(seconds / 60)
+        if m < 1 { return "under a minute" }
+        return m >= 60 ? "\(m / 60) h \(m % 60) m" : "\(m) m"
+    }
+
+    static func standing(_ s: PackInTheMaking.Stage) -> String {
+        switch s {
+        case .beingWritten, .writing: return "being written ›"
+        case .lookingUp: return "looking things up ›"
+        case .secondOpinion: return "second opinion ›"
+        case .outForChecking: return "out for checking ›"
+        case .asking: return "being checked ›"
+        case .ready: return "ready ›"
         }
     }
 
@@ -97,6 +130,20 @@ struct BrowseView: View {
         if s.cardsSeen > 0 {
             row(p) { Text("\(s.cardsSeen) seen but not finished"); Spacer() }
         }
+        let t = model.readingTime
+        row(p) {
+            Text("Time reading")
+            Spacer()
+            Text("\(Self.duration(t.week)) this week · \(Self.duration(t.total)) since you began")
+                .foregroundStyle(p.secondary).multilineTextAlignment(.trailing)
+        }
+
+        sectionLabel("By drawing", p)
+        DrawingStrip().padding(.top, 8)
+        Button { path.append(.drawings) } label: {
+            row(p) { Text("Browse by drawing"); Spacer(); Text("›").foregroundStyle(p.secondary) }.contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
 
         sectionLabel("By category", p)
         ForEach(s.categories, id: \.name) { c in
@@ -106,7 +153,7 @@ struct BrowseView: View {
                     ProgressBar(fraction: c.total == 0 ? 0 : Double(c.read) / Double(c.total), p: p)
                 }
                 .padding(.vertical, 12)
-                .overlay(alignment: .bottom) { Rectangle().fill(p.hairline).frame(height: 1) }
+                .underline(p)
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
@@ -117,7 +164,7 @@ struct BrowseView: View {
             ForEach(s.recent) { card in cardRow(card, p) }
         }
         Text("Read means you reached the end: the last page of a subject's story, or a few seconds on a one-page card. Seen means you saw its first page.")
-            .font(Typeface.label).foregroundStyle(p.secondary).padding(.top, 20)
+            .smallNote(p).padding(.top, 20)
 
         Button { path.append(.guide) } label: {
             row(p) { Text("How MicroDoc works"); Spacer(); Text("›").foregroundStyle(p.secondary) }
@@ -145,7 +192,7 @@ struct BrowseView: View {
         Text(model.pictureMode == .drawings
              ? "House-style drawings where a card has one (\(model.drawingCount) of \(model.cards.count) so far); the photograph otherwise."
              : "The real thing: artworks, covers, places and people.")
-            .font(Typeface.label).foregroundStyle(p.secondary)
+            .smallNote(p)
         sectionLabel("Sources", p)
         Toggle(isOn: Binding(get: { model.sourcesInReader }, set: { model.sourcesInReader = $0 })) {
             Text("Open in Reader when possible").foregroundStyle(p.body)
@@ -156,7 +203,19 @@ struct BrowseView: View {
         }
         .tint(p.secondary).padding(.vertical, 6)
         Text("Turn either off if a source page looks wrong (missing pictures, odd colours). In Reader you can also leave it for one page with Safari's own button.")
-            .font(Typeface.label).foregroundStyle(p.secondary)
+            .smallNote(p)
+        let unfinished = model.making.filter(\.isUnfinished)
+        if !unfinished.isEmpty {
+            sectionLabel("In the making", p)
+            ForEach(unfinished) { m in
+                Button { openMaking = m } label: {
+                    row(p) { Text(m.topic); Spacer(); Text(Self.standing(m.stage)).foregroundStyle(p.secondary) }
+                }
+                .buttonStyle(.plain)
+                .contextMenu { Button("Remove from this list") { model.takeOffList(m) } }
+                .accessibilityAction(named: "Remove from this list") { model.takeOffList(m) }
+            }
+        }
         sectionLabel("Add to your library", p)
         Button { pickingFile = true } label: {
             row(p) { Text("Add cards from a file…"); Spacer() }
@@ -169,6 +228,11 @@ struct BrowseView: View {
             row(p) { Text("Commission a pack…"); Spacer() }
         }
         .buttonStyle(.plain)
+        Button { path.append(.ais) } label: {
+            row(p) { Text("Your AIs"); Spacer(); Text((AI.allCases.filter(\.isReady).map(\.rawValue).joined(separator: ", ") + " ›")).foregroundStyle(p.secondary) }
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
         Button { confirmFreshStart = true } label: {
             row(p) { Text("Start fresh (mark everything unread)").foregroundStyle(p.secondary); Spacer() }
         }
@@ -176,10 +240,16 @@ struct BrowseView: View {
         .confirmationDialog("Mark all \(model.cards.count) cards as unread?", isPresented: $confirmFreshStart, titleVisibility: .visible) {
             Button("Mark everything unread", role: .destructive) { model.resetReading() }
         } message: { Text("Your past reading is kept in your history; only the read marks are cleared.") }
-        .sheet(isPresented: $commissioning) {
-            CommissionView().environment(model).environment(\.colorScheme, scheme)
+        .sheet(item: $openMaking) { m in
+            MakingView(packID: m.packID).environment(model).environment(\.colorScheme, scheme).environment(\.palette, p)
+        }
+        .sheet(isPresented: $commissioning, onDismiss: {
+            openMaking = model.making.first { $0.packID == startedPack }; startedPack = nil
+        }) {
+            CommissionView { startedPack = $0 }.environment(model).environment(\.colorScheme, scheme).environment(\.palette, p)
         }
     }
+
 
     @ViewBuilder
     private func packsList(_ p: Palette) -> some View {
@@ -196,11 +266,16 @@ struct BrowseView: View {
     // MARK: Lists
 
     @ViewBuilder
-    private func list(title: String, cards: [Card], showYear: Bool, _ p: Palette) -> some View {
+    private func list(title: String, cards: [Card], showYear: Bool, about: String? = nil, _ p: Palette, ask: @escaping () -> Void = {}) -> some View {
         Text(title).font(Typeface.endTitle).foregroundStyle(p.headline).padding(.top, 8)
         Text("\(cards.filter { model.reading.read[$0.id] != nil }.count) of \(cards.count) read")
-            .font(Typeface.label).tracking(1).textCase(.uppercase).foregroundStyle(p.secondary)
+            .smallCaps(p).textCase(.uppercase)
             .padding(.top, 4).padding(.bottom, 12)
+        if let about {
+            Text(about).font(Typeface.body).foregroundStyle(p.body).padding(.bottom, 4)
+            Button(action: ask) { row(p) { Text("Ask an AI to check it"); Spacer(); Text("›").foregroundStyle(p.secondary) }.contentShape(Rectangle()) }
+                .buttonStyle(.plain).padding(.bottom, 12)
+        }
         ForEach(cards) { card in cardRow(card, p, showYear: showYear) }
         let readIDs = cards.map(\.id).filter { model.reading.read[$0] != nil }
         HStack(spacing: 24) {
@@ -211,7 +286,7 @@ struct BrowseView: View {
                 Button("Mark all read") { model.setRead(cards.map(\.id), true) }
             }
         }
-        .font(Typeface.label).tracking(1).textCase(.uppercase).foregroundStyle(p.secondary)
+        .smallCaps(p).textCase(.uppercase)
         .buttonStyle(.plain).padding(.top, 20)
         .confirmationDialog("Mark \(confirmListUnread?.count ?? 0) cards as unread?",
                             isPresented: Binding(get: { confirmListUnread != nil }, set: { if !$0 { confirmListUnread = nil } }),
@@ -219,7 +294,7 @@ struct BrowseView: View {
             Button("Mark unread") { if let ids = confirmListUnread { model.setRead(ids, false) }; confirmListUnread = nil }
         }
         Text("Tip: press and hold any card to mark just that one.")
-            .font(Typeface.label).foregroundStyle(p.secondary).padding(.top, 8)
+            .smallNote(p).padding(.top, 8)
     }
 
     private func cardRow(_ card: Card, _ p: Palette, showYear: Bool = false) -> some View {
@@ -232,32 +307,26 @@ struct BrowseView: View {
                 VStack(alignment: .leading, spacing: 3) {
                     Text(card.headline).font(Typeface.body).foregroundStyle(p.body)
                     Text([card.subject.title, showYear ? card.date?.display : card.category].compactMap { $0 }.joined(separator: " · "))
-                        .font(Typeface.label).foregroundStyle(p.secondary)
+                        .smallNote(p)
                 }
                 Spacer(minLength: 0)
             }
             .padding(.vertical, 12)
-            .overlay(alignment: .bottom) { Rectangle().fill(p.hairline).frame(height: 1) }
+            .underline(p)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .contextMenu {
-            if model.reading.read[card.id] != nil {
-                Button("Mark as unread") { model.setRead([card.id], false) }
-            } else {
-                Button("Mark as read") { model.setRead([card.id], true) }
-            }
-        }
+        .modifier(ReadMark(model: model, id: card.id))
     }
 
     private func row<C: View>(_ p: Palette, @ViewBuilder _ c: () -> C) -> some View {
         HStack { c() }.font(Typeface.body).foregroundStyle(p.body)
             .padding(.vertical, 12)
-            .overlay(alignment: .bottom) { Rectangle().fill(p.hairline).frame(height: 1) }
+            .underline(p)
     }
 
     private func sectionLabel(_ s: String, _ p: Palette) -> some View {
-        Text(s).font(Typeface.label).tracking(1).textCase(.uppercase).foregroundStyle(p.secondary)
+        Text(s).smallCaps(p).textCase(.uppercase)
             .padding(.top, 28).padding(.bottom, 4)
     }
 }

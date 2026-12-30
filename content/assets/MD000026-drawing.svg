@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 100 h152"/>
+    <rect x="42" y="72" width="34" height="28"/>
+    <path d="M128 100 v-34"/>
+    <path d="M128 82 q-14 -2 -18 -14 q14 0 18 14 z M128 72 q12 -4 16 -16 q-13 1 -16 16 z"/>
+    <path d="M128 62 v-28" stroke-dasharray="2 3"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">GROWTH?</text>
+</svg>

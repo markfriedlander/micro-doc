@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="0.900" stroke-dasharray="1.500 4">
+      <path d="M20 62V42H26C28 32 38 28 50 30L46 36C40 36 38 40 38 42H44V62Z"/>
+      <path d="M44 48H84V56H44"/>
+    </g>
+    <path d="M116 58V36H122C124 26 134 21 147 23L143 30C137 30 134 33 134 36H140V58Z"/>
+    <path d="M140 43H158L155 46L160 48L156 51H140"/>
+    <path d="M166 66L170 62L168 58L173 58L192 74L187 81Z"/>
+    <path d="M52 80V100M47 80H57M128 74V100M123 74H133"/>
+    <path d="M14 100H88M112 100H188"/>
+    <path d="M100 24V108" stroke-width="0.800"/>
+  </g>
+  <text x="101" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">NOW YOU SEE IT</text>
+</svg>

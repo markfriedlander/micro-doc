@@ -1,0 +1,195 @@
+{
+  "id": "MD000724",
+  "format": 2,
+  "subject": {
+    "title": "A Day in the Life — The Beatles (1967)",
+    "canon_ref": "canon.txt:702"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1967",
+    "kind": "released",
+    "start": 1967,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "“A Day in the Life” was first going to end with a hum.",
+  "turn": "How do you keep a piano chord from dying away?",
+  "body": "“A Day in the Life” (1967) joins a song John Lennon was stuck on to one Paul McCartney was working on. An orchestra climbs to a peak, and then the song has to land. The Beatles and friends tried humming. Twelve days later they replaced it with one piano chord.",
+  "story": [
+    {
+      "label": "One chord",
+      "text": "Abbey Road, 22 February 1967. Lennon, McCartney, Ringo Starr and their assistant Mal Evans, at three pianos, all hit E major. Striking it at the same instant takes nine attempts.\n\nIn the control room, engineer Geoff Emerick starts with the faders far down. As the sound dies away he pushes them up, and the chord seems to hover. By the end, producer George Martin wrote, you could hear the air-conditioning."
+    }
+  ],
+  "meaning": null,
+  "closing": "Listen past the chord. When are you sure it has stopped?",
+  "related": [
+    {
+      "id": "MD000543",
+      "why": "The album it closes, and the orchestra in red noses that climbs before the chord."
+    },
+    {
+      "id": "MD000342",
+      "why": "Another Lennon song made by joining two pieces, begun about two months earlier."
+    },
+    {
+      "id": "MD000723",
+      "why": "Three years on, Lennon opens an album with one tolling bell and very little else."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "10 things about A Day in the Life (Rolling Stone)",
+      "url": "https://www.rollingstone.com/feature/beatles-a-day-in-the-life-10-things-you-didnt-know-191427/"
+    },
+    {
+      "kind": "read",
+      "title": "The night of the final chord, with the studio talk (The Beatles Bible)",
+      "url": "https://beatlesbible.com/1967/02/22/recording-mixing-a-day-in-the-life"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Beatles’ ‘A Day in the Life’: 10 Things You Didn’t Know",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/beatles-a-day-in-the-life-10-things-you-didnt-know-191427/",
+      "accessed": "2026-12-27",
+      "supports": "One chord: the overdub session of 22 February"
+    },
+    {
+      "title": "A Day In The Life, page 2",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/a-day-in-the-life/2/",
+      "accessed": "2026-12-27",
+      "supports": "Headline; Body: the hummed ending, tried first"
+    },
+    {
+      "title": "A Day In The Life, page 2",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/a-day-in-the-life/2/",
+      "accessed": "2026-12-27",
+      "supports": "Body: the Beatles and friends"
+    },
+    {
+      "title": "A Day In The Life, page 2",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/a-day-in-the-life/2/",
+      "accessed": "2026-12-27",
+      "supports": "Body: twelve days later the piano chord replaced it"
+    },
+    {
+      "title": "The story of the greatest thing The Beatles ever recorded",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded",
+      "accessed": "2026-12-27",
+      "supports": "Body: Lennon was stuck"
+    },
+    {
+      "title": "A Day In The Life, page 2",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/a-day-in-the-life/2/",
+      "accessed": "2026-12-27",
+      "supports": "Body: the orchestra’s climb, recorded on 10 February"
+    },
+    {
+      "title": "The story of the greatest thing The Beatles ever recorded",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded",
+      "accessed": "2026-12-27",
+      "supports": "Body: McCartney had another song; the two were joined"
+    },
+    {
+      "title": "A Day In The Life",
+      "publisher": "The Beatles (official site)",
+      "url": "https://www.thebeatles.com/day-life",
+      "accessed": "2026-12-27",
+      "supports": "Body: the orchestra’s climbs, and an ending decided late"
+    },
+    {
+      "title": "A Day In The Life",
+      "publisher": "The Beatles (official site)",
+      "url": "https://www.thebeatles.com/day-life",
+      "accessed": "2026-12-27",
+      "supports": "Body: released in 1967"
+    },
+    {
+      "title": "Recording, mixing: A Day In The Life (22 February 1967)",
+      "publisher": "The Beatles Bible",
+      "url": "https://beatlesbible.com/1967/02/22/recording-mixing-a-day-in-the-life",
+      "accessed": "2026-12-27",
+      "supports": "One chord: four players, three pianos, E major"
+    },
+    {
+      "title": "Recording, mixing: A Day In The Life (22 February 1967)",
+      "publisher": "The Beatles Bible",
+      "url": "https://beatlesbible.com/1967/02/22/recording-mixing-a-day-in-the-life",
+      "accessed": "2026-12-27",
+      "supports": "One chord: nine attempts to strike it together"
+    },
+    {
+      "title": "Recording, mixing: A Day In The Life (22 February 1967)",
+      "publisher": "The Beatles Bible",
+      "url": "https://beatlesbible.com/1967/02/22/recording-mixing-a-day-in-the-life",
+      "accessed": "2026-12-27",
+      "supports": "One chord: the faders low at the moment of impact"
+    },
+    {
+      "title": "Recording, mixing: A Day In The Life (22 February 1967)",
+      "publisher": "The Beatles Bible",
+      "url": "https://beatlesbible.com/1967/02/22/recording-mixing-a-day-in-the-life",
+      "accessed": "2026-12-27",
+      "supports": "Turn; One chord: the faders raised as the sound died away"
+    },
+    {
+      "title": "The Beatles’ ‘Sgt. Pepper’: It Was Twenty Years Ago Today…",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-news/the-beatles-sgt-pepper-it-was-twenty-years-ago-today-98632/3/",
+      "accessed": "2026-12-27",
+      "supports": "One chord: the chord seems to hover"
+    },
+    {
+      "title": "Recording, mixing: A Day In The Life (22 February 1967)",
+      "publisher": "The Beatles Bible",
+      "url": "https://beatlesbible.com/1967/02/22/recording-mixing-a-day-in-the-life",
+      "accessed": "2026-12-27",
+      "supports": "One chord: the air-conditioning"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/a-day-in-the-life/1441164604?i=1441165168",
+      "label": "Play A Day in the Life on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The cover of Sgt. Pepper’s Lonely Hearts Club Band (1967), the album the song closes.",
+    "credit": "Sleeve design: Peter Blake and Jann Haworth; photograph: Michael Cooper; cover shown on Apple Music",
+    "link": "https://music.apple.com/us/album/sgt-peppers-lonely-hearts-club-band/1441164604"
+  },
+  "drawing": {
+    "file": "MD000724-drawing.svg",
+    "description": "Above, a sound struck hard at the left and shrinking to almost nothing at the right. Below, a row of studio faders, each set higher than the last. A schematic of the idea, not a measurement. Labelled HOLDING ON."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

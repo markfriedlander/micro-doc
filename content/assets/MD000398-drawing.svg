@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112h172" stroke-width="1"/>
+    <path d="M150 112a16 16 0 0 1 32 0" stroke-width="1"/>
+    <path d="M70 112V18h60v94"/>
+    <path d="M74 22h52v86H74z" stroke-width="1"/>
+    <path d="M100 30v54M86 48h28"/>
+    <path d="M100 30c0-4-3-8-7-7s-3 5 0 5M100 30c0-4 3-8 7-7s3 5 0 5" stroke-width="1.2"/>
+    <path d="M86 48c-4 0-8-3-7-7s5-3 5 0M86 48c-4 0-8 3-7 7s5 3 5 0" stroke-width="1.2"/>
+    <path d="M114 48c4 0 8-3 7-7s-5-3-5 0M114 48c4 0 8 3 7 7s-5 3-5 0" stroke-width="1.2"/>
+    <path d="M100 84v-14M100 72c-6 0-11-4-11-10M100 72c6 0 11-4 11-10" stroke-width="1.2"/>
+    <circle cx="100" cy="94" r="10" stroke-width="1.2"/>
+    <circle cx="100" cy="94" r="3" stroke-width="1"/>
+    <path d="M100 84v20M90 94h20M93 87l14 14M107 87l-14 14" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">KHACHKAR</text>
+</svg>

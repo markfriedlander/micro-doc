@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 10L106 12L109 19L103 27L106 33L101 38L108 45L113 56L119 66L123 76L127 86L134 92L140 98L139 106L133 112L137 116L131 120L118 123L104 124L92 126L80 128L68 133L64 131L72 124L82 120L88 114L80 112L74 106L70 98L75 92L72 86L80 82L88 80L87 70L83 62L76 58L79 50L72 42L78 34L80 26L86 18Z"/>
+    <circle cx="110" cy="116" r="2.2" fill="currentColor" stroke="none"/>
+    <circle cx="110" cy="116" r="4.5" stroke-width="1"/>
+    <circle cx="100" cy="20" r="1.6" fill="currentColor" stroke="none"/>
+    <circle cx="77" cy="104" r="1.6" fill="currentColor" stroke="none"/>
+    <path d="M101 23Q118 70 110 111" stroke-width="1" stroke-dasharray="1.5 3"/>
+    <path d="M80 105Q96 106 106 114" stroke-width="1" stroke-dasharray="1.5 3"/>
+    <path d="M105.5 106L110 111L111.5 104.5" stroke-width="1"/>
+  </g>
+  <text x="160" y="40" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">TO MIDWINTER</text>
+</svg>

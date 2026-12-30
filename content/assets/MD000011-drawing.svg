@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 96H178" stroke-width="1"/>
+    <path d="M52 96C56 84 53 66 54 46M76 96C72 84 75 66 74 46"/>
+    <ellipse cx="64" cy="46" rx="10" ry="3.4"/>
+    <path d="M59.5 46a4.5 1.5 0 1 0 9 0a4.5 1.5 0 1 0 -9 0" stroke-width="0.8"/>
+    <path d="M60 58C61 66 59 74 60 84M67 62C66 70 68 78 67 88" stroke-width="0.8"/>
+    <path d="M53 97C48 103 41 106 32 109M60 97C58 104 54 109 50 114M68 97C69 104 73 109 78 114M75 97C80 103 88 106 97 109" stroke-width="1" stroke-dasharray="2 2"/>
+    <rect x="75" y="74" width="80" height="8" rx="2"/>
+    <rect x="79" y="68" width="16" height="6" rx="3"/>
+    <path d="M155 66V96M151 82V96"/>
+    <path d="M106 74V82" stroke-width="1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">ROOTED</text>
+</svg>

@@ -1,0 +1,296 @@
+{
+  "id": "MD000835",
+  "subject": {
+    "title": "Chinese Revolution (1949)",
+    "canon_ref": "canon.txt:1032 50.\tChinese Revolution (1949)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1949",
+    "kind": "event",
+    "start": 1949,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "China’s defeated leader said his side had beaten itself.",
+  "turn": "The winners told it differently. What did the war cost?",
+  "body": "On 1 October 1949 Mao Zedong proclaimed the People’s Republic of China. It followed a string of Communist victories in more than three years of all-out civil war. Chiang Kai-shek’s Nationalist government withdrew to Taiwan that December. Each side had its own account of why.",
+  "story": [
+    {
+      "label": "Stood up",
+      "text": "21 September 1949. Mao opens a political conference, ten days before the proclamation. The Chinese people, he says, “comprising one quarter of humanity, have now stood up.” The words are often placed at Tiananmen on 1 October. He didn’t say them there.\n\nHis reason for the victory: the people had awakened, organised and supported his army against a government backed by the United States."
+    },
+    {
+      "label": "Our own doing",
+      "text": "In Taiwan, Chiang went over the defeat in speech after speech. We weren’t knocked down by the Communists, he said in November 1951: we knocked ourselves down. He named disunity, self-seeking and neglect of the party founder’s teachings. Elsewhere he pointed abroad too, to Moscow and to American advice.\n\nAmerican government historians add Nationalist corruption, early Communist land reform, and peasants’ praise for the Communists’ fight against Japan."
+    },
+    {
+      "label": "Changchun",
+      "text": "Summer 1948. Nationalist troops hold Changchun; Communist troops surround it. The defenders take the food and drive people out. The besiegers turn them back. Many starve between the lines.\n\nHow many died? A mainland writer says 58,063, counted by the Communist side after it fell. A Chinese army officer’s banned book says 150,000. A Taiwanese author’s 300,000 is her middle figure between 100,000 and 650,000."
+    },
+    {
+      "label": "No total",
+      "text": "For the whole war, one research dataset estimates 1.2 million people killed in combat. Its limits are 100,000, which it calls very conservative, and two million. Hunger isn’t in that figure.\n\nFor civilians, no widely available statistics clearly show how many died, where, or of what, the scholar Adam Cathcart wrote in 2021. The winners and the losers each had reasons to give. A count is still missing."
+    }
+  ],
+  "closing": "After a war, which should come first: the reasons, or the count?",
+  "related": [
+    {
+      "id": "MD000667",
+      "why": "Russia’s revolution, thirty-two years earlier, and how it began."
+    },
+    {
+      "id": "MD000714",
+      "why": "Another civil war whose dead are still being counted."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "cold-war",
+      "name": "The Cold War"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Mao’s “stood up” speech in full, in English",
+      "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_01.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Counting the civilian dead: how one figure falls apart (Sino-NK)",
+      "url": "https://sinonk.com/2021/03/17/quantifying-civilian-casualties-in-the-northeast-during-the-chinese-civil-war/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Chinese Revolution of 1949",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+      "accessed": "2026-12-29",
+      "supports": "Body: the proclamation"
+    },
+    {
+      "title": "The Chinese Revolution of 1949",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+      "accessed": "2026-12-29",
+      "supports": "Body: a string of victories"
+    },
+    {
+      "title": "The Chinese Revolution of 1949",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+      "accessed": "2026-12-29",
+      "supports": "Body and picture: all-out war from 1946"
+    },
+    {
+      "title": "蔣中正對1949年失敗的檢討——以演講為中心的探討 (Liu Weikai, 2008: Chiang’s own speeches on the defeat of 1949)",
+      "publisher": "National Chengchi University, Journal of History no. 29",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/63370/1/85125.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: the Nationalist government moved to Taipei in early December 1949"
+    },
+    {
+      "title": "The Chinese People Have Stood Up! (Mao Zedong, opening address, 21 September 1949)",
+      "publisher": "Marxists Internet Archive (Selected Works of Mao Tse-tung, vol. 5)",
+      "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_01.htm",
+      "accessed": "2026-12-29",
+      "supports": "Stood up: the words and the date"
+    },
+    {
+      "title": "1 October, National Day of the People’s Republic of China",
+      "publisher": "Chineseposters.net (Landsberger and IISH collections)",
+      "url": "https://chineseposters.net/themes/1-october",
+      "accessed": "2026-12-29",
+      "supports": "Stood up: not said at Tiananmen"
+    },
+    {
+      "title": "1 October, National Day of the People’s Republic of China",
+      "publisher": "Chineseposters.net (Landsberger and IISH collections)",
+      "url": "https://chineseposters.net/themes/1-october",
+      "accessed": "2026-12-29",
+      "supports": "Stood up: often placed there"
+    },
+    {
+      "title": "The Chinese People Have Stood Up! (Mao Zedong, opening address, 21 September 1949)",
+      "publisher": "Marxists Internet Archive (Selected Works of Mao Tse-tung, vol. 5)",
+      "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_01.htm",
+      "accessed": "2026-12-29",
+      "supports": "Stood up: Mao’s reason"
+    },
+    {
+      "title": "The Chinese People Have Stood Up! (Mao Zedong, opening address, 21 September 1949)",
+      "publisher": "Marxists Internet Archive (Selected Works of Mao Tse-tung, vol. 5)",
+      "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_01.htm",
+      "accessed": "2026-12-29",
+      "supports": "Stood up: a government backed by the United States"
+    },
+    {
+      "title": "蔣中正對1949年失敗的檢討——以演講為中心的探討 (Liu Weikai, 2008: Chiang’s own speeches on the defeat of 1949)",
+      "publisher": "National Chengchi University, Journal of History no. 29",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/63370/1/85125.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline and Our own doing: 12 November 1951 (our translation: we were not knocked down by the Communist bandits; in truth we knocked ourselves down)"
+    },
+    {
+      "title": "蔣中正對1949年失敗的檢討——以演講為中心的探討 (Liu Weikai, 2008: Chiang’s own speeches on the defeat of 1949)",
+      "publisher": "National Chengchi University, Journal of History no. 29",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/63370/1/85125.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Our own doing: disunity"
+    },
+    {
+      "title": "蔣中正對1949年失敗的檢討——以演講為中心的探討 (Liu Weikai, 2008: Chiang’s own speeches on the defeat of 1949)",
+      "publisher": "National Chengchi University, Journal of History no. 29",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/63370/1/85125.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Our own doing: self-seeking"
+    },
+    {
+      "title": "蔣中正對1949年失敗的檢討——以演講為中心的探討 (Liu Weikai, 2008: Chiang’s own speeches on the defeat of 1949)",
+      "publisher": "National Chengchi University, Journal of History no. 29",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/63370/1/85125.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Our own doing: departing from the founder’s teachings"
+    },
+    {
+      "title": "蔣中正對1949年失敗的檢討——以演講為中心的探討 (Liu Weikai, 2008: Chiang’s own speeches on the defeat of 1949)",
+      "publisher": "National Chengchi University, Journal of History no. 29",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/63370/1/85125.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Our own doing: Moscow (his report of October 1952)"
+    },
+    {
+      "title": "蔣中正對1949年失敗的檢討——以演講為中心的探討 (Liu Weikai, 2008: Chiang’s own speeches on the defeat of 1949)",
+      "publisher": "National Chengchi University, Journal of History no. 29",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/63370/1/85125.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Our own doing: too much deference to American opinion (he took responsibility for it)"
+    },
+    {
+      "title": "The Chinese Revolution of 1949",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+      "accessed": "2026-12-29",
+      "supports": "Our own doing: corruption"
+    },
+    {
+      "title": "The Chinese Revolution of 1949",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+      "accessed": "2026-12-29",
+      "supports": "Our own doing: land reform, and what the peasants praised"
+    },
+    {
+      "title": "Red Army Starved 150,000 Chinese Civilians, Books Says (John Pomfret, Associated Press, 1990)",
+      "publisher": "The Seattle Times",
+      "url": "https://archive.seattletimes.com/archive/19901122/1105487/red-army-starved-150000-chinese-civilians-books-says",
+      "accessed": "2026-12-29",
+      "supports": "Changchun: food taken, civilians not let through"
+    },
+    {
+      "title": "“长春围困战”真相大揭秘！ (Li Fasuo on the siege of Changchun, 2018)",
+      "publisher": "Global Times / Huanqiu (Chinese state media)",
+      "url": "https://taiwan.huanqiu.com/article/9CaKrnK94kn",
+      "accessed": "2026-12-29",
+      "supports": "Changchun: the defenders drove people out"
+    },
+    {
+      "title": "“长春围困战”真相大揭秘！ (Li Fasuo on the siege of Changchun, 2018)",
+      "publisher": "Global Times / Huanqiu (Chinese state media)",
+      "url": "https://taiwan.huanqiu.com/article/9CaKrnK94kn",
+      "accessed": "2026-12-29",
+      "supports": "Changchun: 58,063, corrected four times after the Communist troops entered"
+    },
+    {
+      "title": "Red Army Starved 150,000 Chinese Civilians, Books Says (John Pomfret, Associated Press, 1990)",
+      "publisher": "The Seattle Times",
+      "url": "https://archive.seattletimes.com/archive/19901122/1105487/red-army-starved-150000-chinese-civilians-books-says",
+      "accessed": "2026-12-29",
+      "supports": "Changchun: 150,000, in the officer’s book"
+    },
+    {
+      "title": "Red Army Starved 150,000 Chinese Civilians, Books Says (John Pomfret, Associated Press, 1990)",
+      "publisher": "The Seattle Times",
+      "url": "https://archive.seattletimes.com/archive/19901122/1105487/red-army-starved-150000-chinese-civilians-books-says",
+      "accessed": "2026-12-29",
+      "supports": "Changchun: the banned book by an army officer"
+    },
+    {
+      "title": "“长春围困战”真相大揭秘！ (Li Fasuo on the siege of Changchun, 2018)",
+      "publisher": "Global Times / Huanqiu (Chinese state media)",
+      "url": "https://taiwan.huanqiu.com/article/9CaKrnK94kn",
+      "accessed": "2026-12-29",
+      "supports": "Changchun: Lung Ying-tai’s 300,000, a middle figure"
+    },
+    {
+      "title": "1949: The untold story, by Mark O’Neill (21 September 2009)",
+      "publisher": "Think Positive (blog reprint of the article)",
+      "url": "https://guanyu9.blogspot.com/2009/09/1949-untold-story.html",
+      "accessed": "2026-12-29",
+      "supports": "Changchun: Lung Ying-tai gives the range and the middle figure herself"
+    },
+    {
+      "title": "PRIO Battle Deaths Dataset 3.0: Documentation",
+      "publisher": "Peace Research Institute Oslo",
+      "url": "https://cdn.cloud.prio.org/files/91648bba-8885-40ce-8a78-fae75c850c55/PRIO%20Battle%20Deaths%20Dataset%2030%20Documentation.pdf?inline=true",
+      "accessed": "2026-12-29",
+      "supports": "No total: the estimate"
+    },
+    {
+      "title": "PRIO Battle Deaths Dataset 3.0: Documentation",
+      "publisher": "Peace Research Institute Oslo",
+      "url": "https://cdn.cloud.prio.org/files/91648bba-8885-40ce-8a78-fae75c850c55/PRIO%20Battle%20Deaths%20Dataset%2030%20Documentation.pdf?inline=true",
+      "accessed": "2026-12-29",
+      "supports": "No total: the outer limits"
+    },
+    {
+      "title": "PRIO Battledeaths Dataset",
+      "publisher": "Peace Research Institute Oslo",
+      "url": "https://www.prio.org/data/1",
+      "accessed": "2026-12-29",
+      "supports": "No total: what the dataset counts"
+    },
+    {
+      "title": "Quantifying Civilian Casualties in the Northeast during the Chinese Civil War (Adam Cathcart, 2021)",
+      "publisher": "Sino-NK",
+      "url": "https://sinonk.com/2021/03/17/quantifying-civilian-casualties-in-the-northeast-during-the-chinese-civil-war/",
+      "accessed": "2026-12-29",
+      "supports": "No total: no clear civilian statistics"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000835.jpg",
+    "render": "original",
+    "description": "Yan’an, 27 August 1945: Mao Zedong, second from left in a dark jacket, sits with the American ambassador Patrick Hurley, in a bow tie, Colonel Ivan Yeaton between them, before leaving for peace talks with Chiang Kai-shek. By 1946 the two sides were at war.",
+    "creator": "U.S. Army Signal Corps photographer (unnamed)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:1945_Conference_between_Communists_and_Americans_in_Yan%27an_-_NARA_-_531400.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/1945_Conference_between_Communists_and_Americans_in_Yan%27an_-_NARA_-_531400.jpg",
+    "license": "Public domain (work of the U.S. federal government)",
+    "credit": "U.S. Army Signal Corps, National Archives (NAID 531400), public domain",
+    "accessed": "2026-12-29",
+    "modifications": "downscaled to 2400 px wide with sips",
+    "restrictions": "none known",
+    "sha256": "c53d598d8ff9b5cd08a8fefac3beafded50ed1bc4535bacca86c69eb26ea4c3f",
+    "bytes": 690619,
+    "width": 2400,
+    "height": 1901
+  },
+  "drawing": {
+    "file": "MD000835-drawing.svg",
+    "description": "Two barriers face each other across open ground, with an empty bowl between them, for the people caught outside Changchun in 1948."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

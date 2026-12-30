@@ -1,0 +1,246 @@
+{
+  "id": "MD000456",
+  "subject": {
+    "title": "William Shakespeare – Hamlet",
+    "canon_ref": "canon.txt:135 William Shakespeare – Hamlet"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1603",
+    "kind": "published",
+    "start": 1603,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A ghost asks his son for revenge. The son waits.",
+  "turn": "Why does Hamlet not act? Every age has answered in its own image.",
+  "body": "*Hamlet*, Shakespeare’s longest play, is a revenge tragedy whose hero delays. The Folger Shakespeare Library lists the puzzle among its uncertainties: once Hamlet is sure his uncle Claudius is a murderer, why does he not act? Readers have answered for centuries, often by describing themselves.",
+  "story": [
+    {
+      "label": "For Hecuba",
+      "text": "Act 1: the Ghost of Hamlet’s father names his murderer, Claudius, and demands: “Revenge his foul and most unnatural murder.” Hamlet vows to remember.\n\nAct 2: a touring actor recites a speech about Hecuba and weeps. Alone, Hamlet turns on himself: “O, what a rogue and peasant slave am I!” The player wept “in a fiction.” Hamlet has a real cause. “Am I a coward?”"
+    },
+    {
+      "label": "An oak in a jar",
+      "text": "In Goethe’s novel *Wilhelm Meister’s Apprenticeship*, the young hero offers an answer: Shakespeare meant to show “a great action laid upon a soul unfit for the performance of it,” like “an oak-tree planted in a costly jar.” The roots expand; “the jar is shivered.”\n\nColeridge saw a mind in which “every incident sets him thinking.” Then he added, “I have a smack of Hamlet myself.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000456-b2.svg",
+        "description": "A round jar cracked in several places, with the trunk and leafy crown of a young oak rising out of it and roots pushing out through the cracks. Labelled THE JAR IS SHIVERED."
+      }
+    }
+  ],
+  "meaning": "The Folger’s Robert N. Watson notes that Romantic poets saw in Hamlet a sensitive intellectual trapped in a brutal world, and Freudians saw Freud. The play, he writes, is a mirror in which every generation recognizes itself.",
+  "closing": "When you decide why Hamlet waits, whose reasons are you giving?",
+  "related": [
+    {
+      "id": "MD000425",
+      "why": "Coleridge set the two against each other: Hamlet moves with the utmost slowness, Macbeth with breathless rapidity."
+    },
+    {
+      "id": "MD000442",
+      "why": "Another Shakespeare tragedy Coleridge read closely: he argued its hero is not, properly speaking, jealous at all."
+    },
+    {
+      "id": "MD000245",
+      "why": "Another Shakespeare tragedy, in which a king divides his kingdom among his children."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "What makes Hamlet great? Robert N. Watson (Folger Shakespeare Library)",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/what-makes-hamlet-great/"
+    },
+    {
+      "kind": "read",
+      "title": "Hamlet: read the play (Folger Shakespeare Library)",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hamlet",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/",
+      "accessed": "2026-12-19",
+      "supports": "Body and turn: a revenge tragedy; the uncertainty of why Hamlet does not act"
+    },
+    {
+      "title": "Hamlet",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/",
+      "accessed": "2026-12-19",
+      "supports": "Body and turn: “why does he not act?”"
+    },
+    {
+      "title": "Hamlet",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/",
+      "accessed": "2026-12-19",
+      "supports": "Body: Shakespeare’s longest play"
+    },
+    {
+      "title": "Hamlet",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/",
+      "accessed": "2026-12-19",
+      "supports": "Date: first published in a quarto in 1603"
+    },
+    {
+      "title": "Hamlet, Act 1, Scene 5",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/1/5/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and For Hecuba: the Ghost names Claudius and demands revenge; Hamlet vows to remember"
+    },
+    {
+      "title": "Hamlet, Act 1, Scene 5",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/1/5/",
+      "accessed": "2026-12-19",
+      "supports": "For Hecuba: the Ghost’s line"
+    },
+    {
+      "title": "Hamlet, Act 2, Scene 2",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/2/2/",
+      "accessed": "2026-12-19",
+      "supports": "For Hecuba: touring actors; the speech; Hamlet’s shame that the actor showed more feeling"
+    },
+    {
+      "title": "Hamlet, Act 2, Scene 2",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/2/2/",
+      "accessed": "2026-12-19",
+      "supports": "For Hecuba: “O, what a rogue and peasant slave am I!”"
+    },
+    {
+      "title": "Hamlet, Act 2, Scene 2",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/2/2/",
+      "accessed": "2026-12-19",
+      "supports": "For Hecuba: the player wept “in a fiction”"
+    },
+    {
+      "title": "Hamlet, Act 2, Scene 2",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/2/2/",
+      "accessed": "2026-12-19",
+      "supports": "For Hecuba: the player weeps for Hecuba"
+    },
+    {
+      "title": "Hamlet, Act 2, Scene 2",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/2/2/",
+      "accessed": "2026-12-19",
+      "supports": "For Hecuba: “Am I a coward?”"
+    },
+    {
+      "title": "What Makes Hamlet Great? Robert N. Watson on Shakespeare’s Tragedies",
+      "publisher": "Folger Shakespeare Library (Shakespeare & Beyond)",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/what-makes-hamlet-great/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Romantic poets and Freudians"
+    },
+    {
+      "title": "What Makes Hamlet Great? Robert N. Watson on Shakespeare’s Tragedies",
+      "publisher": "Folger Shakespeare Library (Shakespeare & Beyond)",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/what-makes-hamlet-great/",
+      "accessed": "2026-12-19",
+      "supports": "Body: interpreters project their own identities into the play"
+    },
+    {
+      "title": "What Makes Hamlet Great? Robert N. Watson on Shakespeare’s Tragedies",
+      "publisher": "Folger Shakespeare Library (Shakespeare & Beyond)",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/what-makes-hamlet-great/",
+      "accessed": "2026-12-19",
+      "supports": "Turn, body and meaning: a mirror in which every generation recognizes itself"
+    },
+    {
+      "title": "Wilhelm Meister’s Apprenticeship and Travels, vol. 1 (trans. Thomas Carlyle)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/36483/pg36483.txt",
+      "accessed": "2026-12-19",
+      "supports": "An oak in a jar: Wilhelm’s reading of Hamlet in Goethe’s novel"
+    },
+    {
+      "title": "Wilhelm Meister’s Apprenticeship and Travels, vol. 1 (trans. Thomas Carlyle)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/36483/pg36483.txt",
+      "accessed": "2026-12-19",
+      "supports": "An oak in a jar: the roots expand, the jar is shivered"
+    },
+    {
+      "title": "Wilhelm Meister’s Apprenticeship and Travels, vol. 1 (trans. Thomas Carlyle)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/36483/pg36483.txt",
+      "accessed": "2026-12-19",
+      "supports": "An oak in a jar: the speaker is the novel’s hero, Wilhelm"
+    },
+    {
+      "title": "Specimens of the Table Talk of Samuel Taylor Coleridge",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8489/pg8489.txt",
+      "accessed": "2026-12-19",
+      "supports": "An oak in a jar: Coleridge’s “every incident sets him thinking” and “a smack of Hamlet myself”"
+    },
+    {
+      "title": "Specimens of the Table Talk of Samuel Taylor Coleridge",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8489/pg8489.txt",
+      "accessed": "2026-12-19",
+      "supports": "An oak in a jar: “I have a smack of Hamlet myself”"
+    },
+    {
+      "title": "Specimens of the Table Talk of Samuel Taylor Coleridge",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8489/pg8489.txt",
+      "accessed": "2026-12-19",
+      "supports": "Related (Othello): Coleridge denied that Othello is, properly speaking, jealous"
+    },
+    {
+      "title": "The Literary Remains of Samuel Taylor Coleridge, Volume 2",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8533/pg8533.txt",
+      "accessed": "2026-12-19",
+      "supports": "Related (Macbeth): Coleridge contrasts the slowness of Hamlet with the rapidity of Macbeth"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000456.jpg",
+    "render": "original",
+    "description": "Eugène Delacroix’s painting Hamlet and Horatio in the Graveyard (1839, Louvre): a gravedigger in the pit holds up a skull, while Hamlet, in black, looks down at it beside Horatio.",
+    "creator": "Eugène Delacroix (painting, 1839); photograph by Shonagon",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hamlet_et_Horatio_au_cimeti%C3%A8re_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1942.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hamlet_et_Horatio_au_cimeti%C3%A8re_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1942.jpg",
+    "license": "Public domain (painting of 1839; faithful photograph of a two-dimensional work)",
+    "credit": "Eugène Delacroix, Hamlet and Horatio in the Graveyard, 1839, Musée du Louvre; photo Shonagon, via Wikimedia Commons (public domain)",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 2491 × 3117 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "45dba7659dae3087a2fa8691fb3649e16c1bd4b31efe7b2f732b0667cd28e937",
+    "width": 1598,
+    "height": 2000,
+    "bytes": 1029621
+  },
+  "drawing": {
+    "file": "MD000456-drawing.svg",
+    "description": "An open book lying in front of a sword laid flat on a table: thinking set before doing. Labelled WHY WAIT?"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

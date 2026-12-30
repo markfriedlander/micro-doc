@@ -1,40 +1,269 @@
 {
   "id": "MD000220",
   "subject": {
-    "title": "Magna Carta Signed (1215)",
-    "canon_ref": "canon.txt:989"
+    "title": "Magna Carta",
+    "canon_ref": "canon.txt:123 Magna Carta"
   },
-  "kind": "moment",
-  "category": "History",
+  "kind": "idea",
+  "category": "Society",
   "date": {
-    "display": "1215",
-    "kind": "event",
+    "display": "1215–1225",
+    "kind": "created",
     "start": 1215,
-    "end": null,
+    "end": 1225,
     "approximate": false,
     "era": "CE"
   },
-  "headline": "A limit written down",
-  "body": "At Runnymede in 1215, King John sealed Magna Carta. One clause said a free man could be imprisoned only through lawful judgment or the law of the land. The phrase free man marks the promise’s limits. The lasting idea is that even a king’s power to imprison can be made to answer to a rule.",
-  "closing": "Read the promise slowly, including whom it names.",
+  "format": 2,
+  "headline": "Magna Carta failed as a peace treaty in ten weeks.",
+  "turn": "How did a failed treaty become a symbol of liberty?",
+  "body": "In 1215 King John sealed Magna Carta at Runnymede to end a barons’ revolt; within ten weeks it was void and England was at war. It survived because later kings kept reissuing it, for peace and for taxes, until lawyers recast it as ancient English liberty.",
+  "story": [
+    {
+      "label": "Ten weeks",
+      "text": "1215. Rebel barons renounce their homage to King John and seize London, and he is forced to come to terms. On June 15, at Runnymede, a meadow between London and his castle at Windsor, he seals the charter. Copies go out to the counties.\n\nIt does not hold. Within ten weeks John has persuaded the pope to declare it void, and England falls into civil war."
+    },
+    {
+      "label": "One clause",
+      "text": "The charter was void, but its words survived. Among them was a promise about prison: no free man was to be imprisoned except by the lawful judgment of his peers or by the law of the land.\n\nIt named free men, not everyone. Still, it set a rule that even a king’s power to imprison had to answer to."
+    },
+    {
+      "label": "Read aloud",
+      "text": "After John’s death, supporters of his young son, Henry III, reissued the charter in the boy’s name, in 1216 and again in 1217. John’s successors, the Library of Congress notes, found it a useful way to keep peace with the barons.\n\nIn June 1217, with the war ending, sheriffs were ordered to read it aloud in their county courts, to coax rebel barons back to the king."
+    },
+    {
+      "label": "The price",
+      "text": "1225. Henry, now old enough, issues the charter in his own name: the version that became definitive. It came with a tax, a fifteenth of movable goods. A royal letter warns that anyone who refuses to pay shall not share in the freedom granted through the charters.\n\nHe confirmed it again in 1237 and 1253, as new taxes were needed. Liberty and revenue travelled together."
+    },
+    {
+      "label": "Ancient liberty",
+      "text": "In the 1600s lawyers reread it. Sir Edward Coke cast Magna Carta not as new rights but as a declaration of liberties the English had held since antiquity.\n\nWhen Charles I jailed knights who refused him forced loans, Coke and others in Parliament used that reading to claim a subject’s right to due process. In 1628 their Petition of Right reaffirmed the charter’s liberties. Thomas Jefferson owned Coke’s commentary."
+    }
+  ],
+  "meaning": "Magna Carta failed as a peace treaty, yet it lived on: kings reissued it for peace and taxes, and lawyers reread it as ancient liberty. It became a symbol, the Library of Congress says, through centuries of interpretation and controversy.",
+  "closing": "Does a promise live on through those who made it, or through those who keep quoting it?",
+  "related": [
+    {
+      "id": "MD000368",
+      "why": "Hobbes lived through the civil war that ended that constitutional challenge, and argued that peace needs one sovereign with absolute authority."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
     {
-      "title": "Magna Carta",
-      "publisher": "The National Archives",
-      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
-      "supports": "John and the barons sealed the agreement in June 1215 at Runnymede.",
-      "quote": "King John and the barons famously sealed their agreement, later known as ‘Magna Carta’, at Runnymede on 15 June 1215.",
-      "accessed": "2026-11-30"
+      "title": "Rebellion and the Great Charter",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/rebellion-and-the-great-charter.html",
+      "accessed": "2026-12-19",
+      "supports": "Ten weeks: barons renounced homage; seized London; John forced to terms"
     },
     {
-      "title": "Magna Carta and Parliament",
-      "publisher": "UK Parliament",
-      "url": "https://www.parliament.uk/globalassets/documents/magna-carta-and-parliament-booklet.pdf#page=5",
-      "supports": "Clause 39 applies to free men and requires lawful judgment or the law of the land.",
-      "quote": "except by the lawful judgement of his equals or by the law of the land.",
-      "accessed": "2026-11-30"
+      "title": "Rebellion and the Great Charter",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/rebellion-and-the-great-charter.html",
+      "accessed": "2026-12-19",
+      "supports": "Ten weeks: John forced to come to terms after the barons seized London"
+    },
+    {
+      "title": "Rebellion and the Great Charter",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/rebellion-and-the-great-charter.html",
+      "accessed": "2026-12-19",
+      "supports": "Ten weeks: Runnymede, a meadow between London and Windsor"
+    },
+    {
+      "title": "Rebellion and the Great Charter",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/rebellion-and-the-great-charter.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Ten weeks: sealed at Runnymede on June 15; copies to the counties"
+    },
+    {
+      "title": "Rebellion and the Great Charter",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/rebellion-and-the-great-charter.html",
+      "accessed": "2026-12-19",
+      "supports": "Ten weeks: copies sent to the counties"
+    },
+    {
+      "title": "Confirmations by Kings and Parliament",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/confirmation-by-kings-and-parliament.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline, body and Ten weeks: failed as a peace treaty; void within ten weeks; civil war"
+    },
+    {
+      "title": "Magna Carta 1215 (English translation)",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/magna.asp",
+      "accessed": "2026-12-19",
+      "supports": "One clause: clause 39, no free man imprisoned except by the lawful judgment of his peers or by the law of the land"
+    },
+    {
+      "title": "Magna Carta 1215 (English translation)",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/magna.asp",
+      "accessed": "2026-12-19",
+      "supports": "One clause: except by the lawful judgment of his peers or by the law of the land"
+    },
+    {
+      "title": "Confirmations by Kings and Parliament",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/confirmation-by-kings-and-parliament.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Read aloud: successors found reissuing it useful for keeping peace with the barons"
+    },
+    {
+      "title": "Magna Carta 1214–1225",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/",
+      "accessed": "2026-12-19",
+      "supports": "Read aloud: after John’s death, young Henry’s supporters issued it in 1216 and 1217"
+    },
+    {
+      "title": "Magna Carta 1214–1225",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/",
+      "accessed": "2026-12-19",
+      "supports": "Read aloud: 1217, sheriffs ordered to read it in the county court, to win back rebels"
+    },
+    {
+      "title": "Magna Carta 1214–1225",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/",
+      "accessed": "2026-12-19",
+      "supports": "Read aloud: dated June 1217"
+    },
+    {
+      "title": "Magna Carta 1214–1225",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/",
+      "accessed": "2026-12-19",
+      "supports": "The price: 1225, Henry now old enough"
+    },
+    {
+      "title": "Magna Carta 1214–1225",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/",
+      "accessed": "2026-12-19",
+      "supports": "The price: the definitive version, issued in his own name"
+    },
+    {
+      "title": "Magna Carta 1214–1225",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/",
+      "accessed": "2026-12-19",
+      "supports": "The price: a tax of a fifteenth on movable goods"
+    },
+    {
+      "title": "Magna Carta 1214–1225",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/",
+      "accessed": "2026-12-19",
+      "supports": "The price: refusers shall not share in the freedom granted through the charters"
+    },
+    {
+      "title": "Confirmations by Kings and Parliament",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/confirmation-by-kings-and-parliament.html",
+      "accessed": "2026-12-19",
+      "supports": "The price: confirmed again in 1237 and 1253 as new taxes were needed (its 1265 is left out: Henry was then Montfort’s captive)"
+    },
+    {
+      "title": "Interpreting the Rule of Law",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/interpreting-the-rule-of-law.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Ancient liberty: Coke read it as a declaration of rights held since antiquity"
+    },
+    {
+      "title": "Interpreting the Rule of Law",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/interpreting-the-rule-of-law.html",
+      "accessed": "2026-12-19",
+      "supports": "Ancient liberty: forced loans, the imprisoned knights"
+    },
+    {
+      "title": "Interpreting the Rule of Law",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/interpreting-the-rule-of-law.html",
+      "accessed": "2026-12-19",
+      "supports": "Ancient liberty: Coke and others used it to claim the right to due process"
+    },
+    {
+      "title": "Interpreting the Rule of Law",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/interpreting-the-rule-of-law.html",
+      "accessed": "2026-12-27",
+      "supports": "Ancient liberty: the Petition of Right, 1628"
+    },
+    {
+      "title": "Interpreting the Rule of Law",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/interpreting-the-rule-of-law.html",
+      "accessed": "2026-12-27",
+      "supports": "Ancient liberty: the Petition reaffirmed the charter’s liberties"
+    },
+    {
+      "title": "Interpreting the Rule of Law",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/interpreting-the-rule-of-law.html",
+      "accessed": "2026-12-27",
+      "supports": "Ancient liberty: “their” Petition: Coke chaired the drafting committee"
+    },
+    {
+      "title": "Interpreting the Rule of Law",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/interpreting-the-rule-of-law.html",
+      "accessed": "2026-12-19",
+      "supports": "Ancient liberty: Jefferson’s copy of Coke’s Institutes"
+    },
+    {
+      "title": "Interpreting the Rule of Law",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/interpreting-the-rule-of-law.html",
+      "accessed": "2026-12-19",
+      "supports": "Related (Hobbes): the challenge ended in civil war"
+    },
+    {
+      "title": "Magna Carta: Muse and Mentor",
+      "publisher": "Library of Congress (Magna Carta: Muse and Mentor exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: a symbol through centuries of interpretation and controversy"
+    },
+    {
+      "title": "Hobbes’s Moral and Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Related (Hobbes): lived through the English Civil War; argued people ought to submit to an absolute authority"
+    },
+    {
+      "title": "Hobbes’s Moral and Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "accessed": "2026-12-19",
+      "supports": "Related (Hobbes): lived through the English Civil War; argued people ought to submit to an absolute authority"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Magna Carta: Muse and Mentor (Library of Congress exhibition)",
+      "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/"
+    },
+    {
+      "kind": "read",
+      "title": "Magna Carta 1214–1225: the documents (The National Archives, UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/"
     }
   ],
   "experience": [],
@@ -42,36 +271,29 @@
     "status": "obtained",
     "file": "MD000220.jpg",
     "render": "original",
-    "description": "One of the four surviving 1215 Magna Carta exemplifications, British Library Cotton MS Augustus II.106.",
-    "creator": "King John and the barons (charter); British Library (digitization)",
+    "description": "One of the four surviving 1215 exemplars of Magna Carta: a single sheet of parchment covered in dense Latin script (British Library, Cotton MS Augustus II.106).",
+    "creator": "Royal chancery scribe, 1215 (King John and the barons)",
     "source_page": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
-    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/3840px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
-    "license": "Public domain (Wikimedia Commons)",
-    "credit": "British Library, Cotton MS Augustus II.106, via Wikimedia Commons",
-    "accessed": "2026-11-30",
-    "modifications": "Original file download stalled. Downscaled the source’s 3840 px rendition to a 2000 px long edge with sips. No crop or retouching.",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
+    "license": "Public domain",
+    "credit": "British Library, Cotton MS Augustus II.106; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 7200 × 4800 to 2000 px on the long edge with sips. No crop.",
     "restrictions": null,
-    "notes": null,
-    "sha256": "e2a09aa3ea33d1229c98d42d52e49ce7c194700942b9f8afc7c14b18bf7a02d5",
-    "bytes": 1408153,
+    "sha256": "14ff94004135e96bf8ddf9cde41152d28004b22f166251964bd26530860ba965",
     "width": 2000,
-    "height": 1333
+    "height": 1333,
+    "bytes": 1240221
   },
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli",
-    "model": "GPT-6"
-  },
-  "status": "approved",
   "drawing": {
     "file": "MD000220-drawing.svg",
-    "description": "A charter with a round seal suspended from it."
+    "description": "Four charters stacked one behind another, the front one with lines of text and a hanging seal: the same promise issued again and again."
   },
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-12-01",
-    "review": "content/reviews/MD000220.json",
-    "revision_notes": null
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
   },
-  "revision": 2
+  "status": "approved",
+  "revision": 5
 }

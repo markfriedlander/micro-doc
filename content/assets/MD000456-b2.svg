@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 78h32M86 78c-8 8-12 18-10 30 2 8 6 12 12 14h24c6-2 10-6 12-14 2-12-2-22-10-30"/>
+    <path d="M90 122v4h20v-4"/>
+    <path d="M110 80l-5 12 6 8-4 10 3 12" stroke-width="1.2"/>
+    <path d="M90 84l4 8-3 8" stroke-width="1.2"/>
+    <path d="M95 78V50M105 78V50"/>
+    <path d="M95 56l-10-8M105 54l10-8"/>
+    <path d="M70 46c-6-10 4-20 14-16 2-10 16-14 22-6 8-6 22 0 20 10 10 2 10 16 0 18-4 6-14 6-18 2-6 4-16 4-20 0-8 4-18 0-18-8z"/>
+    <path d="M108 104l16 10M112 92l14 2M88 110l-12 8M80 98l-10 2" stroke-width="1.1"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">THE JAR IS SHIVERED</text>
+</svg>

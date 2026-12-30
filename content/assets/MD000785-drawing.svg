@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 58C40 28 66 12 100 12S160 28 160 58"/>
+    <path d="M40 58Q50 50 60 58T80 58T100 58T120 58T140 58T160 58" />
+    <path d="M60 58C62 34 78 16 100 12C122 16 138 34 140 58M80 58C82 36 90 20 100 12C110 20 118 36 120 58" stroke-width="1"/>
+    <path d="M40 58L92 96M60 58L92 96M80 58L92 96M160 58L108 96M140 58L108 96M120 58L108 96" stroke-width="1"/>
+    <g transform="rotate(-6 100 111)"><path d="M82 97H118V127H82Z" stroke-width="1.800"/><path d="M87 97V127" stroke-width="1"/><path d="M82 127Q80 129 82 131H118V127" stroke-width="1.200"/><circle cx="103" cy="108" r="4.500" stroke-width="1.200"/><path d="M96 118H110M98 122H108" stroke-width="1"/><path d="M92 96V97M108 96V97"/></g>
+    <path d="M18 92q6 -6 12 0q7 -5 12 2M154 108q6 -6 12 0q7 -5 12 2" stroke-width="1.200"/>
+  </g>
+  <text x="101" y="146" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE CHARTER, 1945</text>
+</svg>

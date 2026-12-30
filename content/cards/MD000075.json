@@ -1,0 +1,232 @@
+{
+  "id": "MD000075",
+  "subject": {
+    "title": "Why We Sleep — Matthew Walker",
+    "canon_ref": "canon.txt:348"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": null,
+  "format": 2,
+  "headline": "Make room for sleep",
+  "turn": "Then someone counted the bars on a graph.",
+  "body": "Matthew Walker wrote *Why We Sleep* to reunite people with sleep, and two sleep societies recommend seven or more hours a night for adults aged 18 to 60. Critics have found errors in it, and Walker has published corrections. One complaint was about a bar missing from a graph.",
+  "story": [
+    {
+      "label": "Four bars",
+      "text": "A 2014 study matched the sleep habits of 112 young athletes at a Los Angeles school with records of their injuries.\n\nWalker showed the result in his book as a graph. Nine hours of sleep, then eight, seven, six: at each step down, the risk of injury went up. It looked as tidy as a staircase."
+    },
+    {
+      "label": "The fifth",
+      "text": "Olli Haataja, a Finnish fitness blogger, spotted what was gone. The original had a bar for five hours, too: still high, but lower than the one for six.\n\nAnother blogger, Alexey Guzey, added it to a long list of errors he had found in the book. He and the statistician Andrew Gelman called it falsification. They also noted that the nine-hour bar stood for six children, one of them injured."
+    },
+    {
+      "label": "The reply",
+      "text": "By late March 2020, Walker had answered online: the five-hour group was too small for a robust estimate. He has reportedly changed the graph since. Berkeley, his university, weighed a complaint and declined to investigate further. It found minor errors but no research misconduct.\n\nThe science writer Alex Hutchinson thinks the first graph got the balance wrong, but blames nothing nefarious: just our weakness for good news about sleep."
+    }
+  ],
+  "meaning": "The study’s own result was plainer: athletes who slept under eight hours were 1.7 times more likely to have been injured. That is a link, not proof that short sleep was the cause. It didn’t need a staircase.",
+  "closing": "When a graph agrees with you, do you still count the bars?",
+  "related": [
+    {
+      "id": "MD000086",
+      "why": "Bestsellers whose evidence later came under fire"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Walker’s answers to his critics",
+      "url": "https://sleepdiplomat.wordpress.com/2019/12/19/why-we-sleep-responses-to-questions-from-readers/"
+    },
+    {
+      "kind": "read",
+      "title": "Does poor sleep really cause injuries? (Outside)",
+      "url": "https://www.outsideonline.com/health/training-performance/sleep-injury-risk-research-2021/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "contested",
+  "sources": [
+    {
+      "title": "Dr. Matthew Walker | Sleep Diplomat",
+      "publisher": "Matthew Walker (author's site)",
+      "url": "https://www.sleepdiplomat.com/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: why Walker wrote the book"
+    },
+    {
+      "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement",
+      "publisher": "American Academy of Sleep Medicine and Sleep Research Society (2015)",
+      "url": "https://aasm.org/resources/pdf/adultsleepdurationconsensus.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: seven or more hours for adults"
+    },
+    {
+      "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement",
+      "publisher": "American Academy of Sleep Medicine and Sleep Research Society (2015)",
+      "url": "https://aasm.org/resources/pdf/adultsleepdurationconsensus.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: ages 18 to 60"
+    },
+    {
+      "title": "Why We Sleep: Responses to questions from readers",
+      "publisher": "Matthew Walker (On Sleep blog)",
+      "url": "https://sleepdiplomat.wordpress.com/2019/12/19/why-we-sleep-responses-to-questions-from-readers/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: he has published corrections"
+    },
+    {
+      "title": "Chronic lack of sleep is associated with increased sports injuries in adolescent athletes (abstract)",
+      "publisher": "Milewski et al., Journal of Pediatric Orthopaedics (2014), via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:25028798&resultType=core&format=xml",
+      "accessed": "2026-12-27",
+      "supports": "Four bars: the athletes and their injury records"
+    },
+    {
+      "title": "How Can Sleep Influence the Risk of Injury?",
+      "publisher": "Outside",
+      "url": "https://www.outsideonline.com/health/training-performance/sleep-injury-risk-research-2021/",
+      "accessed": "2026-12-27",
+      "supports": "Four bars: a Los Angeles school"
+    },
+    {
+      "title": "Why We Sleep: Responses to questions from readers",
+      "publisher": "Matthew Walker (On Sleep blog)",
+      "url": "https://sleepdiplomat.wordpress.com/2019/12/19/why-we-sleep-responses-to-questions-from-readers/",
+      "accessed": "2026-12-27",
+      "supports": "Four bars: the graph in the book"
+    },
+    {
+      "title": "Statistics as squid ink: How prominent researchers can get away with misrepresenting data",
+      "publisher": "Andrew Gelman and Alexey Guzey, Chance (2020)",
+      "url": "https://sites.stat.columbia.edu/gelman/research/published/ethics21.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The fifth: who spotted it"
+    },
+    {
+      "title": "Statistics as squid ink: How prominent researchers can get away with misrepresenting data",
+      "publisher": "Andrew Gelman and Alexey Guzey, Chance (2020)",
+      "url": "https://sites.stat.columbia.edu/gelman/research/published/ethics21.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The fifth: the missing bar"
+    },
+    {
+      "title": "Why We Sleep: Responses to questions from readers",
+      "publisher": "Matthew Walker (On Sleep blog)",
+      "url": "https://sleepdiplomat.wordpress.com/2019/12/19/why-we-sleep-responses-to-questions-from-readers/",
+      "accessed": "2026-12-27",
+      "supports": "The fifth: five hours was still high"
+    },
+    {
+      "title": "Matthew Walker's \"Why We Sleep\" Is Riddled with Scientific and Factual Errors",
+      "publisher": "Alexey Guzey",
+      "url": "https://guzey.com/books/why-we-sleep/",
+      "accessed": "2026-12-27",
+      "supports": "The fifth: the nine-hour bar"
+    },
+    {
+      "title": "How Can Sleep Influence the Risk of Injury?",
+      "publisher": "Outside",
+      "url": "https://www.outsideonline.com/health/training-performance/sleep-injury-risk-research-2021/",
+      "accessed": "2026-12-27",
+      "supports": "Cover; The fifth: Guzey is a blogger; the bar was left out"
+    },
+    {
+      "title": "Why We Sleep: Responses to questions from readers",
+      "publisher": "Matthew Walker (On Sleep blog)",
+      "url": "https://sleepdiplomat.wordpress.com/2019/12/19/why-we-sleep-responses-to-questions-from-readers/",
+      "accessed": "2026-12-27",
+      "supports": "The reply: too small a group"
+    },
+    {
+      "title": "Why We Sleep: Responses to questions from readers",
+      "publisher": "Matthew Walker (On Sleep blog)",
+      "url": "https://sleepdiplomat.wordpress.com/2019/12/19/why-we-sleep-responses-to-questions-from-readers/",
+      "accessed": "2026-12-27",
+      "supports": "The reply: a new graph"
+    },
+    {
+      "title": "Why We Sleep: Responses to questions from readers (copy saved 30 March 2020)",
+      "publisher": "Matthew Walker (On Sleep blog), via the Wayback Machine",
+      "url": "https://web.archive.org/web/20200330/https://sleepdiplomat.wordpress.com/2019/12/19/why-we-sleep-responses-to-questions-from-readers/",
+      "accessed": "2026-12-27",
+      "supports": "The reply: online by late March 2020 (post first dated December 2019, edited 24 March 2020)"
+    },
+    {
+      "title": "How Can Sleep Influence the Risk of Injury?",
+      "publisher": "Outside",
+      "url": "https://www.outsideonline.com/health/training-performance/sleep-injury-risk-research-2021/",
+      "accessed": "2026-12-27",
+      "supports": "The reply: the graph has reportedly been changed"
+    },
+    {
+      "title": "Why We Sleep: a tale of institutional failure (the complainant’s page, printing Berkeley’s emails)",
+      "publisher": "Yngve Hoiseth",
+      "url": "https://yngve.hoiseth.net/articles/why-we-sleep-institutional-failure/",
+      "accessed": "2026-12-27",
+      "supports": "The reply: Berkeley looked into a complaint and went no further"
+    },
+    {
+      "title": "Why We Sleep: a tale of institutional failure (the complainant’s page, printing Berkeley’s emails)",
+      "publisher": "Yngve Hoiseth",
+      "url": "https://yngve.hoiseth.net/articles/why-we-sleep-institutional-failure/",
+      "accessed": "2026-12-27",
+      "supports": "The reply: minor errors, no misconduct"
+    },
+    {
+      "title": "How Can Sleep Influence the Risk of Injury?",
+      "publisher": "Outside",
+      "url": "https://www.outsideonline.com/health/training-performance/sleep-injury-risk-research-2021/",
+      "accessed": "2026-12-27",
+      "supports": "The reply: the balance was wrong, but nothing nefarious"
+    },
+    {
+      "title": "How Can Sleep Influence the Risk of Injury?",
+      "publisher": "Outside",
+      "url": "https://www.outsideonline.com/health/training-performance/sleep-injury-risk-research-2021/",
+      "accessed": "2026-12-27",
+      "supports": "The reply: a habit he shares"
+    },
+    {
+      "title": "Chronic lack of sleep is associated with increased sports injuries in adolescent athletes (abstract)",
+      "publisher": "Milewski et al., Journal of Pediatric Orthopaedics (2014), via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:25028798&resultType=core&format=xml",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: 1.7 times more likely"
+    },
+    {
+      "title": "How Can Sleep Influence the Risk of Injury?",
+      "publisher": "Outside",
+      "url": "https://www.outsideonline.com/health/training-performance/sleep-injury-risk-research-2021/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: a link, not a cause"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "render": "template",
+    "description": "A schematic bar chart: four bars climb like stairs, and a fifth, dotted, drops lower.",
+    "creator": "MicroDoc",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original MicroDoc artwork",
+    "credit": "MicroDoc",
+    "accessed": null,
+    "modifications": null,
+    "restrictions": null,
+    "file": "MD000075.svg",
+    "sha256": "a8b734479685a8897b63d29bc383103fa72cecff8e4218101f50afecd8bafb4c",
+    "bytes": 617,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

@@ -1,0 +1,217 @@
+{
+  "id": "MD000500",
+  "format": 2,
+  "subject": {
+    "title": "Mont-Saint-Michel — France",
+    "canon_ref": "canon.txt:902"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "11th–16th c.",
+    "kind": "built",
+    "start": 1000,
+    "end": 1599,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "An abbey on a rock that only the highest tides cut off.",
+  "turn": "The land was creeping closer. Could it stay an island?",
+  "body": "Mont-Saint-Michel, a Gothic Benedictine abbey on a rocky islet between Normandy and Brittany, rose amid sandbanks and powerful tides. For pilgrims, the crossing was a test of faith. Over centuries, silt and reclaimed land crept toward it. In 2005, France began work to bring the sea back around it.",
+  "story": [
+    {
+      "label": "The creeping shore",
+      "text": "Centuries ago the shore lay seven kilometers off. Pilgrims waited for low tide to cross, and the tide can rise up to 45 feet. In 1318, eighteen pilgrims drowned in the bay.\n\nBut tides leave silt, and the people of Normandy diked the fertile flats. By the 19th century the shore was two kilometers away. Some studies warned the Mont would be joined to the mainland for good by 2040."
+    },
+    {
+      "label": "Letting the sea back",
+      "text": "The concrete causeway, which kept water from flowing freely around the rock, came down. A bridge on stilts replaced it, so the sea can pass beneath. A new dam on the Couesnon River lets the sea in at high tide and releases it at low tide, to push sand away.\n\nNow, at the highest tides, the Mont is an island again for a few hours."
+    }
+  ],
+  "meaning": "In 2014, mid-project, Smithsonian reported that no one knew if it would last. “The tide coming in is stronger than the tide going out,” a guide said, leaving more sand than it takes. An engineer called it “a race against time.”",
+  "closing": "Is a place still itself if it needs engineers to stay an island?",
+  "related": [
+    {
+      "id": "MD000210",
+      "why": "Henry Adams paired the two in his book *Mont-Saint-Michel and Chartres*."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Massive, Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+      "accessed": "2026-12-19",
+      "supports": "The creeping shore: the shore seven kilometers off; waiting for low tide; tides up to 45 feet; eighteen pilgrims drowned in 1318"
+    },
+    {
+      "title": "Can tourism help protect the iconic Mont-Saint-Michel?",
+      "publisher": "National Geographic (Mary Winston Nicklin)",
+      "url": "https://www.nationalgeographic.com/travel/article/france-mont-saint-michel-island-abbey-sustainable-travel",
+      "accessed": "2026-12-19",
+      "supports": "Body and The creeping shore: pilgrims braved the tides; silt encroaching on the island"
+    },
+    {
+      "title": "Can tourism help protect the iconic Mont-Saint-Michel?",
+      "publisher": "National Geographic (Mary Winston Nicklin)",
+      "url": "https://www.nationalgeographic.com/travel/article/france-mont-saint-michel-island-abbey-sustainable-travel",
+      "accessed": "2026-12-19",
+      "supports": "The creeping shore: tides leave silt that encroached on the island"
+    },
+    {
+      "title": "The Massive, Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+      "accessed": "2026-12-19",
+      "supports": "Body: for pilgrims the crossing was a test of faith"
+    },
+    {
+      "title": "The Massive, Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+      "accessed": "2026-12-19",
+      "supports": "The creeping shore: dikes and reclaimed land; within two kilometers by the 19th century"
+    },
+    {
+      "title": "The Massive, Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+      "accessed": "2026-12-19",
+      "supports": "Body and The creeping shore: work began in 2005; some studies foresaw a permanent connection by 2040"
+    },
+    {
+      "title": "The Massive, Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+      "accessed": "2026-12-19",
+      "supports": "Letting the sea back: the Couesnon dam lets the sea in at high tide and releases it at low tide to push sand out"
+    },
+    {
+      "title": "The Massive, Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: the guide's doubt and the engineer's 'race against time'"
+    },
+    {
+      "title": "The Massive, Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: reported in 2014 (while work was under way): an engineer calls it a race against time; no one knows if it will succeed long-term"
+    },
+    {
+      "title": "The Massive, Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+      "accessed": "2026-12-19",
+      "supports": "Related: Henry Adams's book Mont-Saint-Michel and Chartres"
+    },
+    {
+      "title": "Mont Saint Michel reclaims island-like character after years of major construction",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2019/05/16/mont-saint-michel-reclaims-island-like-character-after-years-of-major-construction",
+      "accessed": "2026-12-19",
+      "supports": "Letting the sea back: the concrete causeway blocked the water; replaced by a bridge on stilts"
+    },
+    {
+      "title": "Mont Saint Michel reclaims island-like character after years of major construction",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2019/05/16/mont-saint-michel-reclaims-island-like-character-after-years-of-major-construction",
+      "accessed": "2026-12-19",
+      "supports": "Letting the sea back: a bridge on stilts lets water pass beneath"
+    },
+    {
+      "title": "The Mont-Saint-Michel becomes an island once more…",
+      "publisher": "France.fr (Atout France, the French tourism agency)",
+      "url": "https://www.france.fr/en/normandy/article/mont-saint-michel-becomes-island-once-more%E2%80%A6-0",
+      "accessed": "2026-12-19",
+      "supports": "Headline and Letting the sea back: at the highest tides it is an island again for a few hours"
+    },
+    {
+      "title": "The Mont-Saint-Michel becomes an island once more…",
+      "publisher": "France.fr (Atout France, the French tourism agency)",
+      "url": "https://www.france.fr/en/normandy/article/mont-saint-michel-becomes-island-once-more%E2%80%A6-0",
+      "accessed": "2026-12-19",
+      "supports": "Letting the sea back: the phenomenon lasts a few hours"
+    },
+    {
+      "title": "The Mont-Saint-Michel becomes an island once more…",
+      "publisher": "France.fr (Atout France, the French tourism agency)",
+      "url": "https://www.france.fr/en/normandy/article/mont-saint-michel-becomes-island-once-more%E2%80%A6-0",
+      "accessed": "2026-12-19",
+      "supports": "The creeping shore: experts warned of permanent salt marsh around the Mont by around 2040"
+    },
+    {
+      "title": "Mont Saint Michel reclaims island-like character after years of major construction",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2019/05/16/mont-saint-michel-reclaims-island-like-character-after-years-of-major-construction",
+      "accessed": "2026-12-19",
+      "supports": "Letting the sea back: the new Couesnon dam erodes the sediment at the base"
+    },
+    {
+      "title": "Mont-Saint-Michel and its Bay",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/80/",
+      "accessed": "2026-12-19",
+      "supports": "Body and date: a Gothic Benedictine abbey on a rocky islet amid sandbanks and powerful tides, between Normandy and Brittany; built 11th–16th centuries"
+    },
+    {
+      "title": "Mont-Saint-Michel and its Bay",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/80/",
+      "accessed": "2026-12-19",
+      "supports": "Date: built between the 11th and 16th centuries"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The massive, controversial attempt to preserve Mont-Saint-Michel (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/"
+    },
+    {
+      "kind": "read",
+      "title": "Mont-Saint-Michel and its Bay (UNESCO)",
+      "url": "https://whc.unesco.org/en/list/80/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000500.jpg",
+    "render": "original",
+    "description": "Mont-Saint-Michel seen along the new walkway and road bridge across the bay, the abbey on top of the rock under a cloudy sky.",
+    "creator": "Okamatsu Fujikawa",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Le_Mont-Saint-Michel,_France_(Unsplash_pJGNsvYB9vw).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mont_Saint-Michel%2C_Le_Mont-Saint-Michel%2C_France_%28Unsplash_pJGNsvYB9vw%29.jpg",
+    "license": "CC0 1.0 (public domain dedication)",
+    "credit": "Okamatsu Fujikawa (Unsplash), CC0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 5417 × 3088 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "c10ea0d10482f4bc6e36aab1c4c6e7a2d0d74c84c59f09b48af2c08d6648ada0",
+    "width": 2000,
+    "height": 1140,
+    "bytes": 538109
+  },
+  "drawing": {
+    "file": "MD000500-drawing.svg",
+    "description": "The Mont as a rounded rock topped by an abbey and spire, with waves on both sides and a bridge on stilts reaching it. Labelled HIGH TIDE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

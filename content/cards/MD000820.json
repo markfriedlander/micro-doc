@@ -1,0 +1,384 @@
+{
+  "id": "MD000820",
+  "subject": {
+    "title": "Pierre Curie – Curie’s Law",
+    "canon_ref": "canon.txt:204"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1895",
+    "kind": "published",
+    "start": 1895,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "At 1,000 °C, iron is about as magnetic as air.",
+  "turn": "Is magnetism one thing, or several?",
+  "body": "Weight for weight, that is, with air at room temperature. The figures are Pierre Curie’s, from 1890s Paris. His search for links between the kinds of magnetism gave us Curie’s law: in many substances weakly drawn to a magnet, such as oxygen, the response is inversely proportional to absolute temperature.",
+  "story": [
+    {
+      "label": "Three groups",
+      "text": "Iron, nickel and a few others respond strongly to a magnet. Oxygen responds the same way, but far more weakly. Most substances, water and salt among them, respond very faintly, in the opposite direction.\n\nWere these different things, Curie asked, or “only a single phenomenon modified in various degrees”? There was a clue. Michael Faraday had shown that very hot iron, thought to lose its magnetism, stays weakly magnetic."
+    },
+    {
+      "label": "The corridor",
+      "text": "Curie ran a Paris school’s teaching laboratory and had no room of his own. He did his long research on magnetism, Marie Curie wrote, in an outside corridor between a stairway and a laboratory.\n\nHe heated samples in an electric furnace, up to 1,370 °C, and measured forces of about a hundredth of a milligram. In 1893 Lord Kelvin wrote, asking to see more of his curves for iron."
+    },
+    {
+      "label": "The law",
+      "text": "He sealed oxygen in thick glass and heated it to 450 °C. The rule was “extremely simple,” he wrote: its magnetism varied in inverse proportion to the absolute temperature, the scale that starts at absolute zero. Double that temperature, and the response halves.\n\nWater, salt and quartz held steady as he warmed them. That favored the view, he wrote, that their magnetism has a different cause."
+    },
+    {
+      "label": "Iron joins in",
+      "text": "Iron’s strength plunged around 750 °C; today’s figure is 770. By 925 it behaved like the weak ones. If oxygen’s law held at such heat, he noted, iron and oxygen were now almost equal.\n\nSo strong and weak were one family. The change reminded him of a fluid whose density falls as it warms. But he warned against letting such analogies “blind” us.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000820-b4.svg",
+        "description": "A schematic graph of magnetic response as temperature rises. Iron’s thick line starts high, drops steeply, and meets oxygen’s gently falling line. Oxygen’s is dotted where Curie extended it beyond his measurements. Label: HOTTER. Not to scale."
+      }
+    },
+    {
+      "label": "Tiny magnets",
+      "text": "Why should heat matter? In 1905 his former student Paul Langevin explained the weak kind by the agitation of atoms. In 1907 Pierre Weiss took on iron.\n\nIn cool iron, atoms act as tiny magnets, and within each small region they line up. Heating to what is now called the Curie point disrupts that order, leaving only a weak magnetism. Cool the iron again, and they line up by themselves."
+    }
+  ],
+  "meaning": "Curie’s experiments pointed to at least two kinds. Iron and oxygen belong together, and heat can turn the strong kind into the weak. Water and salt are doing something else.",
+  "closing": "If iron’s magnetism returns when it cools, where was it while the iron was hot?",
+  "related": [
+    {
+      "id": "MD000803",
+      "why": "The search he left his own work to join."
+    },
+    {
+      "id": "MD000282",
+      "why": "Faraday, who kept returning to the same question, at work on magnets and wire."
+    },
+    {
+      "id": "MD000469",
+      "why": "Another simple law, this one about how a gas gives way under pressure."
+    },
+    {
+      "id": "MD000233",
+      "why": "What people did with iron that keeps its magnetism."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Marie Curie’s short life of her husband; chapter III has the corridor",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "His own table: iron, air, oxygen and water compared (in French)",
+      "url": "https://archive.org/details/oeuvresdepierrec00curi/page/326/mode/1up"
+    },
+    {
+      "kind": "read",
+      "title": "The Curie point, briefly explained",
+      "url": "https://www.britannica.com/science/Curie-point"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The corridor: where he worked"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: his table. Air at 20° reads 26.7 and oxygen 115.0 (checked against the printed table in his 1908 Œuvres, page 326)"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: the same table. Iron at 1000° reads 27.6"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: “weight for weight” (his figures are magnetic moment divided by mass)"
+    },
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: Curie’s law"
+    },
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: his aim, how the kinds are related; 1890s Paris"
+    },
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Body, date: 1895 thesis"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "Three groups: strong and weak"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "Three groups: the opposite direction"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "Three groups: water and salt are in this group"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "Three groups: his question"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "Three groups: Faraday’s clue"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "The corridor: his post"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "The corridor: no room of his own"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "The corridor: the furnace"
+    },
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The corridor: the tiny forces"
+    },
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The corridor: Kelvin’s letter, October 1893"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The law: oxygen sealed in thick glass"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The law: “extremely simple” (our translation of “extrêmement simple”), up to 450°"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The law: inverse proportion for oxygen"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "The law: water, salt and quartz (the diamagnetic group) hold steady"
+    },
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The law, Meaning: a different cause"
+    },
+    {
+      "title": "Notice sur les travaux scientifiques de M. P. Curie (1902), page 18",
+      "publisher": "Wikisource (French)",
+      "url": "https://fr.wikisource.org/wiki/Page:Notice_sur_les_travaux_scientifiques_de_M._P._Curie,_1902.djvu/18",
+      "accessed": "2026-12-29",
+      "supports": "Iron joins in: around 750°"
+    },
+    {
+      "title": "Notice sur les travaux scientifiques de M. P. Curie (1902), page 17: his own summary",
+      "publisher": "Wikisource (French)",
+      "url": "https://fr.wikisource.org/wiki/Page:Notice_sur_les_travaux_scientifiques_de_M._P._Curie,_1902.djvu/17",
+      "accessed": "2026-12-29",
+      "supports": "Iron joins in: the plunge"
+    },
+    {
+      "title": "College Physics 2e, 22.2: Ferromagnets and Electromagnets",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets",
+      "accessed": "2026-12-29",
+      "supports": "Iron joins in: today’s figure"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Iron joins in: from 925° iron behaves like the weak ones"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Iron joins in: almost equal to oxygen, if its law held"
+    },
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Iron joins in, Meaning: one family"
+    },
+    {
+      "title": "Notice sur les travaux scientifiques de M. P. Curie (1902), page 17: his own summary",
+      "publisher": "Wikisource (French)",
+      "url": "https://fr.wikisource.org/wiki/Page:Notice_sur_les_travaux_scientifiques_de_M._P._Curie,_1902.djvu/17",
+      "accessed": "2026-12-29",
+      "supports": "Iron joins in: the fluid"
+    },
+    {
+      "title": "Pierre Curie, Propriétés magnétiques des corps à diverses températures (1895 thesis, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/propritsmagntiq00curigoog/propritsmagntiq00curigoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Iron joins in: the warning (our translation)"
+    },
+    {
+      "title": "Pierre Curie, by Marie Curie (1923), translated by Charlotte and Vernon Kellogg",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/69617/pg69617-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Tiny magnets: Langevin, 1905"
+    },
+    {
+      "title": "Curie, Pierre (Complete Dictionary of Scientific Biography)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/pierre-curie",
+      "accessed": "2026-12-29",
+      "supports": "Tiny magnets: former student; the agitation of atoms"
+    },
+    {
+      "title": "The Seven Magnetic Moments: Understanding at last!",
+      "publisher": "Trinity College Dublin, School of Physics",
+      "url": "https://www.tcd.ie/physics/research/groups/magnetism/facts/the-seven-magnetic-moments/understanding-at-last/",
+      "accessed": "2026-12-29",
+      "supports": "Tiny magnets: Langevin’s theory was of the weak kind (paramagnetism)"
+    },
+    {
+      "title": "The Seven Magnetic Moments: Understanding at last!",
+      "publisher": "Trinity College Dublin, School of Physics",
+      "url": "https://www.tcd.ie/physics/research/groups/magnetism/facts/the-seven-magnetic-moments/understanding-at-last/",
+      "accessed": "2026-12-29",
+      "supports": "Tiny magnets: Weiss, 1907, on iron’s kind (ferromagnetism)"
+    },
+    {
+      "title": "College Physics 2e, 22.2: Ferromagnets and Electromagnets",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets",
+      "accessed": "2026-12-29",
+      "supports": "Tiny magnets: atoms line up within small regions"
+    },
+    {
+      "title": "Section 16: Magnetic properties of materials (continued)",
+      "publisher": "University of Nebraska–Lincoln (E. Y. Tsymbal)",
+      "url": "https://tsymbal.unl.edu/sites/unl.edu.cas.physics.tsymbal/files/media/file/Section%2016_Magnetic_Properties_2.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Tiny magnets: heat disrupts the order, leaving a weak magnetism"
+    },
+    {
+      "title": "Section 16: Magnetic properties of materials (continued)",
+      "publisher": "University of Nebraska–Lincoln (E. Y. Tsymbal)",
+      "url": "https://tsymbal.unl.edu/sites/unl.edu.cas.physics.tsymbal/files/media/file/Section%2016_Magnetic_Properties_2.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Tiny magnets, Closing: below the Curie point the order comes back by itself"
+    },
+    {
+      "title": "Section 16: Magnetic properties of materials (continued)",
+      "publisher": "University of Nebraska–Lincoln (E. Y. Tsymbal)",
+      "url": "https://tsymbal.unl.edu/sites/unl.edu.cas.physics.tsymbal/files/media/file/Section%2016_Magnetic_Properties_2.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Tiny magnets: by themselves, with no outside magnet"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000820.jpg",
+    "render": "original",
+    "description": "Pierre Curie, about 1906, in a dark coat, his head resting on his left hand, looking straight at the camera.",
+    "creator": "Dujardin",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pierre_Curie_by_Dujardin_c1906.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Pierre_Curie_by_Dujardin_c1906.jpg",
+    "license": "Public domain",
+    "credit": "Dujardin, c. 1906; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "none",
+    "restrictions": null,
+    "sha256": "bed5a45c1fc9dab70e6835c08ad609f9e5bb24b7e1f8c62309fc1beea7c5dc6f",
+    "bytes": 342182,
+    "width": 979,
+    "height": 1380
+  },
+  "drawing": {
+    "file": "MD000820-drawing.svg",
+    "description": "A horseshoe magnet between a small steaming-hot block of iron and a large dotted ball of air, the same weight and equally far away. Arrows of equal length point from each toward the magnet. Label: SAME PULL. Schematic, not to scale."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

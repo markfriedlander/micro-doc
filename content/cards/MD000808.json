@@ -1,0 +1,374 @@
+{
+  "id": "MD000808",
+  "subject": {
+    "title": "Self-Compassion — Kristin Neff",
+    "canon_ref": "canon.txt:311"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2011",
+    "kind": "published",
+    "start": 2011,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "After a hard test, some students read a kind note.",
+  "turn": "Did kindness make them slack off?",
+  "body": "In *Self-Compassion* (2011), the psychologist Kristin Neff suggests treating yourself, when you fail, as you would a good friend. The common fear is that this breeds complacency. In one experiment at Berkeley, students nudged to go easy on themselves studied longer for the next test than students told nothing.",
+  "story": [
+    {
+      "label": "A friend",
+      "text": "Neff’s first exercise takes a sheet of paper. A close friend is struggling: write down what you say, and in what tone. Now you are the one struggling. Write that down too. Is there a difference?\n\nShe asks for three things: kindness instead of harsh judgment; remembering that everyone fails, rather than feeling alone in it; and seeing the pain as it is, neither buried nor exaggerated."
+    },
+    {
+      "label": "The note",
+      "text": "Juliana Breines and Serena Chen gave Berkeley students a hard vocabulary test. The average score was four out of ten.\n\nThen some read: “If you feel bad about how you did, try not to be too hard on yourself.” Others read that they must be intelligent to be at Berkeley. The rest got no note. All could study for a second test for as long as they liked."
+    },
+    {
+      "label": "The result",
+      "text": "The kind note went with about five minutes of study, on average. The praised students gave it under four, the rest under three and a half.\n\nIt was a small study, though, of 86 students, and the lead over praise was too slim to be sure of. The kind-note group scored slightly higher next time, but that could be chance. Kindness bought more effort that day. Better marks? Unproven."
+    },
+    {
+      "label": "Wider trials",
+      "text": "Can self-compassion be taught, and does it help? A 2023 review pooled 56 randomized trials. Training eased depressive symptoms, anxiety and stress by small to medium amounts right afterward.\n\nBut the gains showed against waiting lists or usual care. Against another active program, in fewer trials, it had no clear edge. The overall risk of bias was high, and the authors asked for better studies."
+    },
+    {
+      "label": "The ruler",
+      "text": "Most of the research measures self-compassion with Neff’s own questionnaire. Half its 26 statements describe the opposite, such as being “judgmental about my own flaws.” Disagreeing raises your score.\n\nPeter Muris and Henry Otgaar object that this half largely picks up emotional trouble, so a total score hides what kindness does. Neff replies that the two halves are one scale, like cold and warm. They call that comparison “seriously flawed.”"
+    }
+  ],
+  "meaning": "The fear that kindness makes you lazy finds no support in this one small experiment. How far it protects anyone from depression is less settled, partly because researchers disagree about how to measure it.",
+  "closing": "What would you say to a friend who had just failed? In what tone?",
+  "related": [
+    {
+      "id": "MD000026",
+      "why": "Another answer to the same question: what keeps people trying after they fail?"
+    },
+    {
+      "id": "MD000089",
+      "why": "One of the three parts, mindfulness, as a practice of its own."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Try the exercise: how would you treat a friend?",
+      "url": "https://self-compassion.org/exercises/exercise-1-how-would-you-treat-a-friend/"
+    },
+    {
+      "kind": "read",
+      "title": "The Berkeley experiments, in full (PDF)",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "What is Self-Compassion?",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/what-is-self-compassion/",
+      "accessed": "2026-12-29",
+      "supports": "Cover, A friend: treating yourself like a good friend when you fail"
+    },
+    {
+      "title": "What is Self-Compassion?",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/what-is-self-compassion/",
+      "accessed": "2026-12-29",
+      "supports": "Cover: like a good friend"
+    },
+    {
+      "title": "What is Self-Compassion?",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/what-is-self-compassion/",
+      "accessed": "2026-12-29",
+      "supports": "Cover: the common fear"
+    },
+    {
+      "title": "Self-Compassion Expert Reveals Life-Changing Secrets, by Jean Fain (2011)",
+      "publisher": "HuffPost",
+      "url": "https://www.huffpost.com/entry/self-compassion_b_893834",
+      "accessed": "2026-12-29",
+      "supports": "Cover, date: the book, new in 2011"
+    },
+    {
+      "title": "Exercise 1: How would you treat a friend?",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/exercises/exercise-1-how-would-you-treat-a-friend/",
+      "accessed": "2026-12-29",
+      "supports": "A friend: the exercise, your friend"
+    },
+    {
+      "title": "Exercise 1: How would you treat a friend?",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/exercises/exercise-1-how-would-you-treat-a-friend/",
+      "accessed": "2026-12-29",
+      "supports": "A friend: the exercise, yourself"
+    },
+    {
+      "title": "What is Self-Compassion?",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/what-is-self-compassion/",
+      "accessed": "2026-12-29",
+      "supports": "A friend: kindness instead of harsh judgment"
+    },
+    {
+      "title": "What is Self-Compassion?",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/what-is-self-compassion/",
+      "accessed": "2026-12-29",
+      "supports": "A friend: everyone fails, not alone"
+    },
+    {
+      "title": "What is Self-Compassion?",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/what-is-self-compassion/",
+      "accessed": "2026-12-29",
+      "supports": "A friend: neither buried nor exaggerated"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The note: a hard vocabulary test"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The note: average score"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline, The note: the kind words"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The note: praise, and Berkeley"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The note: study as long as they liked"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The result: 306.5 s against 229.9 s and 203.2 s"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The result: 86 students"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The result: the lead over praise was marginal"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The result: slightly higher scores, not a significant difference"
+    },
+    {
+      "title": "Self-Compassion Increases Self-Improvement Motivation (Breines and Chen, 2012)",
+      "publisher": "Personality and Social Psychology Bulletin; author’s copy",
+      "url": "https://static1.squarespace.com/static/50f6f441e4b08191027c661d/t/51663d46e4b060cd9194ed75/1365654854068/Breines+&+Chen+2012+PSPB.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The result: more study time, no direct effect on marks shown"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), abstract",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10239723&resultType=core&format=json",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: 56 trials"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), abstract",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10239723&resultType=core&format=json",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: size of the effects"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), abstract",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10239723&resultType=core&format=json",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: risk of bias"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), abstract",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10239723&resultType=core&format=json",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: few active comparisons"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), full text",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10239723/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: waiting lists or usual care"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), full text",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10239723/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: the gain was against those groups (depressive symptoms)"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), full text",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10239723/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: no clear edge over active programs (depressive symptoms)"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), full text",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10239723/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: no clear edge over active programs (anxiety)"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), full text",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10239723/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: no clear edge over active programs (stress)"
+    },
+    {
+      "title": "Effects of Self-Compassion Interventions: A Meta-Analysis (Han and Kim, 2023), abstract",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10239723&resultType=core&format=json",
+      "accessed": "2026-12-29",
+      "supports": "Wider trials: better studies needed"
+    },
+    {
+      "title": "The Differential Effects Fallacy in the Study of Self-Compassion (Neff, 2022)",
+      "publisher": "Mindfulness; author’s copy",
+      "url": "https://self-compassion.org/wp-content/uploads/2022/03/Neff2022_Article_TheDifferentialEffectsFallacyI.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: most research uses Neff’s scale"
+    },
+    {
+      "title": "The Self-Compassion Scale, with scoring key",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/wp-content/uploads/2021/03/SCS-information.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: a statement of the opposite"
+    },
+    {
+      "title": "The Self-Compassion Scale, with scoring key",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/wp-content/uploads/2021/03/SCS-information.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: 13 of the 26 items are reverse scored (five, four and four)"
+    },
+    {
+      "title": "The Self-Compassion Scale, with scoring key",
+      "publisher": "Kristin Neff, self-compassion.org",
+      "url": "https://self-compassion.org/wp-content/uploads/2021/03/SCS-information.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: 26 items"
+    },
+    {
+      "title": "Deconstructing Self-Compassion (Muris and Otgaar, 2022)",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9095813/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: the critics on the harsh half"
+    },
+    {
+      "title": "Deconstructing Self-Compassion (Muris and Otgaar, 2022)",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9095813/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: a total score hides what kindness does"
+    },
+    {
+      "title": "The Differential Effects Fallacy in the Study of Self-Compassion (Neff, 2022)",
+      "publisher": "Mindfulness; author’s copy",
+      "url": "https://self-compassion.org/wp-content/uploads/2022/03/Neff2022_Article_TheDifferentialEffectsFallacyI.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: Neff’s reply, one scale"
+    },
+    {
+      "title": "The Differential Effects Fallacy in the Study of Self-Compassion (Neff, 2022)",
+      "publisher": "Mindfulness; author’s copy",
+      "url": "https://self-compassion.org/wp-content/uploads/2022/03/Neff2022_Article_TheDifferentialEffectsFallacyI.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: like cold and warm"
+    },
+    {
+      "title": "Deconstructing Self-Compassion (Muris and Otgaar, 2022)",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9095813/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "The ruler: the critics’ answer to the cold-and-warm comparison"
+    },
+    {
+      "title": "Deconstructing Self-Compassion (Muris and Otgaar, 2022)",
+      "publisher": "Mindfulness, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9095813/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: researchers disagree"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://www.harpercollins.com/products/self-compassion-kristin-neff",
+    "description": "The book’s cover, on its publisher’s page.",
+    "creator": null,
+    "source_page": "https://www.harpercollins.com/products/self-compassion-kristin-neff",
+    "file_url": null,
+    "credit": "HarperCollins",
+    "accessed": "2026-12-29",
+    "modifications": null,
+    "restrictions": null,
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000808-drawing.svg",
+    "description": "Two identical figures sit on a bench, a marked test on the ground. One is bent over; the other rests a hand on their back. Label: SAME PERSON."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

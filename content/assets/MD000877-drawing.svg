@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 120H190"/>
+    <path d="M28 120V16H112V120"/>
+    <path d="M24 16H116"/>
+    <path d="M40 28H56V46H40ZM84 28H100V46H84ZM40 62H56V80H40Z" stroke-width="1"/>
+    <path d="M80 60H104V82H80Z"/>
+    <path d="M92 60V82"/>
+    <path d="M42 120V96H58V120" stroke-width="1"/>
+    <path d="M58 120H70V114H58" stroke-width="1"/>
+    <path d="M110 64L142 84M110 78L138 94" stroke-width="0.800" stroke-dasharray="2 4"/>
+    <circle cx="153" cy="87" r="5"/>
+    <path d="M146 83H160M149 83V78H157V83"/>
+    <path d="M153 92C147 94 147 102 148 108H158C159 102 159 94 153 92M150 108L149 120M156 108L157 120"/>
+  </g>
+  <g fill="currentColor"><path d="M85 82V74A3 3 0 0 1 91 74V82ZM93 82V75A3 3 0 0 1 99 75V82Z"/></g>
+  <text x="101" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">HIS OWN WINDOW</text>
+</svg>

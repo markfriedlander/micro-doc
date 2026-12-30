@@ -1,0 +1,225 @@
+{
+  "id": "MD000370",
+  "subject": {
+    "title": "Bronze Metallurgy",
+    "canon_ref": "canon.txt:1199 Bronze Metallurgy"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "c. 1300 BCE",
+    "kind": "event",
+    "start": -1300,
+    "end": null,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "A sunken ship carried bronze as a kit: copper and tin.",
+  "turn": "Where did the Bronze Age get its tin?",
+  "body": "Bronze is made mostly from copper and tin. Copper is fairly common; tin is rare. Around 1300 BCE a ship sank off Uluburun, Turkey, with about 10 tons of copper and at least a ton of tin aboard: enough, by its excavators’ reckoning, for 11 tons of bronze.",
+  "story": [
+    {
+      "label": "The cargo",
+      "text": "A sponge diver found the wreck in 1982; the Institute of Nautical Archaeology dug it from 1984 to 1994. Its main freight was Cypriot copper: 354 slab ingots.\n\nNearly a ton of tin came up too, and the ship carried more: some had decayed into a paste like toothpaste. Alloyed, writes Cemal Pulak of the excavation team, the metal would have made bronze in the optimal 10 to 1 ratio."
+    },
+    {
+      "label": "The long road",
+      "text": "The Mediterranean had little tin ore, so tin travelled far, its sources long a mystery.\n\nIn 2022, researchers traced about a third of the Uluburun tin to Mušiston in Tajikistan, over 2,000 miles from where the ship loaded, and the rest to Anatolia. In 2023, critics replied that the data do not support this. They suggested south-west England for part, perhaps Afghanistan for some. The riddle is still open.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000370-b2.jpg",
+        "description": "Map from a 2019 study of Bronze Age tin: tin finds (green and yellow dots), most around the eastern Mediterranean but some off south-west England, and the major and minor tin deposits (red), mostly far away, in western Europe and Central Asia.",
+        "creator": "D. Berger and C. Frank (Berger et al., PLOS ONE, 2019), using Natural Earth data and QGIS",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Map_of_Eurasia_showing_the_locations_of_the_tin_ingots_mentioned_in_the_text_(green_dots),_other_tin_objects_in_the_eastern_Mediterranean_and_the_Near_East_before_1000_BCE_(yellow_dots)_and_major_and_minor_tin_deposits.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Map_of_Eurasia_showing_the_locations_of_the_tin_ingots_mentioned_in_the_text_%28green_dots%29%2C_other_tin_objects_in_the_eastern_Mediterranean_and_the_Near_East_before_1000_BCE_%28yellow_dots%29_and_major_and_minor_tin_deposits.png",
+        "license": "CC BY 2.5",
+        "credit": "D. Berger, C. Frank et al., PLOS ONE 2019, CC BY, via Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "Converted from PNG to JPEG and downscaled from 3500 × 2300 to 2000 px on the long edge with sips. No crop.",
+        "restrictions": "Attribution required (CC BY).",
+        "sha256": "1f220e25591e07ae063dead721589db3e9cc5fdce94512286d742d033451a87d",
+        "width": 2000,
+        "height": 1314,
+        "bytes": 748642
+      }
+    }
+  ],
+  "meaning": null,
+  "closing": "A ton of tin on one ship: whose mines and roads supplied the Bronze Age?",
+  "related": [
+    {
+      "id": "MD000065",
+      "why": "Bronze’s successor: in early Iron Age Central Asia, tools often paired an iron blade with a bronze handle."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Findings from 3,000-year-old Uluburun shipwreck reveal complex trade network",
+      "publisher": "The Source, Washington University in St. Louis",
+      "url": "https://source.washu.edu/2022/11/findings-from-2000-year-old-uluburun-shipwreck-reveal-complex-trade-network/",
+      "accessed": "2026-12-19",
+      "supports": "Body: bronze is primarily copper and tin; copper fairly common, tin rare"
+    },
+    {
+      "title": "The Uluburun Shipwreck and Late Bronze Age Trade (Cemal Pulak, 2008)",
+      "publisher": "Penn State Center for Global Studies (course reading PDF)",
+      "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: date of about 1300 BC; end of the fourteenth century BC"
+    },
+    {
+      "title": "The Uluburun Shipwreck and Late Bronze Age Trade (Cemal Pulak, 2008)",
+      "publisher": "Penn State Center for Global Studies (course reading PDF)",
+      "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: more than 10 tons of copper and one ton of tin"
+    },
+    {
+      "title": "The Uluburun Shipwreck and Late Bronze Age Trade (Cemal Pulak, 2008)",
+      "publisher": "Penn State Center for Global Studies (course reading PDF)",
+      "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body and The cargo: 11 tons of bronze in the optimal 10 to 1 ratio"
+    },
+    {
+      "title": "The Uluburun Shipwreck and Late Bronze Age Trade (Cemal Pulak, 2008)",
+      "publisher": "Penn State Center for Global Studies (course reading PDF)",
+      "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The cargo: found by a sponge diver in 1982, excavated 1984–1994, INA"
+    },
+    {
+      "title": "The Uluburun Shipwreck and Late Bronze Age Trade (Cemal Pulak, 2008)",
+      "publisher": "Penn State Center for Global Studies (course reading PDF)",
+      "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The cargo: Cypriot copper in 354 slab ingots"
+    },
+    {
+      "title": "The Uluburun Shipwreck and Late Bronze Age Trade (Cemal Pulak, 2008)",
+      "publisher": "Penn State Center for Global Studies (course reading PDF)",
+      "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The cargo: some tin turned to a toothpaste-like phase; original quantity greater"
+    },
+    {
+      "title": "The Uluburun Shipwreck and Late Bronze Age Trade (Cemal Pulak, 2008)",
+      "publisher": "Penn State Center for Global Studies (course reading PDF)",
+      "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The cargo: nearly one ton recovered, more carried"
+    },
+    {
+      "title": "Isotope systematics and chemical composition of tin ingots from Mochlos (Crete) and other Late Bronze Age sites in the eastern Mediterranean Sea (Berger et al., 2019)",
+      "publisher": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218326",
+      "accessed": "2026-12-19",
+      "supports": "The long road: tin traded over long distances because the Mediterranean had insignificant tin resources"
+    },
+    {
+      "title": "Isotope systematics and chemical composition of tin ingots from Mochlos (Crete) and other Late Bronze Age sites in the eastern Mediterranean Sea (Berger et al., 2019)",
+      "publisher": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218326",
+      "accessed": "2026-12-19",
+      "supports": "The long road: the origin of Bronze Age tin a mystery"
+    },
+    {
+      "title": "Findings from 3,000-year-old Uluburun shipwreck reveal complex trade network",
+      "publisher": "The Source, Washington University in St. Louis",
+      "url": "https://source.washu.edu/2022/11/findings-from-2000-year-old-uluburun-shipwreck-reveal-complex-trade-network/",
+      "accessed": "2026-12-19",
+      "supports": "The long road: 2022 study; geochemical analyses"
+    },
+    {
+      "title": "Findings from 3,000-year-old Uluburun shipwreck reveal complex trade network",
+      "publisher": "The Source, Washington University in St. Louis",
+      "url": "https://source.washu.edu/2022/11/findings-from-2000-year-old-uluburun-shipwreck-reveal-complex-trade-network/",
+      "accessed": "2026-12-19",
+      "supports": "The long road: more than 2,000 miles to Haifa, where the ship loaded"
+    },
+    {
+      "title": "Findings from 3,000-year-old Uluburun shipwreck reveal complex trade network",
+      "publisher": "The Source, Washington University in St. Louis",
+      "url": "https://source.washu.edu/2022/11/findings-from-2000-year-old-uluburun-shipwreck-reveal-complex-trade-network/",
+      "accessed": "2026-12-19",
+      "supports": "Closing: small-scale local communities, outside the control of kings"
+    },
+    {
+      "title": "Isotope systematics and chemical composition of tin ingots from Mochlos (Crete) and other Late Bronze Age sites in the eastern Mediterranean Sea (Berger et al., 2019)",
+      "publisher": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218326",
+      "accessed": "2026-12-19",
+      "supports": "Story picture: the map’s own caption"
+    },
+    {
+      "title": "Findings from 3,000-year-old Uluburun shipwreck reveal complex trade network",
+      "publisher": "Washington University in St. Louis, The Source",
+      "url": "https://source.washu.edu/2022/11/findings-from-2000-year-old-uluburun-shipwreck-reveal-complex-trade-network/",
+      "accessed": "2026-12-19",
+      "supports": "The long road: 2022 result attributed to the researchers: one third from Mušiston, the rest from Kestel in Anatolia; isotope analysis"
+    },
+    {
+      "title": "Why Central Asia’s Mushiston is not a source for the Late Bronze Age tin ingots from the Uluburun shipwreck",
+      "publisher": "Frontiers in Earth Science (Berger, Kaniuth, Brügmann, Pernicka, 2023)",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full",
+      "accessed": "2026-12-19",
+      "supports": "The long road: the 2022 study placed the tin in Central Asia, Mushiston in Tajikistan, and Anatolia"
+    },
+    {
+      "title": "Why Central Asia’s Mushiston is not a source for the Late Bronze Age tin ingots from the Uluburun shipwreck",
+      "publisher": "Frontiers in Earth Science (Berger, Kaniuth, Brügmann, Pernicka, 2023)",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full",
+      "accessed": "2026-12-19",
+      "supports": "The long road and closing: the 2023 critique says the arguments do not support the conclusions"
+    },
+    {
+      "title": "Why Central Asia’s Mushiston is not a source for the Late Bronze Age tin ingots from the Uluburun shipwreck",
+      "publisher": "Frontiers in Earth Science (Berger, Kaniuth, Brügmann, Pernicka, 2023)",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full",
+      "accessed": "2026-12-19",
+      "supports": "The long road: the critique suggests south-west England as a likely source of part of the cargo, and perhaps Afghanistan for other ingots"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Where the Uluburun tin came from (Washington University in St. Louis)",
+      "url": "https://source.washu.edu/2022/11/findings-from-2000-year-old-uluburun-shipwreck-reveal-complex-trade-network/"
+    },
+    {
+      "kind": "read",
+      "title": "The Uluburun shipwreck and Late Bronze Age trade, by Cemal Pulak of the excavation team (PDF)",
+      "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf"
+    },
+    {
+      "kind": "see",
+      "title": "A copper oxhide ingot from the Uluburun wreck (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Uluburun_copper_ingot_oxhide_shaped.jpg"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Uluburun_copper_ingot_oxhide_shaped.jpg",
+    "description": "An oxhide-shaped copper ingot, with a protruding handle at each corner, from the Uluburun shipwreck, in the Bodrum Museum of Underwater Archaeology.",
+    "creator": "Zunkir (Wikimedia Commons)",
+    "credit": "Zunkir, CC BY-SA 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-19"
+  },
+  "drawing": {
+    "file": "MD000370-drawing.svg",
+    "description": "Ten four-cornered copper ingots in two rows, a colon, and one tin ingot, labelled “10 : 1 by weight”: the bronze recipe is ten parts copper to one part tin by weight, not a count of ingots."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

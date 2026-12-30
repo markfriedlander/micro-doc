@@ -1,0 +1,359 @@
+{
+  "id": "MD000714",
+  "subject": {
+    "title": "Spanish Civil War (1936–1939)",
+    "canon_ref": "canon.txt:1023"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1936–39",
+    "kind": "event",
+    "start": 1936,
+    "end": 1939,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "An old purse told a man his grandmother had been killed.",
+  "turn": "Spain’s civil war ended in 1939. Its dead are still being found.",
+  "body": "In July 1936, army officers rose against Spain’s elected government. The war that followed killed perhaps half a million people, or fewer. Many died far from any battle, killed for who they were or what they believed. Carmen Rodríguez Parra, who ran a tavern in Granada, was one of them.",
+  "story": [
+    {
+      "label": "Carmen",
+      "text": "She was 52, an anarchist, whose tavern sheltered people with no money. After the coup she was jailed, then killed in a ravine near Víznar.\n\nHer daughter Nieves kept her purse, but never told her own children what happened. In 2010, after Nieves’s death, her son Ángel González found it in a wardrobe, with a note: “My mother’s purse, returned from the prison when they were going to kill her.”"
+    },
+    {
+      "label": "Rebel Spain",
+      "text": "General Emilio Mola, the coup’s director, wanted to eliminate “those who do not think as we do.” The historian Paul Preston thinks the rebels probably killed at least 150,000 people behind the lines.\n\nJulius Ruiz, who rejects the idea of a fixed extermination plan, reported a consensus in 2005: about 100,000 executions by the war’s end, 50,000 after. Preston puts the later ones at about 20,000."
+    },
+    {
+      "label": "The Republic",
+      "text": "Where the coup failed, law collapsed, and the killing there was terrible too. José Luis Ledesma counts 49,272 dead. More than 6,000 were Catholic clergy. At Paracuellos, outside Madrid, at least 2,000 of the rebels’ supporters were executed.\n\nMost of the mass killing there had stopped by the winter of 1936–37. Preston judges that the rebels killed about three times as many."
+    },
+    {
+      "label": "The winners",
+      "text": "Germany and Italy fought for the rebels; the Soviet Union supplied the Republic. The rebels won, and their General Franco ruled until 1975. In 1939 the body of a fascist leader the Republic had executed was carried for ten days to a new tomb.\n\nThe mass graves of the defeated had no markers. Families who visited went in secret."
+    },
+    {
+      "label": "The ravine",
+      "text": "Since 2021 a University of Granada team has dug at Víznar. By September 2026 it had recovered 194 people and put names to 17. The poet Federico García Lorca, killed the same summer, is still missing.\n\nÁngel gave a DNA sample. It matched. At a ceremony in December 2025 he received the remains of a grandmother he had never met."
+    }
+  ],
+  "closing": "What has your family kept, and never explained?",
+  "related": [
+    {
+      "id": "MD000040",
+      "why": "Picasso’s answer to one air raid in this war."
+    },
+    {
+      "id": "MD000248",
+      "why": "Hemingway’s novel of this war, with killing on both sides."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Preston on how the dead on each side are counted (The Volunteer)",
+      "url": "https://albavolunteer.org/2011/09/paul-preston-on-the-spanish-holocaust/"
+    },
+    {
+      "kind": "read",
+      "title": "A granddaughter searches for her family’s dead (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/history/battle-memory-spanish-civil-war-180969338/"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Ángel González: “Abrimos un armario y encontramos la prueba de que habían matado a mi abuela en 1936”",
+      "publisher": "Ara",
+      "url": "https://es.ara.cat/cultura/memoria-historica/angel-gonzalez-abrimos-armario-encontramos-prueba-habian-matado-abuela-1936_1_5831570.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline; Carmen: found in 2010, after his parents died"
+    },
+    {
+      "title": "La “Madre Carmela” de Granada, una historia por conocer y un cuerpo por encontrar",
+      "publisher": "El Salto",
+      "url": "https://www.elsaltodiario.com/memoria-historica/madre-carmela-granada-historia-conocer",
+      "accessed": "2026-12-27",
+      "supports": "Headline; Carmen: the old purse, found after Nieves’s death"
+    },
+    {
+      "title": "Los restos de Madre Carmela, José Raya, José García y Francisco Soriano vuelven a casa, con sus familias",
+      "publisher": "El Salto",
+      "url": "https://www.elsaltodiario.com/granada/restos-madre-carmela-jose-raya-francisco-vuelven-casa-familias",
+      "accessed": "2026-12-27",
+      "supports": "Headline; Carmen: the note’s wording"
+    },
+    {
+      "title": "Ángel González: “Abrimos un armario y encontramos la prueba de que habían matado a mi abuela en 1936”",
+      "publisher": "Ara",
+      "url": "https://es.ara.cat/cultura/memoria-historica/angel-gonzalez-abrimos-armario-encontramos-prueba-habian-matado-abuela-1936_1_5831570.html",
+      "accessed": "2026-12-27",
+      "supports": "Carmen: the note itself, in the photograph with this caption: “Monedero de mi Madre devuelto de la carcel cuando la hivan a Matar”"
+    },
+    {
+      "title": "Ángel González: “Abrimos un armario y encontramos la prueba de que habían matado a mi abuela en 1936”",
+      "publisher": "Ara",
+      "url": "https://es.ara.cat/cultura/memoria-historica/angel-gonzalez-abrimos-armario-encontramos-prueba-habian-matado-abuela-1936_1_5831570.html",
+      "accessed": "2026-12-27",
+      "supports": "Carmen: the wardrobe"
+    },
+    {
+      "title": "La “Madre Carmela” de Granada, una historia por conocer y un cuerpo por encontrar",
+      "publisher": "El Salto",
+      "url": "https://www.elsaltodiario.com/memoria-historica/madre-carmela-granada-historia-conocer",
+      "accessed": "2026-12-27",
+      "supports": "Carmen: Nieves never told her children"
+    },
+    {
+      "title": "Identificadas cuatro nuevas víctimas en el Barranco de Víznar",
+      "publisher": "Universidad de Granada",
+      "url": "https://www.ugr.es/universidad/noticias/identificadas-cuatro-nuevas-victimas-barranco-viznar",
+      "accessed": "2026-12-27",
+      "supports": "Body, Carmen: tavern owner, 52, in the anarchist union CNT"
+    },
+    {
+      "title": "Carmen Rodríguez Parra, «Madre Carmela» (Francisco José Fernández Andújar)",
+      "publisher": "Todos los Nombres",
+      "url": "https://todoslosnombres.org/wp-content/uploads/2023/04/TLN-BIO-Rodriguez-Parra-Carmen-Madre-Carmela-Granada.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Carmen: born 19 May 1884, so 52 that summer"
+    },
+    {
+      "title": "Los restos de Madre Carmela, José Raya, José García y Francisco Soriano vuelven a casa, con sus familias",
+      "publisher": "El Salto",
+      "url": "https://www.elsaltodiario.com/granada/restos-madre-carmela-jose-raya-francisco-vuelven-casa-familias",
+      "accessed": "2026-12-27",
+      "supports": "Carmen: her tavern as a refuge"
+    },
+    {
+      "title": "No se ha encontrado Lorca… pero buscándolo han aparecido más de un centenar de víctimas",
+      "publisher": "Ara",
+      "url": "https://es.ara.cat/dosier/no-encontrado-lorca-buscandolo-han-aparecido-centenar-victimas-mujeres_1_5824763.html",
+      "accessed": "2026-12-27",
+      "supports": "Carmen: arrested after the coup"
+    },
+    {
+      "title": "Spanish Civil War",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War",
+      "accessed": "2026-12-27",
+      "supports": "Body: the elected government"
+    },
+    {
+      "title": "Spanish Civil War",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War",
+      "accessed": "2026-12-27",
+      "supports": "Body: the revolt of July 1936"
+    },
+    {
+      "title": "Spanish Civil War",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War",
+      "accessed": "2026-12-27",
+      "supports": "Body: the war’s dead"
+    },
+    {
+      "title": "Sneak Preview: Paul Preston on the Spanish Holocaust",
+      "publisher": "The Volunteer, Abraham Lincoln Brigade Archives",
+      "url": "https://albavolunteer.org/2011/09/paul-preston-on-the-spanish-holocaust/",
+      "accessed": "2026-12-27",
+      "supports": "Rebel Spain: Mola"
+    },
+    {
+      "title": "Sneak Preview: Paul Preston on the Spanish Holocaust",
+      "publisher": "The Volunteer, Abraham Lincoln Brigade Archives",
+      "url": "https://albavolunteer.org/2011/09/paul-preston-on-the-spanish-holocaust/",
+      "accessed": "2026-12-27",
+      "supports": "Rebel Spain: Preston’s estimate"
+    },
+    {
+      "title": "A Spanish Genocide? Reflections on the Francoist Repression after the Spanish Civil War (Julius Ruiz, 2005)",
+      "publisher": "Contemporary European History, via University of Edinburgh",
+      "url": "https://www.pure.ed.ac.uk/ws/files/11871063/A_Spanish_Genocide_Reflections_on_the_post_war_Francoist_repression.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Rebel Spain: Ruiz against the extermination plan"
+    },
+    {
+      "title": "A Spanish Genocide? Reflections on the Francoist Repression after the Spanish Civil War (Julius Ruiz, 2005)",
+      "publisher": "Contemporary European History, via University of Edinburgh",
+      "url": "https://www.pure.ed.ac.uk/ws/files/11871063/A_Spanish_Genocide_Reflections_on_the_post_war_Francoist_repression.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Rebel Spain: the consensus Ruiz reported"
+    },
+    {
+      "title": "Sneak Preview: Paul Preston on the Spanish Holocaust",
+      "publisher": "The Volunteer, Abraham Lincoln Brigade Archives",
+      "url": "https://albavolunteer.org/2011/09/paul-preston-on-the-spanish-holocaust/",
+      "accessed": "2026-12-27",
+      "supports": "Rebel Spain: Preston on executions after the war"
+    },
+    {
+      "title": "Sneak Preview: Paul Preston on the Spanish Holocaust",
+      "publisher": "The Volunteer, Abraham Lincoln Brigade Archives",
+      "url": "https://albavolunteer.org/2011/09/paul-preston-on-the-spanish-holocaust/",
+      "accessed": "2026-12-27",
+      "supports": "The Republic: law collapsed"
+    },
+    {
+      "title": "Sneak Preview: Paul Preston on the Spanish Holocaust",
+      "publisher": "The Volunteer, Abraham Lincoln Brigade Archives",
+      "url": "https://albavolunteer.org/2011/09/paul-preston-on-the-spanish-holocaust/",
+      "accessed": "2026-12-27",
+      "supports": "The Republic: Ledesma’s count"
+    },
+    {
+      "title": "The ‘Red Terror’ and the Spanish Civil War, introduction (Julius Ruiz)",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97811070/54547/excerpt/9781107054547_excerpt.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The Republic: the clergy"
+    },
+    {
+      "title": "Spanish Civil War analysis opens debate on forgotten atrocities",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/arts-culture/books/spanish-civil-war-analysis-opens-debate-on-forgotten-atrocities-1.394088",
+      "accessed": "2026-12-27",
+      "supports": "The Republic: Paracuellos"
+    },
+    {
+      "title": "The ‘Red Terror’ and the Spanish Civil War, introduction (Julius Ruiz)",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97811070/54547/excerpt/9781107054547_excerpt.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The Republic: when most of it stopped"
+    },
+    {
+      "title": "Sneak Preview: Paul Preston on the Spanish Holocaust",
+      "publisher": "The Volunteer, Abraham Lincoln Brigade Archives",
+      "url": "https://albavolunteer.org/2011/09/paul-preston-on-the-spanish-holocaust/",
+      "accessed": "2026-12-27",
+      "supports": "The Republic: three times"
+    },
+    {
+      "title": "Spanish Civil War",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War",
+      "accessed": "2026-12-27",
+      "supports": "The winners: foreign help"
+    },
+    {
+      "title": "Spanish Civil War",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War",
+      "accessed": "2026-12-27",
+      "supports": "The winners, turn: how it ended; Franco until 1975"
+    },
+    {
+      "title": "Spanish Civil War",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War",
+      "accessed": "2026-12-27",
+      "supports": "The winners: Soviet aid"
+    },
+    {
+      "title": "Valley of the Fallen in Madrid, Spain (Case Study 144)",
+      "publisher": "Contested Histories",
+      "url": "https://contestedhistories.org/wp-content/uploads/Spain_-Valley-of-the-Fallen-in-Madrid.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The winners: executed by the Republic"
+    },
+    {
+      "title": "Valley of the Fallen in Madrid, Spain (Case Study 144)",
+      "publisher": "Contested Histories",
+      "url": "https://contestedhistories.org/wp-content/uploads/Spain_-Valley-of-the-Fallen-in-Madrid.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The winners: José Antonio Primo de Rivera carried in 1939"
+    },
+    {
+      "title": "The Battle Over the Memory of the Spanish Civil War",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/battle-memory-spanish-civil-war-180969338/",
+      "accessed": "2026-12-27",
+      "supports": "The winners: unmarked graves"
+    },
+    {
+      "title": "Familiares de seis víctimas del Barranco de Víznar, Granada, recuperan sus restos y su memoria",
+      "publisher": "El Salto",
+      "url": "https://www.elsaltodiario.com/granada/familiares-seis-victimas-barranco-viznar-granada-recuperan-restos-memoria",
+      "accessed": "2026-12-27",
+      "supports": "The ravine: 17 named of 194, since 2021"
+    },
+    {
+      "title": "Identificadas seis nuevas víctimas en el Barranco de Víznar",
+      "publisher": "Universidad de Granada",
+      "url": "https://www.ugr.es/universidad/noticias/identificadas-seis-nuevas-victimas-barranco-viznar",
+      "accessed": "2026-12-27",
+      "supports": "The ravine; turn: the university’s own figures, July 2026"
+    },
+    {
+      "title": "Ángel González: “Abrimos un armario y encontramos la prueba de que habían matado a mi abuela en 1936”",
+      "publisher": "Ara",
+      "url": "https://es.ara.cat/cultura/memoria-historica/angel-gonzalez-abrimos-armario-encontramos-prueba-habian-matado-abuela-1936_1_5831570.html",
+      "accessed": "2026-12-27",
+      "supports": "The ravine: Lorca, the same summer, still sought"
+    },
+    {
+      "title": "Los restos de Madre Carmela, José Raya, José García y Francisco Soriano vuelven a casa, con sus familias",
+      "publisher": "El Salto",
+      "url": "https://www.elsaltodiario.com/granada/restos-madre-carmela-jose-raya-francisco-vuelven-casa-familias",
+      "accessed": "2026-12-27",
+      "supports": "The ravine: December 2025"
+    },
+    {
+      "title": "Ángel González: “Abrimos un armario y encontramos la prueba de que habían matado a mi abuela en 1936”",
+      "publisher": "Ara",
+      "url": "https://es.ara.cat/cultura/memoria-historica/angel-gonzalez-abrimos-armario-encontramos-prueba-habian-matado-abuela-1936_1_5831570.html",
+      "accessed": "2026-12-27",
+      "supports": "The ravine: the DNA match"
+    },
+    {
+      "title": "Ángel González: “Abrimos un armario y encontramos la prueba de que habían matado a mi abuela en 1936”",
+      "publisher": "Ara",
+      "url": "https://es.ara.cat/cultura/memoria-historica/angel-gonzalez-abrimos-armario-encontramos-prueba-habian-matado-abuela-1936_1_5831570.html",
+      "accessed": "2026-12-27",
+      "supports": "The ravine: the ceremony, where the remains were officially delivered to Víznar’s council"
+    },
+    {
+      "title": "Ángel González: “Abrimos un armario y encontramos la prueba de que habían matado a mi abuela en 1936”",
+      "publisher": "Ara",
+      "url": "https://es.ara.cat/cultura/memoria-historica/angel-gonzalez-abrimos-armario-encontramos-prueba-habian-matado-abuela-1936_1_5831570.html",
+      "accessed": "2026-12-27",
+      "supports": "The ravine: received; never met"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000714.jpg",
+    "render": "original",
+    "description": "The view west from the hills near Víznar, outside Granada, in December 2022. Carmen Rodríguez Parra was killed in a ravine near Víznar; it can’t be seen in this picture.",
+    "creator": "JakobHosp",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Parque_National_Sierra_de_HuetorBarranco_de_Viznar_AlfacarRoute21_crossbill_8.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Parque_National_Sierra_de_HuetorBarranco_de_Viznar_AlfacarRoute21_crossbill_8.jpg",
+    "license": "CC0 1.0",
+    "credit": "JakobHosp, via Wikimedia Commons (CC0)",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "2e587418dbbd3a2ac31f89290b467fe4fde0894c271284d8c3c0bb34721a7e46",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 385743
+  },
+  "drawing": {
+    "file": "MD000714-drawing.svg",
+    "description": "A small old purse, open, with a handwritten note standing up out of it. The purse is imagined, not copied from hers. Labelled HER PURSE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

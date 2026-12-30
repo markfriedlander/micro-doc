@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 84c38-56 114-56 152 0" stroke-width="1"/>
+    <path d="M24 92h76"/>
+    <path d="M100 92h76" stroke-dasharray="1.5 4"/>
+    <path d="M100 80v24"/>
+    <path d="M24 88v8M176 88v8" stroke-width="1"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="36" cy="92" r="2"/><circle cx="50" cy="92" r="2"/><circle cx="64" cy="92" r="2"/><circle cx="78" cy="92" r="2"/><circle cx="92" cy="92" r="2"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.2">
+    <circle cx="112" cy="92" r="2"/><circle cx="126" cy="92" r="2"/><circle cx="140" cy="92" r="2"/><circle cx="154" cy="92" r="2"/><circle cx="168" cy="92" r="2"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">A DISTENTION OF THE SOUL</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112H186" stroke-width="1"/>
+    <path d="M47 112C40 98 44 80 54 73C47 68 46 60 48 54L48 43L56 48.5C59 47.5 63 47.5 66 48.5L74 43L74 54C76 60 75 68 68 73C78 80 82 98 75 112"/>
+    <path d="M74 111C86 113 95 108 94 100C93 95 88 95 88 99"/>
+    <g stroke-dasharray="2.5 3" stroke-width="1.3">
+      <path d="M116 112C107 90 112 68 126 57C118 50 117 38 123 31C129 25 147 25 153 31C159 38 158 50 150 57C164 68 169 90 160 112"/>
+      <path d="M123 31C114 29 109 36 110 46C111 54 117 55 119 49"/>
+      <path d="M153 31C162 29 167 36 166 46C165 54 159 55 157 49"/>
+      <path d="M163 104C173 102 180 94 179 82"/>
+    </g>
+  </g>
+  <text x="101" y="131" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">AS THE STORY GOES</text>
+</svg>

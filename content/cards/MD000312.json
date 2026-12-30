@@ -1,0 +1,355 @@
+{
+  "id": "MD000312",
+  "subject": {
+    "title": "Life & Crucifixion of Jesus (c. 30 CE)",
+    "canon_ref": "canon.txt:984 Life & Crucifixion of Jesus (c. 30 CE)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "c. 30 CE",
+    "kind": "event",
+    "start": 30,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Around 30 CE, Rome crucified a Jewish preacher from Galilee.",
+  "turn": "What does the sign over his head say about Rome’s charge?",
+  "body": "Jesus of Nazareth, a Jewish preacher from Galilee, was crucified in Jerusalem around 30 CE on the authority of Pontius Pilate, Rome’s governor. The Gospels tell the story; the Roman historian Tacitus, decades later, also records the execution. Christians believe he rose from the dead, a matter of faith.",
+  "story": [
+    {
+      "label": "Galilee",
+      "text": "Around 28 CE, going by clues in the Gospel of Luke, Jesus begins preaching in Galilee: ‘The kingdom of God is at hand.’ By the Sea of Galilee, Mark’s Gospel has him meet two fishermen casting their nets: Simon and his brother Andrew.\n\nBefore that, John the Baptist had baptized him. Scholars trust the detail partly because the Gospel writers seem uneasy about it."
+    },
+    {
+      "label": "Passover",
+      "text": "Then he goes to Jerusalem, at Passover: the spring festival recalling the deliverance from slavery in Egypt, when pilgrims crowded the city and its Temple.\n\nPrecisely why he went is not clear, says L. Michael White of the University of Texas. But Roman authorities could become ‘particularly antsy’ at festivals, when crowds raised the risk of unrest."
+    },
+    {
+      "label": "Rome’s decision",
+      "text": "The Gospels tell of an arrest, hearings before the Jewish council and before Pilate. White reads most of these episodes as later literary imagination filling gaps. The evidence, he says, suggests the decision fell ‘to Pilate and Pilate alone.’\n\nThe idea that the Jewish people as a whole had a voice in Jesus’ death, he adds, is not history but a later tradition."
+    },
+    {
+      "label": "The sign",
+      "text": "One detail most scholars do accept: the plaque nailed to the cross, naming him ‘King of the Jews’.\n\nTo White it points to a Roman charge of political insurrection. Pilate need not have feared that a Galilean preacher could topple the empire. Any challenge to the peace of Rome would have been met with a swift and violent response."
+    },
+    {
+      "label": "The cross",
+      "text": "Rome crucified slaves, rebels and fugitives, in rebellions by the hundreds or thousands. Death came slowly; one scholar describes suffocation and exposure.\n\nYet until 1968 archaeologists had no victim. Then a Jerusalem family tomb gave up the heel bone of a young man, Yehohanan, still pierced by an iron nail. It had snagged on a knot or bent, so no one could pull it out.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000312-b5.svg",
+        "description": "A heel bone pierced sideways by a long nail whose tip is bent, with a small piece of wood still caught on it. Labelled 1968, JERUSALEM."
+      }
+    },
+    {
+      "label": "A hostile witness",
+      "text": "After the great fire of Rome in 64 CE, Nero blamed the Christians. Explaining who they were, the Roman historian Tacitus writes: ‘Christus, the founder of the name, had undergone the death penalty in the reign of Tiberius, by sentence of the procurator Pontius Pilatus.’\n\nTacitus despised the movement as a ‘pernicious superstition’. That hostility makes him a useful outside witness, though his source is unknown."
+    },
+    {
+      "label": "What Christians believe",
+      "text": "Here history and faith part ways. In the early 50s CE, Paul wrote to the church at Corinth what he had received: that Christ ‘was raised on the third day,’ and appeared to Cephas, then to the Twelve.\n\nChristians believe the resurrection happened. Historians can date when the belief was being proclaimed; whether it is true lies beyond their tools."
+    }
+  ],
+  "meaning": "Historians can say with confidence that he preached in Galilee and died on a Roman cross. The sign suggests Rome charged him with claiming to be king. What that death means, Christians answer by faith. History can describe the belief, but it cannot settle it.",
+  "closing": "Why would Rome treat a preacher of God’s kingdom as a political threat?",
+  "related": [
+    {
+      "id": "MD000315",
+      "why": "The New Testament: how the Gospels and Paul’s letters were written and gathered"
+    },
+    {
+      "id": "MD000163",
+      "why": "The Hebrew Bible, the scriptures Jesus and his first followers knew"
+    },
+    {
+      "id": "MD000166",
+      "why": "The Catholic Church, which grew from the movement Tacitus describes"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "FRONTLINE: what historians can say about Jesus’ arrest and execution",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html"
+    },
+    {
+      "kind": "read",
+      "title": "Tacitus on the fire of Rome and the Christians (Annals 15.44)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B%2A.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover, Rome’s decision and The sign: what historians can say about the arrest and execution"
+    },
+    {
+      "title": "Tacitus, Annals, Book XV (Loeb translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B%2A.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover and A hostile witness: Christus executed under Tiberius by sentence of Pilate"
+    },
+    {
+      "title": "Tacitus, Annals, Book XV (Loeb translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B%2A.html",
+      "accessed": "2026-12-09",
+      "supports": "A hostile witness: Nero blamed the Christians for the fire"
+    },
+    {
+      "title": "Tacitus, Annals, Book XV (Loeb translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B%2A.html",
+      "accessed": "2026-12-09",
+      "supports": "A hostile witness: ‘pernicious superstition’"
+    },
+    {
+      "title": "Maps, Archaeology & Sources: Chronology (From Jesus to Christ)",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/maps/cron.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover and date: death of Jesus about 30 CE"
+    },
+    {
+      "title": "Maps, Archaeology & Sources: Chronology (From Jesus to Christ)",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/maps/cron.html",
+      "accessed": "2026-12-09",
+      "supports": "A hostile witness: the fire of 64 CE and Nero’s blame"
+    },
+    {
+      "title": "Maps, Archaeology & Sources: Chronology (From Jesus to Christ)",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/maps/cron.html",
+      "accessed": "2026-12-09",
+      "supports": "What Christians believe: Paul writes to the Corinthians in the early 50s"
+    },
+    {
+      "title": "Formation of the Biblical Canon: New Testament – Study Guide",
+      "publisher": "Yale Bible Study (Yale Divinity School)",
+      "url": "https://yalebiblestudy.org/courses/formation-of-the-biblical-canon/lessons/new-testament-study-guide/",
+      "accessed": "2026-12-09",
+      "supports": "Galilee: ministry began around 28 CE, a date worked out from Luke; death most likely in 30 CE"
+    },
+    {
+      "title": "Luke, Chapter 3",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/luke/3",
+      "accessed": "2026-12-27",
+      "supports": "Galilee: Luke’s clue, the year of Tiberius in which John the Baptist was called (note to 3:1)"
+    },
+    {
+      "title": "Luke, Chapter 3",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/luke/3",
+      "accessed": "2026-12-27",
+      "supports": "Galilee: Luke’s other clue, Jesus’ age when he began"
+    },
+    {
+      "title": "Formation of the Biblical Canon: New Testament – Study Guide",
+      "publisher": "Yale Bible Study (Yale Divinity School)",
+      "url": "https://yalebiblestudy.org/courses/formation-of-the-biblical-canon/lessons/new-testament-study-guide/",
+      "accessed": "2026-12-09",
+      "supports": "Cover: death on a cross in Jerusalem, most likely 30 CE"
+    },
+    {
+      "title": "Mark, Chapter 1",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/mark/1",
+      "accessed": "2026-12-09",
+      "supports": "Galilee: calling fishermen"
+    },
+    {
+      "title": "The Gospels (From Jesus to Christ)",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/gospels.html",
+      "accessed": "2026-12-09",
+      "supports": "Galilee: John baptized Jesus; the Gospel writers uneasy about it (Allen D. Callahan, Harvard Divinity School)"
+    },
+    {
+      "title": "The Gospels (From Jesus to Christ)",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/gospels.html",
+      "accessed": "2026-12-09",
+      "supports": "Galilee: Luke knew John baptized Jesus but did not want to say so"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "Passover: the festival, the Exodus, the Temple"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "Passover: Jesus in Jerusalem at Passover"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "Passover: why he went is not clear"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "Passover: Roman authorities antsy at festivals"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "Rome’s decision: most trial episodes literary imagination"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "Rome’s decision: the Jewish people’s voice is later tradition, not history"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "The sign: the plaque most scholars agree on"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "The sign: most scholars agree on it"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "The sign: any challenge met with a swift and violent response"
+    },
+    {
+      "title": "A Tomb in Jerusalem Reveals the History of Crucifixion and Roman Crucifixion Methods",
+      "publisher": "Biblical Archaeology Society",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/crucifixion/a-tomb-in-jerusalem-reveals-the-history-of-crucifixion-and-roman-crucifixion-methods/",
+      "accessed": "2026-12-09",
+      "supports": "The cross: slaves, then captives, rebels and fugitives; hundreds or thousands"
+    },
+    {
+      "title": "A Tomb in Jerusalem Reveals the History of Crucifixion and Roman Crucifixion Methods",
+      "publisher": "Biblical Archaeology Society",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/crucifixion/a-tomb-in-jerusalem-reveals-the-history-of-crucifixion-and-roman-crucifixion-methods/",
+      "accessed": "2026-12-09",
+      "supports": "The cross: initially a punishment usually for slaves"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "The cross: death by suffocation and exposure"
+    },
+    {
+      "title": "A Tomb in Jerusalem Reveals the History of Crucifixion and Roman Crucifixion Methods",
+      "publisher": "Biblical Archaeology Society",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/crucifixion/a-tomb-in-jerusalem-reveals-the-history-of-crucifixion-and-roman-crucifixion-methods/",
+      "accessed": "2026-12-09",
+      "supports": "The cross: no physical remains until the 1968 tomb of Yehohanan"
+    },
+    {
+      "title": "A Tomb in Jerusalem Reveals the History of Crucifixion and Roman Crucifixion Methods",
+      "publisher": "Biblical Archaeology Society",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/crucifixion/a-tomb-in-jerusalem-reveals-the-history-of-crucifixion-and-roman-crucifixion-methods/",
+      "accessed": "2026-12-09",
+      "supports": "The cross: a family tomb; a man aged 24 to 28"
+    },
+    {
+      "title": "A Tomb in Jerusalem Reveals the History of Crucifixion and Roman Crucifixion Methods",
+      "publisher": "Biblical Archaeology Society",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/crucifixion/a-tomb-in-jerusalem-reveals-the-history-of-crucifixion-and-roman-crucifixion-methods/",
+      "accessed": "2026-12-09",
+      "supports": "The cross: heel bones pierced by an iron nail"
+    },
+    {
+      "title": "Arrest and Execution (From Jesus to Christ), L. Michael White",
+      "publisher": "FRONTLINE, PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+      "accessed": "2026-12-09",
+      "supports": "The cross: the nail stuck on a knot or bent, so it was left in"
+    },
+    {
+      "title": "1 Corinthians, Chapter 15",
+      "publisher": "United States Conference of Catholic Bishops (NABRE)",
+      "url": "https://bible.usccb.org/bible/1corinthians/15",
+      "accessed": "2026-12-09",
+      "supports": "What Christians believe: raised on the third day, appeared to Cephas and the Twelve"
+    },
+    {
+      "title": "1 Corinthians, Chapter 15",
+      "publisher": "United States Conference of Catholic Bishops (NABRE)",
+      "url": "https://bible.usccb.org/bible/1corinthians/15",
+      "accessed": "2026-12-09",
+      "supports": "What Christians believe: appeared to Cephas, then the Twelve"
+    },
+    {
+      "title": "Mark, Chapter 1",
+      "publisher": "United States Conference of Catholic Bishops",
+      "url": "https://bible.usccb.org/bible/mark/1",
+      "accessed": "2026-12-09",
+      "supports": "Galilee: announcement of the kingdom"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000312.jpg",
+    "render": "original",
+    "description": "Fra Angelico’s The Crucifixion, ca. 1420–23.",
+    "creator": "Fra Angelico",
+    "source_page": "https://www.metmuseum.org/art/collection/search/437007",
+    "file_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437007/2216116/main-image",
+    "license": "Public domain (Met Open Access)",
+    "credit": "The Metropolitan Museum of Art, Maitland F. Griggs Collection, Bequest of Maitland F. Griggs, 1943",
+    "accessed": "2026-12-09",
+    "modifications": "Downscaled to 2,000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "ef8a02e91f20e0e2a1d74ebaf98bcfaaf242638f72f551bb4dbc00aa8a447890",
+    "bytes": 1066873,
+    "width": 1546,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000312-drawing.svg",
+    "description": "A plain cross with a small blank plaque nailed above, the charge sheet against an empty sky. Labelled THE CHARGE."
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "revision": 2
+}

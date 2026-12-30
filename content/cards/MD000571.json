@@ -1,0 +1,325 @@
+{
+  "id": "MD000571",
+  "subject": {
+    "title": "Make Time — Jake Knapp & John Zeratsky",
+    "canon_ref": "canon.txt:289"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2018",
+    "kind": "published",
+    "start": 2018,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "He helped build Gmail. Then he deleted it from his phone.",
+  "turn": "Designers remove barriers. What if you put a few back?",
+  "body": "In *Make Time* (2018), Jake Knapp, who helped build Gmail, and John Zeratsky, once a design leader for YouTube, don’t ask for more willpower. Choose one highlight for each day, they say, then make distraction harder to reach. Knapp began with his own phone: no email, no browser, no feeds.",
+  "story": [
+    {
+      "label": "Train tracks",
+      "text": "One evening in 2012, Knapp is on the living-room floor, building train tracks with his kids. His older son, just curious, makes him wonder: why is he looking at his iPhone? He doesn’t even remember taking it out.\n\nHe deletes his social feeds, YouTube, games and browser. Email is the hardest to give up: he loves it. It’s only an experiment, he tells himself, for a week."
+    },
+    {
+      "label": "The barriers",
+      "text": "Six years later he was still doing it. “I didn’t suddenly acquire willpower,” he wrote. The phone kept its maps, music and camera. When he needed an app, he put it back, then deleted it.\n\nZeratsky explains why that small nuisance helps. Designers spent years removing barriers, so apps would open without a thought. “The best way to avoid distraction is to make it more difficult to get distracted.”"
+    },
+    {
+      "label": "The highlight",
+      "text": "An emptier phone is only half of it. Each day starts with a choice: the one thing you want to make time for. Zeratsky’s sweet spot is 60 to 90 minutes, big enough to matter, small enough to fit.\n\nIt can be urgent, satisfying or simply fun. The day before the book came out, his highlight was a baseball game with his wife."
+    },
+    {
+      "label": "The trial",
+      "text": "In a trial published in 2025, 467 people agreed to block the internet on their phones for two weeks, keeping calls and texts. On average, well-being, mental health and sustained attention improved.\n\nBut only about a quarter kept the block on for at least 10 of the 14 days. And they knew what was being studied, so hope may have helped. The trial tested a blocking app, not the book."
+    }
+  ],
+  "closing": "If your phone lost one app tonight, which would give you back the most?",
+  "related": [
+    {
+      "id": "MD000458",
+      "why": "The same lever, pulled the other way: BJ Fogg makes a good habit easier to start. Knapp borrowed his idea of triggers."
+    },
+    {
+      "id": "MD000492",
+      "why": "Another daily choice of one thing, but aimed at a chain of bigger goals."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "habits-productivity",
+      "name": "Habits and Productivity"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Six years with a distraction-free iPhone, by Jake Knapp",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/"
+    },
+    {
+      "kind": "read",
+      "title": "John Zeratsky on the four steps (RescueTime interview)",
+      "url": "https://blog.rescuetime.com/make-time-interview/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Train tracks: 2012"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Train tracks: on the floor one evening with his kids, older son"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Train tracks: the son was just curious; why was he looking at his iPhone; no memory of taking it out"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Train tracks; body: deleted Twitter, Instagram, Facebook, YouTube, games; removed Safari"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Headline; Train tracks: he had worked on Gmail and deleted it"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Train tracks: email the hardest step"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Train tracks: an experiment for a week"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "The barriers: still doing it six years later"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "The barriers: no sudden willpower"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "The barriers: apps reinstalled when needed, then deleted"
+    },
+    {
+      "title": "Six Years With a Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/six-years-with-a-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "The barriers: maps, music and camera kept"
+    },
+    {
+      "title": "The Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/the-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Train tracks: email was hard to cut"
+    },
+    {
+      "title": "The Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/the-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Body: no web browser, no email, no feeds"
+    },
+    {
+      "title": "The Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/the-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Drawing: he wants only half of the iPhone"
+    },
+    {
+      "title": "The Distraction-Free iPhone",
+      "publisher": "Make Time (Jake Knapp)",
+      "url": "https://maketime.blog/article/the-distraction-free-iphone/",
+      "accessed": "2026-12-21",
+      "supports": "Related: Knapp borrowed BJ Fogg’s triggers"
+    },
+    {
+      "title": "Podcast #450: How to Make Time for What Really Matters Every Day",
+      "publisher": "The Art of Manliness (interview with John Zeratsky)",
+      "url": "https://www.artofmanliness.com/character/advice/podcast-450-how-to-make-time-for-what-really-matters-every-day/",
+      "accessed": "2026-12-21",
+      "supports": "Turn; body; The barriers: make distraction more difficult"
+    },
+    {
+      "title": "Podcast #450: How to Make Time for What Really Matters Every Day",
+      "publisher": "The Art of Manliness (interview with John Zeratsky)",
+      "url": "https://www.artofmanliness.com/character/advice/podcast-450-how-to-make-time-for-what-really-matters-every-day/",
+      "accessed": "2026-12-21",
+      "supports": "Turn; The barriers: designers spent years removing barriers"
+    },
+    {
+      "title": "Podcast #450: How to Make Time for What Really Matters Every Day",
+      "publisher": "The Art of Manliness (interview with John Zeratsky)",
+      "url": "https://www.artofmanliness.com/character/advice/podcast-450-how-to-make-time-for-what-really-matters-every-day/",
+      "accessed": "2026-12-21",
+      "supports": "The barriers: apps open without thinking"
+    },
+    {
+      "title": "Podcast #450: How to Make Time for What Really Matters Every Day",
+      "publisher": "The Art of Manliness (interview with John Zeratsky)",
+      "url": "https://www.artofmanliness.com/character/advice/podcast-450-how-to-make-time-for-what-really-matters-every-day/",
+      "accessed": "2026-12-21",
+      "supports": "Body: willpower out of the equation"
+    },
+    {
+      "title": "Make Time author John Zeratsky on hacking your schedule to hit your goals",
+      "publisher": "RescueTime",
+      "url": "https://blog.rescuetime.com/make-time-interview/",
+      "accessed": "2026-12-21",
+      "supports": "Body; The highlight: one thing each day"
+    },
+    {
+      "title": "Make Time author John Zeratsky on hacking your schedule to hit your goals",
+      "publisher": "RescueTime",
+      "url": "https://blog.rescuetime.com/make-time-interview/",
+      "accessed": "2026-12-21",
+      "supports": "The highlight: 60 to 90 minutes"
+    },
+    {
+      "title": "Make Time author John Zeratsky on hacking your schedule to hit your goals",
+      "publisher": "RescueTime",
+      "url": "https://blog.rescuetime.com/make-time-interview/",
+      "accessed": "2026-12-21",
+      "supports": "The highlight: urgent, satisfying or joyful; need not be work"
+    },
+    {
+      "title": "Make Time author John Zeratsky on hacking your schedule to hit your goals",
+      "publisher": "RescueTime",
+      "url": "https://blog.rescuetime.com/make-time-interview/",
+      "accessed": "2026-12-21",
+      "supports": "The highlight: the baseball game"
+    },
+    {
+      "title": "Make Time",
+      "publisher": "Penguin Books UK",
+      "url": "https://www.penguin.co.uk/books/437036/make-time-by-jake-knapp-and-john-zeratsky/9780593079584",
+      "accessed": "2026-12-21",
+      "supports": "Headline; body: Knapp helped build Gmail"
+    },
+    {
+      "title": "Make Time",
+      "publisher": "Penguin Books UK",
+      "url": "https://www.penguin.co.uk/books/437036/make-time-by-jake-knapp-and-john-zeratsky/9780593079584",
+      "accessed": "2026-12-21",
+      "supports": "Body: Zeratsky and YouTube"
+    },
+    {
+      "title": "Make Time",
+      "publisher": "Penguin Books UK",
+      "url": "https://www.penguin.co.uk/books/437036/make-time-by-jake-knapp-and-john-zeratsky/9780593079584",
+      "accessed": "2026-12-21",
+      "supports": "Body: published 2018"
+    },
+    {
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being (PDF copy)",
+      "publisher": "PNAS Nexus, 2025 (Castelo and colleagues)",
+      "url": "https://www.ictworks.org/wp-content/uploads/2026/01/smartphone-usage-happiness.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The trial: 467 people, two weeks"
+    },
+    {
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being (PDF copy)",
+      "publisher": "PNAS Nexus, 2025 (Castelo and colleagues)",
+      "url": "https://www.ictworks.org/wp-content/uploads/2026/01/smartphone-usage-happiness.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The trial: published in 2025"
+    },
+    {
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being (PDF copy)",
+      "publisher": "PNAS Nexus, 2025 (Castelo and colleagues)",
+      "url": "https://www.ictworks.org/wp-content/uploads/2026/01/smartphone-usage-happiness.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The trial: calls and texts kept"
+    },
+    {
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being (PDF copy)",
+      "publisher": "PNAS Nexus, 2025 (Castelo and colleagues)",
+      "url": "https://www.ictworks.org/wp-content/uploads/2026/01/smartphone-usage-happiness.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The trial: what improved"
+    },
+    {
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being (PDF copy)",
+      "publisher": "PNAS Nexus, 2025 (Castelo and colleagues)",
+      "url": "https://www.ictworks.org/wp-content/uploads/2026/01/smartphone-usage-happiness.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The trial: about a quarter complied, 10 of 14 days"
+    },
+    {
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being (PDF copy)",
+      "publisher": "PNAS Nexus, 2025 (Castelo and colleagues)",
+      "url": "https://www.ictworks.org/wp-content/uploads/2026/01/smartphone-usage-happiness.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The trial: participants knew the topic; expectancy"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://www.penguin.co.uk/books/437036/make-time-by-jake-knapp-and-john-zeratsky/9780593079584",
+    "description": "The publisher’s page for Make Time, with the book’s cover.",
+    "creator": null,
+    "source_page": "https://www.penguin.co.uk/books/437036/make-time-by-jake-knapp-and-john-zeratsky/9780593079584",
+    "file_url": null,
+    "credit": "Penguin Books UK",
+    "accessed": "2026-12-21",
+    "modifications": null,
+    "restrictions": "In copyright; linked, not kept.",
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000571-drawing.svg",
+    "description": "A phone with only a few icons left on it, a map pin, a camera, a music note and a clock, among dashed gaps where other apps were. A toy train runs on a track below it. Labelled ONLY HALF OF IT."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

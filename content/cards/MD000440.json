@@ -1,0 +1,232 @@
+{
+  "id": "MD000440",
+  "subject": {
+    "title": "Saturday Night Live",
+    "canon_ref": "canon.txt:14"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1975",
+    "kind": "premiered",
+    "start": 1975,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Saturday, 11:30 p.m.: ready or not, it goes on live.",
+  "turn": "How do you build 90 minutes of new comedy in a single week?",
+  "body": "*Saturday Night Live* has aired live on NBC since 1975. Each week its cast, writers and a guest host make a 90-minute show that its former director put at 90 percent brand-new material. At 11:30 it goes on, finished or not.",
+  "story": [
+    {
+      "label": "The week",
+      "text": "Monday: writers and cast crowd into Lorne Michaels’s office to pitch to the host, often with fake ideas, just to show what might come. Tuesday they write, often into the small hours.\n\nWednesday’s table read runs through 40 to 50 sketches. Michaels and the head writers withdraw to choose. “It’s like the smoke from the pope,” says writer Bryan Tucker, “like the picks are in.”"
+    },
+    {
+      "label": "After dress",
+      "text": "Saturday, 8 p.m.: a dress rehearsal before a live audience, Michaels watching from a seat under the bleachers. Afterwards, everyone squeezes into his office. Sketches are cut, new endings tacked on, sometimes roles switched.\n\nDon Roy King, who directed the show from 2006 to 2021, called it “the scariest moment of the entire week.” Lines go on handheld cue cards, not a teleprompter, because cards allow last-second changes."
+    }
+  ],
+  "meaning": "No one knows for sure what will work, former writer Simon Rich says, so Michaels builds in an extra half hour of material. His rule, per producer Steve Higgins: “we don’t go on because we’re ready, we go on because it’s 11:30 p.m.”",
+  "closing": "Why might a fixed deadline make comedy better rather than worse?",
+  "related": [
+    {
+      "id": "MD000030",
+      "why": "Sketch comedy from Britain, where a sketch could end without a punchline."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Live From New York, by Ann Farmer (DGA Quarterly)",
+      "url": "https://www.dga.org/craft/dgaq/issues/1502-spring-2015/saturday-night-live"
+    },
+    {
+      "kind": "read",
+      "title": "How Do SNL Sketches Make It To Air? (NBC Insider)",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Live From New York",
+      "publisher": "DGA Quarterly (Directors Guild of America), by Ann Farmer, Spring 2015",
+      "url": "https://www.dga.org/craft/dgaq/issues/1502-spring-2015/saturday-night-live",
+      "accessed": "2026-12-19",
+      "supports": "Body: the director’s estimate of 90 percent new material each week"
+    },
+    {
+      "title": "Live From New York",
+      "publisher": "DGA Quarterly (Directors Guild of America), by Ann Farmer, Spring 2015",
+      "url": "https://www.dga.org/craft/dgaq/issues/1502-spring-2015/saturday-night-live",
+      "accessed": "2026-12-19",
+      "supports": "Body and After dress: the 11:30 p.m. live broadcast; changes after the 8 p.m. rehearsal"
+    },
+    {
+      "title": "Live From New York",
+      "publisher": "DGA Quarterly (Directors Guild of America), by Ann Farmer, Spring 2015",
+      "url": "https://www.dga.org/craft/dgaq/issues/1502-spring-2015/saturday-night-live",
+      "accessed": "2026-12-19",
+      "supports": "After dress: King called it the scariest moment of the week"
+    },
+    {
+      "title": "Veteran ‘SNL’ Director Don Roy King Retires, Succeeded by Liz Patrick",
+      "publisher": "Variety, by Brian Steinberg, September 28, 2021",
+      "url": "https://variety.com/2021/tv/news/don-roy-king-saturday-night-live-retires-liz-patrick-1235075974/",
+      "accessed": "2026-12-27",
+      "supports": "Body and After dress: King directed the show from 2006 and retired in 2021"
+    },
+    {
+      "title": "Live From New York",
+      "publisher": "DGA Quarterly (Directors Guild of America), by Ann Farmer, Spring 2015",
+      "url": "https://www.dga.org/craft/dgaq/issues/1502-spring-2015/saturday-night-live",
+      "accessed": "2026-12-19",
+      "supports": "After dress: sketches cut, endings added, roles switched"
+    },
+    {
+      "title": "Live From New York",
+      "publisher": "DGA Quarterly (Directors Guild of America), by Ann Farmer, Spring 2015",
+      "url": "https://www.dga.org/craft/dgaq/issues/1502-spring-2015/saturday-night-live",
+      "accessed": "2026-12-19",
+      "supports": "After dress: players may switch roles"
+    },
+    {
+      "title": "Live From New York",
+      "publisher": "DGA Quarterly (Directors Guild of America), by Ann Farmer, Spring 2015",
+      "url": "https://www.dga.org/craft/dgaq/issues/1502-spring-2015/saturday-night-live",
+      "accessed": "2026-12-19",
+      "supports": "After dress: cue cards preferred over a teleprompter for last-second changes"
+    },
+    {
+      "title": "Live From New York",
+      "publisher": "DGA Quarterly (Directors Guild of America), by Ann Farmer, Spring 2015",
+      "url": "https://www.dga.org/craft/dgaq/issues/1502-spring-2015/saturday-night-live",
+      "accessed": "2026-12-19",
+      "supports": "After dress: everyone squeezes into Michaels’ office after the audience rehearsal"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "The week: Monday pitch in Michaels’ office with the host"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "The week: the pitched ideas are often fake"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "The week: Tuesday writing into the small hours"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "The week: the table read of 40 to 50 sketches"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "The week: Michaels and the head writers withdraw to choose"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "The week: Bryan Tucker’s smoke from the pope"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "After dress: dress rehearsal before a live audience from 8 p.m."
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "After dress: Michaels watches from a seat under the bleachers"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Simon Rich on the extra half hour of material"
+    },
+    {
+      "title": "How Do SNL Sketches Make It To Air? Peacock Series Explains",
+      "publisher": "NBC Insider (NBC), by Jill Sederstrom",
+      "url": "https://www.nbc.com/nbc-insider/how-do-snl-sketches-make-it-on-air",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Higgins on Michaels’s rule"
+    },
+    {
+      "title": "Saturday Night Live",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Saturday-Night-Live",
+      "accessed": "2026-12-19",
+      "supports": "Body: on NBC since 1975, 90 minutes"
+    },
+    {
+      "title": "Saturday Night Live",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Saturday-Night-Live",
+      "accessed": "2026-12-19",
+      "supports": "Body: a 90-minute program, created by Ebersol and Michaels"
+    },
+    {
+      "title": "Saturday Night Live",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Saturday-Night-Live",
+      "accessed": "2026-12-19",
+      "supports": "Body: regular cast plus a guest host and musical guest; broadcast live"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000440.jpg",
+    "render": "original",
+    "description": "The Saturday Night Live stage about 15 minutes before a show, as the photographer captioned it: the band’s instruments under the arch, a few people talking on the steps.",
+    "creator": "Rex Sorgatz",
+    "source_page": "https://commons.wikimedia.org/wiki/File:SNL_stage.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/SNL_stage.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Rex Sorgatz, “SNL stage” (2008), CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None; original 1920 × 1080 file kept as downloaded.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "900155501a2bc910ff27148c844c958cb269aaf8b6b9f8c89552bb08641dc65f",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 805606
+  },
+  "drawing": {
+    "file": "MD000440-drawing.svg",
+    "description": "A clock at 11:30 beside a hand holding up a large cue card whose lines have been crossed out and rewritten. Labelled READY OR NOT."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

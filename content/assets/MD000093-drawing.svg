@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 98V36M86 98H114"/>
+    <circle cx="100" cy="33" r="2.5"/>
+    <path d="M50 40H150"/>
+    <path d="M56 40L38 75M56 40L74 75M144 40L126 75M144 40L162 75" stroke-width="0.9"/>
+    <path d="M36 75Q56 84 76 75ZM124 75Q144 84 164 75Z"/>
+    <circle cx="56" cy="65" r="4"/>
+    <path d="M62 65L64 65 M60.2 69.2L61.7 70.7 M56 71L56 73 M51.8 69.2L50.3 70.7 M50 65L48 65 M51.8 60.8L50.3 59.3 M56 59L56 57 M60.2 60.8L61.7 59.3" stroke-width="1"/>
+    <path d="M146 59A6.5 6.5 0 1 0 146 71A5 5 0 1 1 146 59Z"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">BEST AND WORST</text>
+</svg>

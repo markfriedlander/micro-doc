@@ -1,0 +1,276 @@
+{
+  "id": "MD000600",
+  "subject": {
+    "title": "The Compound Effect — Darren Hardy",
+    "canon_ref": "canon.txt:291"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2010",
+    "kind": "published",
+    "start": 2010,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A penny doubled daily for 31 days beats $3 million.",
+  "turn": "Does a small daily choice double, or only add up?",
+  "body": "In *The Compound Effect* (2010), Darren Hardy uses the doubling penny to argue that small, smart choices bring huge rewards. But one of his examples, cutting 125 calories a day, never doubles. It adds. A trial of similar changes found a modest effect over three years, none clear at six.",
+  "story": [
+    {
+      "label": "The penny",
+      "text": "Hardy offers a choice: $3 million now, or a penny that doubles every day for 31 days. Take the penny and for weeks you look foolish. Day 10: $5.12. Day 20: $5,243. Day 31: $10,737,418.24.\n\nThe arithmetic is sound. Hardy goes further. This force, he writes, is “equally powerful in every area of your life.”"
+    },
+    {
+      "label": "Three friends",
+      "text": "Three friends start out much alike. Larry changes nothing. Scott cuts 125 calories a day and walks 2,000 more steps. Brad adds rich meals and an extra drink a week.\n\nFor months they look the same. By month 31, Scott has lost 33.5 pounds, Brad has gained more than 30, and their lives have parted too. It is an illustration, not a study."
+    },
+    {
+      "label": "The sum",
+      "text": "Day 900 saves Scott 125 calories, just as day 1 did. Nothing doubles. Divide the total by the old rule, 3,500 calories a pound, and you get roughly his 33.5.\n\nBodies keep a trickier ledger. That rule’s worst error, two NIH scientists say, is ignoring how energy balance shifts along the way. Hold it fixed, and the predicted loss is exaggerated, with no plateau.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000600-b3.svg",
+        "description": "A schematic, not data: from one starting point, a straight dashed line keeps falling, the simple sum, while a solid curve falls more gently and levels off, the body’s response. Labelled SUM AND BODY."
+      }
+    },
+    {
+      "label": "A real test",
+      "text": "One trial, meant to prevent weight gain in 599 young adults, resembled Scott’s plan. One group was taught to eat about 100 calories less a day, walk 2,000 more steps, and weigh in often.\n\nOver about three years they lost 1.2 pounds on average, while the control group gained about half a pound. Compared at six years, the groups did not differ significantly overall, though under-25s still benefited."
+    },
+    {
+      "label": "What to keep",
+      "text": "Hardy’s sturdier point may be about neglect. The right small choice is easy to skip, he told an audience in 2018, and its result is invisible when you make it.\n\nSo make it visible. His advice is to track every action in the area you want to improve. Try one: pick a single small change, mark each day you do it, and expect a sum, not a jackpot."
+    }
+  ],
+  "meaning": null,
+  "closing": "Which small thing would you keep doing if it only ever added up?",
+  "related": [
+    {
+      "id": "MD000025",
+      "why": "James Clear’s one percent a day, thirty-seven times better in a year: the same leap from compounding to habits."
+    },
+    {
+      "id": "MD000458",
+      "why": "BJ Fogg also starts small, but for a different reason: a tiny habit needs hardly any motivation."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "habits-productivity",
+      "name": "Habits and Productivity"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why is the 3500 kcal per pound rule wrong? (Hall and Chow)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3859816/"
+    },
+    {
+      "kind": "read",
+      "title": "Small daily changes, tested for three years (UNC)",
+      "url": "https://uncnewsarchive.unc.edu/2016/05/16/two-specific-methods-prevented-weight-gain-young-adults-three-years/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "The Compound Effect by Darren Hardy: Philosopher’s Notes (with passages from the book)",
+      "publisher": "Heroic (Brian Johnson)",
+      "url": "https://legacy.heroic.us/pn/the-compound-effect-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "Cover and The penny: the principle, small smart choices bring huge rewards"
+    },
+    {
+      "title": "The Compound Effect (book page)",
+      "publisher": "Blinkist",
+      "url": "https://www.blinkist.com/en/books/the-compound-effect-en",
+      "accessed": "2026-12-27",
+      "supports": "Body: published in 2010"
+    },
+    {
+      "title": "The Compound Effect by Darren Hardy: Philosopher’s Notes (with passages from the book)",
+      "publisher": "Heroic (Brian Johnson)",
+      "url": "https://legacy.heroic.us/pn/the-compound-effect-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "Headline and The penny: $3 million now or a penny doubled every day for 31 days"
+    },
+    {
+      "title": "PDF Summary: The Compound Effect, by Darren Hardy",
+      "publisher": "Shortform",
+      "url": "https://www.shortform.com/pdf/the-compound-effect-pdf-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "The penny: day 10, day 20 and day 31 amounts (day n = 1 cent × 2^(n−1), recomputed)"
+    },
+    {
+      "title": "The Compound Effect by Darren Hardy: Philosopher’s Notes (with passages from the book)",
+      "publisher": "Heroic (Brian Johnson)",
+      "url": "https://legacy.heroic.us/pn/the-compound-effect-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "The penny: Hardy says the force is equally powerful in every area of life"
+    },
+    {
+      "title": "PDF Summary: The Compound Effect, by Darren Hardy",
+      "publisher": "Shortform",
+      "url": "https://www.shortform.com/pdf/the-compound-effect-pdf-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "Three friends: Larry, Scott and Brad start out much alike"
+    },
+    {
+      "title": "PDF Summary: The Compound Effect, by Darren Hardy",
+      "publisher": "Shortform",
+      "url": "https://www.shortform.com/pdf/the-compound-effect-pdf-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "Body and Three friends: Scott cuts 125 calories a day"
+    },
+    {
+      "title": "PDF Summary: The Compound Effect, by Darren Hardy",
+      "publisher": "Shortform",
+      "url": "https://www.shortform.com/pdf/the-compound-effect-pdf-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "Three friends: Scott walks 2,000 more steps"
+    },
+    {
+      "title": "The Compound Effect by Darren Hardy: Philosopher’s Notes (with passages from the book)",
+      "publisher": "Heroic (Brian Johnson)",
+      "url": "https://legacy.heroic.us/pn/the-compound-effect-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "Three friends: Brad’s richer meals and extra weekly drink"
+    },
+    {
+      "title": "TIP182: The Compound Effect by Darren Hardy (episode transcript)",
+      "publisher": "The Investor’s Podcast Network",
+      "url": "https://www.theinvestorspodcast.com/episodes/tip182-the-compound-effect-by-darren-hardy/",
+      "accessed": "2026-12-27",
+      "supports": "Three friends: no visible difference at month 10, stark by month 31"
+    },
+    {
+      "title": "TIP182: The Compound Effect by Darren Hardy (episode transcript)",
+      "publisher": "The Investor’s Podcast Network",
+      "url": "https://www.theinvestorspodcast.com/episodes/tip182-the-compound-effect-by-darren-hardy/",
+      "accessed": "2026-12-27",
+      "supports": "Three friends and The sum: Scott loses 33.5 pounds; work and marriage improve"
+    },
+    {
+      "title": "The Compound Effect by Darren Hardy: Philosopher’s Notes (with passages from the book)",
+      "publisher": "Heroic (Brian Johnson)",
+      "url": "https://legacy.heroic.us/pn/the-compound-effect-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "Three friends: Brad gains more than 30 pounds"
+    },
+    {
+      "title": "Why is the 3500 kcal per pound weight loss rule wrong? (Hall & Chow, Int J Obes, 2013)",
+      "publisher": "National Institutes of Health, PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3859816/",
+      "accessed": "2026-12-27",
+      "supports": "The sum: where the 3,500-calorie rule comes from"
+    },
+    {
+      "title": "Why is the 3500 kcal per pound weight loss rule wrong? (Hall & Chow, Int J Obes, 2013)",
+      "publisher": "National Institutes of Health, PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3859816/",
+      "accessed": "2026-12-27",
+      "supports": "The sum: the rule’s most serious error"
+    },
+    {
+      "title": "Why is the 3500 kcal per pound weight loss rule wrong? (Hall & Chow, Int J Obes, 2013)",
+      "publisher": "National Institutes of Health, PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3859816/",
+      "accessed": "2026-12-27",
+      "supports": "The sum: treating the balance as fixed exaggerates loss, with no plateau"
+    },
+    {
+      "title": "Innovative Self-regulation Strategies to Reduce Weight Gain in Young Adults (Wing et al., JAMA Internal Medicine, 2016; abstract record)",
+      "publisher": "Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1001/jamainternmed.2016.1236&resultType=core&format=json",
+      "accessed": "2026-12-27",
+      "supports": "A real test: 599 participants aged 18 to 35"
+    },
+    {
+      "title": "Innovative Self-regulation Strategies to Reduce Weight Gain in Young Adults (Wing et al., JAMA Internal Medicine, 2016; abstract record)",
+      "publisher": "Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1001/jamainternmed.2016.1236&resultType=core&format=json",
+      "accessed": "2026-12-27",
+      "supports": "A real test: about 100 calories a day; frequent self-weighing"
+    },
+    {
+      "title": "Two specific methods prevented weight gain in young adults for three years",
+      "publisher": "UNC-Chapel Hill News Archives",
+      "url": "https://uncnewsarchive.unc.edu/2016/05/16/two-specific-methods-prevented-weight-gain-young-adults-three-years/",
+      "accessed": "2026-12-27",
+      "supports": "A real test: 100 calories and 2,000 more steps a day"
+    },
+    {
+      "title": "Innovative Self-regulation Strategies to Reduce Weight Gain in Young Adults (Wing et al., JAMA Internal Medicine, 2016; abstract record)",
+      "publisher": "Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1001/jamainternmed.2016.1236&resultType=core&format=json",
+      "accessed": "2026-12-27",
+      "supports": "Body and A real test: mean weight changes at three years (0.26 kg = 0.6 lb; −0.56 kg = −1.2 lb)"
+    },
+    {
+      "title": "SNAP-E six-year follow-up (Obesity, 2020; abstract record)",
+      "publisher": "Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC6927481&resultType=core&format=json",
+      "accessed": "2026-12-27",
+      "supports": "Body and A real test: no significant difference at six years"
+    },
+    {
+      "title": "SNAP-E six-year follow-up (Obesity, 2020; abstract record)",
+      "publisher": "Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC6927481&resultType=core&format=json",
+      "accessed": "2026-12-27",
+      "supports": "A real test: still effective in those under 25"
+    },
+    {
+      "title": "Small Choices Equal Big Success",
+      "publisher": "Cleaning & Maintenance Management (ISSA)",
+      "url": "https://www.cmmonline.com/news/small-choices-equal-big-success",
+      "accessed": "2026-12-27",
+      "supports": "What to keep: the 2018 keynote"
+    },
+    {
+      "title": "Small Choices Equal Big Success",
+      "publisher": "Cleaning & Maintenance Management (ISSA)",
+      "url": "https://www.cmmonline.com/news/small-choices-equal-big-success",
+      "accessed": "2026-12-27",
+      "supports": "What to keep: results invisible when the choice is made"
+    },
+    {
+      "title": "Small Choices Equal Big Success",
+      "publisher": "Cleaning & Maintenance Management (ISSA)",
+      "url": "https://www.cmmonline.com/news/small-choices-equal-big-success",
+      "accessed": "2026-12-27",
+      "supports": "What to keep: easy to neglect"
+    },
+    {
+      "title": "The Compound Effect by Darren Hardy: Philosopher’s Notes (with passages from the book)",
+      "publisher": "Heroic (Brian Johnson)",
+      "url": "https://legacy.heroic.us/pn/the-compound-effect-darren-hardy",
+      "accessed": "2026-12-27",
+      "supports": "What to keep: track every action"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The cover of The Compound Effect (10th Anniversary Edition), by Darren Hardy.",
+    "credit": "Hachette Book Group",
+    "link": "https://www.hachettebookgroup.com/titles/darren-hardy/the-compound-effect-10th-anniversary-edition/9780306924637/"
+  },
+  "drawing": {
+    "file": "MD000600-drawing.svg",
+    "description": "Two rows of coin stacks side by side: on the left each stack is one coin taller than the last; on the right each stack doubles. Labelled ADD OR DOUBLE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

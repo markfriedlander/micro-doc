@@ -1,6 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
-  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M52 37h96v56H52zM65 52h70M65 62h63M65 72h43m17 20v10m5-10v10"/><circle cx="127" cy="105" r="10"/><circle cx="127" cy="105" r="5"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 70h-12v-56h70v8"/>
+    <path d="M68 78h-12v-56h70v8"/>
+    <path d="M80 86h-12v-56h70v8"/>
+    <path d="M80 38h70v56h-70z"/>
+    <path d="M88 48h54" stroke-width="1"/>
+    <path d="M88 56h54" stroke-width="1"/>
+    <path d="M88 64h54" stroke-width="1"/>
+    <path d="M88 72h54" stroke-width="1"/>
+    <path d="M88 80h30" stroke-width="1"/>
+    <path d="M115 94v8" stroke-width="1"/>
+    <circle cx="115" cy="108" r="6"/>
   </g>
-  <text x="100" y="123" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="8" letter-spacing="2">THE SEAL</text>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">REISSUED</text>
 </svg>

@@ -1,0 +1,250 @@
+{
+  "id": "MD000516",
+  "subject": {
+    "title": "French Revolution Begins (1789)",
+    "canon_ref": "canon.txt:1003"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1789",
+    "kind": "event",
+    "start": 1789,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1789, France’s deputies argued for six weeks over voting.",
+  "turn": "One vote for each order, or one for each deputy?",
+  "body": "In May 1789 the Estates-General met at Versailles, summoned to rescue the king’s finances. It stuck on one question: should clergy, nobles and commoners vote as three blocs, or head by head? In June the commoners declared themselves the National Assembly. By mid-July a Paris crowd had taken the Bastille.",
+  "story": [
+    {
+      "label": "Three votes",
+      "text": "Louis XVI’s government is deep in financial crisis, so he summons the Estates-General, which has not met since 1614.\n\nIt has three orders: clergy, nobles, and everyone else. By custom each has an equal voice. So the first two, who stand for five percent of the people at most, can outvote the rest two to one. Pamphlets demand another way: sit together, and vote “by head.”"
+    },
+    {
+      "label": "Six weeks",
+      "text": "The government gives half an answer. The Third Estate may send twice as many deputies, but nothing is promised about counting heads. Without that, the extra seats mean little.\n\nThe session opens on 5 May 1789, and the orders argue over the vote for six weeks. On 17 June the Third Estate breaks the deadlock. It declares itself the National Assembly."
+    },
+    {
+      "label": "The locked door",
+      "text": "On 20 June the deputies find their hall locked and guarded by soldiers. They walk to an indoor tennis court nearby and swear never to separate until the kingdom has a constitution.\n\nLouis gives way, or seems to. He orders the clergy and nobles to join them. One historian’s account says he was buying time to dissolve the whole body."
+    },
+    {
+      "label": "The Bastille",
+      "text": "Rumors reach Paris that troops will break up the assembly. The popular minister Necker is dismissed. Bread prices climb. On 14 July a crowd takes the Bastille, a fortress with gunpowder and seven prisoners. Whether they came for the assembly or for bread is hard to know.\n\nJefferson, writing from Paris, says nobles and clergy then vied to declare themselves converted “to the justice of voting by persons.”"
+    }
+  ],
+  "closing": "When is an argument about how to vote really about who counts?",
+  "related": [
+    {
+      "id": "MD000470",
+      "why": "Burke watched these events from England and argued against rebuilding a society by reason alone."
+    },
+    {
+      "id": "MD000362",
+      "why": "Versailles, where the Estates-General opened on 5 May 1789."
+    },
+    {
+      "id": "MD000093",
+      "why": "Dickens’s novel of the same Revolution."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "age-of-revolutions",
+      "name": "The Age of Revolutions"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Summoning of the Estates General, 1789",
+      "publisher": "Château de Versailles",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/summoning-estates-general-1789",
+      "accessed": "2026-12-21",
+      "supports": "Body / Three votes: why it was summoned; the three orders"
+    },
+    {
+      "title": "Summoning of the Estates General, 1789",
+      "publisher": "Château de Versailles",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/summoning-estates-general-1789",
+      "accessed": "2026-12-21",
+      "supports": "Three votes: first time since 1614"
+    },
+    {
+      "title": "Jeu de Paume Oath, 1789",
+      "publisher": "Château de Versailles",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/jeu-paume-oath-1789",
+      "accessed": "2026-12-21",
+      "supports": "Three votes: a severe financial crisis"
+    },
+    {
+      "title": "Social Causes of the Revolution",
+      "publisher": "Liberty, Equality, Fraternity (Center for History and New Media, George Mason University)",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/social-causes-of-revolution",
+      "accessed": "2026-12-21",
+      "supports": "Three votes: each order had an equal voice"
+    },
+    {
+      "title": "Social Causes of the Revolution",
+      "publisher": "Liberty, Equality, Fraternity (Center for History and New Media, George Mason University)",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/social-causes-of-revolution",
+      "accessed": "2026-12-21",
+      "supports": "Three votes: the two privileged orders stood for five percent at most and held two of the three votes"
+    },
+    {
+      "title": "Social Causes of the Revolution",
+      "publisher": "Liberty, Equality, Fraternity (Center for History and New Media, George Mason University)",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/social-causes-of-revolution",
+      "accessed": "2026-12-21",
+      "supports": "Turn / body / Three votes: the pamphlets, and voting by head"
+    },
+    {
+      "title": "Estates-General, 1789",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/estates-general-1789",
+      "accessed": "2026-12-21",
+      "supports": "Six weeks: doubling without vote by head"
+    },
+    {
+      "title": "Estates-General, 1789",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/estates-general-1789",
+      "accessed": "2026-12-21",
+      "supports": "Headline / Six weeks: opening on 5 May; six weeks of debate"
+    },
+    {
+      "title": "Estates-General, 1789",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/estates-general-1789",
+      "accessed": "2026-12-21",
+      "supports": "Body / Six weeks: the opening date"
+    },
+    {
+      "title": "Estates-General, 1789",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/estates-general-1789",
+      "accessed": "2026-12-21",
+      "supports": "Body / Six weeks: the National Assembly, 17 June"
+    },
+    {
+      "title": "Jeu de Paume Oath, 1789",
+      "publisher": "Château de Versailles",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/jeu-paume-oath-1789",
+      "accessed": "2026-12-21",
+      "supports": "The locked door: locked out, 20 June"
+    },
+    {
+      "title": "Jeu de Paume Oath, 1789",
+      "publisher": "Château de Versailles",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/jeu-paume-oath-1789",
+      "accessed": "2026-12-21",
+      "supports": "The locked door: the oath"
+    },
+    {
+      "title": "Estates-General, 1789",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/estates-general-1789",
+      "accessed": "2026-12-21",
+      "supports": "The locked door: the king orders the others to join, to gain time"
+    },
+    {
+      "title": "Paris and the Politics of Rebellion",
+      "publisher": "Liberty, Equality, Fraternity (Center for History and New Media, George Mason University)",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/paris-and-the-politics-of-rebe",
+      "accessed": "2026-12-21",
+      "supports": "The Bastille: the rumors"
+    },
+    {
+      "title": "Paris and the Politics of Rebellion",
+      "publisher": "Liberty, Equality, Fraternity (Center for History and New Media, George Mason University)",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/paris-and-the-politics-of-rebe",
+      "accessed": "2026-12-21",
+      "supports": "The Bastille: Necker dismissed"
+    },
+    {
+      "title": "Paris and the Politics of Rebellion",
+      "publisher": "Liberty, Equality, Fraternity (Center for History and New Media, George Mason University)",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/paris-and-the-politics-of-rebe",
+      "accessed": "2026-12-21",
+      "supports": "The Bastille: the crowd's motives are hard to know; bread prices rising"
+    },
+    {
+      "title": "Paris and the Politics of Rebellion",
+      "publisher": "Liberty, Equality, Fraternity (Center for History and New Media, George Mason University)",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/paris-and-the-politics-of-rebe",
+      "accessed": "2026-12-21",
+      "supports": "The Bastille: bread prices"
+    },
+    {
+      "title": "Bastille Day",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/bastille-day",
+      "accessed": "2026-12-21",
+      "supports": "Body / The Bastille: taken on 14 July; gunpowder"
+    },
+    {
+      "title": "Bastille Day",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/bastille-day",
+      "accessed": "2026-12-21",
+      "supports": "The Bastille: seven prisoners"
+    },
+    {
+      "title": "Memoir, Correspondence, and Miscellanies, from the Papers of Thomas Jefferson, vol. 3 (letter to John Jay, 19 July 1789)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/16783/pg16783.txt",
+      "accessed": "2026-12-21",
+      "supports": "The Bastille: Jefferson on the nobles' and clergy's change of heart"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Tennis Court Oath (Château de Versailles)",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/jeu-paume-oath-1789"
+    },
+    {
+      "kind": "read",
+      "title": "Social causes of the Revolution (George Mason University)",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/social-causes-of-revolution"
+    },
+    {
+      "kind": "read",
+      "title": "Jefferson’s letter from Paris, 19 July 1789 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/16783/pg16783.txt"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000516.jpg",
+    "render": "original",
+    "description": "The Tennis Court Oath, 20 June 1789, in Jacques-Louis David’s composition: a crowd of deputies raise their arms toward Bailly, standing on a table, while wind tears at the curtains in the high windows. Painting in the Musée Carnavalet, Paris.",
+    "creator": "After Jacques-Louis David (the Musée Carnavalet says it is probably a reproduction of his wash drawing)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Serment_du_Jeu_de_paume,_le_20_juin_1789_-_P67_-_mus%C3%A9e_Carnavalet_-_0.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Jacques-Louis_David_-_Serment_du_Jeu_de_paume%2C_le_20_juin_1789_-_P67_-_mus%C3%A9e_Carnavalet_-_0.jpg",
+    "license": "CC0 (Paris Musées)",
+    "credit": "After Jacques-Louis David, Serment du Jeu de paume, le 20 juin 1789, Musée Carnavalet / Paris Musées, CC0",
+    "accessed": "2026-12-21",
+    "modifications": "Downscaled from 5004 × 3303 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "eb4d1aca639cbb3dcb452c2c26df8855559383cbe43a38186607cafb361937e7",
+    "width": 2000,
+    "height": 1320,
+    "bytes": 981524
+  },
+  "drawing": {
+    "file": "MD000516-drawing.svg",
+    "description": "A schematic of voting by order: three identical ballot boxes, each receiving one ballot. Above two of them stands a single dot; above the third, a crowd of dots. Labelled ONE VOTE EACH."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

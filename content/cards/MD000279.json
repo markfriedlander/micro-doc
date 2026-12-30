@@ -1,0 +1,397 @@
+{
+  "id": "MD000279",
+  "subject": {
+    "title": "Fukushima nuclear disaster",
+    "canon_ref": "canon.txt:1060 77.\tFukushima Nuclear Disaster (2011)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "2011",
+    "kind": "event",
+    "start": 2011,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "The quake struck. Fukushima’s reactors shut themselves down.",
+  "body": "On 11 March 2011 a magnitude 9.0 earthquake struck off Japan. At Fukushima Daiichi the three running reactors shut down automatically, but their fuel kept making heat. When a tsunami, estimated at 14 to 15 meters, drowned the backup power, cooling failed, and all three cores largely melted.",
+  "closing": "Why is stopping a reactor so much easier than cooling one?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "Body and 2:46 p.m.: magnitude 9.0 earthquake off the Honshu coast"
+    },
+    {
+      "title": "A decade after the Fukushima accident: Radiation-linked increases in cancer rates not expected to be seen",
+      "publisher": "United Nations Information Service Vienna (UNSCEAR press release, 9 March 2021)",
+      "url": "https://unis.unvienna.org/unis/en/pressrels/2021/unisous419.html",
+      "accessed": "2026-12-17",
+      "supports": "2:46 p.m.: the time, 14.46 local"
+    },
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "2:46 p.m.: units 1-3 operating, 4-6 shut down for refueling and maintenance"
+    },
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "Headline, body and 2:46 p.m.: the reactors shut down automatically after the quake"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "2:46 p.m.: grid power lost; diesel generators in the turbine-building basements started"
+    },
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "2:46 p.m.: diesel generators powered the plant for about 40 minutes"
+    },
+    {
+      "title": "Decay heat (glossary)",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/reading-rm/basic-ref/glossary/decay-heat.html",
+      "accessed": "2026-12-17",
+      "supports": "The leftover heat: decay heat defined"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Body and The leftover heat: about 1.5% of full power an hour after shutdown, 22-33 MW"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "The wave: power failed at 3:42 pm, about an hour after shutdown"
+    },
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "Body and The wave: an estimated 14 m tsunami"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Body and The wave: about 15 m coming ashore"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "The wave: design basis 3.1 m; plant about 10 m above sea level"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "The wave: assumed height raised to 6.1 m in 2009"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "The wave: generators, switchgear and batteries in the basements drowned"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "The wave: station blackout; reactors cut off from their heat sink"
+    },
+    {
+      "title": "A decade after the Fukushima accident: Radiation-linked increases in cancer rates not expected to be seen",
+      "publisher": "United Nations Information Service Vienna (UNSCEAR press release, 9 March 2021)",
+      "url": "https://unis.unvienna.org/unis/en/pressrels/2021/unisous419.html",
+      "accessed": "2026-12-17",
+      "supports": "Body: loss of power and safety systems led to severe core damage in three of six reactors"
+    },
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "Body: four of six reactors lost all generator power"
+    },
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "Meltdown: steam-driven and battery systems worked for hours, sometimes more than a day"
+    },
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "Body and Meltdown: the cooling systems failed and all three reactors overheated"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-27",
+      "supports": "Body and Meltdown: all three cores largely melted within three days"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Meltdown: hydrogen from hot zirconium cladding reacting with steam"
+    },
+    {
+      "title": "Backgrounder on NRC Response to Lessons Learned from Fukushima",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima",
+      "accessed": "2026-12-17",
+      "supports": "Meltdown: hydrogen explosions in units 1, 3 and 4 buildings; more radioactive material released from units 1 and 3"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Leaving: 2 km at 8:50 pm, 3 km at 9:23 pm, 10 km at 5:44 am"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Leaving: 10 km at dawn on 12 March"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Leaving: 20 km later on 12 March"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Leaving: over 100,000 evacuated"
+    },
+    {
+      "title": "The Fukushima-Daiichi Nuclear Power Station Accident: An overview",
+      "publisher": "UNSCEAR (United Nations Scientific Committee on the Effects of Atomic Radiation)",
+      "url": "https://www.unscear.org/unscear/en/areas-of-work/fukushima.html",
+      "accessed": "2026-12-17",
+      "supports": "Leaving: tens of thousands evacuated (UNSCEAR's wording)"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Leaving: 2,313 disaster-related deaths among Fukushima evacuees by September 2020, not from radiation"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Leaving: about 90% over 66"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Leaving: causes cited include shelters and the trauma of forced moves"
+    },
+    {
+      "title": "A decade after the Fukushima accident: Radiation-linked increases in cancer rates not expected to be seen",
+      "publisher": "United Nations Information Service Vienna (UNSCEAR press release, 9 March 2021)",
+      "url": "https://unis.unvienna.org/unis/en/pressrels/2021/unisous419.html",
+      "accessed": "2026-12-17",
+      "supports": "The dose: earthquake and tsunami killed more than 20,000"
+    },
+    {
+      "title": "A decade after the Fukushima accident: Radiation-linked increases in cancer rates not expected to be seen",
+      "publisher": "United Nations Information Service Vienna (UNSCEAR press release, 9 March 2021)",
+      "url": "https://unis.unvienna.org/unis/en/pressrels/2021/unisous419.html",
+      "accessed": "2026-12-17",
+      "supports": "The dose: no adverse health effects among residents documented as directly attributable to radiation"
+    },
+    {
+      "title": "A decade after the Fukushima accident: Radiation-linked increases in cancer rates not expected to be seen",
+      "publisher": "United Nations Information Service Vienna (UNSCEAR press release, 9 March 2021)",
+      "url": "https://unis.unvienna.org/unis/en/pressrels/2021/unisous419.html",
+      "accessed": "2026-12-17",
+      "supports": "The dose: future radiation health effects unlikely to be discernible"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "The dose: despite UNSCEAR and WHO reports, in 2018 Japan's government acknowledged a connection between a former worker's death and radiation exposure; lung cancer"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Foreseen?: TEPCO's 2008 calculation of 15.7 m"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Foreseen?: no major action"
+    },
+    {
+      "title": "Fukushima Daiichi Accident",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+      "accessed": "2026-12-17",
+      "supports": "Foreseen?: the commission was set up by Japan's parliament (the Diet)"
+    },
+    {
+      "title": "Fukushima Disaster Blame Belongs with Top Leaders at Utilities, Government and Regulators",
+      "publisher": "Scientific American (ClimateWire), 6 July 2012",
+      "url": "https://www.scientificamerican.com/article/fukushima-blame-utilities-goverment-leaders-regulators/",
+      "accessed": "2026-12-17",
+      "supports": "Foreseen? and Meaning: the commission concluded the accident was 'clearly manmade' and could and should have been avoided (report released July 2012)"
+    },
+    {
+      "title": "Fukushima Disaster Blame Belongs with Top Leaders at Utilities, Government and Regulators",
+      "publisher": "Scientific American (ClimateWire), 6 July 2012",
+      "url": "https://www.scientificamerican.com/article/fukushima-blame-utilities-goverment-leaders-regulators/",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: the commission said it could and should have been avoided"
+    },
+    {
+      "title": "The State of Recovery in Tōhoku Nine Years after 3/11",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-data/h00670/",
+      "accessed": "2026-12-17",
+      "supports": "Foreseen?: 2019 Tokyo District Court found three former TEPCO executives not guilty of negligence"
+    },
+    {
+      "title": "The State of Recovery in Tōhoku Nine Years after 3/11",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-data/h00670/",
+      "accessed": "2026-12-17",
+      "supports": "Foreseen?: the judge said they could not have foreseen the disaster"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000279.jpg",
+    "render": "original",
+    "description": "NASA Terra (MISR) false-colour image pair of the coast around Fukushima Daiichi: before, 18 March 2005 (left), and after the tsunami, 19 March 2011 (right), with floodwater lingering inland. Vegetation shows red, water blue.",
+    "creator": "NASA/GSFC/LaRC/JPL, MISR Team",
+    "source_page": "https://science.nasa.gov/photojournal/misr-images-lingering-floods-from-tohoku-oki-earthquake-tsunami/",
+    "file_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia13/pia13937/PIA13937.jpg",
+    "license": "Public domain (NASA image PIA13937, work of the U.S. government)",
+    "credit": "NASA/GSFC/LaRC/JPL, MISR Team",
+    "accessed": "2026-12-17",
+    "modifications": "None; 613 × 646 px is the size NASA publishes this pair at (its TIFF is the same image).",
+    "restrictions": null,
+    "sha256": "9abfb24c7aa63c7621c6bb888d32084edebf95959483a622b2e9088efb03342f",
+    "width": 613,
+    "height": 646,
+    "bytes": 80189
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000279-drawing.svg",
+    "description": "A switch thrown to off, an arrow, and heat still rising in three wavy strokes from a block of fuel. Labelled RESIDUAL HEAT."
+  },
+  "format": 2,
+  "turn": "So why did three of them melt?",
+  "story": [
+    {
+      "label": "2:46 p.m.",
+      "text": "Friday, 11 March 2011, 2:46 p.m. A magnitude 9.0 earthquake strikes off northeast Japan. At Fukushima Daiichi, units 1, 2 and 3 are running; units 4, 5 and 6 are shut down for refueling and maintenance.\n\nThe running reactors shut themselves down, as designed. The quake has cut the plant off from the grid, so diesel generators in the basements start up to keep the cooling going."
+    },
+    {
+      "label": "The leftover heat",
+      "text": "Shutting a reactor down stops the chain reaction. It does not stop the heat. Radioactive fission products in the fuel keep decaying, making what engineers call decay heat, and pumps must keep carrying it away.\n\nAn hour after shutdown, the World Nuclear Association estimates, the three cores were still making about 1.5% of their full power: some 22 to 33 megawatts each."
+    },
+    {
+      "label": "The wave",
+      "text": "Less than an hour after the quake, the tsunami reaches the plant. Estimates put it at 14 to 15 meters at the site. The plant stands about 10 meters above the sea; its design assumed 3.1 meters, later raised to 6.1.\n\nThe water drowns the basement generators, switchgear and batteries. By 3:42 p.m. the power is gone, and with it the reactors’ way to shed heat.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000279-b3.svg",
+        "description": "A dashed, low wave that stops short of the plant’s raised platform, beside a solid wave that towers over it and floods the site, where a building’s basement holds a generator. Labelled ASSUMED VS ARRIVED."
+      }
+    },
+    {
+      "label": "Meltdown",
+      "text": "Steam-driven and battery-powered systems keep some cooling going for hours, in some cases more than a day. Then they fail. All three reactors overheat, and within three days their cores largely melt.\n\nVery hot fuel cladding reacts with steam and makes hydrogen. It explodes inside the reactor buildings of units 1, 3 and 4, wrecking them. Units 1 and 3 release more radioactive material."
+    },
+    {
+      "label": "Leaving",
+      "text": "The evacuation zone widens: 2 kilometers at 8:50 p.m., then 3, then 10 at dawn, then 20 on 12 March. More than 100,000 people leave home.\n\nLeaving had its own cost. By 2020, the World Nuclear Association reports, Japan’s authorities counted 2,313 “disaster-related deaths” among evacuees, about 90% of them over 66, not from radiation. Causes cited include shelter living and the trauma of forced moves."
+    },
+    {
+      "label": "The dose",
+      "text": "The earthquake and tsunami killed more than 20,000 people. In 2021 UNSCEAR, the UN’s radiation committee, said no adverse health effects among Fukushima residents had been documented that could be directly attributed to the accident’s radiation, and future ones were unlikely to be discernible.\n\nIn 2018, despite such reports, Japan’s government acknowledged a connection between a former plant worker’s death and radiation exposure. He had lung cancer."
+    },
+    {
+      "label": "Foreseen?",
+      "text": "Could it have been prevented? In 2008 TEPCO, the plant’s operator, calculated that a tsunami of 15.7 meters could reach the site. That led to no major action.\n\nIn 2012 a commission set up by Japan’s parliament called the accident “clearly ‘manmade.’” In 2019 a Tokyo court acquitted three former TEPCO executives of negligence, ruling that they could not have foreseen the disaster."
+    }
+  ],
+  "meaning": "Stopping a reactor takes seconds; getting rid of its heat takes working cooling for far longer. At Fukushima the wave took the power. Whether it should have been planned for is still argued: a parliamentary commission said yes, while a court cleared three executives.",
+  "related": [
+    {
+      "id": "MD000235",
+      "why": "Another Japanese industrial disaster whose harm spread far beyond the site’s fence."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Ten years on: UNSCEAR on the radiation and health effects (UN)",
+      "url": "https://unis.unvienna.org/unis/en/pressrels/2021/unisous419.html"
+    },
+    {
+      "kind": "read",
+      "title": "What happened at the plant, and what changed after (U.S. NRC)",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-response-to-lessons-learned-from-fukushima"
+    }
+  ],
+  "revision": 2
+}

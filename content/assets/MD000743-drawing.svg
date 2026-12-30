@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="34" y="12" width="66" height="74"/>
+    <rect x="39" y="17" width="56" height="64" stroke-width="0.8"/>
+    <path d="M67 36C60 29 46 32 46 49C46 63 56 75 62 74C65 73.500 65 72.500 67 72.500C69 72.500 69 73.500 72 74C78 75 88 63 88 49C88 32 74 29 67 36Z"/>
+    <path d="M67 36C67 31 68 27 71 23"/>
+    <path d="M70 29C74 23 81 23 84 25C81 30 75 32 70 29Z"/>
+    <path d="M52 50C52 44 54 41 58 39" stroke-width="1.2"/>
+    <path d="M22 108H178M22 113H178M30 113V130M170 113V130"/>
+    <path d="M141 91C137 87 129 89 129 97C129 103 133 108 138 107.500C141 107 143 108 146 107C151 105 152 99 150 95C148 90 144 89 141 91Z"/>
+    <path d="M141 91C140 88 142 86 141 84"/>
+    <path d="M113 113.500C112 117 115 119 118 118C121 119.500 124 117 122.500 113.500"/>
+  </g>
+  <circle cx="135.500" cy="100" r="1.400" fill="currentColor"/>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PERIOD PRODUCE</text>
+</svg>

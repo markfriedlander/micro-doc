@@ -1,0 +1,424 @@
+{
+  "id": "MD000298",
+  "subject": {
+    "title": "The Apollo Guidance Computer",
+    "canon_ref": "commissioned:apollo-11-constellation:2026-12-03"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1969",
+    "kind": "event",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "During the Moon landing, the computer kept starting over.",
+  "turn": "Those restarts kept it flying. They were built for power glitches.",
+  "body": "Five minutes into Eagle’s powered descent, its guidance computer signaled an overload. False signals from the rendezvous radar interface were consuming processing time. After each overload the software cleared its job schedule and restored essential work, using a recovery feature built for power glitches.",
+  "story": [
+    {
+      "label": "Two computers",
+      "text": "[Apollo 11](MD000018) carried two guidance computers, one in the command module and one in the lunar module. Eldon Hall, who led the hardware team at MIT’s Instrumentation Laboratory, had convinced NASA to build them with integrated circuits.\n\nThe crew spoke to the computer by number, on a display and keyboard called the DSKY. A lunar mission took about 10,500 keystrokes."
+    },
+    {
+      "label": "No time to spare",
+      "text": "The landing was the computer’s busiest stretch: about 12 minutes to slow the lander from 3,800 miles an hour to about two, while reading the landing radar and letting the crew shift the landing site.\n\n“There was barely enough computer time to get it all done,” recalled Don Eyles, who programmed the landing guidance at MIT. “We worried about fractions of milliseconds.”"
+    },
+    {
+      "label": "1202",
+      "text": "July 20, 1969. Eyles listens from a crowded classroom in Cambridge, six-inch-thick books of program listings open on the tables.\n\nFive minutes into the descent of [Eagle](MD000292), an amber light marked PROG flashes in the cockpit. Aldrin asks the computer why: alarm 1202, the “mayday” of an overloaded computer. “We have to abort, I thought,” Eyles wrote. Houston tells the crew to press on."
+    },
+    {
+      "label": "Flush and rebuild",
+      "text": "The computer had run out of the scratch storage it used to keep jobs from tangling. More jobs were starting than ending. Something was stealing its time, and more alarms followed.\n\nAfter each one, the software threw away its whole schedule of calculations and rebuilt it. Some guidance commands were lost every time. But enough reached the lander’s rockets to keep it on course.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000298-b4.svg",
+        "description": "A rack of job slots, full, with two more jobs waiting above it; circling arrows; then the same rack rebuilt with only three jobs in place."
+      }
+    },
+    {
+      "label": "Hands on",
+      "text": "At about 500 feet Armstrong took over, in a mode where the computer held the rate of descent while he steered toward a touchdown spot.\n\nWith his brain and instincts now doing some of the work, Eyles wrote, the computer’s load eased. The alarms stopped."
+    },
+    {
+      "label": "The radar switch",
+      "text": "That evening George Silver, who had tested the guidance hardware, recognized a problem he had seen before. Eagle’s rendezvous radar was on in case the crew had to abort. An electrical mismatch in its interface sent false signals that could consume up to 15 percent of the computer’s time. The crew’s procedures called for the very switch settings that exposed the fault.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000298-b6.svg",
+        "description": "The computer's time as a circle, with a hatched slice of about 15 percent pulled out toward a small radar dish."
+      }
+    },
+    {
+      "label": "Lucky or smart?",
+      "text": "“Were we lucky or were we smart?” Eyles asked. The alarms were few, he recalled, because the software had spare time built in to cope with vibration. After each alarm, recovery code written for power glitches brought essential jobs back.\n\nHis verdict: the mission “was saved by capabilities that were put there for the wrong reason.”"
+    }
+  ],
+  "meaning": "Eyles argued the computer did not save the day by being perfect. It shed work, started over and kept enough going, on margins built for other dangers. He called that luck, and humility too: “We knew that we didn’t know everything.”",
+  "closing": "How did safeguards built for power glitches help Eagle keep flying?",
+  "related": [
+    {
+      "id": "MD000018",
+      "why": "The mission that joined these stories."
+    },
+    {
+      "id": "MD000292",
+      "why": "The craft that flew between lunar orbit and the surface."
+    },
+    {
+      "id": "MD000293",
+      "why": "The commander who made the first step."
+    },
+    {
+      "id": "MD000294",
+      "why": "The lunar module pilot and his work outside a spacecraft."
+    },
+    {
+      "id": "MD000295",
+      "why": "The pilot and capsule that stayed in lunar orbit."
+    },
+    {
+      "id": "MD000296",
+      "why": "The three-stage rocket that sent Apollo toward the Moon."
+    },
+    {
+      "id": "MD000297",
+      "why": "The landing site and the traces left there."
+    },
+    {
+      "id": "MD000299",
+      "why": "The rivalry that gave the Moon landing a deadline."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Cover and 1202: alarm 1202, the overloaded computer's mayday"
+    },
+    {
+      "title": "Aiming for the Moon",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/real-time-computing/6/129",
+      "accessed": "2026-12-03",
+      "supports": "Two computers: Apollo 11's command and lunar modules each had a guidance computer (Computer History Museum names both module types)"
+    },
+    {
+      "title": "Aiming for the Moon",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/real-time-computing/6/129",
+      "accessed": "2026-12-03",
+      "supports": "Two computers: Eldon Hall and integrated circuits"
+    },
+    {
+      "title": "Apollo Guidance Computer I/O module (prototype)",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/real-time-computing/6/129/537",
+      "accessed": "2026-12-03",
+      "supports": "Two computers: DSKY, commands by number, 10,500 keystrokes"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "No time to spare: landing was the busiest period"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "No time to spare: 3,800 mph to about 2 mph"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "No time to spare: about 12 minutes of flight"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "No time to spare: radar and shifting the landing site"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "No time to spare: barely enough time; fractions of milliseconds"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "No time to spare: Eyles programmed the landing guidance"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "No time to spare: Eyles at MIT's Instrumentation Laboratory"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "1202: listening from a classroom in Cambridge"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "1202: the room was crowded"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Cover and 1202: first alarm five minutes into the burn"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "1202: PROG light; Aldrin interrogated the computer"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "1202: Aldrin queried the computer"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "1202: Eyles thought they must abort"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "1202: Houston told the crew to press on"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Flush and rebuild: out of temporary storage that kept tasks apart"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Flush and rebuild: more jobs beginning than ending"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Flush and rebuild: something stealing computer time"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Flush and rebuild: more alarms followed"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Flush and rebuild: schedule flushed and rebuilt"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Flush and rebuild: some commands lost, enough got through"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Hands on: Armstrong took control at about 500 feet"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Hands on: load lessened, alarms ceased"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "The radar switch: George Silver remembered that evening"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "The radar switch: rendezvous radar link could be active and steal up to 15 percent"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Two computers and The radar switch: command module in lunar orbit; rendezvous radar not used in landing"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Lucky or smart?: Eyles's question and the vibration margin"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Cover: the restart feature was added for power fluctuations"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Lucky or smart?: Eyles's verdict, in his words"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Meaning: Eyles's view that the computer saved the day by adapting to the overload"
+    },
+    {
+      "title": "Landing Apollo via Cambridge",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2009/apollo-eyles-0717",
+      "accessed": "2026-12-03",
+      "supports": "Meaning: lucky but humble"
+    },
+    {
+      "title": "Tales from the Lunar Module Guidance Computer",
+      "publisher": "klabs.org, reprinting Don Eyles’s 2004 paper",
+      "url": "https://klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004.htm",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Radar switch: radar interface problem stole computer time, causing the alarms and restarts"
+    },
+    {
+      "title": "Tales from the Lunar Module Guidance Computer",
+      "publisher": "klabs.org, reprinting Don Eyles’s 2004 paper",
+      "url": "https://klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004.htm",
+      "accessed": "2026-12-03",
+      "supports": "Radar switch: the radar was on only to be warmed up for an abort; AUTO or SLEW"
+    },
+    {
+      "title": "Tales from the Lunar Module Guidance Computer",
+      "publisher": "klabs.org, reprinting Don Eyles’s 2004 paper",
+      "url": "https://klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004.htm",
+      "accessed": "2026-12-03",
+      "supports": "Radar switch: crew procedures called for the radar to be on, in SLEW or AUTO, during the landing"
+    },
+    {
+      "title": "Tales from the Lunar Module Guidance Computer",
+      "publisher": "klabs.org, reprinting Don Eyles’s 2004 paper",
+      "url": "https://klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004.htm",
+      "accessed": "2026-12-03",
+      "supports": "Radar switch: electrical mismatch in the interface specification (frequency locked, not phase synchronized)"
+    },
+    {
+      "title": "Tales from the Lunar Module Guidance Computer",
+      "publisher": "klabs.org, reprinting Don Eyles’s 2004 paper",
+      "url": "https://klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004.htm",
+      "accessed": "2026-12-03",
+      "supports": "Radar switch: Silver recognized the earlier problem and the time theft"
+    },
+    {
+      "title": "Tales from the Lunar Module Guidance Computer",
+      "publisher": "klabs.org, reprinting Don Eyles’s 2004 paper",
+      "url": "https://klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004.htm",
+      "accessed": "2026-12-03",
+      "supports": "Radar switch: Silver's role was testing the guidance hardware context; radar counters consumed about 15 percent of computation time"
+    },
+    {
+      "title": "Tales from the Lunar Module Guidance Computer",
+      "publisher": "klabs.org, reprinting Don Eyles’s 2004 paper",
+      "url": "https://klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004.htm",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Lucky or smart?: restart protection, recovery from restarts, built for power transients"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000298.png",
+    "render": "original",
+    "description": "Apollo Guidance Computer at left and its display and keyboard unit at right.",
+    "creator": "Photographer unlisted by USGS",
+    "source_page": "https://www.usgs.gov/media/images/apollo-guidance-computer-left-and-dsky-shorthand-display-and-keyboard-right",
+    "file_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Image2_RAM.png",
+    "license": "Public domain, as marked by USGS",
+    "credit": "Photographer unlisted by USGS",
+    "accessed": "2026-12-03",
+    "modifications": "Unmodified source file (1047×532).",
+    "restrictions": null,
+    "sha256": "e22bbccb3e457496457a826ef193262d4e6fc0dee723bc8b2a96227a615b9326",
+    "bytes": 1082473,
+    "width": 1047,
+    "height": 532
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000298-drawing.svg",
+    "description": "A simplified display and keyboard panel with a curved restart arrow beside it."
+  },
+  "revision": 4,
+  "constellations": [
+    {
+      "id": "apollo-11",
+      "name": "Apollo 11"
+    }
+  ]
+}

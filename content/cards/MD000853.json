@@ -1,0 +1,260 @@
+{
+  "id": "MD000853",
+  "subject": {
+    "title": "Election of Donald Trump (2016)",
+    "canon_ref": "canon.txt:1067"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "2016",
+    "kind": "event",
+    "start": 2016,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Pew asked voters why, in their own words.",
+  "turn": "One kind of answer was about as common on both sides.",
+  "body": "On November 8, 2016, Donald Trump was elected president, with 304 electoral votes to Hillary Clinton’s 227. She won the popular vote, 48.2 percent to 46.1. Late that summer, Pew Research Center had asked thousands of voters for their reasons.",
+  "story": [
+    {
+      "label": "For",
+      "text": "Pew gave voters a list of possible reasons. Trump’s supporters most often named his views on terrorism (78 percent), then the economy (76). Clinton’s named her experience in government (79).\n\nNearly half of Trump’s, 47 percent, named his lack of it. “He’s not a career politician,” said a man of 43, “and he doesn’t owe politicians anything.” To a woman of 78, Clinton was “a seasoned veteran.”"
+    },
+    {
+      "label": "Against",
+      "text": "Pew also let voters answer in their own words. Among Trump’s supporters, 33 percent gave a reason that was at least partly about opposing Clinton. Among Clinton’s, 32 percent did the same about Trump.\n\nA woman of 41, for Clinton, called her choice “the lesser of two evils.” A man of 49, for Trump, said: “As bad as he is, I think Hillary is worse for our country.”"
+    },
+    {
+      "label": "Three states",
+      "text": "National polls had Clinton about three points ahead; she won the popular vote by two. But the states decide. Polls had her narrowly leading in Pennsylvania, Michigan and Wisconsin. Trump won all three, by 77,744 votes combined, out of more than 13.8 million.\n\nThere, 13 to 15 percent of voters told an exit poll they’d decided in the last week. More of them chose Trump."
+    },
+    {
+      "label": "What they owed",
+      "text": "Trump was declared the winner in the early hours of November 9, to the shock even of his own pollsters. Clinton telephoned him. “We owe her a major debt of gratitude for her service to our country,” he told his supporters.\n\nClinton addressed hers later. “Donald Trump is going to be our president,” she said. “We owe him an open mind and the chance to lead.”"
+    }
+  ],
+  "closing": "Could you give the other side’s reasons in words they would accept?",
+  "related": [
+    {
+      "id": "MD000836",
+      "why": "The election eight years earlier, also told through what both candidates said when it was over."
+    },
+    {
+      "id": "MD000049",
+      "why": "The document that set up the presidency, and how it holds that office in check."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Voters for each candidate, in their own words (Pew, 2016)",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/"
+    },
+    {
+      "kind": "read",
+      "title": "Donald Trump’s victory speech, in full",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-new-york-city-accepting-election-the-45th-president-the-united-states"
+    },
+    {
+      "kind": "read",
+      "title": "Hillary Clinton’s concession speech, in full",
+      "url": "https://www.presidency.ucsb.edu/node/318973"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body, Against: voters asked for their reasons in their own words"
+    },
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "Body: when, and how many voters"
+    },
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "For: terrorism and the economy"
+    },
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "For: experience, and the lack of it"
+    },
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "For: Clinton’s supporters ranked experience first"
+    },
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "For: the 43-year-old man"
+    },
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "For: the 78-year-old woman"
+    },
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "Against: the 41-year-old woman"
+    },
+    {
+      "title": "In Their Own Words: Why Voters Support – and Have Concerns About – Clinton and Trump (September 21, 2016)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/politics/2016/09/21/in-their-own-words-why-voters-support-and-have-concerns-about-clinton-and-trump/",
+      "accessed": "2026-12-29",
+      "supports": "Against: the 49-year-old man"
+    },
+    {
+      "title": "2016 Electoral College Results",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/electoral-college/2016",
+      "accessed": "2026-12-29",
+      "supports": "Body: the electoral vote"
+    },
+    {
+      "title": "Federal Elections 2016: Election Results for the U.S. President, the U.S. Senate and the U.S. House of Representatives",
+      "publisher": "Federal Election Commission",
+      "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: Clinton’s popular vote"
+    },
+    {
+      "title": "Federal Elections 2016: Election Results for the U.S. President, the U.S. Senate and the U.S. House of Representatives",
+      "publisher": "Federal Election Commission",
+      "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: Trump’s popular vote"
+    },
+    {
+      "title": "An Evaluation of 2016 Election Polls in the United States (2017)",
+      "publisher": "American Association for Public Opinion Research",
+      "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three states: the national polls"
+    },
+    {
+      "title": "An Evaluation of 2016 Election Polls in the United States (2017)",
+      "publisher": "American Association for Public Opinion Research",
+      "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three states: the state polls"
+    },
+    {
+      "title": "An Evaluation of 2016 Election Polls in the United States (2017)",
+      "publisher": "American Association for Public Opinion Research",
+      "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three states: the electoral vote decides"
+    },
+    {
+      "title": "An Evaluation of 2016 Election Polls in the United States (2017)",
+      "publisher": "American Association for Public Opinion Research",
+      "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three states: the combined margin"
+    },
+    {
+      "title": "An Evaluation of 2016 Election Polls in the United States (2017)",
+      "publisher": "American Association for Public Opinion Research",
+      "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three states: deciding late (Table 2, voters who decided in the final week)"
+    },
+    {
+      "title": "An Evaluation of 2016 Election Polls in the United States (2017)",
+      "publisher": "American Association for Public Opinion Research",
+      "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three states: how late deciders voted"
+    },
+    {
+      "title": "An Evaluation of 2016 Election Polls in the United States (2017)",
+      "publisher": "American Association for Public Opinion Research",
+      "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf",
+      "accessed": "2026-12-29",
+      "supports": "What they owed: the hour, and the surprise"
+    },
+    {
+      "title": "Remarks in New York City Accepting Election as the 45th President of the United States (November 9, 2016)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-new-york-city-accepting-election-the-45th-president-the-united-states",
+      "accessed": "2026-12-29",
+      "supports": "What they owed: the call"
+    },
+    {
+      "title": "Remarks in New York City Accepting Election as the 45th President of the United States (November 9, 2016)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-new-york-city-accepting-election-the-45th-president-the-united-states",
+      "accessed": "2026-12-29",
+      "supports": "What they owed: Trump on Clinton"
+    },
+    {
+      "title": "Remarks in New York City Conceding the 2016 Presidential Election (November 9, 2016)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/node/318973",
+      "accessed": "2026-12-29",
+      "supports": "What they owed: Clinton on Trump"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000853.jpg",
+    "render": "original",
+    "description": "A polling station in New York City on November 8, 2016. A poll worker seated at a folding table hands a long paper ballot to a man with a bicycle helmet under his arm. Behind them, other voters stand at booths.",
+    "creator": "R. Taylor, Voice of America",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Voter_gets_his_ballot_before_voting_in_presidential_election_at_polling_station_in_New_York_City,_Nov._8,_2016.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Voter_gets_his_ballot_before_voting_in_presidential_election_at_polling_station_in_New_York_City%2C_Nov._8%2C_2016.jpg",
+    "license": "Public domain (Voice of America, U.S. federal government)",
+    "credit": "R. Taylor / VOA, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled to 2000 px with sips; no crop.",
+    "restrictions": null,
+    "sha256": "ce2811665573eea71a98eb248071765876ee46e5c771227fcfe18eab76a7aae4",
+    "width": 2000,
+    "height": 1333,
+    "bytes": 349472
+  },
+  "drawing": {
+    "file": "MD000853-drawing.svg",
+    "description": "Two sheets of handwriting side by side, with a pencil between them. The scribbled lines differ, except for one heavy line at the same height on both. Label: IN THEIR OWN WORDS. The writing is only scribble, not real answers."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 42H54l2-9 3 16 2-11 2 4H82l2-9 3 16 2-11 2 4H110l2-9 3 16 2-11 2 4H138l2-9 3 16 2-11 2 4H172"/>
+    <path d="M54 56h9M82 56h9M110 56h9M138 56h9" stroke-width="3"/>
+    <path d="M30 94H54l2-9 3 16 2-11 2 4H172"/>
+    <path d="M54 108H172" stroke-width="3"/>
+    <path d="M168 104l6 4-6 4" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">STUCK OPEN, SILENT</text>
+</svg>

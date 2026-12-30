@@ -1,0 +1,181 @@
+{
+  "id": "MD000297",
+  "subject": {
+    "title": "Tranquility Base",
+    "canon_ref": "commissioned:apollo-11-constellation:2026-12-03"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "1969",
+    "kind": "event",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Orbital photos still show the paths at Tranquility Base",
+  "turn": "A camera in lunar orbit can follow the astronauts’ walk.",
+  "body": "Tranquility Base is the Apollo 11 landing site in the Moon’s Sea of Tranquility. The lander’s bottom half is still there. In orbital photographs, dark threads in the soil lead away from it, marking where the astronauts walked, including a walk to Little West Crater, which Armstrong photographed.",
+  "story": [
+    {
+      "label": "Patch of ground",
+      "text": "The Sea of Tranquility is the region. Tranquility Base is the particular patch of ground where [Eagle](MD000292) came down in 1969. Armstrong flew on past a big crater ringed with boulders, West Crater, then over a smaller one, Little West Crater, just before settling on the surface."
+    },
+    {
+      "label": "A walk back",
+      "text": "Once outside, [Neil Armstrong](MD000293) went over to Little West Crater and photographed it. The place he had just passed above was now a place he could stand beside. In orbital photographs, dark thread-like lines in the soil mark where the astronauts walked."
+    },
+    {
+      "label": "What stayed",
+      "text": "The descent stage served as the launch pad for the crew’s departure. It stayed behind. About four decades later, photographs from lunar orbit could still pick out that stage and the dark paths around it. Start at the hardware and let your eye follow the disturbance in the ground."
+    }
+  ],
+  "meaning": "The name identifies a point on a map. The paths give it a human scale. You can trace a short walk across a landscape usually seen as a whole world.",
+  "closing": "How does a walking route change what you see in a photograph of the Moon?",
+  "related": [
+    {
+      "id": "MD000018",
+      "why": "The mission that joined these stories."
+    },
+    {
+      "id": "MD000292",
+      "why": "The craft that flew between lunar orbit and the surface."
+    },
+    {
+      "id": "MD000293",
+      "why": "The commander who made the first step."
+    },
+    {
+      "id": "MD000294",
+      "why": "The lunar module pilot and his work outside a spacecraft."
+    },
+    {
+      "id": "MD000295",
+      "why": "The pilot and capsule that stayed in lunar orbit."
+    },
+    {
+      "id": "MD000296",
+      "why": "The three-stage rocket that sent Apollo toward the Moon."
+    },
+    {
+      "id": "MD000298",
+      "why": "The computer that guided Apollo through flight."
+    },
+    {
+      "id": "MD000299",
+      "why": "The rivalry that gave the Moon landing a deadline."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Flying the final approach to Tranquility Base",
+      "publisher": "Arizona State University",
+      "url": "https://news.asu.edu/20190716-flying-final-approach-tranquility-base?page=%2C%2C0",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Patch of ground: Apollo 11 site and location"
+    },
+    {
+      "title": "Flying the final approach to Tranquility Base",
+      "publisher": "Arizona State University",
+      "url": "https://news.asu.edu/20190716-flying-final-approach-tranquility-base?page=%2C%2C0",
+      "accessed": "2026-12-03",
+      "supports": "Patch of ground and A walk back: Little West Crater overflight and visit"
+    },
+    {
+      "title": "Flying the final approach to Tranquility Base",
+      "publisher": "Arizona State University",
+      "url": "https://news.asu.edu/20190716-flying-final-approach-tranquility-base?page=%2C%2C0",
+      "accessed": "2026-12-27",
+      "supports": "Patch of ground: Armstrong flew past the big, bouldery West Crater first"
+    },
+    {
+      "title": "Flying the final approach to Tranquility Base",
+      "publisher": "Arizona State University",
+      "url": "https://news.asu.edu/20190716-flying-final-approach-tranquility-base?page=%2C%2C0",
+      "accessed": "2026-12-03",
+      "supports": "Cover and What stayed: descent stage and launch pad"
+    },
+    {
+      "title": "Flying the final approach to Tranquility Base",
+      "publisher": "Arizona State University",
+      "url": "https://news.asu.edu/20190716-flying-final-approach-tranquility-base?page=%2C%2C0",
+      "accessed": "2026-12-03",
+      "supports": "What stayed: time of imagery"
+    },
+    {
+      "title": "Flying the final approach to Tranquility Base",
+      "publisher": "Arizona State University",
+      "url": "https://news.asu.edu/20190716-flying-final-approach-tranquility-base?page=%2C%2C0",
+      "accessed": "2026-12-03",
+      "supports": "Cover and A walk back: trails in disturbed soil"
+    },
+    {
+      "title": "Flying the final approach to Tranquility Base",
+      "publisher": "Arizona State University",
+      "url": "https://news.asu.edu/20190716-flying-final-approach-tranquility-base?page=%2C%2C0",
+      "accessed": "2026-12-03",
+      "supports": "What stayed: use of stage at departure"
+    },
+    {
+      "title": "Apollo 11 Landing Site From Dawn to Dusk",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/apollo-11-landing-site-from-dawn-to-dusk/",
+      "accessed": "2026-12-03",
+      "supports": "Cover and date: Mare Tranquillitatis and 1969"
+    },
+    {
+      "title": "High Noon at Tranquility Base",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/photojournal/high-noon-at-tranquility-base/",
+      "accessed": "2026-12-03",
+      "supports": "Patch of ground and cover photo: landscape near the landing site"
+    },
+    {
+      "title": "Apollo 11 Landing Site",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/apollo-11-landing-site-2/",
+      "accessed": "2026-12-03",
+      "supports": "Cover image and What stayed: hardware and astronaut trails in the orbital image"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000297.png",
+    "render": "original",
+    "description": "Overhead Lunar Reconnaissance Orbiter image of the Apollo 11 landing site, showing the lander’s descent stage and a thin dark trail running to Little West Crater.",
+    "creator": "NASA/GSFC/Arizona State University",
+    "source_page": "https://science.nasa.gov/resource/apollo-11-landing-site-2/",
+    "file_url": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/08/apollo_11_trails.png",
+    "license": "NASA mission imagery, used with the published credit",
+    "credit": "NASA/GSFC/Arizona State University",
+    "accessed": "2026-12-03",
+    "modifications": "Unmodified source file (2110×1498).",
+    "restrictions": "Retain the published credit if redistributed.",
+    "sha256": "76d339a507c797b8ef6a047dbf09c4a186e9d2b25787df5f5c652bc696719b33",
+    "bytes": 3248519,
+    "width": 2110,
+    "height": 1498
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000297-drawing.svg",
+    "description": "A top-down landing stage and a dotted walking trail leading to the rim of Little West Crater."
+  },
+  "constellations": [
+    {
+      "id": "apollo-11",
+      "name": "Apollo 11"
+    }
+  ],
+  "revision": 3
+}

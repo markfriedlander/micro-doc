@@ -1,0 +1,394 @@
+{
+  "id": "MD000335",
+  "subject": {
+    "title": "Sun Tzu – The Art of War",
+    "canon_ref": "canon.txt:109"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "c. 5th–3rd century BCE",
+    "kind": "created",
+    "start": -500,
+    "end": -221,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "The Art of War says the best victory needs no battle.",
+  "turn": "So why does its author’s story begin with two beheadings?",
+  "body": "*The Art of War*, thirteen terse chapters traditionally credited to Sun Tzu, treats war as calculation. Its author is harder to pin down. His famous story was written down centuries after his supposed lifetime, and scholars still debate who he was and when the book was written.",
+  "story": [
+    {
+      "label": "The test",
+      "text": "The story comes from Sima Qian’s history, written about 85 BCE. King Helü of Wu has read Sun Tzu’s 13 chapters and asks for a test, then asks if women may be used. Sun Tzu agrees.\n\nSo 180 ladies are brought out and split into two companies, each led by a favourite concubine of the king. The drum sounds. “Right turn.” The women burst out laughing."
+    },
+    {
+      "label": "Two heads",
+      "text": "If orders are unclear, Sun Tzu says, the general is to blame. He drills them again. They laugh again. Now the orders are clear, so the fault is the officers’. He orders both captains beheaded.\n\nWatching from a pavilion, the king sends down a plea to spare them. Some royal commands, Sun Tzu replies, a general cannot accept. After the beheadings the women drill “with perfect accuracy,” without a sound."
+    },
+    {
+      "label": "Doubts",
+      "text": "Sima Qian wrote some four centuries after the time he describes. Lionel Giles points out that the *Zuo Commentary*, which he calls “the greatest contemporary record” of the period, never mentions him.\n\nThe Song-dynasty scholar Ye Shi (1151–1223) called the drill “utterly preposterous and incredible.” Some scholars have doubted that Sun Tzu existed at all. Britannica calls his identity “uncertain.”"
+    },
+    {
+      "label": "The bamboo slips",
+      "text": "The book is real; its date is unsettled. Traditional accounts tie it to the late Spring and Autumn period, ending 476 BCE; some scholars place it in the Warring States era after, perhaps built from older teachings.\n\nIn 1972 a Han tomb at Yinqueshan, in Shandong, yielded thousands of bamboo slips. Among them was much of *The Art of War*, close to our version, by the late 2nd century BCE.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000335-b4.svg",
+        "description": "A row of narrow bamboo slips bound side by side with two cords, columns of short ink strokes running down them, one slip loose at the end: an ancient book. Labelled BAMBOO SLIPS."
+      }
+    },
+    {
+      "label": "Without fighting",
+      "text": "What does the book say? In chapter 3, in Lionel Giles’s 1910 translation, the best thing is to take an enemy’s country “whole and intact”; to shatter and destroy it is not so good.\n\n“To fight and conquer in all your battles is not supreme excellence; supreme excellence consists in breaking the enemy’s resistance without fighting.” The worst policy of all: besieging walled cities."
+    },
+    {
+      "label": "Count first",
+      "text": "War, the book opens, “is a matter of life and death.” So before fighting, a commander compares himself with the enemy: leadership, discipline, terrain, strength.\n\n“There is no instance of a country having benefited from prolonged warfare.” And: “If you know the enemy and know yourself, you need not fear the result of a hundred battles.”"
+    },
+    {
+      "label": "Long life",
+      "text": "The book outlived every doubt about its author. The warlord Cao Cao edited it and wrote a commentary. In the Song dynasty it joined the Seven Military Classics studied by candidates for military office.\n\nA French Jesuit, Jean-Joseph-Marie Amiot, published a translation in 1772. In the 20th century Mao Zedong studied it and drew on it."
+    }
+  ],
+  "meaning": "One reading: the legend gives Sun Tzu a general’s ruthlessness, while the book is cooler, counting costs and preferring the victory that needs no battle. Who wrote it may never be settled. What it says has been read for more than two thousand years.",
+  "closing": "Why would a book that prefers no battle travel with a story of executions?",
+  "related": [
+    {
+      "id": "MD000317",
+      "why": "Another Chinese classic with a shadowy author, whose oldest known copies, bamboo slips from the Guodian tomb, were dug up in 1993."
+    },
+    {
+      "id": "MD000052",
+      "why": "Another short book of hard advice on power, read far beyond its own age."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Art of War, with Giles’s introduction on Sun Tzu’s life and the doubts (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm"
+    },
+    {
+      "kind": "read",
+      "title": "The Art of War: text, history and the Yinqueshan slips (Britannica)",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Art of War by Sun Tzu, translated by Lionel Giles",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Tzu/artwar.html",
+      "accessed": "2026-12-17",
+      "supports": "Headline and Without fighting: winning without fighting is supreme excellence"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Cover: 13 chapters, traditionally attributed to Sun Tzu; war as calculation"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Cover: terse style"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Cover, The test, Doubts: Sima Qian's Shiji, written about 85 BCE; Sun Tzu served King Helü of Wu"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Doubts: Wu's campaign took the Chu capital Ying in 506 BCE (basis for 'some four centuries')"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Cover and Doubts: identity uncertain; authorship debated"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "The test: Ho Lu (Helü) has read the 13 chapters and asks for a test"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "The test: the test on women"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "The test: 180 ladies, two companies, a favourite concubine at the head of each"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "The test: drums, 'Right turn', laughter"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Two heads: unclear orders are the general's fault"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Two heads: clear orders disobeyed are the officers' fault; leaders beheaded"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Two heads: the king watches from a raised pavilion"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Two heads: the king asks that they not be beheaded"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Two heads: some royal commands he cannot accept"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Two heads: the women drill with perfect accuracy, in silence"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Doubts: he does not appear in some early accounts"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Doubts: the Tso Chuan (Zuo Commentary), greatest contemporary record, never mentions him"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Doubts: Ye Shi (Yeh Shui-hsin) called the women story preposterous"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Doubts: Ye Shi of the Song dynasty, 1151–1223 (Giles's note 17)"
+    },
+    {
+      "title": "The Art of War, by Sun Tzŭ, translated with introduction and notes by Lionel Giles (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "Doubts: many scholars skeptical as to the existence of the man at all"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "The bamboo slips: date uncertain; late Spring and Autumn or Warring States; older teachings edited over time"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "The bamboo slips: Yinqueshan, 1972, Western Han tomb, thousands of slips"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "The bamboo slips: late 2nd century BCE, version close to today's"
+    },
+    {
+      "title": "The Art of War by Sun Tzu, translated by Lionel Giles",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Tzu/artwar.html",
+      "accessed": "2026-12-17",
+      "supports": "Without fighting: whole and intact best"
+    },
+    {
+      "title": "The Art of War by Sun Tzu, translated by Lionel Giles",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Tzu/artwar.html",
+      "accessed": "2026-12-17",
+      "supports": "Without fighting: fighting and conquering in all battles is not supreme excellence"
+    },
+    {
+      "title": "The Art of War by Sun Tzu, translated by Lionel Giles",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Tzu/artwar.html",
+      "accessed": "2026-12-17",
+      "supports": "Without fighting: besieging walled cities is the worst policy"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Without fighting: Lionel Giles's 1910 translation"
+    },
+    {
+      "title": "The Art of War by Sun Tzu, translated by Lionel Giles",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Tzu/artwar.html",
+      "accessed": "2026-12-17",
+      "supports": "Count first: war is a matter of life and death"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Count first: compare yourself with the enemy before fighting"
+    },
+    {
+      "title": "The Art of War by Sun Tzu, translated by Lionel Giles",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Tzu/artwar.html",
+      "accessed": "2026-12-17",
+      "supports": "Count first: prolonged warfare never benefited a country"
+    },
+    {
+      "title": "The Art of War by Sun Tzu, translated by Lionel Giles",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Tzu/artwar.html",
+      "accessed": "2026-12-17",
+      "supports": "Count first: know the enemy and know yourself"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Long life: Cao Cao's edition and commentary"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Long life: Seven Military Classics in the Song dynasty"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Long life: Amiot's French translation, 1772"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "Long life: Mao Zedong studied it"
+    },
+    {
+      "title": "The Art of War by Sun Tzu (Lionel Giles translation, Project Gutenberg)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+      "accessed": "2026-12-17",
+      "supports": "The test: Sun Tzu replied 'You may'; the answer about women was again affirmative"
+    },
+    {
+      "title": "The Art of War (treatise by Sunzi)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Art-of-War-by-Sunzi",
+      "accessed": "2026-12-17",
+      "supports": "The bamboo slips: traditional accounts tie the work to the late Spring and Autumn period (770-476 BCE)"
+    },
+    {
+      "title": "Laozi",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/laozi/",
+      "accessed": "2026-12-17",
+      "supports": "Related (Tao Te Ching): the Guodian tomb slips, found 1993, remain the oldest extant Laozi texts"
+    },
+    {
+      "title": "Laozi",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/laozi/",
+      "accessed": "2026-12-17",
+      "supports": "Related (Tao Te Ching): the Guodian tomb slips, found 1993, remain the oldest extant Laozi texts"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000335.jpg",
+    "render": "original",
+    "description": "The opening of Sun Tzu’s biography in a Song-dynasty edition of the Eleven Commentaries to The Art of War, from the Shaoxi reign, around 1190–1194, according to the Wikimedia Commons record. Read from the page: it tells the drill story, the 180 palace women, the king’s two favourites as captains, and the women laughing.",
+    "creator": "Unknown maker (Song dynasty); text attributed to Sunzi, with Sima Qian’s biography",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Eleven_Commentaries_to_The_Art_of_War_by_Sunzi_WDL11410.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Eleven_Commentaries_to_The_Art_of_War_by_Sunzi_WDL11410.jpg",
+    "license": "Public domain (PD-Art, PD-old-100; World Digital Library scan)",
+    "credit": "National Central Library, via the World Digital Library (item 11410) and Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "None; kept at the 1141 × 1024 px offered on Commons.",
+    "restrictions": null,
+    "sha256": "e62a093ad73469838cffa4fcba0195b9a618903633c807bc75ce86f6abfc173c",
+    "width": 1141,
+    "height": 1024,
+    "bytes": 200598
+  },
+  "drawing": {
+    "file": "MD000335-drawing.svg",
+    "description": "Two armies drawn as blocks of short strokes face each other across an empty field: on the left the spears stand upright; on the right they lie flat, laid down, with no clash between. Labelled WITHOUT FIGHTING."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

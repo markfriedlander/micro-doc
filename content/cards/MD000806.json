@@ -1,0 +1,303 @@
+{
+  "id": "MD000806",
+  "subject": {
+    "title": "Jean-Jacques Rousseau — The Social Contract",
+    "canon_ref": "canon.txt:115"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1762",
+    "kind": "published",
+    "start": 1762,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Rousseau’s own city burned The Social Contract.",
+  "turn": "He said that city had been his model.",
+  "body": "“Man is born free; and everywhere he is in chains.” It sounds like a call to break them. But Rousseau asks, a few lines on, what could make the chains legitimate. His answer: only laws the people make for themselves. Obeying those, each person “may still obey himself alone.”",
+  "story": [
+    {
+      "label": "One free day",
+      "text": "Rousseau meant that literally. The people had to approve every law in person, and nobody could be elected to do it for them.\n\nThe English think they’re free, he wrote, but the nation is free only while it elects Parliament. Once that’s done, “slavery overtakes it, and it is nothing.” He admitted that he couldn’t see his way working any longer, unless the city was very small."
+    },
+    {
+      "label": "Forced to be free",
+      "text": "What if you vote against a law, and lose? You were mistaken about the common good, Rousseau says, if the majority still seeks it.\n\nSomeone else wants a citizen’s rights without the duties. He’ll be made to obey: he “will be forced to be free.” His reason: a law binding everyone keeps you from being at anyone’s mercy.\n\nScholars still argue whether his system guards liberty or threatens it."
+    },
+    {
+      "label": "His model",
+      "text": "Geneva was very small, and its citizens’ assembly was sovereign in name. In practice a few families ruled through a small council.\n\nIn June 1762 the council had the book burned as reckless, scandalous and impious, tending to destroy Christianity and all governments. What he wasn’t forgiven, Rousseau wrote, was taking Geneva’s constitution as his model and showing it under attack. The next year he gave up his citizenship.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000806-b3.jpg",
+        "description": "The title page of a copy dated 1762. Under his name Rousseau signs himself “Citoyen de Geneve,” citizen of Geneva.",
+        "creator": "Jean-Jacques Rousseau (author); published under the imprint of Marc Michel Rey, Amsterdam",
+        "source_page": "https://archive.org/details/ducontractsocia00rous",
+        "file_url": "https://archive.org/download/ducontractsocia00rous/page/title.jpg",
+        "license": "Public domain",
+        "credit": "Thomas Fisher Rare Book Library, University of Toronto, via Internet Archive; public domain (1762)",
+        "accessed": "2026-12-29",
+        "modifications": "Downscaled from 1395 × 2477 to 1600 px on the long edge with sips; no crop.",
+        "restrictions": null,
+        "sha256": "1674cd93727954f84719d68a36f4c5c49a696a8e891594f5859579343d5a06b9",
+        "width": 901,
+        "height": 1600,
+        "bytes": 360730
+      }
+    }
+  ],
+  "closing": "Are you free under a law you voted against?",
+  "related": [
+    {
+      "id": "MD000368",
+      "why": "The rival bargain: give up your power to one ruler, and be safe."
+    },
+    {
+      "id": "MD000493",
+      "why": "The same man, putting himself on trial."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Social Contract, in English",
+      "url": "https://www.gutenberg.org/ebooks/46333"
+    },
+    {
+      "kind": "read",
+      "title": "Rousseau’s ideas, and the arguments about them",
+      "url": "https://plato.stanford.edu/entries/rousseau/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "Body: the opening"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "Body: what could make it legitimate"
+    },
+    {
+      "title": "Jean Jacques Rousseau, by Christopher Bertram",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the chains made legitimate"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "Body: the answer sought"
+    },
+    {
+      "title": "Jean Jacques Rousseau, by Christopher Bertram",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "accessed": "2026-12-29",
+      "supports": "Body: laws the people make themselves"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "One free day: every law in person"
+    },
+    {
+      "title": "Jean Jacques Rousseau, by Christopher Bertram",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "accessed": "2026-12-29",
+      "supports": "One free day: no elected lawmakers"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "One free day: the English"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "One free day: only a small city"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "Forced to be free: outvoted"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "Forced to be free: the condition on being outvoted"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "Forced to be free: the phrase"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "Forced to be free: who the phrase is about"
+    },
+    {
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau, translated by G. D. H. Cole",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt",
+      "accessed": "2026-12-29",
+      "supports": "Forced to be free: his reason"
+    },
+    {
+      "title": "Jean Jacques Rousseau, by Christopher Bertram",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "accessed": "2026-12-29",
+      "supports": "Forced to be free: what the reason means"
+    },
+    {
+      "title": "Jean-Jacques Rousseau",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/rousseau/",
+      "accessed": "2026-12-29",
+      "supports": "Forced to be free: still argued over"
+    },
+    {
+      "title": "Jean Jacques Rousseau, by Christopher Bertram",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "accessed": "2026-12-29",
+      "supports": "His model: a small state, sovereign in name"
+    },
+    {
+      "title": "Founding and Re-Founding: A Problem in Rousseau’s Political Thought and Action, by Mark J. Hill (DPhil thesis, 2015)",
+      "publisher": "University of Oxford",
+      "url": "https://ora.ox.ac.uk/objects/uuid:b41e1417-05c9-4c46-bcad-f0f0bdc83dde/files/m2591f10e5633b1eec1d89bf7433531cf",
+      "accessed": "2026-12-29",
+      "supports": "His model: the small council and its families"
+    },
+    {
+      "title": "The Confessions of Jean-Jacques Rousseau, Book XII",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt",
+      "accessed": "2026-12-29",
+      "supports": "Headline, His model: burned in Geneva, June 1762"
+    },
+    {
+      "title": "Lettres écrites de la montagne (Letters Written from the Mountain, 1764), by Jean-Jacques Rousseau (in French, PDF)",
+      "publisher": "Rousseau Online, Geneva",
+      "url": "https://www.rousseauonline.ch/pdf/rousseauonline-0028.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline, His model: The Social Contract burned at Geneva"
+    },
+    {
+      "title": "Lettres écrites de la montagne (Letters Written from the Mountain, 1764), by Jean-Jacques Rousseau (in French, PDF)",
+      "publisher": "Rousseau Online, Geneva",
+      "url": "https://www.rousseauonline.ch/pdf/rousseauonline-0028.pdf",
+      "accessed": "2026-12-29",
+      "supports": "His model: the charge in full"
+    },
+    {
+      "title": "Lettres écrites de la montagne (Letters Written from the Mountain, 1764), by Jean-Jacques Rousseau (in French, PDF)",
+      "publisher": "Rousseau Online, Geneva",
+      "url": "https://www.rousseauonline.ch/pdf/rousseauonline-0028.pdf",
+      "accessed": "2026-12-29",
+      "supports": "His model: the council condemned it"
+    },
+    {
+      "title": "Jean Jacques Rousseau, by Christopher Bertram",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "accessed": "2026-12-29",
+      "supports": "His model: condemned in Geneva, the religious half of the charge"
+    },
+    {
+      "title": "Lettres écrites de la montagne (Letters Written from the Mountain, 1764), by Jean-Jacques Rousseau (in French, PDF)",
+      "publisher": "Rousseau Online, Geneva",
+      "url": "https://www.rousseauonline.ch/pdf/rousseauonline-0028.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn, His model: Geneva as the model"
+    },
+    {
+      "title": "Lettres écrites de la montagne (Letters Written from the Mountain, 1764), by Jean-Jacques Rousseau (in French, PDF)",
+      "publisher": "Rousseau Online, Geneva",
+      "url": "https://www.rousseauonline.ch/pdf/rousseauonline-0028.pdf",
+      "accessed": "2026-12-29",
+      "supports": "His model: what he said he wasn’t forgiven"
+    },
+    {
+      "title": "Jean Jacques Rousseau, by Christopher Bertram",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "accessed": "2026-12-29",
+      "supports": "His model: citizenship given up"
+    },
+    {
+      "title": "Du contract social; ou Principes du droit politique (catalogue record, 1762 copy)",
+      "publisher": "Eton College Collections",
+      "url": "https://catalogue.etoncollege.com/B46704",
+      "accessed": "2026-12-29",
+      "supports": "Date; His model, picture: title page of 1762"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000806.jpg",
+    "render": "original",
+    "description": "Rousseau in a fur cap and fur-trimmed coat, looking out of the dark at the viewer. Allan Ramsay painted him in 1766, when he had found refuge in Britain.",
+    "creator": "Allan Ramsay",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Jean-Jacques_Rousseau_(1712_-_1778)_-_Google_Art_Project.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Allan_Ramsay_-_Jean-Jacques_Rousseau_%281712_-_1778%29_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "credit": "Allan Ramsay, 1766; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 2907 × 3551 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "7a0176eb9562550b36209ac4266643ae8c40ddb0519c0382bbaa7b04157ac9cb",
+    "width": 1637,
+    "height": 2000,
+    "bytes": 806815
+  },
+  "drawing": {
+    "file": "MD000806-drawing.svg",
+    "description": "Eight people stand in a ring, joined to each other by chains. In the middle is a sheet of writing: the law they made. Label: A LAW OF THEIR OWN. Schematic."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

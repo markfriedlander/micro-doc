@@ -1,0 +1,343 @@
+{
+  "id": "MD000476",
+  "subject": {
+    "title": "Pascal – Pensées",
+    "canon_ref": "canon.txt:389"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1670",
+    "kind": "published",
+    "start": 1670,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Pascal died leaving his great book in bundles of notes.",
+  "turn": "He was arguing for a faith he believed no argument could give.",
+  "body": "Blaise Pascal spent his last years drafting a defence of Christianity and died in 1662 with it unfinished. His Port-Royal circle published an incomplete *Pensées* in 1670. The notes number some 800 to 1,000, among them the wager, the thinking reed and the heart that has its reasons.",
+  "story": [
+    {
+      "label": "The bundles",
+      "text": "Pascal had sorted many of his notes into bundles with tentative titles. He left no settled plan, and scholars disagree on whether the bundles show his order.\n\nThe first edition, in 1670, was incomplete and screened to avoid offending the government. Editors have never agreed on an order since: Brunschvicg’s of 1897 became standard, then Lafuma’s of 1951, then Sellier’s of 1976. Whether Pascal endorsed every note is unclear."
+    },
+    {
+      "label": "The wager",
+      "text": "A famous note makes a bet. “Let us weigh the gain and the loss in wagering that God is,” Pascal writes. “If you gain, you gain all; if you lose, you lose nothing.”\n\nPascal had studied [the mathematics of gambling](MD000225). But the Stanford Encyclopedia reads the wager as written from inside belief: it shows only that a believer’s bet is not unreasonable. For Pascal, it could not create faith."
+    },
+    {
+      "label": "Fire",
+      "text": "His own certainty came another way. On 23 November 1654, from about half past ten at night until half past twelve, Pascal lived through what biographers call his “night of fire.” He wrote it down beneath the word FEU, fire: “God of Abraham, God of Isaac, God of Jacob, not of the philosophers and scholars.”\n\nHe kept the page sewn into his jacket. No one knew until after his death.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000476-b3.jpg",
+        "description": "Pascal’s Memorial of 23 November 1654, in his own hand, as reproduced in facsimile (reduced) in Léon Brunschvicg’s edition of his works.",
+        "creator": "Blaise Pascal (manuscript); facsimile plate from Brunschvicg’s edition of the Œuvres; scan uploaded by Commons user - Luc -",
+        "source_page": "https://commons.wikimedia.org/wiki/File:M%C3%A9morial_de_Pascal_autographe_(Brunschwicg).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/M%C3%A9morial_de_Pascal_autographe_%28Brunschwicg%29.jpg",
+        "license": "Public domain (per Wikimedia Commons)",
+        "credit": "Pascal’s Memorial, facsimile from Brunschvicg’s edition of Pascal’s works, via Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "None; kept at the original 658×1023 (small source).",
+        "restrictions": null,
+        "sha256": "5893ef93143ad955a11218dd7eac7f908affc386a31faf41296a7da342e4ada5",
+        "width": 658,
+        "height": 1023,
+        "bytes": 106050
+      }
+    }
+  ],
+  "meaning": "The Stanford Encyclopedia suspects an inherent contradiction in the project: an argument, built from reasons, for a faith Pascal held reason could not give. Fragments suit such an author, who wrote: “The heart has its reasons, which reason does not know.”",
+  "closing": "If reason cannot give faith, what is an argument for it good for?",
+  "related": [
+    {
+      "id": "MD000225",
+      "why": "Pascal’s own work on the mathematics of chance, the logic the wager borrows."
+    },
+    {
+      "id": "MD000353",
+      "why": "The Internet Encyclopedia of Philosophy places Pascal in a line of personal, Christian writing that arguably runs from Augustine."
+    },
+    {
+      "id": "MD000487",
+      "why": "The same line, the Internet Encyclopedia of Philosophy suggests, runs on from Pascal to Kierkegaard."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Blaise Pascal (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/pascal/"
+    },
+    {
+      "kind": "read",
+      "title": "Read the Pensées in English (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/18269/18269-h/18269-h.htm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The bundles: notes in bundles with tentative titles; one side of the disagreement: they show no order"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "The bundles: no order within or between bundles, on this view; editors never agreed"
+    },
+    {
+      "title": "Les premières liasses des Pensées: architecture et signification",
+      "publisher": "Laurent Thirouin, XVIIe siècle (1992), via HAL-SHS",
+      "url": "https://halshs.archives-ouvertes.fr/halshs-00295168v1/file/premieres_liasses_classees.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The bundles: the other side of the disagreement: the arrangement editors now print is Pascal’s own"
+    },
+    {
+      "title": "Les premières liasses des Pensées: architecture et signification",
+      "publisher": "Laurent Thirouin, XVIIe siècle (1992), via HAL-SHS",
+      "url": "https://halshs.archives-ouvertes.fr/halshs-00295168v1/file/premieres_liasses_classees.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The bundles: no settled plan; the bundles cannot tell us which he preferred"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "The bundles: unclear whether Pascal endorsed every note"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "Body: notes drafted in his last years for a book defending the faith"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "Body: died 1662"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "Turn and Meaning: faith cannot be acquired by reason; a gift from God"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: suspicion of an inherent contradiction in the project"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "The wager: one of the most famous notes"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "The wager: written from the perspective of a believer"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "The wager and Related: he had studied the mathematics of gambling"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "The wager: shows only that a believer’s wager is not unreasonable"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "The wager: for Pascal, faith cannot be communicated or self-induced by wagering"
+    },
+    {
+      "title": "Blaise Pascal",
+      "publisher": "Stanford Encyclopedia of Philosophy (Desmond Clarke and William Wood)",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "accessed": "2026-12-19",
+      "supports": "The wager: could not persuade an unbeliever"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Body: posthumous, unfinished notes for an apologia"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the manuscripts went to Arnauld and fellow Jansenists"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Body and The bundles: Port-Royal edition 1670, incomplete and screened"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "The bundles: Brunschvicg 1897, Lafuma 1951, Sellier 1976"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "The bundles: Sellier 1976"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Fire: 23 November 1654, 10:30 pm to 12:30 am"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Fire: what biographers call the night of fire"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Fire: the word FEU at the top of the page"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Fire: the opening lines, in translation"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Fire: sewn into his jacket"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Fire: no one knew until after his death"
+    },
+    {
+      "title": "Blaise Pascal (1623–1662)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/",
+      "accessed": "2026-12-19",
+      "supports": "Related: a line of Christian existentialist writers from Augustine to Kierkegaard"
+    },
+    {
+      "title": "Pensées",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Pensees",
+      "accessed": "2026-12-19",
+      "supports": "Body: some 800 to 1,000 notes and fragments"
+    },
+    {
+      "title": "Pensées",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Pensees",
+      "accessed": "2026-12-19",
+      "supports": "Body: unfinished at his death"
+    },
+    {
+      "title": "Pascal’s Pensées (W. F. Trotter’s translation)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/18269/18269-h/18269-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "The wager: the wager’s words"
+    },
+    {
+      "title": "Pascal’s Pensées (W. F. Trotter’s translation)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/18269/18269-h/18269-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Meaning and Body: the heart has its reasons"
+    },
+    {
+      "title": "Pascal’s Pensées (W. F. Trotter’s translation)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/18269/18269-h/18269-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body: the thinking reed"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000476.jpg",
+    "render": "original",
+    "description": "Title page of an early copy of the Port-Royal edition of the Pensées (Paris: Guillaume Desprez), its title page dated 1669: thoughts “found after his death among his papers.” Bibliothèque nationale de France copy.",
+    "creator": "Blaise Pascal (author); Guillaume Desprez (publisher); scan by the Bibliothèque nationale de France (Gallica)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pens%C3%A9es_de_M._Pascal_sur_la_religion,_et_sur_quelques_autres_sujets,_1669.djvu",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Pens%C3%A9es_de_M._Pascal_sur_la_religion%2C_et_sur_quelques_autres_sujets%2C_1669.djvu/page9-500px-Pens%C3%A9es_de_M._Pascal_sur_la_religion%2C_et_sur_quelques_autres_sujets%2C_1669.djvu.jpg",
+    "license": "Public domain (per Wikimedia Commons)",
+    "credit": "Pensées de M. Pascal, Paris, Desprez; Bibliothèque nationale de France (Gallica), via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Wikimedia’s 500 px render of page 9 of the DjVu scan. The scan’s pages are about 884 px wide; Wikimedia’s next render size (960 px) is wider than the scan itself, so the 500 px file is kept. No crop; the BnF stamps and Gallica credit line are part of the scan.",
+    "restrictions": null,
+    "sha256": "df5282f3dba54040e5d140ee9de211ddc43cce67fc6e408676265e29eed8c65b",
+    "width": 500,
+    "height": 942,
+    "bytes": 98745
+  },
+  "drawing": {
+    "file": "MD000476-drawing.svg",
+    "description": "Paper slips hanging from a string in small bundles, with loose slips scattered below, unsorted. Labelled IN PIECES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

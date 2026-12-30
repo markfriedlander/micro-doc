@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="104" cy="66" rx="86" ry="22"/>
+    <circle cx="30" cy="66" r="4.500" fill="currentColor"/>
+    <path d="M55.500 40.500A36 36 0 0 1 65 59M65 73A36 36 0 0 1 55.500 91.500" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M74 27A59 59 0 0 1 88.500 60M88.500 72A59 59 0 0 1 74 105" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="66" cy="66" r="5"/>
+    <circle cx="89" cy="66" r="3.500"/>
+    <path d="M81 69l16-6" stroke-width="1"/>
+    <circle cx="152" cy="47.700" r="2.800" fill="currentColor"/>
+    <path d="M157 46l13 0M157 49.500l13 4" stroke-width="1"/>
+    <path d="M125 41l-6 3.400 6 4" stroke-width="1.200"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PULLED OFF TIME</text>
+</svg>

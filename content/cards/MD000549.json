@@ -1,0 +1,273 @@
+{
+  "id": "MD000549",
+  "subject": {
+    "title": "Carl Linnaeus – Binomial Nomenclature",
+    "canon_ref": "canon.txt:181 Carl Linnaeus – Binomial Nomenclature"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1753",
+    "kind": "published",
+    "start": 1753,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The tomato’s Latin name was once nine words long.",
+  "turn": "The two-word kind may owe something to cows.",
+  "body": "Before 1753, the scientific names of species were often whole descriptions in Latin. Then Carl Linnaeus gave every plant in his great catalogue a short one: its genus, plus a single word. The tomato became *Solanum lycopersicum*. Living things, *Homo sapiens* included, are still named his way.",
+  "story": [
+    {
+      "label": "Nine words",
+      "text": "*Solanum caule inermi herbaceo, foliis pinnatis incisis, racemis simplicibus.* Roughly: a nightshade with a soft stem and no prickles, feather-like leaves cut at the edges, and simple flower clusters.\n\nTo Linnaeus this long phrase was the true name, because it told a plant apart from its relatives. On his page the potato sits just above the tomato. Its leaves are feather-like too, but their edges are uncut."
+    },
+    {
+      "label": "What cows will eat",
+      "text": "The work began in 1747–48. Linnaeus had his students feed Swedish plants to cows, goats, sheep, horses and pigs. A 1 meant eaten; a 0 meant refused. The results, published in December 1749, covered 643 species and 2,325 tests.\n\nDown the side ran the plants, many in just two words. It was one of the first places he tried such names.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000549-b2.jpg",
+        "description": "The start of the 1749 results table. Plant names run down the left; the columns are cows, goats, sheep, horses and pigs. A 1 means eaten, a 0 refused, a dash no entry.",
+        "creator": "Carl Linnaeus, Pan Svecicus (1749); reproduced in Carlsson, Björkman & Rydin (2024)",
+        "source_page": "https://www.diva-portal.org/smash/get/diva2:1908385/FULLTEXT01.pdf",
+        "file_url": "https://www.diva-portal.org/smash/get/diva2:1908385/FULLTEXT01.pdf",
+        "license": "CC BY 4.0 (article); the 1749 page itself is public domain",
+        "credit": "Linnaeus, Pan Svecicus (1749), from Carlsson, Björkman & Rydin (2024), CC BY 4.0",
+        "accessed": "2026-12-21",
+        "modifications": "Figure 2 extracted from the article PDF and cropped to the top of the left-hand page.",
+        "restrictions": "Attribution required (CC BY 4.0).",
+        "sha256": "1053680212979cd6a0a230edc196b67e98588aea1f4e9102211ce67df835f37b",
+        "width": 1610,
+        "height": 1330,
+        "bytes": 474706
+      }
+    },
+    {
+      "label": "In the margin",
+      "text": "Linnaeus never explained how the short names came about. The botanist William Stearn could only surmise: they began humbly, as an aid for students, easy to index and remember, saving paper, time and mental effort.\n\nIn 1753 his *Species Plantarum* gave one to each of some 5,900 plants. They went in the margin, in small italics. The long phrases kept the main column."
+    },
+    {
+      "label": "The nickname wins",
+      "text": "The long names were obsolete almost within his own lifetime, Stearn writes. The notes in the margin became the names.\n\nIn 1758 Linnaeus gave two-word names to the animals as well, and we became *Homo sapiens*. Scientists still use those two books, the Linnean Society says, as the basis for naming plants and animals."
+    }
+  ],
+  "meaning": "The long name tried to describe a plant. The short one only had to point to it, and could leave the describing to the rest of the page. One way to read the story: a name works best when it doesn’t try to say everything.",
+  "closing": "Whose nickname tells you more than their full name does?",
+  "related": [
+    {
+      "id": "MD000157",
+      "why": "Before Linnaeus sorted the animals, Aristotle was asking fishermen about them."
+    },
+    {
+      "id": "MD000014",
+      "why": "A century later, Darwin asked how all those named species came to be."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Carl Linnaeus",
+      "publisher": "Natural History Museum, London (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/asset/carl-linnaeus/DAE1unSgvlIREw",
+      "accessed": "2026-12-21",
+      "supports": "Headline, body, Nine words: the tomato’s long and short names"
+    },
+    {
+      "title": "Carl Linnaeus",
+      "publisher": "Natural History Museum, London (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/asset/carl-linnaeus/DAE1unSgvlIREw",
+      "accessed": "2026-12-21",
+      "supports": "Body: long names before"
+    },
+    {
+      "title": "Carl Linnaeus",
+      "publisher": "Natural History Museum, London (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/asset/carl-linnaeus/DAE1unSgvlIREw",
+      "accessed": "2026-12-21",
+      "supports": "Body and In the margin: 1753"
+    },
+    {
+      "title": "Carl Linnaeus",
+      "publisher": "Natural History Museum, London (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/asset/carl-linnaeus/DAE1unSgvlIREw",
+      "accessed": "2026-12-21",
+      "supports": "Body and The nickname wins: still the standard"
+    },
+    {
+      "title": "Carl Linnaeus",
+      "publisher": "Natural History Museum, London (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/asset/carl-linnaeus/DAE1unSgvlIREw",
+      "accessed": "2026-12-21",
+      "supports": "The nickname wins: animals in 1758"
+    },
+    {
+      "title": "Are cows pickier than goats? Linnaeus’s innovative large-scale feeding experiment",
+      "publisher": "Biological Journal of the Linnean Society (open copy, DiVA)",
+      "url": "https://www.diva-portal.org/smash/get/diva2:1908385/FULLTEXT01.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Turn and What cows will eat: students and dates (Stearn gives a much smaller number of students, so the card gives none)"
+    },
+    {
+      "title": "Are cows pickier than goats? Linnaeus’s innovative large-scale feeding experiment",
+      "publisher": "Biological Journal of the Linnean Society (open copy, DiVA)",
+      "url": "https://www.diva-portal.org/smash/get/diva2:1908385/FULLTEXT01.pdf",
+      "accessed": "2026-12-21",
+      "supports": "What cows will eat: scale and animals"
+    },
+    {
+      "title": "Are cows pickier than goats? Linnaeus’s innovative large-scale feeding experiment",
+      "publisher": "Biological Journal of the Linnean Society (open copy, DiVA)",
+      "url": "https://www.diva-portal.org/smash/get/diva2:1908385/FULLTEXT01.pdf",
+      "accessed": "2026-12-21",
+      "supports": "What cows will eat: 1 and 0"
+    },
+    {
+      "title": "Are cows pickier than goats? Linnaeus’s innovative large-scale feeding experiment",
+      "publisher": "Biological Journal of the Linnean Society (open copy, DiVA)",
+      "url": "https://www.diva-portal.org/smash/get/diva2:1908385/FULLTEXT01.pdf",
+      "accessed": "2026-12-21",
+      "supports": "What cows will eat: published in December 1749"
+    },
+    {
+      "title": "Are cows pickier than goats? Linnaeus’s innovative large-scale feeding experiment",
+      "publisher": "Biological Journal of the Linnean Society (open copy, DiVA)",
+      "url": "https://www.diva-portal.org/smash/get/diva2:1908385/FULLTEXT01.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Turn and What cows will eat: early two-word names"
+    },
+    {
+      "title": "Are cows pickier than goats? Linnaeus’s innovative large-scale feeding experiment",
+      "publisher": "Biological Journal of the Linnean Society (open copy, DiVA)",
+      "url": "https://www.diva-portal.org/smash/get/diva2:1908385/FULLTEXT01.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Picture: the table"
+    },
+    {
+      "title": "The Background of Linnaeus’s Contributions to the Nomenclature and Methods of Systematic Biology (W. T. Stearn, Systematic Zoology, 1959)",
+      "publisher": "Systematic Zoology (scan; its text layer runs some words together)",
+      "url": "https://groups.google.com/group/indiantreepix/attach/3edfd44ffae12d65/STEARN%201959%20LECT%20OF%20HOMO%20SAPIENS%20small.pdf?part=0.1",
+      "accessed": "2026-12-21",
+      "supports": "In the margin: a surmise, since Linnaeus left no statement"
+    },
+    {
+      "title": "The Background of Linnaeus’s Contributions to the Nomenclature and Methods of Systematic Biology (W. T. Stearn, Systematic Zoology, 1959)",
+      "publisher": "Systematic Zoology (scan; its text layer runs some words together)",
+      "url": "https://groups.google.com/group/indiantreepix/attach/3edfd44ffae12d65/STEARN%201959%20LECT%20OF%20HOMO%20SAPIENS%20small.pdf?part=0.1",
+      "accessed": "2026-12-21",
+      "supports": "In the margin: begun humbly, for students"
+    },
+    {
+      "title": "The Background of Linnaeus’s Contributions to the Nomenclature and Methods of Systematic Biology (W. T. Stearn, Systematic Zoology, 1959)",
+      "publisher": "Systematic Zoology (scan; its text layer runs some words together)",
+      "url": "https://groups.google.com/group/indiantreepix/attach/3edfd44ffae12d65/STEARN%201959%20LECT%20OF%20HOMO%20SAPIENS%20small.pdf?part=0.1",
+      "accessed": "2026-12-21",
+      "supports": "In the margin: easy to index and remember, saving paper, time and mental effort"
+    },
+    {
+      "title": "The Background of Linnaeus’s Contributions to the Nomenclature and Methods of Systematic Biology (W. T. Stearn, Systematic Zoology, 1959)",
+      "publisher": "Systematic Zoology (scan; its text layer runs some words together)",
+      "url": "https://groups.google.com/group/indiantreepix/attach/3edfd44ffae12d65/STEARN%201959%20LECT%20OF%20HOMO%20SAPIENS%20small.pdf?part=0.1",
+      "accessed": "2026-12-21",
+      "supports": "In the margin: about 5,900 species in 1753"
+    },
+    {
+      "title": "The Background of Linnaeus’s Contributions to the Nomenclature and Methods of Systematic Biology (W. T. Stearn, Systematic Zoology, 1959)",
+      "publisher": "Systematic Zoology (scan; its text layer runs some words together)",
+      "url": "https://groups.google.com/group/indiantreepix/attach/3edfd44ffae12d65/STEARN%201959%20LECT%20OF%20HOMO%20SAPIENS%20small.pdf?part=0.1",
+      "accessed": "2026-12-21",
+      "supports": "In the margin: where the short name stood (his example is from the 1758 animal book, laid out the same way)"
+    },
+    {
+      "title": "The Background of Linnaeus’s Contributions to the Nomenclature and Methods of Systematic Biology (W. T. Stearn, Systematic Zoology, 1959)",
+      "publisher": "Systematic Zoology (scan; its text layer runs some words together)",
+      "url": "https://groups.google.com/group/indiantreepix/attach/3edfd44ffae12d65/STEARN%201959%20LECT%20OF%20HOMO%20SAPIENS%20small.pdf?part=0.1",
+      "accessed": "2026-12-21",
+      "supports": "Nine words: the long phrase was the true name, telling a plant from its relatives"
+    },
+    {
+      "title": "The Background of Linnaeus’s Contributions to the Nomenclature and Methods of Systematic Biology (W. T. Stearn, Systematic Zoology, 1959)",
+      "publisher": "Systematic Zoology (scan; its text layer runs some words together)",
+      "url": "https://groups.google.com/group/indiantreepix/attach/3edfd44ffae12d65/STEARN%201959%20LECT%20OF%20HOMO%20SAPIENS%20small.pdf?part=0.1",
+      "accessed": "2026-12-21",
+      "supports": "The nickname wins and meaning: short names designate, long ones define"
+    },
+    {
+      "title": "The Background of Linnaeus’s Contributions to the Nomenclature and Methods of Systematic Biology (W. T. Stearn, Systematic Zoology, 1959)",
+      "publisher": "Systematic Zoology (scan; its text layer runs some words together)",
+      "url": "https://groups.google.com/group/indiantreepix/attach/3edfd44ffae12d65/STEARN%201959%20LECT%20OF%20HOMO%20SAPIENS%20small.pdf?part=0.1",
+      "accessed": "2026-12-21",
+      "supports": "The nickname wins: the long names fell out of use"
+    },
+    {
+      "title": "His career and legacy",
+      "publisher": "The Linnean Society",
+      "url": "https://www.linnean.org/learning/who-was-linnaeus/career-and-legacy",
+      "accessed": "2026-12-21",
+      "supports": "Body and The nickname wins: Homo sapiens"
+    },
+    {
+      "title": "His career and legacy",
+      "publisher": "The Linnean Society",
+      "url": "https://www.linnean.org/learning/who-was-linnaeus/career-and-legacy",
+      "accessed": "2026-12-21",
+      "supports": "Body: a genus and one more word"
+    },
+    {
+      "title": "His career and legacy",
+      "publisher": "The Linnean Society",
+      "url": "https://www.linnean.org/learning/who-was-linnaeus/career-and-legacy",
+      "accessed": "2026-12-21",
+      "supports": "The nickname wins: the two books still in use"
+    },
+    {
+      "title": "Species Plantarum, Sections IV–V (Carl Linnaeus, 1753)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/27049/pg27049.txt",
+      "accessed": "2026-12-21",
+      "supports": "Nine words: the potato’s phrase, just above the tomato’s"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Are cows pickier than goats? (Uppsala University)",
+      "url": "https://www.uu.se/en/news/2024/2024-09-20-are-cows-pickier-than-goats"
+    },
+    {
+      "kind": "read",
+      "title": "Linnaeus: his career and legacy (The Linnean Society)",
+      "url": "https://www.linnean.org/learning/who-was-linnaeus/career-and-legacy"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000549.jpg",
+    "render": "original",
+    "description": "The potato and the tomato in Linnaeus’s Species Plantarum of 1753, page 185. Each has its long Latin phrase in the main column and its short name, tuberosum and Lycopersicum, in the margin.",
+    "creator": "Carl Linnaeus",
+    "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Species_Plantarum,_Tomus_1_-_pp._1%E2%80%93280.djvu&page=197",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Species_Plantarum%2C_Tomus_1_-_pp._1%E2%80%93280.djvu/page197-1280px-Species_Plantarum%2C_Tomus_1_-_pp._1%E2%80%93280.djvu.jpg",
+    "license": "Public domain",
+    "credit": "Carl Linnaeus, Species Plantarum (1753), via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "Page 185 rendered at 1280 px wide by Wikimedia Commons, then cropped to entries 8 and 9.",
+    "restrictions": null,
+    "sha256": "428866b0dff002af2bc6eb68c51e1fe7d881d6991f7a89a2346a3a52e08cd636",
+    "width": 1240,
+    "height": 660,
+    "bytes": 212665
+  },
+  "drawing": {
+    "file": "MD000549-drawing.svg",
+    "description": "A tomato with two labels tied to its stalk: a long one with nine lines of writing, and a small one with two. Labelled NINE, THEN TWO."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

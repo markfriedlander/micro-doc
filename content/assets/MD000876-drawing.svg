@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 34H56V46H70V58H84V70H98V82H112V94H126V106H140V118H182"/>
+    <path d="M40 12L140 98" stroke-width="1"/>
+    <path d="M56 26V46M84 50V70M112 74V94M140 98V118" stroke-width="1"/>
+    <circle cx="63" cy="14" r="4.500"/>
+    <path d="M63 19C60 26 60 30 59 35L57 40H70L66 30C66 26 65 22 63 19M61 40V46M66 40V46"/>
+    <circle cx="164" cy="86" r="5"/>
+    <path d="M164 91V106M164 106L159 118M164 106L169 118M164 96L156 88M164 96L172 88"/>
+    <path d="M112 30L120 25M112 30V45M120 25V40M130 46V58M130 46L138 41V53" stroke-width="1.200"/>
+  </g>
+  <g fill="currentColor"><ellipse cx="109.500" cy="45.500" rx="2.800" ry="2"/><ellipse cx="117.500" cy="40.500" rx="2.800" ry="2"/><ellipse cx="127.500" cy="58.500" rx="2.800" ry="2"/><ellipse cx="135.500" cy="53.500" rx="2.800" ry="2"/></g>
+  <text x="101" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">NOT A WORD</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- links between the four small boxes -->
+    <path d="M62 42L62 86M70 42L130 86M70 94H130M70 34H130"/>
+    <!-- identical small boxes -->
+    <rect x="54" y="26" width="16" height="16"/><rect x="130" y="26" width="16" height="16"/><rect x="54" y="86" width="16" height="16"/><rect x="130" y="86" width="16" height="16"/>
+    <!-- four different machines -->
+    <path d="M54 34H42M146 34H162M54 94H42M146 94H158"/>
+    <circle cx="30" cy="34" r="12"/>
+    <path d="M170 21l13 22h-25z"/>
+    <path d="M18 82h24v24h-24z"/>
+    <path d="M164 82h12l7 12l-7 12h-12l-6 -12z"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.500">FOUR KINDS OF COMPUTER</text>
+</svg>

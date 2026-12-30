@@ -14,9 +14,53 @@
     "approximate": false,
     "era": "CE"
   },
+  "format": 2,
   "headline": "A portrait about to march",
+  "turn": "What did it lose when it was cut to fit a wall?",
   "body": "In Rembrandt’s *The Night Watch*, a captain gives the order to march and his guardsmen start getting into formation. Light singles out the captain’s hand as he gestures. The group portrait feels like a moment you have walked in on, with the company about to pass you by.",
-  "closing": "Start with the captain’s hand and see where your eye goes.",
+  "story": [
+    {
+      "label": "The cut",
+      "text": "In 1715 the canvas moved to Amsterdam’s town hall, where it didn’t fit between two doors. Strips were cut from all four sides, the widest, with three figures in it, from the left. They have never been found.\n\nRembrandt had set his captain and lieutenant right of centre. Now they stood in the middle. Rijksmuseum director Taco Dibbits thought that deliberate: the cutter “decided they should be in the middle.”",
+      "picture": {
+        "kind": "image",
+        "file": "MD000039-b1.jpg",
+        "description": "A small 17th-century copy, attributed to Gerrit Lundens, of the whole painting. White lines added later mark roughly where it was cut: a wide strip on the left, with two men and a child in it, and thinner ones above and at the right.",
+        "creator": "Attributed to Gerrit Lundens, after Rembrandt; cut lines added by a Wikimedia Commons contributor",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Nachtwacht-kopie-van-voor-1712.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nachtwacht-kopie-van-voor-1712.jpg",
+        "license": "Public domain (Wikimedia Commons)",
+        "credit": "Attributed to Gerrit Lundens, after Rembrandt. National Gallery, London, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Downscaled from 5400x4227 to 2000 px wide with sips; no crop. The white lines are in the Commons file.",
+        "restrictions": null,
+        "sha256": "1b1e72c86f4c7a9acf7b46bda3e132358993447c5b97018096a6638bf05e00be",
+        "width": 2000,
+        "height": 1565,
+        "bytes": 574125
+      }
+    }
+  ],
+  "meaning": "The captain had probably ordered a small copy. From it, in 2021, the Rijksmuseum rebuilt the lost strips and mounted them around the canvas for a time. With them back, Dibbits said, “the troops are beginning to march.”",
+  "closing": "Start with the left edge, and give the company back its room.",
+  "constellations": [
+    {
+      "id": "dutch-golden-age",
+      "name": "The Dutch Golden Age"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Rijksmuseum: The Night Watch with its missing pieces",
+      "url": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again"
+    },
+    {
+      "kind": "read",
+      "title": "National Gallery: the small copy that remembers the whole",
+      "url": "https://www.nationalgallery.org.uk/paintings/gerrit-lundens-after-rembrandt-the-company-of-captain-banning-cocq-the-nightwatch"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
@@ -24,25 +68,92 @@
       "title": "The Night Watch",
       "publisher": "Rijksmuseum",
       "url": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544?tab=data",
-      "supports": "The captain gives an order and the guards form up",
-      "quote": "The captain, dressed in black, is telling his lieutenant to start the company marching. The guardsmen are getting into formation.",
-      "accessed": "2026-11-30"
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover: the captain gives the order and the guards form up"
     },
     {
       "title": "The Night Watch",
       "publisher": "Rijksmuseum",
       "url": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544?tab=data",
-      "supports": "Light picks out the captain's gesture",
-      "quote": "the captain’s gesturing hand",
-      "accessed": "2026-11-30"
+      "accessed": "2026-12-27",
+      "supports": "Cover: light picks out the captain’s hand"
     },
     {
-      "title": "Pride of Place",
-      "publisher": "National Gallery of Art",
-      "url": "https://www.nga.gov/sites/default/files/2025-07/citizens.pdf#page=13",
-      "supports": "Rembrandt's group portrait places the captain in the center",
-      "quote": "Frans Banning Kok is the central figure in Rembrandt’s famous group portrait",
-      "accessed": "2026-11-30"
+      "title": "For the first time in 300 years The Night Watch is complete again",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+      "accessed": "2026-12-27",
+      "supports": "The cut: moved in 1715, too large, so reduced"
+    },
+    {
+      "title": "For the first time in 300 years The Night Watch is complete again",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+      "accessed": "2026-12-27",
+      "supports": "The cut: strips from all four sides, largest from the left, never found"
+    },
+    {
+      "title": "Rembrandt’s huge ‘Night Watch’ gets bigger thanks to AI",
+      "publisher": "Associated Press, via Idaho News",
+      "url": "https://idahonews.com/news/entertainment/rembrandts-huge-night-watch-gets-bigger-thanks-to-ai",
+      "accessed": "2026-12-27",
+      "supports": "Turn, The cut: it didn’t fit the wall between two doors"
+    },
+    {
+      "title": "The Company of Captain Banning Cocq (‘The Nightwatch’), NG289",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/gerrit-lundens-after-rembrandt-the-company-of-captain-banning-cocq-the-nightwatch",
+      "accessed": "2026-12-27",
+      "supports": "The cut, picture: three figures lost"
+    },
+    {
+      "title": "For the first time in 300 years The Night Watch is complete again",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+      "accessed": "2026-12-27",
+      "supports": "The cut: captain and lieutenant originally right of centre"
+    },
+    {
+      "title": "Missing bits of Rembrandt’s The Night Watch are recreated by AI",
+      "publisher": "DutchNews.nl",
+      "url": "https://dutchnews.nl/2021/06/missing-bits-of-rembrandts-the-night-watch-are-recreated-by-ai",
+      "accessed": "2026-12-27",
+      "supports": "The cut: cropping put the action at the centre"
+    },
+    {
+      "title": "Missing bits of Rembrandt’s The Night Watch are recreated by AI",
+      "publisher": "DutchNews.nl",
+      "url": "https://dutchnews.nl/2021/06/missing-bits-of-rembrandts-the-night-watch-are-recreated-by-ai",
+      "accessed": "2026-12-27",
+      "supports": "The cut: director Taco Dibbits on whoever cut it"
+    },
+    {
+      "title": "The Company of Captain Banning Cocq (‘The Nightwatch’), NG289",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/gerrit-lundens-after-rembrandt-the-company-of-captain-banning-cocq-the-nightwatch",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the captain probably commissioned the copy"
+    },
+    {
+      "title": "For the first time in 300 years The Night Watch is complete again",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+      "accessed": "2026-12-27",
+      "supports": "Meaning, picture: the copy, probably by Lundens, was the basis of the reconstruction"
+    },
+    {
+      "title": "For the first time in 300 years The Night Watch is complete again",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: strips mounted around the painting in 2021 for some months"
+    },
+    {
+      "title": "Missing bits of Rembrandt’s The Night Watch are recreated by AI",
+      "publisher": "DutchNews.nl",
+      "url": "https://dutchnews.nl/2021/06/missing-bits-of-rembrandts-the-night-watch-are-recreated-by-ai",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: Dibbits on the painting with its strips back"
     }
   ],
   "experience": [],
@@ -59,27 +170,20 @@
     "accessed": "2026-11-30",
     "modifications": "None",
     "restrictions": null,
-    "notes": null,
     "sha256": "5efe06bbbc6cc6abb093e3528ec86aba411d46fe2ed72f7727a1052a363a6cad",
     "bytes": 314081,
     "width": 1280,
     "height": 1041
   },
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli",
-    "model": "GPT-6"
-  },
-  "status": "approved",
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-12-01",
-    "review": "content/reviews/MD000039.json",
-    "revision_notes": null
-  },
   "drawing": {
     "file": "MD000039-drawing.svg",
     "description": "A captain with a broad hat steps forward, his outstretched hand ringed by light, as guardsmen and slanting pikes gather behind him."
   },
-  "revision": 2
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
 }

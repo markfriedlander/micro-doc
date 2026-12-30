@@ -1,0 +1,350 @@
+{
+  "id": "MD000458",
+  "subject": {
+    "title": "Tiny Habits — BJ Fogg",
+    "canon_ref": "canon.txt:280"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2019",
+    "kind": "published",
+    "start": 2019,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "On a bad morning, BJ Fogg flossed one tooth.",
+  "turn": "Can a moment of feeling good make a habit stick?",
+  "body": "In *Tiny Habits* (2019), the Stanford behavior scientist BJ Fogg says: shrink a new habit until it takes seconds, attach it to something you already do, then celebrate at once. “Emotions create habits,” he writes. One exploratory study links enjoying the behavior itself to bigger habit gains per repetition.",
+  "story": [
+    {
+      "label": "Victory",
+      "text": "Fogg could barely get through each day. A business he had started was failing, and his young nephew had died. He was up at 3 a.m. watching puppy videos.\n\nOne morning he flossed a single tooth, smiled in the mirror and said one word: “Victory!” Something changed, he writes, as if “a warm space had opened up in my chest.” He tried it again that evening."
+    },
+    {
+      "label": "B = MAP",
+      "text": "Fogg’s model, which he dates to 2007, says a behavior happens when three things meet at once: motivation, ability and a prompt. If one is missing, nothing happens.\n\nThe trade-off is the key. A hard behavior needs high motivation; a really easy one doesn’t. So make it easy enough to do whether motivation is high or low. Not floss all your teeth: floss one. Do more if you want.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000458-b2.svg",
+        "description": "A schematic of the trade-off: motivation rises up the side, ease to the right, and a curve sweeps down between them. A hard behavior with low motivation (an open dot) falls below the curve; an easy one with low motivation (a solid dot, with a small prompt above it) sits above it. Labelled EASY ENOUGH."
+      }
+    },
+    {
+      "label": "The recipe",
+      "text": "Each habit is written as a recipe: “After I brush, I will floss one tooth.” The anchor is something reliable in your day; the new behavior is shrunk to under 30 seconds. The author of [Atomic Habits](MD000025) credits Fogg for this pairing.\n\nThen celebrate at once: a fist pump, a “yes!”, anything that makes you feel successful. He calls the feeling Shine; it wires the habit in, he says."
+    },
+    {
+      "label": "Not repetition?",
+      "text": "“Emotions create habits,” Fogg writes. “Not repetition.” A 2018 study starts from the view that habits grow by repetition in a stable context. Tracking flossing and vitamin C habits in 118 people, it linked liking the behavior itself to bigger habit gains per repetition, though without proof of cause.\n\nA 2022 trial of 154 adults found Tiny Habits groups’ gratitude rose more than a control group’s, though many quit."
+    }
+  ],
+  "meaning": "Fogg’s sturdiest idea may be the smallness: a habit so easy that motivation hardly matters. His bolder claim, emotion instead of repetition, goes further than the 2018 study, which linked bigger gains to liking the behavior itself. It didn’t test celebrating.",
+  "closing": "What could you do in thirty seconds, right after something you already do every day?",
+  "related": [
+    {
+      "id": "MD000025",
+      "why": "Clear’s habit stacking uses the same after-this, do-that pairing, and credits Fogg for it."
+    },
+    {
+      "id": "MD000084",
+      "why": "Duhigg’s cue, routine and reward: another account of what makes a habit stick."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "habits-productivity",
+      "name": "Habits and Productivity"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How celebration makes new habits stick, by BJ Fogg (TED Ideas)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/"
+    },
+    {
+      "kind": "read",
+      "title": "BJ Fogg on the Tiny Habits method (NPR Life Kit transcript)",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Victory: a failing business, a nephew's death, barely getting through each day"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Victory: up at 3 a.m. watching puppy videos"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and Victory: flossed one tooth, smiled, said 'Victory!'"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Victory: smiled in the mirror and said one word"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Victory: a warm space opened up in his chest"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Victory: tried it again that evening"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Not repetition?: 'Emotions create habits. Not repetition.'"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Body and The recipe: a Tiny Habit takes 30 seconds or less"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Body: Fogg founded and directs the Behavior Design Lab at Stanford"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the book is Tiny Habits, 2019"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "The recipe: celebrations such as 'yes!' or a fist pump; a feeling of success"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "The recipe: he calls the feeling Shine"
+    },
+    {
+      "title": "How you can use the power of celebration to make new habits stick (excerpt from Tiny Habits)",
+      "publisher": "TED Ideas, by BJ Fogg (2020)",
+      "url": "https://ideas.ted.com/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "accessed": "2026-12-19",
+      "supports": "The recipe: the good feeling wires the habit in"
+    },
+    {
+      "title": "A proven method to make a habit stick (Life Kit transcript)",
+      "publisher": "NPR, 2026",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362",
+      "accessed": "2026-12-19",
+      "supports": "Body: a behavior scientist at Stanford"
+    },
+    {
+      "title": "A proven method to make a habit stick (Life Kit transcript)",
+      "publisher": "NPR, 2026",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362",
+      "accessed": "2026-12-19",
+      "supports": "B = MAP: the model dates to 2007; motivation, ability and a prompt at the same moment"
+    },
+    {
+      "title": "A proven method to make a habit stick (Life Kit transcript)",
+      "publisher": "NPR, 2026",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362",
+      "accessed": "2026-12-19",
+      "supports": "B = MAP: the model dates to 2007; motivation, ability and a prompt at the same moment"
+    },
+    {
+      "title": "A proven method to make a habit stick (Life Kit transcript)",
+      "publisher": "NPR, 2026",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362",
+      "accessed": "2026-12-19",
+      "supports": "B = MAP: easy behaviors need less motivation; hard ones more"
+    },
+    {
+      "title": "A proven method to make a habit stick (Life Kit transcript)",
+      "publisher": "NPR, 2026",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362",
+      "accessed": "2026-12-19",
+      "supports": "B = MAP: floss one tooth; motivation high or low; do more if you want"
+    },
+    {
+      "title": "A proven method to make a habit stick (Life Kit transcript)",
+      "publisher": "NPR, 2026",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362",
+      "accessed": "2026-12-19",
+      "supports": "B = MAP: not all your teeth; you can do more"
+    },
+    {
+      "title": "A proven method to make a habit stick (Life Kit transcript)",
+      "publisher": "NPR, 2026",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362",
+      "accessed": "2026-12-19",
+      "supports": "The recipe: 'After I brush, I will floss one tooth'"
+    },
+    {
+      "title": "A proven method to make a habit stick (Life Kit transcript)",
+      "publisher": "NPR, 2026",
+      "url": "https://www.npr.org/transcripts/nx-s1-5675362",
+      "accessed": "2026-12-19",
+      "supports": "Not repetition?: 'it's not repetition that creates habits. It's emotion.'"
+    },
+    {
+      "title": "Fogg Behavior Model",
+      "publisher": "BJ Fogg (behaviormodel.org)",
+      "url": "https://behaviormodel.org/",
+      "accessed": "2026-12-19",
+      "supports": "B = MAP: three elements must converge; if one is missing, the behavior doesn't happen"
+    },
+    {
+      "title": "Tiny Habits® for Gratitude: Implications for Healthcare Education Stakeholders",
+      "publisher": "Frontiers in Public Health, 2022 (Hollingsworth and Redden)",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2022.866992/full",
+      "accessed": "2026-12-19",
+      "supports": "The recipe: the anchor is a reliable behavior; the tiny behavior under 30 seconds; celebration immediately after"
+    },
+    {
+      "title": "Tiny Habits® for Gratitude: Implications for Healthcare Education Stakeholders",
+      "publisher": "Frontiers in Public Health, 2022 (Hollingsworth and Redden)",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2022.866992/full",
+      "accessed": "2026-12-19",
+      "supports": "The recipe: the anchor is a reliable behavior; the tiny behavior under 30 seconds; celebration immediately after"
+    },
+    {
+      "title": "Tiny Habits® for Gratitude: Implications for Healthcare Education Stakeholders",
+      "publisher": "Frontiers in Public Health, 2022 (Hollingsworth and Redden)",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2022.866992/full",
+      "accessed": "2026-12-19",
+      "supports": "Not repetition?: 154 adults randomized to three groups"
+    },
+    {
+      "title": "Tiny Habits® for Gratitude: Implications for Healthcare Education Stakeholders",
+      "publisher": "Frontiers in Public Health, 2022 (Hollingsworth and Redden)",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2022.866992/full",
+      "accessed": "2026-12-19",
+      "supports": "Not repetition?: both Tiny Habits groups' gratitude rose more than the inactive control's"
+    },
+    {
+      "title": "Tiny Habits® for Gratitude: Implications for Healthcare Education Stakeholders",
+      "publisher": "Frontiers in Public Health, 2022 (Hollingsworth and Redden)",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2022.866992/full",
+      "accessed": "2026-12-19",
+      "supports": "Not repetition?: many participants dropped out"
+    },
+    {
+      "title": "Exploratory study of the impact of perceived reward on habit formation",
+      "publisher": "BMC Psychology, 2018 (Judah, Gardner, Kenward, DeStavola and Aunger)",
+      "url": "https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-018-0270-z",
+      "accessed": "2026-12-19",
+      "supports": "Not repetition?: habit formation is promoted by repetition in a stable context"
+    },
+    {
+      "title": "Exploratory study of the impact of perceived reward on habit formation",
+      "publisher": "BMC Psychology, 2018 (Judah, Gardner, Kenward, DeStavola and Aunger)",
+      "url": "https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-018-0270-z",
+      "accessed": "2026-12-19",
+      "supports": "Not repetition?: 118 participants; flossing and vitamin C"
+    },
+    {
+      "title": "Exploratory study of the impact of perceived reward on habit formation",
+      "publisher": "BMC Psychology, 2018 (Judah, Gardner, Kenward, DeStavola and Aunger)",
+      "url": "https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-018-0270-z",
+      "accessed": "2026-12-19",
+      "supports": "Not repetition?: 118 participants"
+    },
+    {
+      "title": "Exploratory study of the impact of perceived reward on habit formation",
+      "publisher": "BMC Psychology, 2018 (Judah, Gardner, Kenward, DeStavola and Aunger)",
+      "url": "https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-018-0270-z",
+      "accessed": "2026-12-19",
+      "supports": "Body, Not repetition? and meaning: liking the behavior associated with greater habit gains per repetition"
+    },
+    {
+      "title": "Exploratory study of the impact of perceived reward on habit formation",
+      "publisher": "BMC Psychology, 2018 (Judah, Gardner, Kenward, DeStavola and Aunger)",
+      "url": "https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-018-0270-z",
+      "accessed": "2026-12-27",
+      "supports": "Body, Not repetition? and meaning: the study’s “pleasure” is how much people liked the behavior itself"
+    },
+    {
+      "title": "How to Build New Habits by Taking Advantage of Old Ones",
+      "publisher": "James Clear",
+      "url": "https://jamesclear.com/habit-stacking",
+      "accessed": "2026-12-19",
+      "supports": "The recipe and related: James Clear credits the stacking idea to Fogg"
+    },
+    {
+      "title": "Fogg Behavior Model",
+      "publisher": "BJ Fogg (behaviormodel.org)",
+      "url": "https://behaviormodel.org/",
+      "accessed": "2026-12-19",
+      "supports": "B = MAP: all three must converge for a behavior to occur"
+    },
+    {
+      "title": "Exploratory study of the impact of perceived reward on habit formation",
+      "publisher": "BMC Psychology, 2018 (Judah, Gardner, Kenward, DeStavola and Aunger)",
+      "url": "https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-018-0270-z",
+      "accessed": "2026-12-19",
+      "supports": "Not repetition?, body and meaning: the study is exploratory; it didn’t manipulate rewards such as celebrating, so causality is limited"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000458.svg",
+    "render": "template",
+    "description": "The Tiny Habits recipe as a diagram: a toothbrush in a box (the anchor), an arrow to one small tooth (the tiny behavior), and an arrow to a burst of light (the celebration).",
+    "creator": "MicroDoc (original)",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original work",
+    "credit": "MicroDoc",
+    "sha256": "79e9c75b1a6f2290614d0b44547c6a525e5f350d927f421c7cb3ffa064f4d009",
+    "width": 200.0,
+    "height": 150.0,
+    "bytes": 855
+  },
+  "drawing": {
+    "file": "MD000458-drawing.svg",
+    "description": "A single tooth with a strand of floss across it and small rays of light around it. Labelled VICTORY."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

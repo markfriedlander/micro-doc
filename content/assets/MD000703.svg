@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 24c-14-7-46-8-70-3v92c24-5 56-4 70 3 14-7 46-8 70-3V21c-24-5-56-4-70 3zM100 24v92"/>
+    <g>
+      <path d="M44 38h12M50 34v14M45 48h10"/><path d="M64 42h8M69 39l3 3-3 3"/><path d="M80 36l10 0M85 36c0 6-2 10-6 12M85 40c2 4 4 6 6 8"/>
+      <path d="M44 60h12v10H44zM50 57v16"/><path d="M64 65h8M69 62l3 3-3 3"/><path d="M79 59h12M79 65h12M85 59v13M80 72h10"/>
+      <path d="M45 82l5-3 5 3M44 87h12M50 79v16"/><path d="M64 88h8M69 85l3 3-3 3"/><path d="M80 81h10v13M80 81v13M80 87h10"/>
+    </g>
+    <g>
+      <path d="M110 36h12M112 41h8M116 36v12"/><path d="M129 42h8M134 39l3 3-3 3"/><path d="M145 37h12M151 33v5M147 42l8 7M155 42l-8 7"/>
+      <path d="M110 59c4 2 8 2 12 0M116 57v15M111 66h10"/><path d="M129 65h8M134 62l3 3-3 3"/><path d="M145 59h12v13h-12zM145 65h12"/>
+      <path d="M111 81h10M111 87h10M111 93h10M116 81v12"/><path d="M129 88h8M134 85l3 3-3 3"/><path d="M146 80v14M156 80v14M146 86h10"/>
+    </g>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">THE RULE BOOK</text>
+</svg>

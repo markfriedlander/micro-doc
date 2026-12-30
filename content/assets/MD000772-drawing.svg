@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 36H152V98H48Z"/>
+    <path d="M48 36L58 26H162L152 36M162 26V88L152 98"/>
+    <path d="M56 98V102H66V98M134 98V102H144V98"/>
+    <path d="M56 86H72M56 91H72" stroke-width="1.100"/>
+    <circle cx="84" cy="60" r="10"/>
+    <circle cx="116" cy="60" r="10"/>
+    <path d="M94 58C97 55 103 55 106 58M74 58L62 54M126 58L138 54"/>
+    <path d="M74 45C79 41 88 41 93 45M107 45C112 41 121 41 126 45" stroke-width="2.200"/>
+    <path d="M97 62C95 68 92 73 95 76C98 78 102 78 105 76C108 73 105 68 103 62"/>
+    <path d="M100 81C94 78 85 79 78 87C86 91 95 90 100 85C105 90 114 91 122 87C115 79 106 78 100 81Z" fill="currentColor"/>
+    <path d="M144 91C150 108 172 98 170 112"/>
+    <path d="M156 112H186V126H156Z"/>
+    <path d="M164 115.500V122.500M160.500 119H167.500" stroke-width="1.300"/>
+    <circle cx="175" cy="120" r="1.600" fill="currentColor"/>
+    <circle cx="180.500" cy="120" r="1.600" fill="currentColor"/>
+  </g>
+  <text x="96" y="122" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOT A GAME</text>
+</svg>

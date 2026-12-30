@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 27V22Q100 18 103.500 16.500Q107 14 104.500 10.500Q101 7.500 97.500 11" stroke-width="1.5"/>
+    <path d="M100 27L76 37M100 27L124 37" stroke-width="1.5"/>
+    <path d="M84 34Q100 54 116 34L134 40L160 66L144 82L132 72V134Q100 139 68 134V72L56 82L40 66L66 40Z" stroke-width="1.8"/>
+    <path d="M100 46V136.500M68 72Q66 60 69 52M132 72Q134 60 131 52" stroke-width="1"/>
+    <path d="M44.500 62L60 78M155.500 62L140 78" stroke-width="1"/>
+    <path d="M73 80V65L78.500 72L84 63L89.500 72L95 65V80ZM73 84H95" stroke-width="1.5"/>
+    <path d="M152 74Q153 81 157 86" stroke-width="1"/>
+    <path d="M157 86L171 93V113H143V93Z" stroke-width="1.5"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="103.500" cy="62" r="1.300"/><circle cx="103.500" cy="78" r="1.300"/><circle cx="103.500" cy="94" r="1.300"/><circle cx="103.500" cy="110" r="1.300"/><circle cx="103.500" cy="126" r="1.300"/>
+  </g>
+  <text x="157.500" y="106" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="1">FREE</text>
+</svg>

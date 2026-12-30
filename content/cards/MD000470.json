@@ -1,0 +1,279 @@
+{
+  "id": "MD000470",
+  "subject": {
+    "title": "Edmund Burke — Reflections on the Revolution in France",
+    "canon_ref": "canon.txt:1119"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1790",
+    "kind": "published",
+    "start": 1790,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Edmund Burke called a nation a partnership with the dead.",
+  "turn": "Why should the living defer to people long gone?",
+  "body": "In *Reflections on the Revolution in France* (1790), Edmund Burke argued against rebuilding a society by reason alone. Each person’s stock of reason is small, he wrote; better to draw on “the general bank and capital of nations and of ages.” Thomas Paine replied that the dead have no say.",
+  "story": [
+    {
+      "label": "A letter to Paris",
+      "text": "A very young gentleman in Paris asks Edmund Burke his opinion of events in France. In October 1789 Burke writes an answer, holds it back, then starts a fuller one.\n\nA sermon by the dissenter Richard Price, welcoming the Revolution, provokes him further. The letter grows into a book, out on 1 November 1790. Its aim, one scholar argues, was practical: to stop the British admiring the Revolution."
+    },
+    {
+      "label": "The bank of ages",
+      "text": "Burke admits it boldly: the English cherish their old prejudices, and the longer they have lasted, the more.\n\nHis reason: “we suspect that the stock in each man is small.” Better to borrow from the bank of ages. Thinkers, he says, should look for the wisdom hidden inside a prejudice, and keep both. Prejudice “renders a man’s virtue his habit, and not a series of unconnected acts.”"
+    },
+    {
+      "label": "Pepper and coffee",
+      "text": "So a state is no trading partnership in “pepper and coffee, calico or tobacco,” to be dissolved at the partners’ fancy.\n\nIts ends, Burke writes, “cannot be obtained in many generations.” So it becomes “a partnership not only between those who are living, but between those who are living, those who are dead, and those who are to be born.”"
+    },
+    {
+      "label": "The living",
+      "text": "Thomas Paine answered in *Rights of Man*, published in March 1791. No generation can bind the ones that follow, he wrote: “The vanity and presumption of governing beyond the grave is the most ridiculous and insolent of all tyrannies.”\n\nBurke, said Paine, was “contending for the authority of the dead over the rights and freedom of the living.”"
+    }
+  ],
+  "closing": "Which of your inherited habits would you keep without knowing why?",
+  "related": [
+    {
+      "id": "MD000236",
+      "why": "Locke rests authority on the consent of the living; Burke stretches the contract to the dead and the unborn."
+    },
+    {
+      "id": "MD000468",
+      "why": "In a cartoon of Burke and Price attributed to Gillray, a picture of Charles I’s beheading hangs on Price’s wall."
+    },
+    {
+      "id": "MD000093",
+      "why": "Dickens’s novel of the same Revolution, written long after it."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "age-of-revolutions",
+      "name": "The Age of Revolutions"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Edmund Burke (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/burke/"
+    },
+    {
+      "kind": "read",
+      "title": "Reflections on the Revolution in France, full text (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt"
+    },
+    {
+      "kind": "read",
+      "title": "Thomas Paine, Rights of Man, full text (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Edmund Burke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/burke/",
+      "accessed": "2026-12-19",
+      "supports": "A letter to Paris: published 1 November 1790"
+    },
+    {
+      "title": "Edmund Burke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/burke/",
+      "accessed": "2026-12-19",
+      "supports": "A letter to Paris: its practical aim, to dissuade the British from admiring the Revolution"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "A letter to Paris: a very young gentleman at Paris asked his opinion"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "A letter to Paris: the first answer, October 1789"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-21",
+      "supports": "A letter to Paris: the October 1789 answer was held back"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "A letter to Paris: the letter grew beyond a letter"
+    },
+    {
+      "title": "Reflections on the Revolution in France",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Reflections-on-the-Revolution-in-France",
+      "accessed": "2026-12-19",
+      "supports": "A letter to Paris: provoked by Richard Price's sermon welcoming the Revolution"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "The bank of ages: the confession that the English cherish their old prejudices"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "The bank of ages: the longer they have lasted, the more"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and The bank of ages: each man's stock of reason is small; the general bank and capital of nations and of ages"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "The bank of ages: men of speculation find the latent wisdom in prejudice and keep the prejudice with its reason"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "The bank of ages: prejudice makes virtue a habit"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "Pepper and coffee: not a trading partnership in pepper and coffee, calico or tobacco, dissolved at the partners' fancy"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "Pepper and coffee: its ends 'cannot be obtained in many generations'"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "Headline and Pepper and coffee: a partnership of the living, the dead and those to be born"
+    },
+    {
+      "title": "Reflections on the Revolution in France",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Reflections-on-the-Revolution-in-France",
+      "accessed": "2026-12-21",
+      "supports": "Body: against rebuilding a society by reason alone (Britannica's article on conservatism, excerpted on this page)"
+    },
+    {
+      "title": "Reflections on the Revolution in France",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Reflections-on-the-Revolution-in-France",
+      "accessed": "2026-12-19",
+      "supports": "Body and The living: Paine's answer, Rights of Man, 13 March 1791"
+    },
+    {
+      "title": "The Writings of Thomas Paine, vol. 2: The Rights of Man",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt",
+      "accessed": "2026-12-19",
+      "supports": "The living: no generation can bind posterity; every generation as free as those before"
+    },
+    {
+      "title": "The Writings of Thomas Paine, vol. 2: The Rights of Man",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt",
+      "accessed": "2026-12-19",
+      "supports": "The living: governing beyond the grave"
+    },
+    {
+      "title": "The Writings of Thomas Paine, vol. 2: The Rights of Man",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and The living: Burke contends for the authority of the dead over the living"
+    },
+    {
+      "title": "Smelling out a rat; or the atheistical-revolutionist disturbed in his midnight calculations (catalogue record, JSON view)",
+      "publisher": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2004669852/?fo=json",
+      "accessed": "2026-12-19",
+      "supports": "Cover image and Related (Civil War): Price at his desk, Burke's vision with crown, cross and Reflections; a picture of Charles I's beheading on the wall"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "A letter to Paris: the first answer was kept back; a second, fuller discussion begun"
+    },
+    {
+      "title": "Reflections on the Revolution in France (The Works of Edmund Burke, vol. 3)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt",
+      "accessed": "2026-12-19",
+      "supports": "The bank of ages: men of speculation look for the latent wisdom in prejudices"
+    },
+    {
+      "title": "The Writings of Thomas Paine, vol. 2: The Rights of Man",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body: the dead have no say"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000470.jpg",
+    "render": "original",
+    "description": "Smelling out a Rat (1790), attributed to James Gillray: Richard Price at his desk turns to see a looming Edmund Burke, all spectacles and nose, holding a crown and a cross, an open copy of Reflections on his head. On the wall hangs a picture of Charles I’s beheading.",
+    "creator": "Attributed to James Gillray; published by Hannah Humphrey, London, 3 December 1790",
+    "source_page": "https://www.loc.gov/item/2004669852/",
+    "file_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05400/05423v.jpg",
+    "license": "Public domain (1790 print; Library of Congress: no known restrictions on publication)",
+    "credit": "Library of Congress, Prints and Photographs Division, Cartoon Prints, British",
+    "accessed": "2026-12-19",
+    "modifications": "None: the Library of Congress 1024 px JPEG at its own size (the larger master is a TIFF).",
+    "restrictions": null,
+    "sha256": "243aa2ad9b24812e250676e9bb1425c177a92f042aab2306c4c582ecd7647b00",
+    "width": 1024,
+    "height": 710,
+    "bytes": 271360
+  },
+  "drawing": {
+    "file": "MD000470-drawing.svg",
+    "description": "Three figures hand in hand: a dashed figure for the dead, a solid one for the living, and a small dotted one for the unborn."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

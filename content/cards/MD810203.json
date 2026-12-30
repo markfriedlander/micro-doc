@@ -1,0 +1,318 @@
+{
+  "id": "MD810203",
+  "subject": {
+    "title": "Galileo Galilei – Telescopic Discoveries",
+    "canon_ref": "canon.txt:169 Galileo Galilei – Telescopic Discoveries"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1610",
+    "kind": "discovered",
+    "start": 1610,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Three little stars sat in a line beside Jupiter.",
+  "turn": "If Jupiter can keep its moons while it moves, why not Earth?",
+  "body": "By early 1610 Galileo’s telescope had shown a rugged, Earth-like Moon and four moons circling Jupiter. Later that year Venus showed phases, a sign that it orbits the Sun. None of this proved that Earth moves. But a moving Earth began to look more plausible.",
+  "story": [
+    {
+      "label": "Three little stars",
+      "text": "7 January 1610, the first hour of the night. Galileo’s telescope finds Jupiter, and near it three little stars, small but very bright, in an exact straight line. He takes them for fixed stars.\n\nThe next night all three sit west of the planet. Jupiter, then in its backward loop, should have moved west and left them behind. Had the astronomers’ tables got Jupiter wrong? On the ninth, cloud.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD810203-b1.svg",
+        "description": "Two rows, one above the other. Top: two dots left of a small circle for Jupiter, one dot to its right. Bottom: all three dots to the right of the circle, closer together. Labelled JAN 7 · JAN 8."
+      }
+    },
+    {
+      "label": "Carried along",
+      "text": "On the 10th he saw only two, both east; the third, he thought, hidden by the planet. On the 11th he decided “unhesitatingly”: these stars were moving about Jupiter, “as Venus and Mercury round the Sun.” On the 13th, for the first time, four.\n\nThey never left Jupiter. In March he rushed them into print in *Sidereus Nuncius*, naming them the Medicean Stars, after the Medici, his patrons-to-be."
+    },
+    {
+      "label": "A rough Moon",
+      "text": "The same little book showed the Moon. Through the telescope, the line between its light and dark parts was ragged, not a smooth curve, and Galileo read the roughness as mountains and deep valleys, “not unlike the face of the earth.”\n\nThe Moon, as the Library of Congress puts it, became not a perfect celestial sphere but a land to be explored.",
+      "picture": {
+        "kind": "image",
+        "file": "MD810203-b3.png",
+        "description": "Five of Galileo’s Moon images from Sidereus Nuncius (1610): the Moon at different phases, the line between light and dark broken and uneven, with round dark hollows along it.",
+        "creator": "Galileo Galilei",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Galileo%27s_sketches_of_the_moon.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Galileo%27s_sketches_of_the_moon.png",
+        "license": "Public domain",
+        "credit": "Galileo Galilei / Wikimedia Commons",
+        "accessed": "2026-11-30",
+        "modifications": "Scaled down from the 2200 × 3050 original on Wikimedia Commons to 1442 × 2000 px; no crop.",
+        "sha256": "ee3c4e325fe22e7fec7722b63591746660646ee6227bfc5cfc85767b5244cdd9",
+        "width": 1442,
+        "height": 2000,
+        "bytes": 2886765,
+        "restrictions": null
+      }
+    },
+    {
+      "label": "Two centres",
+      "text": "Why it mattered: in the old cosmos, every heavenly motion centred on Earth. Copernicus had the Moon circling a moving Earth, two centres of motion, which seemed absurd. And if Earth were a planet, why would it alone have a moon?\n\nNow a planet had four. Galileo called it “a notable and splendid argument” for anyone troubled by one Moon travelling with the Earth around the Sun."
+    },
+    {
+      "label": "Not proof",
+      "text": "Later in 1610 Galileo saw that Venus shows phases, a sign, the Stanford Encyclopedia notes, that it orbits the Sun.\n\nYet Tycho Brahe’s hybrid system also had the planets circling the Sun, while the Sun and Moon circled a still Earth. After Galileo’s discoveries, the Galileo Project notes, many astronomers switched to Tycho’s. His discoveries, it adds, “did not prove that the Earth moved around the Sun.”"
+    }
+  ],
+  "closing": "Why could four specks of light beside Jupiter matter so much to the Earth?",
+  "related": [
+    {
+      "id": "MD000169",
+      "why": "How the telescope went from a Dutch spectacle-maker’s gadget to Galileo’s hands."
+    },
+    {
+      "id": "MD000152",
+      "why": "The Sun-centred system these sightings made more plausible, though they did not prove it."
+    },
+    {
+      "id": "MD000277",
+      "why": "Where defending a moving Earth led Galileo in 1633."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    },
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Satellites of Jupiter",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/observations/jupiter_satellites.html",
+      "accessed": "2026-12-19",
+      "supports": "Turn, Carried along and Two centres: the moons travelled with Jupiter; two centres of motion; why Earth alone a moon"
+    },
+    {
+      "title": "Satellites of Jupiter",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/observations/jupiter_satellites.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: the Moon observations came first, at the end of 1609, then Jupiter in January 1610"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-19",
+      "supports": "Body: Jupiter's four moons and Venus's phases later in 1610"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the observations made the heavens resemble Earth and a planetary Earth more plausible"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-19",
+      "supports": "Body: observations drew similarities between celestial objects and the Earth"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Three little stars: 7 January 1610, first hour of the night, three small bright stars near Jupiter"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Three little stars: small but very bright stars near the planet"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Three little stars: taken for fixed stars, in an exact straight line"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Three little stars: on 8 January all three were west of Jupiter"
+    },
+    {
+      "title": "Satellites of Jupiter",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/observations/jupiter_satellites.html",
+      "accessed": "2026-12-19",
+      "supports": "Three little stars: Jupiter was in its retrograde loop and should have left the stars behind"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Three little stars: he feared Jupiter had moved differently from the astronomers' calculation"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Three little stars: the next night was cloudy"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Carried along: 10 January, two stars, both east, the third perhaps hidden by the planet"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Carried along: on 11 January he decided they moved around Jupiter like Venus and Mercury round the Sun"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Carried along: on 13 January four were in view for the first time"
+    },
+    {
+      "title": "Satellites of Jupiter",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/observations/jupiter_satellites.html",
+      "accessed": "2026-12-19",
+      "supports": "Carried along: the little stars never left Jupiter"
+    },
+    {
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "accessed": "2026-12-19",
+      "supports": "Carried along: rushed into print in March 1610 to establish priority and court his Florentine patrons-to-be"
+    },
+    {
+      "title": "Satellites of Jupiter",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/observations/jupiter_satellites.html",
+      "accessed": "2026-12-19",
+      "supports": "Carried along: named the Medicean Stars, after his patrons"
+    },
+    {
+      "title": "Satellites of Jupiter",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/observations/jupiter_satellites.html",
+      "accessed": "2026-12-19",
+      "supports": "Two centres: in traditional cosmology all motion centred on Earth; Copernicus implied two centres, which seemed absurd"
+    },
+    {
+      "title": "The Sidereal Messenger of Galileo Galilei (trans. Edward Stafford Carlos, 1880)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt",
+      "accessed": "2026-12-19",
+      "supports": "Two centres: Galileo's 'notable and splendid argument'"
+    },
+    {
+      "title": "The Copernican System",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/theories/copernican_system.html",
+      "accessed": "2026-12-19",
+      "supports": "Not proof: Tycho's hybrid system; many astronomers switched to it after Galileo's discoveries"
+    },
+    {
+      "title": "The Copernican System",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/theories/copernican_system.html",
+      "accessed": "2026-12-19",
+      "supports": "Not proof: many switched to the Tychonic cosmology"
+    },
+    {
+      "title": "The Copernican System",
+      "publisher": "The Galileo Project, Rice University",
+      "url": "https://galileo.library.rice.edu/sci/theories/copernican_system.html",
+      "accessed": "2026-12-19",
+      "supports": "Not proof and body: the discoveries did not prove that the Earth moves"
+    },
+    {
+      "title": "Did Galileo Own the Library’s Copy of ‘The Starry Messenger’?",
+      "publisher": "Library of Congress (Timeless blog)",
+      "url": "https://blogs.loc.gov/loc/2019/02/did-galileo-own-the-librarys-copy-of-the-starry-messenger/",
+      "accessed": "2026-11-30",
+      "supports": "A rough Moon: The Moon became a landscape, a world to explore"
+    },
+    {
+      "title": "arts and ideas galileo starry messenger (Galileo, The Starry Messenger, tr. Stillman Drake)",
+      "publisher": "University of Baltimore (course text)",
+      "url": "https://home.ubalt.edu/NTYGFIT/ai_05_mapping_directions/ai_05_tell/galileo/galileo_messenger.htm",
+      "accessed": "2026-11-30",
+      "supports": "A rough Moon: Galileo's own account: the light–dark boundary is ragged, not a smooth curve"
+    },
+    {
+      "title": "arts and ideas galileo starry messenger (Galileo, The Starry Messenger, tr. Stillman Drake)",
+      "publisher": "University of Baltimore (course text)",
+      "url": "https://home.ubalt.edu/NTYGFIT/ai_05_mapping_directions/ai_05_tell/galileo/galileo_messenger.htm",
+      "accessed": "2026-11-30",
+      "supports": "A rough Moon: Galileo read the roughness as mountains and valleys"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Satellites of Jupiter (The Galileo Project, Rice University)",
+      "url": "https://galileo.library.rice.edu/sci/observations/jupiter_satellites.html"
+    },
+    {
+      "kind": "read",
+      "title": "The Sidereal Messenger: Galileo’s own night-by-night account, in English",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036.txt"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD810203.jpg",
+    "render": "original",
+    "description": "A printed page of Galileo’s Sidereus Nuncius (1610), in Latin, with rows of small diagrams: a circle for Jupiter with star marks beside it, labelled Ori. and Occ. for east and west, one row per observation.",
+    "creator": "Galileo Galilei (1610); scan by the History of Science Collections, University of Oklahoma Libraries",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Medicean_Stars.png",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Medicean_Stars.png",
+    "license": "Public domain",
+    "credit": "Galileo Galilei, Sidereus Nuncius (1610), p. 23. History of Science Collections, University of Oklahoma Libraries, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Converted from PNG to JPEG (quality 88) with sips; original size 1334 × 1964 kept. No crop.",
+    "restrictions": null,
+    "sha256": "f4493dc4b6d6a86b95f74c947e692cd22fd73ac0bcd9831e95dfbd30dbbac551",
+    "width": 1334,
+    "height": 1964,
+    "bytes": 976221
+  },
+  "drawing": {
+    "file": "MD810203-drawing.svg",
+    "description": "A small circle for Jupiter with four dots strung out on a line through it, and a faint ellipse showing that the dots travel around the planet."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 7
+}

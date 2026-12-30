@@ -1,0 +1,276 @@
+{
+  "id": "MD000408",
+  "format": 2,
+  "subject": {
+    "title": "Thomas à Kempis – Imitation of Christ",
+    "canon_ref": "canon.txt:381"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "early 1400s",
+    "kind": "created",
+    "start": 1400,
+    "end": 1441,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "Ask not who said it, a monk advised. Mind what is said.",
+  "turn": "Then readers argued for centuries over who wrote his book.",
+  "body": "*The Imitation of Christ* is a Latin book of counsel on humility and inner peace, from the early 1400s. The Royal Library of Belgium calls it the most widely read book after the Bible. It first went out with no author’s name; today it is credited to Thomas à Kempis.",
+  "story": [
+    {
+      "label": "Little books",
+      "text": "Thomas was born around 1380 at Kempen, in the diocese of Cologne, and spent some seventy years at Mount St. Agnes, a monastery near Zwolle. Copying manuscripts was his life’s work; he copied the whole Bible, in four large volumes.\n\nA portrait that may be authentic gives his motto: he had sought rest everywhere, and found it nowhere, “save in little nooks with little books.”"
+    },
+    {
+      "label": "Whose book?",
+      "text": "Copies spread unsigned, and scribes credited others, including Saint Bernard and Jean Gerson, chancellor of Paris. Not Bernard: the book quotes Saint Francis, born nearly thirty years after Bernard died.\n\nIn 1441 Thomas signed a copy, now in Brussels. Early in the 1600s a fierce fight began, first for Giovanni Gersen, an Italian abbot, then Gerson. By 1912 the Catholic Encyclopedia called Thomas’s claim “once disputed but now hardly so.”"
+    }
+  ],
+  "closing": "Does it change a book to know who wrote it, when the book asks you not to care?",
+  "related": [
+    {
+      "id": "MD000092",
+      "why": "Another classic of Christian devotion, told as a dream with a burden rather than as quiet counsel."
+    },
+    {
+      "id": "MD000312",
+      "why": "The life the book asks its readers to imitate."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Imitation of Christ, full text in Benham’s translation (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "Thomas à Kempis (Catholic Encyclopedia, New Advent)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Imitation of Christ, by Thomas à Kempis, translated by William Benham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline: ask not who said this, but look to what is said"
+    },
+    {
+      "title": "The Imitation of Christ, by Thomas à Kempis, translated by William Benham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline: do not let the writer’s standing get in the way"
+    },
+    {
+      "title": "The Imitation of Christ, by Thomas à Kempis, translated by William Benham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: written in Latin early in the fifteenth century; date and authorship debated"
+    },
+    {
+      "title": "The Imitation of Christ, by Thomas à Kempis, translated by William Benham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: humility (a chapter title of Book I)"
+    },
+    {
+      "title": "The Imitation of Christ, by Thomas à Kempis, translated by William Benham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Whose book?: Bernard ruled out because the book quotes Francis, born after Bernard’s death (the introduction rounds the gap to thirty years)"
+    },
+    {
+      "title": "The Imitation of Christ, by Thomas à Kempis, translated by William Benham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Little books: seventy years at Mount St. Agnes; a life of copying manuscripts"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Little books: born at Kempen in the Diocese of Cologne, 1379 or 1380"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Little books: copying manuscripts a life-long labour"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Little books: he copied the whole Bible in four large volumes still extant"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Little books: a possibly authentic portrait bears his motto"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Little books: the motto, in translation"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body and Whose book?: first issued anonymously, copied and credited to various writers"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Whose book?: Jean Charlier de Gerson, Chancellor of Paris"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Whose book?: in 1441 Thomas signed a codex still in Brussels"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-19",
+      "supports": "Whose book?: a fierce, prolonged controversy from early in the seventeenth century"
+    },
+    {
+      "title": "Méditations médiévales à KBR : une expo pop-up sur l’Imitatio Christi de Thomas a Kempis (press release)",
+      "publisher": "KBR, Royal Library of Belgium (via Belspo, Belgian Science Policy Office)",
+      "url": "https://belspo.be/belspo/organisation/agenda/doc/20241120_Thomas-a-Kempis_fr.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: after the Bible, the most widely read book (KBR’s words)"
+    },
+    {
+      "title": "Méditations médiévales à KBR : une expo pop-up sur l’Imitatio Christi de Thomas a Kempis (press release)",
+      "publisher": "KBR, Royal Library of Belgium (via Belspo, Belgian Science Policy Office)",
+      "url": "https://belspo.be/belspo/organisation/agenda/doc/20241120_Thomas-a-Kempis_fr.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: a book inviting reflection on inner peace"
+    },
+    {
+      "title": "Méditations médiévales à KBR : une expo pop-up sur l’Imitatio Christi de Thomas a Kempis (press release)",
+      "publisher": "KBR, Royal Library of Belgium (via Belspo, Belgian Science Policy Office)",
+      "url": "https://belspo.be/belspo/organisation/agenda/doc/20241120_Thomas-a-Kempis_fr.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Little books: born around 1380, a retired life in the monastery near Zwolle, where he wrote the Imitatio"
+    },
+    {
+      "title": "Méditations médiévales à KBR : une expo pop-up sur l’Imitatio Christi de Thomas a Kempis (press release)",
+      "publisher": "KBR, Royal Library of Belgium (via Belspo, Belgian Science Policy Office)",
+      "url": "https://belspo.be/belspo/organisation/agenda/doc/20241120_Thomas-a-Kempis_fr.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Whose book?: the Brussels autograph, a manuscript Thomas kept until his death"
+    },
+    {
+      "title": "Kempis, Thomas à (New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. VI)",
+      "publisher": "Christian Classics Ethereal Library",
+      "url": "https://ccel.org/ccel/schaff/encyc06/htm/iii.lxiii.lviii.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose book?: Giovanni Gersen, an Italian abbot"
+    },
+    {
+      "title": "Kempis, Thomas à (New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. VI)",
+      "publisher": "Christian Classics Ethereal Library",
+      "url": "https://ccel.org/ccel/schaff/encyc06/htm/iii.lxiii.lviii.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose book?: the fight began in 1604, first over the abbot"
+    },
+    {
+      "title": "Kempis, Thomas à (New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. VI)",
+      "publisher": "Christian Classics Ethereal Library",
+      "url": "https://ccel.org/ccel/schaff/encyc06/htm/iii.lxiii.lviii.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose book?: the abbot’s claim defended in 1614"
+    },
+    {
+      "title": "Kempis, Thomas à (New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. VI)",
+      "publisher": "Christian Classics Ethereal Library",
+      "url": "https://ccel.org/ccel/schaff/encyc06/htm/iii.lxiii.lviii.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose book?: then the case for Gerson, in France"
+    },
+    {
+      "title": "Thomas à Kempis (Catholic Encyclopedia, 1912)",
+      "publisher": "New Advent (The Catholic Encyclopedia, by Vincent Scully)",
+      "url": "https://www.newadvent.org/cathen/14661a.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose book?: Thomas’s claim, once disputed but now hardly so"
+    },
+    {
+      "title": "St. Bernard of Clairvaux (Catholic Encyclopedia)",
+      "publisher": "New Advent (The Catholic Encyclopedia)",
+      "url": "https://www.newadvent.org/cathen/02498d.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose book?: Bernard died in 1153"
+    },
+    {
+      "title": "St. Francis of Assisi (Catholic Encyclopedia)",
+      "publisher": "New Advent (The Catholic Encyclopedia)",
+      "url": "https://www.newadvent.org/cathen/06221a.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose book?: Francis born in 1181 or 1182"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000408.jpg",
+    "render": "original",
+    "description": "Thomas à Kempis seated in his cell with an open book, an engraving by Frederick Bloemaert after Abraham Bloemaert (Utrecht, 1635–1719). The Latin in the oval reads, in translation: everywhere I sought rest and found it nowhere, except in a little nook with a little book. Below, a line from the Imitation.",
+    "creator": "Frederick Bloemaert, after a design by Abraham Bloemaert; published by Theodorus Mensinck",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Portret_van_Thomas_%C3%A0_Kempis,_RP-P-1937-865.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Portret_van_Thomas_%C3%A0_Kempis%2C_RP-P-1937-865.jpg",
+    "license": "CC0 1.0 (Rijksmuseum, Amsterdam, RP-P-1937-865, via Wikimedia Commons)",
+    "credit": "Rijksmuseum, Amsterdam (CC0)",
+    "accessed": "2026-12-19",
+    "modifications": "downscaled from 4238 × 6534 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "279d3c233c69397d9b90f41ff23903686153283144359b77302b3a72d40511c1",
+    "width": 1297,
+    "height": 2000,
+    "bytes": 1122294
+  },
+  "drawing": {
+    "file": "MD000408-drawing.svg",
+    "description": "A monastery arch with a smaller arched nook inside it, and an open book resting in the nook: Thomas’s little nook with a little book."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

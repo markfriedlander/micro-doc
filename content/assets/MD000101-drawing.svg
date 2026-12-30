@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="42" r="3.5"/>
+    <path d="M97 47Q94 52 96 64Q97 76 95 84H105Q103 76 104 64Q106 52 103 47Z"/>
+    <path d="M97 50L92 40M103 50L108 40" stroke-width="1.2"/>
+    <path d="M90 84H110V90H90ZM86 90H114V98H86Z"/>
+    <path d="M24 34Q30 29 36 34Q30 39 24 34Z" stroke-width="1.2"/><circle cx="30" cy="34" r="1.6" fill="currentColor" stroke="none"/><path d="M164 34Q170 29 176 34Q170 39 164 34Z" stroke-width="1.2"/><circle cx="170" cy="34" r="1.6" fill="currentColor" stroke="none"/><path d="M24 88Q30 83 36 88Q30 93 24 88Z" stroke-width="1.2"/><circle cx="30" cy="88" r="1.6" fill="currentColor" stroke="none"/><path d="M164 88Q170 83 176 88Q170 93 164 88Z" stroke-width="1.2"/><circle cx="170" cy="88" r="1.6" fill="currentColor" stroke="none"/>
+    <path d="M37 35L95 42M163 35L105 60M37 87L94 74M163 87L112 94" stroke-width="0.8" stroke-dasharray="1.5 2.5"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">WHOSE VERSION</text>
+</svg>

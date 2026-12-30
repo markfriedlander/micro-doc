@@ -1,0 +1,316 @@
+{
+  "id": "MD000595",
+  "subject": {
+    "title": "James Hutton – Uniformitarianism (Geology)",
+    "canon_ref": "canon.txt:184 27. James Hutton – Uniformitarianism (Geology)"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1788",
+    "kind": "event",
+    "start": 1788,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Three men in a boat went looking for where two rocks meet.",
+  "turn": "How do you measure time that nobody was there to count?",
+  "body": "James Hutton, a Scottish farmer and scientist, argued that slow, ordinary forces still at work, such as erosion and uplift, had shaped the whole Earth. In 1788, at Siccar Point, he showed two companions what that meant: a world far older than the 6,000 years many then believed.",
+  "story": [
+    {
+      "label": "Washing away",
+      "text": "Hutton farmed in Berwickshire, Scotland, for fourteen years. Soil, he wrote, is “nothing but the materials collected from the destruction of the solid land,” and running water is always carrying it toward the sea.\n\nSo why is there any land left? His answer was a cycle. Sediment gathers on the seabed, turns to rock under heat and pressure, and is raised up as new land. Then it wears away again."
+    },
+    {
+      "label": "No measure",
+      "text": "How long does that take? Hutton looked for a coastline that had measurably shrunk. A human lifetime showed too little, so he turned to the Greeks and Romans.\n\nThey were no help. The Isthmus of Corinth, he wrote, was “apparently the same” as two or three thousand years before. He was certain that coasts were wasting away, but so slowly that nobody could say how fast."
+    },
+    {
+      "label": "Siccar Point",
+      "text": "June 1788. Hutton, John Playfair and Sir James Hall sail close under the Berwickshire cliffs.\n\nAt Siccar Point they land on gray rock whose beds stand nearly upright. Across the broken tops lies red sandstone. Hutton reads it in order: sediment settles flat, hardens, is tipped on end, wears down, sinks under the sea, and is buried by new sand.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000595-b3.svg",
+        "description": "Four schematic steps, left to right: flat layers settle under water; the layers are tilted upright; their tops are worn away; new flat layers bury them. Labelled SETTLE, TILT, WEAR, BURY."
+      }
+    },
+    {
+      "label": "The abyss",
+      "text": "“The mind seemed to grow giddy,” Playfair wrote, “by looking so far into the abyss of time.”\n\nHutton declined to put a number on it. His theory, printed that same year, closes by saying he finds “no vestige of a beginning,—no prospect of an end.” Geologists now say tens of millions of years passed between the gray rock and the red."
+    },
+    {
+      "label": "The long name",
+      "text": "Hutton’s idea spread through Playfair and then Charles Lyell, whose *Principles of Geology* began appearing in 1830. It became known as uniformitarianism: the present is the key to the past.\n\nIt has been corrected since. Hutton thought everything happened at a similar rate, geologist Stephen Marshak notes, which doesn’t account for violent events like eruptions. And Earth’s age now has a number: 4.5 billion years."
+    }
+  ],
+  "meaning": "Hutton could not watch a mountain wear down. He could watch soil wash away, suppose that it always had, and let time do the rest. The small, dull changes were the evidence.",
+  "closing": "What near you is changing too slowly for anyone to notice?",
+  "related": [
+    {
+      "id": "MD000139",
+      "why": "Another place where flat rock lies on upright rock, with far more time missing in between."
+    },
+    {
+      "id": "MD000014",
+      "why": "Darwin took Lyell’s first volume, which built on Hutton, aboard the Beagle. His theory needed all that time."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Abyss of Time",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/images/92598/the-abyss-of-time",
+      "accessed": "2026-12-27",
+      "supports": "Body: farmer and scientist; an Earth much older than 6,000 years"
+    },
+    {
+      "title": "The Abyss of Time",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/images/92598/the-abyss-of-time",
+      "accessed": "2026-12-27",
+      "supports": "Body: the common belief"
+    },
+    {
+      "title": "The Abyss of Time",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/images/92598/the-abyss-of-time",
+      "accessed": "2026-12-27",
+      "supports": "Body: who Hutton was"
+    },
+    {
+      "title": "Scientist of the Day: James Hutton",
+      "publisher": "The Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/james-hutton/",
+      "accessed": "2026-12-27",
+      "supports": "Body: small forces over long periods; The abyss: the theory appeared in 1788"
+    },
+    {
+      "title": "Siccar Point: Hutton’s classic unconformity (quoting John Playfair, 1805)",
+      "publisher": "Edinburgh Geological Society excursion guide, via Scottish Geology Trust",
+      "url": "https://geoguide.scottishgeologytrust.org/p/egs/egs_lo/egs_lo_18_siccarpoint",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Siccar Point: the boat, and what they were looking for"
+    },
+    {
+      "title": "Siccar Point: Hutton’s classic unconformity (quoting John Playfair, 1805)",
+      "publisher": "Edinburgh Geological Society excursion guide, via Scottish Geology Trust",
+      "url": "https://geoguide.scottishgeologytrust.org/p/egs/egs_lo/egs_lo_18_siccarpoint",
+      "accessed": "2026-12-27",
+      "supports": "Headline: looking for the contact of the two rocks"
+    },
+    {
+      "title": "Hutton, James",
+      "publisher": "Dictionary of Scientific Biography, via MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Hutton_James.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Washing away: fourteen years of farming"
+    },
+    {
+      "title": "Theory of the Earth, vol. I (1795; chapter I restates the 1788 paper)",
+      "publisher": "James Hutton, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/12861/pg12861.txt",
+      "accessed": "2026-12-27",
+      "supports": "Washing away: soil"
+    },
+    {
+      "title": "Theory of the Earth, vol. I (1795; chapter I restates the 1788 paper)",
+      "publisher": "James Hutton, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/12861/pg12861.txt",
+      "accessed": "2026-12-27",
+      "supports": "Washing away: water carries the soil off"
+    },
+    {
+      "title": "The Blasphemous Geologist Who Rocked Our Understanding of Earth’s Age",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/father-modern-geology-youve-never-heard-180960203/",
+      "accessed": "2026-12-27",
+      "supports": "Washing away: the cycle"
+    },
+    {
+      "title": "Theory of the Earth, vol. I (1795; chapter I restates the 1788 paper)",
+      "publisher": "James Hutton, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/12861/pg12861.txt",
+      "accessed": "2026-12-27",
+      "supports": "No measure: a lifetime shows too little"
+    },
+    {
+      "title": "Theory of the Earth, vol. I (1795; chapter I restates the 1788 paper)",
+      "publisher": "James Hutton, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/12861/pg12861.txt",
+      "accessed": "2026-12-27",
+      "supports": "No measure: the Greeks and Romans"
+    },
+    {
+      "title": "Theory of the Earth, vol. I (1795; chapter I restates the 1788 paper)",
+      "publisher": "James Hutton, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/12861/pg12861.txt",
+      "accessed": "2026-12-27",
+      "supports": "No measure: Corinth"
+    },
+    {
+      "title": "Theory of the Earth, vol. I (1795; chapter I restates the 1788 paper)",
+      "publisher": "James Hutton, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/12861/pg12861.txt",
+      "accessed": "2026-12-27",
+      "supports": "No measure: certain, but too slow to measure"
+    },
+    {
+      "title": "Siccar Point",
+      "publisher": "National Center for Science Education",
+      "url": "https://ncse.com/siccar-point",
+      "accessed": "2026-12-27",
+      "supports": "Siccar Point: June 1788 and the three men"
+    },
+    {
+      "title": "Siccar Point (100 Great Geosites)",
+      "publisher": "The Geological Society of London",
+      "url": "https://geolsoc.org.uk/GeositesSiccarPoint",
+      "accessed": "2026-12-27",
+      "supports": "Siccar Point: the upright beds and the red sandstone over them"
+    },
+    {
+      "title": "Siccar Point",
+      "publisher": "National Center for Science Education",
+      "url": "https://ncse.com/siccar-point",
+      "accessed": "2026-12-27",
+      "supports": "Siccar Point: the order of events"
+    },
+    {
+      "title": "Siccar Point",
+      "publisher": "National Center for Science Education",
+      "url": "https://ncse.com/siccar-point",
+      "accessed": "2026-12-27",
+      "supports": "Siccar Point: gray rock, tilted"
+    },
+    {
+      "title": "Siccar Point: Hutton’s classic unconformity (quoting John Playfair, 1805)",
+      "publisher": "Edinburgh Geological Society excursion guide, via Scottish Geology Trust",
+      "url": "https://geoguide.scottishgeologytrust.org/p/egs/egs_lo/egs_lo_18_siccarpoint",
+      "accessed": "2026-12-27",
+      "supports": "The abyss: Playfair’s words"
+    },
+    {
+      "title": "Hutton, James",
+      "publisher": "Dictionary of Scientific Biography, via MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Hutton_James.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The abyss: Hutton declined to estimate a figure"
+    },
+    {
+      "title": "Theory of the Earth, vol. I (1795; chapter I restates the 1788 paper)",
+      "publisher": "James Hutton, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/12861/pg12861.txt",
+      "accessed": "2026-12-27",
+      "supports": "The abyss: the closing line"
+    },
+    {
+      "title": "The Abyss of Time",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/images/92598/the-abyss-of-time",
+      "accessed": "2026-12-27",
+      "supports": "The abyss: the modern figure"
+    },
+    {
+      "title": "Hutton, James",
+      "publisher": "Dictionary of Scientific Biography, via MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Hutton_James.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The long name: Playfair and Lyell"
+    },
+    {
+      "title": "The Blasphemous Geologist Who Rocked Our Understanding of Earth’s Age",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/father-modern-geology-youve-never-heard-180960203/",
+      "accessed": "2026-12-27",
+      "supports": "The long name: the principle"
+    },
+    {
+      "title": "The Blasphemous Geologist Who Rocked Our Understanding of Earth’s Age",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/father-modern-geology-youve-never-heard-180960203/",
+      "accessed": "2026-12-27",
+      "supports": "The long name: Marshak’s correction"
+    },
+    {
+      "title": "The Blasphemous Geologist Who Rocked Our Understanding of Earth’s Age",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/father-modern-geology-youve-never-heard-180960203/",
+      "accessed": "2026-12-27",
+      "supports": "The long name: Earth’s age"
+    },
+    {
+      "title": "Theory of the Earth, vol. I (1795; chapter I restates the 1788 paper)",
+      "publisher": "James Hutton, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/12861/pg12861.txt",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: supposing steady operations"
+    },
+    {
+      "title": "The Blasphemous Geologist Who Rocked Our Understanding of Earth’s Age",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/father-modern-geology-youve-never-heard-180960203/",
+      "accessed": "2026-12-27",
+      "supports": "Related link: evolution needed the time"
+    },
+    {
+      "title": "The Blasphemous Geologist Who Rocked Our Understanding of Earth’s Age",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/father-modern-geology-youve-never-heard-180960203/",
+      "accessed": "2026-12-27",
+      "supports": "Related link: Lyell built on Hutton"
+    },
+    {
+      "title": "Charles Darwin’s plant collections from the voyage of the Beagle (Duncan M. Porter, 1980, PDF)",
+      "publisher": "Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/pdf/1980_Porter_A879.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Related link: Darwin had the first volume before the Beagle sailed"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Abyss of Time (NASA Earth Observatory)",
+      "url": "https://earthobservatory.nasa.gov/images/92598/the-abyss-of-time"
+    },
+    {
+      "kind": "read",
+      "title": "The blasphemous geologist (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/history/father-modern-geology-youve-never-heard-180960203/"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000595.jpg",
+    "render": "original",
+    "description": "Siccar Point, Scotland: gray beds of rock standing nearly upright, with a sloping slab of red sandstone lying across them and the sea behind.",
+    "creator": "Lysippos (Wikimedia Commons user)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hutton%27s_unconformity_siccar_point.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Hutton%27s_unconformity_siccar_point.JPG",
+    "license": "CC BY 3.0",
+    "credit": "Lysippos, CC BY 3.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled to 2000 px on the long edge with sips; no crop.",
+    "restrictions": "Attribution required (CC BY 3.0).",
+    "sha256": "a654590125354148fd6e11329d6314f5732f32be20dfd6d82bbc28d0c9973faa",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 969588
+  },
+  "drawing": {
+    "file": "MD000595-drawing.svg",
+    "description": "Three small figures in a boat, one pointing at a cliff where a gently sloping slab of layered rock lies across beds standing on end. Labelled SICCAR POINT."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

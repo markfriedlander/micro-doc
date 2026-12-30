@@ -1,0 +1,349 @@
+{
+  "id": "MD000598",
+  "subject": {
+    "title": "Light Bulb (Thomas Edison, Joseph Swan)",
+    "canon_ref": "canon.txt:1220"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1879",
+    "kind": "event",
+    "start": 1879,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1979 the light bulb turned 100 twice.",
+  "turn": "What did Edison’s bulb have that Swan’s didn’t?",
+  "body": "The British marked February 1879, when Joseph Swan showed his bulb in Newcastle. The Americans marked October, and Thomas Edison’s. Both made carbon glow in a vacuum. Edison’s carbon was as thin as thread, and that helped make it practical to wire a city.",
+  "story": [
+    {
+      "label": "Newcastle",
+      "text": "Carbon glows when a current runs through it, but in air it burns away. Swan’s bulb of 1860 failed because the pumps of the day left too much air inside.\n\nBetter pumps came, and he went back to it. On February 3, 1879, he showed a crowd of 700 in Newcastle a carbon lamp that kept its glow. In New Jersey, Edison was still working with platinum."
+    },
+    {
+      "label": "The gaslight plan",
+      "text": "Edison had set himself a different problem: to replace the gaslight of lower Manhattan.\n\nA gas lamp can be turned off without darkening the house. Electric lamps then were strung in series, one after another on a single wire, so all went on and off together. Edison wanted each on its own branch between two main wires. We call that a parallel circuit, and homes are still wired that way."
+    },
+    {
+      "label": "The copper",
+      "text": "The plan had a price. Swan’s lamp held a carbon rod, which resists a current only a little. Put many side by side and together they draw a flood of it.\n\nA big current wastes power heating the wires, unless the wires are very thick. Edison’s assistant Charles Batchelor saw the flaw in one competing design: it “would want enormous large conductors.” Copper that thick would cost too much."
+    },
+    {
+      "label": "Why thin wins",
+      "text": "The way out was a lamp that resists more. Power is voltage times current. So if you double the voltage, half the current delivers the same power.\n\nHeat lost in a wire goes with the square of the current: halve the current, and the same wire wastes only a quarter as much. Or you can use thinner copper. And a long, thin filament has high resistance.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000598-b4.svg",
+        "description": "A schematic comparison of two lamps of equal power. The left bulb holds a short, thick rod and hangs from two thick wires. The right bulb holds a long, thin looped thread and hangs from two thin wires. Labelled SAME POWER."
+      }
+    },
+    {
+      "label": "Sewing thread",
+      "text": "October 1879. Edison’s team bakes a piece of cotton thread, about 13 thousandths of an inch thick, until it is carbon, and seals it in a vacuum. Batchelor notes its resistance: 113 ohms.\n\nIt burns for 13½ hours. Turned up, the bulb cracks an hour later. Within weeks they switch to charred cardboard. On New Year’s Eve those lamps light the laboratory and the street, and extra trains bring crowds."
+    },
+    {
+      "label": "Ediswan",
+      "text": "“I had the mortification one fine morning of finding you on my track and in several particulars ahead of me,” Swan wrote to Edison in 1880, “but now I think I have shot ahead of you.”\n\nOnce he learned that high resistance was needed, he had quickly adapted his own lamps. His British patents were strong, so the rivals merged. From 1883 they sold bulbs together, as Ediswan."
+    }
+  ],
+  "meaning": "Swan made a lamp that worked. Edison, on this reading, began with a whole street of lamps and worked back to the thread. The U.S. Department of Energy’s verdict is that the bulb “can’t be credited to one inventor.”",
+  "closing": "Why did lighting a city depend on the thickness of a thread?",
+  "related": [
+    {
+      "id": "MD000282",
+      "why": "Where the current comes from: Faraday’s 1831 experiment holds the principle behind virtually all of today’s electric power."
+    },
+    {
+      "id": "MD000536",
+      "why": "Another invention with one famous name on it and many hands behind it."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Edison’s lamp was made, from the lab’s own notes (Edison Papers)",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/the-carbon-filament-lamp"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Lighting a Revolution: Competition to Edison’s Lamp",
+      "publisher": "Smithsonian, National Museum of American History",
+      "url": "https://americanhistory.si.edu/lighting/19thcent/comp19.htm",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The copper: Swan’s carbon rod"
+    },
+    {
+      "title": "Scientist of the Day: Joseph Wilson Swan",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/joseph-wilson-swan/",
+      "accessed": "2026-12-27",
+      "supports": "Headline; body: two centenaries"
+    },
+    {
+      "title": "Scientist of the Day: Joseph Wilson Swan",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/joseph-wilson-swan/",
+      "accessed": "2026-12-27",
+      "supports": "Headline; body: the American centenary, October"
+    },
+    {
+      "title": "History of Electric Light (1923)",
+      "publisher": "Henry Schroeder, Smithsonian Institution, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/68326/pg68326.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body: Edison’s thin carbon in a vacuum, and why it mattered"
+    },
+    {
+      "title": "Joseph Swan",
+      "publisher": "Northern Innovation, Newcastle University",
+      "url": "https://research.ncl.ac.uk/northerninnovation/exhibits/josephswan",
+      "accessed": "2026-12-27",
+      "supports": "Newcastle: the 1860 bulb and the pumps"
+    },
+    {
+      "title": "Scientist of the Day: Joseph Wilson Swan",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/joseph-wilson-swan/",
+      "accessed": "2026-12-27",
+      "supports": "Newcastle: carbon burned away in a poor vacuum"
+    },
+    {
+      "title": "Scientist of the Day: Joseph Wilson Swan",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/joseph-wilson-swan/",
+      "accessed": "2026-12-27",
+      "supports": "Newcastle: February 3, 1879, a crowd of 700"
+    },
+    {
+      "title": "Scientist of the Day: Joseph Wilson Swan",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/joseph-wilson-swan/",
+      "accessed": "2026-12-27",
+      "supports": "Newcastle: it kept its glow"
+    },
+    {
+      "title": "The Carbon-Filament Lamp",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/the-carbon-filament-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Newcastle: Edison still on platinum, before returning to carbon"
+    },
+    {
+      "title": "Conceiving the System",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/conceiving-the-system",
+      "accessed": "2026-12-27",
+      "supports": "The gaslight plan: lower Manhattan"
+    },
+    {
+      "title": "History of Electric Light (1923)",
+      "publisher": "Henry Schroeder, Smithsonian Institution, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/68326/pg68326.txt",
+      "accessed": "2026-12-27",
+      "supports": "The gaslight plan: the series system"
+    },
+    {
+      "title": "Conceiving the System",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/conceiving-the-system",
+      "accessed": "2026-12-27",
+      "supports": "The gaslight plan: parallel circuits"
+    },
+    {
+      "title": "College Physics 2e: 21.1 Resistors in Series and Parallel",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "accessed": "2026-12-27",
+      "supports": "The gaslight plan: still wired that way"
+    },
+    {
+      "title": "Conceiving the System",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/conceiving-the-system",
+      "accessed": "2026-12-27",
+      "supports": "The copper: Batchelor on a competing design"
+    },
+    {
+      "title": "Conceiving the System",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/conceiving-the-system",
+      "accessed": "2026-12-27",
+      "supports": "The copper: heat, thick copper, cost"
+    },
+    {
+      "title": "Conceiving the System",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/conceiving-the-system",
+      "accessed": "2026-12-27",
+      "supports": "The copper; Why thin wins: voltage up, conductors smaller, high resistance"
+    },
+    {
+      "title": "History of Electric Light (1923)",
+      "publisher": "Henry Schroeder, Smithsonian Institution, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/68326/pg68326.txt",
+      "accessed": "2026-12-27",
+      "supports": "Why thin wins: a high-resistance lamp takes little current"
+    },
+    {
+      "title": "College Physics 2e, 20.4: Electric Power and Energy",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "accessed": "2026-12-27",
+      "supports": "Why thin wins: the page lists P = IV and P = I²R"
+    },
+    {
+      "title": "Physics, 20.2: Motors, Generators, and Transformers",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/physics/pages/20-2-motors-generators-and-transformers",
+      "accessed": "2026-12-27",
+      "supports": "Why thin wins: a wire heats with the current it carries (loss given as current squared times resistance)"
+    },
+    {
+      "title": "College Physics 2e, 23.7: Transformers",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers",
+      "accessed": "2026-12-27",
+      "supports": "Why thin wins: higher voltage, less current, less loss"
+    },
+    {
+      "title": "History of Electric Light (1923)",
+      "publisher": "Henry Schroeder, Smithsonian Institution, Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/68326/pg68326.txt",
+      "accessed": "2026-12-27",
+      "supports": "Why thin wins: long, thin carbon"
+    },
+    {
+      "title": "The Carbon-Filament Lamp",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/the-carbon-filament-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Sewing thread: the thread"
+    },
+    {
+      "title": "The Carbon-Filament Lamp",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/the-carbon-filament-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Sewing thread: 113 ohms"
+    },
+    {
+      "title": "The Carbon-Filament Lamp",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/the-carbon-filament-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Sewing thread: 13½ hours, then turned up"
+    },
+    {
+      "title": "The Carbon-Filament Lamp",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/the-carbon-filament-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Sewing thread: the bulb cracks"
+    },
+    {
+      "title": "The Carbon-Filament Lamp",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/the-carbon-filament-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Sewing thread: charred cardboard, by November 16"
+    },
+    {
+      "title": "Paper Horseshoe Filament Lamp Used at New Year’s Eve Demonstration of the Edison Lighting System, 1879",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/83459",
+      "accessed": "2026-12-27",
+      "supports": "Sewing thread: paper lamps lit the New Year’s Eve display"
+    },
+    {
+      "title": "Demonstrating the New Light",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/demonstrating-the-new-light",
+      "accessed": "2026-12-27",
+      "supports": "Sewing thread: extra trains"
+    },
+    {
+      "title": "Demonstrating the New Light",
+      "publisher": "Thomas A. Edison Papers, Rutgers University",
+      "url": "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/demonstrating-the-new-light",
+      "accessed": "2026-12-27",
+      "supports": "Sewing thread: the laboratory and the street"
+    },
+    {
+      "title": "Joseph Swan",
+      "publisher": "Northern Innovation, Newcastle University",
+      "url": "https://research.ncl.ac.uk/northerninnovation/exhibits/josephswan",
+      "accessed": "2026-12-27",
+      "supports": "Ediswan: Swan’s letter of 24 September 1880"
+    },
+    {
+      "title": "Lighting a Revolution: Competition to Edison’s Lamp",
+      "publisher": "Smithsonian, National Museum of American History",
+      "url": "https://americanhistory.si.edu/lighting/19thcent/comp19.htm",
+      "accessed": "2026-12-27",
+      "supports": "Ediswan: Swan adapts"
+    },
+    {
+      "title": "Lighting a Revolution: Competition to Edison’s Lamp",
+      "publisher": "Smithsonian, National Museum of American History",
+      "url": "https://americanhistory.si.edu/lighting/19thcent/comp19.htm",
+      "accessed": "2026-12-27",
+      "supports": "Ediswan: strong patents, merger"
+    },
+    {
+      "title": "Joseph Swan",
+      "publisher": "Northern Innovation, Newcastle University",
+      "url": "https://research.ncl.ac.uk/northerninnovation/exhibits/josephswan",
+      "accessed": "2026-12-27",
+      "supports": "Ediswan: 1883 and the name"
+    },
+    {
+      "title": "The History of the Light Bulb",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/articles/history-light-bulb",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: no single inventor"
+    },
+    {
+      "title": "Edison Paper Horseshoe Filament Lamp, 1879",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/199162",
+      "accessed": "2026-12-27",
+      "supports": "Image: the lamp is probably this one (its number ends in 88, on loan to the Chicago museum)"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000598.jpg",
+    "render": "original",
+    "description": "An Edison lamp of 1879: a round glass bulb on a turned wooden base. Inside stands a thin, broken curve of dark carbon, probably what is left of a horseshoe of charred paper.",
+    "creator": "Daderot",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Demonstration_light_bulb,_stated_to_be_the_first_light_bulb_ever_lit_in_public,_1879,_from_Henry_Ford_collections_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06446.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Demonstration_light_bulb%2C_stated_to_be_the_first_light_bulb_ever_lit_in_public%2C_1879%2C_from_Henry_Ford_collections_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06446.JPG",
+    "license": "CC0",
+    "credit": "Photo: Daderot, via Wikimedia Commons. Lamp from the Henry Ford collections, shown at the Museum of Science and Industry, Chicago",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px with sips; no crop",
+    "restrictions": null,
+    "sha256": "e29532e4384af1fed4f3533da1cddcef19b7e4af3098bcb9d0016ba3fe2286b6",
+    "width": 1333,
+    "height": 2000,
+    "bytes": 463296
+  },
+  "drawing": {
+    "file": "MD000598-drawing.svg",
+    "description": "A spool of sewing thread stands beside a glass light bulb. The thread runs from the spool, up through the base of the bulb, and makes a single loop inside, where it glows. Labelled COTTON THREAD."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

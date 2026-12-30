@@ -1,0 +1,239 @@
+{
+  "id": "MD000210",
+  "subject": {
+    "title": "Chartres Cathedral — France",
+    "canon_ref": "canon.txt:824"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": null,
+  "format": 2,
+  "headline": "Blue that outlasted a fire",
+  "turn": "The glass outlasted two world wars. Both times it had to come down.",
+  "body": "Several stained-glass panels at Chartres Cathedral survived the fire of 1194. The panels of Our Lady of the Beautiful Window were set into a larger Gothic window, where the Virgin still wears a pale blue tunic. A piece of the earlier cathedral lives on in the one that replaced it.",
+  "story": [
+    {
+      "label": "One hour",
+      "text": "March 1936. The architect Achille Carlier has a plan to save the windows if war comes: 350 people on scaffolding, all the glass down at once, in one hour. In 1918 it took five months. His volunteers hold a trial in the cathedral.\n\nIt takes four times as long as planned, and shows how much could go wrong. Officials call the scheme utopian. The state turns to master glaziers instead."
+    },
+    {
+      "label": "Down the quarry",
+      "text": "The glaziers took under two weeks. By early September 1939, the windows were in crates lined with cork: over 900 of them.\n\nIn June 1940, as the Germans neared, 539 crates left for the Dordogne. They sat 300 meters inside a stone quarry, guarded day and night. A second load never got away; the roads had become too dangerous. It spent the war in the cathedral’s crypt.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000210-b2.svg",
+        "description": "A schematic slice through a hill: a truck outside, a long tunnel, and three crates side by side on the floor of a chamber at the far end. Label: 300 METERS IN."
+      }
+    },
+    {
+      "label": "Snow indoors",
+      "text": "Temporary panes filled the empty windows, until bombing damaged them. In the winters of 1943 and 1944, snow covered the cathedral floor.\n\nOn 28 November 1945, trucks brought most of the crates home and drove right in through the Royal Portal. The last panel went up in October 1948: an Annunciation. It belongs to one of the four windows that had survived the fire of 1194."
+    }
+  ],
+  "closing": "Let your eyes adjust before you look for the blue.",
+  "related": [
+    {
+      "id": "MD000484",
+      "why": "Another French cathedral that came back from fire, spire and all"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the windows were taken down, hidden and returned, with photographs (in French)",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "The windows in order, from the four survivors on",
+      "url": "https://www.chartres-csm.org/en/the-cathedral/the-stained-glass-windows-of-chartres-cathedral/chronology/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Des vitraux sublimes",
+      "publisher": "Cathédrale et trésor de Chartres",
+      "url": "https://www.chartres-cathedrale.fr/decouvrir/des-vitraux-sublimes",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: the panels survived the fire and were set in a Gothic window"
+    },
+    {
+      "title": "Chronologie des vitraux de la cathédrale de Chartres",
+      "publisher": "Chartres Sanctuaire du Monde",
+      "url": "https://www.chartres-csm.org/en/the-cathedral/the-stained-glass-windows-of-chartres-cathedral/chronology/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the Virgin’s tunic is pale blue glass"
+    },
+    {
+      "title": "Chronologie des vitraux de la cathédrale de Chartres",
+      "publisher": "Chartres Sanctuaire du Monde",
+      "url": "https://www.chartres-csm.org/en/the-cathedral/the-stained-glass-windows-of-chartres-cathedral/chronology/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Snow indoors: four windows survived the fire"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One hour: the trial of 28 March 1936 took four times as long as planned, and showed many risks"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One hour: 350 people, one hour, scaffolding, all at once; judged utopian by the historic monuments commission"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn, One hour: the first removal, from May 1918, took five months (all but the rose windows)"
+    },
+    {
+      "title": "Jean Moulin a-t-il fait déposer les vitraux de la cathédrale de Chartres ? (quoting the Chartres tourist office)",
+      "publisher": "Guichet du Savoir, Bibliothèque municipale de Lyon",
+      "url": "https://www.guichetdusavoir.org/question/voir/136133",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Down the quarry: under two weeks, in late August and early September 1939"
+    },
+    {
+      "title": "Jean Moulin a-t-il fait déposer les vitraux de la cathédrale de Chartres ? (quoting the Chartres tourist office)",
+      "publisher": "Guichet du Savoir, Bibliothèque municipale de Lyon",
+      "url": "https://www.guichetdusavoir.org/question/voir/136133",
+      "accessed": "2026-12-29",
+      "supports": "Turn: the windows came down in both world wars"
+    },
+    {
+      "title": "Jean Moulin a-t-il fait déposer les vitraux de la cathédrale de Chartres ? (quoting the Chartres tourist office)",
+      "publisher": "Guichet du Savoir, Bibliothèque municipale de Lyon",
+      "url": "https://www.guichetdusavoir.org/question/voir/136133",
+      "accessed": "2026-12-29",
+      "supports": "Down the quarry: over 900 crates, lined with cork"
+    },
+    {
+      "title": "Jean Moulin a-t-il fait déposer les vitraux de la cathédrale de Chartres ? (quoting the Chartres tourist office)",
+      "publisher": "Guichet du Savoir, Bibliothèque municipale de Lyon",
+      "url": "https://www.guichetdusavoir.org/question/voir/136133",
+      "accessed": "2026-12-29",
+      "supports": "Down the quarry: 539 crates left; the others stayed in the crypt"
+    },
+    {
+      "title": "Jean Moulin a-t-il fait déposer les vitraux de la cathédrale de Chartres ? (quoting the Chartres tourist office)",
+      "publisher": "Guichet du Savoir, Bibliothèque municipale de Lyon",
+      "url": "https://www.guichetdusavoir.org/question/voir/136133",
+      "accessed": "2026-12-29",
+      "supports": "Down the quarry: the underground quarry at Fongrenon, in the Dordogne"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Down the quarry, and its picture: 300 meters inside; crates laid side by side, never stacked"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Down the quarry: guarded day and night"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Down the quarry: why the second load never left"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Snow indoors: snow on the floor"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Snow indoors: the temporary panes damaged by bombing"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Snow indoors: the trucks drove into the cathedral"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Snow indoors: most of the crates, not all; 70 damaged by damp followed on 15 December"
+    },
+    {
+      "title": "Jean Moulin a-t-il fait déposer les vitraux de la cathédrale de Chartres ? (quoting the Chartres tourist office)",
+      "publisher": "Guichet du Savoir, Bibliothèque municipale de Lyon",
+      "url": "https://www.guichetdusavoir.org/question/voir/136133",
+      "accessed": "2026-12-29",
+      "supports": "Snow indoors: the windows back in October 1948"
+    },
+    {
+      "title": "La dépose des vitraux de la cathédrale de Chartres (Thierry Baritaud)",
+      "publisher": "Centre international du Vitrail, Chartres",
+      "url": "https://www.ressources-centre-vitrail.org/wp-content/uploads/2015/02/DEPOSE-VITRAUX-CHARTRES-A4-BD.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Snow indoors: the last panel"
+    },
+    {
+      "title": "Chronologie des vitraux de la cathédrale de Chartres",
+      "publisher": "Chartres Sanctuaire du Monde",
+      "url": "https://www.chartres-csm.org/en/the-cathedral/the-stained-glass-windows-of-chartres-cathedral/chronology/",
+      "accessed": "2026-12-29",
+      "supports": "Snow indoors: the Annunciation belongs to the western Life of Christ window, one of the four"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000210.jpg",
+    "render": "original",
+    "description": "Chartres Cathedral viewed from the southeast, with the south transept and towers.",
+    "creator": "Olvr",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Chartres.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Notre_Dame_de_Chartres.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Olvr / Wikimedia Commons, CC BY-SA 3.0",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
+    "restrictions": "Attribution and share-alike on adapted copies if redistributed",
+    "sha256": "e965326c46d83eaaa3c55cb63fde665504ad6b79c0829a15faf708245e4b0359",
+    "bytes": 765626,
+    "width": 2000,
+    "height": 1526
+  },
+  "drawing": {
+    "file": "MD000210-drawing.svg",
+    "description": "A pointed window divided into small panes."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

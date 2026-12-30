@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 96h176"/>
+    <path d="M128 96a22 22 0 0 1 44 0"/>
+    <path d="M150 66v-8M128 72l-5-5M172 72l5-5M118 86h-7M182 86h7" stroke-width="1"/>
+    <g stroke-width="1">
+      <circle cx="30" cy="80" r="2.2"/><path d="M30 82v7M30 89l-3 7M30 89l3 7"/>
+      <circle cx="52" cy="80" r="2.2"/><path d="M52 82v7M52 89l-3 7M52 89l3 7"/>
+      <circle cx="74" cy="80" r="2.2" stroke-dasharray="1.5 2"/><path d="M74 82v7M74 89l-3 7M74 89l3 7" stroke-dasharray="1.5 2"/>
+      <circle cx="96" cy="80" r="2.2" stroke-dasharray="1 3"/><path d="M96 82v7M96 89l-3 7M96 89l3 7" stroke-dasharray="1 3"/>
+    </g>
+    <path d="M20 108h160M40 116h120" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE EARTH ABIDETH</text>
+</svg>

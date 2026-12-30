@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 106.500V10H136L148 22V122H52V119.500"/>
+    <path d="M136 10V22H148" stroke-width="1.100"/>
+    <path d="M84 37C78 37 76 29 83 28C84 21 94 19 98 24C103 19 113 21 114 27C121 27 122 37 115 37Z"/>
+    <path d="M91 30H108" stroke-width="1.100"/>
+    <path d="M60 48H140M100 48V114"/>
+    <path d="M62 60H91M62 71H86M62 82H90M62 93H70" stroke-width="1.300"/>
+    <g transform="translate(72 93) rotate(-45)">
+      <path d="M0 0L-9 -4V4Z"/>
+      <path d="M-9 -4H-52V4H-9M-46 -4V4M-9 0H-46" stroke-width="1.200"/>
+      <path d="M0 0L-3 -1.300V1.300Z" fill="currentColor"/>
+    </g>
+  </g>
+  <text x="101" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FACTS ONLY</text>
+</svg>

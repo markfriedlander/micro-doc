@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- mesas and plain -->
+    <path d="M14 48H30L34 34H62L67 48H128L132 40H156L160 48H186" stroke-width="1.200"/>
+    <path d="M20 74H52M76 80H98M150 76H180M142 88H164" stroke-width="0.900"/>
+    <!-- riders and dust -->
+    <path d="M103 64l-1.6 -1.6M103 64h4M103.5 64l-.8 3M106.5 64l.8 3M105 64v-3.200M103.8 60.6h2.400" stroke-width="1"/><path d="M111 65.5l-1.6 -1.6M111 65.5h4M111.5 65.5l-.8 3M114.5 65.5l.8 3M113 65.5v-3.200M111.8 62.1h2.400" stroke-width="1"/><path d="M118 63.5l-1.6 -1.6M118 63.5h4M118.5 63.5l-.8 3M121.5 63.5l.8 3M120 63.5v-3.200M118.8 60.1h2.400" stroke-width="1"/><path d="M126 65l-1.6 -1.6M126 65h4M126.5 65l-.8 3M129.5 65l.8 3M128 65v-3.200M126.8 61.6h2.400" stroke-width="1"/>
+    <path d="M134 65C137 61 140 64 143 61C146 58 149 62 153 59M137 68C142 66 146 68 151 65" stroke-width="0.900"/>
+    <!-- left man -->
+    <path d="M38 92C44 88 50 90 56 90C62 90 70 88 76 92C70 96 44 96 38 92Z"/>
+    <path d="M46 89.500C46 80 48 76 53 78C56 79 58 79 61 78C66 76 68 80 68 89.500"/>
+    <path d="M49 95V101C49 105 65 105 65 101V95"/>
+    <path d="M30 124C31 112 38 107 49 104M65 104C76 107 83 112 84 124"/>
+    <!-- right man -->
+    <path d="M104 97C110 93 116 95 122 95C128 95 136 93 142 97C136 101 110 101 104 97Z"/>
+    <path d="M112 94.500C112 86 113 82 117 82H127C131 82 132 86 132 94.500"/>
+    <path d="M115 100V105C115 109 129 109 129 105V100"/>
+    <path d="M97 124C98 115 104 111 115 108M129 108C140 111 146 115 147 124"/>
+    <!-- ledge -->
+    <path d="M12 118L22 114L30 124H84L90 119L97 124H147L156 116L168 120L188 117"/>
+  </g>
+  <text x="100" y="141" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THOSE GUYS</text>
+</svg>

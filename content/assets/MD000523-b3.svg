@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="28" y="24" width="32" height="32"/><rect x="72" y="36" width="20" height="20"/><rect x="104" y="46" width="10" height="10"/>
+    <path d="M122 50h16M134 46l4 4-4 4" stroke-width="1.2"/>
+    <circle cx="160" cy="27" r="5"/><path d="M160 32v14M160 46l-6 10M160 46l6 10M160 36l-9-8M160 36l9-8"/>
+    <path d="M28 70h144" stroke-width="0.8" stroke-dasharray="2 4"/>
+    <rect x="28" y="102" width="10" height="10"/><rect x="50" y="92" width="20" height="20"/><rect x="82" y="80" width="32" height="32"/>
+    <path d="M122 104h16M134 100l4 4-4 4" stroke-width="1.2"/>
+    <circle cx="160" cy="87" r="5"/><path d="M160 92v14M160 106l-6 10M160 106l6 10M160 96l-10-3M160 96l10-3"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SAME SCORE</text>
+</svg>

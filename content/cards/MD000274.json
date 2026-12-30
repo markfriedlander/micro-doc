@@ -1,0 +1,365 @@
+{
+  "id": "MD000274",
+  "subject": {
+    "title": "Kyoto’s historic temples",
+    "canon_ref": "canon.txt:898 23.\tKyoto Historic Temples — Japan"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "794",
+    "kind": "founded",
+    "start": 794,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Kyoto’s Golden Pavilion is younger than the atomic bomb.",
+  "turn": "So why does UNESCO call Kyoto’s often-repaired monuments authentic?",
+  "body": "Kyoto was Japan’s imperial capital from 794 until the mid-1800s; UNESCO lists 17 monuments across Kyoto, Uji and Otsu, nearly all temples and shrines. Few of its wooden buildings survive intact. The Golden Pavilion burned in 1950 and was rebuilt by 1955.",
+  "story": [
+    {
+      "label": "The Golden Pavilion",
+      "text": "1397. Ashikaga Yoshimitsu, the retired shogun, begins a villa on Kyoto’s northwest edge. At its heart, by a pond, stands a relics hall: the Golden Pavilion. Today each floor has a different style, and the upper two are covered in gold-leafed lacquer.\n\nAfter Yoshimitsu’s death, by his will, the villa became a Zen temple. In the Ōnin War of 1467–77, fire destroyed many Zen temples. The pavilion escaped."
+    },
+    {
+      "label": "Target number one",
+      "text": "May 1945. An American committee choosing cities for the atomic bomb ranks Kyoto first. It has over a million people and war factories. Planners mark an aiming point: the railway roundhouse.\n\nSecretary of War Henry Stimson objects. “I don’t want Kyoto bombed,” he tells General Leslie Groves, as Groves later recalled. He keeps it off the list, and in July President Truman backs him.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000274-b2.svg",
+        "description": "A simple street grid with a target circle drawn over it, crossed out by a single firm stroke. Labelled STRUCK OFF."
+      }
+    },
+    {
+      "label": "Why Kyoto?",
+      "text": "The popular answer is personal: Stimson had honeymooned there. The historian Alex Wellerstein went looking and found no honeymoon, only visits in the 1920s. Groves recalled Stimson calling Kyoto a cultural centre and the former capital. Stimson’s diary adds politics: a bombing’s bitterness might push postwar Japan toward Russia, not America.\n\nAnd “spared” is not quite right. Conventional raids hit Kyoto five times in 1945, killing 302 people."
+    },
+    {
+      "label": "Fire, 1950",
+      "text": "The pavilion came through the war. It did not come through the peace. In the early hours of July 2, 1950, an acolyte of the temple set it on fire, and the building, five centuries old, was lost.\n\nIt was rebuilt in 1955 from a detailed reconstruction plan, and regilded in 1987. Yukio Mishima reimagined the arsonist in his novel *The Temple of the Golden Pavilion*."
+    },
+    {
+      "label": "Old by renewal",
+      "text": "UNESCO concedes that only in very rare cases has a whole building, or even part of one, survived intact. What it points to instead is a habit: in Japan, for over a millennium, rigorous respect for original form, decoration and materials.\n\nSince an 1897 law, only damaged parts are repaired or replaced, with careful records. Restorers have gone as far as reproducing original tools.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000274-b5.svg",
+        "description": "A temple bracket and beam in outline, with one new timber, drawn with fresh clean lines, slotted in among the old weathered ones. Labelled THE SAME FORM."
+      }
+    }
+  ],
+  "meaning": "Kyoto’s age lives less in its timber than in its habits. Its temples have burned, been spared and burned again, and UNESCO points to a millennium of careful repair. One reading: the oldest thing in Kyoto is the care.",
+  "closing": "If the pavilion was rebuilt after burning, what makes it still the same building?",
+  "related": [
+    {
+      "id": "MD000231",
+      "why": "The Golden Pavilion was built as a relics hall, made to house sacred relics of the Buddha."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "accessed": "2026-12-17",
+      "supports": "Body and Old by renewal: rarely intact, yet authentic through faithful restoration"
+    },
+    {
+      "title": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "accessed": "2026-12-17",
+      "supports": "Body and date: founded 794, capital until the mid-19th century"
+    },
+    {
+      "title": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "accessed": "2026-12-17",
+      "supports": "Body: 17 component parts"
+    },
+    {
+      "title": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "accessed": "2026-12-17",
+      "supports": "Body: nearly all religious, except Nijo castle"
+    },
+    {
+      "title": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "accessed": "2026-12-17",
+      "supports": "Body: wooden architecture"
+    },
+    {
+      "title": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "accessed": "2026-12-17",
+      "supports": "Old by renewal: the 1897 law"
+    },
+    {
+      "title": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "accessed": "2026-12-17",
+      "supports": "Old by renewal: only damaged parts repaired or replaced, with documentation"
+    },
+    {
+      "title": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "accessed": "2026-12-17",
+      "supports": "Old by renewal: reproducing original tools"
+    },
+    {
+      "title": "About Kinkaku-ji",
+      "publisher": "Shokoku-ji (Rinzai Zen head temple of Kinkaku-ji)",
+      "url": "https://www.shokoku-ji.jp/en/kinkakuji/about/",
+      "accessed": "2026-12-17",
+      "supports": "The Golden Pavilion: Yoshimitsu retired in 1394"
+    },
+    {
+      "title": "About Kinkaku-ji",
+      "publisher": "Shokoku-ji (Rinzai Zen head temple of Kinkaku-ji)",
+      "url": "https://www.shokoku-ji.jp/en/kinkakuji/about/",
+      "accessed": "2026-12-17",
+      "supports": "The Golden Pavilion: villa begun in 1397, the Relics Hall its focus"
+    },
+    {
+      "title": "About Kinkaku-ji",
+      "publisher": "Shokoku-ji (Rinzai Zen head temple of Kinkaku-ji)",
+      "url": "https://www.shokoku-ji.jp/en/kinkakuji/about/",
+      "accessed": "2026-12-17",
+      "supports": "The Golden Pavilion: northwest Kyoto"
+    },
+    {
+      "title": "About Kinkaku-ji",
+      "publisher": "Shokoku-ji (Rinzai Zen head temple of Kinkaku-ji)",
+      "url": "https://www.shokoku-ji.jp/en/kinkakuji/about/",
+      "accessed": "2026-12-17",
+      "supports": "The Golden Pavilion: turned into a temple after his death, by his will"
+    },
+    {
+      "title": "About Kinkaku-ji",
+      "publisher": "Shokoku-ji (Rinzai Zen head temple of Kinkaku-ji)",
+      "url": "https://www.shokoku-ji.jp/en/kinkakuji/about/",
+      "accessed": "2026-12-17",
+      "supports": "The Golden Pavilion: Ōnin War fires; the pavilion escaped"
+    },
+    {
+      "title": "About Kinkaku-ji",
+      "publisher": "Shokoku-ji (Rinzai Zen head temple of Kinkaku-ji)",
+      "url": "https://www.shokoku-ji.jp/en/kinkakuji/about/",
+      "accessed": "2026-12-17",
+      "supports": "Related: a relics hall made to house relics of the Buddha"
+    },
+    {
+      "title": "Rokuon-ji Temple (Kinkaku-ji Temple)",
+      "publisher": "Kyoto City",
+      "url": "https://ja.kyoto.travel/komafuda/show.php?id=2251&lang=en",
+      "accessed": "2026-12-17",
+      "supports": "The Golden Pavilion, today’s building: a different style on each level; gold-leafed lacquer on the upper two"
+    },
+    {
+      "title": "Rokuon-ji Temple (Kinkaku-ji Temple)",
+      "publisher": "Kyoto City",
+      "url": "https://ja.kyoto.travel/komafuda/show.php?id=2251&lang=en",
+      "accessed": "2026-12-17",
+      "supports": "The Golden Pavilion, today’s building: upper levels in gold-leafed lacquer"
+    },
+    {
+      "title": "Rokuon-ji Temple (Kinkaku-ji Temple)",
+      "publisher": "Kyoto City",
+      "url": "https://ja.kyoto.travel/komafuda/show.php?id=2251&lang=en",
+      "accessed": "2026-12-17",
+      "supports": "Headline, body and Fire, 1950: arson in 1950, rebuilt 1955, regilded 1987"
+    },
+    {
+      "title": "Rokuon-ji Temple (Kinkaku-ji Temple)",
+      "publisher": "Kyoto City",
+      "url": "https://ja.kyoto.travel/komafuda/show.php?id=2251&lang=en",
+      "accessed": "2026-12-17",
+      "supports": "The Golden Pavilion: by a pond (the garden centred on the pond)"
+    },
+    {
+      "title": "Kinkakuji Temple",
+      "publisher": "Japan National Tourism Organization",
+      "url": "https://www.japan.travel/en/spot/1152/",
+      "accessed": "2026-12-17",
+      "supports": "Fire, 1950: rebuilt from a detailed reconstruction initiative"
+    },
+    {
+      "title": "The Temple of the Golden Pavilion (book review)",
+      "publisher": "The Japan Times (2014)",
+      "url": "https://www.japantimes.co.jp/culture/2014/08/09/books/book-reviews/temple-golden-pavilion",
+      "accessed": "2026-12-17",
+      "supports": "Fire, 1950: set by an acolyte of the temple; Mishima’s novel"
+    },
+    {
+      "title": "The Temple of the Golden Pavilion (book review)",
+      "publisher": "The Japan Times (2014)",
+      "url": "https://www.japantimes.co.jp/culture/2014/08/09/books/book-reviews/temple-golden-pavilion",
+      "accessed": "2026-12-17",
+      "supports": "Fire, 1950: Mishima reimagined the case"
+    },
+    {
+      "title": "The Golden Pavilion: Ghosts of the Past",
+      "publisher": "Tricycle: The Buddhist Review",
+      "url": "https://tricycle.org/article/golden-pavilion/",
+      "accessed": "2026-12-17",
+      "supports": "Fire, 1950: early hours of July 2, 1950"
+    },
+    {
+      "title": "The Golden Pavilion: Ghosts of the Past",
+      "publisher": "Tricycle: The Buddhist Review",
+      "url": "https://tricycle.org/article/golden-pavilion/",
+      "accessed": "2026-12-17",
+      "supports": "Fire, 1950: five centuries old"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Target number one: in May 1945, Kyoto first on the list"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Target number one: the May meeting"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Target number one: over a million people"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Target number one: war factories"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Target number one: the aiming point at the railway roundhouse"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Target number one: Stimson’s words, in Groves’s recollection"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Target number one: Truman backs him in July"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Headline: the atomic bombings of 1945 (target list finalized July 1945)"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-27",
+      "supports": "Why Kyoto?: a cultural centre and the former capital, in Groves’s recollection"
+    },
+    {
+      "title": "Henry Stimson didn’t go to Kyoto on his honeymoon",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/2023/07/24/henry-stimson-didnt-go-to-kyoto-on-his-honeymoon/",
+      "accessed": "2026-12-27",
+      "supports": "Why Kyoto?: the popular answer"
+    },
+    {
+      "title": "Henry Stimson didn’t go to Kyoto on his honeymoon",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/2023/07/24/henry-stimson-didnt-go-to-kyoto-on-his-honeymoon/",
+      "accessed": "2026-12-27",
+      "supports": "Why Kyoto?: no honeymoon, only visits in the 1920s"
+    },
+    {
+      "title": "The Kyoto misconception",
+      "publisher": "Alex Wellerstein, Restricted Data: A Nuclear History Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267",
+      "accessed": "2026-12-17",
+      "supports": "Why Kyoto?: the political reason in Stimson’s diary"
+    },
+    {
+      "title": "Saved from the worst, Kyoto still bears scars of war",
+      "publisher": "The Japan Times (2025)",
+      "url": "https://www.japantimes.co.jp/life/2025/08/07/travel/kyoto-wwii-aerial-bombing-history",
+      "accessed": "2026-12-17",
+      "supports": "Why Kyoto?: five raids in 1945, 302 deaths"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Kyoto misconception (Alex Wellerstein)",
+      "url": "https://blog.nuclearsecrecy.com/?p=5267"
+    },
+    {
+      "kind": "read",
+      "title": "The history of Kinkaku-ji (Shokoku-ji)",
+      "url": "https://www.shokoku-ji.jp/en/kinkakuji/about/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000274.jpg",
+    "render": "original",
+    "description": "The Golden Pavilion of Kinkaku-ji, its two upper floors in gold, reflected in the pond.",
+    "creator": "OKJaguar",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_iconic_Golden_Pavilion_(%22Kinkaku-ji%22),_Kyoto,_Japan.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/The_iconic_Golden_Pavilion_%28%22Kinkaku-ji%22%29%2C_Kyoto%2C_Japan.jpg",
+    "license": "CC BY 4.0",
+    "credit": "OKJaguar, CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 3919 × 2939 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "de1ad150b910ee2a6c81207495e6ccf232cf61d4f6a48651ff86f750213fd87f",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 1230578
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000274-drawing.svg",
+    "description": "A three-tier roof sits above a ripple that breaks its reflection."
+  },
+  "revision": 2
+}

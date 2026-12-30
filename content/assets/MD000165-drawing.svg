@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="10" y="72" width="16" height="16"/>
+    <path d="M10 80L18 72M10 88L26 72M18 88L26 80" stroke-width="0.8"/>
+    <rect x="30" y="72" width="16" height="16"/>
+    <path d="M30 80L38 72M30 88L46 72M38 88L46 80" stroke-width="0.8"/>
+    <rect x="50" y="72" width="16" height="16"/>
+    <path d="M50 80L58 72M50 88L66 72M58 88L66 80" stroke-width="0.8"/>
+    <rect x="70" y="72" width="16" height="16"/>
+    <path d="M70 80L78 72M70 88L86 72M78 88L86 80" stroke-width="0.8"/>
+    <rect x="90" y="72" width="16" height="16"/>
+    <path d="M90 80L98 72M90 88L106 72M98 88L106 80" stroke-width="0.8"/>
+    <rect x="110" y="72" width="16" height="16"/>
+    <path d="M110 80L118 72M110 88L126 72M118 88L126 80" stroke-width="0.8"/>
+    <rect x="130" y="72" width="16" height="16"/>
+    <circle cx="112" cy="36" r="5"/>
+    <path d="M120.0 36.0L123.0 36.0 M117.7 41.7L119.8 43.8 M112.0 44.0L112.0 47.0 M106.3 41.7L104.2 43.8 M104.0 36.0L101.0 36.0 M106.3 30.3L104.2 28.2 M112.0 28.0L112.0 25.0 M117.7 30.3L119.8 28.2" stroke-width="1"/>
+    <ellipse cx="146" cy="36" rx="6" ry="3.5"/>
+    <rect x="149" y="34.5" width="12" height="3" rx="1.5"/>
+    <path d="M172.8 34.25A6 3.5 0 1 1 172.8 37.75"/>
+    <path d="M165 31l1 2M167 30v2.5M165 41l1-2M167 42v-2.5" stroke-width="0.8"/>
+    <path d="M116 46L135 68" stroke-width="1" stroke-dasharray="2 2"/><path d="M134.6 64.5L135 68L131.6 67.1" stroke-width="1"/><path d="M164 44L143 68" stroke-width="1" stroke-dasharray="2 2"/><path d="M146.4 67.2L143 68L143.4 64.5" stroke-width="1"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">TWO REASONS</text>
+</svg>

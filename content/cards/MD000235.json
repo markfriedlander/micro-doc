@@ -1,0 +1,271 @@
+{
+  "id": "MD000235",
+  "subject": {
+    "title": "Minamata Disease (1950s Japan, mercury poisoning)",
+    "canon_ref": "canon.txt:1263"
+  },
+  "kind": "moment",
+  "category": "Nature",
+  "date": {
+    "display": "1956",
+    "kind": "event",
+    "start": 1956,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The bay carried it home",
+  "turn": "The factory’s own doctor tested its wastewater. He was told to stop.",
+  "body": "Minamata disease was first officially reported in 1956, in Japan. Methylmercury in a chemical factory’s wastewater had built up in the fish and shellfish of the bay. People ate seafood that looked ordinary, and it damaged their nerves and brains.",
+  "story": [
+    {
+      "label": "Two sisters",
+      "text": "April 1956. Two sisters, aged five and two, are admitted to the Chisso chemical company’s hospital in Minamata. They have convulsions, and cannot control their hands and feet.\n\nOn May 1 the hospital’s director, Hajime Hosokawa, reports a disease of unknown cause. Of 54 patients identified that year, later studies found, 17 had already died."
+    },
+    {
+      "label": "Cat 400",
+      "text": "In July 1959, Kumamoto University researchers pointed to organic mercury. That month Hosokawa began feeding cats the factory’s wastewater. By October, cat number 400 had symptoms like the patients’. In November the company told him to stop, and kept the result quiet.\n\nThe wastewater flowed until 1968, the year the government named the factory’s methylmercury as the cause. Later, hospitalized with cancer, Hosokawa described the experiment for the patients’ lawsuit."
+    },
+    {
+      "label": "Kept quiet",
+      "text": "Rimiko Yoshinaga was five when her father died in 1956, after severe convulsions. He was 38 and worked for Chisso. The family lived by the bay and loved its fish.\n\n“It’s taken me 40 years to speak out,” she said in 2026. She is angry, and wants Chisso to pay. But it is complex: her family kept quiet to receive some compensation, and Chisso “provided jobs and supported many families.”"
+    },
+    {
+      "label": "The count",
+      "text": "By the end of 2024, says the National Institute for Minamata Disease, 3,000 people had been officially recognized as patients, 716 of them in Niigata, where another company’s factory poisoned a river. Of the 3,000, 304 were still alive.\n\nA medical aid program covers 38,320 more: people with certain symptoms who ate a lot of the fish, but are not recognized as patients."
+    }
+  ],
+  "closing": "Trace the journey of one meal back to the water.",
+  "related": [
+    {
+      "id": "MD000021",
+      "why": "Another poison moving through a food chain: sprayed leaves, earthworms, robins"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "environmental-movement",
+      "name": "The Environmental Movement"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Rimiko Yoshinaga speaks, seventy years on (Pacific Islands News Association)",
+      "url": "https://pina.com.fj/2026/10/08/minamata-survivor-calls-on-countries-to-act-on-mercury-pollution/"
+    },
+    {
+      "kind": "read",
+      "title": "Questions and answers (National Institute for Minamata Disease)",
+      "url": "https://nimd.env.go.jp/english/qa/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "well_supported",
+  "sources": [
+    {
+      "title": "Occurrence and cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/english/qa/",
+      "supports": "Body; Two sisters: officially reported in 1956; the sisters, five and two",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Minamata Disease: The History and Measures, Chapter 2",
+      "publisher": "Ministry of the Environment, Government of Japan",
+      "url": "https://www.env.go.jp/en/chemi/hs/minamata2002/ch2.html",
+      "supports": "Headline, body: from the factory, through the food chain, into fish and shellfish",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Occurrence and cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/english/qa/",
+      "supports": "Body: the fish looked ordinary",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Occurrence and cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/english/qa/",
+      "supports": "Body: nerves and brain",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "A Social History of Minamata Disease (lecture, PDF)",
+      "publisher": "Kumamoto University",
+      "url": "https://www.c3.kumamoto-u.ac.jp/wp-content/uploads/2022/03/A-Social-History-of-Minamata-Disease.pdf",
+      "supports": "Two sisters: April, the company hospital, Hosokawa’s report of May 1",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "A Social History of Minamata Disease (lecture, PDF)",
+      "publisher": "Kumamoto University",
+      "url": "https://www.c3.kumamoto-u.ac.jp/wp-content/uploads/2022/03/A-Social-History-of-Minamata-Disease.pdf",
+      "supports": "Two sisters: Hosokawa’s report",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Occurrence and cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/english/qa/",
+      "supports": "Two sisters: 54 patients, 17 already dead",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Determination of the cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation",
+      "supports": "Cat 400: Kumamoto University points to organic mercury, July 1959",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Determination of the cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation",
+      "supports": "The turn; Cat 400: the experiment, begun in July 1959",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Determination of the cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation",
+      "supports": "Cat 400: October 1959",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "昭和34年前後を中心とした責任問題 (Responsibility around 1959: committee paper 2, PDF, in Japanese)",
+      "publisher": "Ministry of the Environment, Government of Japan",
+      "url": "https://www.env.go.jp/council/26minamata/y260-05/mat02.pdf",
+      "supports": "Cat 400: symptoms like those of Minamata disease",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Determination of the cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation",
+      "supports": "The turn; Cat 400: told to stop, November 1959",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "昭和34年前後を中心とした責任問題 (Responsibility around 1959: committee paper 2, PDF, in Japanese)",
+      "publisher": "Ministry of the Environment, Government of Japan",
+      "url": "https://www.env.go.jp/council/26minamata/y260-05/mat02.pdf",
+      "supports": "Cat 400: the result was not published",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Determination of the cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation",
+      "supports": "Cat 400: the wastewater kept flowing",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Minamata survivor calls on countries to act on mercury pollution",
+      "publisher": "Pacific Islands News Association",
+      "url": "https://pina.com.fj/2026/10/08/minamata-survivor-calls-on-countries-to-act-on-mercury-pollution/",
+      "supports": "Cat 400: until 1968",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Determination of the cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation",
+      "supports": "Cat 400: the government’s finding, 1968",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "A Social History of Minamata Disease (lecture, PDF)",
+      "publisher": "Kumamoto University",
+      "url": "https://www.c3.kumamoto-u.ac.jp/wp-content/uploads/2022/03/A-Social-History-of-Minamata-Disease.pdf",
+      "supports": "Cat 400: a cancer patient by then, he describes the experiment",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "昭和34年前後を中心とした責任問題 (Responsibility around 1959: committee paper 2, PDF, in Japanese)",
+      "publisher": "Ministry of the Environment, Government of Japan",
+      "url": "https://www.env.go.jp/council/26minamata/y260-05/mat02.pdf",
+      "supports": "Cat 400: he gave the evidence from a cancer hospital, for the patients’ lawsuit",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Minamata survivor calls on countries to act on mercury pollution",
+      "publisher": "Pacific Islands News Association",
+      "url": "https://pina.com.fj/2026/10/08/minamata-survivor-calls-on-countries-to-act-on-mercury-pollution/",
+      "supports": "Kept quiet: Rimiko Yoshinaga’s father",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Minamata survivor calls on countries to act on mercury pollution",
+      "publisher": "Pacific Islands News Association",
+      "url": "https://pina.com.fj/2026/10/08/minamata-survivor-calls-on-countries-to-act-on-mercury-pollution/",
+      "supports": "Kept quiet: the bay and its fish",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Minamata survivor calls on countries to act on mercury pollution",
+      "publisher": "Pacific Islands News Association",
+      "url": "https://pina.com.fj/2026/10/08/minamata-survivor-calls-on-countries-to-act-on-mercury-pollution/",
+      "supports": "Kept quiet: in her words",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Minamata survivor calls on countries to act on mercury pollution",
+      "publisher": "Pacific Islands News Association",
+      "url": "https://pina.com.fj/2026/10/08/minamata-survivor-calls-on-countries-to-act-on-mercury-pollution/",
+      "supports": "Kept quiet: forty years, and her anger",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Minamata survivor calls on countries to act on mercury pollution",
+      "publisher": "Pacific Islands News Association",
+      "url": "https://pina.com.fj/2026/10/08/minamata-survivor-calls-on-countries-to-act-on-mercury-pollution/",
+      "supports": "Kept quiet: she wants Chisso to pay",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Measures to address Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/english/qa/countermeasures",
+      "supports": "The count: recognized patients at the end of 2024",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Occurrence and cause of Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/english/qa/",
+      "supports": "The count: Niigata, another company",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Measures to address Minamata disease",
+      "publisher": "National Institute for Minamata Disease",
+      "url": "https://nimd.env.go.jp/english/qa/countermeasures",
+      "supports": "The count: the medical aid program",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://gkbn.kumagaku.ac.jp/minamata/en/marchives/jikuu/jikuu_9514.html",
+    "description": "Archival photograph in front of the main gate of the Chisso Minamata plant on August 11, 1962.",
+    "creator": "Photographer uncredited; Open Research Center for Minamata Studies (archive)",
+    "credit": "Open Research Center for Minamata Studies, Kumamoto Gakuen University",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000235-drawing.svg",
+    "description": "A pipe, a stretch of water and a fish show the route from factory to food."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 5
+}

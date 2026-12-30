@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="18" y="26" width="84" height="62" rx="4"/>
+    <path d="M40 88l-6 22M80 88l6 22"/>
+    <path d="M24 76h72" stroke-width="0.9"/>
+    <path d="M30 46v30M42 46v30M78 46v30M90 46v30M24 52h22M74 52h22" stroke-width="0.9"/>
+    <path d="M24 46q3 -5 6 0t6 0t6 0M74 46q3 -5 6 0t6 0t6 0" stroke-width="0.9"/>
+    <circle cx="60" cy="50" r="4"/>
+    <path d="M60 54q-6 3 -6 11h12q0 -8 -6 -11M57 65v11M63 65v11"/>
+    <path d="M10 110h180" stroke-width="1"/>
+    <path d="M116 102V76q0 -4 4 -4h56q5 0 6 5l3 14v11h-5M116 102h8M138 102h28"/>
+    <circle cx="131" cy="103" r="7"/>
+    <circle cx="173" cy="103" r="7"/>
+    <path d="M122 78h10v10h-10zM136 78h10v10h-10zM150 78h10v10h-10z" stroke-width="1"/>
+    <path d="M166 78h9l3 10h-12z" stroke-width="1"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="127" cy="84" r="2.200"/>
+    <circle cx="141" cy="84" r="2.200"/>
+    <circle cx="155" cy="84" r="2.200"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">OUT OF FRAME</text>
+</svg>

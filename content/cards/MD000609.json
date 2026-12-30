@@ -1,0 +1,350 @@
+{
+  "id": "MD000609",
+  "subject": {
+    "title": "Alessandro Volta – Electric Battery",
+    "canon_ref": "canon.txt:185"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1800",
+    "kind": "discovered",
+    "start": 1800,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A dead frog’s leg kicked, and two scientists argued why.",
+  "turn": "If the metals made the current, what was the frog doing?",
+  "body": "In 1800 Alessandro Volta announced the first battery: discs of silver and zinc, stacked with salt-soaked card between the pairs. It grew out of his argument with Luigi Galvani over what made dead frogs kick: the animal, or the metals touching it. Each man was partly right.",
+  "story": [
+    {
+      "label": "The kick",
+      "text": "September 1786. On a balcony, a frog’s legs hang from an iron fence by a metal hook through the spinal cord. Pushed against the iron, the hook makes them kick.\n\nLuigi Galvani tries again on other surfaces. Metals work. Wood, glass and resin do nothing. He begins to suspect, he writes, “that the electricity was inherent in the animal itself.”"
+    },
+    {
+      "label": "The metals",
+      "text": "Volta, professor of physics at Pavia, agreed at first. Then he noticed that two different metals worked especially well. So the metals made the electricity, he decided. The frog only showed it was there.\n\nIn 1794 Galvani had a reply. He joined a frog’s nerve directly to its muscle, with no metal at all. The muscle still contracted."
+    },
+    {
+      "label": "No frog at all",
+      "text": "Volta’s answer left out the frog. Silver, zinc, a disc of pasteboard soaked in salt water; then the same again, twenty times or so, in “a column as high as possible without any danger of its falling.”\n\nWet fingers on both ends felt small, repeated shocks. It never had to be charged first. Volta described it to the Royal Society’s president on 20 March 1800. Galvani had died in 1798."
+    },
+    {
+      "label": "The electric fish",
+      "text": "He named it after an animal all the same: the “artificial electric organ.” Its stacked discs resembled the organ of the torpedo, a fish that gives shocks. The fish, he concluded, worked the same way.\n\nThe current seemed endless. It might look “paradoxical and even inexplicable,” he wrote, “but it is no less true and real; and you feel it, as I may say, with your hands.”"
+    },
+    {
+      "label": "What drove it",
+      "text": "Volta thought the touch of two metals pushed the current, and the wet discs only carried it. Others soon said chemistry did the work: the zinc was reacting with the wet layer. They argued through the nineteenth century.\n\nFor batteries, chemistry won: electrons released by a reaction travel round through the wire. Volta’s own theory, writes the historian Hasok Chang, “has been thoroughly rejected.”"
+    },
+    {
+      "label": "The meter",
+      "text": "And the frog? It was electrical after all, the biologist Marco Piccolino explains. Its tissue held a charge of its own, and the metals gave the nudge that let it flow.\n\nThat nudge was generally under one volt. The best electroscopes of the day needed about a hundred. Volta could detect his “metallic electricity” in 1792 because he was using Galvani’s frog."
+    }
+  ],
+  "meaning": "Galvani’s half of the answer led toward the science of nerves, Volta’s toward the battery. Six weeks after Volta’s letter, two English scientists had already used a pile to split water into hydrogen and oxygen.",
+  "closing": "Why did it take a frog to notice what the best instruments missed?",
+  "related": [
+    {
+      "id": "MD000282",
+      "why": "Volta gave Faraday a pile in 1814. In 1831 Faraday found another way to make a current: change."
+    },
+    {
+      "id": "MD000349",
+      "why": "A much older experiment on what a nerve does, with a pig instead of a frog."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Volta’s own account of the pile, in the English of 1800 (extracts)",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html"
+    },
+    {
+      "kind": "read",
+      "title": "Frogs and Animal Electricity (Whipple Museum, Cambridge)",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/frogs/frogs-and-animal-electricity"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body: the battery grew out of a disagreement over a dead frog"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "Body: the first battery"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "Body: built to prove his point; both partly right"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "Body: to prove his point"
+    },
+    {
+      "title": "Luigi Galvani's path to animal electricity (Marco Piccolino, 2006)",
+      "publisher": "Comptes Rendus. Biologies, Académie des sciences",
+      "url": "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2006.03.002/",
+      "accessed": "2026-12-27",
+      "supports": "The kick: September 1786, the hook, the iron fence of the balcony"
+    },
+    {
+      "title": "Luigi Galvani's path to animal electricity (Marco Piccolino, 2006)",
+      "publisher": "Comptes Rendus. Biologies, Académie des sciences",
+      "url": "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2006.03.002/",
+      "accessed": "2026-12-27",
+      "supports": "The kick: contractions when the hook is pushed to the iron"
+    },
+    {
+      "title": "Frogs and Animal Electricity",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/frogs/frogs-and-animal-electricity",
+      "accessed": "2026-12-27",
+      "supports": "The kick: other metals work; wood, glass, resin don't"
+    },
+    {
+      "title": "Frogs and Animal Electricity",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/frogs/frogs-and-animal-electricity",
+      "accessed": "2026-12-27",
+      "supports": "The kick: Galvani's suspicion"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "The metals: Volta agreed at first, then didn't"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "The metals: the frog as an indicator"
+    },
+    {
+      "title": "Luigi Galvani's path to animal electricity (Marco Piccolino, 2006)",
+      "publisher": "Comptes Rendus. Biologies, Académie des sciences",
+      "url": "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2006.03.002/",
+      "accessed": "2026-12-27",
+      "supports": "The metals: two different metals"
+    },
+    {
+      "title": "Luigi Galvani's path to animal electricity (Marco Piccolino, 2006)",
+      "publisher": "Comptes Rendus. Biologies, Académie des sciences",
+      "url": "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2006.03.002/",
+      "accessed": "2026-12-27",
+      "supports": "The metals: Galvani's 1794 experiment without metal"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "No frog at all, body: the order of the discs"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "No frog at all: pasteboard, salt water"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "No frog at all: the column"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "No frog at all: small repeated shocks"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "No frog at all: wet fingers"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "No frog at all: the letter"
+    },
+    {
+      "title": "Electric Batteries, by A. Volta (modern translation by Patrick Lockerby)",
+      "publisher": "Science 2.0",
+      "url": "https://www.science20.com/chatter_box/electric_batteries_volta-114963",
+      "accessed": "2026-12-27",
+      "supports": "No frog at all: no charging needed"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "The electric fish: the name and the resemblance"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "The electric fish: how he thought the torpedo worked"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "The electric fish: thin disks one above the other in the fish"
+    },
+    {
+      "title": "On the Electricity excited by the mere Contact of conducting Substances of different Kinds (Philosophical Magazine, September 1800; extracts)",
+      "publisher": "Alessandro Volta, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Volta-1800.html",
+      "accessed": "2026-12-27",
+      "supports": "The electric fish: the endless current"
+    },
+    {
+      "title": "Dead or “undead”? The curious and untidy history of Volta’s concept of “contact potential” (Hasok Chang)",
+      "publisher": "Science in Context, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/200ED0A6FFC0430711B9BC5E4C08CD53/core-reader",
+      "accessed": "2026-12-27",
+      "supports": "What drove it: Volta's contact theory"
+    },
+    {
+      "title": "Dead or “undead”? The curious and untidy history of Volta’s concept of “contact potential” (Hasok Chang)",
+      "publisher": "Science in Context, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/200ED0A6FFC0430711B9BC5E4C08CD53/core-reader",
+      "accessed": "2026-12-27",
+      "supports": "What drove it: the chemical theory"
+    },
+    {
+      "title": "Dead or “undead”? The curious and untidy history of Volta’s concept of “contact potential” (Hasok Chang)",
+      "publisher": "Science in Context, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/200ED0A6FFC0430711B9BC5E4C08CD53/core-reader",
+      "accessed": "2026-12-27",
+      "supports": "What drove it: a century of argument"
+    },
+    {
+      "title": "Dead or “undead”? The curious and untidy history of Volta’s concept of “contact potential” (Hasok Chang)",
+      "publisher": "Science in Context, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/200ED0A6FFC0430711B9BC5E4C08CD53/core-reader",
+      "accessed": "2026-12-27",
+      "supports": "What drove it: Volta's theory rejected"
+    },
+    {
+      "title": "Applications of Redox Reactions: Voltaic Cells (Introductory Chemistry)",
+      "publisher": "BCcampus Open Education",
+      "url": "https://opentextbc.ca/introductorychemistryclone/chapter/applications-of-redox-reactions-voltaic-cells/",
+      "accessed": "2026-12-27",
+      "supports": "What drove it: electrons go round through the wire"
+    },
+    {
+      "title": "Luigi Galvani's path to animal electricity (Marco Piccolino, 2006)",
+      "publisher": "Comptes Rendus. Biologies, Académie des sciences",
+      "url": "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2006.03.002/",
+      "accessed": "2026-12-27",
+      "supports": "The meter: the tissue's own electricity, and the outside stimulus"
+    },
+    {
+      "title": "Luigi Galvani's path to animal electricity (Marco Piccolino, 2006)",
+      "publisher": "Comptes Rendus. Biologies, Académie des sciences",
+      "url": "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2006.03.002/",
+      "accessed": "2026-12-27",
+      "supports": "The meter: under 1 V against about 100 V"
+    },
+    {
+      "title": "Luigi Galvani's path to animal electricity (Marco Piccolino, 2006)",
+      "publisher": "Comptes Rendus. Biologies, Académie des sciences",
+      "url": "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2006.03.002/",
+      "accessed": "2026-12-27",
+      "supports": "The meter: Volta detected it with Galvani's frog"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "No frog at all: Galvani's death"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: two fields"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: six weeks later, water split"
+    },
+    {
+      "title": "The First Battery Was Inspired By a Dead Frog",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "accessed": "2026-12-27",
+      "supports": "Related: the pile given to Faraday"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000609.png",
+    "render": "original",
+    "description": "Engraved plate from Volta’s 1800 paper: a row of cups joined by metal arcs, and below it columns of stacked discs marked A for silver and Z for zinc, their ends dipping into bowls of water.",
+    "creator": "Engraved by James Basire for Alessandro Volta’s paper, Philosophical Transactions of the Royal Society, 1800",
+    "source_page": "https://zenodo.org/records/1432304",
+    "file_url": "https://zenodo.org/records/1432304/files/article.pdf",
+    "license": "CC0 1.0 (Zenodo record); public domain, 1800",
+    "credit": "Alessandro Volta, Philosophical Transactions of the Royal Society, vol. 90, 1800; engraved by Basire; via Zenodo",
+    "accessed": "2026-12-27",
+    "modifications": "Page 29 of the PDF, extracted at its original 4320 × 5320 and downscaled to 2000 px on the long edge; no crop",
+    "restrictions": null,
+    "sha256": "4044a0ee079c90a7c84523590b4e6dc4a36ea132810b20c49ed240c9e1e9f9da",
+    "width": 1624,
+    "height": 2000,
+    "bytes": 608814
+  },
+  "drawing": {
+    "file": "MD000609-drawing.svg",
+    "description": "A stack of metal discs with dark wet layers between the pairs. Wires from its two ends run to a frog’s leg, which kicks up along a measuring scale like the needle of a meter."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

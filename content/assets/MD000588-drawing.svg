@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 78C24 58 38 46 54 34C72 20 94 14 118 16C152 19 180 46 190 90"/>
+    <path d="M18 78H78.500A32 32 0 1 1 78.500 90H18"/>
+    <g stroke-width="0.900" stroke-dasharray="2 3.500">
+      <circle cx="110" cy="84" r="23"/><circle cx="110" cy="84" r="14.500"/><circle cx="110" cy="84" r="6.500"/>
+    </g>
+    <path d="M12 90H18M142 90H190"/>
+    <g stroke-width="1.200">
+      <path d="M23 88.500V84.500H27V88.500ZM29.500 88.500V84.500H33.500V88.500ZM27 86H29.500"/>
+      <path d="M33.500 85.500C36 82.500 38 84 38.500 86M41 88C43 87.500 44 88.500 45.500 88.500"/>
+    </g>
+  </g>
+  <text x="101" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">OU-BOUM</text>
+</svg>

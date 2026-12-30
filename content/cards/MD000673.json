@@ -1,0 +1,336 @@
+{
+  "id": "MD000673",
+  "subject": {
+    "title": "Predictably Irrational — Dan Ariely",
+    "canon_ref": "canon.txt:297 Predictably Irrational — Dan Ariely"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2008",
+    "kind": "published",
+    "start": 2008,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A professor let his students set their own deadlines.",
+  "turn": "How much should you believe a famous experiment?",
+  "body": "In *Predictably Irrational* (2008), Dan Ariely argues that hidden forces bend our choices in ways we can learn to expect. That class is one of his examples. In 2026 his research paper on deadlines was retracted. Its data, he said, “cannot be trusted.”",
+  "story": [
+    {
+      "label": "Three papers",
+      "text": "As the book tells it, every student had three papers to write. One group committed to its own due dates. A second had only the last day of class. A third was given fixed dates, spread through the term.\n\nFixed dates brought the best grades. No dates brought the worst. The lesson was easy to love: we put things off, so tie yourself down early."
+    },
+    {
+      "label": "The rerun",
+      "text": "Ariely and Klaus Wertenbroch had published two such experiments in 2002: a class with three papers (but only two groups), and a proofreading task. Two economists, Kyle Hyndman and Alberto Bisin, reran the proofreading. Given the choice, most people did set themselves deadlines. The effect on their work was negligible.\n\nThen the blog Data Colada examined the files for both and concluded the data had been tampered with."
+    },
+    {
+      "label": "The retraction",
+      "text": "In September 2026 the journal retracted the paper. Its notice said Data Colada’s work “called into question the veracity of the overall findings.” Wertenbroch had asked for the retraction. Ariely said he would cooperate.\n\nNobody has established who, if anyone, altered the data. “This was a long time ago and I’m not sure how all of this happened,” Ariely said. “It will take time to figure it out.”"
+    },
+    {
+      "label": "Not the only one",
+      "text": "A 2012 honesty paper he co-wrote was retracted in 2021: the authors agreed its data looked fraudulent. In 2024 Ariely said Duke’s inquiry found no evidence he falsified data, but said he should have done more to keep faulty data out. Duke has not confirmed the details.\n\nIn the book, a group asked to recall the Ten Commandments showed no cheating. In 2018, 19 pooled repeats found no such effect."
+    },
+    {
+      "label": "The free chocolate",
+      "text": "One idea has fared better. In Ariely’s MIT test, a fine truffle cost 15 cents and a Hershey’s Kiss one cent. Of those who took a chocolate, 73 percent chose the truffle. With each a penny cheaper, 69 percent took the free Kiss.\n\nOther researchers tried free against one cent, four ways. More people took something each time, though once it could have been chance. Other studies are mixed."
+    }
+  ],
+  "meaning": "When a finding is delightful, ask: who else has tried it, and what did they get? One study is a clue. A result that keeps coming back, in other hands, has earned more of your trust.",
+  "closing": "Which surprising study do you love to repeat? Has anyone repeated it?",
+  "related": [
+    {
+      "id": "MD000024",
+      "why": "Another famous book about the mind’s mistakes, and an author who owned up to trusting weak studies."
+    },
+    {
+      "id": "MD000086",
+      "why": "Another bestseller whose claims were checked one by one."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "Dissecting People's 'Predictably Irrational' Behavior",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2008/02/21/19231906/dan-ariely-takes-on-irrational-thinking",
+      "accessed": "2026-12-27",
+      "supports": "Body: what the book argues"
+    },
+    {
+      "title": "Predictably Irrational (chapter outline by Chris Yeh)",
+      "publisher": "The Book Outlines Wiki",
+      "url": "https://bookoutlines.pbworks.com/w/page/14422685/Predictably%20Irrational",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body, Three papers: the class and its papers"
+    },
+    {
+      "title": "Predictably Irrational (chapter outline by Chris Yeh)",
+      "publisher": "The Book Outlines Wiki",
+      "url": "https://bookoutlines.pbworks.com/w/page/14422685/Predictably%20Irrational",
+      "accessed": "2026-12-27",
+      "supports": "Headline, Three papers: students name their own dates"
+    },
+    {
+      "title": "Predictably Irrational (chapter outline by Chris Yeh)",
+      "publisher": "The Book Outlines Wiki",
+      "url": "https://bookoutlines.pbworks.com/w/page/14422685/Predictably%20Irrational",
+      "accessed": "2026-12-27",
+      "supports": "Three papers: the other two groups"
+    },
+    {
+      "title": "Predictably Irrational (chapter outline by Chris Yeh)",
+      "publisher": "The Book Outlines Wiki",
+      "url": "https://bookoutlines.pbworks.com/w/page/14422685/Predictably%20Irrational",
+      "accessed": "2026-12-27",
+      "supports": "Three papers: fixed dates through the term"
+    },
+    {
+      "title": "Predictably Irrational (chapter outline by Chris Yeh)",
+      "publisher": "The Book Outlines Wiki",
+      "url": "https://bookoutlines.pbworks.com/w/page/14422685/Predictably%20Irrational",
+      "accessed": "2026-12-27",
+      "supports": "Three papers: the results"
+    },
+    {
+      "title": "Predictably Irrational (chapter outline by Chris Yeh)",
+      "publisher": "The Book Outlines Wiki",
+      "url": "https://bookoutlines.pbworks.com/w/page/14422685/Predictably%20Irrational",
+      "accessed": "2026-12-27",
+      "supports": "Three papers: the lesson"
+    },
+    {
+      "title": "Procrastination study by Duke’s Dan Ariely retracted after sleuths find signs of data tampering",
+      "publisher": "Retraction Watch",
+      "url": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+      "accessed": "2026-12-27",
+      "supports": "Body, The retraction: the 2002 paper is retracted"
+    },
+    {
+      "title": "Procrastination study by Duke’s Dan Ariely retracted after sleuths find signs of data tampering",
+      "publisher": "Retraction Watch",
+      "url": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+      "accessed": "2026-12-27",
+      "supports": "The retraction: coauthor Klaus Wertenbroch asked for it"
+    },
+    {
+      "title": "Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment” (Hyndman & Bisin, authors’ version)",
+      "publisher": "New York University (Alberto Bisin’s page)",
+      "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/c/16384/files/2025/09/Ariely_Replication-1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The rerun: Hyndman and Bisin repeat Study 2, the proofreading task; negligible effect"
+    },
+    {
+      "title": "Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment” (Hyndman & Bisin, authors’ version)",
+      "publisher": "New York University (Alberto Bisin’s page)",
+      "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/c/16384/files/2025/09/Ariely_Replication-1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The rerun: most people set themselves deadlines"
+    },
+    {
+      "title": "Procrastination, Deadlines, and Performance: Self-Control by Precommitment (Ariely & Wertenbroch, 2002; retracted 2026)",
+      "publisher": "MIT",
+      "url": "https://web.mit.edu/ariely/www/MIT/Papers/deadlines.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The rerun: the published class had two groups"
+    },
+    {
+      "title": "Procrastination, Deadlines, and Performance: Self-Control by Precommitment (Ariely & Wertenbroch, 2002; retracted 2026)",
+      "publisher": "MIT",
+      "url": "https://web.mit.edu/ariely/www/MIT/Papers/deadlines.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The rerun: the second experiment, paid proofreading"
+    },
+    {
+      "title": "[138] Artificial Deadlines (Part 1): Evidence of Fraud in an Influential Study About Procrastination",
+      "publisher": "Data Colada",
+      "url": "https://datacolada.org/138",
+      "accessed": "2026-12-27",
+      "supports": "The rerun: Data Colada’s conclusion about both experiments"
+    },
+    {
+      "title": "Procrastination study by Duke’s Dan Ariely retracted after sleuths find signs of data tampering",
+      "publisher": "Retraction Watch",
+      "url": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+      "accessed": "2026-12-27",
+      "supports": "Body, The retraction: Ariely’s answer"
+    },
+    {
+      "title": "Procrastination study by Duke’s Dan Ariely retracted after sleuths find signs of data tampering",
+      "publisher": "Retraction Watch",
+      "url": "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+      "accessed": "2026-12-27",
+      "supports": "The retraction: what the notice says"
+    },
+    {
+      "title": "An Update: “Procrastination, Deadlines, and Performance” (Dan Ariely, 7 August 2026)",
+      "publisher": "danariely.com",
+      "url": "https://danariely.com/dan-ariely-statement-on-2002-procrastination-study/",
+      "accessed": "2026-12-27",
+      "supports": "The retraction: Ariely says he will cooperate"
+    },
+    {
+      "title": "Influential Dan Ariely study retracted after researchers flag possible data manipulation",
+      "publisher": "Ynetnews",
+      "url": "https://www.ynetnews.com/health_science/article/syznatc00fl",
+      "accessed": "2026-12-27",
+      "supports": "The retraction: it is not established who altered the data"
+    },
+    {
+      "title": "Highly criticized paper on dishonesty retracted",
+      "publisher": "Retraction Watch",
+      "url": "https://retractionwatch.com/2021/09/14/highly-criticized-paper-on-dishonesty-retracted",
+      "accessed": "2026-12-27",
+      "supports": "Not the only one: the 2012 paper, retracted in 2021"
+    },
+    {
+      "title": "Highly criticized paper on dishonesty retracted",
+      "publisher": "Retraction Watch",
+      "url": "https://retractionwatch.com/2021/09/14/highly-criticized-paper-on-dishonesty-retracted",
+      "accessed": "2026-12-27",
+      "supports": "Not the only one: the authors agree about the data; who did it is unclear"
+    },
+    {
+      "title": "About the investigation of my work (Dan Ariely, 2 April 2024)",
+      "publisher": "danariely.com",
+      "url": "https://danariely.com/wp-content/uploads/2025/07/ArielyEndofIStatment-Duke-Approval-line.pdf-copy.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Not the only one: Ariely’s account of Duke’s finding"
+    },
+    {
+      "title": "About the investigation of my work (Dan Ariely, 2 April 2024)",
+      "publisher": "danariely.com",
+      "url": "https://danariely.com/wp-content/uploads/2025/07/ArielyEndofIStatment-Duke-Approval-line.pdf-copy.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Not the only one: he should have done more"
+    },
+    {
+      "title": "Data Colada Accuses Duke’s Dan Ariely Of Tampering With Data In A 2nd Influential Study",
+      "publisher": "Poets&Quants",
+      "url": "https://poetsandquants.com/2026/09/02/data-colada-accuses-dukes-dan-ariely-of-tampering-with-data-in-a-2nd-influential-study/",
+      "accessed": "2026-12-27",
+      "supports": "Not the only one: Duke has not confirmed the details"
+    },
+    {
+      "title": "Predictably Irrational (chapter outline by Chris Yeh)",
+      "publisher": "The Book Outlines Wiki",
+      "url": "https://bookoutlines.pbworks.com/w/page/14422685/Predictably%20Irrational",
+      "accessed": "2026-12-27",
+      "supports": "Not the only one: the Ten Commandments test in the book, and its result"
+    },
+    {
+      "title": "Registered Replication Report on Mazar, Amir, and Ariely (2008)",
+      "publisher": "City Research Online, City St George’s, University of London",
+      "url": "https://openaccess.city.ac.uk/20369/",
+      "accessed": "2026-12-27",
+      "supports": "Not the only one: 19 replications pooled"
+    },
+    {
+      "title": "Registered Replication Report on Mazar, Amir, and Ariely (2008)",
+      "publisher": "City Research Online, City St George’s, University of London",
+      "url": "https://openaccess.city.ac.uk/20369/",
+      "accessed": "2026-12-27",
+      "supports": "Not the only one: no drop in cheating"
+    },
+    {
+      "title": "Zero as a special price: The true value of free products (Shampan’er & Ariely, working paper)",
+      "publisher": "MIT",
+      "url": "https://web.mit.edu/ariely/www/MIT/Papers/zero.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The free chocolate: the prices"
+    },
+    {
+      "title": "Zero as a special price: The true value of free products (Shampan’er & Ariely, working paper)",
+      "publisher": "MIT",
+      "url": "https://web.mit.edu/ariely/www/MIT/Papers/zero.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The free chocolate: 27 to 69 percent, among those who took a chocolate"
+    },
+    {
+      "title": "Zero as a special price: The true value of free products (Shampan’er & Ariely, working paper)",
+      "publisher": "MIT",
+      "url": "https://web.mit.edu/ariely/www/MIT/Papers/zero.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The free chocolate: 73 percent chose the truffle"
+    },
+    {
+      "title": "Predictably Irrational (chapter outline by Chris Yeh)",
+      "publisher": "The Book Outlines Wiki",
+      "url": "https://bookoutlines.pbworks.com/w/page/14422685/Predictably%20Irrational",
+      "accessed": "2026-12-27",
+      "supports": "The free chocolate: truffles and Kisses, told in the book"
+    },
+    {
+      "title": "The role of social norms in zero price effects",
+      "publisher": "Experimental Economics, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/experimental-economics/article/role-of-social-norms-in-zero-price-effects/62AF95538420785B6341938B196AB7E8",
+      "accessed": "2026-12-27",
+      "supports": "The free chocolate: another team’s field experiment, four product contexts"
+    },
+    {
+      "title": "The role of social norms in zero price effects",
+      "publisher": "Experimental Economics, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/experimental-economics/article/role-of-social-norms-in-zero-price-effects/62AF95538420785B6341938B196AB7E8",
+      "accessed": "2026-12-27",
+      "supports": "The free chocolate: one of the four rises could have been chance"
+    },
+    {
+      "title": "The role of social norms in zero price effects",
+      "publisher": "Experimental Economics, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/experimental-economics/article/role-of-social-norms-in-zero-price-effects/62AF95538420785B6341938B196AB7E8",
+      "accessed": "2026-12-27",
+      "supports": "The free chocolate, evidence label: the wider literature is mixed"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the deadline data were examined, step by step (Data Colada)",
+      "url": "https://datacolada.org/138"
+    },
+    {
+      "kind": "read",
+      "title": "Ariely’s own statement on the deadlines paper, August 2026",
+      "url": "https://danariely.com/dan-ariely-statement-on-2002-procrastination-study/"
+    },
+    {
+      "kind": "read",
+      "title": "Ariely on the book, with the chocolates, in 2008 (NPR)",
+      "url": "https://www.npr.org/2008/02/21/19231906/dan-ariely-takes-on-irrational-thinking"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://danariely.com/books/predictably-irrational/",
+    "description": "The book’s cover, at the author’s page for it.",
+    "creator": "HarperCollins",
+    "source_page": "https://danariely.com/books/predictably-irrational/",
+    "file_url": null,
+    "credit": "Dan Ariely / HarperCollins",
+    "accessed": "2026-12-27",
+    "modifications": null,
+    "restrictions": "Linked only",
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000673-drawing.svg",
+    "description": "Two small bar charts, schematic, not real data. In the first, three bars climb like stairs. In the second, the same three bars stand level, with dashed outlines where the first ones had been. Labelled ONCE, THEN AGAIN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

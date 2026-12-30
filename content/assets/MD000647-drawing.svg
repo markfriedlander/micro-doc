@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 118L150 27" stroke-width="2.2"/>
+    <path d="M29.4 114.7L114.2 54.4L121.7 65.0L37.0 125.3z" stroke-width="1.1"/>
+    <path d="M36.0 110.0L37.7 112.5M42.5 105.4L45.4 109.5M49.0 100.8L50.7 103.2M55.5 96.1L58.4 100.2M62.0 91.5L63.8 93.9M68.6 86.9L71.5 90.9M75.1 82.2L76.8 84.7M81.6 77.6L84.5 81.7M88.1 72.9L89.9 75.4M94.6 68.3L97.5 72.4M101.2 63.7L102.9 66.1M107.7 59.0L110.6 63.1" stroke-width="0.9"/>
+    <path d="M150 27L155.2 18.9L175.6 4.4M150 27L159.4 24.7L179.8 10.2L175.6 4.4M155.2 18.9L159.4 24.7"/>
+    <path d="M41 62v-10h14v10zM37.5 52l10.500-10 10.500 10M73 50v-10h14v10zM69.5 40l10.500-10 10.500 10M139 78v-10h14v10zM135.5 68l10.500-10 10.500 10M105 106v-10h14v10zM101.5 96l10.500-10 10.500 10M145 110v-10h14v10zM141.5 100l10.500-10 10.500 10"/>
+    <path d="M82 53c6 14 28 22 54 21M50 65c4 20 34 38 52 38" stroke-width="0.9" stroke-dasharray="2 3"/>
+  </g>
+  <text x="104" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">RULER FIRST</text>
+</svg>

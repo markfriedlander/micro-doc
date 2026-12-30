@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 34v76M50 34v76"/>
+    <ellipse cx="37" cy="34" rx="13" ry="4"/>
+    <path d="M24 110a13 4 0 0 0 26 0M24 53a13 4 0 0 0 26 0M24 72a13 4 0 0 0 26 0M24 91a13 4 0 0 0 26 0"/>
+    <path d="M30 40v14M37 41v14M44 40v14M30 59v14M37 60v14M44 59v14M30 78v14M37 79v14M44 78v14M30 97v14M37 98v14M44 97v14" stroke-width="0.800"/>
+    <path d="M37 30v-8M37 22l40 32" stroke-width="2.200"/>
+    <circle cx="37" cy="22" r="2.500" fill="currentColor" stroke="none"/>
+    <path d="M77 54l-6.500-1.500M77 54l-2.500-6"/>
+    <path d="M88 46h20v28H88zM114 38h20v28h-20zM140 30h20v28h-20zM166 22h20v28h-20z"/>
+    <path d="M108 58l6-4M134 50l6-4M160 42l6-4" stroke-width="1"/>
+    <path d="M88 84h20v28H88zM114 92h20v28h-20z" stroke-dasharray="2.500 3" stroke-width="1"/>
+    <path d="M140 98h20v28h-20zM166 102h20v28h-20z" stroke-dasharray="2.500 3" stroke-width="1"/>
+    <g fill="currentColor" stroke="none">
+      <circle cx="94" cy="53" r="1.500"/><circle cx="102" cy="60" r="1.500"/><circle cx="94" cy="67" r="1.500"/>
+      <circle cx="120" cy="52" r="1.500"/><circle cx="128" cy="45" r="1.500"/><circle cx="128" cy="59" r="1.500"/>
+      <circle cx="146" cy="37" r="1.500"/><circle cx="146" cy="51" r="1.500"/><circle cx="154" cy="44" r="1.500"/>
+      <circle cx="172" cy="36" r="1.500"/><circle cx="180" cy="29" r="1.500"/><circle cx="180" cy="43" r="1.500"/>
+    </g>
+  </g>
+  <text x="60" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHICH WAY</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 56h30v12h30v12h30v12h30v12h48"/>
+    <g>
+      <ellipse cx="26" cy="50.500" rx="4" ry="3" transform="rotate(-18 26 50.500)" fill="currentColor"/><path d="M29.800 49.500v-19"/>
+      <ellipse cx="56" cy="62.500" rx="4" ry="3" transform="rotate(-18 56 62.500)" fill="currentColor"/><path d="M59.800 61.500v-19"/>
+      <ellipse cx="86" cy="74.500" rx="4" ry="3" transform="rotate(-18 86 74.500)" fill="currentColor"/><path d="M89.800 73.500v-19"/>
+      <ellipse cx="116" cy="86.500" rx="4" ry="3" transform="rotate(-18 116 86.500)" fill="currentColor"/><path d="M119.800 85.500v-19"/>
+    </g>
+    <circle cx="156" cy="55" r="5"/>
+    <path d="M156 60l-1 17M156 65l-12-9M156 65l12-10M155 77l-10 6-4 9M155 77l9 7 8-3"/>
+    <path d="M148 98h12M153 101h6" stroke-width="0.9"/>
+  </g>
+  <text x="98" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">DOWN, HAPPILY</text>
+</svg>

@@ -1,0 +1,269 @@
+{
+  "id": "MD000656",
+  "format": 2,
+  "subject": {
+    "title": "World Wide Web — Tim Berners-Lee",
+    "canon_ref": "canon.txt:1239 World Wide Web (Tim Berners-Lee, 1991)"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1991",
+    "kind": "released",
+    "start": 1991,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "The web’s inventor chose to let links break.",
+  "turn": "Why build a library whose signposts can point at nothing?",
+  "body": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989 and offered it to the world in August 1991. Earlier hypertext systems typically kept a record of every link, so that none could fail. He left the record out. Now anyone could link to anything, without asking.",
+  "story": [
+    {
+      "label": "Lost at CERN",
+      "text": "March 1989. Several thousand people work at CERN, and two years is a typical stay. “Information is constantly being lost,” Berners-Lee writes, in a proposal meant to persuade his managers.\n\nHe wants a web of notes, joined by links. One requirement matters more than it seems. Existing systems must be able to join up “without requiring any central control or coordination.”"
+    },
+    {
+      "label": "The missing record",
+      "text": "Hypertext already existed. Its systems were typically built around a database of links. Remove a document, and the links to it went too. But joining two systems meant merging their records, which didn’t scale.\n\nBerners-Lee gave the database up: the design’s main compromise, he said later. A web link is only an address. The page it names isn’t consulted. If it’s gone, you typically get a number: 404, not found."
+    },
+    {
+      "label": "Not impressed",
+      "text": "Late 1991. He is on his way to a hypertext conference in Texas, which rejected his paper but will allow a demonstration. In North Carolina his host, Paul Jones, phones a computer scientist nearby.\n\nAs Jones remembers it, the voice on the line lists the web’s flaws. Its links go one way only. There are no hubs. And it’s being given away. “That means it has no value at all.”"
+    },
+    {
+      "label": "The price",
+      "text": "In January 1993 there were around 50 known web servers. By October there were over 200. The web was scaling.\n\nThe cost came with it. Pew Research found that 38 percent of webpages from 2013 could no longer be reached ten years later. Even the web consortium’s own history page has a note where a link used to be: the other site “did not maintain the link.”"
+    }
+  ],
+  "meaning": "A dangling link “may be a problem,” Berners-Lee said, “but you have to accept it.” Looking back, he thought this was mainly what made the web new. Others had links. The web did without the record that kept them tidy.",
+  "closing": "What else can grow only if nobody has to ask permission?",
+  "related": [
+    {
+      "id": "MD000016",
+      "why": "An older way to multiply a page: Gutenberg’s movable type."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The 1989 proposal, as Berners-Lee wrote it (W3C)",
+      "url": "https://www.w3.org/History/1989/proposal.html"
+    },
+    {
+      "kind": "read",
+      "title": "Berners-Lee’s demo tour of 1991, told by his host (Paul Jones, ibiblio)",
+      "url": "https://www.ibiblio.org/pjones/blog/the-story-behind-the-hypertext-91-demo-page-and-unc-and-me/"
+    },
+    {
+      "kind": "read",
+      "title": "How much of the web has vanished (Pew Research Center)",
+      "url": "https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The World Wide Web: Past, Present and Future (Tim Berners-Lee, 1996)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/1996/ppf.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, Turn, Body, The missing record: links kept consistent by a database, given up so that the web could scale"
+    },
+    {
+      "title": "The birth of the Web",
+      "publisher": "CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Body: invented by Berners-Lee at CERN in 1989"
+    },
+    {
+      "title": "A Little History of the World Wide Web",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History.html",
+      "accessed": "2026-12-27",
+      "supports": "Body and Date: released to the outside world in August 1991"
+    },
+    {
+      "title": "Post to alt.hypertext, 6 August 1991 (Tim Berners-Lee)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/1991/08/art-6484.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body: links to anything, anywhere"
+    },
+    {
+      "title": "Tim Berners-Lee: Facts About the World Wide Web’s Inventor",
+      "publisher": "TIME",
+      "url": "https://time.com/3575159/tim-berners-lee-2/",
+      "accessed": "2026-12-27",
+      "supports": "Body: earlier systems recorded every link"
+    },
+    {
+      "title": "Information Management: A Proposal (Tim Berners-Lee, 1989)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History/1989/proposal.html",
+      "accessed": "2026-12-27",
+      "supports": "Lost at CERN: several thousand people"
+    },
+    {
+      "title": "Information Management: A Proposal (Tim Berners-Lee, 1989)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History/1989/proposal.html",
+      "accessed": "2026-12-27",
+      "supports": "Lost at CERN: two years, information lost"
+    },
+    {
+      "title": "Information Management: A Proposal (Tim Berners-Lee, 1989)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History/1989/proposal.html",
+      "accessed": "2026-12-27",
+      "supports": "Lost at CERN: written to persuade CERN’s managers, March 1989"
+    },
+    {
+      "title": "Information Management: A Proposal (Tim Berners-Lee, 1989)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History/1989/proposal.html",
+      "accessed": "2026-12-27",
+      "supports": "Lost at CERN: a web of notes"
+    },
+    {
+      "title": "Information Management: A Proposal (Tim Berners-Lee, 1989)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History/1989/proposal.html",
+      "accessed": "2026-12-27",
+      "supports": "Lost at CERN: no central control"
+    },
+    {
+      "title": "The World Wide Web: Past, Present and Future (Tim Berners-Lee, 1996)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/1996/ppf.html",
+      "accessed": "2026-12-27",
+      "supports": "The missing record: how earlier hypertext worked"
+    },
+    {
+      "title": "The World Wide Web: Past, Present and Future (Tim Berners-Lee, 1996)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/1996/ppf.html",
+      "accessed": "2026-12-27",
+      "supports": "The missing record: links removed along with the document"
+    },
+    {
+      "title": "The World Wide Web: Past, Present and Future (Tim Berners-Lee, 1996)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/1996/ppf.html",
+      "accessed": "2026-12-27",
+      "supports": "The missing record: merging databases"
+    },
+    {
+      "title": "Status codes in HTTP (1992)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/Protocols/HTTP/HTRESP.html",
+      "accessed": "2026-12-27",
+      "supports": "The missing record: 404"
+    },
+    {
+      "title": "When Online Content Disappears",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/",
+      "accessed": "2026-12-27",
+      "supports": "The missing record: 404 is the typical answer"
+    },
+    {
+      "title": "A Little History of the World Wide Web",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History.html",
+      "accessed": "2026-12-27",
+      "supports": "Not impressed: December 1991, San Antonio, Texas"
+    },
+    {
+      "title": "The Story Behind the Hypertext 91 Demo Page and UNC and me (Paul Jones)",
+      "publisher": "ibiblio",
+      "url": "https://www.ibiblio.org/pjones/blog/the-story-behind-the-hypertext-91-demo-page-and-unc-and-me/",
+      "accessed": "2026-12-27",
+      "supports": "Not impressed: paper rejected, demonstration allowed"
+    },
+    {
+      "title": "The Story Behind the Hypertext 91 Demo Page and UNC and me (Paul Jones)",
+      "publisher": "ibiblio",
+      "url": "https://www.ibiblio.org/pjones/blog/the-story-behind-the-hypertext-91-demo-page-and-unc-and-me/",
+      "accessed": "2026-12-27",
+      "supports": "Not impressed: the phone call, links one way only"
+    },
+    {
+      "title": "The Story Behind the Hypertext 91 Demo Page and UNC and me (Paul Jones)",
+      "publisher": "ibiblio",
+      "url": "https://www.ibiblio.org/pjones/blog/the-story-behind-the-hypertext-91-demo-page-and-unc-and-me/",
+      "accessed": "2026-12-27",
+      "supports": "Not impressed: no hubs"
+    },
+    {
+      "title": "The Story Behind the Hypertext 91 Demo Page and UNC and me (Paul Jones)",
+      "publisher": "ibiblio",
+      "url": "https://www.ibiblio.org/pjones/blog/the-story-behind-the-hypertext-91-demo-page-and-unc-and-me/",
+      "accessed": "2026-12-27",
+      "supports": "Not impressed: given away for free"
+    },
+    {
+      "title": "A Little History of the World Wide Web",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History.html",
+      "accessed": "2026-12-27",
+      "supports": "The price: January 1993"
+    },
+    {
+      "title": "A Little History of the World Wide Web",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History.html",
+      "accessed": "2026-12-27",
+      "supports": "The price: October 1993"
+    },
+    {
+      "title": "When Online Content Disappears",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/",
+      "accessed": "2026-12-27",
+      "supports": "The price: 38 percent of 2013 pages"
+    },
+    {
+      "title": "A Little History of the World Wide Web",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/History.html",
+      "accessed": "2026-12-27",
+      "supports": "The price: the consortium’s own dead link"
+    },
+    {
+      "title": "Tim Berners-Lee: Facts About the World Wide Web’s Inventor",
+      "publisher": "TIME",
+      "url": "https://time.com/3575159/tim-berners-lee-2/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: accepting the dangling link"
+    },
+    {
+      "title": "Frequently asked questions by the Press (Tim Berners-Lee)",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/FAQ.html",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: what made the web new"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The black NeXT computer that was the first web server, on display at the Science Museum in London. A label on it reads: “This machine is a server. DO NOT POWER IT DOWN!!”",
+    "credit": "Photograph by Geni, CC BY-SA 4.0, via Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:NeXTcube_first_webserver.JPG"
+  },
+  "drawing": {
+    "file": "MD000656-drawing.svg",
+    "description": "Three pages. An arrow runs from the first to the second. Another runs on from the second to a third that isn’t there, only its dashed outline. Beneath: 404."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

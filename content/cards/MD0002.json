@@ -1,0 +1,234 @@
+{
+  "id": "MD0002",
+  "subject": {
+    "title": "Information theory",
+    "canon_ref": "canon.txt:244 Information Theory (Claude Shannon)"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "kind": "published",
+    "start": 1948,
+    "end": null,
+    "approximate": false,
+    "era": "CE",
+    "display": "1948"
+  },
+  "format": 2,
+  "headline": "The mathematics of uncertainty",
+  "turn": "How much of a page could you guess before reading it?",
+  "body": "Claude Shannon found a way to measure information independently of its meaning. The less predictable a message is, the more information its arrival conveys. His theory, published in 1948, set fundamental limits on how far messages can be compressed and how fast they can be sent reliably.",
+  "story": [
+    {
+      "label": "The next letter",
+      "text": "James Gleick tells it this way. Shannon takes a Raymond Chandler detective novel from the shelf, puts a finger on a passage, and asks his wife, Betty, to guess the first letter. Then the next.\n\nAfter “A small oblong reading lamp on the,” she misses. It’s a D. The next three letters give her no trouble. Of 129 characters, spaces included, 89 are guessed right."
+    },
+    {
+      "label": "Only the misses",
+      "text": "Shannon’s 1951 paper prints the passage twice: once whole, once with a dash for every right guess. Both hold the same information, he argued. In principle, an exact twin of the guesser could rebuild every word from the dashes and the misses.\n\nHe estimated that ordinary English is roughly 75 percent redundant. Each letter carries something like one bit: the uncertainty in a coin toss.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD0002-b2.svg",
+        "description": "The word DESK written out, and below it the same word as Shannon’s paper records the guesses: a boxed D, then three dashes. Labelled THREE GUESSED, ONE MISSED."
+      }
+    },
+    {
+      "label": "The same game",
+      "text": "Machines play it now. Doing well at Shannon’s guessing game, three researchers wrote in a 2025 preprint, is essentially what large language models are trained for: given the text so far, what comes next?\n\nThey had four models play it on real text. With a hundred characters to go on, the results fell within the bounds Shannon had worked out from human guesses."
+    }
+  ],
+  "closing": "What was the last sentence you couldn’t have finished yourself?",
+  "related": [
+    {
+      "id": "MD000703",
+      "why": "If a machine answers well, does it understand? A philosopher’s no"
+    },
+    {
+      "id": "MD000536",
+      "why": "Its code already gave E, the commonest letter, the shortest signal: one dot"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The guessing game, in Shannon’s own paper (1951)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Shannon and information theory, a chapter from James Gleick’s The Information",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/gleick2011information_ch7.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Information, chapter 7: Information Theory, by James Gleick (course copy)",
+      "publisher": "University of California, Irvine",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/gleick2011information_ch7.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: the less predictable a message, the more information"
+    },
+    {
+      "title": "A Mathematical Theory of Communication, by C. E. Shannon (1948)",
+      "publisher": "Harvard Mathematics Department (reprint)",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: measured independently of meaning"
+    },
+    {
+      "title": "A Mathematical Theory of Communication, by C. E. Shannon (1948)",
+      "publisher": "Harvard Mathematics Department (reprint)",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: a fundamental limit on compression"
+    },
+    {
+      "title": "The Information, chapter 7: Information Theory, by James Gleick (course copy)",
+      "publisher": "University of California, Irvine",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/gleick2011information_ch7.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: a fundamental limit on how fast messages can be sent"
+    },
+    {
+      "title": "The Information, chapter 7: Information Theory, by James Gleick (course copy)",
+      "publisher": "University of California, Irvine",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/gleick2011information_ch7.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: within that limit, sending can be made reliable"
+    },
+    {
+      "title": "A Mathematical Theory of Communication",
+      "publisher": "IEEE REACH",
+      "url": "https://reach.ieee.org/primary-sources/a-mathematical-theory-of-communication/",
+      "accessed": "2026-12-28",
+      "supports": "Body: Shannon’s paper is the theoretical foundation"
+    },
+    {
+      "title": "The Information, chapter 7: Information Theory, by James Gleick (course copy)",
+      "publisher": "University of California, Irvine",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/gleick2011information_ch7.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The next letter: Betty, the Chandler novel, a passage at random"
+    },
+    {
+      "title": "The Information, chapter 7: Information Theory, by James Gleick (course copy)",
+      "publisher": "University of California, Irvine",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/gleick2011information_ch7.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The next letter: the detective novel from the shelf"
+    },
+    {
+      "title": "The Information, chapter 7: Information Theory, by James Gleick (course copy)",
+      "publisher": "University of California, Irvine",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/gleick2011information_ch7.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The next letter: she misses the D, then gets the next three"
+    },
+    {
+      "title": "Prediction and Entropy of Printed English, by C. E. Shannon (Bell System Technical Journal, January 1951)",
+      "publisher": "University of California, Irvine (course copy)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The next letter: 89 of 129 guessed right"
+    },
+    {
+      "title": "Prediction and Entropy of Printed English, by C. E. Shannon (Bell System Technical Journal, January 1951)",
+      "publisher": "University of California, Irvine (course copy)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The next letter: spaces counted as characters"
+    },
+    {
+      "title": "Prediction and Entropy of Printed English, by C. E. Shannon (Bell System Technical Journal, January 1951)",
+      "publisher": "University of California, Irvine (course copy)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Only the misses: the passage printed twice, a dash for each right guess"
+    },
+    {
+      "title": "Prediction and Entropy of Printed English, by C. E. Shannon (Bell System Technical Journal, January 1951)",
+      "publisher": "University of California, Irvine (course copy)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Only the misses: both versions hold the same information"
+    },
+    {
+      "title": "Prediction and Entropy of Printed English, by C. E. Shannon (Bell System Technical Journal, January 1951)",
+      "publisher": "University of California, Irvine (course copy)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Only the misses: the exact twin"
+    },
+    {
+      "title": "Prediction and Entropy of Printed English, by C. E. Shannon (Bell System Technical Journal, January 1951)",
+      "publisher": "University of California, Irvine (course copy)",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Only the misses: about one bit per letter, roughly 75 percent redundant"
+    },
+    {
+      "title": "The Information, chapter 7: Information Theory, by James Gleick (course copy)",
+      "publisher": "University of California, Irvine",
+      "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/gleick2011information_ch7.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Only the misses: a bit is the uncertainty in a coin toss"
+    },
+    {
+      "title": "Large language models and the entropy of English, by Colin Scheibner, Lindsay M. Smith and William Bialek (preprint)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2512.24969v1",
+      "accessed": "2026-12-28",
+      "supports": "The same game: what large language models are trained for"
+    },
+    {
+      "title": "Large language models and the entropy of English, by Colin Scheibner, Lindsay M. Smith and William Bialek (preprint)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2512.24969v1",
+      "accessed": "2026-12-28",
+      "supports": "The same game: having the model play, given the text so far"
+    },
+    {
+      "title": "Large language models and the entropy of English, by Colin Scheibner, Lindsay M. Smith and William Bialek (preprint)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2512.24969v1",
+      "accessed": "2026-12-28",
+      "supports": "The same game: within Shannon’s bounds at a hundred characters"
+    },
+    {
+      "title": "A Mathematical Theory of Communication, by C. E. Shannon (1948)",
+      "publisher": "Harvard Mathematics Department (reprint)",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Link to the telegraph: E is a single dot"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD0002.svg",
+    "render": "template",
+    "description": "Original four-bit diagram (0 1 1 0)",
+    "creator": "MicroDoc (original)",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original work",
+    "credit": null,
+    "sha256": "598b81576f981c3e5867f6ddd546f766b3d3fd498ce785c03200d69f20a1bd60",
+    "bytes": 688,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "drawing": {
+    "file": "MD0002-drawing.svg",
+    "description": "Four square boxes in a row, holding 0, 1, 1 and 0, above a ruled line. Labelled INFORMATION IN BITS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 2
+}

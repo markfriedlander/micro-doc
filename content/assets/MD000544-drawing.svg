@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 122l14-52h52l14 52z"/>
+    <circle cx="84" cy="106" r="7"/>
+    <circle cx="72" cy="82" r="3.500"/><circle cx="96" cy="82" r="3.500"/>
+    <path d="M124 114c12 0 10 12 22 12h34M44 114c-10 0-10 12-20 12h-8"/>
+    <g stroke-dasharray="2.500 3.500">
+      <path d="M58 46h62c12 0 20-4 28-14v40c-8-10-16-14-28-14H58z"/>
+      <path d="M78 46v-9M90 46v-9M102 46v-9M58 52h-10"/>
+    </g>
+  </g>
+  <text x="84" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STAND-IN</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 24V118M80 118h40M50 30h100"/>
+    <circle cx="100" cy="22" r="2.5" fill="currentColor"/>
+    <path d="M50 30L24 90M50 30L76 90M150 30L124 90M150 30L176 90" stroke-width="1"/>
+    <path d="M20 90h60c-5 9 -55 9 -60 0zM120 90h60c-5 9 -55 9 -60 0z"/>
+    <ellipse cx="50" cy="86" rx="9" ry="3"/><ellipse cx="50" cy="81" rx="9" ry="3"/><ellipse cx="50" cy="76" rx="9" ry="3"/>
+    <path d="M150 66a12 12 0 0 0 0 24z" fill="currentColor"/>
+    <circle cx="150" cy="78" r="12"/>
+    <path d="M150.0 68.5L150.0 66.0M154.8 69.8L156.0 67.6M158.2 73.2L160.4 72.0M159.5 78.0L162.0 78.0M158.2 82.8L160.4 84.0M154.8 86.2L156.0 88.4M150.0 87.5L150.0 90.0M145.2 86.2L144.0 88.4M141.8 82.8L139.6 84.0M140.5 78.0L138.0 78.0M141.8 73.2L139.6 72.0M145.2 69.8L144.0 67.6" stroke-width="0.9"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">A FAIR EXCHANGE</text>
+</svg>

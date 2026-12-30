@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 114h164"/>
+    <path d="M44 82h112v6H44zM44 94h112v6H44zM52 100v14M148 100v14"/>
+    <circle cx="80" cy="59" r="6.500"/>
+    <path d="M75 54.500c-4-2-6 1-6 5M85 54.500c4-2 6 1 6 5" stroke-width="1"/>
+    <path d="M68 82v-4c0-7 5-11 12-11s12 4 12 11v4"/>
+    <circle cx="121" cy="47" r="8.500"/>
+    <circle cx="121" cy="35" r="3.500"/>
+    <path d="M104 82V72c0-9 7-14 17-14s17 5 17 14v10"/>
+    <path d="M72 46l-5-9H40c-3 0-5-2-5-5V18c0-3 2-5 5-5h36c3 0 5 2 5 5v14c0 3-2 5-5 5h-1z"/>
+    <path d="M43 21.500h29M43 28.500h18" stroke-width="1"/>
+    <path d="M131 34l4-6h-2c-3 0-5-2-5-5v-9c0-3 2-5 5-5h32c3 0 5 2 5 5v9c0 3-2 5-5 5h-21z" stroke-dasharray="2.500 3.500"/>
+  </g>
+  <text x="100" y="135" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ME TOO</text>
+</svg>

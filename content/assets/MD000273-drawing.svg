@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 16l6 22-5 20 6 22-4 24M158 16l-6 24 4 20-6 22 4 22"/>
+    <path d="M20 104h160"/>
+    <path d="M70 72h60v32H70zM67 72l33-12 33 12M78 74v30M89 74v30M111 74v30M122 74v30"/>
+    <path d="M96 104V88h8v16"/>
+    <path d="M74 56h52M88 56V38M100 56V38M112 56V38M86 38l14-8 14 8z"/>
+    <path d="M74 56l4-8h8M126 56l-4-8h-8"/>
+    <circle cx="100" cy="25" r="3"/>
+    <path d="M22 111h128M22 115h128" stroke-width="1"/>
+    <path d="M150 109h26v16h-26z"/>
+    <path d="M153 118h20" stroke-width="1" stroke-dasharray="2 3"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PETRA</text>
+</svg>

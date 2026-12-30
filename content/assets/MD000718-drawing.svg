@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 34V20H40M110 20H124V34M124 106V120H110M40 120H26V106"/>
+    <path stroke-width="0.8" d="M72 24H78M75 21V27"/>
+    <circle cx="75" cy="52" r="15"/>
+    <path d="M66 65V72C52 75 43 84 41.500 114M84 65V72C98 75 107 84 108.500 114"/>
+    <path d="M66 72L75 84L84 72"/>
+    <path d="M88 94h10v6c0 4 -3 6 -5 7c-2 -1 -5 -3 -5 -7Z" fill="currentColor"/>
+    <circle cx="164" cy="72" r="7"/>
+    <path d="M160 78V81C153 83 149 88 148 114M168 78V81C175 83 179 88 180 114"/>
+    <path d="M151 94L140 86L139 74"/>
+    <path d="M168 94h5v3c0 2 -1.500 3 -2.500 3.500c-1 -0.500 -2.500 -1.500 -2.500 -3.500Z" fill="currentColor" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.5">IN THE FRAME</text>
+</svg>

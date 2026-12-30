@@ -1,0 +1,313 @@
+{
+  "id": "MD000823",
+  "subject": {
+    "title": "Immanuel Kant – Critique of Pure Reason",
+    "canon_ref": "canon.txt:116"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1781",
+    "kind": "published",
+    "start": 1781,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A dove might think it would fly better without air.",
+  "turn": "Kant said human reason makes the same mistake.",
+  "body": "In the *Critique of Pure Reason* (1781), Immanuel Kant asks how far reason can go on its own. The mind, he argues, supplies the forms that structure all our experience, so some things we can know in advance. But beyond experience, reason has nothing to push against.",
+  "story": [
+    {
+      "label": "The dove",
+      "text": "Feeling the air’s resistance, Kant writes, the dove might imagine flying faster in airless space. Just so, he says, Plato left the world of the senses “upon the wings of ideas” for the void, and didn’t notice that he made no real progress.\n\nGod, freedom, immortality: reason can’t stop asking about them. But experience can’t settle the quarrel. The arena of “these endless contests,” he says, is called metaphysics."
+    },
+    {
+      "label": "The turn",
+      "text": "It had always been assumed that our knowledge must fit its objects. Suppose, Kant wrote in the 1787 edition, that objects must fit our way of knowing. Copernicus had done something similar: getting nowhere with circling stars, he let the observer turn.\n\nSpace, on this view, isn’t something we find out there. It’s the form in which we perceive anything outside us. So geometry can be certain before we measure."
+    },
+    {
+      "label": "House and ship",
+      "text": "Look over a house. You might start at the roof and end at the foundation, or the reverse. The order is yours.\n\nNow watch a ship drift downstream. You can’t see it lower down first and higher up afterward. To see something happen, Kant argues, we must already take it to follow, by a rule, from what came before: cause and effect. Hume had traced that necessary link to habit.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000823-b3.svg",
+        "description": "Left, a house with an arrow pointing both up and down beside it. Right, a small sailboat shown three times along a dotted river, with arrows pointing only downstream. Label: EITHER WAY / ONE WAY."
+      }
+    },
+    {
+      "label": "Both sides win",
+      "text": "What if reason flies on, past all possible experience? Kant sets two proofs side by side. The world had a beginning, or else an eternity would already have had to pass. The world had no beginning, or else it began in empty time, where nothing can begin.\n\nWhichever side attacks last, he says, carries off the victory. For him, that is what happens when reason leaves the air behind."
+    },
+    {
+      "label": "The price",
+      "text": "So we know things as they appear to us, never as they are in themselves. In 1787 Kant saw a gain. He had to “abolish knowledge, to make room for belief”: in God, in freedom, in immortality.\n\nFriedrich Jacobi saw a crack. Things in themselves affect us, it seems, yet we can’t know them. Without that idea, he said, he couldn’t enter Kant’s system. With it, he couldn’t stay."
+    }
+  ],
+  "closing": "What holds your own thinking up, the way air holds up a dove?",
+  "related": [
+    {
+      "id": "MD000402",
+      "why": "Hume’s challenge about cause and effect, which Kant set out to answer."
+    },
+    {
+      "id": "MD000436",
+      "why": "Four years later: what reason can do when the question is how to act."
+    },
+    {
+      "id": "MD0004",
+      "why": "Kant’s example of leaving the senses behind was Plato. Here is Plato’s own climb."
+    },
+    {
+      "id": "MD000701",
+      "why": "A related idea in biology: every animal lives in a world of its own."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Kant’s life and ideas, from the start",
+      "url": "https://plato.stanford.edu/entries/kant/"
+    },
+    {
+      "kind": "read",
+      "title": "The book itself, in English (the dove is in the Introduction)",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "What are “things in themselves”? The long argument",
+      "url": "https://plato.stanford.edu/entries/kant-transcendental-idealism/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Immanuel Kant",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the mind structures experience"
+    },
+    {
+      "title": "Immanuel Kant",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "accessed": "2026-12-29",
+      "supports": "Body, date, The price: 1781; forms, and the limit of knowledge"
+    },
+    {
+      "title": "Immanuel Kant",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "accessed": "2026-12-29",
+      "supports": "Date: the two editions"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Turn, Closing, The dove"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn, The dove: Plato, and reason’s mistake"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Body, The dove: no real progress; nothing to push against"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The dove: God, freedom, immortality"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The dove: experience can’t settle it"
+    },
+    {
+      "title": "Immanuel Kant",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "accessed": "2026-12-29",
+      "supports": "The turn: the old assumption"
+    },
+    {
+      "title": "Immanuel Kant",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "accessed": "2026-12-29",
+      "supports": "The turn: the reverse"
+    },
+    {
+      "title": "Immanuel Kant",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "accessed": "2026-12-29",
+      "supports": "The turn: Copernicus"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The turn: space"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The turn: geometry is certain in advance"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "House and ship: the house"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "House and ship: the ship"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "House and ship: the order is fixed"
+    },
+    {
+      "title": "Kant and Hume on Causality",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/",
+      "accessed": "2026-12-29",
+      "supports": "House and ship: what happens follows by a rule"
+    },
+    {
+      "title": "Kant and Hume on Causality",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/",
+      "accessed": "2026-12-29",
+      "supports": "House and ship: the principle of cause and effect"
+    },
+    {
+      "title": "Kant and Hume on Causality",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/",
+      "accessed": "2026-12-29",
+      "supports": "House and ship: Hume traced the necessary link to habit"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Both sides win: the world had a beginning"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Both sides win: the world had no beginning"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Both sides win: whoever attacks last"
+    },
+    {
+      "title": "Kant’s Transcendental Idealism",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-transcendental-idealism/",
+      "accessed": "2026-12-29",
+      "supports": "The price: things in themselves can’t be known"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The turn, The price: the Copernicus comparison and “abolish knowledge” are in the 1787 preface"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The price: a gain"
+    },
+    {
+      "title": "The Critique of Pure Reason, by Immanuel Kant, translated by J. M. D. Meiklejohn",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/4280/pg4280-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The price: God, freedom, immortality"
+    },
+    {
+      "title": "Kant’s Transcendental Idealism",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-transcendental-idealism/",
+      "accessed": "2026-12-29",
+      "supports": "The price: they affect us, yet we can’t know them"
+    },
+    {
+      "title": "Friedrich Heinrich Jacobi",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/friedrich-jacobi/",
+      "accessed": "2026-12-29",
+      "supports": "The price: Jacobi"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000823.jpg",
+    "render": "original",
+    "description": "Title page of the first edition: Critik der reinen Vernunft, by Immanuel Kant, professor in Königsberg (Riga: Johann Friedrich Hartknoch, 1781), with a small engraved wreath.",
+    "creator": "Immanuel Kant (author); Johann Friedrich Hartknoch (publisher)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Kant-KdrV-1781.png",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kant-KdrV-1781.png",
+    "license": "Public domain",
+    "credit": "Title page, Critik der reinen Vernunft, 1781; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 1494 × 2500 to 2000 px on the long edge with sips and saved as JPEG; no crop.",
+    "restrictions": null,
+    "sha256": "53f7a26c302fff8808d02dfa12f20332077539fc5e7b86c80c039e19af0cb016",
+    "bytes": 587765,
+    "width": 1195,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000823-drawing.svg",
+    "description": "A dove in flight, wings raised, with thin lines of moving air above, ahead of and beneath it. Label: THE AIR."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,421 @@
+{
+  "id": "MD000015",
+  "subject": {
+    "title": "Penicillin",
+    "canon_ref": "canon.txt:215 Alexander Fleming – Penicillin"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1928",
+    "kind": "discovered",
+    "start": 1928,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "In 1928 a stray mould cleared the bacteria around it.",
+  "body": "Alexander Fleming saw bacteria dying back around a mould on a culture plate and named its juice penicillin, but he could not purify it. From 1939, Howard Florey, Ernst Chain and their Oxford team did, and showed it could beat normally fatal infections, first in mice, then in patients.",
+  "closing": "Why did Fleming see penicillin, yet never try it on an infected mouse?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "Cover, The plate: Fleming discovered penicillin in 1928"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "The plate: September 3, 1928, back from holiday; Staphylococcus, boils and abscesses"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "The plate: St Mary’s Hospital, London"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "Headline, The plate: colonies everywhere except near the mould; clear zone"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The plate: translucent colonies, lysis, extraordinary appearance"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "The plate: lysis means destruction of bacteria"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "A lucky spore: window, or more likely the stairwell from the mould lab below"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "A lucky spore: dish left on the bench, not incubated"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "A lucky spore: temperatures let both grow"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "A lucky spore: sketchy notebooks, contradictory accounts"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The streak test: four or five days, streaked radially"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The streak test: some grew right up to the mould"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The streak test: others inhibited for several centimetres"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The streak test: affected some microbes and not others"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The streak test: other moulds did not produce it"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "The streak test: he named it penicillin"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "One of my toys / cover: bacteriologists, not chemists; failed to concentrate it"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "One of my toys: unstable; failed to concentrate and stabilize"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "One of my toys: tested on a mouse and a rabbit; never infected and treated an animal; closing"
+    },
+    {
+      "title": "The Discovery of Penicillin",
+      "publisher": "Sir William Dunn School of Pathology, University of Oxford",
+      "url": "https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/",
+      "accessed": "2026-12-17",
+      "supports": "One of my toys: the culture fluid was not toxic"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+      "accessed": "2026-12-17",
+      "supports": "One of my toys: the 1929 paper drew little notice"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "One of my toys: lab tool; one of my toys"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "One of my toys: what everyone thought one of his toys"
+    },
+    {
+      "title": "The Discovery of Penicillin",
+      "publisher": "Sir William Dunn School of Pathology, University of Oxford",
+      "url": "https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/",
+      "accessed": "2026-12-17",
+      "supports": "Cover: Chain and Florey began at Oxford in 1939"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "The mouse test: baths, bedpans, milk churns"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "The mouse test: 1940"
+    },
+    {
+      "title": "The Discovery of Penicillin",
+      "publisher": "Sir William Dunn School of Pathology, University of Oxford",
+      "url": "https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/",
+      "accessed": "2026-12-17",
+      "supports": "The mouse test: two groups, fatal dose, one treated"
+    },
+    {
+      "title": "The Discovery of Penicillin",
+      "publisher": "Sir William Dunn School of Pathology, University of Oxford",
+      "url": "https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/",
+      "accessed": "2026-12-17",
+      "supports": "The mouse test: controls died; some treated survived, one five weeks; no statistics"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Cover: Chain and Florey succeeded in concentrating it"
+    },
+    {
+      "title": "The Discovery of Penicillin",
+      "publisher": "Sir William Dunn School of Pathology, University of Oxford",
+      "url": "https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/",
+      "accessed": "2026-12-17",
+      "supports": "Cover: trials on patients with normally fatal infections"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "Albert Alexander: date and age (February 12, 1941; 43; policeman)"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "Albert Alexander: life-threatening infection, abscesses on eyes, face, lungs"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "Albert Alexander: supply ran out; better results with other patients"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "Albert Alexander: making enough was the problem"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "A melon in Peoria: production probably out of the question in Britain"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "A melon in Peoria: Florey and Heatley to the US, 1941"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "A melon in Peoria: the Peoria lab"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "A melon in Peoria: corn-steep liquor tenfold"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "A melon in Peoria: cantaloupe strain"
+    },
+    {
+      "title": "Discovery and Development of Penicillin (International Historic Chemical Landmark; Internet Archive copy)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "accessed": "2026-12-17",
+      "supports": "A melon in Peoria: enough by D-Day to treat all severe casualties"
+    },
+    {
+      "title": "Sir Alexander Fleming – Facts",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/",
+      "accessed": "2026-12-17",
+      "supports": "Headline: bacteria impeded near the mould in 1928"
+    },
+    {
+      "title": "Penicillin: Nobel Lecture, December 11, 1945 (Alexander Fleming)",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Related MD000014: microbes made resistant by doses too small to kill"
+    },
+    {
+      "title": "Penicillin",
+      "publisher": "Oxford Health History (University of Oxford)",
+      "url": "https://oxfordhealth.web.ox.ac.uk/penicillin",
+      "accessed": "2026-12-17",
+      "supports": "Albert Alexander: first person to receive systematic penicillin treatment"
+    },
+    {
+      "title": "Penicillin",
+      "publisher": "Oxford Health History (University of Oxford)",
+      "url": "https://oxfordhealth.web.ox.ac.uk/penicillin",
+      "accessed": "2026-12-17",
+      "supports": "Albert Alexander: improved after five days; supply ran out; he died"
+    },
+    {
+      "title": "Penicillin",
+      "publisher": "Oxford Health History (University of Oxford)",
+      "url": "https://oxfordhealth.web.ox.ac.uk/penicillin",
+      "accessed": "2026-12-17",
+      "supports": "Albert Alexander: the infection returned"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Alexander_Fleming_at_his_desk_in_a_white_lab_coat_with_penicillin_mold_in_petrie_dishes_around_him.jpg",
+    "description": "Archival photograph of Alexander Fleming at his desk with culture dishes",
+    "creator": "Navy Medicine (source attribution; photographer uncredited)",
+    "credit": "Navy Medicine, via Wikimedia Commons",
+    "accessed": "2026-12-17"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000015-drawing.svg",
+    "description": "A petri dish dotted with bacteria except for a clear ring around a patch of mould, with an arrow to a small medicine bottle. Labelled MOULD TO MEDICINE."
+  },
+  "related": [
+    {
+      "id": "MD000053",
+      "why": "First to see bacteria; then the mould that kills them"
+    },
+    {
+      "id": "MD000014",
+      "why": "Fleming warned in 1945 that doses too small to kill can leave microbes resistant: selection in a dish."
+    }
+  ],
+  "format": 2,
+  "turn": "Fleming saw it. Making it a medicine took others over a decade.",
+  "story": [
+    {
+      "label": "The plate",
+      "text": "London, September 3, 1928. Back from holiday, Alexander Fleming sorts through dishes of Staphylococcus, the germ behind boils and abscesses, in his lab at St Mary’s Hospital.\n\nOne dish is dotted with colonies, except around a blob of mould. Near it the colonies have turned translucent “and evidently lysis was going on,” he said later: the bacteria were being destroyed. “This was an extraordinary appearance.”"
+    },
+    {
+      "label": "A lucky spore",
+      "text": "How did the mould get there? Perhaps through a window, says the Science History Institute, but more likely up a stairwell from the lab below, where moulds were being grown.\n\nLuck helped again. The dish had been left on the bench, not in the incubator, and while Fleming was away the temperatures let both mould and bacteria grow. His notebooks are sketchy, and his later accounts contradict each other."
+    },
+    {
+      "label": "The streak test",
+      "text": "Fleming grew the mould on a fresh plate. After four or five days, he streaked different bacteria across it like spokes.\n\nSome grew right up to the mould. Others stopped several centimetres short. The mould was making a substance that affected some microbes and not others. Other moulds he tried made none of it. He named the substance penicillin.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000015-b3.svg",
+        "description": "Schematic of a streak test: a culture plate with a dark blob of mould at the centre and six dotted streaks of bacteria running in like spokes; three reach the mould, three stop well short of it. Not a copy of Fleming’s plate. Labelled STREAK TEST."
+      }
+    },
+    {
+      "label": "One of my toys",
+      "text": "Then the work stalled. Penicillin was unstable, and Fleming’s team failed to concentrate it. “We were bacteriologists – not chemists,” he said.\n\nHe found the crude juice harmless to a mouse and a rabbit, yet, puzzlingly, never infected an animal and then treated it. His 1929 paper drew little notice. Penicillin became a lab tool: what everyone, he said, thought “merely one of my toys.”"
+    },
+    {
+      "label": "The mouse test",
+      "text": "Oxford, 1940. Howard Florey and Ernst Chain’s team, growing mould in baths, bedpans and milk churns, runs the test Fleming never did. Two groups of mice get a fatal dose of Streptococcus; only one also gets penicillin.\n\nAll the untreated mice die quickly. Some treated ones live for long periods, one for five weeks. No statistics, the team judged, were needed."
+    },
+    {
+      "label": "Albert Alexander",
+      "text": "February 12, 1941. Albert Alexander, a 43-year-old policeman, is gravely ill: huge abscesses affect his eyes, face and lungs. He is the first person ever to receive systematic penicillin treatment.\n\nAfter five days he improves. Then the supply runs out, his infection returns, and he dies. Better results followed with other patients. Now the problem was making enough."
+    },
+    {
+      "label": "A melon in Peoria",
+      "text": "Mass production in wartime Britain was probably out of the question, Florey judged, so in 1941 he and Norman Heatley went to America. In Peoria, Illinois, a government lab raised yields tenfold with corn-steep liquor and found its best mould on a market cantaloupe.\n\nWithout the American firms, Florey later said, there would not have been enough penicillin by D-Day to treat all severe casualties."
+    }
+  ],
+  "meaning": "Penicillin had two births. One was a moment: a trained eye on a spoiled plate. The other took years and many hands: Oxford’s bedpans and mice, a policeman’s brief improvement, a melon in Peoria.",
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The discovery and development of penicillin (American Chemical Society)",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html"
+    },
+    {
+      "kind": "read",
+      "title": "Fleming’s Nobel lecture, 1945, with his warning about resistance (PDF)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf"
+    }
+  ],
+  "revision": 5
+}

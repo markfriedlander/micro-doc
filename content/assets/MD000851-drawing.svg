@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 60c6-9 20-9 26 0 6-9 20-9 26 0 6-9 20-9 26 0M106 60c6-9 20-9 26 0 6-9 20-9 26 0 6-9 20-9 26 0"/>
+    <path d="M94 60h12"/>
+    <path d="M100 60V34M100 34c-3-11-13-15-22-11 5 6 14 10 22 11zM100 34c3-11 13-15 22-11-5 6-14 10-22 11zM100 34c-6-6-6-16 0-24 6 8 6 18 0 24z"/>
+    <path d="M29 53c-4-4-4-8 0-12 4 4 4 8 0 12M145 53c-4-4-4-8 0-12 4 4 4 8 0 12M171 53c-4-4-4-8 0-12 4 4 4 8 0 12M55 53c-4-4-4-8 0-12 4 4 4 8 0 12" stroke-width="1.2"/>
+    <path d="M16 78h26l5 15h10l5-15h38l5 15h10l5-15h38l5 15h10l5-15h6" stroke-width="1.3"/>
+    <g stroke-dasharray="3 3" stroke-width="1.3">
+      <path d="M16 116h12c4-10 20-10 24 0h16c4-10 20-10 24 0h16c4-10 20-10 24 0h16c4-10 20-10 24 0h12"/>
+    </g>
+    <path d="M22 70h3M58 71h3M96 70h3M140 71h3M172 70h3M34 104h3M78 101h3M120 103h3M160 101h3" stroke-width="1"/>
+  </g>
+  <text x="100" y="139" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">GARDEN OVER GARDEN</text>
+</svg>

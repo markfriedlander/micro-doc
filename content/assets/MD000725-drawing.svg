@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 62H28Q31 84 44 84T60 62H78Q81 84 94 84T110 62H128Q131 84 146 84T164 62H188"/>
+    <path d="M32 74Q38 71 44 74T56 74M82 74Q88 71 94 74T106 74M133 74Q140 71 146 74T159 74" stroke-width="1"/>
+    <path d="M146 74V40M146 56Q138 54 136 47M146 50Q154 48 156 41"/>
+    <path d="M146 40c-13 2-21-5-18-12c-4-8 6-15 13-11c5-7 17-4 17 4c8 2 8 13 0 15c-2 4-8 5-12 4z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 84Q86 94 91 101T86 114M97 84Q104 92 101 100T110 112M91 101Q82 100 78 106M101 100Q110 97 115 102"/>
+    <path d="M140 84Q134 92 137 100T128 113M146 84Q149 95 145 104T149 115M152 84Q160 92 158 100T168 111M137 100Q128 97 122 103M158 100Q168 96 175 101"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <ellipse cx="70" cy="58.500" rx="2.200" ry="1.300"/><ellipse cx="74.200" cy="58.500" rx="1.300" ry="1.100"/>
+    <ellipse cx="86" cy="114" rx="2" ry="1.300"/><ellipse cx="110" cy="112" rx="2" ry="1.300"/>
+    <ellipse cx="78" cy="106" rx="2" ry="1.300"/><ellipse cx="128" cy="113" rx="2" ry="1.300"/>
+    <ellipse cx="149" cy="115" rx="2" ry="1.300"/><ellipse cx="168" cy="111" rx="2" ry="1.300"/>
+  </g>
+  <text x="100" y="137" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PIT, TERMITES, TREE</text>
+</svg>

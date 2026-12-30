@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 44C84 36 50 36 24 40v68c26-4 60-4 76 4 16-8 50-8 76-4V40c-26-4-60-4-76 4zM100 44v68"/>
+    <g stroke-dasharray="5 2 3 2 7 2" stroke-width="1.700"><path d="M34 50v50"/><path d="M42 50v44"/><path d="M50 50v50"/><path d="M58 50v50"/><path d="M66 50v38"/><path d="M74 50v50"/><path d="M82 50v46"/></g>
+    <path d="M166 50v16" stroke-dasharray="4 2" stroke-width="2.200"/>
+    <path d="M120 74a14 14 0 0 1 27-5"/>
+    <path d="M122 88c-7 0-8-9-1-10 1-7 11-8 14-2 5-4 12-1 11 5 6 0 6 7 0 7z"/>
+    <path d="M133 54v-5M121 60l-3-4M146 58l3-4"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HIDDEN BY THE CLOUDS</text>
+</svg>

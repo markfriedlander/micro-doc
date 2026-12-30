@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 80C62 74 86 72 98 76C100 80 98 86 94 87C80 88 62 90 52 90C48 88 48 84 50 80Z"/>
+    <path d="M46 93C64 96 84 94 99 87"/>
+    <path d="M54 76C48 64 44 54 40 44C37 40 31 42 30 47C33 58 38 70 44 80Z"/>
+    <path d="M41 84C35 72 30 60 26 49"/>
+    <path d="M38 40C35 32 33 25 31 19C28 15 23 17 22 21C24 28 27 35 29 42Z"/>
+    <path d="M25 44C22 36 20 29 18 22"/>
+    <path d="M47 65C60 61 76 63 87 69" stroke-width="2"/>
+    <path d="M62 80c4 2 9 2 13 0M43 63c3-1 6-1 8 1M38 53c3-1 5-1 7 1M29 29c2-1 4-1 6 1" stroke-width="1"/>
+    <path d="M70 94v12M70 106l-20 8M70 106l24 8M70 106l4 9" stroke-width="1.2"/>
+    <path d="M110 98C122 94 142 94 152 98C154 102 150 105 146 105C134 107 120 107 112 105C108 103 108 100 110 98Z"/>
+    <path d="M110 108C124 110 140 110 153 106"/>
+    <path d="M124 100c4 1.5 9 1.5 13 0" stroke-width="1"/>
+    <path d="M131 109v5M131 114l-14 5M131 114l16 5" stroke-width="1.2"/>
+    <path d="M163 80C158 68 159 55 166 49C171 45 181 45 185 50C189 56 189 68 184 77C180 82 170 83 163 80Z"/>
+    <path d="M163 72C155 68 153 60 157 54C159 52 162 53 164 56"/>
+    <path d="M157 58l6 2M156 64l7 1" stroke-width="1"/>
+    <path d="M172 66L170 49M178 66L180 49" stroke-width="1"/>
+    <path d="M164 80l-1 6h21l-1-6" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WELL-USED</text>
+</svg>

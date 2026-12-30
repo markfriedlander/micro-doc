@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 30v76m-20 0h40"/>
+    <circle cx="100" cy="37" r="2.5"/>
+    <path d="M52 30l96 14"/>
+    <path d="M52 30l-14 26m14-26l14 26m-28 0q14 10 28 0"/>
+    <path d="M148 44l-14 26m14-26l14 26m-28 0q14 10 28 0"/>
+    <path d="M52 52c-3-4-9-1-6 4l6 5 6-5c3-5-3-8-6-4z"/>
+    <path d="M130 62l34-6m-27 0l2 10"/>
+    <circle cx="129" cy="62.5" r="1.5"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">POWER</text>
+</svg>

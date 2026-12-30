@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="1" stroke-dasharray="2 4">
+      <circle cx="66" cy="44" r="25"/>
+      <circle cx="66" cy="78" r="25"/>
+      <circle cx="49" cy="61" r="25"/>
+      <circle cx="83" cy="61" r="25"/>
+    </g>
+    <path d="M132 82h36c0 14-6 22-18 22s-18-8-18-22z"/>
+    <path d="M144 104v4h12v-4"/>
+    <path d="M143 74c-4-5 4-8 0-14M150 72c-4-5 4-9 0-16M157 74c-4-5 4-8 0-14" stroke-width="1.2"/>
+    <path d="M122 108h56"/>
+  </g>
+  <text x="150" y="126" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IKIGAI</text>
+</svg>

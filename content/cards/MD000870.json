@@ -1,0 +1,372 @@
+{
+  "id": "MD000870",
+  "subject": {
+    "title": "Niels Bohr – Bohr Model of Atom",
+    "canon_ref": "canon.txt:207"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1913",
+    "kind": "published",
+    "start": 1913,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Bohr’s atom gave the right numbers from a wrong picture.",
+  "turn": "What, then, did he get right?",
+  "body": "In 1913 Niels Bohr, 27, pictured hydrogen as one electron circling a nucleus like a planet, giving out light only when it jumped from one fixed orbit to another. The colors came out right. In 1925 quantum mechanics replaced his theory, and the orbits went. The jumps stayed.",
+  "story": [
+    {
+      "label": "The question",
+      "text": "January 31, 1913. Bohr writes to Ernest Rutherford about his theory of the atom. The lines of color in an element’s light? “I do not at all deal with the question.”\n\nSoon a colleague, Hans Marius Hansen, asks about them. Too complicated, says Bohr. Hydrogen’s couldn’t be simpler, Hansen answers: they follow one formula, Balmer’s. As soon as he saw it, Bohr recalled, he understood."
+    },
+    {
+      "label": "The jump",
+      "text": "By the accepted laws, a circling electron should give off light the whole time, until it fell into the nucleus. In Bohr’s atom it circles in certain orbits and gives off none.\n\nLight comes only when it drops to an orbit nearer in. The more energy the drop lets go, the higher the light’s frequency. From hydrogen’s third orbit to its second: red. From the fourth to the second: green.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000870-b2.svg",
+        "description": "Four circles around a dot, the first four orbits of Bohr’s hydrogen atom, with their sizes in the right proportion: 1, 4, 9 and 16. An electron drops from the third circle to the second, and a wave of light leaves. Label: THIRD TO SECOND: RED. A diagram of Bohr’s 1913 picture, not of a real atom."
+      }
+    },
+    {
+      "label": "A grave difficulty",
+      "text": "Rutherford read it before it was printed. On March 20 he wrote back with “one grave difficulty.” How does the electron decide how fast to vibrate? It would seem to know “beforehand where it is going to stop.”\n\nPaul Ehrenfest, who knew quantum theory well, wrote that Bohr’s paper had driven him to despair. If this was the way, “I must give up doing physics.”"
+    },
+    {
+      "label": "The decimals",
+      "text": "Some lines in starlight, credited to hydrogen, didn’t fit. Helium, said Bohr, missing one electron. When Einstein heard that he was right, George de Hevesy reported, his “big eyes” looked “still bigger.”\n\nAlfred Fowler, who had measured the lines, objected. The theory made one ratio exactly 4; Fowler’s lines gave 4.0016. “For simplicity,” Bohr had treated the nucleus as infinitely heavy. He put in its finite mass: 4.00163."
+    },
+    {
+      "label": "What stayed",
+      "text": "Ordinary helium, with both its electrons, stayed out of reach. Then, in 1925, came quantum mechanics. Electrons that circle like planets are “fundamentally wrong,” writes the historian Helge Kragh.\n\nBut the new theory gave hydrogen the same energies as Bohr’s. And his basic idea survived, Kragh says: an atom has certain states it can stay in, and it leaps between them."
+    }
+  ],
+  "meaning": "Bohr knew his atom was an analogy, Kragh writes, not a true copy of the real thing. Kragh calls it “an extremely productive and almost necessary mistake.”",
+  "closing": "Which wrong picture do you still find useful?",
+  "related": [
+    {
+      "id": "MD000155",
+      "why": "What replaced the orbits, and Bohr at Schrödinger’s bedside, still defending the jumps."
+    },
+    {
+      "id": "MD000837",
+      "why": "How Rutherford found the nucleus that Bohr’s electron circles."
+    },
+    {
+      "id": "MD000854",
+      "why": "Where the h in Bohr’s formula came from: Planck, cutting energy into pieces."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The story of a peculiar theory (Helge Kragh, Aarhus University)",
+      "url": "https://newsroom.au.dk/en/news/show/artikel/historien-om-en-saer-teori/"
+    },
+    {
+      "kind": "read",
+      "title": "Bohr’s own account: his Nobel lecture of 1922",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "The star, the helium and the decimals (American Institute of Physics)",
+      "url": "https://www.aip.org/he-spectrum-as-proving-ground"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The story of a peculiar theory (July 24, 2013), an extract from an article by Helge Kragh",
+      "publisher": "Aarhus University",
+      "url": "https://newsroom.au.dk/en/news/show/artikel/historien-om-en-saer-teori/",
+      "accessed": "2026-12-29",
+      "supports": "Body: 1913, Bohr aged 27"
+    },
+    {
+      "title": "The story of a peculiar theory (July 24, 2013), an extract from an article by Helge Kragh",
+      "publisher": "Aarhus University",
+      "url": "https://newsroom.au.dk/en/news/show/artikel/historien-om-en-saer-teori/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body, What stayed: orbits like planets, the wrong picture, replaced in 1925"
+    },
+    {
+      "title": "The story of a peculiar theory (July 24, 2013), an extract from an article by Helge Kragh",
+      "publisher": "Aarhus University",
+      "url": "https://newsroom.au.dk/en/news/show/artikel/historien-om-en-saer-teori/",
+      "accessed": "2026-12-29",
+      "supports": "Body, What stayed: planets"
+    },
+    {
+      "title": "The story of a peculiar theory (July 24, 2013), an extract from an article by Helge Kragh",
+      "publisher": "Aarhus University",
+      "url": "https://newsroom.au.dk/en/news/show/artikel/historien-om-en-saer-teori/",
+      "accessed": "2026-12-29",
+      "supports": "Body, What stayed: the ideas that survived"
+    },
+    {
+      "title": "The story of a peculiar theory (July 24, 2013), an extract from an article by Helge Kragh",
+      "publisher": "Aarhus University",
+      "url": "https://newsroom.au.dk/en/news/show/artikel/historien-om-en-saer-teori/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: an analogy, not a true copy"
+    },
+    {
+      "title": "The story of a peculiar theory (July 24, 2013), an extract from an article by Helge Kragh",
+      "publisher": "Aarhus University",
+      "url": "https://newsroom.au.dk/en/news/show/artikel/historien-om-en-saer-teori/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Kragh’s verdict"
+    },
+    {
+      "title": "Critique of Bohr Theory and of the “Old” Quantum Mechanics (course notes)",
+      "publisher": "University of Maryland, Department of Physics",
+      "url": "https://www.physics.umd.edu/courses/Phys371/AnlageFall20/More_Chapter_4_2-Critique_of_Bohr_Theory_and_of_the_Old_Quantum_Mechanics.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: the right numbers for hydrogen"
+    },
+    {
+      "title": "The Mind that Created the Bohr Atom, by J. L. Heilbron (2013)",
+      "publisher": "Séminaire Poincaré",
+      "url": "https://seminaire-poincare.pages.math.cnrs.fr/heilbron.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The question: the letter of January 31, 1913 to Rutherford"
+    },
+    {
+      "title": "The Mind that Created the Bohr Atom, by J. L. Heilbron (2013)",
+      "publisher": "Séminaire Poincaré",
+      "url": "https://seminaire-poincare.pages.math.cnrs.fr/heilbron.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The question: Hansen asks"
+    },
+    {
+      "title": "The Mind that Created the Bohr Atom, by J. L. Heilbron (2013)",
+      "publisher": "Séminaire Poincaré",
+      "url": "https://seminaire-poincare.pages.math.cnrs.fr/heilbron.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The question: too complicated, and Hansen’s answer"
+    },
+    {
+      "title": "The Mind that Created the Bohr Atom, by J. L. Heilbron (2013)",
+      "publisher": "Séminaire Poincaré",
+      "url": "https://seminaire-poincare.pages.math.cnrs.fr/heilbron.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The question: Bohr’s memory of it"
+    },
+    {
+      "title": "The Structure of the Atom: Niels Bohr’s Nobel lecture, December 11, 1922",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The question: hydrogen and Balmer’s formula"
+    },
+    {
+      "title": "The Structure of the Atom: Niels Bohr’s Nobel lecture, December 11, 1922",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The jump: what accepted physics said"
+    },
+    {
+      "title": "The Mind that Created the Bohr Atom, by J. L. Heilbron (2013)",
+      "publisher": "Séminaire Poincaré",
+      "url": "https://seminaire-poincare.pages.math.cnrs.fr/heilbron.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body, The jump: light comes in the move from an outer orbit to an inner one"
+    },
+    {
+      "title": "The Structure of the Atom: Niels Bohr’s Nobel lecture, December 11, 1922",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The jump: the energy difference sets the light’s frequency"
+    },
+    {
+      "title": "The Structure of the Atom: Niels Bohr’s Nobel lecture, December 11, 1922",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The jump: red is third to second, green fourth to second"
+    },
+    {
+      "title": "The Structure of the Atom: Niels Bohr’s Nobel lecture, December 11, 1922",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The jump (picture): the sizes of the orbits"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The jump: orbits that give off no light"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "A grave difficulty: Rutherford’s letter about the manuscript"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "A grave difficulty: Rutherford’s question"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "A grave difficulty: where to stop"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "A grave difficulty: Ehrenfest to Lorentz, August 25, 1913"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "A grave difficulty: Ehrenfest’s knowledge"
+    },
+    {
+      "title": "The Structure of the Atom: Niels Bohr’s Nobel lecture, December 11, 1922",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: lines seen in stars, credited to hydrogen"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: they didn’t fit, and Bohr said helium"
+    },
+    {
+      "title": "The Structure of the Atom: Niels Bohr’s Nobel lecture, December 11, 1922",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: helium with one electron"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: Hevesy tells Einstein in Vienna, September 1913"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: Hevesy to Rutherford, October 14, 1913"
+    },
+    {
+      "title": "The spectrum of He+ as a proving ground for Bohr’s model of the atom",
+      "publisher": "American Institute of Physics",
+      "url": "https://www.aip.org/he-spectrum-as-proving-ground",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: Fowler’s objection"
+    },
+    {
+      "title": "The spectrum of He+ as a proving ground for Bohr’s model of the atom",
+      "publisher": "American Institute of Physics",
+      "url": "https://www.aip.org/he-spectrum-as-proving-ground",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: 4 in theory, 4.0016 in the laboratory (the page spaces out the digits)"
+    },
+    {
+      "title": "The spectrum of He+ as a proving ground for Bohr’s model of the atom",
+      "publisher": "American Institute of Physics",
+      "url": "https://www.aip.org/he-spectrum-as-proving-ground",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: the correction, 4.00163"
+    },
+    {
+      "title": "On the Constitution of Atoms and Molecules, by N. Bohr (Philosophical Magazine 26, 1913)",
+      "publisher": "Philosophical Magazine, copy at Saarland University",
+      "url": "https://www.nssp.uni-saarland.de/lehre/Vorlesung/Kernphysik_SS19/History/Papers/Bohr.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: the simplification in the first paper, the electron’s mass as nothing beside the nucleus’s"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: what Bohr put in"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The decimals: Fowler gives way"
+    },
+    {
+      "title": "The early reception of Bohr’s atomic theory (1913–1915), by Helge Kragh (RePoSS 9)",
+      "publisher": "Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-009.pdf",
+      "accessed": "2026-12-29",
+      "supports": "What stayed: ordinary helium"
+    },
+    {
+      "title": "Quantized Energy States",
+      "publisher": "HyperPhysics, Georgia State University",
+      "url": "https://hyperphysics.gsu.edu/hbase/Bohr.html",
+      "accessed": "2026-12-29",
+      "supports": "What stayed: the new theory gave the same energies"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000870.jpg",
+    "render": "original",
+    "description": "Niels Bohr as a young man, in a dark suit and patterned tie, looking past the camera. A portrait distributed by the Bain News Service.",
+    "creator": "Bain News Service (publisher); restored by Bammesk",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Niels_Bohr_-_LOC_-_ggbain_-_35303.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Niels_Bohr_-_LOC_-_ggbain_-_35303.jpg",
+    "license": "Public domain (Library of Congress, George Grantham Bain Collection)",
+    "credit": "Bain News Service, Library of Congress, LC-DIG-ggbain-35303; restored by Bammesk, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled to 2000 px with sips; no crop. (The Commons file is a digital restoration of the glass negative.)",
+    "restrictions": null,
+    "sha256": "f776710075380462f075b5d8807976f55fcb3ab12eacf771e8d2050c6bffa042",
+    "width": 1446,
+    "height": 2000,
+    "bytes": 686020
+  },
+  "drawing": {
+    "file": "MD000870-drawing.svg",
+    "description": "On the left, an atom’s round orbits, dashed as if fading away. On the right, four level lines, close together at the top and far apart below; an electron drops from the second to the lowest and a wave of light leaves. Label: THE ORBITS WENT. The spacing follows hydrogen’s energy levels. Schematic."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,305 @@
+{
+  "id": "MD000518",
+  "subject": {
+    "title": "Karl Marx — Das Kapital (selections)",
+    "canon_ref": "canon.txt:1125"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1867",
+    "kind": "published",
+    "start": 1867,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Everyone pays full price. Yet the money grows.",
+  "turn": "If every trade is fair, where does the profit come from?",
+  "body": "That is the riddle at the heart of Karl Marx’s *Das Kapital* (1867). His answer: one thing for sale, a person’s capacity to work, can create more value than it costs. Profit, he argues, comes from the hours worked beyond those that cover the wage.",
+  "story": [
+    {
+      "label": "The riddle",
+      "text": "Marx imagines a capitalist he calls Moneybags, who must buy everything at its value, sell everything at its value, and still end up with more than he put in.\n\nSharp dealing can’t explain it. If A outwits B, one gains what the other loses, and the total stays the same. Exchange alone, Marx concludes, “begets no value.” The extra has to come from somewhere else."
+    },
+    {
+      "label": "The special purchase",
+      "text": "Moneybags needs to find something for sale that creates value as it is used. He does: the capacity to work, which Marx calls labour-power.\n\nIt is priced like anything else, by what it takes to produce. For a worker, that means food, clothing, fuel, housing. In the eyes of the law, buyer and seller are equals. Then Marx follows them to a door marked “No admittance except on business.”"
+    },
+    {
+      "label": "Half a day",
+      "text": "Inside is a cotton spinner. Suppose, Marx says, that a day’s necessities cost three shillings, the value of six hours’ labour. In six hours the spinner adds three shillings to the cotton, exactly the wage.\n\nBut the capitalist has bought the whole day. The spinner works twelve hours, and the second six add three shillings more. Marx calls this surplus value.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000518-b3.svg",
+        "description": "Marx’s example as a bar of twelve hours. Six open hours carry one coin, the value of the wage. Six filled hours carry an equal coin, the surplus."
+      }
+    },
+    {
+      "label": "No one cheated",
+      "text": "No law of exchange has been broken, Marx insists. The capitalist paid full value for the cotton, the spindle and the day. The extra hours are good luck for the buyer, but “by no means an injury to the seller.”\n\nSo in this account profit needs no swindler. It comes out of ordinary, honest trades. Scholars still disagree over whether Marx thought capitalism unjust."
+    },
+    {
+      "label": "The length of the day",
+      "text": "If profit lies in the extra hours, the length of the day becomes a battleground. The buyer wants it as long as possible. The seller has to be fit to work again tomorrow.\n\nEach has a right, Marx says, and “between equal rights force decides.” He follows the struggle through England’s Factory Acts, and salutes a “modest Magna Charta”: a legal limit on the working day."
+    },
+    {
+      "label": "The objections",
+      "text": "All this rests on the labour theory of value: a thing’s value is the labour time socially necessary to make it. The Stanford Encyclopedia lists the trouble. Taken simply, it predicts higher rates of profit in labour-hungry industries. That is false, and Marx’s repair has technical flaws.\n\nJohn Roemer’s point: with equal logic, corn could be given labour’s special role. Yet he also rebuilds exploitation without the theory."
+    }
+  ],
+  "meaning": "In 1942 the economist Joan Robinson drew attention to Marx’s refusal to see a harmony of interests between worker and employer. One way to read him now: the sums may fail, but the question about the hours stays open.",
+  "closing": "When you sell a day of your time, what exactly has been bought?",
+  "related": [
+    {
+      "id": "MD000453",
+      "why": "Smith’s pin shop shows how much divided labour can make. Marx asks who ends up with the extra."
+    },
+    {
+      "id": "MD000253",
+      "why": "Chaplin’s Tramp meets the conveyor belt: the factory day, played for laughs."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Karl Marx (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    {
+      "kind": "read",
+      "title": "Capital, Chapter 6: to the door marked “No admittance”",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy (Jonathan Wolff and David Leopold)",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-12-21",
+      "supports": "Body: the source of profit"
+    },
+    {
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy (Jonathan Wolff and David Leopold)",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-12-21",
+      "supports": "No one cheated: some commentators doubt he called capitalism unjust"
+    },
+    {
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy (Jonathan Wolff and David Leopold)",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-12-21",
+      "supports": "The objections: the labour theory of value"
+    },
+    {
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy (Jonathan Wolff and David Leopold)",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-12-21",
+      "supports": "The objections: the prediction about labour-heavy industries is false"
+    },
+    {
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy (Jonathan Wolff and David Leopold)",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-12-21",
+      "supports": "The objections: Marx's repair"
+    },
+    {
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy (Jonathan Wolff and David Leopold)",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-12-21",
+      "supports": "The objections: Roemer's corn"
+    },
+    {
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy (Jonathan Wolff and David Leopold)",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-12-21",
+      "supports": "The objections: exploitation rebuilt without the theory, Roemer among those doing it"
+    },
+    {
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy (Jonathan Wolff and David Leopold)",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Joan Robinson, 1942"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 5: Contradictions in the General Formula of Capital",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch05.htm",
+      "accessed": "2026-12-21",
+      "supports": "The riddle: Moneybags"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 5: Contradictions in the General Formula of Capital",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch05.htm",
+      "accessed": "2026-12-21",
+      "supports": "The riddle: one's gain is another's loss"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 5: Contradictions in the General Formula of Capital",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch05.htm",
+      "accessed": "2026-12-21",
+      "supports": "The riddle: exchange creates no value"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 6: The Buying and Selling of Labour-Power",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body; The special purchase: a commodity that creates value"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 6: The Buying and Selling of Labour-Power",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+      "accessed": "2026-12-21",
+      "supports": "The special purchase: its value is what keeps the worker going"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 6: The Buying and Selling of Labour-Power",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+      "accessed": "2026-12-21",
+      "supports": "The special purchase: food, clothing, fuel, housing"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 6: The Buying and Selling of Labour-Power",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+      "accessed": "2026-12-21",
+      "supports": "The special purchase: buyer and seller as legal equals"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 6: The Buying and Selling of Labour-Power",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+      "accessed": "2026-12-21",
+      "supports": "The special purchase: the door"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 7: The Labour-Process and the Process of Producing Surplus-Value",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+      "accessed": "2026-12-21",
+      "supports": "Half a day: three shillings, six hours"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 7: The Labour-Process and the Process of Producing Surplus-Value",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+      "accessed": "2026-12-21",
+      "supports": "Half a day: six hours of spinning add three shillings"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 7: The Labour-Process and the Process of Producing Surplus-Value",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+      "accessed": "2026-12-21",
+      "supports": "Half a day: twelve hours"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 7: The Labour-Process and the Process of Producing Surplus-Value",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+      "accessed": "2026-12-21",
+      "supports": "Half a day: the surplus and the trick"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 7: The Labour-Process and the Process of Producing Surplus-Value",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+      "accessed": "2026-12-21",
+      "supports": "No one cheated: full value paid, no law broken"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 7: The Labour-Process and the Process of Producing Surplus-Value",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+      "accessed": "2026-12-21",
+      "supports": "No one cheated: luck for the buyer, no injury to the seller"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 10: The Working-Day",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+      "accessed": "2026-12-21",
+      "supports": "The length of the day: the buyer's side"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 10: The Working-Day",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+      "accessed": "2026-12-21",
+      "supports": "The length of the day: the seller must work again tomorrow"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 10: The Working-Day",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+      "accessed": "2026-12-21",
+      "supports": "The length of the day: right against right"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 10: The Working-Day",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+      "accessed": "2026-12-21",
+      "supports": "The length of the day: the Factory Acts"
+    },
+    {
+      "title": "Capital, Volume One, Chapter 10: The Working-Day",
+      "publisher": "Karl Marx (1867; English translation), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+      "accessed": "2026-12-21",
+      "supports": "The length of the day: a legal limit"
+    },
+    {
+      "title": "Karl Marx, Das Kapital, Volume 1, Book 1, Cover of the First Edition (1867)",
+      "publisher": "German History in Documents and Images, German Historical Institute",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/karl-marx-capital-das-kapital-cover-of-the-1st-edition-1867",
+      "accessed": "2026-12-21",
+      "supports": "Body: first published in 1867"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000518.jpg",
+    "render": "original",
+    "description": "A copy of the 1867 first volume of Das Kapital, open at its title page, on display at the Deutsches Historisches Museum in Berlin.",
+    "creator": "Illustratedjc; retouched by Lämpel",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Marx_-_Das_Kapital_-_1867_-_DHM_retusche.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Marx_-_Das_Kapital_-_1867_-_DHM_retusche.jpg",
+    "license": "CC BY-SA 4.0 (retouched photograph); the 1867 work itself is public domain",
+    "credit": "Illustratedjc / Lämpel, CC BY-SA 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "Downscaled from 2242 × 1892 to 2000 px on the long edge with sips. No crop. The background had already been removed in the Commons version.",
+    "restrictions": "Attribution and share-alike required (CC BY-SA 4.0).",
+    "sha256": "4e633743aa9cbb6f19ae871dbad0fe0429bf90bbfd3cb1165c81e2a60b2e8309",
+    "bytes": 521792,
+    "width": 2000,
+    "height": 1687
+  },
+  "drawing": {
+    "file": "MD000518-drawing.svg",
+    "description": "A pair of scales in perfect balance: a stack of coins in one pan, a clock in the other. Half of the clock is filled in."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

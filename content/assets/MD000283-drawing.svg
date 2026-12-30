@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="66" r="5" fill="currentColor"/>
+    <path d="M95 63L62 42M105 63L138 42M96 70L66 94M104 70L134 94" stroke-width="0.8"/>
+    <path d="M38 38h22M38 34v8M45 36v4M52 36v4M60 34v8"/>
+    <circle cx="146" cy="36" r="9"/>
+    <path d="M140 31l12 12M139 36l9 9M143 29l9 9" stroke-width="0.8"/>
+    <path d="M62 102c0-6 -4-9 -4-13a4 4 0 0 1 8 0c0 4 -4 7 -4 13z"/>
+    <path d="M54 106h16" stroke-width="0.8"/>
+    <circle cx="140" cy="100" r="8"/>
+    <path d="M140 95v5l4 3" stroke-width="1.1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SAID IN MANY WAYS</text>
+</svg>

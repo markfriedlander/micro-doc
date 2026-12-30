@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="62" cy="92" r="9"/><circle cx="62" cy="92" r="3" stroke-width="1"/>
+    <circle cx="148" cy="92" r="9"/><circle cx="148" cy="92" r="3" stroke-width="1"/>
+    <path d="M96 86C98 70 92 58 80 56C64 54 46 62 42 76C40 82 42 86 46 86H50C51 79 56 75 62 75C68 75 73 79 74 86Z" stroke-width="2"/>
+    <path d="M63 56.5C69 51.5 84 51.5 90 57.5" stroke-width="2.8"/>
+    <path d="M96 86H128"/>
+    <path d="M128 86C128 68 132 54 136 40H144C141 56 140 70 142 83"/>
+    <path d="M137 84Q148 73 160 84"/>
+    <path d="M130 38H150"/>
+    <circle cx="140" cy="33.5" r="3" stroke-width="1"/>
+    <path d="M18 102H182" stroke-width="1"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">BODY AS FRAME</text>
+</svg>

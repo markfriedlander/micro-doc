@@ -1,0 +1,253 @@
+{
+  "id": "MD000387",
+  "subject": {
+    "title": "Alphabetic Writing Systems (Phoenician, Greek)",
+    "canon_ref": "canon.txt:1201 Alphabetic Writing Systems (Phoenician, Greek)"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "c. 1800–700 BCE",
+    "kind": "created",
+    "start": -1800,
+    "end": -700,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "The letter A began as the head of an ox.",
+  "turn": "How did a picture become a sound?",
+  "body": "The ancestor of most alphabets today was invented by Canaanites inspired by Egyptian hieroglyphs, most scholars have long held; where is still debated. Each sign stood for the first sound of the thing it pictured. Phoenician traders spread it; the Greeks added vowels. Our A is that ox, turned over.",
+  "story": [
+    {
+      "label": "Turquoise mines",
+      "text": "1905, the Sinai. At Egyptian turquoise mines and a temple of Hathor at Serabit el-Khadim, Flinders and Hilda Petrie record a few dozen odd carvings. The signs look like hieroglyphs but cannot be read as Egyptian.\n\nMany Canaanites worked these mines for the pharaoh. One specialist argues the letters were invented by miners who could not write, to honor the goddess of turquoise in their own tongue."
+    },
+    {
+      "label": "Head, house, ox",
+      "text": "Alan Gardiner saw the key. Each sign took its sound from the first consonant of the word for what it showed. A head, raʾsh in West Semitic, became r. The ox head was ʾaleph; the house, bēt.\n\nThe Phoenician form kept 22 letters, written right to left, consonants only. Semitic languages, built on consonant roots, suited a script without vowels."
+    },
+    {
+      "label": "The Greek vowels",
+      "text": "Herodotus says Phoenicians brought the letters to Greece; the Penn Museum says archaeology has borne him out. The earliest Greek alphabetic inscriptions date to the 700s BCE.\n\nGreek had no use for the glottal stop that began ʾaleph. So the Greeks used the letter for the vowel a and called it alpha. Some scholars call the Greek system, with its vowels, the true alphabet."
+    }
+  ],
+  "closing": "Turn a capital A upside down. Can you still see the ox?",
+  "related": [
+    {
+      "id": "MD000151",
+      "why": "Go further back, to how writing itself began."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the ancestor of most alphabets today; the Levant as one view of the birthplace"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Body: most scholars accept that Canaanites invented it, inspired by hieroglyphs, possibly by 1800 BCE"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-21",
+      "supports": "Body: where it was invented is debated (the Wadi el-Hol inscriptions, found in Egypt)"
+    },
+    {
+      "title": "Phoenician alphabet",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Phoenician-alphabet",
+      "accessed": "2026-12-19",
+      "supports": "Body: spread by Phoenician traders; probable ancestor of the Greek alphabet"
+    },
+    {
+      "title": "Alphabet",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/alphabet-writing",
+      "accessed": "2026-12-19",
+      "supports": "Body and The Greek vowels: the Greeks invented characters for vowels, 800–700 BCE"
+    },
+    {
+      "title": "Lecture notes: 5. The symbol ℵ (aleph)",
+      "publisher": "Mathematical Institute, University of Oxford",
+      "url": "https://people.maths.ox.ac.uk/knight/lectures/aleph.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body and closing: the A is the bull’s head turned over"
+    },
+    {
+      "title": "Lecture notes: 5. The symbol ℵ (aleph)",
+      "publisher": "Mathematical Institute, University of Oxford",
+      "url": "https://people.maths.ox.ac.uk/knight/lectures/aleph.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: our alphabet comes from a version of the Greek"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Turquoise mines: the Petries at Serabit el-Khadim in 1905"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Turquoise mines: a few dozen carvings, like hieroglyphs but not Egyptian"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Turquoise mines: Canaanites worked the mines"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Turquoise mines: one specialist’s view of the inventors"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Head, house, ox: Gardiner saw that these were the prototypes"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Head, house, ox: acrophony; head to r"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Head, house, ox: head hieroglyph became r"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "Head, house, ox: aleph the ox head, bet the house"
+    },
+    {
+      "title": "Phoenician alphabet",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Phoenician-alphabet",
+      "accessed": "2026-12-19",
+      "supports": "Head, house, ox: 22 letters, right to left, consonants only"
+    },
+    {
+      "title": "Alphabet",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/alphabet-writing",
+      "accessed": "2026-12-19",
+      "supports": "Head, house, ox: Semitic languages built on consonantal roots suited a consonant alphabet"
+    },
+    {
+      "title": "Herodotus, The Histories 5.58, translated by A. D. Godley",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D5%3Achapter%3D58",
+      "accessed": "2026-12-19",
+      "supports": "The Greek vowels: Herodotus on the Phoenicians bringing the alphabet"
+    },
+    {
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Expedition 64:3)",
+      "publisher": "Penn Museum, University of Pennsylvania",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/",
+      "accessed": "2026-12-19",
+      "supports": "The Greek vowels: Herodotus vindicated; earliest Greek inscriptions in the 700s BCE"
+    },
+    {
+      "title": "Lecture notes: 5. The symbol ℵ (aleph)",
+      "publisher": "Mathematical Institute, University of Oxford",
+      "url": "https://people.maths.ox.ac.uk/knight/lectures/aleph.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The Greek vowels: no glottal stop in Greek; the letter used for the vowel a"
+    },
+    {
+      "title": "Lecture notes: 5. The symbol ℵ (aleph)",
+      "publisher": "Mathematical Institute, University of Oxford",
+      "url": "https://people.maths.ox.ac.uk/knight/lectures/aleph.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The Greek vowels: aleph began with a glottal stop"
+    },
+    {
+      "title": "Alphabet",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/alphabet-writing",
+      "accessed": "2026-12-19",
+      "supports": "The Greek vowels: some scholars call the Greek system the true alphabet"
+    },
+    {
+      "title": "Alphabet",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/alphabet-writing",
+      "accessed": "2026-12-19",
+      "supports": "Turquoise mines: the proto-Sinaitic inscriptions, found in Sinai since 1905, as a stage between hieroglyphs and the Semitic alphabet"
+    },
+    {
+      "title": "Serabit Sphinx",
+      "publisher": "Current World Archaeology",
+      "url": "https://www.world-archaeology.com/world/africa/egypt/object-lesson-serabit-sphinx/",
+      "accessed": "2026-12-21",
+      "supports": "Image description: the shoulder text is Egyptian hieroglyphs"
+    },
+    {
+      "title": "Serabit Sphinx",
+      "publisher": "Current World Archaeology",
+      "url": "https://www.world-archaeology.com/world/africa/egypt/object-lesson-serabit-sphinx/",
+      "accessed": "2026-12-21",
+      "supports": "Image description: the inscriptions on the two sides of the base are the early alphabetic ones"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Alphabet: A Remarkable Journey from Sinai to Beijing (Penn Museum)",
+      "url": "https://www.penn.museum/sites/expedition/the-alphabet/"
+    },
+    {
+      "kind": "read",
+      "title": "Alphabet (Britannica)",
+      "url": "https://www.britannica.com/topic/alphabet-writing"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Proto-Sinaitic_inscription_number_345_(cropped).jpg",
+    "description": "Alan Gardiner’s 1916 drawings of the inscriptions on a small sphinx from Serabit el-Khadim, his number 345: early alphabetic signs along its right and left sides, Egyptian hieroglyphs on the shoulder, and the carving between the paws.",
+    "credit": "A. H. Gardiner (1916), public domain, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000387-drawing.svg",
+    "description": "An ox head drawn as a simple pictograph, then the same shape tipped on its side, then turned upside down so the point faces up, like the apex of an A: three steps along a line."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

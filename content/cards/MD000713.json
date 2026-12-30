@@ -1,0 +1,344 @@
+{
+  "id": "MD000713",
+  "subject": {
+    "title": "Galápagos Islands — Ecuador",
+    "canon_ref": "canon.txt:922"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": null,
+  "format": 2,
+  "headline": "In the Galápagos, Darwin mistook a finch for a wren.",
+  "turn": "A man who lived there gave him a better clue.",
+  "body": "Darwin spent five weeks in the Galápagos in 1835. Legend says its finches showed him evolution there and then. The historian Frank Sulloway found that he misjudged them, and mostly didn’t note which island they came from. The clue he was handed was about tortoises.",
+  "story": [
+    {
+      "label": "Lawson",
+      "text": "September 1835, on the island now called Floreana. Ecuador had begun banishing people there three years before. Nearly two hundred people lived there, most of them convicts.\n\nNicholas Lawson, acting for the governor, told Darwin that the tortoises differed from island to island. Show him one, and he could say which island was its home.\n\nLawson was exaggerating, Sulloway says. But Darwin later admitted not paying “sufficient attention.”"
+    },
+    {
+      "label": "The shells",
+      "text": "The evidence lay on the ground. In one garden, the Beagle’s captain, Robert FitzRoy, saw big tortoise shells used to cover young plants. Floreana’s shells curved up in front, like a Spanish saddle.\n\nNeither man kept one. The ship took thirty live tortoises from another island, as food. The crew ate them, Darwin included, and the shells went overboard. Within about ten years, Floreana’s own tortoise was extinct."
+    },
+    {
+      "label": "The birds",
+      "text": "Darwin did notice Floreana’s mockingbird differed from the last, and began recording each one’s island. About nine months later he suspected they were “only varieties.” If there was more to it, he wrote, such facts would “undermine the stability of Species.”\n\nIn 1837 the ornithologist John Gould told him three were separate species. The finches, “wren” included, were close kin. To place them by island, Darwin borrowed shipmates’ labelled birds.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000713-b3.jpg",
+        "description": "Four Galápagos finches with very different beaks, from the 1845 edition of Darwin’s Journal of Researches. Number 4, the slim-billed one, is the warbler finch, which he had taken for a wren.",
+        "creator": "John Gould (1804–1881)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Darwin%27s_finches_by_Gould.jpg",
+        "license": "Public domain (per Wikimedia Commons file page)",
+        "credit": "John Gould, via Darwin Online and Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "none",
+        "restrictions": null,
+        "sha256": "031197cb402d34912f6337cccd335a0ec353ae6d9fe86070c5d5b5a2dfac2acc",
+        "width": 1748,
+        "height": 1319,
+        "bytes": 415671
+      }
+    },
+    {
+      "label": "Floreana now",
+      "text": "About 160 people live on Floreana today. In 2000, on a volcano on another island, scientists noticed tortoises with saddle-shaped shells. They carried Floreana ancestry. Whalers had probably left their forebears there.\n\nAfter years of breeding, 158 young hybrids of that line were released on Floreana in February 2026.\n\nClaudio Cruz, a farmer there, says that when you look a tortoise in the eyes, “they recognize you.”"
+    }
+  ],
+  "closing": "What do the people of a place know that a visitor hears too late?",
+  "related": [
+    {
+      "id": "MD000014",
+      "why": "The book that came 24 years later, and never mentions the finches."
+    },
+    {
+      "id": "MD000134",
+      "why": "Another island world where nearby islands turned out to hold different animals."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Darwin’s own Galápagos chapter (Voyage of the Beagle, chapter 17)",
+      "url": "https://www.gutenberg.org/cache/epub/944/pg944-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "The tortoises’ return, and the islanders who live with them (National Geographic)",
+      "url": "https://www.nationalgeographic.com/animals/article/giant-tortoises-galapagos-floreana-island"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: misjudged, against the legend"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: mostly not labelled by island"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: did not separate his birds by island"
+    },
+    {
+      "title": "Darwin’s Conversion: The Beagle Voyage and Its Aftermath (Frank J. Sulloway, 1982)",
+      "publisher": "Journal of the History of Biology, via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/pdf/1982_Sulloway_Darwins_Conversion_Beagle_Aftermath_A6564.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline; The birds, picture: a finch taken for a wren"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "Turn, body, Lawson: first told of it by Lawson; five weeks"
+    },
+    {
+      "title": "Narrative of the Surveying Voyages, volume II (Robert FitzRoy, 1839)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/79486/pg79486-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Lawson: banishment from 1832; the island’s name Floriana"
+    },
+    {
+      "title": "Narrative of the Surveying Voyages, volume II (Robert FitzRoy, 1839)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/79486/pg79486-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Lawson: nearly two hundred people, most of them convicts"
+    },
+    {
+      "title": "Narrative of the Surveying Voyages, volume II (Robert FitzRoy, 1839)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/79486/pg79486-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Lawson: his office"
+    },
+    {
+      "title": "The Voyage of the Beagle (Charles Darwin, 1845 text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/944/pg944-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Lawson: what he said"
+    },
+    {
+      "title": "The Voyage of the Beagle (Charles Darwin, 1845 text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/944/pg944-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Lawson: Darwin’s admission"
+    },
+    {
+      "title": "Darwin’s Conversion: The Beagle Voyage and Its Aftermath (Frank J. Sulloway, 1982)",
+      "publisher": "Journal of the History of Biology, via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/pdf/1982_Sulloway_Darwins_Conversion_Beagle_Aftermath_A6564.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Lawson: an exaggeration (note 28)"
+    },
+    {
+      "title": "Narrative of the Surveying Voyages, volume II (Robert FitzRoy, 1839)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/79486/pg79486-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The shells: the garden"
+    },
+    {
+      "title": "The Voyage of the Beagle (Charles Darwin, 1845 text)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/944/pg944-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The shells: the saddle shape"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "The shells: none brought home; extinct within about ten years"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "The shells: extinction"
+    },
+    {
+      "title": "Narrative of the Surveying Voyages, volume II (Robert FitzRoy, 1839)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/79486/pg79486-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The shells: thirty taken aboard"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "The shells: eaten and thrown away"
+    },
+    {
+      "title": "Darwin’s Conversion: The Beagle Voyage and Its Aftermath (Frank J. Sulloway, 1982)",
+      "publisher": "Journal of the History of Biology, via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/pdf/1982_Sulloway_Darwins_Conversion_Beagle_Aftermath_A6564.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The shells: Darwin ate them too"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "The birds: the mockingbirds, kept separate"
+    },
+    {
+      "title": "Darwin’s Ornithological Notes (ed. Nora Barlow, 1963)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/published/1963_Ornithological_F1577.html",
+      "accessed": "2026-12-27",
+      "supports": "The birds: his guess, only varieties"
+    },
+    {
+      "title": "Darwin’s Ornithological Notes (ed. Nora Barlow, 1963)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/published/1963_Ornithological_F1577.html",
+      "accessed": "2026-12-27",
+      "supports": "The birds: his “if”"
+    },
+    {
+      "title": "Darwin’s Ornithological Notes (ed. Nora Barlow, 1963)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/published/1963_Ornithological_F1577.html",
+      "accessed": "2026-12-27",
+      "supports": "The birds: what such facts would do"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "The birds: nine months after leaving"
+    },
+    {
+      "title": "Darwin’s Conversion: The Beagle Voyage and Its Aftermath (Frank J. Sulloway, 1982)",
+      "publisher": "Journal of the History of Biology, via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/pdf/1982_Sulloway_Darwins_Conversion_Beagle_Aftermath_A6564.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The birds: Gould on the mockingbirds, 1837"
+    },
+    {
+      "title": "Darwin’s Conversion: The Beagle Voyage and Its Aftermath (Frank J. Sulloway, 1982)",
+      "publisher": "Journal of the History of Biology, via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/pdf/1982_Sulloway_Darwins_Conversion_Beagle_Aftermath_A6564.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The birds: London, March 1837"
+    },
+    {
+      "title": "Darwin’s Conversion: The Beagle Voyage and Its Aftermath (Frank J. Sulloway, 1982)",
+      "publisher": "Journal of the History of Biology, via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/pdf/1982_Sulloway_Darwins_Conversion_Beagle_Aftermath_A6564.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The birds: one group of finches"
+    },
+    {
+      "title": "The Beagle collections of Darwin’s finches (Geospizinae) (Frank J. Sulloway, 1982)",
+      "publisher": "Bulletin of the British Museum (Natural History), via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/1982_SullowayFinches_A86.html",
+      "accessed": "2026-12-27",
+      "supports": "The birds: borrowed labels"
+    },
+    {
+      "title": "Darwin’s Conversion: The Beagle Voyage and Its Aftermath (Frank J. Sulloway, 1982)",
+      "publisher": "Journal of the History of Biology, via Darwin Online",
+      "url": "https://darwin-online.org.uk/converted/pdf/1982_Sulloway_Darwins_Conversion_Beagle_Aftermath_A6564.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Related: never in the Origin"
+    },
+    {
+      "title": "158 Endangered Tortoises Released onto Floreana Island, Galápagos for First Time in over 180 Years",
+      "publisher": "Charles Darwin Foundation",
+      "url": "https://www.darwinfoundation.org/en/news/newsroom/158-endangered-tortoises-released-onto-floreana-island-galapagos-for-first-time-in-over-180-years",
+      "accessed": "2026-12-27",
+      "supports": "Floreana now: about 160 people"
+    },
+    {
+      "title": "A Homecoming for Floreana",
+      "publisher": "Island Conservation",
+      "url": "https://www.islandconservation.org/homecoming-floreana/",
+      "accessed": "2026-12-27",
+      "supports": "Floreana now: 2000, the saddleback shells"
+    },
+    {
+      "title": "158 Endangered Tortoises Released onto Floreana Island, Galápagos for First Time in over 180 Years",
+      "publisher": "Charles Darwin Foundation",
+      "url": "https://www.darwinfoundation.org/en/news/newsroom/158-endangered-tortoises-released-onto-floreana-island-galapagos-for-first-time-in-over-180-years",
+      "accessed": "2026-12-27",
+      "supports": "Floreana now: Floreana ancestry; whalers probably"
+    },
+    {
+      "title": "Floreana Giant Tortoise Returns Home",
+      "publisher": "Galápagos Conservancy",
+      "url": "https://www.galapagos.org/wp-content/uploads/2026/02/Floreana-Giant-Tortoise-Release.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Floreana now: hybrids"
+    },
+    {
+      "title": "158 Endangered Tortoises Released onto Floreana Island, Galápagos for First Time in over 180 Years",
+      "publisher": "Charles Darwin Foundation",
+      "url": "https://www.darwinfoundation.org/en/news/newsroom/158-endangered-tortoises-released-onto-floreana-island-galapagos-for-first-time-in-over-180-years",
+      "accessed": "2026-12-27",
+      "supports": "Floreana now: 158 released, February 2026"
+    },
+    {
+      "title": "After 175 years, Galápagos giant tortoises return home",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/article/giant-tortoises-galapagos-floreana-island",
+      "accessed": "2026-12-27",
+      "supports": "Floreana now: Claudio Cruz"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000713.jpg",
+    "render": "original",
+    "description": "The Floreana mockingbird, the bird that made Darwin start noting which island each one came from. Plate from The Zoology of the Voyage of H.M.S. Beagle, which he edited.",
+    "creator": "John Gould (sketch) and Elizabeth Gould (lithograph), as the volume’s own Advertisement says",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mimus_trifasciatus.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mimus_trifasciatus.jpg",
+    "license": "Public domain (per Wikimedia Commons file page)",
+    "credit": "John and Elizabeth Gould, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px on the long edge with sips if larger; no crop",
+    "restrictions": null,
+    "sha256": "606e5b5e0e62c0afc407c9298841ed2c576b677f977b979af945a371e2f87fad",
+    "width": 1551,
+    "height": 2000,
+    "bytes": 382474
+  },
+  "drawing": {
+    "file": "MD000713-drawing.svg",
+    "description": "Two giant tortoises, each on its own small island. One has a round, domed shell; the other’s shell rises at the front like a saddle, and its long neck reaches up through the gap. Labelled WHICH ISLAND?"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

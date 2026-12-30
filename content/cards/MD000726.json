@@ -1,0 +1,235 @@
+{
+  "id": "MD000726",
+  "subject": {
+    "title": "Iguazu Falls — Argentina/Brazil",
+    "canon_ref": "canon.txt:923"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": null,
+  "format": 2,
+  "headline": "In 1916, the Brazilian side of Iguazu had one owner.",
+  "turn": "A famous aviator rode for six days to change that.",
+  "body": "Iguazu Falls is a 2.7-kilometer staircase of water and rock on the border of Argentina and Brazil. In April 1916 the aviation pioneer Alberto Santos-Dumont came to see it, and learned that the Brazilian bank was a private estate. By August the state had marked it for public use.",
+  "story": [
+    {
+      "label": "The estate",
+      "text": "Santos-Dumont was 42 and had left flying behind when he stopped at the Hotel Brasil in Foz do Iguaçu. On 24 April its owner, Frederico Engel, took him to the falls, four hours away on horseback.\n\nThe land belonged to Jesús Val, from Uruguay. A memorial there gives what the aviator told Engel next day: “these wonders around the cataracts cannot continue to belong to one individual.”",
+      "picture": {
+        "kind": "image",
+        "file": "MD000726-b1.jpg",
+        "description": "Alberto Santos-Dumont in 1902, fourteen years before he saw the falls: a slight man with a moustache and a very high collar, one arm over the back of his chair.",
+        "creator": "Zaida Ben-Yusuf; restored by Adam Cuerden",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alberto_Santos-Dumont_by_Zaida_Ben-Yusuf.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Alberto_Santos-Dumont_by_Zaida_Ben-Yusuf.jpg",
+        "license": "Public domain",
+        "credit": "Zaida Ben-Yusuf, Library of Congress; restoration by Adam Cuerden, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Downscaled from 2395 × 3155 to 1600 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "101ca6a6d4317f1d27568a8044afbc17b95643d1ea032c20f6996f5b698ef8ae",
+        "width": 1214,
+        "height": 1600,
+        "bytes": 366895
+      }
+    },
+    {
+      "label": "The ride",
+      "text": "No road or railway led to the state capital, Curitiba. So he rode, with a telegraph guard for company, following the army’s telegraph line 300 kilometers to Guarapuava. That took six days. A car and a train did the rest.\n\nHe persuaded the state’s president, Affonso Camargo. On 28 July 1916, Decree 653 claimed Val’s 1,008 hectares for “a village and a park.”"
+    },
+    {
+      "label": "Whose falls?",
+      "text": "The national park took longer. Argentina created one on its side in 1934, and Paraná’s leader wanted Brazil out of “a position of inferiority.” Brazil’s followed in 1939.\n\nGuarani people had lived in the area long before either. In 2013 a small group moved into the Brazilian park and asked for part of it as a reservation. They left after a court order in August 2014."
+    }
+  ],
+  "closing": "Who should a waterfall belong to?",
+  "related": [
+    {
+      "id": "MD000642",
+      "why": "Another famous park, and the people who lived there before it was one."
+    },
+    {
+      "id": "MD000219",
+      "why": "Another great waterfall on a border, known by what it sounds and looks like."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Guarani and the Iguaçu National Park (Harvard’s ReVista)",
+      "url": "https://revista.drclas.harvard.edu/the-guarani-and-the-iguacu-national-park/"
+    },
+    {
+      "kind": "read",
+      "title": "Nationalizing Nature: the opening pages (Cambridge University Press)",
+      "url": "https://assets.cambridge.org/97811088/44833/excerpt/9781108844833_excerpt.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "A Park for the Borderlands: The Creation of the Iguaçu National Park in Southern Brazil, 1880–1940 (Frederico Freitas)",
+      "publisher": "HIb. Revista de Historia Iberoamericana, 2014",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/7038844.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body and The ride: Val’s estate on the Brazilian side, and the 1916 decree"
+    },
+    {
+      "title": "A Park for the Borderlands: The Creation of the Iguaçu National Park in Southern Brazil, 1880–1940 (Frederico Freitas)",
+      "publisher": "HIb. Revista de Historia Iberoamericana, 2014",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/7038844.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The ride: what the land was to be used for"
+    },
+    {
+      "title": "A Park for the Borderlands: The Creation of the Iguaçu National Park in Southern Brazil, 1880–1940 (Frederico Freitas)",
+      "publisher": "HIb. Revista de Historia Iberoamericana, 2014",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/7038844.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn, body and The ride: Santos-Dumont persuaded Camargo; he had visited in April"
+    },
+    {
+      "title": "Nationalizing Nature: Iguazu Falls and National Parks at the Brazil–Argentina Border, excerpt (Frederico Freitas)",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97811088/44833/excerpt/9781108844833_excerpt.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: the size of the falls"
+    },
+    {
+      "title": "Nationalizing Nature: Iguazu Falls and National Parks at the Brazil–Argentina Border, excerpt (Frederico Freitas)",
+      "publisher": "Cambridge University Press",
+      "url": "https://assets.cambridge.org/97811088/44833/excerpt/9781108844833_excerpt.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: on the border"
+    },
+    {
+      "title": "100 years in the air",
+      "publisher": "Pesquisa FAPESP (São Paulo Research Foundation), via the Internet Archive",
+      "url": "https://web.archive.org/web/2023/https://revistapesquisa.fapesp.br/en/100-years-in-the-air/",
+      "accessed": "2026-12-27",
+      "supports": "The estate: aged 42, no longer flying, a guest at Engel’s hotel"
+    },
+    {
+      "title": "100 years in the air",
+      "publisher": "Pesquisa FAPESP (São Paulo Research Foundation), via the Internet Archive",
+      "url": "https://web.archive.org/web/2023/https://revistapesquisa.fapesp.br/en/100-years-in-the-air/",
+      "accessed": "2026-12-27",
+      "supports": "The estate: 24 April, four hours on horseback"
+    },
+    {
+      "title": "100 years in the air",
+      "publisher": "Pesquisa FAPESP (São Paulo Research Foundation), via the Internet Archive",
+      "url": "https://web.archive.org/web/2023/https://revistapesquisa.fapesp.br/en/100-years-in-the-air/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body and The estate: one owner, and his surprise at it"
+    },
+    {
+      "title": "Alberto Santos-Dumont Memorial",
+      "publisher": "The Historical Marker Database",
+      "url": "https://www.hmdb.org/m.asp?m=26178",
+      "accessed": "2026-12-27",
+      "supports": "The estate: the words on the memorial, dated 25 April 1916"
+    },
+    {
+      "title": "100 years in the air",
+      "publisher": "Pesquisa FAPESP (São Paulo Research Foundation), via the Internet Archive",
+      "url": "https://web.archive.org/web/2023/https://revistapesquisa.fapesp.br/en/100-years-in-the-air/",
+      "accessed": "2026-12-27",
+      "supports": "The ride: no roads or railways; along the telegraph line to Guarapuava"
+    },
+    {
+      "title": "100 years in the air",
+      "publisher": "Pesquisa FAPESP (São Paulo Research Foundation), via the Internet Archive",
+      "url": "https://web.archive.org/web/2023/https://revistapesquisa.fapesp.br/en/100-years-in-the-air/",
+      "accessed": "2026-12-27",
+      "supports": "Turn and The ride: six days on horseback, then a car and a train"
+    },
+    {
+      "title": "Proposição de Manejo para o Parque Nacional do Iguaçu (in Portuguese), with the text of Decree 653",
+      "publisher": "Arnaldo Carlos Müller, dissertation, Universidade Federal do Paraná, 1978; copy at Müller Ambiental",
+      "url": "https://mullerambiental.com.br/wp-content/uploads/2018/10/Tese-Proposic%CC%A7a%CC%83o-de-Manejo-para-o-Parque-Nacional-do-Iguac%CC%A7u.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body and The ride: what the decree itself says, declaring the land of public utility for a village and a park"
+    },
+    {
+      "title": "100 years in the air",
+      "publisher": "Pesquisa FAPESP (São Paulo Research Foundation), via the Internet Archive",
+      "url": "https://web.archive.org/web/2023/https://revistapesquisa.fapesp.br/en/100-years-in-the-air/",
+      "accessed": "2026-12-27",
+      "supports": "Body and The ride: the date of the decree"
+    },
+    {
+      "title": "The Guarani and the Iguaçu National Park: An Environmental History (Frederico Freitas)",
+      "publisher": "ReVista, Harvard Review of Latin America",
+      "url": "https://revista.drclas.harvard.edu/the-guarani-and-the-iguacu-national-park/",
+      "accessed": "2026-12-27",
+      "supports": "Whose falls?: Brazil’s park in 1939, Argentina’s five years earlier"
+    },
+    {
+      "title": "A Park for the Borderlands: The Creation of the Iguaçu National Park in Southern Brazil, 1880–1940 (Frederico Freitas)",
+      "publisher": "HIb. Revista de Historia Iberoamericana, 2014",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/7038844.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Whose falls?: Paraná’s leader, Manuel Ribas, in a 1938 letter to President Vargas"
+    },
+    {
+      "title": "The Guarani and the Iguaçu National Park: An Environmental History (Frederico Freitas)",
+      "publisher": "ReVista, Harvard Review of Latin America",
+      "url": "https://revista.drclas.harvard.edu/the-guarani-and-the-iguacu-national-park/",
+      "accessed": "2026-12-27",
+      "supports": "Whose falls?: the Guarani had lived in the area long before the park"
+    },
+    {
+      "title": "The Guarani and the Iguaçu National Park: An Environmental History (Frederico Freitas)",
+      "publisher": "ReVista, Harvard Review of Latin America",
+      "url": "https://revista.drclas.harvard.edu/the-guarani-and-the-iguacu-national-park/",
+      "accessed": "2026-12-27",
+      "supports": "Whose falls?: the 2013 occupation"
+    },
+    {
+      "title": "The Guarani and the Iguaçu National Park: An Environmental History (Frederico Freitas)",
+      "publisher": "ReVista, Harvard Review of Latin America",
+      "url": "https://revista.drclas.harvard.edu/the-guarani-and-the-iguacu-national-park/",
+      "accessed": "2026-12-27",
+      "supports": "Whose falls?: what they asked for"
+    },
+    {
+      "title": "The Guarani and the Iguaçu National Park: An Environmental History (Frederico Freitas)",
+      "publisher": "ReVista, Harvard Review of Latin America",
+      "url": "https://revista.drclas.harvard.edu/the-guarani-and-the-iguacu-national-park/",
+      "accessed": "2026-12-27",
+      "supports": "Whose falls?: how it ended"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000726.jpg",
+    "render": "original",
+    "description": "Iguazu Falls from above the Brazilian side in June 2014: brown and white water pouring over a broad ledge in two tiers, forest between the falls, and a full rainbow arching over the spray.",
+    "creator": "Chensiyuan",
+    "source_page": "https://commons.wikimedia.org/wiki/File:1_iguaz_falls_aerial_panorama_rainbow_2014.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/1_iguaz_falls_aerial_panorama_rainbow_2014.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 8832 × 4171 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution and share-alike required (CC BY-SA 4.0).",
+    "sha256": "8bf04d5bc8127a7c293ae5f87f7eecf402d8230080366a63fde7c2cb98892451",
+    "width": 2000,
+    "height": 944,
+    "bytes": 454831
+  },
+  "drawing": {
+    "file": "MD000726-drawing.svg",
+    "description": "Two tiers of waterfalls with trees between them, and in the foreground a signpost reading PRIVATE. The sign is imagined, and the falls are schematic."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

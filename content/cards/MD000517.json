@@ -1,0 +1,290 @@
+{
+  "id": "MD000517",
+  "format": 2,
+  "subject": {
+    "title": "Edmond Halley and the comet",
+    "canon_ref": "canon.txt:178 21. Edmond Halley – Predicting Halley’s Comet"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1705–59",
+    "kind": "event",
+    "start": 1705,
+    "end": 1759,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Halley set a date with a comet. He would have been 102.",
+  "turn": "Who would keep the appointment for him?",
+  "body": "In 1705 Edmond Halley proposed that three comets, seen decades apart on nearly the same path, were one comet returning. He foretold it for 1758. He died in 1742. Strangers did the last sums, and on Christmas Day 1758 a farmer near Dresden saw it.",
+  "story": [
+    {
+      "label": "Three comets",
+      "text": "Halley has worked out the paths of two dozen comets. Three look alike: those of 1531, 1607 and 1682, the last of which he saw himself. They came about 75 or 76 years apart.\n\nHe thinks they are a single comet, circling the Sun on a long loop. “Hence I dare venture to foretell, That it will return again in the Year 1758.” That autumn he would turn 102."
+    },
+    {
+      "label": "Six months of sums",
+      "text": "But Jupiter and Saturn tug at the comet.\n\nTo work out by how much, Alexis Clairaut, Jérôme Lalande and Nicole-Reine Lepaute calculated for six months, “from morning to night, sometimes even at meals,” Lalande wrote. In November 1758 Clairaut announced the result: closest to the Sun in mid-April 1759, give or take a month. His list of helpers left out Lepaute. Lalande gave her the credit.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000517-b2.svg",
+        "description": "A schematic, not to scale: a comet on a long, thin loop around the Sun, crossing the dashed paths of two planets, Jupiter and ringed Saturn. Labelled PULLED OFF TIME."
+      }
+    },
+    {
+      "label": "Christmas Day",
+      "text": "Many astronomers hoped to see it first, young Charles Messier in France among them.\n\nHe was beaten by almost a month. On December 25, 1758, Georg Palitzsch, a farmer near Dresden who had taught himself astronomy, saw a tailless, fuzzy spot. It passed closest to the Sun on March 13, 1759, about a month ahead of Clairaut’s date. Only then did it become Halley’s Comet."
+    }
+  ],
+  "meaning": "Clairaut, Lalande, Lepaute and Palitzsch had not been born when Halley named the year. He left the checking to them anyway. If the comet came back, he wrote, “impartial posterity will not refuse to acknowledge that this was first discovered by an Englishman.”",
+  "closing": "What would you predict, if you could only be proved right after you were gone?",
+  "related": [
+    {
+      "id": "MD000057",
+      "why": "The question Halley carried to Cambridge in 1684, and the book that grew out of it."
+    },
+    {
+      "id": "MD000418",
+      "why": "How the ellipse, the shape of the comet’s loop, first entered the sky."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Body: three comets, one path; the 1705 proposal"
+    },
+    {
+      "title": "Edmond Halley",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Halley/",
+      "accessed": "2026-12-21",
+      "supports": "Headline: born in 1656 (so 102 in December 1758)"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Body: Halley died in 1742"
+    },
+    {
+      "title": "The Dynamical History of Comet Halley (Donald K. Yeomans)",
+      "publisher": "Jet Propulsion Laboratory, in Dynamics of Comets (Cambridge Core)",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/17F556637EA6A31497AC7E2EE093954B/S0252921100084074a.pdf/the-dynamical-history-of-comet-halley.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Three comets: the paths of two dozen comets"
+    },
+    {
+      "title": "A Synopsis of the Astronomy of Comets, by Edmond Halley (1705; Smithsonian Libraries copy)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/synopsisofastron00hall/synopsisofastron00hall_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Three comets: he observed the 1682 comet himself"
+    },
+    {
+      "title": "A Synopsis of the Astronomy of Comets, by Edmond Halley (1705; Smithsonian Libraries copy)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/synopsisofastron00hall/synopsisofastron00hall_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Three comets: the prediction"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Three comets: one comet on an orbit of about 75 years"
+    },
+    {
+      "title": "Nicole-Reine Lepaute",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+      "accessed": "2026-12-21",
+      "supports": "Six months of sums: the pull of Jupiter and Saturn"
+    },
+    {
+      "title": "Nicole-Reine Lepaute",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+      "accessed": "2026-12-21",
+      "supports": "Six months of sums: morning to night, at meals"
+    },
+    {
+      "title": "Nicole-Reine Lepaute",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+      "accessed": "2026-12-21",
+      "supports": "Six months of sums: announced in November 1758, mid-April 1759"
+    },
+    {
+      "title": "Calendar of Discovery and Invention",
+      "publisher": "Nature (1927)",
+      "url": "https://www.nature.com/articles/119412a0",
+      "accessed": "2026-12-21",
+      "supports": "Six months of sums and Christmas Day: a margin of a month"
+    },
+    {
+      "title": "Nicole-Reine Lepaute",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+      "accessed": "2026-12-21",
+      "supports": "Six months of sums: Lepaute left off the list"
+    },
+    {
+      "title": "Nicole-Reine Lepaute",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+      "accessed": "2026-12-21",
+      "supports": "Six months of sums: Lalande credited her"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Christmas Day: astronomers prepared to be first; Messier among the most eager"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Christmas Day: beaten by almost a month"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Body and Christmas Day: the sighting"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Body and Christmas Day: a German farmer"
+    },
+    {
+      "title": "Clairaut, Alexis-Claude (Jean-Pierre Luminet)",
+      "publisher": "Biographical Encyclopedia of Astronomers, via MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/BEA/clairaut_bea.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Christmas Day: closest to the Sun on March 13, a month before the predicted date"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Christmas Day: named only after it came back"
+    },
+    {
+      "title": "Comet Lore: Halley’s Comet in History and Astronomy, by Edwin Emerson (1910)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/66824/pg66824.txt",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Halley on posterity"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Body and Christmas Day: near Dresden; Meaning: Palitzsch born in 1723"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Christmas Day: taught himself astronomy"
+    },
+    {
+      "title": "Georg Palitzsch, Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/",
+      "accessed": "2026-12-21",
+      "supports": "Christmas Day: many astronomers hoped to be first"
+    },
+    {
+      "title": "Clairaut, Alexis-Claude (Jean-Pierre Luminet)",
+      "publisher": "Biographical Encyclopedia of Astronomers, via MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/BEA/clairaut_bea.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Clairaut born in 1713"
+    },
+    {
+      "title": "Nicole-Reine Lepaute",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Lepaute born in 1723"
+    },
+    {
+      "title": "Joseph-Jérôme Lefrançais de Lalande",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lalande/",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Lalande born in 1732"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The farmer who saw it first (Linda Hall Library)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-palitzsch/"
+    },
+    {
+      "kind": "read",
+      "title": "Nicole-Reine Lepaute (MacTutor, St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/"
+    },
+    {
+      "kind": "see",
+      "title": "Halley’s own 1705 booklet, scanned (Smithsonian Libraries)",
+      "url": "https://library.si.edu/digital-library/book/synopsisofastron00hall"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000517.jpg",
+    "render": "original",
+    "description": "Halley’s Comet on March 8, 1986, photographed from Easter Island: a bright white head, a broad pale tail and a thin blue one against a field of stars.",
+    "creator": "W. Liller, for the International Halley Watch",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lspn_comet_halley.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA / W. Liller",
+    "accessed": "2026-12-21",
+    "modifications": "None (1492 × 1036, as offered).",
+    "restrictions": null,
+    "sha256": "8ee7aed9cbad0d690b682d6245aea49ba49519699d07d88bd2347593d8570afe",
+    "width": 1492,
+    "height": 1036,
+    "bytes": 2355610
+  },
+  "drawing": {
+    "file": "MD000517-drawing.svg",
+    "description": "A telescope on its stand and an empty chair behind it, while a comet crosses the stars overhead. Labelled 1758."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

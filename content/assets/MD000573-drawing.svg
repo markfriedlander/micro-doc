@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 120h156"/>
+    <path d="M84 92L72 56l64-20 14 45-46 14"/>
+    <path d="M72 56l43 11 21-31" stroke-width="1.2"/>
+    <path d="M84 92l5-6 3 7 6-5 1 8 5-1" stroke-width="1.2"/>
+    <path d="M90 116c-8-3-9-11-4-17 1 4 3 5 4 5 0-6 3-10 7-13-1 6 5 9 4 16-1 5-5 9-11 9z"/>
+    <path d="M92 113c-3-2-3-5 0-8 3 3 3 6 0 8z" fill="currentColor" stroke="none"/>
+    <path d="M70 120c2-3 6-4 12-4h20c6 0 9 1 11 4"/>
+    <path d="M66 48c-7-7 5-12-1-20s3-10 0-15" stroke-width="1"/>
+    <path d="M130 120c3-5 8-7 13-8 0-11 4-17 12-17s12 6 12 17c5 1 10 3 13 8zM143 112c8 3 16 3 24 0M143.500 107.500c8 3 15 3 23 0" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">OUT OF PITY</text>
+</svg>

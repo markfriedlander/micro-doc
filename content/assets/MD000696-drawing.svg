@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 36v-5h16v5q5 1 5 6v16q0 3-3 3H25q-3 0-3-3V42q0-5 5-6z"/>
+    <path d="M22 47h26" stroke-width="1"/>
+    <path d="M24 51h22M24 55h22" stroke-width="0.800"/>
+    <path d="M35 31V21M35 31v13"/><circle cx="35" cy="18" r="3" fill="currentColor"/>
+    <path d="M30 88h10v20H30zM24 108h22M35 88v-4"/>
+    <path d="M35 84q-5-4 0-13q5 9 0 13z"/>
+    <path d="M66 40c4.6 -11.7 8.2 -11.7 12.8 0s8.2 11.7 12.8 0c4.6 -11.7 8.2 -11.7 12.8 0s8.2 11.7 12.8 0c4.6 -11.7 8.2 -11.7 12.8 0s8.2 11.7 12.8 0c4.6 -11.7 8.2 -11.7 12.8 0s8.2 11.7 12.8 0"/><path d="M66 88c4.6 -11.7 8.2 -11.7 12.8 0s8.2 11.7 12.8 0c4.6 -11.7 8.2 -11.7 12.8 0s8.2 11.7 12.8 0c4.6 -11.7 8.2 -11.7 12.8 0s8.2 11.7 12.8 0c4.6 -11.7 8.2 -11.7 12.8 0s8.2 11.7 12.8 0"/>
+    <path d="M172 22v84" stroke-dasharray="3 3"/>
+    <circle cx="168" cy="40" r="2" fill="currentColor" stroke="none"/><circle cx="168" cy="88" r="2" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SAME SPEED</text>
+</svg>

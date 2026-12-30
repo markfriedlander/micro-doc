@@ -1,0 +1,437 @@
+{
+  "id": "MD000293",
+  "subject": {
+    "title": "Neil Armstrong",
+    "canon_ref": "commissioned:apollo-11-constellation:2026-12-03"
+  },
+  "kind": "person",
+  "category": "History",
+  "date": {
+    "display": "1966",
+    "kind": "event",
+    "start": 1966,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Gemini VIII made the first docking in space.",
+  "turn": "Then his capsule began to spin, and the fix would end the flight.",
+  "body": "March 1966, Gemini VIII. Half an hour after the first docking in space, a stuck thruster spun Neil Armstrong and David Scott toward one turn a second. Armstrong switched off the maneuvering thrusters and fired the ones saved for coming home. The spin stopped. So did the mission.",
+  "story": [
+    {
+      "label": "Thrusters first",
+      "text": "Before he was an astronaut, Neil Armstrong was a research pilot at Edwards, California.\n\nIn the late 1950s he flew the X-1B to test a reaction control system: small thrusters that steady or steer a craft in near vacuum. In 1962 NASA chose him as one of nine astronauts in its second class."
+    },
+    {
+      "label": "The first docking",
+      "text": "March 16, 1966. Armstrong, commanding Gemini VIII, and David Scott make nine maneuvers to reach the uncrewed Agena target vehicle. They hold 45 meters apart with no motion between them, then ease in.\n\nAt 5:14 p.m. EST they dock, the first time two spacecraft have joined in orbit. It went much as it had in the simulator, Armstrong said later.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000293-b2.jpg",
+        "render": "original",
+        "description": "The Agena target vehicle seen from Gemini VIII during the rendezvous on 16 March 1966, with Earth below. NASA photograph S66-25782.",
+        "creator": "NASA",
+        "source_page": "https://images.nasa.gov/details/S66-25782",
+        "file_url": "https://images-assets.nasa.gov/image/S66-25782/S66-25782~orig.jpg",
+        "license": "Public domain (NASA mission photograph)",
+        "credit": "NASA (S66-25782)",
+        "accessed": "2026-12-03",
+        "modifications": "downscaled from 3000x3000 to 2000 px long edge with sips; no crop",
+        "restrictions": null,
+        "sha256": "b3871131d6a8d2f92191726977290aec667e7f8b676cd5639829e4324c34ca2b",
+        "width": 2000,
+        "height": 2000,
+        "bytes": 338642
+      }
+    },
+    {
+      "label": "Rolling",
+      "text": "Twenty-seven minutes later, Scott notices they are rolling. Armstrong stops it with Gemini’s thrusters. It starts again, worse: a roll and a tumble.\n\nThey are on the dark side of the Earth, out of touch with Houston. They suspect the Agena, and Scott tries everything on its control panel. Nothing works. Soon the instrument panel is hard to read."
+    },
+    {
+      "label": "The silent thruster",
+      "text": "Why not suspect their own ship? Gemini’s thrusters were loud. Each firing, Armstrong recalled, was “just like a popgun.” They heard nothing.\n\nThey undock, and Gemini spins faster, approaching one turn a second. Now the fault is clearly theirs: a thruster stuck open, later identified as number 8. You hear a thruster when it fires, Armstrong worked out, not while it runs steadily.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000293-b4.svg",
+        "description": "Two sound traces. Above: four short thruster pulses, each with a crack. Below: one thruster that never stops, a single crack at the start and then a flat, silent line over a long burn."
+      }
+    },
+    {
+      "label": "Saved for home",
+      "text": "Spinning ever faster, they risk blacking out. Armstrong shuts down the whole maneuvering system and turns on the reentry control system: two rings of thrusters around the nose, needed for the trip home.\n\nAt 6:06 p.m. EST the spin stops. Three quarters of the reentry fuel is gone, and Gemini’s rules now require an immediate landing. “He knew the system so well,” Scott said later."
+    },
+    {
+      "label": "Home early",
+      "text": "The flight had been planned for three days, with a spacewalk for Scott. It lasted 10 hours 41 minutes.\n\nThey splashed down in the western Pacific and waited three hours, seasick, before a destroyer picked them up. In 2001 Armstrong called it “a great disappointment to us, to have to cut that flight short.”"
+    },
+    {
+      "label": "What if?",
+      "text": "From Gemini IX on, crews could switch off groups of thrusters. The Smithsonian says the crew’s cool handling of the crisis ensured their leading roles in Apollo. Forty months later Armstrong commanded [Apollo 11](MD000018).\n\nHis own lesson: expect some things to go wrong. Throughout Apollo, he said, everyone he knew kept asking, “What if?”"
+    }
+  ],
+  "meaning": "Armstrong’s first spaceflight is remembered for a docking and a near-disaster. What it showed, on one reading, was a pilot who could find a fault while spinning, then accept at once that the fix would cost him the mission.",
+  "closing": "Why did the fix that saved Gemini VIII also have to end it?",
+  "related": [
+    {
+      "id": "MD000018",
+      "why": "The mission that joined these stories."
+    },
+    {
+      "id": "MD000292",
+      "why": "The craft that flew between lunar orbit and the surface."
+    },
+    {
+      "id": "MD000294",
+      "why": "The lunar module pilot and his work outside a spacecraft."
+    },
+    {
+      "id": "MD000295",
+      "why": "The pilot and capsule that stayed in lunar orbit."
+    },
+    {
+      "id": "MD000296",
+      "why": "The three-stage rocket that sent Apollo toward the Moon."
+    },
+    {
+      "id": "MD000297",
+      "why": "The landing site and the traces left there."
+    },
+    {
+      "id": "MD000298",
+      "why": "The computer that guided Apollo through flight."
+    },
+    {
+      "id": "MD000299",
+      "why": "The rivalry that gave the Moon landing a deadline."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Cover and The first docking: first space docking, March 16, 1966"
+    },
+    {
+      "title": "Neil A. Armstrong",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/former-astronaut-neil-a-armstrong/",
+      "accessed": "2026-12-03",
+      "supports": "Thrusters first: research pilot at Edwards, California"
+    },
+    {
+      "title": "Neil A. Armstrong",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/former-astronaut-neil-a-armstrong/",
+      "accessed": "2026-12-03",
+      "supports": "Thrusters first: what the reaction control system was"
+    },
+    {
+      "title": "Bell Aircraft Corporation X-1B Rocket-Powered Aircraft",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/image-article/bell-aircraft-corporation-x-1b-rocket-powered-aircraft/",
+      "accessed": "2026-12-27",
+      "supports": "Thrusters first: flew the X-1B to test its reaction controls, late 1950s"
+    },
+    {
+      "title": "Neil A. Armstrong",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/former-astronaut-neil-a-armstrong/",
+      "accessed": "2026-12-03",
+      "supports": "Thrusters first: one of nine in the second astronaut class"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "The first docking: nine maneuvers to reach the Agena"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "The first docking: holding 45 meters apart"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "The first docking: docked at 5:14 p.m. (NASA's page gives the day's times in EST)"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "The first docking: first linking of two spacecraft in orbit"
+    },
+    {
+      "title": "Neil A. Armstrong Oral History Transcript, 19 September 2001",
+      "publisher": "NASA Johnson Space Center Oral History Project",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/07/armstrongna-9-19-01.pdf",
+      "accessed": "2026-12-03",
+      "supports": "The first docking: much as in the simulator"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Rolling: 27 minutes later Scott notices the roll; it returns worse"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Rolling: Armstrong stops it, it restarts as a roll and tumble"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Rolling: out of touch with Houston; panel hard to see"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Rolling: instrument panel hard to read"
+    },
+    {
+      "title": "Neil A. Armstrong Oral History Transcript, 19 September 2001",
+      "publisher": "NASA Johnson Space Center Oral History Project",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/07/armstrongna-9-19-01.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Rolling: on the dark side of the Earth"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Rolling: they suspected the Agena"
+    },
+    {
+      "title": "Neil A. Armstrong Oral History Transcript, 19 September 2001",
+      "publisher": "NASA Johnson Space Center Oral History Project",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/07/armstrongna-9-19-01.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Rolling: Scott tried everything on the Agena controls"
+    },
+    {
+      "title": "Neil A. Armstrong Oral History Transcript, 19 September 2001",
+      "publisher": "NASA Johnson Space Center Oral History Project",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/07/armstrongna-9-19-01.pdf",
+      "accessed": "2026-12-03",
+      "supports": "The silent thruster: thrusters sounded like a popgun; they heard nothing"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "The silent thruster: spin approaching one revolution per second after undocking"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "The silent thruster: roll thruster no. 8 firing continuously"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "The silent thruster: after undocking, the fault was obviously a stuck thruster on their own craft"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "The silent thruster: the thruster had stuck open"
+    },
+    {
+      "title": "Neil A. Armstrong Oral History Transcript, 19 September 2001",
+      "publisher": "NASA Johnson Space Center Oral History Project",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/07/armstrongna-9-19-01.pdf",
+      "accessed": "2026-12-03",
+      "supports": "The silent thruster: you hear a thruster only when it fires, worked out later"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Saved for home: risk of losing consciousness; OAMS off, RCS nose rings on"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Saved for home: RCS needed for the return"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "Saved for home: stabilized at 6:06 p.m., 75% of RCS fuel used"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "Saved for home: Gemini safety rules required an immediate landing"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Saved for home: Scott's words"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Home early: three-day flight with Scott's spacewalk"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "Home early: duration"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "Home early: western Pacific splashdown"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Home early: seasick while waiting"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "Home early: crew picked up by the recovery ship 3 hours after splashdown"
+    },
+    {
+      "title": "Neil A. Armstrong Oral History Transcript, 19 September 2001",
+      "publisher": "NASA Johnson Space Center Oral History Project",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/07/armstrongna-9-19-01.pdf",
+      "accessed": "2026-12-03",
+      "supports": "Home early: Armstrong in 2001 on cutting the flight short"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "What if?: circuit breakers for groups of thrusters from Gemini IX"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "What if?: cool handling ensured leading roles in Apollo"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "What if? and Meaning: forty months later, commander of Apollo 11"
+    },
+    {
+      "title": "Neil A. Armstrong Oral History Transcript, 19 September 2001",
+      "publisher": "NASA Johnson Space Center Oral History Project",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/07/armstrongna-9-19-01.pdf",
+      "accessed": "2026-12-03",
+      "supports": "What if?: expect things to go wrong"
+    },
+    {
+      "title": "Neil A. Armstrong Oral History Transcript, 19 September 2001",
+      "publisher": "NASA Johnson Space Center Oral History Project",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/07/armstrongna-9-19-01.pdf",
+      "accessed": "2026-12-03",
+      "supports": "What if?: everyone asking 'What if?' throughout Apollo"
+    },
+    {
+      "title": "Spinning Out of Control: Gemini VIII’s Near-Disaster",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/spinning-out-control-gemini-viii",
+      "accessed": "2026-12-03",
+      "supports": "Meaning: Armstrong knew the decision's cost"
+    },
+    {
+      "title": "Gemini VIII",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/gemini-viii/",
+      "accessed": "2026-12-03",
+      "supports": "Timestamps in the card are EST"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000293.jpg",
+    "render": "original",
+    "description": "Neil Armstrong seen through the window of the Gemini VIII capsule before liftoff.",
+    "creator": "NASA (S66-24489)",
+    "source_page": "https://www.nasa.gov/mission/gemini-viii/",
+    "file_url": "https://www.nasa.gov/wp-content/uploads/2023/10/x-15-rollout-16-armstrong-gemini-viii-prelaunch-mar-16-1966-s66-24489.jpg",
+    "license": "Public domain (NASA photograph)",
+    "credit": "NASA (S66-24489)",
+    "accessed": "2026-12-03",
+    "modifications": "Downscaled from 3774×5760 to 2000 px long edge with sips, no crop.",
+    "restrictions": null,
+    "sha256": "1dc751c2682a5f6f7d5955074131ce774021ced71fe04eeb22cee94a31f57baa",
+    "bytes": 487330,
+    "width": 1310,
+    "height": 2000
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000293-drawing.svg",
+    "description": "A Gemini capsule viewed nose-on, with a curved roll arrow and a highlighted ring of reentry jets."
+  },
+  "revision": 4,
+  "constellations": [
+    {
+      "id": "apollo-11",
+      "name": "Apollo 11"
+    }
+  ]
+}

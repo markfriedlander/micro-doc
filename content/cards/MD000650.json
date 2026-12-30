@@ -1,0 +1,306 @@
+{
+  "id": "MD000650",
+  "subject": {
+    "title": "Barbara McClintock – Genetic Transposition",
+    "canon_ref": "canon.txt:217 Barbara McClintock – Genetic Transposition"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1948",
+    "kind": "discovered",
+    "start": 1948,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The spots on a corn kernel can record a moment in time.",
+  "turn": "What could switch a gene off, then on again, in one kernel?",
+  "body": "In the 1940s Barbara McClintock found that some pieces of a chromosome can move. When one lands in a corn plant’s pigment gene, the purple goes out. When it leaves, the color returns as a spot. Her Nobel Prize for it came in 1983, some 35 years later.",
+  "story": [
+    {
+      "label": "Beads on a string",
+      "text": "For much of the 20th century, genes were pictured as beads on a string: stable, orderly, each in its place.\n\nMcClintock knew that string intimately. By 1929 she had refined her stains well enough to tell all ten corn chromosomes apart under a microscope. Yet corn had an old puzzle. Some pale kernels came out flecked with purple or brown, as if a gene kept changing its mind."
+    },
+    {
+      "label": "Gained and lost",
+      "text": "Summer 1944, Cold Spring Harbor, New York. She grows about 450 plants, each carrying broken chromosomes. That winter their seedlings come up strangely streaked.\n\nSome leaves have twin patches, side by side: one with fewer green streaks than the leaf around it, the other with many more. She concludes that when a cell divided, “one daughter cell had gained something that the other daughter cell had lost.”"
+    },
+    {
+      "label": "The jump",
+      "text": "That something, she later wrote, proved to be pieces that could move. Among her 1944 plants was one she named Dissociator, or Ds. In early 1948 she discovered it could change position. So could Activator, the element it needs to act.\n\nIf Ds lands inside a gene for purple pigment, the gene stops working and the kernel stays pale. If Ds jumps out again, the gene works, and purple returns.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000650-b3.svg",
+        "description": "Two schematic chromosomes. Above, a dark block, Ds, sits inside a gene and splits it; the kernel beside it is pale. Below, Ds has moved along, the gene is whole, and the kernel has a dark spot."
+      }
+    },
+    {
+      "label": "Reading a spot",
+      "text": "A kernel grows as its cells divide, and each cell hands its genes on to its descendants.\n\nSo if Ds jumps out early, that one cell founds a large family, and the kernel carries a big purple patch. If it jumps late, there is time for only a few descendants: a speck. The size of a spot tells you when the jump happened. Their number tells you how often."
+    },
+    {
+      "label": "The silence",
+      "text": "In 1951 she explained it to a symposium at Cold Spring Harbor. The geneticist Evelyn Witkin remembered dead silence.\n\nThe legend says her listeners rejected the jumping itself. That now looks too simple. Two Wisconsin researchers had already confirmed the movement. What geneticists missed, the historian Nathaniel Comfort argues, was the larger claim: that these “controlling elements” regulate other genes."
+    },
+    {
+      "label": "Everywhere",
+      "text": "A little before she formally retired in 1967, mobile elements turned up in viruses that infect bacteria. Then in bacteria, and later in fruit flies. Corn, it turned out, is full of them: they make up about 85 percent of its genome.\n\n“You just know sooner or later, it will come out in the wash,” McClintock said after the Nobel, “but you may have to wait some time.”"
+    }
+  ],
+  "meaning": "The prize honored the jump. McClintock cared more about control. A plant’s cells share one set of genes, yet become very different things. She thought her elements explained how. On Comfort’s account, that was the part geneticists missed.",
+  "closing": "How do cells with the same genes become a root, a leaf and a kernel?",
+  "related": [
+    {
+      "id": "MD000154",
+      "why": "The structure of the molecule those jumping pieces are made of, published five years after she saw them move"
+    },
+    {
+      "id": "MD000055",
+      "why": "Cutting DNA at a chosen spot, with a tool borrowed from bacteria"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Transposition of some DNA: animation 32, Some DNA can jump",
+      "publisher": "DNA from the Beginning, Cold Spring Harbor Laboratory",
+      "url": "https://dnaftb.org/32/animation.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Reading a spot: spot size and number record timing and frequency"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "Body: she found in the 1940s that genetic elements move"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "Body: 1983, 35 years later"
+    },
+    {
+      "title": "Transposition of some DNA: animation 32, Some DNA can jump",
+      "publisher": "DNA from the Beginning, Cold Spring Harbor Laboratory",
+      "url": "https://dnaftb.org/32/animation.html",
+      "accessed": "2026-12-27",
+      "supports": "Body and The jump: Ds disables the pigment gene"
+    },
+    {
+      "title": "Transposition of some DNA: animation 32, Some DNA can jump",
+      "publisher": "DNA from the Beginning, Cold Spring Harbor Laboratory",
+      "url": "https://dnaftb.org/32/animation.html",
+      "accessed": "2026-12-27",
+      "supports": "Body and The jump: Ds leaves and the gene works again"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "Beads on a string: the old picture"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "Beads on a string: the ten chromosomes by 1929"
+    },
+    {
+      "title": "“The Origin and Behavior of Mutable Loci in Maize” (1950), by Barbara McClintock",
+      "publisher": "Embryo Project Encyclopedia, Arizona State University",
+      "url": "https://embryo.asu.edu/pages/origin-and-behavior-mutable-loci-maize-1950-barbara-mcclintock",
+      "accessed": "2026-12-27",
+      "supports": "Beads on a string: spotted kernels, an older puzzle from the 1910s and 1920s"
+    },
+    {
+      "title": "The Significance of Responses of the Genome to Challenge (Nobel lecture, 1983)",
+      "publisher": "The Nobel Foundation (Barbara McClintock)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/mcclintock-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Gained and lost: 450 plants in 1944"
+    },
+    {
+      "title": "The Significance of Responses of the Genome to Challenge (Nobel lecture, 1983)",
+      "publisher": "The Nobel Foundation (Barbara McClintock)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/mcclintock-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Gained and lost: broken chromosomes"
+    },
+    {
+      "title": "The Significance of Responses of the Genome to Challenge (Nobel lecture, 1983)",
+      "publisher": "The Nobel Foundation (Barbara McClintock)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/mcclintock-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Gained and lost: the winter seedlings"
+    },
+    {
+      "title": "The Significance of Responses of the Genome to Challenge (Nobel lecture, 1983)",
+      "publisher": "The Nobel Foundation (Barbara McClintock)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/mcclintock-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Gained and lost: twin sectors"
+    },
+    {
+      "title": "The Significance of Responses of the Genome to Challenge (Nobel lecture, 1983)",
+      "publisher": "The Nobel Foundation (Barbara McClintock)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/mcclintock-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Gained and lost: her conclusion"
+    },
+    {
+      "title": "The Significance of Responses of the Genome to Challenge (Nobel lecture, 1983)",
+      "publisher": "The Nobel Foundation (Barbara McClintock)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/mcclintock-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The jump: what was gained and lost"
+    },
+    {
+      "title": "Controlling Elements: Cold Spring Harbor, 1942-1967",
+      "publisher": "Profiles in Science, US National Library of Medicine",
+      "url": "https://profiles.nlm.nih.gov/spotlight/ll/feature/harbor",
+      "accessed": "2026-12-27",
+      "supports": "The jump: Ds found among the 1944 plants"
+    },
+    {
+      "title": "Controlling Elements: Cold Spring Harbor, 1942-1967",
+      "publisher": "Profiles in Science, US National Library of Medicine",
+      "url": "https://profiles.nlm.nih.gov/spotlight/ll/feature/harbor",
+      "accessed": "2026-12-27",
+      "supports": "The jump: early 1948"
+    },
+    {
+      "title": "Controlling Elements: Cold Spring Harbor, 1942-1967",
+      "publisher": "Profiles in Science, US National Library of Medicine",
+      "url": "https://profiles.nlm.nih.gov/spotlight/ll/feature/harbor",
+      "accessed": "2026-12-27",
+      "supports": "The jump: Ds acts only with Activator"
+    },
+    {
+      "title": "Transposition of some DNA: animation 32, Some DNA can jump",
+      "publisher": "DNA from the Beginning, Cold Spring Harbor Laboratory",
+      "url": "https://dnaftb.org/32/animation.html",
+      "accessed": "2026-12-27",
+      "supports": "Reading a spot: a clone of daughter cells"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "The silence: the 1951 symposium and Evelyn Witkin's memory"
+    },
+    {
+      "title": "Controlling Elements: Cold Spring Harbor, 1942-1967",
+      "publisher": "Profiles in Science, US National Library of Medicine",
+      "url": "https://profiles.nlm.nih.gov/spotlight/ll/feature/harbor",
+      "accessed": "2026-12-27",
+      "supports": "The silence: movement already confirmed"
+    },
+    {
+      "title": "Controlling systems and controlling legacies: Barbara McClintock’s 1961 conversation with two bacterial geneticists",
+      "publisher": "PubMed Central (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11393105",
+      "accessed": "2026-12-27",
+      "supports": "The silence and meaning: Comfort's argument"
+    },
+    {
+      "title": "Controlling Elements: Cold Spring Harbor, 1942-1967",
+      "publisher": "Profiles in Science, US National Library of Medicine",
+      "url": "https://profiles.nlm.nih.gov/spotlight/ll/feature/harbor",
+      "accessed": "2026-12-27",
+      "supports": "The silence: her term"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "Everywhere: viruses of bacteria, about 1967"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "Everywhere: bacteria, then Drosophila"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "Everywhere: 85 percent of the maize genome"
+    },
+    {
+      "title": "Barbara McClintock and the discovery of jumping genes",
+      "publisher": "PNAS (via PubMed Central)",
+      "url": "https://web.archive.org/web/2025/https://pmc.ncbi.nlm.nih.gov/articles/PMC3528533/",
+      "accessed": "2026-12-27",
+      "supports": "Everywhere: her words after the prize"
+    },
+    {
+      "title": "Controlling systems and controlling legacies: Barbara McClintock’s 1961 conversation with two bacterial geneticists",
+      "publisher": "PubMed Central (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11393105",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: control mattered more to her than mobility"
+    },
+    {
+      "title": "Controlling Elements: Cold Spring Harbor, 1942-1967",
+      "publisher": "Profiles in Science, US National Library of Medicine",
+      "url": "https://profiles.nlm.nih.gov/spotlight/ll/feature/harbor",
+      "accessed": "2026-12-27",
+      "supports": "Meaning and closing: same genes, different cells"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "McClintock at Cold Spring Harbor (National Library of Medicine)",
+      "url": "https://profiles.nlm.nih.gov/spotlight/ll/feature/harbor"
+    },
+    {
+      "kind": "see",
+      "title": "Some DNA can jump: an animated explanation (Cold Spring Harbor)",
+      "url": "https://dnaftb.org/32/animation.html"
+    }
+  ],
+  "experience": [],
+  "drawing": {
+    "file": "MD000650-drawing.svg",
+    "description": "A single corn kernel with one large dark patch, from an early jump, and a scatter of specks, from late ones."
+  },
+  "image": {
+    "status": "obtained",
+    "file": "MD000650.jpg",
+    "render": "original",
+    "description": "Barbara McClintock in her laboratory at Cold Spring Harbor, in a photograph distributed in 1947.",
+    "creator": "Unknown photographer; Smithsonian Institution Archives, Science Service Records",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947_-_Original.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Barbara_McClintock_%281902-1992%29_shown_in_her_laboratory_in_1947_-_Original.jpg",
+    "license": "Public domain (as marked on Wikimedia Commons)",
+    "credit": "Smithsonian Institution Archives, Image SIA2008-5609, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "None: the 2000 × 1544 file as offered.",
+    "restrictions": null,
+    "sha256": "04c21786eec3187198932a630b72577f33aae2c5784368909a3e5ebba8453ad2",
+    "width": 2000,
+    "height": 1544,
+    "bytes": 520773
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

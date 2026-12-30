@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 84V38h76v46M90 38l44-18 44 18z"/>
+    <path d="M128 84V66h12v18"/>
+    <path d="M104 66h12v12h-12zM152 66h12v12h-12zM152 46h12v12h-12z"/>
+    <path d="M108 44h14v16h-14z"/>
+    <path d="M104 47l-3-1.500M104 52h-4M104 57l-3 1.500M126 47l3-1.500M126 52h4M126 57l3 1.500" stroke-width="1"/>
+    <path d="M10 88Q60 82 96 84H172Q184 84 192 86"/>
+    <path d="M129 84C124 94 92 90 70 97C48 104 40 112 16 118M140 84C138 102 112 98 98 106C86 113 86 121 76 127" stroke-width="1"/>
+    <g transform="translate(9 1)"><circle cx="51" cy="98" r="3"/>
+    <path d="M51 101v11M51 112l-3 7M51 112l4 7M51 104l-5 6M51 104l5 4"/>
+    <path d="M42 110h7v6h-7zM44 110v-1.500h3v1.500" stroke-width="1"/></g>
+  </g>
+  <path d="M112 58h6v-2.500h-6zM115 47c3 3 3 7 0 7s-3-4 0-7z" fill="currentColor"/>
+  <text x="112" y="139" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">LEFT ON</text>
+</svg>

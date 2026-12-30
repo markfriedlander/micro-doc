@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 112H190"/>
+    <path d="M16 90H78L72 100H20Z"/>
+    <path d="M20 100Q18 112 28 112H64Q74 112 72 100"/>
+    <circle cx="30" cy="106" r="3.5"/><circle cx="41" cy="106" r="3.5"/><circle cx="52" cy="106" r="3.5"/><circle cx="63" cy="106" r="3.5"/>
+    <path d="M28 90L33 78H58L64 90"/>
+    <path d="M60 82H104M61 86H104M104 80.5V87.5"/>
+    <path d="M128 112V50H184V112"/>
+    <path d="M124 50H188V44H124Z"/>
+    <path d="M136 112V82H150V112"/>
+    <path d="M150 82L143 86V116L150 112"/>
+    <path d="M158 62H176V78H158Z"/>
+    <circle cx="163.500" cy="70" r="2.600"/><path d="M159.500 78Q163.500 72.500 167.500 78"/>
+    <circle cx="171.500" cy="70" r="2.600"/><path d="M167.500 78Q171.500 72.500 175.500 78"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHOSE FAULT?</text>
+</svg>

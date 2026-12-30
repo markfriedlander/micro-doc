@@ -1,0 +1,326 @@
+{
+  "id": "MD000151",
+  "subject": {
+    "title": "Invention of Writing & Numeracy (Sumerians)",
+    "canon_ref": "canon.txt:157"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "c. 3200 BCE",
+    "kind": "created",
+    "start": -3200,
+    "end": null,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "When accounting became writing",
+  "turn": "How does a list of sheep ever become a poem?",
+  "body": "Before cuneiform, people in the Near East kept clay tokens. In Denise Schmandt-Besserat’s account they counted goods, a cone for a small measure of grain, a sphere for a large, and writing grew from them around 3200 BCE. Others accept only part of this. The earliest writing was mostly accounting.",
+  "story": [
+    {
+      "label": "The stones",
+      "text": "Nuzi, second millennium BCE. Puhišenni leaves sheep and goats with a shepherd, Ziqarru. One receipt is a clay tablet. The other is a hollow clay egg with a pebble sealed inside for each animal, 48 or 49 by different accounts: “the stones of the sheep,” says the writing on its shell.\n\nWhy two receipts? Perhaps, scholars suggest, because Ziqarru couldn’t read. He could still match a stone to every animal."
+    },
+    {
+      "label": "The stamped ball",
+      "text": "Some two thousand years before that, accountants were already sealing clay counters in hollow balls. A closed ball hid its contents, so some first pressed the counters into the outside.\n\nNow the marks alone were enough, and flat marked tablets took over. For Schmandt-Besserat, those marks are the first writing. Christopher Woods, at Chicago, accepts the link for numbers. Most word signs, he says, were invented with writing itself."
+    },
+    {
+      "label": "Thirty-three jars",
+      "text": "In counters, 33 jars of oil meant 33 pieces of clay. A tablet from Godin Tepe, in Iran, needs seven marks: three tens, three ones and a single sign for a jar of oil.\n\nThe number had come loose from the thing it counted. Not entirely, though. Early scribes still counted animals in one number system and cheese in another."
+    },
+    {
+      "label": "The arrow",
+      "text": "Tablets also needed people’s names. A jar can be drawn. But how do you draw “life”?\n\nIn Sumerian it sounded much like “arrow.” So the name An Gives Life could be written with a star, for the god An, and an arrow. A pun. Readers supplied the verb. Signs could now stand for sounds. It was rare at first, says the Met, and consistent only after 2600 BCE.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000151-b4.svg",
+        "description": "A clay tablet with two signs side by side, an eight-pointed star and an arrow, standing for An and life in the name An Gives Life. A simplified drawing, not a real tablet."
+      }
+    }
+  ],
+  "meaning": null,
+  "closing": "How would you draw a word you can’t see, like “hope”?",
+  "related": [
+    {
+      "id": "MD000657",
+      "why": "The cities whose grain and workers those early tablets kept track of."
+    },
+    {
+      "id": "MD000521",
+      "why": "What the ledger’s signs could one day hold: a king, a friend, a flood."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "From Accounting to Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/",
+      "accessed": "2026-12-28",
+      "supports": "The arrow: a star and an arrow could write the name"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "The arrow: the name 'An Gives Life'; readers supplied the verb"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "The arrow: names were needed on the tablets"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "Cover: a cone and a sphere, in Schmandt-Besserat's account"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "Cover: cuneiform created c. 3200 BCE"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the earliest writing was mostly accounting (she says all of it; Woods, about 90 percent)"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the earliest texts are mostly administrative"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Cover: other scholars accept only part of the token theory"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "Drawing: the marks a cone and a sphere leave"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "The stamped ball: envelopes hid their counters; some accountants pressed them on the outside"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "The stamped ball: Schmandt-Besserat's view that writing begins here"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "Thirty-three jars: ten and one"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "Thirty-three jars: 7 marks for 33"
+    },
+    {
+      "title": "The Evolution of Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/",
+      "accessed": "2026-12-28",
+      "supports": "Thirty-three jars: the tablet is from Godin Tepe, Iran"
+    },
+    {
+      "title": "From Accounting to Writing",
+      "publisher": "Denise Schmandt-Besserat (University of Texas at Austin)",
+      "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/",
+      "accessed": "2026-12-28",
+      "supports": "The stamped ball: marks on tablets replaced the enclosed tokens"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stones: a much later, second-millennium object from Nuzi"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stones: 49 pebbles, in this account"
+    },
+    {
+      "title": "Tokens: Facts and Interpretation",
+      "publisher": "Denise Schmandt-Besserat, Visible Language XX.3 (1986)",
+      "url": "https://sites.utexas.edu/dsb/wp-content/uploads/sites/3043/2021/10/New-Tokens-FactsandInterpretationVisibleLanguage.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stones: 48 pebbles, in this account"
+    },
+    {
+      "title": "Tokens: Facts and Interpretation",
+      "publisher": "Denise Schmandt-Besserat, Visible Language XX.3 (1986)",
+      "url": "https://sites.utexas.edu/dsb/wp-content/uploads/sites/3043/2021/10/New-Tokens-FactsandInterpretationVisibleLanguage.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stones: sheep and goats, not only sheep"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stones: the inscription and its name for the pebbles"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stones: owner and shepherd; a second, written receipt"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stones: a written receipt was found with it"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stones: why two receipts"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stamped ball: some two thousand years earlier"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stamped ball: Woods on where the word signs came from"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The stamped ball: what is secure is the link to the numbers"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Thirty-three jars: the counting system depended on the goods"
+    },
+    {
+      "title": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond (C. Woods, ed., OIMP 32)",
+      "publisher": "Oriental Institute, University of Chicago",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Thirty-three jars: cheese was counted in another system"
+    },
+    {
+      "title": "The Origins of Writing (Internet Archive copy)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/toah/hd/wrtg/hd_wrtg.htm",
+      "accessed": "2026-12-28",
+      "supports": "The arrow: only a few early examples, regular after 2600 BCE"
+    },
+    {
+      "title": "The Origins of Writing (Internet Archive copy)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/toah/hd/wrtg/hd_wrtg.htm",
+      "accessed": "2026-12-28",
+      "supports": "The arrow: a sign can stand for a sound"
+    },
+    {
+      "title": "Sumerian cuneiform script",
+      "publisher": "Omniglot",
+      "url": "https://mail.omniglot.com/writing/sumerian.htm",
+      "accessed": "2026-12-28",
+      "supports": "The arrow: the arrow sign and the word for life"
+    },
+    {
+      "title": "Where Did Writing Come From?",
+      "publisher": "J. Paul Getty Museum",
+      "url": "https://www.getty.edu/news/where-did-writing-come-from/",
+      "accessed": "2026-12-28",
+      "supports": "Cover: early tablets are accounts"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Denise Schmandt-Besserat: From Accounting to Writing",
+      "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/"
+    },
+    {
+      "kind": "read",
+      "title": "The Met: The Origins of Writing (archived copy)",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/toah/hd/wrtg/hd_wrtg.htm"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000151.jpg",
+    "render": "original",
+    "description": "Clay tablet: administrative account with entries concerning malt and barley groats, Sumerian, Jemdet Nasr period, ca. 3100-2900 BCE (Met 1988.433.3)",
+    "creator": "Sumerian scribe (unknown)",
+    "source_page": "https://www.metmuseum.org/art/collection/search/327385",
+    "file_url": "https://images.metmuseum.org/CRDImages/an/original/DP293245.jpg",
+    "license": "Public domain; Met Open Access (CC0)",
+    "credit": "The Metropolitan Museum of Art, Purchase, Raymond and Beverly Sackler Gift, 1988 (1988.433.3)",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled from 3000 x 4000 px to 1500 x 2000 px with sips (JPEG quality 85); no crop",
+    "restrictions": null,
+    "sha256": "8eb49b326da17dc193ec510887b003a9f6b506823e78322d2491ebab8bee4e98",
+    "bytes": 535628,
+    "width": 1500,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000151-drawing.svg",
+    "description": "A cone and a sphere on the left; on the right, a clay tablet with the marks they leave, a wedge and a circle."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 2
+}

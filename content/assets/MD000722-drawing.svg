@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 22h160M30 22v62M170 22v62"/>
+    <path d="M24 84h152l-8 34H32z"/>
+    <path d="M40 26h8V78h-8zM44 22v4" stroke-width="1"/>
+    <path d="M40 38h8M40 50h8M40 62h8M40 74h8" stroke-width="0.8"/>
+    <path d="M56 26h8V82h-8zM60 22v4" stroke-width="1"/>
+    <path d="M56 38h8M56 50h8M56 62h8M56 74h8" stroke-width="0.8"/>
+    <path d="M72 26h8V76h-8zM76 22v4" stroke-width="1"/>
+    <path d="M72 38h8M72 50h8M72 62h8" stroke-width="0.8"/>
+    <path d="M120 26h8V80h-8zM124 22v4" stroke-width="1"/>
+    <path d="M120 38h8M120 50h8M120 62h8M120 74h8" stroke-width="0.8"/>
+    <path d="M136 26h8V77h-8zM140 22v4" stroke-width="1"/>
+    <path d="M136 38h8M136 50h8M136 62h8" stroke-width="0.8"/>
+    <path d="M152 26h8V82h-8zM156 22v4" stroke-width="1"/>
+    <path d="M152 38h8M152 50h8M152 62h8M152 74h8" stroke-width="0.8"/>
+    <path d="M90 26h20v52H90zM100 22v4M90 52h20" stroke-width="1.6"/>
+    <circle cx="96" cy="35" r="2" fill="currentColor"/><path d="M93.5 47v-4a2.5 2.5 0 0 1 5 0v4" stroke-width="1.2"/>
+    <circle cx="104" cy="35" r="2" fill="currentColor"/><path d="M101.5 47v-4a2.5 2.5 0 0 1 5 0v4" stroke-width="1.2"/>
+    <circle cx="96" cy="61" r="2" fill="currentColor"/><path d="M93.5 73v-4a2.5 2.5 0 0 1 5 0v4" stroke-width="1.2"/>
+    <circle cx="104" cy="61" r="2" fill="currentColor"/><path d="M101.5 73v-4a2.5 2.5 0 0 1 5 0v4" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TRIM BIN</text>
+</svg>

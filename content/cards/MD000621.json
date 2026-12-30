@@ -1,0 +1,302 @@
+{
+  "id": "MD000621",
+  "subject": {
+    "title": "Dostoevsky – The Brothers Karamazov",
+    "canon_ref": "canon.txt:410"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1879–80",
+    "kind": "published",
+    "start": 1879,
+    "end": 1880,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Dostoevsky’s son Alyosha died three months short of three.",
+  "turn": "In his new novel, a mother grieves for a boy of the same age.",
+  "body": "Fyodor Dostoevsky lost his youngest son in May 1878, the year he was writing *The Brothers Karamazov*. Its hero is another Alyosha. In it, one brother argues that no final harmony could be worth a child’s suffering, and a monk listens to a mother whose little boy has died.",
+  "story": [
+    {
+      "label": "16 May 1878",
+      "text": "That morning, his wife Anna remembered, the boy was laughing. Then his face began to twitch. The same day he stopped breathing. His father kissed him, made the sign of the cross over him three times and sobbed.\n\nWhat weighed on him most, she wrote, was the cause: epilepsy, his own illness. He believed he had passed it on. Doctors writing in 2016 thought he was wrong."
+    },
+    {
+      "label": "The elder",
+      "text": "Anna went cold to everything, she wrote, even to her other children. Fearing for her husband, she asked a friend, the philosopher Vladimir Solovyov, to take him to the monastery of Optina.\n\nThere he told a famous elder, Ambrose, about the boy and Anna’s grief. He came home calmer, with the elder’s blessing for her and words that, she says, a monk in the novel would later speak."
+    },
+    {
+      "label": "The little sash",
+      "text": "In the novel, a mother comes to elder Zossima. Her son was “three years old—three years all but three months.” She carries his little sash. Many of Anna’s own words, she wrote, are here.\n\nZossima says the boy is with the angels. My husband says that, she answers, but he weeps. So Zossima says: “Be not comforted. Consolation is not what you need.” The boy’s name was Alexey."
+    },
+    {
+      "label": "The ticket",
+      "text": "Ivan, the brother who doubts, tells Alyosha about children tortured by adults. Suppose their pain is the price of some final harmony. Then the price is too high, he says: “I most respectfully return Him the ticket.”\n\nWould Alyosha build a happy world on one small child’s tears? Alyosha is a novice in Zossima’s monastery. He answers softly: “No, I wouldn’t consent.”"
+    },
+    {
+      "label": "The reply",
+      "text": "Dostoevsky was on the side of faith, and he meant the dying Zossima’s last words as the refutation. But he told his editor it would be “not a sermon, but a story,” the account of a life.\n\nSending it off, he was unsure. “I only wonder if I have succeeded,” he wrote. “I myself think that I have not expressed even a tenth part of what I wanted.”"
+    }
+  ],
+  "closing": "Why might the elder tell a grieving mother not to be comforted?",
+  "related": [
+    {
+      "id": "MD000487",
+      "why": "Another book about faith and a son: Kierkegaard on Abraham, asked to sacrifice Isaac."
+    },
+    {
+      "id": "MD000023",
+      "why": "Suffering again, met by a man who had been through the camps."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Brothers Karamazov, free to read (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/28054"
+    },
+    {
+      "kind": "read",
+      "title": "Dostoevsky’s letters to his editor while writing it (VQR)",
+      "url": "https://www.vqronline.org/summer-1926/essays/new-letters-dostoevsky-0"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Image of Elder Ambrose of Optina in Dostoevsky’s Elder Zosima (Sergei Belov)",
+      "publisher": "OrthoChristian.com",
+      "url": "https://orthochristian.com/134783.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, The elder: the death, and Anna’s plan for the Optina trip"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "Headline: born 10 August (in the chapter headed 1875, the birth of Lesha); so 2 years 9 months at his death"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the year of birth, from the chapter heading"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "Turn, The little sash: the age of the peasant’s son"
+    },
+    {
+      "title": "New Letters of Dostoevsky, translated by S. S. Koteliansky",
+      "publisher": "Virginia Quarterly Review",
+      "url": "https://www.vqronline.org/summer-1926/essays/new-letters-dostoevsky-0",
+      "accessed": "2026-12-27",
+      "supports": "Body: writing the novel in 1878; published 1879–80"
+    },
+    {
+      "title": "New Letters of Dostoevsky, translated by S. S. Koteliansky",
+      "publisher": "Virginia Quarterly Review",
+      "url": "https://www.vqronline.org/summer-1926/essays/new-letters-dostoevsky-0",
+      "accessed": "2026-12-27",
+      "supports": "Date: serial publication 1879–80"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body: Alexey (Alyosha) is the narrator’s hero; The ticket: a novice"
+    },
+    {
+      "title": "“Death Itself May be Overcome…” (Vladimir N. Zakharov, in Russian)",
+      "publisher": "The Unknown Dostoevsky, Petrozavodsk State University",
+      "url": "https://unknown-dostoevsky.ru/files/redaktor_pdf/1670693360.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: the hero is named in memory of the son"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "16 May 1878: laughing that morning"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "16 May 1878: the face began to twitch"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "16 May 1878: the kiss, the cross three times, the sobbing"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "16 May 1878: what weighed on him"
+    },
+    {
+      "title": "Aliocha Dostoevski’s death during an epileptic seizure",
+      "publisher": "Arquivos de Neuro-Psiquiatria (SciELO)",
+      "url": "https://www.scielo.br/j/anp/a/pHdWW6rsM3Fh6KqLCtcYdmc/?lang=en",
+      "accessed": "2026-12-27",
+      "supports": "16 May 1878: doctors writing in 2016 call the inheritance a misconception"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "The elder: Anna cold to everything, even her own children"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "The elder: her fear for his health"
+    },
+    {
+      "title": "The Image of Elder Ambrose of Optina in Dostoevsky’s Elder Zosima (Sergei Belov)",
+      "publisher": "OrthoChristian.com",
+      "url": "https://orthochristian.com/134783.html",
+      "accessed": "2026-12-27",
+      "supports": "The elder: calmer on return"
+    },
+    {
+      "title": "The Image of Elder Ambrose of Optina in Dostoevsky’s Elder Zosima (Sergei Belov)",
+      "publisher": "OrthoChristian.com",
+      "url": "https://orthochristian.com/134783.html",
+      "accessed": "2026-12-27",
+      "supports": "The elder: the blessing and the words later given to Zossima"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "The little sash: the sash"
+    },
+    {
+      "title": "Воспоминания (Anna Dostoevskaya, Reminiscences, in Russian)",
+      "publisher": "Wikisource (text of the memoir)",
+      "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F)",
+      "accessed": "2026-12-27",
+      "supports": "The little sash: Anna’s own words are in the chapter"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "The little sash: the husband says the same, and weeps"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "The little sash: the elder’s answer"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "The little sash: the name"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "The ticket: the price"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "The ticket: the ticket"
+    },
+    {
+      "title": "The Brothers Karamazov, translated by Constance Garnett",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+      "accessed": "2026-12-27",
+      "supports": "The ticket: Alyosha’s answer"
+    },
+    {
+      "title": "New Letters of Dostoevsky, translated by S. S. Koteliansky",
+      "publisher": "Virginia Quarterly Review",
+      "url": "https://www.vqronline.org/summer-1926/essays/new-letters-dostoevsky-0",
+      "accessed": "2026-12-27",
+      "supports": "The reply: Zossima’s last conversations, as a story"
+    },
+    {
+      "title": "Письмо к Н. А. Любимову (Dostoevsky’s letter of May 1879, with editors’ notes, in Russian)",
+      "publisher": "Wikisource",
+      "url": "https://ru.wikisource.org/wiki/%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%BA_%D0%9D._%D0%90._%D0%9B%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B2%D1%83_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)",
+      "accessed": "2026-12-27",
+      "supports": "The reply: the refutation, in the dying elder’s last words"
+    },
+    {
+      "title": "New Letters of Dostoevsky, translated by S. S. Koteliansky",
+      "publisher": "Virginia Quarterly Review",
+      "url": "https://www.vqronline.org/summer-1926/essays/new-letters-dostoevsky-0",
+      "accessed": "2026-12-27",
+      "supports": "The reply: on the side of faith: he holds Zossima’s opinions"
+    },
+    {
+      "title": "New Letters of Dostoevsky, translated by S. S. Koteliansky",
+      "publisher": "Virginia Quarterly Review",
+      "url": "https://www.vqronline.org/summer-1926/essays/new-letters-dostoevsky-0",
+      "accessed": "2026-12-27",
+      "supports": "The reply: his doubt"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000621.jpg",
+    "render": "original",
+    "description": "A page of Dostoevsky’s working manuscript for The Brothers Karamazov, with notes in his hand, sums written upside down, and a pen drawing of a bearded man in profile.",
+    "creator": "Fyodor Dostoevsky",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fyodor_Dostoyevsky_manuscript_and_drawing_17.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Fyodor_Dostoyevsky_manuscript_and_drawing_17.jpg",
+    "license": "Public domain",
+    "credit": "Fyodor Dostoevsky, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "None; the largest file offered is 583×783.",
+    "restrictions": null,
+    "sha256": "07f41db437f45c8fd97b4cd3c8a2e1e33c3c73d73e349a9fb325fad4cb085e2f",
+    "bytes": 42727,
+    "width": 583,
+    "height": 783
+  },
+  "drawing": {
+    "file": "MD000621-drawing.svg",
+    "description": "A child’s embroidered sash hanging over a peg, its tasselled ends loose, above an empty pair of small boots standing on the floor. The label reads HIS LITTLE SASH."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

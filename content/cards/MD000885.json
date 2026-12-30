@@ -1,0 +1,294 @@
+{
+  "id": "MD000885",
+  "subject": {
+    "title": "Albert Einstein – General Relativity",
+    "canon_ref": "canon.txt:209"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "November 1915",
+    "kind": "event",
+    "start": 1915,
+    "end": 1915,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Mercury’s orbit seemed to need another planet.",
+  "turn": "Einstein found the answer without one.",
+  "body": "In November 1915 Albert Einstein completed general relativity, his theory of gravity. Matter curves space and time, and falling things follow the curve. The first evidence for it was already waiting: a tiny mismatch in the orbit of Mercury, which astronomers had blamed on a planet nobody could find.",
+  "story": [
+    {
+      "label": "The leftover",
+      "text": "Mercury goes around the Sun in an oval, and the oval itself slowly turns. The pull of the other planets explains most of the turning.\n\nIn 1859 the French astronomer Urbain Le Verrier found a little left over. The modern figure is 43 seconds of arc a century. That’s about the height of a person seen from five miles away, and it takes a hundred years to add up."
+    },
+    {
+      "label": "The doctor",
+      "text": "Le Verrier had predicted Neptune from its tug on Uranus. Perhaps something tugged at Mercury too.\n\nA country doctor, Edmond Lescarbault, wrote that he’d seen a dot cross the Sun. He’d noted the time in charcoal on a board. An hour’s questioning convinced Le Verrier. The planet’s name was already in print: Vulcan. At the 1869 eclipse one astronomer took 42 photographs and checked many of some 400 others: nothing."
+    },
+    {
+      "label": "Straight ahead",
+      "text": "Einstein’s answer was a new idea of gravity. Imagine two people on the equator, a mile apart, both walking due north. Neither turns. Yet they drift closer, and at the Pole they meet. Nothing pulled them together. The ground is curved.\n\nIn general relativity the Sun curves space and time, and a planet takes the straightest path there is. Close in, that path differs slightly from Newton’s."
+    },
+    {
+      "label": "A wrong sum",
+      "text": "In 1913 Einstein tried an early version on Mercury with his friend Michele Besso. He got 1,821 seconds a century, some forty times too much. Beside it he wrote, “independently checked.”\n\nThey had made the Sun ten times too heavy. Put right, the answer was 18: less than half of what was needed. He kept quiet about it and went on working."
+    },
+    {
+      "label": "Forty-three",
+      "text": "November 1915. With new equations, he tried Mercury again and got 43. Astronomers then put the leftover at 45, give or take 5.\n\nHe later said it gave him heart palpitations. “I was beside myself with joy and excitement for days,” he told a colleague. There was nothing left for Vulcan to do."
+    },
+    {
+      "label": "A star",
+      "text": "In 2020 astronomers reported the same turning in a star, S2, that circles the black hole at the center of our galaxy every 16 years. Its oval swings by about a fifth of a degree each time around. Drawn over many orbits, the path would look like a flower."
+    }
+  ],
+  "closing": "What small thing that doesn’t fit are you explaining away?",
+  "related": [
+    {
+      "id": "MD000058",
+      "why": "His earlier theory, tested with clocks on airliners."
+    },
+    {
+      "id": "MD810208",
+      "why": "Light follows the curve too."
+    },
+    {
+      "id": "MD810207",
+      "why": "The black hole that S2 circles."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Ninth Planet That Wasn’t: the hunt for Vulcan (NOVA)",
+      "url": "https://www.pbs.org/wgbh/nova/article/hunt-for-vulcan"
+    },
+    {
+      "kind": "read",
+      "title": "Gravity: from weightlessness to curvature (Einstein Online)",
+      "url": "https://www.einstein-online.info/en/spotlight/geometry_force/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "image": {
+    "status": "obtained",
+    "file": "MD000885.jpg",
+    "render": "original",
+    "description": "Detail of an 1846 school diagram, made 13 years before Le Verrier’s paper on Mercury and already showing a planet called Vulcan. Around a large Sun run the orbits of Vulcan, Mercury, Venus and Earth, each with its name and distance.",
+    "creator": "Lithograph by E. Jones & G. W. Newman, 1846",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Planet-Vulcan_1846_003790.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Planet-Vulcan_1846_003790.jpg",
+    "license": "CC0 (the 1846 print is in the public domain)",
+    "credit": "A Plan or Map of the Solar System, 1846 (detail). Library of Congress, Geography and Map Division, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "None by us. The Commons file is a detail, apparently toned at the edges by its uploader.",
+    "restrictions": "none",
+    "sha256": "7c97b3c7f13b1a920eb5c57c4a6a91b34f0f293c3663a2b2122095f7f639ef6b",
+    "bytes": 246836,
+    "width": 1618,
+    "height": 1618
+  },
+  "drawing": {
+    "file": "MD000885-drawing.svg",
+    "description": "A planet’s oval path around the Sun, drawn over several laps. Each lap is turned a little from the last, so the line makes petals. Labelled NEVER QUITE CLOSED. The turning is greatly exaggerated."
+  },
+  "sources": [
+    {
+      "title": "Einstein and the Perihelion Motion of Mercury (Janssen and Renn; includes a translation of Einstein’s paper of November 18, 1915)",
+      "publisher": "arXiv / Springer, 2021",
+      "url": "https://www.arxiv.org/pdf/2111.11238",
+      "accessed": "2026-12-29",
+      "supports": "Body / Forty-three: the paper on Mercury, November 18, 1915"
+    },
+    {
+      "title": "ESO Telescope Sees Star Dance Around Supermassive Black Hole, Proves Einstein Right",
+      "publisher": "European Southern Observatory, 2020",
+      "url": "https://www.eso.org/public/news/eso2006/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the first evidence"
+    },
+    {
+      "title": "The Ninth Planet That Wasn’t (Thomas Levenson)",
+      "publisher": "NOVA, PBS, 2016",
+      "url": "https://www.pbs.org/wgbh/nova/article/hunt-for-vulcan",
+      "accessed": "2026-12-29",
+      "supports": "Headline / Body / The doctor: why a planet was proposed"
+    },
+    {
+      "title": "Einstein and the Perihelion Motion of Mercury (Janssen and Renn; includes a translation of Einstein’s paper of November 18, 1915)",
+      "publisher": "arXiv / Springer, 2021",
+      "url": "https://www.arxiv.org/pdf/2111.11238",
+      "accessed": "2026-12-29",
+      "supports": "The leftover: most of the turning comes from other planets"
+    },
+    {
+      "title": "The Ninth Planet That Wasn’t (Thomas Levenson)",
+      "publisher": "NOVA, PBS, 2016",
+      "url": "https://www.pbs.org/wgbh/nova/article/hunt-for-vulcan",
+      "accessed": "2026-12-29",
+      "supports": "The leftover: Le Verrier in 1859, and the modern figure"
+    },
+    {
+      "title": "The Hunt for Vulcan, the Planet That Wasn’t There (interview with Thomas Levenson)",
+      "publisher": "National Geographic, 2015",
+      "url": "https://www.nationalgeographic.com/science/article/151104-newton-einstein-gravity-vulcan-planets-mercury-astronomy-theory-of-relativity-ngbooktalk",
+      "accessed": "2026-12-29",
+      "supports": "The doctor: Neptune"
+    },
+    {
+      "title": "The Ninth Planet That Wasn’t (Thomas Levenson)",
+      "publisher": "NOVA, PBS, 2016",
+      "url": "https://www.pbs.org/wgbh/nova/article/hunt-for-vulcan",
+      "accessed": "2026-12-29",
+      "supports": "The doctor: charcoal on a board"
+    },
+    {
+      "title": "The Ninth Planet That Wasn’t (Thomas Levenson)",
+      "publisher": "NOVA, PBS, 2016",
+      "url": "https://www.pbs.org/wgbh/nova/article/hunt-for-vulcan",
+      "accessed": "2026-12-29",
+      "supports": "The doctor: questioned for an hour"
+    },
+    {
+      "title": "The Ninth Planet That Wasn’t (Thomas Levenson)",
+      "publisher": "NOVA, PBS, 2016",
+      "url": "https://www.pbs.org/wgbh/nova/article/hunt-for-vulcan",
+      "accessed": "2026-12-29",
+      "supports": "The doctor: 42 photographs of his own at the 1869 eclipse"
+    },
+    {
+      "title": "The Ninth Planet That Wasn’t (Thomas Levenson)",
+      "publisher": "NOVA, PBS, 2016",
+      "url": "https://www.pbs.org/wgbh/nova/article/hunt-for-vulcan",
+      "accessed": "2026-12-29",
+      "supports": "The doctor: the name"
+    },
+    {
+      "title": "The Ninth Planet That Wasn’t (Thomas Levenson)",
+      "publisher": "NOVA, PBS, 2016",
+      "url": "https://www.pbs.org/wgbh/nova/article/hunt-for-vulcan",
+      "accessed": "2026-12-29",
+      "supports": "The doctor: the 1869 photographs"
+    },
+    {
+      "title": "Asteroid Impostors and the Planet that Never Was",
+      "publisher": "Library of Congress, 2013",
+      "url": "https://blogs.loc.gov/teachers/2013/11/asteroid-impostors-and-the-planet-that-never-was-whats-on-your-diagram-of-the-solar-system/",
+      "accessed": "2026-12-29",
+      "supports": "The doctor: the name already in print in 1846 / Picture: a diagram for students"
+    },
+    {
+      "title": "Asteroid Impostors and the Planet that Never Was",
+      "publisher": "Library of Congress, 2013",
+      "url": "https://blogs.loc.gov/teachers/2013/11/asteroid-impostors-and-the-planet-that-never-was-whats-on-your-diagram-of-the-solar-system/",
+      "accessed": "2026-12-29",
+      "supports": "Picture: the 1846 diagram, and no such planet"
+    },
+    {
+      "title": "Gravity: from weightlessness to curvature (Markus Pössel)",
+      "publisher": "Einstein Online, Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/spotlight/geometry_force/",
+      "accessed": "2026-12-29",
+      "supports": "Straight ahead: lines on a sphere"
+    },
+    {
+      "title": "Gravity: from weightlessness to curvature (Markus Pössel)",
+      "publisher": "Einstein Online, Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/spotlight/geometry_force/",
+      "accessed": "2026-12-29",
+      "supports": "Straight ahead: matter curves spacetime"
+    },
+    {
+      "title": "Gravity: from weightlessness to curvature (Markus Pössel)",
+      "publisher": "Einstein Online, Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/spotlight/geometry_force/",
+      "accessed": "2026-12-29",
+      "supports": "Straight ahead: planets take the straightest path"
+    },
+    {
+      "title": "Einstein and the Perihelion Motion of Mercury (Janssen and Renn; includes a translation of Einstein’s paper of November 18, 1915)",
+      "publisher": "arXiv / Springer, 2021",
+      "url": "https://www.arxiv.org/pdf/2111.11238",
+      "accessed": "2026-12-29",
+      "supports": "A wrong sum: 1,821, “independently checked”"
+    },
+    {
+      "title": "Einstein and the Perihelion Motion of Mercury (Janssen and Renn; includes a translation of Einstein’s paper of November 18, 1915)",
+      "publisher": "arXiv / Springer, 2021",
+      "url": "https://www.arxiv.org/pdf/2111.11238",
+      "accessed": "2026-12-29",
+      "supports": "A wrong sum: the Sun ten times too heavy"
+    },
+    {
+      "title": "Einstein and the Perihelion Motion of Mercury (Janssen and Renn; includes a translation of Einstein’s paper of November 18, 1915)",
+      "publisher": "arXiv / Springer, 2021",
+      "url": "https://www.arxiv.org/pdf/2111.11238",
+      "accessed": "2026-12-29",
+      "supports": "A wrong sum: 18 seconds"
+    },
+    {
+      "title": "Einstein and the Perihelion Motion of Mercury (Janssen and Renn; includes a translation of Einstein’s paper of November 18, 1915)",
+      "publisher": "arXiv / Springer, 2021",
+      "url": "https://www.arxiv.org/pdf/2111.11238",
+      "accessed": "2026-12-29",
+      "supports": "A wrong sum: he kept quiet"
+    },
+    {
+      "title": "Einstein and the Perihelion Motion of Mercury (Janssen and Renn; includes a translation of Einstein’s paper of November 18, 1915)",
+      "publisher": "arXiv / Springer, 2021",
+      "url": "https://www.arxiv.org/pdf/2111.11238",
+      "accessed": "2026-12-29",
+      "supports": "Forty-three: theory against observation"
+    },
+    {
+      "title": "Einstein and the Perihelion Motion of Mercury (Janssen and Renn; includes a translation of Einstein’s paper of November 18, 1915)",
+      "publisher": "arXiv / Springer, 2021",
+      "url": "https://www.arxiv.org/pdf/2111.11238",
+      "accessed": "2026-12-29",
+      "supports": "Forty-three: palpitations"
+    },
+    {
+      "title": "How Einstein Reinvented Reality (Walter Isaacson)",
+      "publisher": "Scientific American, 2015",
+      "url": "https://www.scientificamerican.com/article/how-einstein-reinvented-reality/",
+      "accessed": "2026-12-29",
+      "supports": "Forty-three: his joy"
+    },
+    {
+      "title": "ESO Telescope Sees Star Dance Around Supermassive Black Hole, Proves Einstein Right",
+      "publisher": "European Southern Observatory, 2020",
+      "url": "https://www.eso.org/public/news/eso2006/",
+      "accessed": "2026-12-29",
+      "supports": "A star: S2, every 16 years"
+    },
+    {
+      "title": "ESO Telescope Sees Star Dance Around Supermassive Black Hole, Proves Einstein Right",
+      "publisher": "European Southern Observatory, 2020",
+      "url": "https://www.eso.org/public/news/eso2006/",
+      "accessed": "2026-12-29",
+      "supports": "A star: the flower"
+    },
+    {
+      "title": "Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole",
+      "publisher": "GRAVITY Collaboration, Astronomy & Astrophysics, 2020 (arXiv copy)",
+      "url": "https://arxiv.org/pdf/2004.07187",
+      "accessed": "2026-12-29",
+      "supports": "A star: a fifth of a degree (12.1 arcminutes) per orbit; measured at 1.10 ± 0.19 times the prediction"
+    }
+  ],
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 100A80 80 0 0 1 96 30H104A80 80 0 0 1 160 100"/>
+    <path d="M54 100A66 66 0 0 1 96 44H104A66 66 0 0 1 146 100"/>
+    <path d="M96 30V44M104 30V44" stroke-width="1"/>
+    <path d="M96 30V22H104V30M95 22L100 14L105 22"/>
+    <path d="M24 100H176" stroke-width="1"/>
+    <path d="M110.7 40.1 L110.7 43.8 L117.9 43.8 L117.9 48.4 L124.5 48.4 L124.5 53.6 L130.7 53.6 L130.7 59.5 L136.2 59.5 L136.2 65.9 L141 65.9 L141 72.9 L145.1 72.9 L145.1 80.2 L148.4 80.2 L148.4 87.9 L150.9 87.9 L150.9 95.8 L152.5 95.8" stroke-width="1"/>
+    <circle cx="129.7" cy="48.1" r="1.6" fill="currentColor" stroke="none"/><path d="M129.7 50.1V53.1" stroke-width="1"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">BETWEEN TWO SHELLS</text>
+</svg>

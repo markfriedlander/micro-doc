@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 118V22h44v96"/>
+    <path d="M118 36h44" stroke-width="1"/>
+    <path d="M125 44h6v7h-6z" fill="currentColor"/>
+    <g stroke-width="1"><path d="M125 26h6v7h-6zM137 26h6v7h-6zM149 26h6v7h-6zM137 44h6v7h-6zM149 44h6v7h-6zM125 58h6v7h-6zM137 58h6v7h-6zM149 58h6v7h-6zM125 72h6v7h-6zM137 72h6v7h-6zM149 72h6v7h-6zM125 86h6v7h-6zM137 86h6v7h-6zM149 86h6v7h-6z"/></g>
+    <path d="M134 118v-14h12v14M130 104h20"/>
+    <path d="M16 118h168"/>
+    <path d="M34 110V86h34v24M68 92h12l7 9v9h-5M34 110h4M50 110h20M72 95h7l4 6H72z"/>
+    <circle cx="44" cy="112" r="5"/><circle cx="76" cy="112" r="5"/>
+    <path d="M42 86v-7h12v7M58 86v-10M54 76h8" stroke-width="1"/>
+    <path d="M94 80C97 64 102 54 112 47M112 47l-7 2M112 47l-1 7" stroke-dasharray="none" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">EAST SIDE</text>
+</svg>

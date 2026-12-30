@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 47h33.5L80 53l11.500-6H125v36.500H91.500L80 89l-11.500-5.500H35zM80 53v36"/>
+    <path d="M45 58h21.500M45 63h21.500M45 68h21.500M91.500 58H113M91.500 63H113M91.500 68H113" stroke-width="0.8"/>
+    <path d="M52.500 63v-8M62.500 68v-8M99 63v-8M109 68v-8" stroke-width="1.2"/>
+    <g fill="currentColor" stroke="none"><ellipse cx="51" cy="63" rx="1.900" ry="1.500"/><ellipse cx="61" cy="68" rx="1.900" ry="1.500"/><ellipse cx="97.500" cy="63" rx="1.900" ry="1.500"/><ellipse cx="107.500" cy="68" rx="1.900" ry="1.500"/></g>
+    <path d="M129 65.500h12M137 62.500l4.500 3-4.500 3"/>
+    <circle cx="155" cy="53" r="4"/>
+    <path d="M155 57v17l-5 12.500M155 74l5 12.500"/>
+    <circle cx="151" cy="69" r="4.500"/>
+    <path d="M154.500 66.500l12-7.500M165.500 57.500l2.500 3"/>
+    <path d="M155 60.500l-6 3 2 5M155 60.500l5.500 4 2.500-3" stroke-width="1.2"/>
+    <path d="M142 86.500h30V92h-30z"/>
+  </g>
+  <text x="100" y="133" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ORIGINAL SONGS</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 104V36h34v68"/>
+    <path d="M40 36L24 44v66l16-6" stroke-width="1.2"/>
+    <path d="M46 46l8 8M46 58l14 14M52 46l14 14M46 70l12 12" stroke-width="0.7"/>
+    <path d="M18 104H182"/>
+    <path d="M140 104V88h34v16" stroke-width="1.2"/>
+    <path d="M150 70h14l-2 10h-10z"/>
+    <path d="M157 80v6M151 86h12"/>
+    <path d="M60 100c18 0 40-8 56-10s20-4 26-6" stroke-width="1" stroke-dasharray="2 3"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">THE DOOR STOOD OPEN</text>
+</svg>

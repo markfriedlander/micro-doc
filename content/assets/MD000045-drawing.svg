@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="58" width="52" height="26" rx="5"/>
+    <rect x="30" y="52" width="14" height="6" rx="1" stroke-width="1"/>
+    <rect x="62" y="54.5" width="5" height="3.5" rx="0.8" stroke-width="1"/>
+    <circle cx="50" cy="73" r="9"/><circle cx="50" cy="73" r="4.5" stroke-width="1"/>
+    <path d="M24 91H74M24 99H74" stroke-width="1"/>
+    <rect x="26" y="94" width="2.6" height="2" stroke-width="0.6"/><rect x="32" y="94" width="2.6" height="2" stroke-width="0.6"/><rect x="38" y="94" width="2.6" height="2" stroke-width="0.6"/><rect x="44" y="94" width="2.6" height="2" stroke-width="0.6"/><rect x="50" y="94" width="2.6" height="2" stroke-width="0.6"/><rect x="56" y="94" width="2.6" height="2" stroke-width="0.6"/><rect x="62" y="94" width="2.6" height="2" stroke-width="0.6"/><rect x="68" y="94" width="2.6" height="2" stroke-width="0.6"/>
+    <path d="M110 50V40H120M160 40H170V50M170 90V100H160M120 100H110V90" stroke-width="1.2"/>
+    <circle cx="143" cy="52" r="3.4" fill="currentColor" stroke="none"/>
+    <path d="M142 57L139.5 73"/>
+    <path d="M139.5 73L133 87M139.5 73L147 82L150 88"/>
+    <path d="M141.5 61L134 68M141.5 61L148 67.5"/>
+    <path d="M116 60h10M113 67h12M118 74h8" stroke-width="0.9"/>
+    <path d="M118 89H166" stroke-width="1"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">IN PASSING</text>
+</svg>

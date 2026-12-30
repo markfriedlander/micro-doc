@@ -1,0 +1,346 @@
+{
+  "id": "MD000719",
+  "subject": {
+    "title": "Drive — Daniel H. Pink",
+    "canon_ref": "canon.txt:301"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2009",
+    "kind": "published",
+    "start": 2009,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Monkeys solved a puzzle for nothing. Then came raisins.",
+  "turn": "When does a reward get in the way?",
+  "body": "In *Drive* (2009), Daniel H. Pink argues that prizes suit simple, routine tasks. For creative work, he says, what moves us is a say in how we do it, getting better at it, and a purpose. The evidence partly agrees, though it is less tidy than his monkeys.",
+  "story": [
+    {
+      "label": "The latch",
+      "text": "Wisconsin, 1949. The psychologist Harry Harlow puts a small puzzle in the cages of eight rhesus monkeys: pull a pin, undo a hook, lift a cover. There is no food for solving it. They set to work anyway, and get good at it.\n\nThen some are offered raisins. They make more errors and solve it less often. The task itself, Harlow decides, “provided intrinsic reward.” Pink builds on that idea."
+    },
+    {
+      "label": "Raisins again",
+      "text": "Edward Deci, another psychologist, looked harder at the raisins. There had been very few monkeys. The ones offered food hadn’t eaten for 22 hours.\n\nIn another study from Harlow’s laboratory, most of its monkeys brain-damaged, raisins disrupted the work only for a while. Then they did better, and went on improving after the raisins stopped. As proof that rewards spoil interest, all this was “rather weak.” So Deci tried people."
+    },
+    {
+      "label": "Eight minutes",
+      "text": "In his 1971 paper, 24 students build shapes from puzzle blocks in three sessions. In the second, half earn a dollar a shape. Midway through each, the experimenter leaves the room and watches through a one-way window. How do they spend eight free minutes?\n\nOnce the pay stopped, the paid group averaged less puzzle time than before. The others didn’t. With so few people, Deci wrote, more evidence was needed.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000719-b3.jpg",
+        "description": "The seven pieces of a Soma puzzle, the kind Deci’s students used, here in wood. His were plastic.",
+        "creator": "Aarchiba",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Soma-cube-disassembled.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Soma-cube-disassembled.jpg",
+        "license": "Public domain (released by its author)",
+        "credit": "Aarchiba, public domain, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "none",
+        "restrictions": null,
+        "sha256": "337dfbee91bd8ca079a32feab73928561fdae807e76b9fe6acbb3a9d481e90e6",
+        "width": 800,
+        "height": 600,
+        "bytes": 88558
+      }
+    },
+    {
+      "label": "Since then",
+      "text": "In 1999 Deci’s team pooled 128 studies. Rewards people expected did tend to lower interest afterwards. Positive feedback raised it. But when others reran the 24-student test, engagement fell, paid or not, and individuals varied greatly.\n\nAnd the work itself? A 2014 review found that enjoying a task was the better guide to quality, and incentives the better guide to quantity. The two, it said, are “not necessarily antagonistic.”"
+    },
+    {
+      "label": "Try it",
+      "text": "Pink isn’t against all rewards. “If you do this, then you get that” is “pretty effective,” he says, for short, simple jobs.\n\nFor work that takes judgment, give people some choice in what they do, how, when and with whom. Look for tasks that are “not too easy, not too hard.” And each week, have two fewer conversations about how to do something, and two more about why."
+    }
+  ],
+  "closing": "What would you keep doing if nobody ever gave you a raisin for it?",
+  "related": [
+    {
+      "id": "MD000026",
+      "why": "Another much-loved idea about motivation that shrank, but didn’t vanish, when it was tested widely."
+    },
+    {
+      "id": "MD000673",
+      "why": "What to do when a delightful experiment turns out to be shakier than the book."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The monkeys and the puzzle: an excerpt from Drive (NPR)",
+      "url": "https://www.npr.org/122102422"
+    },
+    {
+      "kind": "read",
+      "title": "Pink on choice, challenge and why (ASCD)",
+      "url": "https://ascd.org/el/articles/motivated-to-learn-a-conversation-with-daniel-pink"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "Excerpt: ‘Drive’, by Daniel H. Pink",
+      "publisher": "NPR (excerpted by arrangement with Riverhead Books)",
+      "url": "https://www.npr.org/122102422",
+      "accessed": "2026-12-27",
+      "supports": "The latch: 1949, eight rhesus monkeys, a puzzle"
+    },
+    {
+      "title": "Excerpt: ‘Drive’, by Daniel H. Pink",
+      "publisher": "NPR (excerpted by arrangement with Riverhead Books)",
+      "url": "https://www.npr.org/122102422",
+      "accessed": "2026-12-27",
+      "supports": "The latch: Harlow a psychologist at Wisconsin"
+    },
+    {
+      "title": "Excerpt: ‘Drive’, by Daniel H. Pink",
+      "publisher": "NPR (excerpted by arrangement with Riverhead Books)",
+      "url": "https://www.npr.org/122102422",
+      "accessed": "2026-12-27",
+      "supports": "The latch: pin, hook, cover"
+    },
+    {
+      "title": "Excerpt: ‘Drive’, by Daniel H. Pink",
+      "publisher": "NPR (excerpted by arrangement with Riverhead Books)",
+      "url": "https://www.npr.org/122102422",
+      "accessed": "2026-12-27",
+      "supports": "Headline and The latch: no reward"
+    },
+    {
+      "title": "Excerpt: ‘Drive’, by Daniel H. Pink",
+      "publisher": "NPR (excerpted by arrangement with Riverhead Books)",
+      "url": "https://www.npr.org/122102422",
+      "accessed": "2026-12-27",
+      "supports": "Headline and The latch: the raisins"
+    },
+    {
+      "title": "Excerpt: ‘Drive’, by Daniel H. Pink",
+      "publisher": "NPR (excerpted by arrangement with Riverhead Books)",
+      "url": "https://www.npr.org/122102422",
+      "accessed": "2026-12-27",
+      "supports": "The latch: intrinsic reward"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Raisins again: only some of the monkeys got food; 22 hours without it"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Raisins again: very few monkeys"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Raisins again: another study, a temporary disruption, then better"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Raisins again: most of the monkeys in that study had brain lesions"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Raisins again: they went on improving once the raisins stopped"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Raisins again: rather weak"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Picture: seven plastic pieces"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Eight minutes: 24 students, three sessions"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Eight minutes: a dollar for each shape"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Eight minutes: free choice for eight minutes in the middle of each session"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Eight minutes: the one-way window"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Eight minutes: less than at first once pay stopped"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Eight minutes: the group averages; the unpaid group’s time did not fall"
+    },
+    {
+      "title": "Effects of Externally Mediated Rewards on Intrinsic Motivation (1971)",
+      "publisher": "Edward L. Deci, Journal of Personality and Social Psychology; copy at the Center for Self-Determination Theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/1971_Deci.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Eight minutes: more evidence needed"
+    },
+    {
+      "title": "A Meta-Analytic Review of Experiments Examining the Effects of Extrinsic Rewards on Intrinsic Motivation (1999)",
+      "publisher": "Deci, Koestner and Ryan, Psychological Bulletin; copy at the University of Washington",
+      "url": "https://depts.washington.edu/techdocs/papers/deciExtrinsicRewardsAndIntrinsicMotivation99.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Since then: 128 studies"
+    },
+    {
+      "title": "A Meta-Analytic Review of Experiments Examining the Effects of Extrinsic Rewards on Intrinsic Motivation (1999)",
+      "publisher": "Deci, Koestner and Ryan, Psychological Bulletin; copy at the University of Washington",
+      "url": "https://depts.washington.edu/techdocs/papers/deciExtrinsicRewardsAndIntrinsicMotivation99.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Since then: expected rewards lowered interest"
+    },
+    {
+      "title": "A Meta-Analytic Review of Experiments Examining the Effects of Extrinsic Rewards on Intrinsic Motivation (1999)",
+      "publisher": "Deci, Koestner and Ryan, Psychological Bulletin; copy at the University of Washington",
+      "url": "https://depts.washington.edu/techdocs/papers/deciExtrinsicRewardsAndIntrinsicMotivation99.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Since then: praise raised it"
+    },
+    {
+      "title": "An evaluation of the overjustification hypothesis: A replication of Deci (1971)",
+      "publisher": "Abstract at Information for Practice, New York University",
+      "url": "https://ifp.nyu.edu/2022/journal-article-abstracts/2022-53480-001/",
+      "accessed": "2026-12-27",
+      "supports": "Since then: the rerun"
+    },
+    {
+      "title": "An evaluation of the overjustification hypothesis: A replication of Deci (1971)",
+      "publisher": "Abstract at Information for Practice, New York University",
+      "url": "https://ifp.nyu.edu/2022/journal-article-abstracts/2022-53480-001/",
+      "accessed": "2026-12-27",
+      "supports": "Since then: a direct replication with 24 students"
+    },
+    {
+      "title": "Intrinsic Motivation and Extrinsic Incentives Jointly Predict Performance: A 40-Year Meta-Analysis (2014)",
+      "publisher": "Cerasoli, Nicklin and Ford, Psychological Bulletin; copy at hillkm.com",
+      "url": "https://hillkm.com/EDUC_712/Cerasoli_Nicklin_Ford_2014.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Since then: quality and quantity"
+    },
+    {
+      "title": "Intrinsic Motivation and Extrinsic Incentives Jointly Predict Performance: A 40-Year Meta-Analysis (2014)",
+      "publisher": "Cerasoli, Nicklin and Ford, Psychological Bulletin; copy at hillkm.com",
+      "url": "https://hillkm.com/EDUC_712/Cerasoli_Nicklin_Ford_2014.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Since then: not necessarily antagonistic"
+    },
+    {
+      "title": "Motivated to Learn: A Conversation with Daniel Pink",
+      "publisher": "ASCD, Educational Leadership",
+      "url": "https://ascd.org/el/articles/motivated-to-learn-a-conversation-with-daniel-pink",
+      "accessed": "2026-12-27",
+      "supports": "Body and Try it: what if-then rewards suit"
+    },
+    {
+      "title": "Motivated to Learn: A Conversation with Daniel Pink",
+      "publisher": "ASCD, Educational Leadership",
+      "url": "https://ascd.org/el/articles/motivated-to-learn-a-conversation-with-daniel-pink",
+      "accessed": "2026-12-27",
+      "supports": "Try it: if you do this"
+    },
+    {
+      "title": "Motivated to Learn: A Conversation with Daniel Pink",
+      "publisher": "ASCD, Educational Leadership",
+      "url": "https://ascd.org/el/articles/motivated-to-learn-a-conversation-with-daniel-pink",
+      "accessed": "2026-12-27",
+      "supports": "Try it: some choice in what, how, when and with whom"
+    },
+    {
+      "title": "Motivated to Learn: A Conversation with Daniel Pink",
+      "publisher": "ASCD, Educational Leadership",
+      "url": "https://ascd.org/el/articles/motivated-to-learn-a-conversation-with-daniel-pink",
+      "accessed": "2026-12-27",
+      "supports": "Try it: not too easy, not too hard"
+    },
+    {
+      "title": "Motivated to Learn: A Conversation with Daniel Pink",
+      "publisher": "ASCD, Educational Leadership",
+      "url": "https://ascd.org/el/articles/motivated-to-learn-a-conversation-with-daniel-pink",
+      "accessed": "2026-12-27",
+      "supports": "Try it: two fewer, two more"
+    },
+    {
+      "title": "Drive by Daniel H. Pink",
+      "publisher": "Penguin Random House",
+      "url": "https://penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink",
+      "accessed": "2026-12-27",
+      "supports": "Body: autonomy, mastery and purpose"
+    },
+    {
+      "title": "Drive by Daniel H. Pink",
+      "publisher": "Penguin Random House",
+      "url": "https://penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink",
+      "accessed": "2026-12-27",
+      "supports": "Body: published in 2009"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "Cover of Drive by Daniel H. Pink.",
+    "creator": "Riverhead Books (publisher); cover designer not identified",
+    "link": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/",
+    "credit": "Cover: Riverhead Books",
+    "accessed": "2026-12-27"
+  },
+  "drawing": {
+    "file": "MD000719-drawing.svg",
+    "description": "A latch on a board, much like the monkeys’ puzzle: a pin to pull, a hook to undo, a hinged cover to lift. Off to one side, a single raisin. Labelled PIN, HOOK, COVER."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

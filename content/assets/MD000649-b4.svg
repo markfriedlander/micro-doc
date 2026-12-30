@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 16v98" stroke-width="0.800" stroke-dasharray="2 4"/>
+    <path d="M18 62h34v14h-34z"/>
+    <path d="M26.5 62v14M35 62v14M43.5 62v14" stroke-width="0.800"/>
+    <path d="M18 80h34v14h-34z"/>
+    <path d="M26.5 80v14M35 80v14M43.5 80v14" stroke-width="0.800"/>
+    <path d="M18 98h34v14h-34z"/>
+    <path d="M26.5 98v14M35 98v14M43.5 98v14" stroke-width="0.800"/>
+    <path d="M35 62v-8"/><circle cx="35" cy="54" r="2.500" fill="currentColor" stroke="none"/>
+    <path d="M35 54L62 54" stroke-width="2.200"/>
+    <path d="M68 42h16v24h-16z"/>
+    <circle cx="73" cy="48" r="1.400" fill="currentColor" stroke="none"/>
+    <circle cx="79" cy="54" r="1.400" fill="currentColor" stroke="none"/>
+    <circle cx="73" cy="60" r="1.400" fill="currentColor" stroke="none"/>
+    <path d="M68 14h16v24h-16z" stroke-dasharray="2.500 3" stroke-width="1"/>
+    <path d="M118 62h34v14h-34z"/>
+    <path d="M126.5 62v14M135 62v14M143.5 62v14" stroke-width="0.800"/>
+    <path d="M118 80h34v14h-34z"/>
+    <path d="M126.5 80v14M135 80v14M143.5 80v14" stroke-width="0.800"/>
+    <path d="M118 98h34v14h-34z"/>
+    <path d="M126.5 98v14M135 98v14M143.5 98v14" stroke-width="0.800"/>
+    <path d="M135 62v-8"/><circle cx="135" cy="54" r="2.500" fill="currentColor" stroke="none"/>
+    <path d="M135 54L159 34" stroke-width="2.200"/>
+    <path d="M168 42h16v24h-16z" stroke-dasharray="2.500 3" stroke-width="1"/>
+    <path d="M168 14h16v24h-16z"/>
+    <circle cx="179" cy="20" r="1.400" fill="currentColor" stroke="none"/>
+    <circle cx="173" cy="26" r="1.400" fill="currentColor" stroke="none"/>
+    <circle cx="179" cy="32" r="1.400" fill="currentColor" stroke="none"/>
+    <path d="M160 105c8-8 8-22 1-32M161 73l0.500 6M161 73l5.500 2.500"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BELOW ZERO</text>
+</svg>

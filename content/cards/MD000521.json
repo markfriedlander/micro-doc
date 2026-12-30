@@ -1,0 +1,336 @@
+{
+  "id": "MD000521",
+  "format": 2,
+  "subject": {
+    "title": "The Epic of Gilgamesh",
+    "canon_ref": "canon.txt:147 40. The Epic of Gilgamesh"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "c. 1700–1200 BCE",
+    "kind": "created",
+    "start": -1700,
+    "end": -1200,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "headline": "The epic opens and closes on the same city wall.",
+  "turn": "In between, its king goes looking for a way not to die.",
+  "body": "*The Epic of Gilgamesh*, a Babylonian poem more than 3,000 years old, follows a king of Uruk whose friend dies. Afraid of the same end, he travels beyond the human world to learn how to live forever. He comes home without it, and points to a wall.",
+  "story": [
+    {
+      "label": "Climb up",
+      "text": "The poem opens like a guided tour. Go up on the wall of Uruk, it tells you, and walk around. Look closely at the foundation. Inspect the brickwork. King Gilgamesh built this.\n\nThe poem once began differently. The classicist Katherine Callen King credits the tour to Sin-leqe-unninni, a scholar who reworked the poem around 1200 BCE, when it was already some five hundred years old. Keep the wall in mind."
+    },
+    {
+      "label": "Enkidu",
+      "text": "Gilgamesh has a friend he loves deeply, Enkidu. Together they kill the guardian of the Cedar Forest, then the Bull of Heaven. Then Enkidu dies.\n\nGilgamesh mourns him for six days and seven nights, and will not let him be buried until a maggot falls from his nose. “Am I not like him?” he asks. In place of his robes he wears animal skins, and he wanders the wilderness."
+    },
+    {
+      "label": "Seven loaves",
+      "text": "Beyond the Waters of Death lives Utanapishtim, made immortal after the great Flood. He sets a test: stay awake for six days and seven nights.\n\nGilgamesh is asleep as soon as he sits down. Each day a fresh loaf is set by his head. He wakes sure he only just dozed off. Count your loaves, he is told. The first is dried out. The fifth has gone moldy.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000521-b3.svg",
+        "description": "Seven loaves in a row, from a shrivelled one on the left to a steaming one on the right, with a tally mark under each. Labelled ONE A DAY."
+      }
+    },
+    {
+      "label": "The snake",
+      "text": "One more chance: a plant in the deep that makes the old young. He ties heavy stones to his feet, sinks, and brings it up. He will try it on an old man first, he says.\n\nOn the way home he stops to bathe in a cool spring. A snake smells the plant, carries it off, and sheds its skin as it goes. Gilgamesh sits down and weeps."
+    },
+    {
+      "label": "The same words",
+      "text": "He reaches Uruk with nothing but a companion, the ferryman Urshanabi. “Go up, Urshanabi, onto the wall of Uruk and walk around.” The poem’s opening tour has become the king’s own words.\n\nKatherine Callen King hears a man newly aware of human achievement; others hear resignation. Uruk had such a wall, 9.5 kilometers long, which German excavators date to the early third millennium BCE."
+    }
+  ],
+  "closing": "What have you helped to build that will still be there after you?",
+  "related": [
+    {
+      "id": "MD000011",
+      "why": "Another long way home, to a wife who has to be sure it is really him."
+    },
+    {
+      "id": "MD000151",
+      "why": "How marks pressed in Mesopotamian clay went from counting grain to writing."
+    }
+  ],
+  "constellations": [],
+  "spoiler": true,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Climb up: the prologue's imaginary tour of the wall"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet I (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab1.htm",
+      "accessed": "2026-12-21",
+      "supports": "Headline and Climb up: go up on the wall and walk around"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet I (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab1.htm",
+      "accessed": "2026-12-21",
+      "supports": "Climb up: Gilgamesh built the wall"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Date, body and Climb up: about 1700 BCE, reworked about 1200 BCE by Sin-leqe-unninni"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Climb up: the poem once began with another line; King credits the opening to Sin-leqe-unninni"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet X (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab10.htm",
+      "accessed": "2026-12-21",
+      "supports": "Enkidu: the Bull of Heaven and the guardian of the Cedar Forest"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet X (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab10.htm",
+      "accessed": "2026-12-21",
+      "supports": "Enkidu: a friend he loves deeply"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet X (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab10.htm",
+      "accessed": "2026-12-21",
+      "supports": "Enkidu: mourning, and the maggot"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet X (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab10.htm",
+      "accessed": "2026-12-21",
+      "supports": "Enkidu: 'Am I not like him?'"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Enkidu: animal skins in the wilderness"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Body: the loss teaches him to fear death, and sends him to seek immortality"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Body and Seven loaves: past the limits of the human world"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: the Waters of Death"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: Utanapishtim made immortal after the Flood"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: the test"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: asleep at once"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: a loaf a day, seven in all"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: a loaf set by his head each day"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: he thinks he only just dozed"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: count your loaves; the first and the fifth"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "Seven loaves: the first loaf dried out"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "The snake: the plant that makes him young"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "The snake: stones on his feet"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "The snake: he will test it on an old man"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "The snake: the spring, the snake, the shed skin"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "The snake: it sheds its skin"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "The snake: he weeps"
+    },
+    {
+      "title": "The Epic of Gilgamesh, Tablet XI (translated by Maureen Gallery Kovacs)",
+      "publisher": "Academy for Ancient Texts",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm",
+      "accessed": "2026-12-21",
+      "supports": "Headline and The same words: the closing lines"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The same words: the ending circles back to the opening; King's reading"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The same words: the mood of the ending is read in different ways"
+    },
+    {
+      "title": "The Epic of Gilgamesh, chapter 1 of Ancient Epic, by Katherine Callen King",
+      "publisher": "Wiley-Blackwell (publisher’s excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781405159470.excerpt.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The same words: resignation among the readings"
+    },
+    {
+      "title": "Uruk, Irak. Wissenschaftliche Forschungen 2019 (Margarete van Ess)",
+      "publisher": "German Archaeological Institute (DAI), e-Forschungsberichte",
+      "url": "https://publications.dainst.org/journals/efb/article/view/2252/6690",
+      "accessed": "2026-12-21",
+      "supports": "The same words: the real wall is 9.5 km long"
+    },
+    {
+      "title": "Uruk, Irak. Wissenschaftliche Forschungen 2019 (Margarete van Ess)",
+      "publisher": "German Archaeological Institute (DAI), e-Forschungsberichte",
+      "url": "https://publications.dainst.org/journals/efb/article/view/2252/6690",
+      "accessed": "2026-12-21",
+      "supports": "The same words: the wall dates from the beginning of the third millennium BCE"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Tablet XI: the Flood, the loaves, the snake and the wall (Kovacs translation)",
+      "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab11.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Digging at Uruk’s city wall, 2019 (German Archaeological Institute, PDF; German and English)",
+      "url": "https://publications.dainst.org/journals/efb/article/view/2252/6690"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000521.jpg",
+    "render": "original",
+    "description": "A broken clay tablet covered in rows of tiny cuneiform: Tablet XI of the epic, from Ashurbanipal’s library, 7th century BCE, in the British Museum (K.3375).",
+    "creator": "BabelStone (photograph)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/British_Museum_Flood_Tablet.jpg",
+    "license": "CC0 1.0 (public domain dedication)",
+    "credit": "BabelStone, CC0, via Wikimedia Commons (British Museum)",
+    "accessed": "2026-12-21",
+    "modifications": "None (1005 × 1137, as offered).",
+    "restrictions": null,
+    "sha256": "cc70d4fe386de388dd6f8e2567bfea082ecaddebb08a7e89f89bd8a7138c733c",
+    "width": 1005,
+    "height": 1137,
+    "bytes": 441369
+  },
+  "drawing": {
+    "file": "MD000521-drawing.svg",
+    "description": "Two small figures on top of a brick city wall, one pointing. A dashed path leaves the wall, loops far out and comes back to the same place. Labelled URUK."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

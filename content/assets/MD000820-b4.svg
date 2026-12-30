@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 18v100h150M174 114.500l4 3.500-4 3.500" stroke-width="1"/>
+    <path d="M36 24C80 25 100 27 108 34c7 7 6 34 10 48 3 10 8 12 14 14L170 104" stroke-width="2"/>
+    <path d="M36 74L92 87"/>
+    <path d="M97 88.200L170 105.500" stroke-dasharray="2 4"/>
+  </g>
+  <g fill="currentColor"><circle cx="36" cy="74" r="2"/><circle cx="55" cy="78.400" r="2"/><circle cx="74" cy="82.800" r="2"/><circle cx="92" cy="87" r="2"/></g>
+  <text x="103" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HOTTER</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 86Q50 98 64 86"/>
+    <path d="M50 84C42 76 44 64 51 52C52 60 60 64 58 75C57 80 54 83 50 84Z"/>
+    <path d="M50.5 82C48 78 48 74 51 70C52 74 55 76 53.5 79.5C53 81 52 82 50.5 82Z" stroke-width="1"/>
+    <path d="M88 86H184" stroke-width="1"/>
+    <path d="M132 86A16 16 0 0 1 164 86" stroke-dasharray="2.5 2.5"/>
+    <path d="M148 63V57M131.5 70l-4 -4M164.5 70l4 -4M125 84h-6M171 84h6" stroke-width="1" stroke-dasharray="1.5 1.5"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">FIRE AND HOPE</text>
+</svg>

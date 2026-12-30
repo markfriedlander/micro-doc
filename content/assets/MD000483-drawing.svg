@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 40q8-4 16 0t16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0"/>
+    <path d="M14 104c20-4 40 2 60-2s40-4 60 0 34-2 52 0"/>
+    <path d="M14 118h172" stroke-width="1" stroke-dasharray="2 4"/>
+    <path d="M108 118c-2-6 2-10 0-16M114 118c2-6-2-10 0-16" stroke-width="1"/>
+    <path d="M104 98q-4-10 2-18M111 98q4-12-2-22M118 98q-3-8 2-16" stroke-width="1" stroke-dasharray="1.5 3"/>
+    <path d="M28 38l6 8h32l6-8z"/>
+    <path d="M50 38V16l14 18H50" stroke-width="1.2"/>
+    <circle cx="112" cy="62" r="3"/>
+    <path d="M112 65v10M112 68l-6 4M112 75l-3 8M112 75l3 8"/>
+    <path d="M118 66c5-2 9 2 8 6s-6 5-9 2"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO SEAS</text>
+</svg>

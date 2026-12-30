@@ -1,0 +1,182 @@
+{
+  "id": "MD000032",
+  "subject": {
+    "title": "2001: A Space Odyssey (1968)",
+    "canon_ref": "canon.txt:480"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1968",
+    "kind": "released",
+    "start": 1968,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A leap in a single cut",
+  "turn": "It may have begun with a broom.",
+  "body": "Stanley Kubrick’s *2001: A Space Odyssey* cuts from a bone thrown into the air to a similarly shaped spacecraft. The shape connects two moments millions of years apart. In a film with no dialogue for its first twenty-five minutes, that single cut leaves you to make the connection yourself.",
+  "story": [
+    {
+      "label": "The broom",
+      "text": "The crew had been filming in a field near the studio, Arthur C. Clarke recalled. Walking back, Kubrick began throwing bones into the air, then filming them with a handheld camera. Once or twice a falling bone nearly hit him.\n\nThen he found a broom and tossed that. Clarke took it for pure fun. It was, he wrote, the genesis of “the longest flash-forward in the history of movies.”"
+    },
+    {
+      "label": "The other half",
+      "text": "So what is the spacecraft? In an early screenplay it is a nuclear bomb, one of hundreds that, the narrator explains, are circling the Earth.\n\nLate in the editing, Kubrick stripped the narration out. No voice explains the cut. Asked in 1968 what connects the bone and the spacecraft, he said the link was “very close”: all of man’s technology “grew out of his discovery of the weapon-tool.”"
+    }
+  ],
+  "closing": "Watch the shape that survives the cut.",
+  "related": [
+    {
+      "id": "MD000031",
+      "why": "Cosmic wonder, on film and on television"
+    },
+    {
+      "id": "MD810204",
+      "why": "Cinema's two great Moon-and-beyond voyages, 66 years apart"
+    },
+    {
+      "id": "MD000298",
+      "why": "HAL's fictional computer, then the real one that flew to the Moon"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Myth of Progress, Robert Poole on what the film says (PDF)",
+      "url": "https://clok.uclan.ac.uk/id/eprint/16422/7/Poole%2C%20%20Myth%20of%20Progress%20%28pre-print%29.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "2001: A Space Odyssey (1968)",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/film/cefccdb2-b558-5623-9c17-72b4be7bd4c1/2001-a-space-odyssey",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the match cut from bone to similarly shaped spacecraft"
+    },
+    {
+      "title": "50 Years Ago: 1968 Welcomed 2001",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/50-years-ago-1968-welcomed-2001/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: millions of years apart (NASA says four million; Clarke, three)"
+    },
+    {
+      "title": "2001: A Space Odyssey",
+      "publisher": "The Encyclopedia of Science Fiction",
+      "url": "https://sf-encyclopedia.com/entry/2001_a_space_odyssey",
+      "accessed": "2026-12-27",
+      "supports": "Cover: no dialogue for the first twenty-five minutes"
+    },
+    {
+      "title": "Behind the Camera: 2001: A Space Odyssey",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/26711/behind-the-camera-2001-a-space-odyssey",
+      "accessed": "2026-12-27",
+      "supports": "The broom: Kubrick tossed and filmed the bones on the walk back"
+    },
+    {
+      "title": "The Lost Worlds of 2001 (1972), end of the chapter before “First Encounter”",
+      "publisher": "Arthur C. Clarke, via the Internet Archive",
+      "url": "https://archive.org/download/SpaceOdyssey_819/The_Lost_Worlds_of_2001_-_Arthur_C_Clarke.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The broom: a field near the studio"
+    },
+    {
+      "title": "The Lost Worlds of 2001 (1972), end of the chapter before “First Encounter”",
+      "publisher": "Arthur C. Clarke, via the Internet Archive",
+      "url": "https://archive.org/download/SpaceOdyssey_819/The_Lost_Worlds_of_2001_-_Arthur_C_Clarke.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The broom: throwing bones on the walk back"
+    },
+    {
+      "title": "The Lost Worlds of 2001 (1972), end of the chapter before “First Encounter”",
+      "publisher": "Arthur C. Clarke, via the Internet Archive",
+      "url": "https://archive.org/download/SpaceOdyssey_819/The_Lost_Worlds_of_2001_-_Arthur_C_Clarke.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The broom: falling bones nearly hit him"
+    },
+    {
+      "title": "The Lost Worlds of 2001 (1972), end of the chapter before “First Encounter”",
+      "publisher": "Arthur C. Clarke, via the Internet Archive",
+      "url": "https://archive.org/download/SpaceOdyssey_819/The_Lost_Worlds_of_2001_-_Arthur_C_Clarke.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The broom; turn: he got hold of a broom"
+    },
+    {
+      "title": "The Lost Worlds of 2001 (1972), end of the chapter before “First Encounter”",
+      "publisher": "Arthur C. Clarke, via the Internet Archive",
+      "url": "https://archive.org/download/SpaceOdyssey_819/The_Lost_Worlds_of_2001_-_Arthur_C_Clarke.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The broom: genesis of the cut"
+    },
+    {
+      "title": "The Myth of Progress: 2001: A Space Odyssey (pre-print)",
+      "publisher": "Robert Poole, University of Central Lancashire",
+      "url": "https://clok.uclan.ac.uk/id/eprint/16422/7/Poole%2C%20%20Myth%20of%20Progress%20%28pre-print%29.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The other half: the first spacecraft were bombs in an early draft"
+    },
+    {
+      "title": "The Myth of Progress: 2001: A Space Odyssey (pre-print)",
+      "publisher": "Robert Poole, University of Central Lancashire",
+      "url": "https://clok.uclan.ac.uk/id/eprint/16422/7/Poole%2C%20%20Myth%20of%20Progress%20%28pre-print%29.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The other half: the narrator’s explanation"
+    },
+    {
+      "title": "2001: A Space Odyssey",
+      "publisher": "The Encyclopedia of Science Fiction",
+      "url": "https://sf-encyclopedia.com/entry/2001_a_space_odyssey",
+      "accessed": "2026-12-27",
+      "supports": "The other half: narration stripped out late in the editing"
+    },
+    {
+      "title": "In 2001, Will Love Be a Seven-letter Word? (William Kloman interviews Stanley Kubrick, The New York Times, 14 April 1968)",
+      "publisher": "Archivio Kubrick",
+      "url": "https://archiviokubrick.it/english/words/interviews/1968love.html",
+      "accessed": "2026-12-27",
+      "supports": "The other half: Kubrick, asked for the connection, calls the link very close"
+    },
+    {
+      "title": "In 2001, Will Love Be a Seven-letter Word? (William Kloman interviews Stanley Kubrick, The New York Times, 14 April 1968)",
+      "publisher": "Archivio Kubrick",
+      "url": "https://archiviokubrick.it/english/words/interviews/1968love.html",
+      "accessed": "2026-12-27",
+      "supports": "The other half: technology and the weapon-tool"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.nasa.gov/history/100-years-ago-birth-of-space-artist-robert-mccall/",
+    "description": "Promotional painting of the space station from 2001: A Space Odyssey",
+    "creator": "Robert McCall",
+    "credit": "Robert McCall. Copyrighted.",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000032-drawing.svg",
+    "description": "A tumbling bone above the ground on one side of a dashed cut line, and a spacecraft of the same shape among stars on the other."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 5
+}

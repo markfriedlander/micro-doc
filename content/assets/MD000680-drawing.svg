@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 88L186 92"/>
+    <path d="M14 106L186 110"/>
+    <path d="M26 88C27 68 24 52 30 36M31 88C32 72 38 60 44 50M50 89C50 72 47 58 50 42M55 89C57 76 60 66 67 58M78 89C78 70 74 54 78 34M83 90C85 76 88 66 95 56M106 90C106 74 103 62 105 46M111 90C113 78 117 70 123 63M134 91C134 72 130 58 133 40M139 91C141 78 146 68 151 60M162 91C162 76 159 66 161 50M167 91C169 80 172 74 178 68"/>
+    <path d="M22 96L74 97.200M84 97.400L112 98.100M122 98.300L176 99.600" stroke-width="0.9"/>
+    <path d="M30 102L58 102.700M68 102.900L128 104.300M138 104.500L160 105" stroke-width="0.9"/>
+    <path d="M171 96.500L176 99.600L171 102.500" stroke-width="0.9"/>
+    <path d="M90 87.500C94 83 101 83 105 87.800C101 91 94 91 90 87.500ZM90 87.500L86 86.500" fill="currentColor" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ALMOST LEVEL</text>
+</svg>

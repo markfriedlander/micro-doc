@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="68" cy="26" rx="10" ry="12.500"/>
+    <path d="M58 23Q59 11 69 12Q78 13 78 23Q70 21 66 16Q63 21 58 23"/>
+    <path d="M64 38V44M72 38V44"/>
+    <path d="M64 44Q48 47 46 60L44 122M72 44Q88 47 90 58"/>
+    <path d="M64 44L68 66L72 44"/>
+    <path d="M90 58L92 72M88 86L91 122M44 122H91"/>
+    <path d="M68 66V96L60 122M68 96L77 122"/>
+    <path d="M92 72L120 77M88 86L121 85M120 77Q125 77 127 81M121 85H127"/>
+    <path d="M54 66L56 98"/>
+    <path d="M122 81H182M126 81Q127 85 132 85H172Q177 85 178 81"/>
+    <path d="M131 78H173M131 75H173M131 72V81M173 72V81M131 72L139 60H165L173 72Z"/>
+    <path d="M157 68L176 47L179.500 50L161 70L156 71.500Z"/>
+    <g stroke-width="0.800"><path d="M143 63H160M141 66H157M139 69H153"/></g>
+  </g>
+  <circle cx="68" cy="74" r="1.300" fill="currentColor"/><circle cx="68" cy="84" r="1.300" fill="currentColor"/>
+  <path d="M62 45L68 48L62 51ZM74 45L68 48L74 51Z" fill="currentColor"/>
+  <text x="101" y="141" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">MADE UP</text>
+</svg>

@@ -1,0 +1,346 @@
+{
+  "id": "MD000805",
+  "subject": {
+    "title": "GPS (Global Positioning System)",
+    "canon_ref": "canon.txt:1240"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1973",
+    "kind": "founded",
+    "start": 1973,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "GPS satellites have no idea where you are.",
+  "turn": "Each one only says: “I am here, now.”",
+  "body": "The Global Positioning System is a set of clocks in orbit. Each satellite broadcasts where it is and what time it is. Your phone just listens. From how long the signals took to arrive, it works out how far away each satellite is, and so where you are.",
+  "story": [
+    {
+      "label": "Time is distance",
+      "text": "In a billionth of a second, light travels 30 centimeters. Radio signals go just as fast, so a delay is a distance.\n\nIt also means a small error in time is a large one on the ground. To place you within about a meter, the satellites’ clocks must agree to within three billionths of a second. That’s why they carry atomic clocks."
+    },
+    {
+      "label": "The fourth satellite",
+      "text": "Three satellites would be enough to find you, if your phone’s clock were perfect. It’s a cheap one, and it drifts.\n\nSo the receiver treats its own clock’s error as one more unknown, and uses a fourth satellite to solve for it. The error is the same for every satellite, so one correction can make all the distances agree. You get your place, and the right time with it.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000805-b2.svg",
+        "description": "Drawn flat, with three distances instead of four. Three dashed curves, all too long by the same amount, miss each other and leave a gap. Shortened equally, as solid curves, they cross at one point. Label: ONE SHARED ERROR. Schematic."
+      }
+    },
+    {
+      "label": "No one inventor",
+      "text": "In the 1960s, two rival teams had much the same idea: Roger Easton’s Timation for the Navy, and Project 621B for the Air Force. In 1973 the Pentagon ordered them merged, and Air Force Colonel Bradford Parkinson led the program.\n\nThe credit is still disputed. Easton’s son says Parkinson plays down the Navy’s part. Parkinson called himself “a chief advocate, the chief architect, and a developer,” but “not the inventor.”"
+    },
+    {
+      "label": "The switch",
+      "text": "Einstein’s relativity says a clock in that orbit should gain about 38 millionths of a second a day on one at sea level. Some of the engineers doubted it would matter.\n\nSo the program’s first satellite, launched in June 1977, carried a switch: a correction to send up, and undo if Einstein’s effect failed to appear. The clock ran fast, within one percent of the prediction. They sent it."
+    },
+    {
+      "label": "Eleven kilometers",
+      "text": "Without that correction, you’ll often read, even from physicists, GPS would go wrong by eleven kilometers a day. The engineering professor Pratap Misra explains why not. If every satellite’s clock ran fast by the same amount, your phone would blame its own clock and still find the right spot.\n\nThe time would be wrong, though. And real orbits aren’t identical, so each needs its own small correction too."
+    }
+  ],
+  "closing": "Why does knowing where you are come down to knowing when?",
+  "related": [
+    {
+      "id": "MD000717",
+      "why": "How two physicists listening to Sputnik led to Transit, the Navy’s system before GPS."
+    },
+    {
+      "id": "MD000058",
+      "why": "Why a moving clock runs slow, tested with four airline seats."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The secret argument over Einstein and GPS, by David Kaiser (PDF)",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf"
+    },
+    {
+      "kind": "read",
+      "title": "What if GPS forgot about relativity? by Pratap Misra",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/"
+    },
+    {
+      "kind": "read",
+      "title": "Who gets the credit? Roger Easton’s son makes the Navy’s case",
+      "url": "https://thespacereview.com/article/3093/1"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Body: what each satellite says"
+    },
+    {
+      "title": "Frequently Asked Questions About GPS",
+      "publisher": "GPS.gov (U.S. government)",
+      "url": "https://gps.gov/faq",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: they only broadcast"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "Body: clocks in orbit"
+    },
+    {
+      "title": "The Global Positioning System (geodesy tutorial)",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_geodesy/geo09_gps.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: delay gives distance"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "Time is distance: 30 centimeters"
+    },
+    {
+      "title": "The Global Positioning System (geodesy tutorial)",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_geodesy/geo09_gps.html",
+      "accessed": "2026-12-29",
+      "supports": "Time is distance: radio at light’s speed"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "Time is distance: three nanoseconds"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "Time is distance: atomic clocks"
+    },
+    {
+      "title": "The Global Positioning System (geodesy tutorial)",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_geodesy/geo09_gps.html",
+      "accessed": "2026-12-29",
+      "supports": "The fourth satellite: three plus one"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "The fourth satellite: cheap clocks"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "The fourth satellite: one more unknown"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "The fourth satellite, picture: a shared error"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "The fourth satellite: place and time"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "No one inventor: the same idea twice"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "Related link to MD000717: Sputnik led to Transit"
+    },
+    {
+      "title": "Was GPS invented at “Lonely Halls”?, by Richard Easton (2016)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3093/1",
+      "accessed": "2026-12-29",
+      "supports": "No one inventor: Timation, 1964"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "No one inventor: 621B, Air Force, 1960s"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "No one inventor, date: the merger"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "No one inventor: Parkinson"
+    },
+    {
+      "title": "Was GPS invented at “Lonely Halls”?, by Richard Easton (2016)",
+      "publisher": "The Space Review",
+      "url": "https://thespacereview.com/article/3093/1",
+      "accessed": "2026-12-29",
+      "supports": "No one inventor: the son’s case"
+    },
+    {
+      "title": "Why Your GPS Receiver Isn’t Bigger Than a Breadbox (profile of Bradford Parkinson, 2018)",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/why-your-gps-receiver-isnt-bigger-than-a-breadbox",
+      "accessed": "2026-12-29",
+      "supports": "No one inventor: Parkinson’s whole claim, in his own words"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "The switch: 38 microseconds"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "The switch: the doubters"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "The switch, picture: June 1977"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "The switch: the compromise"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "The switch: it could be undone"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "The switch: the result"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "The switch: the correction made"
+    },
+    {
+      "title": "Secret Clocks: The US Military, Einstein’s Relativity, and the Global Positioning System, by David Kaiser (Historical Studies in the Natural Sciences, 2026, PDF)",
+      "publisher": "Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+      "accessed": "2026-12-29",
+      "supports": "Eleven kilometers: the popular claim"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "Eleven kilometers: Misra’s answer"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "Eleven kilometers: the time would be wrong"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "Eleven kilometers: real orbits"
+    },
+    {
+      "title": "Inside the box: GPS and relativity, by Pratap Misra (2023; archived copy)",
+      "publisher": "GPS World, via Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.gpsworld.com/inside-the-box-gps-and-relativity/",
+      "accessed": "2026-12-29",
+      "supports": "Eleven kilometers: a correction for each"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000805.jpg",
+    "render": "original",
+    "description": "NTS-2, the first satellite of the GPS program, before its launch in June 1977: a drum of dark solar panels and gold foil, standing in a workshop.",
+    "creator": "U.S. Navy",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Navigation_Technology_Satellite_%E2%80%93_II.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Navigation_Technology_Satellite_%E2%80%93_II.jpg",
+    "license": "Public domain",
+    "credit": "U.S. Navy photo, c. 1977; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 1620 × 2649 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "d3774cbe23ab6c6561a562b486344ad1474da66d158fb92f32e827f5c21364a8",
+    "width": 1223,
+    "height": 2000,
+    "bytes": 820813
+  },
+  "drawing": {
+    "file": "MD000805-drawing.svg",
+    "description": "Four small clocks with satellite wings hang over the curve of the Earth. A dotted line runs down from each to one point on the ground. Label: I AM HERE, NOW. Schematic."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

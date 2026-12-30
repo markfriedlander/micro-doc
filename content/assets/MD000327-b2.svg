@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 14c10-3 26-3 36 0l-2 16c-10 2-22 2-32 0z"/>
+    <path d="M66 18c7 2 17 2 24 0" stroke-width="1"/>
+    <path d="M56 40c12-3 32-3 44 0l-3 26c-12 3-26 3-38 0z"/>
+    <path d="M62 46c9 2 23 2 32 0M62 56c9 2 23 2 32 0" stroke-width="1"/>
+    <path d="M52 78c14-3 38-3 52 0l-2 16c-16 3-32 3-48 0z"/>
+    <path d="M58 84c12 2 28 2 40 0" stroke-width="1"/>
+    <path d="M78 30v8M78 68v8M78 96v6" stroke-width="0.8" stroke-dasharray="1.5 2.5"/>
+    <path d="M78 104v10M58 126l20-12 20 12M78 114v12" stroke-width="1.2"/>
+    <path d="M126 86c12-3 30-3 42 0l-2 14c-12 3-26 3-38 0z"/>
+    <path d="M132 91c9 2 21 2 30 0" stroke-width="1"/>
+    <path d="M147 102v10M133 124l14-12 14 12" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="143" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THREE SHELLS</text>
+</svg>

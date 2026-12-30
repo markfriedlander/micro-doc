@@ -1,0 +1,234 @@
+{
+  "id": "MD000398",
+  "subject": {
+    "title": "Armenia",
+    "canon_ref": "canon.txt:1308"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": null
+  },
+  "format": 2,
+  "headline": "Armenia has more than 50,000 carved cross-stones.",
+  "turn": "Then the tradition broke off for nearly 200 years.",
+  "body": "Armenia, a former Soviet republic in the Caucasus mountains, adopted Christianity in 301, UNESCO notes. A national symbol is the khachkar: an upright stone slab carved with a cross that sprouts leaves like a tree. Of the more than 50,000 in Armenia, no two are alike.",
+  "story": [
+    {
+      "label": "Cross and tree",
+      "text": "A khachkar reaches about 1.5 metres. Its cross rests on a sun or a wheel of eternity, and its arms sprout leaves and blossoms: a version of the Tree of Life.\n\nThe cross usually faces west, the Smithsonian notes, so that worshippers regard it like a rising sun. Once blessed and anointed, one is believed to hold holy power."
+    },
+    {
+      "label": "No two alike",
+      "text": "Carvers shape local stone with chisels and hammers, then grind the carving smooth with fine sand.\n\nThe craft passes through families, or from master to apprentice, and UNESCO says it asks for two things at once: each region’s own style, and the carver’s improvisation. Among more than 50,000 khachkars in Armenia, each has its own pattern.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000398-b2.jpg",
+        "description": "Two weathered khachkars side by side against a church wall at Goshavank monastery, Armenia, each carved with a cross amid knotwork, each to its own design.",
+        "creator": "Pandukht (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Khachkars_in_Goshavank-5.JPG",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Khachkars_in_Goshavank-5.JPG",
+        "license": "CC0 1.0 (public domain dedication)",
+        "credit": "Pandukht, CC0, via Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "Downscaled from 4000 × 3000 to 2000 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "1cf0ce84ae00a7940b293c90e1adb7aad37f5cf036c63d0c4bc7f0545e645b07",
+        "width": 2000,
+        "height": 1500,
+        "bytes": 1249294
+      }
+    },
+    {
+      "label": "The long gap",
+      "text": "Khachkars first appear in the ninth century; their origins are still debated. The genre lasted until the late 1700s. Then, the Smithsonian notes, came a gap of nearly 200 years.\n\nIn 1965 a khachkar-inspired memorial rose at Echmiatsin, where UNESCO dates the cathedral to 301–303. In the early 1970s artists revived the art, working from books and albums of medieval stones."
+    },
+    {
+      "label": "A medieval teacher",
+      "text": "Medieval carvers usually followed a local school; today’s carvers mix several in one stone.\n\nRuben Ghazaryan spent a year at Noravank, a thirteenth-century monastery, teaching tourists to carve. There, the Smithsonian says, he found his teacher: Momik, the medieval master who made some of the monastery’s principal carvings."
+    }
+  ],
+  "closing": "How do you learn a craft from a master who died centuries before you were born?",
+  "related": [
+    {
+      "id": "MD000125",
+      "why": "Byzantium’s great domed church; UNESCO says Armenia’s domed cross plan spread to Byzantium and on to Europe."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Armenian cross-stones art. Symbolism and craftsmanship of Khachkars",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434",
+      "accessed": "2026-12-19",
+      "supports": "Headline, body and No two alike: more than 50,000, each with its own pattern, no two alike"
+    },
+    {
+      "title": "Armenian cross-stones art. Symbolism and craftsmanship of Khachkars",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434",
+      "accessed": "2026-12-19",
+      "supports": "Cross and tree: about 1.5 metres; cross resting on a sun or wheel of eternity"
+    },
+    {
+      "title": "Armenian cross-stones art. Symbolism and craftsmanship of Khachkars",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434",
+      "accessed": "2026-12-19",
+      "supports": "Cross and tree: blessed and anointed, believed to possess holy powers"
+    },
+    {
+      "title": "Armenian cross-stones art. Symbolism and craftsmanship of Khachkars",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434",
+      "accessed": "2026-12-19",
+      "supports": "No two alike: local stone, chisels and hammers, ground with fine sand"
+    },
+    {
+      "title": "Armenian cross-stones art. Symbolism and craftsmanship of Khachkars",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434",
+      "accessed": "2026-12-19",
+      "supports": "No two alike: passed through families or master to apprentice; regional distinctiveness and individual improvisation"
+    },
+    {
+      "title": "Cathedral and Churches of Echmiatsin and the Archaeological Site of Zvartnots",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1011/",
+      "accessed": "2026-12-19",
+      "supports": "Body: Christianity adopted in AD 301"
+    },
+    {
+      "title": "Cathedral and Churches of Echmiatsin and the Archaeological Site of Zvartnots",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1011/",
+      "accessed": "2026-12-19",
+      "supports": "The long gap: the cathedral at Echmiatsin built in 301–303"
+    },
+    {
+      "title": "Cathedral and Churches of Echmiatsin and the Archaeological Site of Zvartnots",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1011/",
+      "accessed": "2026-12-19",
+      "supports": "Related (Hagia Sophia): the domed cross plan spread to Byzantium and Europe"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "Body: a national symbol"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "Cross and tree: the cross faces west, regarded like a rising sun"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "Body and Cross and tree: sprouting and blooming motifs make it a version of the Tree of Life"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "The long gap: first appeared in the ninth century; origins debated"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "The long gap: the genre survived until the late eighteenth century"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "Turn and The long gap: nearly 200-year gap; 1965 memorial at Ejmiatzin; revival in the early 1970s from books and albums"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "A medieval teacher: medieval carvers followed a local school; modern carvers combine schools"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "A medieval teacher: Ghazaryan’s year at Noravank, a thirteenth-century monastery, teaching tourists to carve"
+    },
+    {
+      "title": "Khachkar (Armenia: Creativity at the Crossroads, 2018 Smithsonian Folklife Festival)",
+      "publisher": "Smithsonian Center for Folklife and Cultural Heritage",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar",
+      "accessed": "2026-12-19",
+      "supports": "A medieval teacher and closing: Momik, the medieval master, as his teacher"
+    },
+    {
+      "title": "The Heart And Soul Of Armenia Lives In A Slab Of Wood",
+      "publisher": "KPBS (NPR)",
+      "url": "https://www.kpbs.org/news/2018/07/14/the-heart-and-soul-of-armenia-lives-in-a-slab-of",
+      "accessed": "2026-12-19",
+      "supports": "Body: a former Soviet republic in the Caucasus mountains"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Khachkar: Armenian cross-stones (Smithsonian Folklife Festival)",
+      "url": "https://festival.si.edu/2018/armenia/handmade/khachkar"
+    },
+    {
+      "kind": "read",
+      "title": "Armenian cross-stones art (UNESCO Intangible Cultural Heritage)",
+      "url": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000398.jpg",
+    "render": "original",
+    "description": "A khachkar at Goshavank monastery, Armenia: a cross sprouting leaves above a carved rosette, the whole slab covered in lace-like stone. The Commons file records it as by Poghos, 1291.",
+    "creator": "Inna (Flickr), via Wikimedia Commons",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Khatchkar_at_Goshavank_Monastery_in_Armenia.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Khatchkar_at_Goshavank_Monastery_in_Armenia.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Inna, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 2497 × 3729 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "34b94b59b56abfc216d9dcebc2fc588cf1574b88c65d97d451e00e8b34947f30",
+    "width": 1339,
+    "height": 2000,
+    "bytes": 1217955
+  },
+  "drawing": {
+    "file": "MD000398-drawing.svg",
+    "description": "An upright stone slab with a cross at its centre whose arms end in curling sprouts, standing on a small wheel-like rosette; a low sun on the horizon beside it. Labelled KHACHKAR."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

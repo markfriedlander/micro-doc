@@ -1,0 +1,331 @@
+{
+  "id": "MD000742",
+  "subject": {
+    "title": "Microprocessor (Intel 4004, 1971)",
+    "canon_ref": "canon.txt:1234"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1971",
+    "kind": "published",
+    "start": 1971,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The first microprocessor sold was made for a calculator.",
+  "turn": "Then, the story goes, someone tried one on cows.",
+  "body": "In 1969 a Japanese calculator company, Busicom, places an order with Intel, a young maker of memory chips. It wants eight custom chips, or twelve (accounts differ), each with its own job to do. Ted Hoff, asked to look after the visiting engineers, thinks that’s too many.",
+  "story": [
+    {
+      "label": "Fewer chips",
+      "text": "Hoff has been using a small computer, and it’s simpler inside than this calculator. So why not build a simple computer, and let instructions kept in memory tell it to act like a calculator?\n\nWith Stan Mazor, he gets the set down to four chips. One, the 4004, does the computing. The visiting engineers prefer their own design. Their managers choose Hoff’s.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000742-b1.jpg",
+        "description": "A cream and dark blue desktop calculator with a paper-tape printer on top and rows of chunky keys, a few of them red.",
+        "creator": "Michael Holley (Swtpc6800)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Unicom_141P_Calculator_1.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Unicom_141P_Calculator_1.jpg",
+        "license": "Public domain",
+        "credit": "Busicom’s calculator, sold in the U.S. as the Unicom 141P. Michael Holley, via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Downscaled from 1897 × 1530 to 1400 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "603dab1197794c55dfa3c7f606be4e742b62258024562b0b413da5ca653ff10b",
+        "width": 1400,
+        "height": 1129,
+        "bytes": 256244
+      }
+    },
+    {
+      "label": "The bargain",
+      "text": "Federico Faggin, helped by Busicom’s Masatoshi Shima, turns the plan into working chips. Faggin puts his initials on the edge of the 4004.\n\nOnly Busicom may have it. But calculator prices are falling, and in 1971 Busicom asks to pay less. In return, Intel may sell the chips for anything but calculators. Hoff said both men had urged this. Faggin said that he had, and that Hoff was against it."
+    },
+    {
+      "label": "Cows",
+      "text": "In November 1971 Intel advertises the 4004. The same chip can do a new job if you give it new instructions. Gas stations want it to keep track of fuel.\n\nThe wildest use Hoff remembered: somebody “supposedly put microprocessors on cows,” to note each trip to the salt lick and the water, and compare that with the milk."
+    }
+  ],
+  "closing": "What was made for one job and turned out to be good for many?",
+  "related": [
+    {
+      "id": "MD000698",
+      "why": "A computer that took days to set up for each new question."
+    },
+    {
+      "id": "MD000649",
+      "why": "A machine that would take its instructions from cards, conceived in 1834."
+    },
+    {
+      "id": "MD000298",
+      "why": "A computer built for one trip: to the Moon."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The 4004 and the people behind it (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor"
+    },
+    {
+      "kind": "read",
+      "title": "Hoff and Mazor remember, cows included (PDF)",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/08/102657974-05-01-acc.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Chip Hall of Fame: Intel 4004 Microprocessor, by Stephen Cass",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor",
+      "accessed": "2026-12-28",
+      "supports": "Headline: the first microprocessor"
+    },
+    {
+      "title": "Intel’s Microprocessor",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/story/285",
+      "accessed": "2026-12-28",
+      "supports": "Headline: the first sold commercially"
+    },
+    {
+      "title": "The Intel 4004",
+      "publisher": "Intel, Virtual Vault",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: the order, 1969; twelve chips"
+    },
+    {
+      "title": "Chip Hall of Fame: Intel 4004 Microprocessor, by Stephen Cass",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor",
+      "accessed": "2026-12-28",
+      "supports": "Body: eight chips, in another account"
+    },
+    {
+      "title": "The Intel 4004",
+      "publisher": "Intel, Virtual Vault",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: a young memory company"
+    },
+    {
+      "title": "Oral History Panel: Ted Hoff and Stan Mazor on the Intel 4004 (2006)",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/08/102657974-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: as many as twelve, in Hoff’s memory"
+    },
+    {
+      "title": "How Ted Hoff Invented the First Microprocessor, by Tekla S. Perry",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ted-hoff/particle-4",
+      "accessed": "2026-12-28",
+      "supports": "Body: each chip its own job"
+    },
+    {
+      "title": "How Ted Hoff Invented the First Microprocessor, by Tekla S. Perry",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ted-hoff/particle-4",
+      "accessed": "2026-12-28",
+      "supports": "Body: Hoff asked to look after the engineers"
+    },
+    {
+      "title": "How Ted Hoff Invented the First Microprocessor, by Tekla S. Perry",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ted-hoff/particle-4",
+      "accessed": "2026-12-28",
+      "supports": "Fewer chips: the small computer was simpler"
+    },
+    {
+      "title": "The Intel 4004 Microprocessor: What Constituted Invention?, by William Aspray (IEEE Annals of the History of Computing, 1997)",
+      "publisher": "Computer History Museum archive",
+      "url": "https://archive.computerhistory.org/resources/access/text/2017/03/102770826-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Fewer chips: a computer that acts like a calculator"
+    },
+    {
+      "title": "The Intel 4004 Microprocessor: What Constituted Invention?, by William Aspray (IEEE Annals of the History of Computing, 1997)",
+      "publisher": "Computer History Museum archive",
+      "url": "https://archive.computerhistory.org/resources/access/text/2017/03/102770826-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Fewer chips: instructions in memory"
+    },
+    {
+      "title": "Intel’s Microprocessor",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/story/285",
+      "accessed": "2026-12-28",
+      "supports": "Fewer chips: four chips"
+    },
+    {
+      "title": "Chip Hall of Fame: Intel 4004 Microprocessor, by Stephen Cass",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor",
+      "accessed": "2026-12-28",
+      "supports": "Fewer chips: with Mazor"
+    },
+    {
+      "title": "How Ted Hoff Invented the First Microprocessor, by Tekla S. Perry",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ted-hoff/particle-4",
+      "accessed": "2026-12-28",
+      "supports": "Fewer chips: the engineers preferred their own"
+    },
+    {
+      "title": "How Ted Hoff Invented the First Microprocessor, by Tekla S. Perry",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ted-hoff/particle-4",
+      "accessed": "2026-12-28",
+      "supports": "Fewer chips: the managers chose Hoff’s"
+    },
+    {
+      "title": "1971: Microprocessor Integrates CPU Function onto a Single Chip",
+      "publisher": "Computer History Museum, The Silicon Engine",
+      "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: Faggin and Shima"
+    },
+    {
+      "title": "Chip Hall of Fame: Intel 4004 Microprocessor, by Stephen Cass",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: the initials"
+    },
+    {
+      "title": "Chip Hall of Fame: Intel 4004 Microprocessor, by Stephen Cass",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: exclusive to Busicom"
+    },
+    {
+      "title": "The Intel 4004 Microprocessor: What Constituted Invention?, by William Aspray (IEEE Annals of the History of Computing, 1997)",
+      "publisher": "Computer History Museum archive",
+      "url": "https://archive.computerhistory.org/resources/access/text/2017/03/102770826-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: falling prices"
+    },
+    {
+      "title": "The Intel 4004 Microprocessor: What Constituted Invention?, by William Aspray (IEEE Annals of the History of Computing, 1997)",
+      "publisher": "Computer History Museum archive",
+      "url": "https://archive.computerhistory.org/resources/access/text/2017/03/102770826-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: Busicom asks, 1971"
+    },
+    {
+      "title": "The Intel 4004 Microprocessor: What Constituted Invention?, by William Aspray (IEEE Annals of the History of Computing, 1997)",
+      "publisher": "Computer History Museum archive",
+      "url": "https://archive.computerhistory.org/resources/access/text/2017/03/102770826-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: Faggin says he urged it"
+    },
+    {
+      "title": "The Intel 4004 Microprocessor: What Constituted Invention?, by William Aspray (IEEE Annals of the History of Computing, 1997)",
+      "publisher": "Computer History Museum archive",
+      "url": "https://archive.computerhistory.org/resources/access/text/2017/03/102770826-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: Faggin says Hoff was against it"
+    },
+    {
+      "title": "Oral History Panel: Ted Hoff and Stan Mazor on the Intel 4004 (2006)",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/08/102657974-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: Hoff on what they asked for"
+    },
+    {
+      "title": "Oral History Panel: Ted Hoff and Stan Mazor on the Intel 4004 (2006)",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/08/102657974-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: Hoff says both men urged it"
+    },
+    {
+      "title": "Chip Hall of Fame: Intel 4004 Microprocessor, by Stephen Cass",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor",
+      "accessed": "2026-12-28",
+      "supports": "The bargain, Cows: agreed, and advertised in November 1971"
+    },
+    {
+      "title": "Chip Hall of Fame: Intel 4004 Microprocessor, by Stephen Cass",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor",
+      "accessed": "2026-12-28",
+      "supports": "The bargain: a lower price in return for sales outside calculators"
+    },
+    {
+      "title": "The Intel 4004",
+      "publisher": "Intel, Virtual Vault",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html",
+      "accessed": "2026-12-28",
+      "supports": "Cows: new instructions, not a new chip"
+    },
+    {
+      "title": "Oral History Panel: Ted Hoff and Stan Mazor on the Intel 4004 (2006)",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/08/102657974-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Cows: gas stations"
+    },
+    {
+      "title": "Oral History Panel: Ted Hoff and Stan Mazor on the Intel 4004 (2006)",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/08/102657974-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Turn, Cows: the wildest one"
+    },
+    {
+      "title": "Oral History Panel: Ted Hoff and Stan Mazor on the Intel 4004 (2006)",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/08/102657974-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Cows: salt, water"
+    },
+    {
+      "title": "Oral History Panel: Ted Hoff and Stan Mazor on the Intel 4004 (2006)",
+      "publisher": "Computer History Museum",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/08/102657974-05-01-acc.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Cows: milk"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000742.jpg",
+    "render": "original",
+    "description": "The layout plan of the Intel 4004, greatly enlarged: a dense rectangle of green, black and red lines and blocks, like a city seen from above, with “4004” down one side and “Intel 71” in a corner.",
+    "creator": "Wolfgang Stief; cropped and edited by Pittigrilli",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Chip_layout_from_the_development_phase_of_the_Intel_4004_from_1971,_the_first_microprocessor_of_the_world_(cropped_and_edited_image).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Chip_layout_from_the_development_phase_of_the_Intel_4004_from_1971%2C_the_first_microprocessor_of_the_world_%28cropped_and_edited_image%29.jpg",
+    "license": "CC0",
+    "credit": "Wolfgang Stief, edited by Pittigrilli (CC0), via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 2782 × 2071 to 2000 px on the long edge with sips. No further crop.",
+    "restrictions": null,
+    "sha256": "b9c86e31c41efe7be7d240e39299c52a77d4bb891a6bf34ca0c257cdc9b275b0",
+    "width": 2000,
+    "height": 1489,
+    "bytes": 1106494
+  },
+  "drawing": {
+    "file": "MD000742-drawing.svg",
+    "description": "A sixteen-legged chip marked 4004, with dotted lines running down to a calculator, a gas pump and the face of a cow. Schematic."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": null
+}

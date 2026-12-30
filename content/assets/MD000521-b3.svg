@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -10)">
+    <path d="M12 98h176"/>
+    <path d="M18 98c-2-6 2-9 5-8 2-3 6-3 8 0 4-1 6 4 4 8"/>
+    <path d="M42 98c-2-8 2-11 6-10 3-3 7-2 9 1 4 0 5 5 3 9"/>
+    <path d="M66 98c-2-9 3-13 9-13s11 4 9 13"/>
+    <path d="M90 98c-2-11 3-15 10-15s12 4 10 15"/>
+    <path d="M114 98c-2-13 3-17 11-17s13 4 11 17"/>
+    <path d="M140 98c-2-15 3-19 11-19s13 4 11 19"/>
+    <path d="M166 98c-2-17 3-21 11-21s13 4 11 21"/>
+    <path d="M22 95l4-3M28 96l4-3M24 91l3 5M46 94l5-3M52 95l4-4M70 92h4M79 94h2" stroke-width="1"/>
+    <path d="M119 88h0M126 86h0M131 90h0M122 93h0M128 94h0" stroke-width="2"/>
+    <path d="M146 84l4 5M152 83l4 5M172 82l4 5M178 81l4 5" stroke-width="1"/>
+    <path d="M174 70c-3-4 3-6 0-10M181 70c-3-4 3-6 0-10" stroke-width="1"/>
+    <path d="M27 108v7M51 108v7M75 108v7M100 108v7M125 108v7M151 108v7M177 108v7"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE A DAY</text>
+</svg>

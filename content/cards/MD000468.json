@@ -1,0 +1,383 @@
+{
+  "id": "MD000468",
+  "subject": {
+    "title": "English Civil War (1642–1651)",
+    "canon_ref": "canon.txt:999"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1642–51",
+    "kind": "event",
+    "start": 1642,
+    "end": 1651,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Westminster Hall, 1649. The prisoner is the king.",
+  "turn": "Who stands above a king: God, or the people?",
+  "body": "The English Civil War, 1642–51, was at root a dispute between Crown and Parliament over how England, Scotland and Ireland should be governed. It led to something unprecedented: Charles I became the only reigning English monarch tried and executed for treason, beheaded on 30 January 1649.",
+  "story": [
+    {
+      "label": "Birds flown",
+      "text": "4 January 1642. Charles walks into the House of Commons with an armed guard to arrest five members himself. They have gone. The Speaker, William Lenthall, will not say where: he has “neither eyes to see nor tongue to speak” but as the House directs.\n\n“I see the birds have flown,” says the king. Within months, armies loyal to king and Parliament were fighting."
+    },
+    {
+      "label": "By what power?",
+      "text": "Seven years on, the king is defeated and on trial. A Commons purged by soldiers has set up a High Court of Justice, over the Lords’ objection. Westminster Hall, 20 January 1649: the doors are open to all.\n\nCharles keeps his hat on. “I would know by what power I am called hither,” he says. His trust is from God, by lawful descent. He will not plead."
+    },
+    {
+      "label": "Above the law",
+      "text": "The full answer came on the last day, 27 January. The law is your superior, the court’s president told Charles, and above the law stands its author: “the People of England.” A king, he said, is “but an Officer in trust.”\n\nThen the court sentenced Charles Stuart, “as a Tyrant, Traitor, Murderer, and a public Enemy,” to be put to death."
+    },
+    {
+      "label": "Two shirts",
+      "text": "30 January 1649, a bitter morning. By one account Charles asks for two shirts: if he shook, “some observers may imagine” it was fear.\n\nHe walks through the Banqueting House, under the Rubens ceiling he had commissioned to glorify his father, onto a scaffold hung with black. The axe falls in one blow. Philip Henry, 17, in the crowd, remembered a groan such “as I never heard before.”"
+    },
+    {
+      "label": "Back again",
+      "text": "England became a Commonwealth, without king or Lords. It did not last: in 1660 Parliament invited the dead king’s son home as Charles II.\n\nThe surviving signers of the death warrant were called to account; most fled abroad or gave themselves up. Royalists dug up Oliver Cromwell’s corpse and hanged it at Tyburn. Every 30 January, a service at the Banqueting House remembers the executed king."
+    }
+  ],
+  "closing": "If the people stand above a king, who decides who speaks for them?",
+  "related": [
+    {
+      "id": "MD000368",
+      "why": "Hobbes lived through this war and published Leviathan in 1651: almost any sovereign, he argued, beats civil war."
+    },
+    {
+      "id": "MD000220",
+      "why": "An older form of the same question: whether an English king must answer to a written rule."
+    },
+    {
+      "id": "MD000236",
+      "why": "A later thinker, Locke, asked the same question in theory: where does a ruler’s authority come from?"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The trial of Charles I, 1649: the record of the first day and the sentence (Hanover College)",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html"
+    },
+    {
+      "kind": "read",
+      "title": "Why was King Charles I executed? (Royal Museums Greenwich, archived)",
+      "url": "https://web.archive.org/web/20250414155855/https://www.rmg.co.uk/stories/topics/why-was-king-charles-i-executed"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "British Civil Wars",
+      "publisher": "National Army Museum",
+      "url": "https://www.nam.ac.uk/explore/british-civil-wars",
+      "accessed": "2026-12-19",
+      "supports": "Body and date: 1642–51; primarily disputes between Crown and Parliament over how England, Scotland and Ireland should be governed"
+    },
+    {
+      "title": "British Civil Wars",
+      "publisher": "National Army Museum",
+      "url": "https://www.nam.ac.uk/explore/british-civil-wars",
+      "accessed": "2026-12-19",
+      "supports": "Date: the last campaign ended at Worcester in 1651"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the only reigning English monarch tried and executed for treason"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Body: executed on 30 January 1649 outside the Banqueting House"
+    },
+    {
+      "title": "Why was King Charles I executed? (archived)",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://web.archive.org/web/20250414155855/https://www.rmg.co.uk/stories/topics/why-was-king-charles-i-executed",
+      "accessed": "2026-12-19",
+      "supports": "Body: the execution was unprecedented"
+    },
+    {
+      "title": "The breakdown",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/the-breakdown/",
+      "accessed": "2026-12-19",
+      "supports": "Birds flown: 4 January 1642, the king entered the Commons with an armed guard to arrest the MPs himself"
+    },
+    {
+      "title": "British Civil Wars",
+      "publisher": "National Army Museum",
+      "url": "https://www.nam.ac.uk/explore/british-civil-wars",
+      "accessed": "2026-12-19",
+      "supports": "Birds flown: five members; armies fought in the months that followed"
+    },
+    {
+      "title": "The breakdown",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/the-breakdown/",
+      "accessed": "2026-12-19",
+      "supports": "Birds flown: Lenthall's reply"
+    },
+    {
+      "title": "The breakdown",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/the-breakdown/",
+      "accessed": "2026-12-19",
+      "supports": "Birds flown: 'I see the birds have flown'"
+    },
+    {
+      "title": "British Civil Wars",
+      "publisher": "National Army Museum",
+      "url": "https://www.nam.ac.uk/explore/british-civil-wars",
+      "accessed": "2026-12-19",
+      "supports": "Birds flown: within months, armies loyal to king and Parliament fought"
+    },
+    {
+      "title": "Why was King Charles I executed? (archived)",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://web.archive.org/web/20250414155855/https://www.rmg.co.uk/stories/topics/why-was-king-charles-i-executed",
+      "accessed": "2026-12-19",
+      "supports": "By what power?: defeated, imprisoned, tried on 20 January 1649 at Westminster Hall"
+    },
+    {
+      "title": "Pride's Purge",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/prides-purge/",
+      "accessed": "2026-12-19",
+      "supports": "By what power?: soldiers purged the Commons"
+    },
+    {
+      "title": "Pride's Purge",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/prides-purge/",
+      "accessed": "2026-12-19",
+      "supports": "By what power?: the Rump set up the court, ignoring the Lords' vote"
+    },
+    {
+      "title": "The Trial of Charles I, 1649 (from the contemporary record)",
+      "publisher": "Hanover College History Department",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html",
+      "accessed": "2026-12-19",
+      "supports": "By what power?: the great gate opened to all (the record dates it 20 January 1648, Old Style)"
+    },
+    {
+      "title": "The Trial of Charles I, 1649 (from the contemporary record)",
+      "publisher": "Hanover College History Department",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html",
+      "accessed": "2026-12-19",
+      "supports": "By what power?: he kept his hat on"
+    },
+    {
+      "title": "The Trial of Charles I, 1649 (from the contemporary record)",
+      "publisher": "Hanover College History Department",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html",
+      "accessed": "2026-12-19",
+      "supports": "Turn and By what power?: the king's question"
+    },
+    {
+      "title": "The Trial of Charles I, 1649 (from the contemporary record)",
+      "publisher": "Hanover College History Department",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html",
+      "accessed": "2026-12-19",
+      "supports": "Turn and By what power?: a trust from God, by lawful descent"
+    },
+    {
+      "title": "Pride's Purge",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/prides-purge/",
+      "accessed": "2026-12-19",
+      "supports": "By what power?: he disputed the court's authority and refused to plead"
+    },
+    {
+      "title": "The Trial of Charles I, 1649 (from the contemporary record)",
+      "publisher": "Hanover College History Department",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html",
+      "accessed": "2026-12-19",
+      "supports": "Above the law: the Lord President: the law is your superior"
+    },
+    {
+      "title": "The Trial of Charles I, 1649 (from the contemporary record)",
+      "publisher": "Hanover College History Department",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html",
+      "accessed": "2026-12-19",
+      "supports": "Turn and Above the law: above the law, its author, the People of England"
+    },
+    {
+      "title": "The Trial of Charles I, 1649 (from the contemporary record)",
+      "publisher": "Hanover College History Department",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html",
+      "accessed": "2026-12-19",
+      "supports": "Above the law: 'but an Officer in trust'"
+    },
+    {
+      "title": "The Trial of Charles I, 1649 (from the contemporary record)",
+      "publisher": "Hanover College History Department",
+      "url": "https://history.hanover.edu/courses/excerpts/212trial.html",
+      "accessed": "2026-12-19",
+      "supports": "Above the law: the sentence"
+    },
+    {
+      "title": "Why was King Charles I executed? (archived)",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://web.archive.org/web/20250414155855/https://www.rmg.co.uk/stories/topics/why-was-king-charles-i-executed",
+      "accessed": "2026-12-19",
+      "supports": "Two shirts: he requested two shirts against shaking that might be taken for fear (HRP says a thicker shirt; Parliament says 'allegedly' two)"
+    },
+    {
+      "title": "Why was King Charles I executed? (archived)",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://web.archive.org/web/20250414155855/https://www.rmg.co.uk/stories/topics/why-was-king-charles-i-executed",
+      "accessed": "2026-12-19",
+      "supports": "Two shirts: through the Banqueting House, under Rubens's ceiling glorifying his father"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Two shirts: he had commissioned the ceiling from Rubens"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Two shirts: the scaffold hung with black cloth; bitter weather"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Two shirts: bitter weather"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Two shirts: one blow"
+    },
+    {
+      "title": "Pride's Purge",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/prides-purge/",
+      "accessed": "2026-12-19",
+      "supports": "Back again: monarchy and Lords abolished; a Commonwealth without King or Lords"
+    },
+    {
+      "title": "Civil War and Restoration: overview",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/",
+      "accessed": "2026-12-19",
+      "supports": "Back again: the republic did not last; monarchy restored in 1660"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Back again: Parliament invited the late king's son to return"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Back again: surviving signers called to account; most fled"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Back again: Cromwell's corpse hanged at Tyburn"
+    },
+    {
+      "title": "Charles I: Execution of an English King in 1649 (archived)",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://web.archive.org/web/20261115142959/https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/",
+      "accessed": "2026-12-19",
+      "supports": "Back again: the annual service on 30 January"
+    },
+    {
+      "title": "State Trials, Political and Social, Vol. 1, ed. H. L. Stephen",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/27515/27515-h/27515-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Above the law: the president's address belongs to the sitting of Saturday 27 January"
+    },
+    {
+      "title": "State Trials, Political and Social, Vol. 1, ed. H. L. Stephen",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/27515/27515-h/27515-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Above the law: the same passage, in the record of 27 January"
+    },
+    {
+      "title": "Diaries and Letters of Philip Henry, M.A., of Broad Oak, Flintshire (1882)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/diariesandlette00henrgoog/diariesandlette00henrgoog_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Two shirts: Philip Henry stood in the crowd"
+    },
+    {
+      "title": "Diaries and Letters of Philip Henry, M.A., of Broad Oak, Flintshire (1882)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/diariesandlette00henrgoog/diariesandlette00henrgoog_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Two shirts: the groan"
+    },
+    {
+      "title": "Diaries and Letters of Philip Henry, M.A., of Broad Oak, Flintshire (1882)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/diariesandlette00henrgoog/diariesandlette00henrgoog_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Two shirts: born 24 August 1631, so 17 on 30 January 1649"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000468.jpg",
+    "render": "original",
+    "description": "Edward Bower’s portrait of Charles I at his trial: the king seated in a red chair, dressed in black with the Garter star, his tall hat still on.",
+    "creator": "Edward Bower (d. 1667)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Edward_Bower_(d._1667)_-_Charles_I_(1600-1649)_at_his_Trial_-_RCIN_405913_-_Royal_Collection.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Edward_Bower_%28d._1667%29_-_Charles_I_%281600-1649%29_at_his_Trial_-_RCIN_405913_-_Royal_Collection.jpg",
+    "license": "Public domain (PD-Art, PD-old-auto-expired: the painter died in 1667)",
+    "credit": "Edward Bower, Charles I at his Trial, Royal Collection (RCIN 405913), public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None: the Commons original at its own size, 1246 × 1650.",
+    "restrictions": null,
+    "sha256": "b60fe8b16c4228e225c42000dba1619a3d75959408cca03701f70f51c322644e",
+    "width": 1246,
+    "height": 1650,
+    "bytes": 1941155
+  },
+  "drawing": {
+    "file": "MD000468-drawing.svg",
+    "description": "A balance with a crown in one pan and a row of small people in the other, tipped toward the people."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

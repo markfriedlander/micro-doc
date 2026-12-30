@@ -1,0 +1,417 @@
+{
+  "id": "MD000026",
+  "subject": {
+    "title": "Mindset",
+    "canon_ref": "canon.txt:293 Mindset — Carol S. Dweck"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": {
+    "display": "2006",
+    "kind": "published",
+    "start": 2006,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Stuck on a hard problem, a boy said: “I love a challenge.”",
+  "turn": "Can believing you can improve help you improve?",
+  "body": "In *Mindset* (2006), Carol Dweck contrasts a fixed mindset, which treats ability as set, with a growth mindset, which treats it as something you can develop. Large studies since find small effects at best, perhaps mainly for struggling students. Her own advice: when stuck, try new strategies.",
+  "story": [
+    {
+      "label": "I love a challenge",
+      "text": "The University of Illinois. Carol Dweck, an assistant professor, and her graduate student Carol Diener ask children to think out loud as they work through problems, some too hard for them.\n\nThe surprise: some of the children who tried hardest didn’t think they were failing at all. One boy met his first stumper by pulling up his chair, rubbing his hands together and announcing, “I love a challenge.”"
+    },
+    {
+      "label": "Two beliefs",
+      "text": "Why did some children want to look smart, and others to get smarter? On a sabbatical at Harvard, Dweck and the doctoral student Mary Bandura saw that “ability” meant different things to the two groups.\n\nIf ability is fixed from birth, each task is a challenge to your self-image. If it can be developed, each mistake is a chance to learn. Dweck later called these the fixed and growth mindsets."
+    },
+    {
+      "label": "The praise study",
+      "text": "In 1998, Mueller and Dweck praised fifth graders on a task: some for their intelligence, others for their effort. Then came failure.\n\nThe children praised for intelligence persisted less, enjoyed the task less and did worse. And 40 percent of them overstated their scores to their peers. “We took ordinary children and made them into liars,” Dweck said."
+    },
+    {
+      "label": "The national test",
+      "text": "In 2019, David Yeager and colleagues randomly assigned 12,490 ninth graders in 65 US public schools to an online lesson of under an hour, teaching that abilities can be developed, or to a comparison.\n\nLower-achieving students who got it ended the year with core-course grades 0.10 points higher. Small, but the authors set that effect (0.11 standardized) beside costly school programmes, whose median was 0.03."
+    },
+    {
+      "label": "Retested",
+      "text": "Did the praise study hold up? In 2019, Li and Bates ran a close replication with 9-to-13-year-olds in China, part of a series of studies with 624 children.\n\nOne post-failure test score shifted, just reaching significance. None of the eight motivation and attribution measures did. Two further studies found no effect, and two others did not support the predicted link between growth mindset and better grades across a school semester."
+    },
+    {
+      "label": "The reviews",
+      "text": "The big reviews find little. Two 2018 meta-analyses found weak overall effects, with a possible benefit for students with low socioeconomic status or at academic risk.\n\nIn 2023, Macnamara and Burgoyne found a small overall effect that was nonsignificant after correcting for publication bias, and no significant effect in the six highest-quality studies. A rival 2023 review, by Burnette and colleagues, found small gains for targeted groups with high-fidelity delivery.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000026-b6.svg",
+        "description": "Macnamara and Burgoyne’s three estimates (2023), drawn to scale on one axis: all 63 studies, d = 0.05 [0.02, 0.09], unadjusted for publication bias (nonsignificant once corrected); studies where mindsets shifted, d = 0.04 [−0.01, 0.10]; the six highest-quality studies, d = 0.02 [−0.06, 0.10]. A vertical line marks zero effect; the lower two intervals cross it."
+      }
+    },
+    {
+      "label": "Try it",
+      "text": "In 2015 Dweck herself warned of a “false growth mindset”: praising children’s effort while they aren’t learning. Effort, she wrote, is a means to learning.\n\nSo her advice when stuck: try a new strategy or ask someone for input, rather than only pushing harder. When you praise, name the process. It is advice, not a proven fix: some estimates in the research are compatible with no effect at all."
+    }
+  ],
+  "meaning": "Perhaps a little, and mainly for some students: changing the belief has shown small effects at best on grades. What remains is advice to try, from Dweck and Diener: treat a failure as information, and change the strategy, not just the effort.",
+  "closing": "What could you try differently on the next attempt?",
+  "related": [
+    {
+      "id": "MD000085",
+      "why": "Effort-based theories of success, and their contested evidence"
+    },
+    {
+      "id": "MD000183",
+      "why": "Ericsson’s case for practice with a precise aim and feedback: another account of how ability is built."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Dweck’s research began (Stanford Magazine)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect"
+    },
+    {
+      "kind": "read",
+      "title": "Dweck on the “false growth mindset” (Education Week, 2015)",
+      "url": "https://www.edweek.org/leadership/opinion-carol-dweck-revisits-the-growth-mindset/2015/09"
+    },
+    {
+      "kind": "read",
+      "title": "The skeptical review: Macnamara and Burgoyne (2023)",
+      "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2020/06/26110416/Macnamara-Burgoyne-2023.pdf#page=1"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "Headline and I love a challenge: the boy, his chair and 'I love a challenge'"
+    },
+    {
+      "title": "Mindset",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/",
+      "accessed": "2026-12-17",
+      "supports": "Body: fixed versus growth mindset"
+    },
+    {
+      "title": "Do Growth Mindset Interventions Impact Students’ Academic Achievement? (Macnamara & Burgoyne 2023)",
+      "publisher": "Psychological Bulletin / Case Western Reserve University",
+      "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2020/06/26110416/Macnamara-Burgoyne-2023.pdf#page=1",
+      "accessed": "2026-12-17",
+      "supports": "Date: Mindset, first edition, 2006"
+    },
+    {
+      "title": "To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses (Sisk et al. 2018), abstract",
+      "publisher": "Psychological Science, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22To%20What%20Extent%20and%20Under%20Which%20Circumstances%20Are%20Growth%20Mind-Sets%20Important%20to%20Academic%20Achievement%22&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "Body and The reviews: overall effects weak; low-SES or at-risk students might benefit"
+    },
+    {
+      "title": "Carol Dweck Revisits the 'Growth Mindset' (Opinion)",
+      "publisher": "Education Week",
+      "url": "https://www.edweek.org/leadership/opinion-carol-dweck-revisits-the-growth-mindset/2015/09",
+      "accessed": "2026-12-17",
+      "supports": "Body and Try it: try new strategies and seek input when stuck"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "I love a challenge: at Illinois, with graduate student Carol Diener, children thinking out loud on tasks some too difficult"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "I love a challenge: some who tried hard didn't think they were failing"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "I love a challenge and meaning: failure is information (Diener’s words)"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "Two beliefs: at Harvard with Mary Bandura"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "Two beliefs: 'ability' means different things to the two groups"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "Two beliefs: each task a challenge to their self-image"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "Two beliefs: each mistake a chance to learn"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "Two beliefs: fixed from birth versus can be developed"
+    },
+    {
+      "title": "Praise for intelligence can undermine children's motivation and performance (Mueller & Dweck 1998), abstract",
+      "publisher": "Journal of Personality and Social Psychology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:9686450&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "The praise study: praise for intelligence versus effort; fifth graders"
+    },
+    {
+      "title": "Praise for intelligence can undermine children's motivation and performance (Mueller & Dweck 1998), abstract",
+      "publisher": "Journal of Personality and Social Psychology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:9686450&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "The praise study: after failure, less persistence, enjoyment, worse performance"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "The praise study: 40 percent overstated their scores to peers"
+    },
+    {
+      "title": "The Effort Effect",
+      "publisher": "Stanford Magazine (Marina Krakovsky)",
+      "url": "https://stanfordmag.org/contents/the-effort-effect",
+      "accessed": "2026-12-17",
+      "supports": "The praise study: 'made them into liars'"
+    },
+    {
+      "title": "A national experiment reveals where a growth mindset improves achievement (Yeager et al. 2019)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "accessed": "2026-12-17",
+      "supports": "The national test: less than an hour, online"
+    },
+    {
+      "title": "A national experiment reveals where a growth mindset improves achievement (Yeager et al. 2019)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "accessed": "2026-12-17",
+      "supports": "The national test: 65 schools, 12,490 ninth-graders"
+    },
+    {
+      "title": "A national experiment reveals where a growth mindset improves achievement (Yeager et al. 2019)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "accessed": "2026-12-17",
+      "supports": "The national test: 0.10 grade points for lower achievers"
+    },
+    {
+      "title": "A national experiment reveals where a growth mindset improves achievement (Yeager et al. 2019)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "accessed": "2026-12-17",
+      "supports": "The national test: costly i3 programmes, median effect 0.03 s.d."
+    },
+    {
+      "title": "A national experiment reveals where a growth mindset improves achievement (Yeager et al. 2019)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "accessed": "2026-12-17",
+      "supports": "The national test: i3 programmes cost thousands per student"
+    },
+    {
+      "title": "A national experiment reveals where a growth mindset improves achievement (Yeager et al. 2019)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "accessed": "2026-12-17",
+      "supports": "The national test: relative to comparable students in the control condition"
+    },
+    {
+      "title": "A national experiment reveals where a growth mindset improves achievement (Yeager et al. 2019)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "accessed": "2026-12-17",
+      "supports": "The national test: effect size 0.11 for the targeted group"
+    },
+    {
+      "title": "A national experiment reveals where a growth mindset improves achievement (Yeager et al. 2019)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "accessed": "2026-12-17",
+      "supports": "The national test: David Yeager"
+    },
+    {
+      "title": "Testing the role of growth mindset on response to setbacks, educational attainment, and cognitive ability (Li & Bates 2019), abstract",
+      "publisher": "Journal of Experimental Psychology: General, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Testing%20the%20role%20of%20growth%20mindset%20on%20response%20to%20setbacks%22&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "Retested: 9-13-year-old Chinese children, n = 624"
+    },
+    {
+      "title": "Testing the role of growth mindset on response to setbacks, educational attainment, and cognitive ability (Li & Bates 2019), abstract",
+      "publisher": "Journal of Experimental Psychology: General, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Testing%20the%20role%20of%20growth%20mindset%20on%20response%20to%20setbacks%22&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "Retested: Study 1 closely replicated Mueller and Dweck"
+    },
+    {
+      "title": "Testing the role of growth mindset on response to setbacks, educational attainment, and cognitive ability (Li & Bates 2019), abstract",
+      "publisher": "Journal of Experimental Psychology: General, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Testing%20the%20role%20of%20growth%20mindset%20on%20response%20to%20setbacks%22&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "Retested: one test score, none of the 8 motivation and attribution measures"
+    },
+    {
+      "title": "Testing the role of growth mindset on response to setbacks, educational attainment, and cognitive ability (Li & Bates 2019), abstract",
+      "publisher": "Journal of Experimental Psychology: General, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Testing%20the%20role%20of%20growth%20mindset%20on%20response%20to%20setbacks%22&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "Retested: no effect in Studies 2 and 3"
+    },
+    {
+      "title": "Testing the role of growth mindset on response to setbacks, educational attainment, and cognitive ability (Li & Bates 2019), abstract",
+      "publisher": "Journal of Experimental Psychology: General, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Testing%20the%20role%20of%20growth%20mindset%20on%20response%20to%20setbacks%22&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "Retested: mindsets not associated with grades across a semester"
+    },
+    {
+      "title": "To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses (Sisk et al. 2018), abstract",
+      "publisher": "Psychological Science, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22To%20What%20Extent%20and%20Under%20Which%20Circumstances%20Are%20Growth%20Mind-Sets%20Important%20to%20Academic%20Achievement%22&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "The reviews: 2018, two meta-analyses"
+    },
+    {
+      "title": "Do Growth Mindset Interventions Impact Students’ Academic Achievement? (Macnamara & Burgoyne 2023)",
+      "publisher": "Psychological Bulletin / Case Western Reserve University",
+      "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2020/06/26110416/Macnamara-Burgoyne-2023.pdf#page=1",
+      "accessed": "2026-12-17",
+      "supports": "The reviews and picture: highest-quality evidence nonsignificant"
+    },
+    {
+      "title": "Do Growth Mindset Interventions Impact Students’ Academic Achievement? (Macnamara & Burgoyne 2023)",
+      "publisher": "Psychological Bulletin / Case Western Reserve University",
+      "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2020/06/26110416/Macnamara-Burgoyne-2023.pdf#page=1",
+      "accessed": "2026-12-17",
+      "supports": "The reviews: authors with a financial incentive published larger effects"
+    },
+    {
+      "title": "Do Growth Mindset Interventions Impact Students’ Academic Achievement? (Macnamara & Burgoyne 2023)",
+      "publisher": "Psychological Bulletin / Case Western Reserve University",
+      "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2020/06/26110416/Macnamara-Burgoyne-2023.pdf#page=1",
+      "accessed": "2026-12-17",
+      "supports": "Picture: all studies, small effect, nonsignificant after correcting for publication bias"
+    },
+    {
+      "title": "Do Growth Mindset Interventions Impact Students’ Academic Achievement? (Macnamara & Burgoyne 2023)",
+      "publisher": "Psychological Bulletin / Case Western Reserve University",
+      "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2020/06/26110416/Macnamara-Burgoyne-2023.pdf#page=1",
+      "accessed": "2026-12-17",
+      "supports": "Picture: studies where mindsets shifted, d = 0.04"
+    },
+    {
+      "title": "Do Growth Mindset Interventions Impact Students’ Academic Achievement? (Macnamara & Burgoyne 2023)",
+      "publisher": "Psychological Bulletin / Case Western Reserve University",
+      "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2020/06/26110416/Macnamara-Burgoyne-2023.pdf#page=1",
+      "accessed": "2026-12-17",
+      "supports": "Picture: highest-quality CI"
+    },
+    {
+      "title": "Do Growth Mindset Interventions Impact Students’ Academic Achievement? (Macnamara & Burgoyne 2023)",
+      "publisher": "Psychological Bulletin / Case Western Reserve University",
+      "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2020/06/26110416/Macnamara-Burgoyne-2023.pdf#page=1",
+      "accessed": "2026-12-17",
+      "supports": "Picture: 63 studies in all"
+    },
+    {
+      "title": "A systematic review and meta-analysis of growth mindset interventions (Burnette et al. 2023), abstract",
+      "publisher": "Psychological Bulletin, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A%20systematic%20review%20and%20meta-analysis%20of%20growth%20mindset%20interventions%22&resultType=core&format=json",
+      "accessed": "2026-12-17",
+      "supports": "The reviews: Burnette et al., targeted subsamples and high fidelity, d = 0.14"
+    },
+    {
+      "title": "Carol Dweck Revisits the 'Growth Mindset' (Opinion)",
+      "publisher": "Education Week",
+      "url": "https://www.edweek.org/leadership/opinion-carol-dweck-revisits-the-growth-mindset/2015/09",
+      "accessed": "2026-12-17",
+      "supports": "Try it: Dweck's 2015 Education Week essay"
+    },
+    {
+      "title": "Carol Dweck Revisits the 'Growth Mindset' (Opinion)",
+      "publisher": "Education Week",
+      "url": "https://www.edweek.org/leadership/opinion-carol-dweck-revisits-the-growth-mindset/2015/09",
+      "accessed": "2026-12-17",
+      "supports": "Try it: false growth mindsets"
+    },
+    {
+      "title": "Carol Dweck Revisits the 'Growth Mindset' (Opinion)",
+      "publisher": "Education Week",
+      "url": "https://www.edweek.org/leadership/opinion-carol-dweck-revisits-the-growth-mindset/2015/09",
+      "accessed": "2026-12-17",
+      "supports": "Try it: praising effort while not learning"
+    },
+    {
+      "title": "Carol Dweck Revisits the 'Growth Mindset' (Opinion)",
+      "publisher": "Education Week",
+      "url": "https://www.edweek.org/leadership/opinion-carol-dweck-revisits-the-growth-mindset/2015/09",
+      "accessed": "2026-12-17",
+      "supports": "Try it: effort is a means to learning"
+    },
+    {
+      "title": "How Praise Became a Consolation Prize (interview with Carol Dweck)",
+      "publisher": "The Atlantic",
+      "url": "https://www.theatlantic.com/education/archive/2016/12/how-praise-became-a-consolation-prize/510845/",
+      "accessed": "2026-12-17",
+      "supports": "Try it: praise the process, strategies"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000026.svg",
+    "render": "template",
+    "description": "A blocked first route and a second route around the obstruction",
+    "creator": "MicroDoc (original)",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original work",
+    "credit": "MicroDoc",
+    "sha256": "3ce4a9a4123abf0679a6188eb72160777c5f8dc03368a31c11963eda3630578f",
+    "bytes": 408,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "drawing": {
+    "file": "MD000026-drawing.svg",
+    "description": "A stone block beside a seedling, with a dotted line above the seedling marking where it might grow. Labelled GROWTH?"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 6
+}

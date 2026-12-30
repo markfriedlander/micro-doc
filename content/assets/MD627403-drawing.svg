@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26.7 41.7C30 44 33 46.7 36.5 46.7C44 46.7 47 36.7 54.5 36.7S65.5 46.7 73 46.7S83.8 36.7 91.3 36.7S102 46.7 109.5 46.7S120.500 36.7 128 36.7S139 46.7 146.500 46.7S157.500 36.7 165 36.7C168.500 36.7 171 39 173.3 41"/>
+    <circle cx="63.3" cy="80" r="18.3"/><circle cx="63.3" cy="80" r="6"/>
+    <circle cx="133.3" cy="80" r="18.3"/><circle cx="133.3" cy="80" r="6"/>
+    <path d="M86.7 61.7L73.3 77.3M156.7 61.7L143.3 77.3"/>
+    <path d="M78.3 110H118.300M114.500 107.800L118.300 110L114.500 112.300"/>
+    <g fill="currentColor" stroke="none"><circle cx="63.3" cy="80" r="1.2"/><circle cx="133.3" cy="80" r="1.2"/><circle cx="86.7" cy="61.7" r="2"/><circle cx="156.7" cy="61.7" r="2"/></g>
+  </g>
+  <text x="100" y="139.5" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="1">NO GAP</text>
+</svg>

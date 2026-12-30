@@ -1,0 +1,374 @@
+{
+  "id": "MD000698",
+  "subject": {
+    "title": "Computer (ENIAC to early mainframes)",
+    "canon_ref": "canon.txt:1229"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1945–64",
+    "kind": "era",
+    "start": 1945,
+    "end": 1964,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "ENIAC answered in seconds. Asking took days.",
+  "turn": "How did the question get out of the wires?",
+  "body": "At its 1946 unveiling, ENIAC worked out a shell’s path in 20 seconds; the shell itself took 30. But setting up each new problem, by cable and switch, took many days. It is often called the first electronic, digital, general-purpose computer. It had no software as we know it.",
+  "story": [
+    {
+      "label": "The cables",
+      "text": "Philadelphia, 1945. ENIAC is a room of more than 17,000 vacuum tubes. To multiply and then add, you cable one unit to the other and set switches on each.\n\nThe Army picks six women who have been working out shell paths. Betty Snyder, later Holberton, is one. They get the wiring diagrams, but aren’t cleared to see the machine. From paper, they work out how to put the question."
+    },
+    {
+      "label": "The captions",
+      "text": "Press photographs went out with some of the men named and none of the women. In the 1980s a student, Kathy Kleiman, asked who they were. Models, she recalls a museum’s co-founder telling her. They were ENIAC’s operators, who set up its problems, now often called the first programmers.\n\nThey weren’t alone. Historians Thomas Haigh and Mark Priestley found almost 50 women in project records for 1944: “wiremen,” technicians, assemblers.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000698-b2.jpg",
+        "description": "Two of the six, Betty Jean Jennings, left, and Frances Bilas, right, at ENIAC’s control panels, with cables hanging between them.",
+        "creator": "Unidentified U.S. Army photographer",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Two_women_operating_ENIAC_%28full_resolution%29.jpg",
+        "license": "Public domain",
+        "credit": "U.S. Army photo, ARL Technical Library; public domain, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "downscaled to 2000 px with sips; no crop",
+        "restrictions": null,
+        "sha256": "30097444fbf32d837ac9b3db584ce34e3f5c3f47cdcd958ea82b4323409ec3ed",
+        "width": 2000,
+        "height": 1372,
+        "bytes": 617408
+      }
+    },
+    {
+      "label": "The codes",
+      "text": "In 1948 the cables and control switches stopped moving. A program became a list of number codes, dialed into switch banks built to hold tables of figures. In April a program of about 800 instructions, coded by Klára von Neumann, began simulating a nuclear chain reaction.\n\nThe first modern program? Some say so. But anything can be a first, the historian Michael Williams said, with enough adjectives before the noun."
+    },
+    {
+      "label": "The letters",
+      "text": "Holberton had moved to a new machine, UNIVAC, and worked on a code people could read: “a” for add, “b” for bring.\n\nA new computer often meant scrapping old programs. In 1964 IBM built its System/360 mainframes so a program for one could run on any in the line. In 1974 Holberton and Elizabeth Parker published tests that checked each maker’s FORTRAN, a shared language, against the same rules."
+    }
+  ],
+  "meaning": "ENIAC was famous for its speed. The slower change was in the asking: from cables and switches, to lists of number codes, to letters on a page.",
+  "closing": "What would you ask, if asking took you days?",
+  "related": [
+    {
+      "id": "MD000649",
+      "why": "A general-purpose computer in gears and punched cards, imagined a century earlier"
+    },
+    {
+      "id": "MD000298",
+      "why": "What a program had to do when the machine was landing on the Moon"
+    },
+    {
+      "id": "MD000533",
+      "why": "The arithmetic of ones and zeros; ENIAC still stored its numbers in decimal digits"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Programming the ENIAC: an example of why computer history is hard",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/",
+      "accessed": "2026-12-27",
+      "supports": "Body and The cables: units wired together for each new problem; no software as we know it"
+    },
+    {
+      "title": "ENIAC unveiled to public",
+      "publisher": "Oxford University Press (OUPblog)",
+      "url": "https://blog.oup.com/2012/02/eniac-unveiled-to-public/",
+      "accessed": "2026-12-27",
+      "supports": "Headline and body: 20 seconds against the shell’s 30, at the 1946 unveiling"
+    },
+    {
+      "title": "ENIAC (Revolution: The First 2000 Years of Computing)",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78",
+      "accessed": "2026-12-27",
+      "supports": "Headline and body: setting up took many days"
+    },
+    {
+      "title": "FORTRAN Test Programs (on Betty Holberton’s career)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/258-259.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body, The cables and Meaning: cables and switches both, from the start"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: what it is often called first at"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: unveiled in February 1946"
+    },
+    {
+      "title": "Programming the ENIAC: an example of why computer history is hard",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/",
+      "accessed": "2026-12-27",
+      "supports": "The cables: a room-sized machine with over 17,000 tubes"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The cables: what the switches did"
+    },
+    {
+      "title": "Programming the ENIAC: an example of why computer history is hard",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/",
+      "accessed": "2026-12-27",
+      "supports": "The cables: how two operations were joined"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The cables: six chosen in 1945, after computing trajectories"
+    },
+    {
+      "title": "FORTRAN Test Programs (on Betty Holberton’s career)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/258-259.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The cables: Holberton was one of the six"
+    },
+    {
+      "title": "The Women Behind ENIAC",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/eniac-woman-programmers-2657178041",
+      "accessed": "2026-12-27",
+      "supports": "The cables: given diagrams, not cleared to see the machine"
+    },
+    {
+      "title": "The Women Behind ENIAC",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/eniac-woman-programmers-2657178041",
+      "accessed": "2026-12-27",
+      "supports": "The cables: wiring diagrams"
+    },
+    {
+      "title": "The Women Behind ENIAC",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/eniac-woman-programmers-2657178041",
+      "accessed": "2026-12-27",
+      "supports": "The captions: some men named, no women"
+    },
+    {
+      "title": "How I discovered six pioneering women who helped create modern computers (Kathy Kleiman)",
+      "publisher": "TED Ideas",
+      "url": "https://ideas.ted.com/how-i-discovered-six-pioneering-women-who-helped-create-modern-computers-and-why-we-should-never-forget-them/",
+      "accessed": "2026-12-27",
+      "supports": "The captions: ‘models’, in Kleiman’s recollection"
+    },
+    {
+      "title": "How I discovered six pioneering women who helped create modern computers (Kathy Kleiman)",
+      "publisher": "TED Ideas",
+      "url": "https://ideas.ted.com/how-i-discovered-six-pioneering-women-who-helped-create-modern-computers-and-why-we-should-never-forget-them/",
+      "accessed": "2026-12-27",
+      "supports": "The captions: Kleiman was a student in the 1980s"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Related: ENIAC stored decimal digits"
+    },
+    {
+      "title": "The Women Behind ENIAC",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/eniac-woman-programmers-2657178041",
+      "accessed": "2026-12-27",
+      "supports": "The captions: not models; called programmers"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The captions: the operators, who set up the units"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The captions: now often called the first programmers"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The captions: almost 50 women in 1944"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The captions: the jobs in the records"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The codes: 1948, control switches and wires no longer moved; programs were number codes"
+    },
+    {
+      "title": "Programming the ENIAC: an example of why computer history is hard",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/",
+      "accessed": "2026-12-27",
+      "supports": "The codes: instructions kept on banks of ten-position switches"
+    },
+    {
+      "title": "Programming the ENIAC: an example of why computer history is hard",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/",
+      "accessed": "2026-12-27",
+      "supports": "The codes: April 1948"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The codes: coded by Klára von Neumann; some call it the first modern program"
+    },
+    {
+      "title": "Working on ENIAC: The Lost Labors of the Information Age (Thomas Haigh and Mark Priestley, slides, 2016)",
+      "publisher": "Maryland Institute for Technology in the Humanities",
+      "url": "https://archive.mith.umd.edu/mith-2020/wp-content/uploads/2016/02/Haigh-Priestley-Presentation-Slides.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The codes: a chain-reaction simulation of about 800 instructions"
+    },
+    {
+      "title": "Programming the ENIAC: an example of why computer history is hard",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/",
+      "accessed": "2026-12-27",
+      "supports": "The codes: Michael Williams on firsts"
+    },
+    {
+      "title": "FORTRAN Test Programs (on Betty Holberton’s career)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/258-259.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The letters: to UNIVAC"
+    },
+    {
+      "title": "FORTRAN Test Programs (on Betty Holberton’s career)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/258-259.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The letters: the C-10 code"
+    },
+    {
+      "title": "The IBM System/360",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/system-360",
+      "accessed": "2026-12-27",
+      "supports": "The letters: before System/360, a new computer often meant scrapping programs (IBM says always; see its own 1401/1460 manual for an exception)"
+    },
+    {
+      "title": "IBM 1401 and 1460 System Operation Reference Manual (1966)",
+      "publisher": "IBM, via Bitsavers",
+      "url": "https://www.bitsavers.org/pdf/ibm/1401/A24-3067-2_1401_1460_System_Operation_Reference_Manual_Sep66.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The letters: “often”, not always: two earlier IBM models could share programs"
+    },
+    {
+      "title": "The IBM System/360",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/system-360",
+      "accessed": "2026-12-27",
+      "supports": "The letters: software ran on any machine in the line"
+    },
+    {
+      "title": "The IBM System/360",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/system-360",
+      "accessed": "2026-12-27",
+      "supports": "The letters: mainframes, 1964"
+    },
+    {
+      "title": "FORTRAN Test Programs (on Betty Holberton’s career)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/258-259.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The letters: the FORTRAN tests, 1974"
+    },
+    {
+      "title": "FORTRAN Test Programs (on Betty Holberton’s career)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/258-259.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The letters: what the tests checked"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why the history of ENIAC is hard, by Len Shustek (Computer History Museum)",
+      "url": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/"
+    },
+    {
+      "kind": "read",
+      "title": "Kathy Kleiman on finding the women in the photographs",
+      "url": "https://ideas.ted.com/how-i-discovered-six-pioneering-women-who-helped-create-modern-computers-and-why-we-should-never-forget-them/"
+    },
+    {
+      "kind": "read",
+      "title": "From ENIAC to FORTRAN: Betty Holberton’s career (NIST)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/258-259.pdf"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000698.jpg",
+    "render": "original",
+    "description": "ENIAC at the Army’s Ballistic Research Laboratory: a wall hung with cables on the left, and on the right Betty Snyder, later Holberton, reading beside tall banks of switches. Glen Beck stands at the back.",
+    "creator": "Unidentified U.S. Army photographer",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Eniac.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg",
+    "license": "Public domain",
+    "credit": "U.S. Army photo; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "None; no crop.",
+    "restrictions": null,
+    "sha256": "93bcb10166fb92427ca1b0f7331e5e37dca8acad3844c1a7f0e3e7aff6a4af98",
+    "width": 1340,
+    "height": 1024,
+    "bytes": 623971
+  },
+  "drawing": {
+    "file": "MD000698-drawing.svg",
+    "description": "Three ways to ask for a sum, in order: a panel tangled with cables, four dials set to a number code, and a single letter a. Labelled ADD."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

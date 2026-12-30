@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 116h180"/>
+    <path d="M14 116C14 102 16 91 23 88M33 116C33 110 32 104 30 99"/>
+    <circle cx="30" cy="92" r="5.5"/>
+    <path d="M37 116C37 102 39 91 46 88M56 116C56 110 55 104 53 99"/>
+    <circle cx="53" cy="92" r="5.5"/>
+    <path d="M60 116C60 102 62 91 69 88M79 116C79 110 78 104 76 99"/>
+    <circle cx="76" cy="92" r="5.5"/>
+    <path d="M186 116C186 102 184 91 177 88M167 116C167 110 168 104 170 99"/>
+    <circle cx="170" cy="92" r="5.5"/>
+    <path d="M163 116C163 102 161 91 154 88M144 116C144 110 145 104 147 99"/>
+    <circle cx="147" cy="92" r="5.5"/>
+    <path d="M140 116C140 102 138 91 131 88M121 116C121 110 122 104 124 99"/>
+    <circle cx="124" cy="92" r="5.5"/>
+    <circle cx="100" cy="34" r="6"/>
+    <path d="M95 38c-3 8-3 15-1 22M96 45c-5 18-8 46-10 71M104 45c5 18 8 46 10 71M96 45h8"/>
+    <path d="M104 49c-6 18-10 42-11 67" stroke-width="1"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NO ANSWER</text>
+</svg>

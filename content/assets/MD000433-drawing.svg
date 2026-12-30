@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 112V80c30-10 60-13 70-13M120 67c10 0 40 3 70 13v32"/>
+    <path d="M10 90c30-9 60-12 72-12M118 78c12 0 42 3 72 12M10 100c30-8 60-11 73-11M117 89c13 0 43 3 73 11" stroke-width="0.7" stroke-dasharray="5 3"/>
+    <path d="M78 112l10-70c1-3 4-4 7-3l4 2 3-2c3-1 7 0 8 3l10 70"/>
+    <path d="M89 50h22M88 58h24M87 66h26M86 74h28M85 82h30M84 90h32M83 98h34M82 106h36" stroke-width="0.6"/>
+    <path d="M98 50v8M106 58v8M94 66v8M102 74v8M96 82v8M108 90v8M92 98v8M104 106v6" stroke-width="0.6"/>
+    <path d="M4 112h192"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HOUSES OF STONE</text>
+</svg>

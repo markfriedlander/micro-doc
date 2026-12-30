@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g transform="translate(0 -14)" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 96h184" stroke-width="1"/>
+    <path d="M120 96a22 22 0 0 1 44 0"/>
+    <path d="M142 66v-8M124 72l-5-5M160 72l5-5M114 86l-7-2M170 86l7-2" stroke-width="1"/>
+    <path d="M100 96c-20 6-50 14-90 24" stroke-width="1"/>
+    <path d="M108 96c-18 8-40 18-62 30" stroke-width="1"/>
+    <circle cx="80" cy="104" r="2.6"/>
+    <path d="M30 96v-10l8-7 8 7v10z" fill="currentColor"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">LIGHT IN AUGUST</text>
+</svg>

@@ -1,0 +1,299 @@
+{
+  "id": "MD000422",
+  "subject": {
+    "title": "Dante Alighieri – The Divine Comedy",
+    "canon_ref": "canon.txt:132 Dante Alighieri – The Divine Comedy"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "c. 1308–21",
+    "kind": "created",
+    "start": 1308,
+    "end": 1321,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1302 Florence banished Dante, on pain of burning.",
+  "turn": "Set in 1300, the poem lets the dead foretell his exile.",
+  "body": "Dante Alighieri wrote the *Divine Comedy* in exile, banished from Florence for good. He probably began around 1308 and died in 1321. Its journey through Hell, Purgatory and Paradise takes place in Easter week of 1300, before his exile. The souls he meets “foretell” what had already happened to him.",
+  "story": [
+    {
+      "label": "The sentence",
+      "text": "November 1301. Backed by a French force that Pope Boniface VIII had sent, the Black Guelphs seize power in Florence. Dante, a White Guelph and in 1300 one of the city’s priors, is in Rome as an envoy.\n\nOn 27 January 1302 a tribunal convicts him of corruption. He refuses to appear. The final sentence: his property seized, exile for ever, and death at the stake if he returns."
+    },
+    {
+      "label": "Too early",
+      "text": "Deep in Hell, among those who sold sacred things for gold, Pope Nicholas III is stuck head-first in the rock. He cannot see. Hearing Dante above him, he cries: “Are you already standing, already standing there, o Boniface?”\n\nBoniface was alive in 1300; he died in 1303. Through a dead pope’s mistake, writes the scholar Teodolinda Barolini, Dante reserves a place in Hell for him."
+    },
+    {
+      "label": "Salt bread",
+      "text": "High in Paradise, Dante meets his great-great-grandfather, Cacciaguida, who foretells the exile plainly. In Longfellow’s translation: “Thou shalt abandon everything beloved / Most tenderly.”\n\n“Thou shalt have proof how savoureth of salt / The bread of others, and how hard a road / The going down and up another’s stairs.” The man who wrote this, Barolini notes, had already lived it for many years."
+    },
+    {
+      "label": "The crown",
+      "text": "Late in the poem, he still hopes: “Poet will I return, and at my font / Baptismal will I take the laurel crown.” He never went back. He died in 1321.\n\nIn 1465, for the bicentenary of his birth, Florence’s government commissioned the painting on the cover, now in its cathedral. Dante wears the laurel; the cathedral calls it “a kind of compensatory gift.”"
+    }
+  ],
+  "closing": "How does a poem set in 1300 let the dead foretell an exile already suffered?",
+  "related": [
+    {
+      "id": "MD000041",
+      "why": "Rodin’s Thinker began as Dante, leaning forward to look into the circles of Hell."
+    },
+    {
+      "id": "MD000264",
+      "why": "St Peter’s reads Michelangelo’s young Mary through Dante’s last canto: mother, daughter and bride."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Domenico di Michelino, Dante, Florence and the Divine Comedy",
+      "publisher": "Opera di Santa Maria del Fiore (Florence Cathedral)",
+      "url": "https://duomo.firenze.it/en/discover/cathedral/9143/",
+      "accessed": "2026-12-19",
+      "supports": "Cover image and The crown: commissioned by the city government in 1465 for the bicentenary of the exiled poet’s birth"
+    },
+    {
+      "title": "Dante Alighieri: A Chronology, by Grace Delmolino",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/history/chronology",
+      "accessed": "2026-12-21",
+      "supports": "Cover and date: Inferno begun around 1308"
+    },
+    {
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later, by Dante Figueroa",
+      "publisher": "In Custodia Legis, Law Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/",
+      "accessed": "2026-12-19",
+      "supports": "Headline, The sentence: permanent exile; burned at the stake if he returned"
+    },
+    {
+      "title": "Paradiso 17: Back to the Future, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-17/",
+      "accessed": "2026-12-19",
+      "supports": "Cover, turn: exiled 1302, journey in Easter week of 1300; exile told as prophecies"
+    },
+    {
+      "title": "Domenico di Michelino, Dante, Florence and the Divine Comedy",
+      "publisher": "Opera di Santa Maria del Fiore (Florence Cathedral)",
+      "url": "https://duomo.firenze.it/en/discover/cathedral/9143/",
+      "accessed": "2026-12-19",
+      "supports": "Cover: Hell, Purgatory, Paradise"
+    },
+    {
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later, by Dante Figueroa",
+      "publisher": "In Custodia Legis, Law Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/",
+      "accessed": "2026-12-19",
+      "supports": "The sentence: Boniface sent Charles of Valois with a military expedition"
+    },
+    {
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later, by Dante Figueroa",
+      "publisher": "In Custodia Legis, Law Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/",
+      "accessed": "2026-12-19",
+      "supports": "The sentence: November 1301 coup by the Black Guelphs, supported by Charles of Valois"
+    },
+    {
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later, by Dante Figueroa",
+      "publisher": "In Custodia Legis, Law Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/",
+      "accessed": "2026-12-19",
+      "supports": "The sentence: Dante a White Guelf"
+    },
+    {
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later, by Dante Figueroa",
+      "publisher": "In Custodia Legis, Law Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/",
+      "accessed": "2026-12-19",
+      "supports": "The sentence: Dante one of the ambassadors to Rome"
+    },
+    {
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later, by Dante Figueroa",
+      "publisher": "In Custodia Legis, Law Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/",
+      "accessed": "2026-12-19",
+      "supports": "The sentence: prior of Florence in 1300"
+    },
+    {
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later, by Dante Figueroa",
+      "publisher": "In Custodia Legis, Law Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/",
+      "accessed": "2026-12-19",
+      "supports": "The sentence: 27 January 1302, convicted while in Rome"
+    },
+    {
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later, by Dante Figueroa",
+      "publisher": "In Custodia Legis, Law Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/",
+      "accessed": "2026-12-19",
+      "supports": "The sentence: refused to appear"
+    },
+    {
+      "title": "Inferno 19, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-19/",
+      "accessed": "2026-12-19",
+      "supports": "Too early: the sin of simony, selling sacred things for gold"
+    },
+    {
+      "title": "Inferno 19, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-19/",
+      "accessed": "2026-12-19",
+      "supports": "Too early: Nicholas III head-first in the rock"
+    },
+    {
+      "title": "Inferno 19, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-19/",
+      "accessed": "2026-12-19",
+      "supports": "Too early: Nicholas cannot see and mistakes Dante for Boniface"
+    },
+    {
+      "title": "Inferno 19, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-19/",
+      "accessed": "2026-12-19",
+      "supports": "Too early: the line"
+    },
+    {
+      "title": "Inferno 19, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-19/",
+      "accessed": "2026-12-19",
+      "supports": "Too early: Boniface died 1303; journey in April 1300"
+    },
+    {
+      "title": "Inferno 19, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-19/",
+      "accessed": "2026-12-19",
+      "supports": "Too early: Dante reserves a place in Hell for Boniface"
+    },
+    {
+      "title": "Paradiso 15, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-15/",
+      "accessed": "2026-12-21",
+      "supports": "Salt bread: his great-great-grandfather, Cacciaguida"
+    },
+    {
+      "title": "Paradiso 17: Back to the Future, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-17/",
+      "accessed": "2026-12-19",
+      "supports": "Salt bread: Longfellow, ‘Thou shalt abandon everything beloved’"
+    },
+    {
+      "title": "Paradiso 17: Back to the Future, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-17/",
+      "accessed": "2026-12-19",
+      "supports": "Salt bread: Longfellow, the salt bread and the stairs"
+    },
+    {
+      "title": "Paradiso 17: Back to the Future, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-17/",
+      "accessed": "2026-12-19",
+      "supports": "Salt bread: he had already endured it for many years"
+    },
+    {
+      "title": "Paradiso 25, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-25/",
+      "accessed": "2026-12-19",
+      "supports": "The crown: Longfellow, ‘Poet will I return’"
+    },
+    {
+      "title": "Paradiso 25, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-25/",
+      "accessed": "2026-12-19",
+      "supports": "The crown: he never did return; written late in his life"
+    },
+    {
+      "title": "Paradiso 25, commentary by Teodolinda Barolini, with translations",
+      "publisher": "Digital Dante, Columbia University",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-25/",
+      "accessed": "2026-12-19",
+      "supports": "Cover and The crown: Dante’s death in 1321"
+    },
+    {
+      "title": "Domenico di Michelino, Dante, Florence and the Divine Comedy",
+      "publisher": "Opera di Santa Maria del Fiore (Florence Cathedral)",
+      "url": "https://duomo.firenze.it/en/discover/cathedral/9143/",
+      "accessed": "2026-12-19",
+      "supports": "The crown: the painting in the cathedral (left nave)"
+    },
+    {
+      "title": "Domenico di Michelino, Dante, Florence and the Divine Comedy",
+      "publisher": "Opera di Santa Maria del Fiore (Florence Cathedral)",
+      "url": "https://duomo.firenze.it/en/discover/cathedral/9143/",
+      "accessed": "2026-12-19",
+      "supports": "The crown: the laurel crown a compensatory gift"
+    },
+    {
+      "title": "The Thinker",
+      "publisher": "Musée Rodin",
+      "url": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker",
+      "accessed": "2026-12-19",
+      "supports": "Related (The Thinker): Rodin’s figure represented Dante observing Hell"
+    },
+    {
+      "title": "The Pietà of Saint Peter’s",
+      "publisher": "Basilica di San Pietro",
+      "url": "https://www.basilicasanpietro.va/en/san-pietro/the-pieta-of-saint-peter-s",
+      "accessed": "2026-12-19",
+      "supports": "Related (Pietà): Mother, Daughter and Bride, as Dante recalls in his last canto"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Digital Dante: the Commedia with Teodolinda Barolini’s commentary (Columbia University)",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-17/"
+    },
+    {
+      "kind": "read",
+      "title": "The Rehabilitation of Dante Alighieri Seven Centuries Later (Library of Congress)",
+      "url": "https://blogs.loc.gov/law/2016/04/the-rehabilitation-of-dante-alighieri-seven-centuries-later/"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000422.jpg",
+    "render": "original",
+    "description": "Domenico di Michelino’s painting of 1465 in Florence Cathedral: Dante, in a red robe and laurel crown, holds open his poem. On the viewer’s right, Florence behind its walls, with the cathedral dome; on the left, the gate of Hell and the terraced mountain of Purgatory, under the arcs of the heavens.",
+    "creator": "Domenico di Michelino (painting, 1465); photograph by Sailko",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Domenico_di_michelino,_Dante_con_in_mano_la_Divina_Commedia,_1465,_01.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Domenico_di_michelino%2C_Dante_con_in_mano_la_Divina_Commedia%2C_1465%2C_01.JPG",
+    "license": "CC BY 3.0 (photograph); the painting is public domain",
+    "credit": "Domenico di Michelino, Dante, Florence and the Divine Comedy (1465), Florence Cathedral; photo: Sailko, CC BY 3.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 3036 × 2346 px to 2000 px on the long edge with sips; no crop.",
+    "restrictions": "Attribution required (CC BY 3.0): credit Sailko.",
+    "sha256": "2e7bbfd14c3019961808e921465a48a293e52f7431267ffacc5c9dffad58be1e",
+    "width": 2000,
+    "height": 1545,
+    "bytes": 831170
+  },
+  "drawing": {
+    "file": "MD000422-drawing.svg",
+    "description": "A walled city with a dome and a tower stands at the right, its gate shut. A small figure walks away from it along the ground, footsteps behind him, toward a distant terraced mountain under a few stars. The label reads EXILE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 74 L70 14 Q70 11 73 11 L127 11 Q130 11 130 14 L130 74"/>
+<path d="M100 19 L100 70" stroke-width="2"/>
+<path d="M96 23 Q83 21 79 33 M104 23 Q117 21 121 33"/>
+<path d="M96 33 Q81 31 77 45 M104 33 Q119 31 123 45"/>
+<path d="M96 43 Q80 41 76 56 M104 43 Q120 41 124 56"/>
+<path d="M96 53 Q81 51 77 67 M104 53 Q119 51 123 67"/>
+<circle cx="112" cy="38.5" r="2.2" fill="currentColor" stroke="none"/>
+<path d="M56 74 L144 74 L144 122 L100 136 L56 122 Z"/>
+<path d="M56 83 L144 83" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="100" y="107" font-family="monospace" font-size="7" letter-spacing="1.5" text-anchor="middle" fill="currentColor" stroke="none">MEMBER</text>
+</svg>

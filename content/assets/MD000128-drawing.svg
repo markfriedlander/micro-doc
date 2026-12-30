@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 100H186" stroke-width="1"/>
+    <path d="M30 91.7V82Q30 78 34 78H52Q56 78 56 82V100M30 100V94.7"/>
+    <path d="M39.8 87.8A3.2 3.2 0 1 1 40.8 90.4" stroke-width="1.2"/>
+    <path d="M45.2 85.6L18.3 96.4A1.4 1.4 0 0 0 19.4 99.0L46.2 88.2M56.0 81.3L74.0 74.1A1.4 1.4 0 0 1 75.1 76.7L56.0 84.3" stroke-width="1"/>
+    <path d="M43 78C46 18 132 12 150 44"/>
+    <path d="M140 54A10 10 0 0 1 160 54Z"/>
+    <path d="M146 58L138 80M150 58V80M154 58L162 80" stroke-width="0.8" stroke-dasharray="1.5 2.5"/>
+    <path d="M126 84H174M132 84V100M168 84V100"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">COUNTERWEIGHT</text>
+</svg>

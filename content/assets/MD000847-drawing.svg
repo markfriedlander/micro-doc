@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="37" cy="62" rx="10" ry="13" transform="rotate(14 37 62)"/>
+    <path d="M40 49C28 42 18 52 21 64C23 72 17 76 20 86M40 49C52 46 58 56 54 67C52 75 58 78 54 87"/>
+    <path d="M25 58C27 68 23 76 27 86M49 62C48 71 51 78 48 86" stroke-width="1"/>
+    <path d="M34 75V84M41 74V84" stroke-width="1.200"/>
+    <path d="M90 46C95 54 107 54 112 46L118 52L121.500 74L115 77L112.500 65L112 78L121 108C110 112 92 112 81 108L90 78L89.500 65L87 77L80.500 74L84 52Z"/>
+    <path d="M90 78C96 81 106 81 112 78" stroke-width="1.200"/>
+    <path d="M95 85L92 108M101 86V110M107 85L110 108" stroke-width="0.900"/>
+    <path d="M163 40L169.500 59L189 59.500L173.500 71.500L179 90.500L163 79.500L147 90.500L152.500 71.500L137 59.500L156.500 59Z"/>
+    <path d="M163 79.500V106"/>
+    <ellipse cx="163" cy="107.500" rx="10" ry="2.500"/>
+    <path d="M64 71H70M67 68V74M127 71H133M130 68V74" stroke-width="1.800"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="0.8" stroke-dasharray="2.500 2.500">
+    <path d="M12 38H61V94H12ZM73 38H124.500V116H73ZM135.500 34H191V116H135.500Z"/>
+  </g>
+  <text x="101" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="1.5">SOME ASSEMBLY REQUIRED</text>
+</svg>

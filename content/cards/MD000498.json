@@ -1,0 +1,232 @@
+{
+  "id": "MD000498",
+  "format": 2,
+  "subject": {
+    "title": "Polaroid SX-70 — Edwin Land",
+    "canon_ref": "canon.txt:849"
+  },
+  "kind": "work",
+  "category": "Design",
+  "date": {
+    "display": "1972",
+    "kind": "released",
+    "start": 1972,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A blank square slides out, and a photograph appears.",
+  "turn": "Instant film still meant peeling. How did this one skip it?",
+  "body": "The Polaroid SX-70, first sold in 1972, finished a dream Edwin Land had held since 1943. Press the button and out comes a single sheet that develops in daylight, with nothing to peel and no chemical residue. The trick was a chemical screen.",
+  "story": [
+    {
+      "label": "Santa Fe, 1943",
+      "text": "A sunny vacation day. Land’s daughter, Jennifer, three years old, asks why she can’t see the picture he has just taken of her.\n\nHe walks around Santa Fe with her question. “Within the hour,” he later recalled, “the camera, the film, and the physical chemistry became so clear to me” that he hurried to describe it to his patent attorney, who happened to be in town."
+    },
+    {
+      "label": "A step too many",
+      "text": "Polaroid’s first camera, the Model 95, went on sale in Boston in 1948. You waited exactly 60 seconds, then peeled the negative backing off the print. Some films also had to be swabbed with a coating.\n\nTo Land, peeling was one step too many. Since 1944, Polaroid’s instant-photography project had carried a code name: SX-70, for “Special Experiment.” It went to the camera that finally dropped the step."
+    },
+    {
+      "label": "A chemical curtain",
+      "text": "SX-70 film was integral: negative, positive and developer stayed sealed in one unit about 2 millimeters thick, 17 layers in all. To reach the negative, light had to pass through the picture layers above it.\n\nSo Polaroid devised a chemical opacifier. Clear before development, it turned opaque the moment the print left the camera, then cleared again to reveal the picture.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000498-b3.svg",
+        "description": "A schematic cross-section of a film unit: light passes down through clear layers and stops at a dark hatched band, the opacifier, above the lower layers. Labelled OPACIFIER. Not to scale."
+      }
+    },
+    {
+      "label": "Pocket-sized",
+      "text": "Land decreed that the whole system fit a package the size of his jacket pocket, IEEE Spectrum recounts. The designer Henry Dreyfuss helped shape it. Closed, it was compact and sleek; an upward tug on the viewfinder readied it.\n\nLand saw it, in the words of a film Charles and Ray Eames made for Polaroid, as a way to remove the “barriers between the photographer and his subject.”"
+    }
+  ],
+  "closing": "What changes when you watch a photograph arrive instead of waiting for it?",
+  "related": [
+    {
+      "id": "MD000045",
+      "why": "A small camera built to travel with the photographer, nearly fifty years earlier."
+    },
+    {
+      "id": "MD000327",
+      "why": "Charles and Ray Eames, who designed the chair, also made a film about the SX-70 for Polaroid."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "design-icons",
+      "name": "Design Icons"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Research and Development: Project Code SX-70",
+      "publisher": "Baker Library, Harvard Business School",
+      "url": "https://www.library.hbs.edu/hc/polaroid/instant-photography/research-and-development-project-code-sx-70",
+      "accessed": "2026-12-19",
+      "supports": "A step too many: code name SX-70 ('Special Experiment') from 1944"
+    },
+    {
+      "title": "Research and Development: Project Code SX-70",
+      "publisher": "Baker Library, Harvard Business School",
+      "url": "https://www.library.hbs.edu/hc/polaroid/instant-photography/research-and-development-project-code-sx-70",
+      "accessed": "2026-12-19",
+      "supports": "Body and A step too many: the 1972 camera took the name; prints developed in daylight with no chemical residue"
+    },
+    {
+      "title": "The Idea of Instant Photography",
+      "publisher": "Baker Library, Harvard Business School",
+      "url": "https://www.library.hbs.edu/hc/polaroid/instant-photography/the-idea-of-instant-photography",
+      "accessed": "2026-12-19",
+      "supports": "Santa Fe, 1943: Land's own account, 'within the hour', the patent attorney in Santa Fe by coincidence"
+    },
+    {
+      "title": "The Idea of Instant Photography",
+      "publisher": "Baker Library, Harvard Business School",
+      "url": "https://www.library.hbs.edu/hc/polaroid/instant-photography/the-idea-of-instant-photography",
+      "accessed": "2026-12-19",
+      "supports": "Santa Fe, 1943: 'Within the hour...' and the patent attorney in town by coincidence"
+    },
+    {
+      "title": "The Idea of Instant Photography",
+      "publisher": "Baker Library, Harvard Business School",
+      "url": "https://www.library.hbs.edu/hc/polaroid/instant-photography/the-idea-of-instant-photography",
+      "accessed": "2026-12-19",
+      "supports": "Turn: Land's aim was all the operations in one step, in a dry camera, with no dark room"
+    },
+    {
+      "title": "Edwin Land and Polaroid Photography (National Historic Chemical Landmark)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/20261217121909/https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+      "accessed": "2026-12-19",
+      "supports": "Santa Fe, 1943: daughter Jennifer, three years old"
+    },
+    {
+      "title": "Edwin Land and Polaroid Photography (National Historic Chemical Landmark)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/20261217121909/https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+      "accessed": "2026-12-19",
+      "supports": "A step too many: Model 95, Boston, 1948; wait exactly 60 seconds, then peel"
+    },
+    {
+      "title": "Edwin Land and Polaroid Photography (National Historic Chemical Landmark)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/20261217121909/https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+      "accessed": "2026-12-19",
+      "supports": "A step too many: the 60-second wait and peeling"
+    },
+    {
+      "title": "Edwin Land and Polaroid Photography (National Historic Chemical Landmark)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/20261217121909/https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+      "accessed": "2026-12-19",
+      "supports": "A step too many: peeling interfered with one-step photography; some films needed swabbing"
+    },
+    {
+      "title": "Edwin Land and Polaroid Photography (National Historic Chemical Landmark)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/20261217121909/https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+      "accessed": "2026-12-19",
+      "supports": "A chemical curtain: light had to pass through the transparent positive layers to the negative below"
+    },
+    {
+      "title": "Edwin Land and Polaroid Photography (National Historic Chemical Landmark)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/20261217121909/https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and A chemical curtain: the opacifier, clear, then opaque on ejection, then clear again to reveal the image"
+    },
+    {
+      "title": "Edwin Land and Polaroid Photography (National Historic Chemical Landmark)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/20261217121909/https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+      "accessed": "2026-12-19",
+      "supports": "A chemical curtain: integral film unit"
+    },
+    {
+      "title": "Edwin Land and Polaroid Photography (National Historic Chemical Landmark)",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/20261217121909/https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+      "accessed": "2026-12-19",
+      "supports": "A chemical curtain: 2 mm, 17 layers; Body: first sold in 1972, the culmination of Land's 1943 dream"
+    },
+    {
+      "title": "How the Polaroid Stormed the Photographic World",
+      "publisher": "Smithsonian Magazine (Owen Edwards)",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-polaroid-stormed-the-photographic-world-98275389/",
+      "accessed": "2026-12-19",
+      "supports": "Headline: a blank square emerges and develops before your eyes"
+    },
+    {
+      "title": "How the Polaroid Stormed the Photographic World",
+      "publisher": "Smithsonian Magazine (Owen Edwards)",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-polaroid-stormed-the-photographic-world-98275389/",
+      "accessed": "2026-12-19",
+      "supports": "Pocket-sized and related (Eames): the Eames film; Dreyfuss; compact and sleek; the viewfinder tug"
+    },
+    {
+      "title": "How the Polaroid Stormed the Photographic World",
+      "publisher": "Smithsonian Magazine (Owen Edwards)",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-polaroid-stormed-the-photographic-world-98275389/",
+      "accessed": "2026-12-19",
+      "supports": "Pocket-sized: compact and sleek; an upward tug on the viewfinder"
+    },
+    {
+      "title": "How the Polaroid Stormed the Photographic World",
+      "publisher": "Smithsonian Magazine (Owen Edwards)",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-polaroid-stormed-the-photographic-world-98275389/",
+      "accessed": "2026-12-19",
+      "supports": "Pocket-sized: removing barriers between photographer and subject, as the Eames film puts it"
+    },
+    {
+      "title": "How a Design Battle Between Chip Engineers Led to Polaroid’s Revolutionary SX-70 Camera",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/polaroid-sx-70",
+      "accessed": "2026-12-19",
+      "supports": "Pocket-sized: the size of Land's jacket pocket"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Project Code SX-70 (Baker Library, Harvard Business School)",
+      "url": "https://www.library.hbs.edu/hc/polaroid/instant-photography/research-and-development-project-code-sx-70"
+    },
+    {
+      "kind": "read",
+      "title": "Edwin Land and Polaroid Photography (American Chemical Society)",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000498.jpg",
+    "render": "original",
+    "description": "Two Polaroid SX-70 Land Cameras, opened for use, with brushed steel and tan leather panels, on display at the MIT Museum.",
+    "creator": "Daderot",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_Land_Camera_-_MIT_Museum_-_DSC03773.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Polaroid_SX-70_Land_Camera_-_MIT_Museum_-_DSC03773.JPG",
+    "license": "CC0 1.0 (public domain dedication)",
+    "credit": "Daderot, CC0, via Wikimedia Commons (MIT Museum)",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 3616 × 4539 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "10d5a057446476be42161864370884e7cf4b60c36a8ffb8350b4715abb2f16a1",
+    "width": 1593,
+    "height": 2000,
+    "bytes": 367665
+  },
+  "drawing": {
+    "file": "MD000498-drawing.svg",
+    "description": "A boxy instant camera ejecting a print, the picture only half appeared in dotted lines, under a small sun. Labelled ONE STEP."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

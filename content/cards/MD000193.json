@@ -1,0 +1,134 @@
+{
+  "id": "MD000193",
+  "subject": {
+    "title": "The Godfather Part II (1974)",
+    "canon_ref": "canon.txt:497"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1974",
+    "kind": "released",
+    "start": 1974,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Two generations in one film",
+  "body": "Francis Ford Coppola’s *The Godfather Part II* follows the young Vito Corleone and his son Michael in separate eras. Robert De Niro plays Vito in old New York, while Al Pacino plays Michael as head of the family. The stories seem to listen to each other across the years.",
+  "closing": "Watch for what each man treats as a family obligation.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Godfather Part II",
+      "publisher": "AFI Silver Theatre and Cultural Center",
+      "url": "https://silver.afi.com/movies/detail/0100001484/",
+      "accessed": "2026-12-28",
+      "supports": "Body: Robert De Niro plays the young Vito in old New York"
+    },
+    {
+      "title": "The Godfather Part II",
+      "publisher": "AFI Silver Theatre and Cultural Center",
+      "url": "https://silver.afi.com/movies/detail/0100001484/",
+      "accessed": "2026-12-28",
+      "supports": "Body: Al Pacino plays Michael, the new don"
+    },
+    {
+      "title": "‘The Godfather’ Trilogy Is Coming to Netflix",
+      "publisher": "Time",
+      "url": "https://time.com/5081981/the-godfather-trilogy-netflix/",
+      "accessed": "2026-12-28",
+      "supports": "Body: parallel stories of father and son"
+    },
+    {
+      "title": "Godfather, The: Reunion and Celebration of Coppola’s Classic Films",
+      "publisher": "EmanuelLevy.com",
+      "url": "https://emanuellevy.com/interview/godfather-reunion-and-celebration-of-coppolas-classic-films",
+      "accessed": "2026-12-28",
+      "supports": "Ten minutes: the idea of the script"
+    },
+    {
+      "title": "Godfather, The: Reunion and Celebration of Coppola’s Classic Films",
+      "publisher": "EmanuelLevy.com",
+      "url": "https://emanuellevy.com/interview/godfather-reunion-and-celebration-of-coppolas-classic-films",
+      "accessed": "2026-12-28",
+      "supports": "Ten minutes: the first cut"
+    },
+    {
+      "title": "Godfather, The: Reunion and Celebration of Coppola’s Classic Films",
+      "publisher": "EmanuelLevy.com",
+      "url": "https://emanuellevy.com/interview/godfather-reunion-and-celebration-of-coppolas-classic-films",
+      "accessed": "2026-12-28",
+      "supports": "Ten minutes: doubled to twenty"
+    },
+    {
+      "title": "The Godfather Part II (1974)",
+      "publisher": "AFI Catalog (via the Internet Archive)",
+      "url": "https://web.archive.org/web/2023id_/https://catalog.afi.com/Catalog/MovieDetails/54026",
+      "accessed": "2026-12-28",
+      "supports": "Ten minutes: a December premiere planned"
+    },
+    {
+      "title": "The Godfather Part II (1974)",
+      "publisher": "AFI Catalog (via the Internet Archive)",
+      "url": "https://web.archive.org/web/2023id_/https://catalog.afi.com/Catalog/MovieDetails/54026",
+      "accessed": "2026-12-28",
+      "supports": "Ten minutes: the late November preview"
+    },
+    {
+      "title": "The Godfather Part II (1974)",
+      "publisher": "AFI Catalog (via the Internet Archive)",
+      "url": "https://web.archive.org/web/2023id_/https://catalog.afi.com/Catalog/MovieDetails/54026",
+      "accessed": "2026-12-28",
+      "supports": "Ten minutes: the preview’s date"
+    },
+    {
+      "title": "‘The Godfather: Part II’: Celebrating the Movie’s 40th Anniversary With 8 Little-Known Facts",
+      "publisher": "ABC News / Good Morning America",
+      "url": "https://www.goodmorningamerica.com/news/story/godfather-part-ii-celebrating-movies-40th-anniversary-facts-27702313",
+      "accessed": "2026-12-28",
+      "supports": "Ten minutes: the editing went on; the trouble was the cutting back and forth"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://en.wikipedia.org/wiki/File:Godfather_part_ii.jpg",
+    "description": "Theatrical release poster for The Godfather Part II.",
+    "creator": "Paramount Pictures (copyright credit on file page)",
+    "credit": "Paramount Pictures, via English Wikipedia",
+    "accessed": "2026-11-30"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000193-drawing.svg",
+    "description": "Two portraits in adjoining film frames."
+  },
+  "revision": 5,
+  "constellations": [
+    {
+      "id": "new-hollywood",
+      "name": "New Hollywood"
+    }
+  ],
+  "format": 2,
+  "turn": "How long can you stay with one before losing the other?",
+  "story": [
+    {
+      "label": "Ten minutes",
+      "text": "At a November preview, with a December premiere planned, the final hour was losing the audience. The editing went on.\n\nA father and a son at the same age, in parallel: that was the script’s idea, Coppola says. The first cut changed stories about every ten minutes. “It didn’t work at all.”\n\nAt some point they doubled it: twenty of one, twenty of the other. “Then it started to work.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000193-b1.svg",
+        "description": "Two strips of film time, schematic. In the upper one, short hatched and open blocks alternate quickly; in the lower one, the blocks are twice as long. Labelled TEN, THEN TWENTY."
+      }
+    }
+  ]
+}

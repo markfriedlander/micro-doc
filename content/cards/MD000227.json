@@ -1,0 +1,252 @@
+{
+  "id": "MD000227",
+  "subject": {
+    "title": "Development of MRI Imaging",
+    "canon_ref": "canon.txt:226"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": null,
+  "format": 2,
+  "headline": "A signal with an address",
+  "turn": "The idea came at dinner. The argument lasted thirty years.",
+  "body": "Paul Lauterbur showed how to turn magnetic resonance signals into images by varying the magnetic field across a sample, which revealed where each signal came from. Peter Mansfield helped make the images faster to acquire and sharper. A signal became a picture once it could be given a place.",
+  "story": [
+    {
+      "label": "Dinner",
+      "text": "September 2, 1971, near Pittsburgh. Paul Lauterbur, a chemist, watches rat tissue being tested to check the physician Raymond Damadian’s finding: some tumours give a longer-lasting signal.\n\nThe tissue had to be cut out. Could you locate a signal inside a living body? By his account, he saw a way over dinner: tilt the magnetic field, and frequency shows how far along a signal lies. Many tilts pin it down."
+    },
+    {
+      "label": "Indomitable",
+      "text": "Damadian built a scanner big enough for a person and named it Indomitable. He got in first. Hours passed: no signal. He may have been too stout for it.\n\nSo on July 3, 1977, his slimmer student Larry Minkoff got in. Nearly five hours later they had 106 data points, enough for a crude picture of his chest, heart and lungs, first drawn with coloured pencils."
+    },
+    {
+      "label": "The third place",
+      "text": "A Nobel can go to three people. In 2003 the one for MRI went to two: Lauterbur and Mansfield. Damadian’s full-page newspaper ads called it a “shameful wrong.”\n\nHis side: checking his tumour finding set Lauterbur thinking, and in February 1997 a US appeals court ruled General Electric had infringed his patent. The other: the winners made it practical, and by the early 1980s Damadian’s own company used Lauterbur’s method."
+    }
+  ],
+  "closing": "Picture one slice coming into focus.",
+  "related": [],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Indomitable, the scanner and its five-hour picture (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/science-nature/the-indomitable-mri-29126670/"
+    },
+    {
+      "kind": "read",
+      "title": "How Lauterbur gave the signal a place (American Chemical Society)",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/mri.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 2003: Press release",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2003/press-release/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: Lauterbur’s gradients locate the signal"
+    },
+    {
+      "title": "Paul Lauterbur and MRI",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/mri.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: Mansfield’s part"
+    },
+    {
+      "title": "Paul Christian Lauterbur: A Biographical Memoir, by Joan Dawson",
+      "publisher": "National Academy of Sciences",
+      "url": "https://www.nasonline.org/wp-content/uploads/2024/06/lauterbur-paul.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Dinner: the date, and what was being checked"
+    },
+    {
+      "title": "Paul Lauterbur and MRI",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/mri.html",
+      "accessed": "2026-12-29",
+      "supports": "Dinner: a company near Pittsburgh"
+    },
+    {
+      "title": "All Science Is Interdisciplinary: From Magnetic Moments to Molecules to Men (Nobel lecture, Paul C. Lauterbur)",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/uploads/2018/06/lauterbur-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Dinner: Damadian’s finding"
+    },
+    {
+      "title": "All Science Is Interdisciplinary: From Magnetic Moments to Molecules to Men (Nobel lecture, Paul C. Lauterbur)",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/uploads/2018/06/lauterbur-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Dinner: the rats and the tissue"
+    },
+    {
+      "title": "Paul Lauterbur and MRI",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/mri.html",
+      "accessed": "2026-12-29",
+      "supports": "Dinner: the question he asked"
+    },
+    {
+      "title": "All Science Is Interdisciplinary: From Magnetic Moments to Molecules to Men (Nobel lecture, Paul C. Lauterbur)",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/uploads/2018/06/lauterbur-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Dinner: over dinner, by his own account"
+    },
+    {
+      "title": "All Science Is Interdisciplinary: From Magnetic Moments to Molecules to Men (Nobel lecture, Paul C. Lauterbur)",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/uploads/2018/06/lauterbur-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Dinner: many tilts, in different directions"
+    },
+    {
+      "title": "Paul Lauterbur and MRI",
+      "publisher": "American Chemical Society",
+      "url": "https://web.archive.org/web/2024/https://www.acs.org/education/whatischemistry/landmarks/mri.html",
+      "accessed": "2026-12-29",
+      "supports": "Dinner: position becomes frequency"
+    },
+    {
+      "title": "Prize Fight",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/prize-fight-95652491/",
+      "accessed": "2026-12-29",
+      "supports": "Dinner: Damadian a physician"
+    },
+    {
+      "title": "The “Indomitable” MRI",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-indomitable-mri-29126670/",
+      "accessed": "2026-12-29",
+      "supports": "Indomitable: hours without a signal"
+    },
+    {
+      "title": "The “Indomitable” MRI",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-indomitable-mri-29126670/",
+      "accessed": "2026-12-29",
+      "supports": "Indomitable: Damadian’s size"
+    },
+    {
+      "title": "The “Indomitable” MRI",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-indomitable-mri-29126670/",
+      "accessed": "2026-12-29",
+      "supports": "Indomitable: Minkoff’s scan"
+    },
+    {
+      "title": "The “Indomitable” MRI",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-indomitable-mri-29126670/",
+      "accessed": "2026-12-29",
+      "supports": "Indomitable: the picture"
+    },
+    {
+      "title": "2003 Nobel Prize in Physiology or Medicine: Revisionist History?, by Kathleen E. Powderly",
+      "publisher": "History News Network",
+      "url": "https://historynewsnetwork.org/article/1789",
+      "accessed": "2026-12-29",
+      "supports": "The third place: two of a possible three"
+    },
+    {
+      "title": "Prize Fight",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/prize-fight-95652491/",
+      "accessed": "2026-12-29",
+      "supports": "The third place: the ads"
+    },
+    {
+      "title": "Raymond Damadian, creator of first MRI machine, dies at 86",
+      "publisher": "Portland Press Herald",
+      "url": "https://www.pressherald.com/2022/08/18/raymond-damadian-creator-of-first-mri-machine-dies-at-86/",
+      "accessed": "2026-12-29",
+      "supports": "The third place: the ad’s words"
+    },
+    {
+      "title": "2003 Nobel Prize in Physiology or Medicine: Revisionist History?, by Kathleen E. Powderly",
+      "publisher": "History News Network",
+      "url": "https://historynewsnetwork.org/article/1789",
+      "accessed": "2026-12-29",
+      "supports": "Turn: three decades of rivalry"
+    },
+    {
+      "title": "2003 Nobel Prize in Physiology or Medicine: Revisionist History?, by Kathleen E. Powderly",
+      "publisher": "History News Network",
+      "url": "https://historynewsnetwork.org/article/1789",
+      "accessed": "2026-12-29",
+      "supports": "The third place: the case for Damadian"
+    },
+    {
+      "title": "Fonar Corp. v. General Electric Co., 107 F.3d 1543 (Fed. Cir. 1997)",
+      "publisher": "Public.Resource.Org",
+      "url": "https://law.resource.org/pub/us/case/reporter/F3/107/107.F3d.1543.96-1091.96-1106.96-1075.html",
+      "accessed": "2026-12-29",
+      "supports": "The third place: the court and the date"
+    },
+    {
+      "title": "Fonar Corp. v. General Electric Co., 107 F.3d 1543 (Fed. Cir. 1997)",
+      "publisher": "Public.Resource.Org",
+      "url": "https://law.resource.org/pub/us/case/reporter/F3/107/107.F3d.1543.96-1091.96-1106.96-1075.html",
+      "accessed": "2026-12-29",
+      "supports": "The third place: the patent was Damadian’s, on telling cancer apart"
+    },
+    {
+      "title": "Fonar Corp. v. General Electric Co., 107 F.3d 1543 (Fed. Cir. 1997)",
+      "publisher": "Public.Resource.Org",
+      "url": "https://law.resource.org/pub/us/case/reporter/F3/107/107.F3d.1543.96-1091.96-1106.96-1075.html",
+      "accessed": "2026-12-29",
+      "supports": "The third place: General Electric infringed it"
+    },
+    {
+      "title": "Prize Fight",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/prize-fight-95652491/",
+      "accessed": "2026-12-29",
+      "supports": "The third place: the case for the winners"
+    },
+    {
+      "title": "The “Indomitable” MRI",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-indomitable-mri-29126670/",
+      "accessed": "2026-12-29",
+      "supports": "The third place: the company changed method"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000227.jpg",
+    "render": "original",
+    "description": "Coconut used as the specimen for C. M. Lai and Paul Lauterbur’s early three-dimensional magnetic resonance imaging experiments.",
+    "creator": "Science History Institute (contributing institution; photographer uncredited)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Lauterbur%27s_Coconut_-_DPLA_-_ed49c99d62a30daed241d89d38b1e7bf_(page_2).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Paul_Lauterbur%27s_Coconut_-_DPLA_-_ed49c99d62a30daed241d89d38b1e7bf_%28page_2%29.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Science History Institute, via DPLA / Wikimedia Commons, CC BY 4.0",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
+    "restrictions": "Attribution required if redistributed",
+    "sha256": "70fa9cf806e2bd5ad9bf40ac0bc3962fc285dfda3da07cafe5b9f246feb5dbde",
+    "bytes": 369518,
+    "width": 2000,
+    "height": 1503
+  },
+  "drawing": {
+    "file": "MD000227-drawing.svg",
+    "description": "Three slices and a location marked on the foremost slice."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

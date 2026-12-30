@@ -1,0 +1,335 @@
+{
+  "id": "MD000130",
+  "subject": {
+    "title": "Fountain — Marcel Duchamp",
+    "canon_ref": "canon.txt:858"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "1917",
+    "kind": "created",
+    "start": 1917,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "He chose it",
+  "turn": "That same week, Duchamp wrote that a woman had sent it in.",
+  "body": "In April 1917 “R. Mutt” sent an ordinary urinal to a New York show that promised to show everything. It was refused, photographed, lost. Museums credit Marcel Duchamp. With two others he edited the magazine *The Blind Man*; its unsigned editorial said Mutt needn’t have made it: “He CHOSE it.”",
+  "story": [
+    {
+      "label": "A letter to Paris",
+      "text": "On 11 April 1917, two days after the refusal, Duchamp wrote to his sister Suzanne: “One of my female friends under a masculine pseudonym, Richard Mutt, sent in a porcelain urinal as a sculpture.”\n\nThe letter was published in the early 1980s, after his death. By then he had long said the urinal was his. If the letter was true, who was she?"
+    },
+    {
+      "label": "The Baroness",
+      "text": "One candidate is Elsa von Freytag-Loringhoven, a German artist and poet who turned street finds into art. In 1917 newspapers placed Mutt in Philadelphia, where she was living; Duchamp’s defenders call the story unreliable. Her biographer, Irene Gammel, sees “a wealth of circumstantial evidence.”\n\nTwo writers went further in 2014, suggesting that Duchamp stole her work. They hear *Armut*, German for poverty, in R. Mutt."
+    },
+    {
+      "label": "The tag",
+      "text": "The address on the entry tag belonged to another friend, the writer Louise Norton. The handwriting isn’t hers. Duchamp’s defenders say she was the “female friend,” the letter a cover story: he was on the show’s board.\n\nIn a 1972 draft she wrote: “he sent in a porcelain urinal which he titled, Fountain by R. Mutt.” She said she never met the Baroness, who isn’t known to have claimed it.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000130-b3.jpg",
+        "description": "The entry tag, from the cover photograph. By hand it says “Richard Mutt,” then “110 West 88 St,” then “Richard Mutt” again.",
+        "creator": "Alfred Stieglitz (1864–1946)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg",
+        "license": "Public domain (per Wikimedia Commons file page)",
+        "credit": "Alfred Stieglitz, photograph of Fountain, 1917 (detail). Public domain, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Cropped to the entry tag from the full-size original; not enlarged",
+        "restrictions": null,
+        "sha256": "2fee7df5e87babc39d77e1461ad0b60c1e5e672ccf77f3d1d37cc2fed041a5b8",
+        "width": 420,
+        "height": 500,
+        "bytes": 73356
+      }
+    }
+  ],
+  "closing": "If choosing was the whole work, does it matter who chose?",
+  "related": [
+    {
+      "id": "MD000131",
+      "why": "Duchamp and Beuys: the artist's act itself becomes the artwork"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The case for the Baroness: “The urinal is not by Duchamp” (See All This)",
+      "url": "https://seeallthis.com/en/article/het-urinoir-is-niet-van-duchamp-van-elsa-von-freytag-loringhoven/"
+    },
+    {
+      "kind": "read",
+      "title": "The case for Duchamp: “Marcel Duchamp Was Not a Thief” (Atlas Press)",
+      "url": "https://atlaspress.co.uk/?p=53"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-art",
+      "name": "Modern Art"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "A Fascinating \"Fountain\" and \"The Blind Man\" (nos. 1 and 2) Enter the BCMA Collection",
+      "publisher": "Bowdoin College Museum of Art",
+      "url": "https://www.bowdoin.edu/art-museum/news/2020/blind-man-duchamp.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: sent in by “Richard Mutt,” April 1917"
+    },
+    {
+      "title": "Marcel Duchamp, Fountain, 1917/1964",
+      "publisher": "SFMOMA",
+      "url": "https://www.sfmoma.org/artwork/98.291/",
+      "accessed": "2026-12-27",
+      "supports": "Body: an ordinary urinal, signed R. Mutt; SFMOMA credits Duchamp"
+    },
+    {
+      "title": "Marcel Duchamp, Fountain, 1917/1964",
+      "publisher": "SFMOMA",
+      "url": "https://www.sfmoma.org/artwork/98.291/",
+      "accessed": "2026-12-27",
+      "supports": "Body, The tag: the show promised to show everything"
+    },
+    {
+      "title": "Marcel Duchamp, Fountain, 1950 (replica of 1917 original)",
+      "publisher": "Philadelphia Museum of Art",
+      "url": "https://www.philamuseum.org/objects/92488",
+      "accessed": "2026-12-27",
+      "supports": "Body: refused and lost; the museum credits Duchamp"
+    },
+    {
+      "title": "A Fascinating \"Fountain\" and \"The Blind Man\" (nos. 1 and 2) Enter the BCMA Collection",
+      "publisher": "Bowdoin College Museum of Art",
+      "url": "https://www.bowdoin.edu/art-museum/news/2020/blind-man-duchamp.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: photographed"
+    },
+    {
+      "title": "A Fascinating \"Fountain\" and \"The Blind Man\" (nos. 1 and 2) Enter the BCMA Collection",
+      "publisher": "Bowdoin College Museum of Art",
+      "url": "https://www.bowdoin.edu/art-museum/news/2020/blind-man-duchamp.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: the magazine’s three editors"
+    },
+    {
+      "title": "A Fascinating \"Fountain\" and \"The Blind Man\" (nos. 1 and 2) Enter the BCMA Collection",
+      "publisher": "Bowdoin College Museum of Art",
+      "url": "https://www.bowdoin.edu/art-museum/news/2020/blind-man-duchamp.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: the editorial was unsigned"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "Body: who wrote the unsigned editorial is not settled (Wood said she did; Duchamp remembered it as joint)"
+    },
+    {
+      "title": "A Fascinating \"Fountain\" and \"The Blind Man\" (nos. 1 and 2) Enter the BCMA Collection",
+      "publisher": "Bowdoin College Museum of Art",
+      "url": "https://www.bowdoin.edu/art-museum/news/2020/blind-man-duchamp.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body, closing: “He CHOSE it”"
+    },
+    {
+      "title": "Richard Mutt (Stephanie Crawford)",
+      "publisher": "Rutgers University Libraries, Special Collections",
+      "url": "https://sinclairnj.libraries.rutgers.edu/?p=1812",
+      "accessed": "2026-12-27",
+      "supports": "Turn, A letter to Paris: the letter of 11 April 1917"
+    },
+    {
+      "title": "Did Marcel Duchamp steal Elsa’s urinal? (Julian Spalding and Glyn Thompson)",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2014/11/01/did-marcel-duchamp-steal-elsas-urinal",
+      "accessed": "2026-12-27",
+      "supports": "A letter to Paris: two days after the refusal; to his sister in Paris"
+    },
+    {
+      "title": "Did Marcel Duchamp steal Elsa’s urinal? (Julian Spalding and Glyn Thompson)",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2014/11/01/did-marcel-duchamp-steal-elsas-urinal",
+      "accessed": "2026-12-27",
+      "supports": "A letter to Paris: published in the early 1980s"
+    },
+    {
+      "title": "Richard Mutt (Stephanie Crawford)",
+      "publisher": "Rutgers University Libraries, Special Collections",
+      "url": "https://sinclairnj.libraries.rutgers.edu/?p=1812",
+      "accessed": "2026-12-27",
+      "supports": "A letter to Paris: he had claimed the work in the 1950s and 1960s"
+    },
+    {
+      "title": "Marcel Duchamp, Fountain, 1950 (replica of 1917 original)",
+      "publisher": "Philadelphia Museum of Art",
+      "url": "https://www.philamuseum.org/objects/92488",
+      "accessed": "2026-12-27",
+      "supports": "A letter to Paris: published after his death (he died in 1968)"
+    },
+    {
+      "title": "The urinal is not by Duchamp (Theo Paijmans)",
+      "publisher": "See All This",
+      "url": "https://seeallthis.com/en/article/het-urinoir-is-niet-van-duchamp-van-elsa-von-freytag-loringhoven/",
+      "accessed": "2026-12-27",
+      "supports": "The Baroness: art from things found on the street"
+    },
+    {
+      "title": "Did Marcel Duchamp steal Elsa’s urinal? (Julian Spalding and Glyn Thompson)",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2014/11/01/did-marcel-duchamp-steal-elsas-urinal",
+      "accessed": "2026-12-27",
+      "supports": "The Baroness: born in Germany; a poet"
+    },
+    {
+      "title": "The urinal is not by Duchamp (Theo Paijmans)",
+      "publisher": "See All This",
+      "url": "https://seeallthis.com/en/article/het-urinoir-is-niet-van-duchamp-van-elsa-von-freytag-loringhoven/",
+      "accessed": "2026-12-27",
+      "supports": "The Baroness: newspapers put Mutt in Philadelphia"
+    },
+    {
+      "title": "The urinal is not by Duchamp (Theo Paijmans)",
+      "publisher": "See All This",
+      "url": "https://seeallthis.com/en/article/het-urinoir-is-niet-van-duchamp-van-elsa-von-freytag-loringhoven/",
+      "accessed": "2026-12-27",
+      "supports": "The Baroness: she was in Philadelphia; Gammel’s view"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The Baroness: the defenders’ answer on Philadelphia"
+    },
+    {
+      "title": "Did Marcel Duchamp steal Elsa’s urinal? (Julian Spalding and Glyn Thompson)",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2014/11/01/did-marcel-duchamp-steal-elsas-urinal",
+      "accessed": "2026-12-27",
+      "supports": "The Baroness: the 2014 article; may have stolen it"
+    },
+    {
+      "title": "Did Marcel Duchamp steal Elsa’s urinal? (Julian Spalding and Glyn Thompson)",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2014/11/01/did-marcel-duchamp-steal-elsas-urinal",
+      "accessed": "2026-12-27",
+      "supports": "The Baroness: Armut, poverty"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The tag: Norton’s address, agreed by all sides"
+    },
+    {
+      "title": "Marcel Duchamp's \"Fountain\" Urinal May Have Been Created by Two Women",
+      "publisher": "Untapped New York",
+      "url": "https://www.untappedcities.com/duchamp-fountain-urinal/",
+      "accessed": "2026-12-27",
+      "supports": "The tag, picture: the address"
+    },
+    {
+      "title": "Letters to the editor | Did Duchamp really steal Elsa’s urinal?",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2020/03/04/letters-to-the-editor-or-did-duchamp-really-steal-elsas-urinal",
+      "accessed": "2026-12-27",
+      "supports": "The tag: Norton a writer and Duchamp’s friend; not her handwriting"
+    },
+    {
+      "title": "Letters to the editor | Did Duchamp really steal Elsa’s urinal?",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2020/03/04/letters-to-the-editor-or-did-duchamp-really-steal-elsas-urinal",
+      "accessed": "2026-12-27",
+      "supports": "The tag: Norton, author and Duchamp’s friend"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The tag: Norton’s draft of 1972"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The tag: the date of the draft"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The tag: Norton never met the Baroness"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The tag: the Baroness is not known to have claimed it"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The tag: the letter as a cover story"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The tag: the defenders’ candidate, Norton"
+    },
+    {
+      "title": "Marcel Duchamp Was Not a Thief (Dawn Ades and Alastair Brotchie; first published in The Burlington Magazine, December 2019)",
+      "publisher": "Atlas Press",
+      "url": "https://atlaspress.co.uk/?p=53",
+      "accessed": "2026-12-27",
+      "supports": "The tag: a director of the show"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000130.jpg",
+    "render": "original",
+    "description": "Alfred Stieglitz's 1917 photograph of Duchamp's Fountain at the 291 gallery, entry tag visible",
+    "creator": "Alfred Stieglitz (photograph); Marcel Duchamp (work)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg",
+    "license": "Public domain (per Wikimedia Commons file page)",
+    "credit": "Alfred Stieglitz, photograph of Marcel Duchamp's Fountain, 1917. Public domain, via Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "None; original file used as downloaded",
+    "restrictions": null,
+    "sha256": "9359e96a3cbe5b1a9de199a4ebf60d3dc6ae632dbcf57f7e70f88ff36b188604",
+    "width": 1416,
+    "height": 1849,
+    "bytes": 2293812
+  },
+  "drawing": {
+    "file": "MD000130-drawing.svg",
+    "description": "An empty plinth: a dashed outline where the object stood, and its entry tag still attached. Labelled R. MUTT 1917."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

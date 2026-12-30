@@ -1,0 +1,145 @@
+{
+  "id": "MD000036",
+  "subject": {
+    "title": "Heart of Glass — Blondie (1978)",
+    "canon_ref": "canon.txt:725"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1978",
+    "kind": "released",
+    "start": 1978,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The machine starts the dance",
+  "turn": "Why did the human drummer need three hours for one drum?",
+  "body": "Blondie’s *Heart of Glass* opens with the small, syncopated taps of a Roland CR-78 drum machine, a very unusual sound for a guitar band in 1978. The beat gives a band with roots in New York new wave a different room to play to: the disco floor.",
+  "story": [
+    {
+      "label": "One foot",
+      "text": "New York, June 1978. Played as a group, the song sounds awful, producer Mike Chapman recalls. So they piece it together.\n\nOn old disco tracks, guitarist Chris Stein explains, the bass drum was recorded separately. So Clem Burke pounds a foot pedal, for three hours, until they get a take they’re happy with. The track takes a week, Chapman says, and he and the band come close to serious fights."
+    },
+    {
+      "label": "Not on stage",
+      "text": "Old friends said Blondie had sold out. Even Burke, after all that pedaling, refused at first to play the song live.\n\nThen it became a hit. As Debbie Harry tells it, he gave in: “I guess I’ll have to.”"
+    }
+  ],
+  "closing": "Listen for the little clicks before the groove settles in.",
+  "links": [
+    {
+      "kind": "read",
+      "title": "How we made Heart of Glass, by Debbie Harry and Chris Stein (The Guardian)",
+      "url": "https://www.theguardian.com/music/2013/apr/29/how-we-made-heart-glass"
+    },
+    {
+      "kind": "read",
+      "title": "From “The Disco Song” to Heart of Glass (Numero Group)",
+      "url": "https://numerogroup.com/blogs/stories/blondie-once-i-had-a-love"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "How we made: Heart of Glass | Blondie | The Guardian",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2013/apr/29/how-we-made-heart-glass",
+      "accessed": "2026-12-27",
+      "supports": "Turn; One foot: bass drum recorded separately; three hours on a foot pedal"
+    },
+    {
+      "title": "How we made: Heart of Glass | Blondie | The Guardian",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2013/apr/29/how-we-made-heart-glass",
+      "accessed": "2026-12-27",
+      "supports": "Not on stage: Burke refused to play it live, then gave in"
+    },
+    {
+      "title": "How we made: Heart of Glass | Blondie | The Guardian",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2013/apr/29/how-we-made-heart-glass",
+      "accessed": "2026-12-27",
+      "supports": "Cover: unusual for a guitar band"
+    },
+    {
+      "title": "Sound Behind the Song: \"Heart of Glass\" by Blondie - Roland Articles",
+      "publisher": "Roland",
+      "url": "https://articles.roland.com/heart-of-glass-blondie/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover: the CR-78 opens the song"
+    },
+    {
+      "title": "Sound Behind the Song: \"Heart of Glass\" by Blondie - Roland Articles",
+      "publisher": "Roland",
+      "url": "https://articles.roland.com/heart-of-glass-blondie/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: from new wave toward dance music"
+    },
+    {
+      "title": "Blondie: Once I Had A Love",
+      "publisher": "Numero Group",
+      "url": "https://numerogroup.com/blogs/stories/blondie-once-i-had-a-love",
+      "accessed": "2026-12-27",
+      "supports": "One foot: New York’s Record Plant, June 1978"
+    },
+    {
+      "title": "Blondie: Once I Had A Love",
+      "publisher": "Numero Group",
+      "url": "https://numerogroup.com/blogs/stories/blondie-once-i-had-a-love",
+      "accessed": "2026-12-27",
+      "supports": "One foot: as a group it sounded awful; pieced together"
+    },
+    {
+      "title": "Chris Stein and Mike Chapman Revisit Blondie’s ‘Heart of Glass’ at 40: Exclusive Interview",
+      "publisher": "Ultimate Classic Rock",
+      "url": "https://ultimateclassicrock.com/blondie-heart-of-glass/",
+      "accessed": "2026-12-27",
+      "supports": "One foot: close to serious fights; a week to get right"
+    },
+    {
+      "title": "Chris Stein and Mike Chapman Revisit Blondie’s ‘Heart of Glass’ at 40: Exclusive Interview",
+      "publisher": "Ultimate Classic Rock",
+      "url": "https://ultimateclassicrock.com/blondie-heart-of-glass/",
+      "accessed": "2026-12-27",
+      "supports": "Not on stage: friends said they had sold out"
+    },
+    {
+      "title": "Chris Stein and Mike Chapman Revisit Blondie’s ‘Heart of Glass’ at 40: Exclusive Interview",
+      "publisher": "Ultimate Classic Rock",
+      "url": "https://ultimateclassicrock.com/blondie-heart-of-glass/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: roots in New York"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/heart-of-glass/1440929735?i=1440930363&uo=4",
+      "label": "Play on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://music.apple.com/us/album/heart-of-glass/1440929735?i=1440930363&uo=4",
+    "description": "Cover of Parallel Lines by Blondie",
+    "creator": "Cover creator not credited in Apple’s listing",
+    "credit": "Blondie, Parallel Lines. Artwork via Apple Music.",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000036-drawing.svg",
+    "description": "A drum machine with a syncopated row of lit step buttons, little click marks climbing toward a sparkling mirror ball."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

@@ -1,0 +1,362 @@
+{
+  "id": "MD000332",
+  "subject": {
+    "title": "Avicenna (Ibn Sina) — The Book of Healing",
+    "canon_ref": "canon.txt:1104"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "c. 1016–1027",
+    "kind": "created",
+    "start": 1016,
+    "end": 1027,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A man hangs in empty air, blind, touching nothing.",
+  "turn": "Would he still know that he exists?",
+  "body": "In *The Healing*, his vast encyclopedia of philosophy, Avicenna (Ibn Sina, 980–1037) imagines a man created in mid-air, unable to see or feel. He would have no doubt that he exists, Avicenna says, while affirming no body. So, he argues, the self he knows is not his body.",
+  "story": [
+    {
+      "label": "The Healing",
+      "text": "Despite its name, *Kitāb al-Shifāʾ*, The Healing, is not a medical book; Avicenna’s medicine is in his *Canon*. It is an encyclopedia of philosophy modelled on Aristotle: logic, the natural sciences, mathematics, metaphysics. Its Cairo edition runs to twenty-two large volumes.\n\nHis students asked for it in Hamadan in 1016. He lost parts on a military campaign, and finished it in Isfahan by 1027."
+    },
+    {
+      "label": "Aristotle’s soul",
+      "text": "The study of the soul sits among the book’s natural sciences. In the first chapter on it, Avicenna weighs Aristotle’s definition, which makes the soul a “perfection” of “the natural, organic body.”\n\nThat defines the soul by its tie to a body. Avicenna wants to know whether the tie belongs to what a soul is. At the end of that opening chapter, he tests it with an imaginary man."
+    },
+    {
+      "label": "The flying man",
+      "text": "“One of us must suppose that he is created all at once,” Avicenna writes, fully formed, his sight blocked.\n\nHe hovers in the air, or in a void, and the air does not buffet him, so he has nothing to feel. His limbs are held apart, so that no part of him meets another. His senses tell him nothing, of the world or of his own body."
+    },
+    {
+      "label": "No doubt",
+      "text": "Now he asks whether he exists. He has no doubt, Avicenna says, that he does.\n\nYet he affirms nothing of his body: no limbs, nothing inside, “not his heart or his brain.” If he imagined a hand, he would not imagine it as part of his essence. The Arabic word here, *dhāt*, can mean both essence and self."
+    },
+    {
+      "label": "Not the body",
+      "text": "Then the step: what is acknowledged is distinct from what is not. So the self he is sure of is distinct from the body he knows nothing of, “or rather distinct from body” altogether.\n\nPeter Adamson and Fedor Benevich read the point narrowly. As equal sides are no part of what a triangle is, a tie to a body is no part of what a soul is.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000332-b5.svg",
+        "description": "Two triangles side by side, one with three equal sides marked by tick marks, one with three unequal sides: both are triangles, so equal sides are no part of what a triangle is. Labelled BOTH TRIANGLES."
+      }
+    },
+    {
+      "label": "The objection",
+      "text": "Does it follow? Adamson and Benevich put it this way: a person can affirm that Cicero exists without affirming that Tully does, though they are one man. So the soul might in fact be the body, or part of it, and the flying man simply not know.\n\nThey say this looks like “a lethal objection.” They argue the argument can still work, on two assumptions they call “admittedly controversial.”"
+    },
+    {
+      "label": "Six centuries on",
+      "text": "Translated into Latin from the 12th century, Avicenna’s philosophy left a deep mark on medieval Europe, especially on Thomas Aquinas. The flying man has been compared to Descartes’s “I think, therefore I am,” some 600 years later.\n\nAdamson and Benevich think the likeness misleads. By then, they note, the chapter had already shown that the soul exists. Avicenna’s question was what it is."
+    }
+  ],
+  "meaning": "One reading: Avicenna’s man shows how much we take ourselves to know with no help from the senses. Whether it proves the self is something other than a body is still argued, nearly a thousand years on.",
+  "closing": "Close your eyes and keep still. What are you still sure of?",
+  "related": [
+    {
+      "id": "MD000062",
+      "why": "Descartes’s Meditations, where doubting everything still leaves a doubter: the argument the flying man is so often set beside."
+    },
+    {
+      "id": "MD0004",
+      "why": "Plato’s cave, another thought experiment about what we can know when our view of the real is cut down to shadows."
+    },
+    {
+      "id": "MD000229",
+      "why": "Ibn Rushd, another great philosopher of the Islamic world, defending philosophy against al-Ghazālī."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Ibn Sina [Avicenna] (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/ibn-sina/"
+    },
+    {
+      "kind": "read",
+      "title": "The flying man, translated and argued over (Adamson and Benevich, open access)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Avicenna (Ibn Sina) (c. 980—1037)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/avicenna/",
+      "accessed": "2026-12-17",
+      "supports": "Turn and Cover: a person created in a perfect state, blind and suspended in the air, unable to perceive; would he affirm his self?"
+    },
+    {
+      "title": "Avicenna",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Avicenna",
+      "accessed": "2026-12-17",
+      "supports": "Cover: Avicenna's dates, 980–1037"
+    },
+    {
+      "title": "Avicenna",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Avicenna",
+      "accessed": "2026-12-17",
+      "supports": "The Healing: a four-part encyclopaedia of logic, physics, mathematics and metaphysics"
+    },
+    {
+      "title": "Avicenna",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Avicenna",
+      "accessed": "2026-12-17",
+      "supports": "The Healing: his medicine is in another book, the Canon"
+    },
+    {
+      "title": "Avicenna (Ibn Sina) (c. 980—1037)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/avicenna/",
+      "accessed": "2026-12-17",
+      "supports": "The Healing: modelled on Aristotle's works"
+    },
+    {
+      "title": "Ibn Sina [Avicenna] (Dimitri Gutas)",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ibn-sina/",
+      "accessed": "2026-12-17",
+      "supports": "The Healing: twenty-two large volumes in the Cairo edition"
+    },
+    {
+      "title": "Avicenna (Ibn Sina) (c. 980—1037)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/avicenna/",
+      "accessed": "2026-12-17",
+      "supports": "The Healing: requested by his students in Hamadan in 1016, parts lost on a campaign, finished in Isfahan by 1027"
+    },
+    {
+      "title": "Avicenna",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Avicenna",
+      "accessed": "2026-12-17",
+      "supports": "Aristotle's definition: psychology, the science of the soul, sits in the physics (natural sciences) part"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Aristotle's definition: Avicenna quotes and critiques Aristotle's definition of soul"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Aristotle's definition: the question is whether relation to a body belongs to the soul's essence"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna's Flying Man Argument (Peter Adamson and Fedor Benevich)",
+      "publisher": "Journal of the American Philosophical Association, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/thought-experimental-method-avicennas-flying-man-argument/19FFB52F1C61C24FCAA3CE4BEBFCDBC4",
+      "accessed": "2026-12-17",
+      "supports": "Aristotle's definition: the passage is at the end of the first chapter of the Healing's treatment of soul"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The flying man: created all at once, fully formed, sight blocked (Avicenna, On the Soul, tr. Adamson and Benevich)"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The flying man: hovering in air or a void, unbuffeted; limbs held apart"
+    },
+    {
+      "title": "Avicenna (Ibn Sina) (c. 980—1037)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/avicenna/",
+      "accessed": "2026-12-17",
+      "supports": "The flying man: blind, suspended, unable to perceive anything through his senses"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The flying man: limbs held apart"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "No doubt: he has no doubt that his essence (self) exists"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "No doubt: nothing inside him, not his heart or brain"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "No doubt: an imagined hand would not be imagined as part of his essence"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "No doubt: dhāt can mean both self and essence"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Not the body: what is acknowledged is distinct from what is not; so the soul is distinct from the body, and from body"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Not the body: Avicenna's conclusion, distinct from the body, or rather from body"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna's Flying Man Argument (Peter Adamson and Fedor Benevich)",
+      "publisher": "Journal of the American Philosophical Association, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/thought-experimental-method-avicennas-flying-man-argument/19FFB52F1C61C24FCAA3CE4BEBFCDBC4",
+      "accessed": "2026-12-17",
+      "supports": "Not the body: Adamson and Benevich's reading, that connection to body is not part of the soul's essence"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Not the body: Adamson and Benevich's narrow reading, the triangle comparison"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Adamson and Benevich's formulation, the Cicero and Tully problem; the soul might in fact be the body"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The objection: the soul might be the body or part of it"
+    },
+    {
+      "title": "Avicenna (Ibn Sina) (c. 980—1037)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/avicenna/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: the IEP's version, how do we know the knowing subject is the self?"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The objection: it looks lethal"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The objection: the authors argue it can work, on two admittedly controversial assumptions"
+    },
+    {
+      "title": "Ibn Sina [Avicenna] (Dimitri Gutas)",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ibn-sina/",
+      "accessed": "2026-12-17",
+      "supports": "Six centuries on: Latin translation from the 12th century"
+    },
+    {
+      "title": "Avicenna (Ibn Sina) (c. 980—1037)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/avicenna/",
+      "accessed": "2026-12-17",
+      "supports": "Six centuries on: decisive impact on scholasticism and Thomas Aquinas"
+    },
+    {
+      "title": "Avicenna (Ibn Sina) (c. 980—1037)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/avicenna/",
+      "accessed": "2026-12-17",
+      "supports": "Six centuries on: the proof prefigures Descartes's cogito by 600 years (the IEP's view)"
+    },
+    {
+      "title": "René Descartes (1596—1650)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/descarte/",
+      "accessed": "2026-12-17",
+      "supports": "Six centuries on: Descartes's cogito, 'I think, therefore I am'"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Six centuries on: Adamson and Benevich think the Descartes comparison is encouraged by a misleading formulation"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna’s Flying Man Argument (Peter Adamson and Fedor Benevich, accepted manuscript)",
+      "publisher": "LMU Munich open-access repository (Journal of the American Philosophical Association, 2018)",
+      "url": "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Six centuries on: the chapter had already shown that the soul exists"
+    },
+    {
+      "title": "The Thought Experimental Method: Avicenna's Flying Man Argument (Peter Adamson and Fedor Benevich)",
+      "publisher": "Journal of the American Philosophical Association, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/thought-experimental-method-avicennas-flying-man-argument/19FFB52F1C61C24FCAA3CE4BEBFCDBC4",
+      "accessed": "2026-12-17",
+      "supports": "Six centuries on: the most-studied argument in the Arabic philosophical tradition"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000332.jpg",
+    "render": "original",
+    "description": "Two facing pages of a manuscript of The Healing (Kitāb al-Shifāʾ), from its logic part, the Demonstration (al-Burhān), in Arabic. The Bibliothèque nationale de France record says the copy was made for the Ottoman sultan Mehmed II and dates it 1467–1468.",
+    "creator": "Unknown scribe (text by Avicenna)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bourhan_mantik_al-shifa,_et,_d%27apr%C3%A8s_la_souscription,_al-Bourhan_min_al-shifa,_la_cinqui%C3%A8me_section_du_trait%C3%A9_sur_la_logique,_par_Avicenne._-_btv1b10030471f_(025_of_306).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bourhan_mantik_al-shifa%2C_et%2C_d%27apr%C3%A8s_la_souscription%2C_al-Bourhan_min_al-shifa%2C_la_cinqui%C3%A8me_section_du_trait%C3%A9_sur_la_logique%2C_par_Avicenne._-_btv1b10030471f_%28025_of_306%29.jpg",
+    "license": "Public domain (Wikimedia Commons: PD old; Gallica scan)",
+    "credit": "Bibliothèque nationale de France, via Gallica and Wikimedia Commons (btv1b10030471f, view 25 of 306)",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 5008 × 4107 to 2000 px wide with sips; no crop. The scan is greyscale, made from a substitute copy (per the BnF record).",
+    "restrictions": null,
+    "sha256": "105ab4bd08ff78c111e78604cd65cedf225cec1e65b072a43a8b868782672e95",
+    "width": 2000,
+    "height": 1640,
+    "bytes": 544468
+  },
+  "drawing": {
+    "file": "MD000332-drawing.svg",
+    "description": "A small blindfolded human figure floating inside a dotted circle of empty space, arms and legs spread so that no limb touches another, with no ground beneath. Labelled NOTHING TOUCHES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

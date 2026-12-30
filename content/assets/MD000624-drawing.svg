@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="72" y="12" width="56" height="13" rx="2.5"/>
+    <path d="M78 12v13M86 12v13M94 12v13M102 12v13M110 12v13M118 12v13" stroke-width="0.8"/>
+    <path d="M76 25v5c-9 3-14 8-14 16v64q0 10 10 10h56q10 0 10-10V46c0-8-5-13-14-16v-5"/>
+    <path d="M62 50q9.5-3.5 19 0t19 0 19 0 19 0" stroke-width="1"/>
+    <g transform="rotate(-7 100 84)">
+      <rect x="82" y="62" width="36" height="44" rx="1.5"/>
+      <path d="M82 72h36"/>
+      <path d="M91 59v6M109 59v6"/>
+      <path d="M93 94l14-14M93 80l14 14" stroke-width="2"/>
+    </g>
+    <path d="M69 60v36" stroke-width="0.9"/>
+    <path d="M40 120h120" stroke-width="1"/>
+  </g>
+  <text x="101" y="139" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PRESERVED</text>
+</svg>

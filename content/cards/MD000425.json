@@ -1,0 +1,220 @@
+{
+  "id": "MD000425",
+  "subject": {
+    "title": "Shakespeare – Macbeth",
+    "canon_ref": "canon.txt:385 Shakespeare – Macbeth"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "c. 1606",
+    "kind": "created",
+    "start": 1606,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Three witches promise Macbeth a crown. Not a murder.",
+  "turn": "So where does the thought of killing the king come from?",
+  "body": "In *Macbeth* (c. 1606), Shakespeare’s shortest tragedy, three witches hail Macbeth as king hereafter and tell Banquo, beside him, that his children will be kings. Only Macbeth kills to make his prophecy come true. The Folger asks: is he tempted by fate, or by his own or his wife’s ambition?",
+  "story": [
+    {
+      "label": "His own thought",
+      "text": "On the heath the sisters hail him “king hereafter,” then vanish when he asks for more. One prophecy is already true, he learns: Duncan has made him Thane of Cawdor.\n\nThen, in an aside, Macbeth reaches a word no witch has spoken: “My thought, whose murder yet is but fantastical.” A moment later he pulls back: “If chance will have me king, why, chance may crown me / Without my stir.”"
+    },
+    {
+      "label": "Banquo’s line",
+      "text": "Banquo heard a prophecy too: “Thou shalt get kings, though thou be none.” He warns that “instruments of darkness tell us truths” to betray us.\n\nIn Holinshed’s chronicle, Shakespeare’s source, Banquo helped Macbeth kill the king. Shakespeare cleared him. Banquo was believed to be an ancestor of King James, who had held the English throne for three years when the play was probably first performed at his court in 1606."
+    }
+  ],
+  "closing": "If chance could crown him without his stir, why did Macbeth stir?",
+  "related": [
+    {
+      "id": "MD000245",
+      "why": "Another Shakespeare tragedy from the same years: King Lear was played at court at Christmas 1606."
+    },
+    {
+      "id": "MD000426",
+      "why": "Faulkner took his title from Macbeth: life as a tale told by an idiot, full of sound and fury."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Macbeth: introduction to the play (Folger Shakespeare Library)",
+      "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/"
+    },
+    {
+      "kind": "read",
+      "title": "Kings and witches: the sources of Macbeth (Institute of Historical Research)",
+      "url": "https://blog.history.ac.uk/2023/11/kings-and-witches-exploring-the-sources-of-macbeth-in-the-ihr-library/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Macbeth",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/",
+      "accessed": "2026-12-19",
+      "supports": "Body: Shakespeare’s shortest tragedy, a story foretold by a trio of witches"
+    },
+    {
+      "title": "Macbeth",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/",
+      "accessed": "2026-12-19",
+      "supports": "Body: a man who murders to become king; tempted by fate, or by his own or his wife’s ambition?"
+    },
+    {
+      "title": "The Witches’ Prophecy",
+      "publisher": "Royal Shakespeare Company, Shakespeare Learning Zone",
+      "url": "https://www.rsc.org.uk/shakespeare-learning-zone/macbeth/language/the-witches-prophecy",
+      "accessed": "2026-12-19",
+      "supports": "Body: the witches hail Macbeth as king and prophesy that Banquo’s children will be kings"
+    },
+    {
+      "title": "Macbeth, by William Shakespeare",
+      "publisher": "Project Gutenberg (eBook #1533)",
+      "url": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and His own thought: “king hereafter”"
+    },
+    {
+      "title": "The Witches’ Prophecy",
+      "publisher": "Royal Shakespeare Company, Shakespeare Learning Zone",
+      "url": "https://www.rsc.org.uk/shakespeare-learning-zone/macbeth/language/the-witches-prophecy",
+      "accessed": "2026-12-19",
+      "supports": "His own thought: the witches vanish when Macbeth asks for more"
+    },
+    {
+      "title": "The Witches’ Prophecy",
+      "publisher": "Royal Shakespeare Company, Shakespeare Learning Zone",
+      "url": "https://www.rsc.org.uk/shakespeare-learning-zone/macbeth/language/the-witches-prophecy",
+      "accessed": "2026-12-19",
+      "supports": "His own thought: in the same scene Macbeth learns Duncan has made him Thane of Cawdor"
+    },
+    {
+      "title": "Macbeth, by William Shakespeare",
+      "publisher": "Project Gutenberg (eBook #1533)",
+      "url": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "accessed": "2026-12-22",
+      "supports": "His own thought: Duncan had already given the title, in the scene before (1.2)"
+    },
+    {
+      "title": "Macbeth, by William Shakespeare",
+      "publisher": "Project Gutenberg (eBook #1533)",
+      "url": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "accessed": "2026-12-19",
+      "supports": "His own thought: Macbeth’s aside, the first use of the word murder in the play’s dialogue"
+    },
+    {
+      "title": "Macbeth, by William Shakespeare",
+      "publisher": "Project Gutenberg (eBook #1533)",
+      "url": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "accessed": "2026-12-19",
+      "supports": "His own thought: “If chance will have me king …”"
+    },
+    {
+      "title": "Macbeth, by William Shakespeare",
+      "publisher": "Project Gutenberg (eBook #1533)",
+      "url": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: “Thou shalt get kings”"
+    },
+    {
+      "title": "Macbeth, by William Shakespeare",
+      "publisher": "Project Gutenberg (eBook #1533)",
+      "url": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: Banquo’s warning about instruments of darkness"
+    },
+    {
+      "title": "Kings and witches: exploring the sources of Macbeth in the IHR library",
+      "publisher": "Institute of Historical Research, University of London (blog)",
+      "url": "https://blog.history.ac.uk/2023/11/kings-and-witches-exploring-the-sources-of-macbeth-in-the-ihr-library/",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: Holinshed’s chronicle was the main source"
+    },
+    {
+      "title": "Kings and witches: exploring the sources of Macbeth in the IHR library",
+      "publisher": "Institute of Historical Research, University of London (blog)",
+      "url": "https://blog.history.ac.uk/2023/11/kings-and-witches-exploring-the-sources-of-macbeth-in-the-ihr-library/",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: in Holinshed, Banquo knew of and aided the murder"
+    },
+    {
+      "title": "Kings and witches: exploring the sources of Macbeth in the IHR library",
+      "publisher": "Institute of Historical Research, University of London (blog)",
+      "url": "https://blog.history.ac.uk/2023/11/kings-and-witches-exploring-the-sources-of-macbeth-in-the-ihr-library/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Banquo’s line: Banquo resists the prophecies; Shakespeare changed Holinshed’s Banquo"
+    },
+    {
+      "title": "Kings and witches: exploring the sources of Macbeth in the IHR library",
+      "publisher": "Institute of Historical Research, University of London (blog)",
+      "url": "https://blog.history.ac.uk/2023/11/kings-and-witches-exploring-the-sources-of-macbeth-in-the-ihr-library/",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: Shakespeare altered Holinshed so Banquo is aware of the prophecy but not of how Macbeth would achieve it"
+    },
+    {
+      "title": "Kings and witches: exploring the sources of Macbeth in the IHR library",
+      "publisher": "Institute of Historical Research, University of London (blog)",
+      "url": "https://blog.history.ac.uk/2023/11/kings-and-witches-exploring-the-sources-of-macbeth-in-the-ihr-library/",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: Banquo believed to be an ancestor of James VI/I"
+    },
+    {
+      "title": "Dates and sources",
+      "publisher": "Royal Shakespeare Company",
+      "url": "https://www.rsc.org.uk/macbeth/about-the-play/dates-and-sources",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: first public performance recorded in 1611; likely performed at court before James in 1606"
+    },
+    {
+      "title": "Macbeth",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: James VI of Scotland became James I of England in 1603"
+    },
+    {
+      "title": "Kings and witches: exploring the sources of Macbeth",
+      "publisher": "Institute of Historical Research blog",
+      "url": "https://blog.history.ac.uk/2023/11/kings-and-witches-exploring-the-sources-of-macbeth-in-the-ihr-library/",
+      "accessed": "2026-12-19",
+      "supports": "Banquo’s line: James had sat on the English throne for only three years"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000425.jpg",
+    "render": "original",
+    "description": "John Martin’s painting Macbeth (about 1820, Scottish National Gallery): two small figures in Highland dress on a vast, storm-lit heath, an army below them and faint figures swirling in mist at the left.",
+    "creator": "John Martin (1789–1854); photograph via Google Arts & Culture",
+    "source_page": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Macbeth_-_Google_Art_Project.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/John_Martin_-_Macbeth_-_Google_Art_Project.jpg",
+    "license": "Public domain (the painter died in 1854); faithful photographic reproduction, public domain per Wikimedia Commons",
+    "credit": "John Martin, Macbeth, about 1820. National Galleries of Scotland, via Google Arts & Culture and Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "downscaled from 4001 × 2854 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "72afddcdba8a396e2992996a666449d005b73dea0bff0fe3a85dd0cc58c0f19e",
+    "width": 2000,
+    "height": 1426,
+    "bytes": 813947
+  },
+  "drawing": {
+    "file": "MD000425-drawing.svg",
+    "description": "Two men side by side on a heath under three wisps of mist; only one of them casts a long shadow that ends in a dagger."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 14h70v52H52z"/>
+    <path d="M122 28h12v10h-12M134 30l7-4v14l-7-4"/>
+    <path d="M122 33h-12"/>
+    <circle cx="82" cy="36" r="5"/>
+    <path d="M82 41v11M82 44l-8 5M82 44l12-6M82 52l-4 8M82 52l4 8"/>
+    <path d="M96 30h12v12H96zM98 34c2-2 3 2 4 0s3 2 4 0M98 38c2-2 3 2 4 0s3 2 4 0"/>
+    <path d="M58 54h12M60 54v6M68 54v6M60 51c2-1 4-1 4 0 0-1 2-1 4 0"/>
+    <path d="M80 66v6h14v-6M62 72h50v36H62z"/>
+    <path d="M112 80h22l10 8M144 88l7-3M144 88l3 6M62 80H46v20M46 100l-5 5M46 100l5 5"/>
+    <path d="M72 108v12h-6M102 108v12h6"/>
+    <path d="M156 92c0-6 6-9 12-9s12 3 12 9zM155 95c4 3 6-1 9 0s6 3 9 0 5 1 8 0M156 98h24c0 5-3 6-6 6h-12c-3 0-6-1-6-6zM152 108h32"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">STILL INSIDE</text>
+</svg>

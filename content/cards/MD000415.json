@@ -1,0 +1,182 @@
+{
+  "id": "MD000415",
+  "subject": {
+    "title": "Australia",
+    "canon_ref": "canon.txt:1309"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "The first Australians had to cross the sea.",
+  "turn": "Did they drift there by accident, or set out on purpose?",
+  "body": "Even when ice-age seas fell, no land bridge joined Australia to Asia; island hopping meant at least one crossing of over 70 km. Its first people, ancestors of today’s First Nations peoples, came about 50,000 years ago or earlier; one rock shelter’s 65,000-year date is disputed.",
+  "story": [
+    {
+      "label": "Sahul",
+      "text": "When ice-age seas fell 40 meters or more, Australia, New Guinea and Tasmania joined into one landmass, Sahul. Sumatra, Borneo and Java joined Asia as a broad peninsula, Sunda.\n\nBetween them lay Wallacea, islands that stayed unconnected to either: the boundary between Asian and Australian wildlife first recognized by Alfred Russel Wallace. Even with seas low, 1,000 to 1,500 km of islands and water separated Sunda from Sahul.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000415-b1.svg",
+        "description": "Schematic, not to scale: Sunda at upper left, Sahul (Australia and New Guinea joined) at lower right, and between them the scattered islands of Wallacea, with a dashed line marking Wallace’s line."
+      }
+    },
+    {
+      "label": "A fleet, not a raft",
+      "text": "Archaeologists once thought as few as ten people might have founded Australia, perhaps on rafts blown off course.\n\nGenetic studies, Allen and O’Connell argued in 2020, point to hundreds or perhaps thousands, on an open-sea voyage of four to seven days. That takes planning. The craft are lost. The Australian Museum’s best theory is rafts or boats of bamboo; a large one, it says, could keep 50–100 people afloat."
+    }
+  ],
+  "closing": "What would make hundreds of people set out across open sea, with no sure landfall?",
+  "related": [
+    {
+      "id": "MD000067",
+      "why": "Another land first reached by sea, settled by East Polynesian voyagers probably between 1250 and 1300."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "This month in Australian Archaeology: The Initial Peopling of Australia (Dr Amy Way)",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the first arrivals were the ancestors of today’s First Nations people; A fleet, not a raft: the 2020 paper by Allen and O’Connell"
+    },
+    {
+      "title": "This month in Australian Archaeology: The Initial Peopling of Australia (Dr Amy Way)",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the 65,000-year date at Madjedbebe rock shelter"
+    },
+    {
+      "title": "This month in Australian Archaeology: The Initial Peopling of Australia (Dr Amy Way)",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/",
+      "accessed": "2026-12-19",
+      "supports": "Body: others dispute the 65,000 date and favor about 50,000 years"
+    },
+    {
+      "title": "This month in Australian Archaeology: The Initial Peopling of Australia (Dr Amy Way)",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/",
+      "accessed": "2026-12-19",
+      "supports": "A fleet, not a raft: the earlier view, as few as 10 people, rafts blown off course; the 2020 paper’s genetic evidence for hundreds or thousands"
+    },
+    {
+      "title": "This month in Australian Archaeology: The Initial Peopling of Australia (Dr Amy Way)",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/",
+      "accessed": "2026-12-19",
+      "supports": "Turn and A fleet, not a raft: rafts blown off course; a four-to-seven-day open-sea voyage requiring planning"
+    },
+    {
+      "title": "This month in Australian Archaeology: The Initial Peopling of Australia (Dr Amy Way)",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/",
+      "accessed": "2026-12-19",
+      "supports": "A fleet, not a raft: the museum’s best theory is rafts or boats of bamboo; a large raft could carry 50–100 people"
+    },
+    {
+      "title": "This month in Australian Archaeology: The Initial Peopling of Australia (Dr Amy Way)",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/",
+      "accessed": "2026-12-19",
+      "supports": "A fleet, not a raft: the watercraft do not survive"
+    },
+    {
+      "title": "This month in Australian Archaeology: The Initial Peopling of Australia (Dr Amy Way)",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/",
+      "accessed": "2026-12-19",
+      "supports": "Closing: setting out with no control over landfall"
+    },
+    {
+      "title": "When did Homo sapiens first reach Southeast Asia and Sahul?",
+      "publisher": "PNAS (O’Connell et al., 2018), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112744/",
+      "accessed": "2026-12-19",
+      "supports": "Sahul: sea-level drops of 40 m or more joined Australia, New Guinea and Tasmania; Sumatra, Borneo and Java joined the mainland as a peninsula"
+    },
+    {
+      "title": "When did Homo sapiens first reach Southeast Asia and Sahul?",
+      "publisher": "PNAS (O’Connell et al., 2018), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112744/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Sahul: Wallacea stayed unconnected with either; Wallace’s line"
+    },
+    {
+      "title": "When did Homo sapiens first reach Southeast Asia and Sahul?",
+      "publisher": "PNAS (O’Connell et al., 2018), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112744/",
+      "accessed": "2026-12-19",
+      "supports": "Sahul: even at lower sea levels, 1,000–1,500 km between the Sunda and Sahul shelves"
+    },
+    {
+      "title": "When did Homo sapiens first reach Southeast Asia and Sahul?",
+      "publisher": "PNAS (O’Connell et al., 2018), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112744/",
+      "accessed": "2026-12-19",
+      "supports": "Body: island hopping required crossings including one over 70 km"
+    },
+    {
+      "title": "When did Homo sapiens first reach Southeast Asia and Sahul?",
+      "publisher": "PNAS (O’Connell et al., 2018), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112744/",
+      "accessed": "2026-12-19",
+      "supports": "Body: colonization of Sahul around 48–50 thousand years ago, on these authors’ reading"
+    },
+    {
+      "title": "When did Homo sapiens first reach Southeast Asia and Sahul?",
+      "publisher": "PNAS (O’Connell et al., 2018), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112744/",
+      "accessed": "2026-12-19",
+      "supports": "A fleet, not a raft: watercraft large enough for passengers and supplies on multiday voyages"
+    },
+    {
+      "title": "When did Homo sapiens first reach Southeast Asia and Sahul?",
+      "publisher": "PNAS (O’Connell et al., 2018), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112744/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the 65,000-year estimate for Madjedbebe is disputed"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The initial peopling of Australia (Australian Museum)",
+      "url": "https://australian.museum/learn/news/blog/this-month-in-australian-archaeology/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000415.jpg",
+    "render": "original",
+    "description": "Australia seen from space, with New Guinea and the islands of Indonesia to its north and New Zealand to the southeast: NASA Blue Marble imagery rendered on a globe.",
+    "creator": "NASA (Blue Marble imagery); globe rendering by Wikimedia Commons user Ghalas",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Australia_satellite_orthographic.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Australia_satellite_orthographic.jpg",
+    "license": "Public domain (NASA imagery, PD-USGov-NASA)",
+    "credit": "NASA Blue Marble, rendered by Ghalas, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None. The file is 1635 × 1287 px, used as is.",
+    "restrictions": null,
+    "sha256": "37cec0d10ad5c238b7a5a740c46e17e5bf4decf8bae0801883b25fd99fa664aa",
+    "width": 1635,
+    "height": 1287,
+    "bytes": 213142
+  },
+  "drawing": {
+    "file": "MD000415-drawing.svg",
+    "description": "A raft crowded with small figures on open water, a low coastline far ahead: the crossing to Australia."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

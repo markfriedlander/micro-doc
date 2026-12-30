@@ -1,0 +1,298 @@
+{
+  "id": "MD000579",
+  "subject": {
+    "title": "American Civil War (1861–1865)",
+    "canon_ref": "canon.txt:1011"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1861–65",
+    "kind": "event",
+    "start": 1861,
+    "end": 1865,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "May 1861: three enslaved men row to a Union fort.",
+  "turn": "What was the American Civil War being fought for?",
+  "body": "When the American Civil War began, the North fought to hold the Union together, not to end slavery. Six weeks in, Frank Baker, Shepard Mallory and James Townsend rowed to Fort Monroe, Virginia. About half a million people would reach Union lines, and the war’s purpose would change.",
+  "story": [
+    {
+      "label": "The boat",
+      "text": "May 23, 1861. Virginia has just voted to leave the Union. Baker, Mallory and Townsend, forced to build Confederate defenses, learn they’ll be sent to North Carolina, away from their families.\n\nThat evening they row across Hampton Roads to Fort Monroe, still in Union hands. They can’t know how it will end. Others had been turned away. The law says runaways must be returned."
+    },
+    {
+      "label": "Foreign country",
+      "text": "The next day a Confederate major arrives under a white flag to collect them. The fort’s commander, Benjamin Butler, is a lawyer and no abolitionist. As he remembered it, he answered: “I am under no constitutional obligations to a foreign country, which Virginia now claims to be.”\n\nThe men had been working for the enemy, so he kept them, like captured supplies. It wasn’t freedom. Newspapers called them “contraband.”"
+    },
+    {
+      "label": "Entire families",
+      "text": "Word travels fast. Four days after the boat, Butler writes to his superiors that people are arriving as “entire families,” and his theory doesn’t cover them.\n\n“As a political question and a question of humanity,” he asks, “can I receive the services of a Father and a Mother and not take the children?” Of the humanity he has no doubt. The politics he leaves to Washington."
+    },
+    {
+      "label": "The new aim",
+      "text": "Washington follows, slowly. In August 1861 Congress backs Butler’s policy. On January 1, 1863, Lincoln’s Emancipation Proclamation declares enslaved people in the rebelling areas free, and says the army and navy will accept Black men. Almost 200,000 serve.\n\nThe war costs nearly 700,000 lives, a 2024 study estimates. In December 1865 the 13th Amendment abolishes slavery, except as punishment for a crime."
+    }
+  ],
+  "meaning": "From the war’s first days, the National Archives says, enslaved people acted to secure their own liberty. The Proclamation “confirmed their insistence that the war for the Union must become a war for freedom.”",
+  "closing": "Who changed what the war was for: the president, the general, or the three in the boat?",
+  "related": [
+    {
+      "id": "MD000049",
+      "why": "The Constitution these armies fought over had already made its bargains with slavery."
+    },
+    {
+      "id": "MD000322",
+      "why": "The same war as Hollywood told it in 1939, with slavery left unquestioned."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Butler’s letter of May 27, 1861, in full (Freedmen and Southern Society Project)",
+      "url": "https://www.freedmen.umd.edu/Butler.html"
+    },
+    {
+      "kind": "read",
+      "title": "The Forgotten: the “contraband” of America (National Trust)",
+      "url": "https://savingplaces.org/stories/the-forgotten-the-contraband-of-america-and-the-road-to-freedom"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Emancipation Proclamation (1863)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "accessed": "2026-12-21",
+      "supports": "Body; turn: the war’s first goal"
+    },
+    {
+      "title": "Emancipation Proclamation (1863)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "accessed": "2026-12-21",
+      "supports": "Body: fought to preserve the Union"
+    },
+    {
+      "title": "Emancipation Proclamation (1863)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "accessed": "2026-12-21",
+      "supports": "The new aim: January 1, 1863"
+    },
+    {
+      "title": "Emancipation Proclamation (1863)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "accessed": "2026-12-21",
+      "supports": "The new aim: army and navy will accept Black men; almost 200,000"
+    },
+    {
+      "title": "Emancipation Proclamation (1863)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "accessed": "2026-12-21",
+      "supports": "Meaning"
+    },
+    {
+      "title": "The Forgotten: The Contraband of America and the Road to Freedom",
+      "publisher": "National Trust for Historic Preservation",
+      "url": "https://savingplaces.org/stories/the-forgotten-the-contraband-of-america-and-the-road-to-freedom",
+      "accessed": "2026-12-21",
+      "supports": "Headline; body; The boat: rowed across Hampton Roads"
+    },
+    {
+      "title": "The Forgotten: The Contraband of America and the Road to Freedom",
+      "publisher": "National Trust for Historic Preservation",
+      "url": "https://savingplaces.org/stories/the-forgotten-the-contraband-of-america-and-the-road-to-freedom",
+      "accessed": "2026-12-21",
+      "supports": "The boat: North Carolina, away from their families"
+    },
+    {
+      "title": "The Forgotten: The Contraband of America and the Road to Freedom",
+      "publisher": "National Trust for Historic Preservation",
+      "url": "https://savingplaces.org/stories/the-forgotten-the-contraband-of-america-and-the-road-to-freedom",
+      "accessed": "2026-12-21",
+      "supports": "Foreign country: Butler no abolitionist"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "Body: six weeks in; The boat: Virginia votes to leave"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "Body; The boat: who they were and what they were forced to build"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "The boat: others turned away"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "The boat: the law"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "Foreign country: white flag, next day"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "Foreign country: Butler the lawyer; recorded decades later"
+    },
+    {
+      "title": "Butler’s Book: autobiography and personal reminiscences (1892)",
+      "publisher": "Benjamin F. Butler (Internet Archive full text)",
+      "url": "https://archive.org/stream/autobiographyper00butl/autobiographyper00butl_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Foreign country: his answer"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "Foreign country: Massachusetts lawyer"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "Foreign country: not freedom"
+    },
+    {
+      "title": "Freedom’s Fortress and the “Contraband Decision”",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2023/01/freedoms-fortress-and-the-contraband-decision/",
+      "accessed": "2026-12-21",
+      "supports": "Foreign country: newspapers and the word contraband"
+    },
+    {
+      "title": "Commander of the Department of Virginia to the General-in-Chief of the Army, May 27, 1861",
+      "publisher": "Freedmen and Southern Society Project, University of Maryland",
+      "url": "https://www.freedmen.umd.edu/Butler.html",
+      "accessed": "2026-12-21",
+      "supports": "Entire families: families arriving"
+    },
+    {
+      "title": "Commander of the Department of Virginia to the General-in-Chief of the Army, May 27, 1861",
+      "publisher": "Freedmen and Southern Society Project, University of Maryland",
+      "url": "https://www.freedmen.umd.edu/Butler.html",
+      "accessed": "2026-12-21",
+      "supports": "Entire families: beyond his theory"
+    },
+    {
+      "title": "Commander of the Department of Virginia to the General-in-Chief of the Army, May 27, 1861",
+      "publisher": "Freedmen and Southern Society Project, University of Maryland",
+      "url": "https://www.freedmen.umd.edu/Butler.html",
+      "accessed": "2026-12-21",
+      "supports": "Entire families: his question"
+    },
+    {
+      "title": "Commander of the Department of Virginia to the General-in-Chief of the Army, May 27, 1861",
+      "publisher": "Freedmen and Southern Society Project, University of Maryland",
+      "url": "https://www.freedmen.umd.edu/Butler.html",
+      "accessed": "2026-12-21",
+      "supports": "Entire families: humanity and politics"
+    },
+    {
+      "title": "Fort Monroe and the “Contrabands of War”",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/fort-monroe-and-the-contrabands-of-war.htm",
+      "accessed": "2026-12-21",
+      "supports": "The new aim: Congress backs Butler"
+    },
+    {
+      "title": "Fort Monroe during the Civil War",
+      "publisher": "Encyclopedia Virginia",
+      "url": "https://encyclopediavirginia.org/entries/fort-monroe-during-the-civil-war/",
+      "accessed": "2026-12-21",
+      "supports": "The new aim: August 1861"
+    },
+    {
+      "title": "African Americans and the Defenses of Washington",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/cwdw/learn/historyculture/african-americans-and-the-defenses-of-washington.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body: about half a million"
+    },
+    {
+      "title": "New Estimates of US Civil War Mortality from Full-Census Records",
+      "publisher": "Barceló, Jensen, Peisakhin and Zhai, PNAS (2024), excerpted by Bunk History",
+      "url": "https://www.bunkhistory.org/resources/new-estimates-of-us-civil-war-mortality-from-full-census-records",
+      "accessed": "2026-12-21",
+      "supports": "The new aim: nearly 700,000 lives"
+    },
+    {
+      "title": "13th Amendment to the U.S. Constitution: Abolition of Slavery (1865)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+      "accessed": "2026-12-21",
+      "supports": "The new aim: December 1865"
+    },
+    {
+      "title": "13th Amendment to the U.S. Constitution: Abolition of Slavery (1865)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+      "accessed": "2026-12-21",
+      "supports": "The new aim: the exception"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000579.jpg",
+    "render": "original",
+    "description": "Men, women and children who had reached Union lines, outside a wooden house at Cumberland Landing, Virginia, in May 1862, a year after the three men rowed to Fort Monroe.",
+    "creator": "James F. Gibson",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cumberland_Landing,_Va._Group_of_%27contrabands%27_at_Foller%27s_house_LOC_cwpb.01005.tif",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Cumberland_Landing%2C_Va._Group_of_%27contrabands%27_at_Foller%27s_house_LOC_cwpb.01005.tif",
+    "license": "Public domain",
+    "credit": "James F. Gibson, 1862. Library of Congress, via Wikimedia Commons",
+    "modifications": "Cropped to the picture area to remove the scan’s borders and the damaged lower edge of the glass negative; downscaled to 2000 px wide; TIFF converted to JPEG.",
+    "restrictions": null,
+    "accessed": "2026-12-21",
+    "sha256": "8d681a421699e91b6ee2f4c4e6aedb3eddb44f463b6c5d13962b6c29863fe112",
+    "width": 2000,
+    "height": 1467,
+    "bytes": 854337
+  },
+  "drawing": {
+    "file": "MD000579-drawing.svg",
+    "description": "A schematic night scene: three figures in a small rowboat under a full moon, with a low walled fort and its flag across the water. Labelled MAY 23, 1861."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

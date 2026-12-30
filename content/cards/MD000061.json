@@ -1,0 +1,161 @@
+{
+  "id": "MD000061",
+  "subject": {
+    "title": "Epictetus – Enchiridion",
+    "canon_ref": "canon.txt:375"
+  },
+  "kind": "practice",
+  "category": "Philosophy",
+  "date": null,
+  "format": 2,
+  "headline": "What is yours to decide",
+  "turn": "Then someone stole his lamp.",
+  "body": "In the *Enchiridion*, Epictetus puts your judgments and choices in your hands and leaves outcomes and reputation to circumstance. Before a hard conversation, decide what you mean to say and how you want to listen. How the other person takes it is theirs. This is a Stoic exercise in judgment.",
+  "story": [
+    {
+      "label": "The thief",
+      "text": "Epictetus, once a slave, kept an iron lamp beside his household gods. Hearing a noise, he ran down. It was gone.\n\nTomorrow, he told himself, you will find a clay one. “A man only loses that which he has.”\n\nHis student Arrian wrote the story down in the *Discourses*. The *Enchiridion*, or handbook, has a matching drill. A little wine stolen? “This is the price paid for peace and tranquillity.”"
+    },
+    {
+      "label": "Two prices",
+      "text": "The thief paid too, Epictetus said: “for a lamp he became a thief.”\n\nThen came a collector. The satirist Lucian mentions a man who gave three thousand drachmas for the philosopher’s clay lamp. He supposed, Lucian jokes, that reading by it at night would bring him the wisdom of Epictetus in his dreams.\n\nThe handbook’s opening lines list what is beyond our power. Property is there, right after the body.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000061-b2.svg",
+        "description": "A small clay oil lamp, lit, with a price tag tied to its handle. Labelled 3,000 DRACHMAS."
+      }
+    }
+  ],
+  "closing": "What part of this situation is yours to decide?",
+  "constellations": [
+    {
+      "id": "stoicism",
+      "name": "Stoicism and Its Heirs"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Enchiridion, short enough for one sitting",
+      "url": "https://www.gutenberg.org/ebooks/45109"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "philosophy_not_science",
+  "sources": [
+    {
+      "title": "Epictetus",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epictetus/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: outcomes and reputation are external to our choices"
+    },
+    {
+      "title": "Epictetus, The Enchiridion, translated by Thomas W. Higginson",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: what is ours to decide"
+    },
+    {
+      "title": "Epictetus",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/epictetu/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Epictetus was a Stoic"
+    },
+    {
+      "title": "Epictetus",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epictetus/",
+      "accessed": "2026-12-27",
+      "supports": "The thief: he had been a slave"
+    },
+    {
+      "title": "Epictetus",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/epictetu/",
+      "accessed": "2026-12-27",
+      "supports": "The thief: the lamp story comes from the Discourses, recorded by his student Arrian"
+    },
+    {
+      "title": "A Selection from the Discourses of Epictetus with the Encheiridion, translated by George Long",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The thief: the iron lamp is stolen"
+    },
+    {
+      "title": "A Selection from the Discourses of Epictetus with the Encheiridion, translated by George Long",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "accessed": "2026-12-27",
+      "supports": "The thief: an earthen lamp tomorrow; a man only loses what he has"
+    },
+    {
+      "title": "Epictetus",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epictetus/",
+      "accessed": "2026-12-27",
+      "supports": "The thief: Enchiridion means handbook"
+    },
+    {
+      "title": "Epictetus, The Enchiridion, translated by Thomas W. Higginson",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+      "accessed": "2026-12-27",
+      "supports": "The thief: the drill with little things"
+    },
+    {
+      "title": "A Selection from the Discourses of Epictetus with the Encheiridion, translated by George Long",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two prices: what the thief paid"
+    },
+    {
+      "title": "Lucian, The Ignorant Book-Collector, translated by A. M. Harmon",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Ignorant_Book-Collector",
+      "accessed": "2026-12-27",
+      "supports": "Two prices: three thousand drachmas for the clay lamp"
+    },
+    {
+      "title": "Lucian, The Ignorant Book-Collector, translated by A. M. Harmon",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Ignorant_Book-Collector",
+      "accessed": "2026-12-27",
+      "supports": "Two prices: wisdom in his dreams"
+    },
+    {
+      "title": "Epictetus, The Enchiridion, translated by Thomas W. Higginson",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+      "accessed": "2026-12-27",
+      "supports": "Two prices: property is beyond our power"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000061.svg",
+    "render": "template",
+    "description": "An inner circle represents choices within a wider field of circumstances",
+    "creator": "MicroDoc (original)",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original work",
+    "credit": "MicroDoc",
+    "sha256": "be4535e492a8799b6fe829ed6cd39d6254ed64171ead278f7bc30940ce02dcab",
+    "bytes": 410,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

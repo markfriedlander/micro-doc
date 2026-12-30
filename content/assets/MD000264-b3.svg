@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 112H170"/>
+    <circle cx="74" cy="56" r="5"/>
+    <path d="M74 61V86M74 86L68 112M74 86L80 112M74 67L66 82M74 67L82 82"/>
+    <circle cx="126" cy="28" r="6" stroke-width="1.2"/>
+    <path d="M116 34Q117 20 126 18Q135 20 136 34" stroke-dasharray="2 2.5"/>
+    <path d="M116 34Q110 38 106 48L102 112H150L146 48Q142 38 136 34" stroke-dasharray="2 2.5"/>
+    <path d="M110 54Q118 64 126 62Q134 64 142 54" stroke-width="1" stroke-dasharray="2 2.5"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IF SHE STOOD</text>
+</svg>

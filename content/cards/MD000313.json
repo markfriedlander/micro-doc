@@ -1,0 +1,330 @@
+{
+  "id": "MD000313",
+  "subject": {
+    "title": "Hippocrates – Theory of Medicine",
+    "canon_ref": "canon.txt:159 Hippocrates – Theory of Medicine"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": null,
+  "format": 2,
+  "headline": "A Greek doctor refused to call epilepsy sacred.",
+  "turn": "His explanation was wrong. So why does his argument still matter?",
+  "body": "*On the Sacred Disease*, a medical treatise of about 400 BCE under Hippocrates’ name, argues that epilepsy is no more divine than any other illness and has a natural cause. The cause it gives, phlegm flooding the brain, was wrong. The insistence on looking for one has lasted.",
+  "story": [
+    {
+      "label": "A name, many hands",
+      "text": "Start with the author. Almost nothing is known of the first physician named Hippocrates, says the US National Library of Medicine. There may have been several, all teachers at the medical school on the island of Cos.\n\nThe writings under his name, about sixty of them, were probably written by several authors over centuries, and they sometimes contradict each other."
+    },
+    {
+      "label": "The sacred disease",
+      "text": "An epileptic seizure can bring involuntary movement, sometimes loss of consciousness. The Greeks called the condition the sacred disease, and healers treated it with purifications and incantations.\n\nThe author disagrees in his first lines. People think it divine, he writes, ‘from ignorance and wonder, because it is not at all like to other diseases.’ Yet other illnesses are just as wonderful, and nobody calls them sacred."
+    },
+    {
+      "label": "The goatskin test",
+      "text": "He accuses the healers of hiding behind the gods. They forbade patients goat’s flesh, black robes, sleeping on goatskins. If the patient recovered, the healers took the credit; if he died, the gods were to blame.\n\nThen he tests their rule. The Libyans of the interior all sleep on goatskins and live on goat’s flesh. By that logic, none of them would be free of the disease."
+    },
+    {
+      "label": "The goat’s head",
+      "text": "He offers evidence of his own. Goats, he says, suffer the disease more often than other animals. Cut open the head of one that has it, and ‘you will find the brain humid, full of sweat, and having a bad smell.’\n\nHis conclusion is the heart of the treatise: ‘it is not a god that injures the body, but disease.’"
+    },
+    {
+      "label": "From the brain",
+      "text": "He places the disease in the brain, which he believed governs far more than seizures. ‘Men ought to know that from nothing else but the brain come joys, delights, laughter and sports, and sorrows, griefs, despondency, and lamentations.’\n\nThe heart and diaphragm, he insists, have nothing to do with understanding. It is the brain that lets us see, hear and judge."
+    },
+    {
+      "label": "The wrong answer",
+      "text": "His mechanism belongs to ancient theory. The brain, he says, floods with phlegm, so the disease strikes phlegmatic people and spares the bilious. Phlegm and yellow bile, blood and black bile were the four humours. Health meant keeping them in balance, sometimes by bloodletting or purging.\n\nThe Roman-era physician Galen built on the humours. His theories became dogma in the West, and his works shaped medicine for some fifteen centuries.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000313-b6.svg",
+        "description": "A balance scale with two small drops in each pan, standing for the four humours, held level. Labelled FOUR HUMOURS."
+      }
+    },
+    {
+      "label": "Still sacred?",
+      "text": "Today the World Health Organization describes epilepsy as a chronic disease of the brain. Seizures come from excessive electrical discharges in groups of brain cells. About 50 million people have it, and up to 70 percent could be seizure-free with proper treatment.\n\nYet the WHO notes that fear and stigma have surrounded epilepsy for centuries, and still do in many countries."
+    }
+  ],
+  "meaning": "The treatise got the mechanism wrong and the method right. It refused to let wonder stand in for an explanation, and it looked to the brain. That refusal outlived its phlegm, and, given the stigma that remains, still has work to do.",
+  "closing": "How can a wrong explanation still move medicine in the right direction?",
+  "related": [
+    {
+      "id": "MD000157",
+      "why": "Aristotle, who also cut open animals to see how they worked"
+    },
+    {
+      "id": "MD000227",
+      "why": "MRI, a later way of imaging the brain’s soft tissue, which the treatise could only guess at"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read On the Sacred Disease (Francis Adams translation)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html"
+    },
+    {
+      "kind": "read",
+      "title": "The National Library of Medicine on Greek medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The sacred disease: no more divine than other diseases, with a natural cause; written about 400 BCE"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover: date of the treatise"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover and A name, many hands: the Hippocratic Corpus, about sixty works by several authors, sometimes contradictory"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "A name, many hands: several authors over centuries; contradictory advice"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "A name, many hands: virtually nothing known; perhaps several, teachers at the school on Cos"
+    },
+    {
+      "title": "Epilepsy (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy",
+      "accessed": "2026-12-09",
+      "supports": "The sacred disease: seizures can involve involuntary movement, sometimes with loss of consciousness"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The sacred disease: ‘from ignorance and wonder’; treated by purifications and incantations"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The sacred disease: purifications and incantations"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The sacred disease: other wonderful diseases are not called sacred"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The goatskin test: the healers compared to charlatans using the divinity as a screen"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The goatskin test: bans on black robes and goatskins"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The goatskin test: credit if the patient recovers, the gods blamed if he dies"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The goatskin test: the Libyans counterexample"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The goat’s head: goats most often attacked; the brain humid, sweaty and foul-smelling; not a god but disease"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "The goat’s head: the conclusion"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "From the brain: the brain as the cause"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "From the brain: joys and sorrows come from the brain"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "From the brain: through it we see, hear and judge"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "From the brain: the heart and diaphragm have nothing to do with understanding"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The wrong answer: the brain inundated with phlegm"
+    },
+    {
+      "title": "On the Sacred Disease, by Hippocrates (Francis Adams translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "accessed": "2026-12-27",
+      "supports": "The wrong answer: phlegmatic people get the disease, bilious people do not"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "The wrong answer: the four humours, balance, bloodletting and purging"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "The wrong answer: bloodletting or purging"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "The wrong answer: Galen took up the humours"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "The wrong answer: Galen, physician to the Roman emperor"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "The wrong answer: Galen’s works dominant for fifteen centuries; his theories dogma in the West"
+    },
+    {
+      "title": "Greek Medicine",
+      "publisher": "US National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+      "accessed": "2026-12-09",
+      "supports": "The wrong answer: fifteen centuries"
+    },
+    {
+      "title": "Epilepsy (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy",
+      "accessed": "2026-12-09",
+      "supports": "Still sacred?: a chronic disease of the brain affecting about 50 million"
+    },
+    {
+      "title": "Epilepsy (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy",
+      "accessed": "2026-12-09",
+      "supports": "Still sacred?: excessive electrical discharges"
+    },
+    {
+      "title": "Epilepsy (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy",
+      "accessed": "2026-12-09",
+      "supports": "Still sacred?: up to 70% could be seizure-free"
+    },
+    {
+      "title": "Epilepsy (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy",
+      "accessed": "2026-12-09",
+      "supports": "Still sacred?: stigma for centuries and today"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000313.svg",
+    "render": "template",
+    "description": "A jagged trace leads to a head in profile with a marked point inside.",
+    "creator": "OpenAI Codex",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original drawing for MicroDoc",
+    "credit": "MicroDoc",
+    "accessed": "2026-12-09",
+    "modifications": "Original SVG",
+    "restrictions": null,
+    "sha256": "f7fca02bfabcbb7a7b5d08f499374c1e086dcc1429e75d36fcb1400cc142c35f",
+    "bytes": 476,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "drawing": {
+    "file": "MD000313-drawing.svg",
+    "description": "A jagged trace leads to a head in profile with a marked point inside."
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "revision": 2
+}

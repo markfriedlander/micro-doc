@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 60H160V74H40Z"/>
+    <path d="M52 60V74M64 60V74M76 60V74M88 60V74M100 60V74M112 60V74M124 60V74M136 60V74M148 60V74" stroke-width="1"/>
+    <path d="M58 60V68M70 60V68M94 60V68M106 60V68M118 60V68M142 60V68" stroke-width="2.5"/>
+    <path d="M44 74V104M156 74V104"/>
+    <path d="M60 112H140" stroke-width="1"/>
+    <path d="M64 112l6-6M78 112l6-6M92 112l6-6M106 112l6-6M120 112l6-6" stroke-width="1"/>
+    <path d="M86 78L88 98"/>
+    <path d="M80 78L82 98"/>
+    <path d="M82 98Q80 106 86 106L104 106Q108 104 104 100L88 97"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE-MAN BAND</text>
+</svg>

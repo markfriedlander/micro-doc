@@ -1,0 +1,318 @@
+{
+  "id": "MD000666",
+  "subject": {
+    "title": "Lalibela Rock-Hewn Churches — Ethiopia",
+    "canon_ref": "canon.txt:915"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "c. 1200, by tradition",
+    "kind": "built",
+    "start": 1200,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Lalibela’s churches were made by taking rock away.",
+  "turn": "So where do you look for what stood there before?",
+  "body": "The eleven medieval churches of Lalibela, in highland Ethiopia, were not built up but hewn from living rock. Local history credits King Lalibela and 24 years of work. Archaeologists see several stages of digging. But each new cut erased traces of the last, so Lalibela hides its own past.",
+  "story": [
+    {
+      "label": "Stairs to nowhere",
+      "text": "In 2008 the historian Marie-Laure Derat and the art historian Claire Bosc-Tiessé set out to map Lalibela precisely. Some churches, they noticed, had a door or a stairway that led nowhere.\n\nOne flight of steps ended above a deep hole. It made sense only if there had once been a floor there: a whole courtyard, since cut away."
+    },
+    {
+      "label": "The rubble",
+      "text": "“The further they dug, the more they erased the traces of previous work,” says Romain Mensan, one of the team. But the chips had to go somewhere. They piled up into hills.\n\nCutting into one, the team found debris, then a layer of soil where plants had grown, then more debris. The digging had stopped long enough for plants to take hold. Then it had begun again.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000666-b2.svg",
+        "description": "A schematic slice through a rubble heap on sloping bedrock: a lower mound of stone chips, a line of soil with tufts of grass along its top, and a second, larger mound of chips above it. Label: CHIPS, SOIL, CHIPS."
+      }
+    },
+    {
+      "label": "Before the king",
+      "text": "The heap held traces of hearths from before the 13th century. It also hid the ruins of a massive wall, two centuries older than King Lalibela’s reign.\n\nDerat’s scenario: an elite held the site around the 10th century; in the 13th, Lalibela turned some buildings into churches and carved others. The archaeologist David Phillipson goes further: the first cutting may be 7th or 8th century, only the last phase Lalibela’s."
+    }
+  ],
+  "meaning": "The faithful say angels built these churches. When a conservator had to drill into a church, he says, the priests collected the dust. The archaeologists would understand: here, part of the story lies in what was taken away.",
+  "closing": "If building means taking away, what do the ruins look like?",
+  "related": [
+    {
+      "id": "MD000531",
+      "why": "More churches made by removing rock, with columns that hold up nothing."
+    },
+    {
+      "id": "MD000607",
+      "why": "The Jerusalem church where most Christians believe Christ was buried; Lalibela, a ‘New Jerusalem’, has a replica of the tomb."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "In Ethiopia, Lalibela’s Mysteries (CNRS News)",
+      "url": "https://news.cnrs.fr/node/1425"
+    },
+    {
+      "kind": "watch",
+      "title": "Lalibela: a city dug in a rock, a 7-minute film (CNRS)",
+      "url": "https://news.cnrs.fr/node/1659"
+    },
+    {
+      "kind": "read",
+      "title": "Pilgrims, priests and stonemasons at Lalibela (60 Minutes)",
+      "url": "https://www.cbsnews.com/news/lalibela-rock-cut-churches-christmas-eve-60-minutes-2020-12-20/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Stairs to nowhere: a door or stairway leading nowhere"
+    },
+    {
+      "title": "Rock-Hewn Churches, Lalibela",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/18/",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Body: eleven medieval churches, in the heart of Ethiopia, carved out of rock"
+    },
+    {
+      "title": "Rock-Hewn Churches, Lalibela",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/18/",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Body: not built in the usual way but hewn from living rock"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "Headline and Turn: made by excavation, not construction, a problem for tracing the past"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "Body: local history credits King Lalibela and 24 years of work; highlands"
+    },
+    {
+      "title": "Lalibela: 11 churches, each sculpted out of a single block of stone 800 years ago",
+      "publisher": "CBS News, 60 Minutes",
+      "url": "https://www.cbsnews.com/news/lalibela-rock-cut-churches-christmas-eve-60-minutes-2020-12-20/",
+      "accessed": "2026-12-27",
+      "supports": "Date: the usual date, around 1200"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Body: several stages of digging"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Body: new work erased older traces"
+    },
+    {
+      "title": "Rock-cut stratigraphy: sequencing the Lalibela churches (abstract)",
+      "publisher": "Antiquity (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B53C45E7808B62840E6C5BF3F6380B88/S0003598X00067132a.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body and The rubble: the sequence can be read in the cuts and the spoil heaps"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Stairs to nowhere: the Lalibela Mission, launched 2008"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Stairs to nowhere: they began with a precise map"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Stairs to nowhere: Bosc-Tiessé is an art historian"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Stairs to nowhere: Derat is a historian"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "Stairs to nowhere: steps above a deep hole; there must have been a floor"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "Stairs to nowhere: a full courtyard, now gone"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "The rubble: Mensan’s words"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "The rubble: debris formed hills"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "The rubble: digging stopped, topsoil formed and vegetation grew"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "The rubble: soil, then more debris, so a second phase of digging"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Before the king: hearths in the rubble, from before the 13th century"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "Before the king: blocks of a massive wall, two centuries before the king’s reign"
+    },
+    {
+      "title": "Lalibela: a city dug in a rock (film and transcript)",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1659",
+      "accessed": "2026-12-27",
+      "supports": "Before the king: the heap hid the wall"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Before the king: Derat’s scenario, the 10th-century elite"
+    },
+    {
+      "title": "In Ethiopia, Lalibela's Mysteries",
+      "publisher": "CNRS News (French National Centre for Scientific Research)",
+      "url": "https://news.cnrs.fr/node/1425",
+      "accessed": "2026-12-27",
+      "supports": "Before the king: Lalibela’s arrival, buildings turned into churches and new ones carved"
+    },
+    {
+      "title": "Lalibela, Ethiopia, Rock-Hewn Churches",
+      "publisher": "World Archaeology",
+      "url": "https://world-archaeology.com/features/lalibela-ethiopa-rock-hewn-churches",
+      "accessed": "2026-12-27",
+      "supports": "Before the king: Phillipson on the oldest cutting"
+    },
+    {
+      "title": "Lalibela, Ethiopia, Rock-Hewn Churches",
+      "publisher": "World Archaeology",
+      "url": "https://world-archaeology.com/features/lalibela-ethiopa-rock-hewn-churches",
+      "accessed": "2026-12-27",
+      "supports": "Before the king, Date: Phillipson gives only the last phase to King Lalibela"
+    },
+    {
+      "title": "Lalibela: 11 churches, each sculpted out of a single block of stone 800 years ago",
+      "publisher": "CBS News, 60 Minutes",
+      "url": "https://www.cbsnews.com/news/lalibela-rock-cut-churches-christmas-eve-60-minutes-2020-12-20/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: believers say angels built the churches"
+    },
+    {
+      "title": "Lalibela: 11 churches, each sculpted out of a single block of stone 800 years ago",
+      "publisher": "CBS News, 60 Minutes",
+      "url": "https://www.cbsnews.com/news/lalibela-rock-cut-churches-christmas-eve-60-minutes-2020-12-20/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: drilling, and the priests collecting the dust (Simon Warrack, World Monuments Fund)"
+    },
+    {
+      "title": "Rock-Hewn Churches, Lalibela",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/18/",
+      "accessed": "2026-12-27",
+      "supports": "Related (MD000607): a New Jerusalem"
+    },
+    {
+      "title": "Rock-Hewn Churches, Lalibela",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/18/",
+      "accessed": "2026-12-27",
+      "supports": "Related (MD000607): a replica of the tomb of Christ"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000666.jpg",
+    "render": "original",
+    "description": "Biete Ghiorgis (the Church of St. George), Lalibela, seen from the rim of the pit it was cut into: a tall cross-shaped church of reddish rock standing free in its courtyard, with a figure in white seated on its steps. Photograph by Sailko, 2018.",
+    "creator": "Sailko",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg",
+    "license": "CC BY 3.0",
+    "credit": "Sailko, CC BY 3.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 6748 × 5848 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "41b3477224efe348596ff37865f59dd63b35a7d1458ac6cc31509942e47f4265",
+    "width": 2000,
+    "height": 1733,
+    "bytes": 1156398
+  },
+  "drawing": {
+    "file": "MD000666-drawing.svg",
+    "description": "A schematic cross-section: a church standing in a pit cut into solid rock, its roof level with the ground. On the right, steps cut into the rock stop in mid-air above the pit, with a dashed line where a floor might once have been. Label: CUT, NOT BUILT."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

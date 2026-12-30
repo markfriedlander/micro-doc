@@ -1,0 +1,232 @@
+{
+  "id": "MD000221",
+  "subject": {
+    "title": "Congress of Vienna (1815)",
+    "canon_ref": "canon.txt:1008"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1815",
+    "kind": "event",
+    "start": 1815,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A river crosses the map",
+  "turn": "It was free “to the sea.” But where does the sea begin?",
+  "body": "At the Congress of Vienna in 1815, powers sharing a navigable river agreed to regulate it together. The final act also created a commission for the Rhine. Amid the work of rearranging Europe, there was room for a practical thought: a boat following a river will meet somebody else’s rules.",
+  "story": [
+    {
+      "label": "To, not into",
+      "text": "Vienna’s rule was that shipping on the Rhine should be free, open to all with tolls held down, from where it became navigable *jusqu’à la mer*: to the sea.\n\nThe Dutch king held the river’s mouths, and his kingdom taxed goods passing through. *To* the sea, the Dutch argued, is not *into* it. And the sea begins where the tide is first noticeable, some distance up the river.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000221-b1.svg",
+        "description": "A schematic river, not a map, widening from left to right into the sea, with a small boat on it. A dashed line across the river marks where the tide is first felt; another marks the coast. Labelled WHERE IS THE SEA?"
+      }
+    },
+    {
+      "label": "The witness",
+      "text": "Cologne, newly Prussian, saw the Dutch taxes as a gross injustice. In the 1820s Berlin asked Wilhelm von Humboldt, its man on the river commission at Vienna, what the words meant.\n\nHe asked a British colleague. Then, write historians Hein Klemann and Joep Schenk, he agreed with the Dutch king.\n\nPrussia wasn’t blameless. Cargo still had to change boats at Cologne, a rule the river commission had decided to end."
+    },
+    {
+      "label": "Left open",
+      "text": "It took until March 31, 1831. The convention signed at Mainz sets out both readings and says the river states have chosen to leave all the questions of principle “intact.” Then it settles the practical things: lower tolls, no forced change of boats.\n\nArticle 1 still says *jusqu’à la mer*. The commission Vienna created still exists, in Strasbourg."
+    }
+  ],
+  "closing": "Trace the river across the border and keep going.",
+  "related": [
+    {
+      "id": "MD000564",
+      "why": "In March 1848 Metternich, the Austrian statesman at the heart of the post-1815 order, fled Vienna."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "age-of-revolutions",
+      "name": "The Age of Revolutions"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Central Commission for the Navigation of the Rhine",
+      "url": "https://www.ccr-zkr.org/en/history",
+      "accessed": "2026-12-29",
+      "supports": "Body: the 1815 Final Act created the Rhine commission"
+    },
+    {
+      "title": "Final Act of the Congress of Vienna",
+      "publisher": "The World and Japan Database",
+      "url": "https://worldjpn.net/documents/texts/pw/18150609.O1E.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: states sharing a navigable river regulate it together"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "To, not into: Rhine navigation free from where the river became navigable to the sea"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "To, not into: free meant no discrimination, not no tolls"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "To, not into: the commission was to see tolls reduced"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn and To, not into: the Dutch reading, to and not into the sea, which began where the tide was noticeable"
+    },
+    {
+      "title": "The Central Commission for the Navigation on the Rhine, 1815-1914 (Hein A.M. Klemann)",
+      "publisher": "Erasmus University Rotterdam",
+      "url": "https://www.eur.nl/sites/corporate/files/ECHR-2013-1_Klemann_CCNR.pdf",
+      "accessed": "2026-12-29",
+      "supports": "To, not into: the French words, to and not into"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "To, not into: the Netherlands held the river’s mouths and North Sea ports"
+    },
+    {
+      "title": "The Central Commission for the Navigation on the Rhine, 1815-1914 (Hein A.M. Klemann)",
+      "publisher": "Erasmus University Rotterdam",
+      "url": "https://www.eur.nl/sites/corporate/files/ECHR-2013-1_Klemann_CCNR.pdf",
+      "accessed": "2026-12-29",
+      "supports": "To, not into: Dutch transit taxes"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The witness: Cologne businessmen’s anger, in the new Prussian provinces"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The witness: Berlin asked Humboldt, a former representative on the Vienna river commission"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The witness: Humboldt consulted his British colleague and agreed with the Dutch king"
+    },
+    {
+      "title": "The Central Commission for the Navigation on the Rhine, 1815-1914 (Hein A.M. Klemann)",
+      "publisher": "Erasmus University Rotterdam",
+      "url": "https://www.eur.nl/sites/corporate/files/ECHR-2013-1_Klemann_CCNR.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The witness: Humboldt was Prussia’s representative"
+    },
+    {
+      "title": "The Central Commission for the Navigation on the Rhine, 1815-1914 (Hein A.M. Klemann)",
+      "publisher": "Erasmus University Rotterdam",
+      "url": "https://www.eur.nl/sites/corporate/files/ECHR-2013-1_Klemann_CCNR.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The witness: Vienna’s river commission decided to end the forced change of boats at Cologne"
+    },
+    {
+      "title": "The Rhine in the long 19th century (Hein A.M. Klemann and Joep Schenk)",
+      "publisher": "Routledge, via Erasmus University Rotterdam",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The witness: the forced change of boats at Cologne lasted until 1831"
+    },
+    {
+      "title": "History",
+      "publisher": "Central Commission for the Navigation of the Rhine",
+      "url": "https://www.ccr-zkr.org/en/history",
+      "accessed": "2026-12-29",
+      "supports": "Left open: 31 March 1831"
+    },
+    {
+      "title": "Convention conclue à Mayence (31 March 1831), as laid before the Belgian parliament",
+      "publisher": "Chambre des représentants de Belgique",
+      "url": "https://www.lachambre.be/FLWB/PDF/digidoc/DPS/K0501/K05011087/K05011087.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Left open: the river states chose to leave the questions of principle intact (French: “de laisser intactes toutes les questions”)"
+    },
+    {
+      "title": "Convention conclue à Mayence (31 March 1831), as laid before the Belgian parliament",
+      "publisher": "Chambre des représentants de Belgique",
+      "url": "https://www.lachambre.be/FLWB/PDF/digidoc/DPS/K0501/K05011087/K05011087.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Left open: Article 1 repeats the phrase"
+    },
+    {
+      "title": "The Central Commission for the Navigation on the Rhine, 1815-1914 (Hein A.M. Klemann)",
+      "publisher": "Erasmus University Rotterdam",
+      "url": "https://www.eur.nl/sites/corporate/files/ECHR-2013-1_Klemann_CCNR.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Left open: lower tolls, end of the forced change of boats"
+    },
+    {
+      "title": "History",
+      "publisher": "Central Commission for the Navigation of the Rhine",
+      "url": "https://www.ccr-zkr.org/en/history",
+      "accessed": "2026-12-29",
+      "supports": "Left open: headquarters moved to Strasbourg; the commission is still at work"
+    },
+    {
+      "title": "History",
+      "publisher": "Central Commission for the Navigation of the Rhine",
+      "url": "https://www.ccr-zkr.org/en/history",
+      "accessed": "2026-12-29",
+      "supports": "Left open: the seat is in Strasbourg"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Rhine in the long 19th century (Klemann and Schenk, PDF)",
+      "url": "https://pure.eur.nl/ws/files/158749944/10.4324_9781315617404-2_chapter.pdf"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://collections.louvre.fr/en/ark:/53355/cl020016156",
+    "description": "Jean-Baptiste Isabey’s 1815 drawing of delegates at the Congress of Vienna.",
+    "creator": "Jean-Baptiste Isabey (drawing); C. Jean (photograph)",
+    "credit": "Musée du Louvre, RF 3858, recto. © GrandPalaisRmn / C. Jean",
+    "accessed": "2026-11-30"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000221-drawing.svg",
+    "description": "A boat keeps to a river that crosses a border."
+  },
+  "revision": 5
+}

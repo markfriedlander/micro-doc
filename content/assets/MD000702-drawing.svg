@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="26" cy="86" r="7"/>
+    <path d="M26 93v18M26 98l-8 8M26 98l8 8M26 111l-6 13M26 111l6 13"/>
+    <circle cx="38" cy="74" r="1.5"/><circle cx="45" cy="67" r="2.5"/>
+    <path d="M58 70c-9-1-13-12-5-18-5-10 5-20 14-17 5-11 21-12 27-3 9-6 22 0 22 10 9 3 11 15 3 20 2 10-9 16-17 11-6 8-19 8-24 1-8 5-18 3-20-4z"/>
+    <path d="M70 33h31"/>
+    <path d="M83 33v9M88 33v9M83 42l2.5 3 2.5-3M85.5 45v11"/>
+    <circle cx="85.5" cy="60.5" r="4.5"/>
+    <path d="M85.5 53c-6-1-12-3-17-9 0 6 1 9 3 12 3-1 5 0 6 2 2-2 5-3 8-3M85.5 53c6-1 12-3 17-9 0 6-1 9-3 12-3-1-5 0-6 2-2-2-5-3-8-3"/>
+    <path d="M160 86c-7-7-14-8-21-4 4 1 6 4 6 8 4-2 7-1 9 2 2-1 4-1 6 1 2-2 4-2 6-1 2-3 5-4 9-2 0-4 2-7 6-8-7-4-14-3-21 4z"/>
+    <path d="M157.5 85l-1-5 3 2.5h1l3-2.5-1 5"/>
+    <path d="M153 101c4 3 10 3 14 0M149 107c6 5 16 5 22 0M145 113c8 7 22 7 30 0"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">NOT THE BAT</text>
+</svg>

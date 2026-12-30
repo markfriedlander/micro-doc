@@ -1,0 +1,294 @@
+{
+  "id": "MD000776",
+  "subject": {
+    "title": "Dr. Strangelove (1964)",
+    "canon_ref": "canon.txt:504"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1964",
+    "kind": "released",
+    "start": 1964,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Stanley Kubrick meant to make a serious film about the bomb.",
+  "turn": "The truest parts kept coming out funny.",
+  "body": "In *Dr. Strangelove* (1964), an unhinged American general orders a nuclear attack on the Soviet Union without asking the president. It was criticized as implausible. Secret papers, published decades later, show that the question of who could start a nuclear war was no joke.",
+  "story": [
+    {
+      "label": "Thrown out",
+      "text": "Kubrick was adapting *Red Alert*, a serious thriller by Peter George, a former RAF pilot. As he told it later, he tried to imagine it really happening, and ideas kept coming that he threw away. “I can’t do this,” he told himself. “People will laugh.”\n\nAfter a month or so he saw that what he was throwing out was the most truthful part. So he made “a nightmare comedy.”"
+    },
+    {
+      "label": "Impossible",
+      "text": "The film opened in January 1964. An expert at a London think tank found its events “impossible on a dozen counts.”\n\nThe Air Force, meanwhile, made a film of its own. *SAC Command Post* set out to show that nuclear war couldn’t be “triggered by unauthorized launch.” It was never used publicly, for reasons that “remain puzzling,” says the National Security Archive, which put it online in 2010."
+    },
+    {
+      "label": "The papers",
+      "text": "In the 1950s President Eisenhower had secretly given top commanders advance authority to use nuclear weapons in an emergency, if there was no time to reach him. It was meant for an attack, not for a rogue general. Still, a White House aide warned Kennedy of the danger.\n\nIn March 1964, weeks after the film opened, President Johnson approved an updated version. Documents proving it were first published in 1998."
+    },
+    {
+      "label": "No lock",
+      "text": "And if someone broke the rules? While the film played, the journalist Eric Schlosser writes, “there was nothing to prevent” an American bomber crew from using its weapons on the Soviets. The Joint Chiefs thought discipline was the best safeguard.\n\nCoded switches, which lock a weapon until given the right number, reached the Air Force’s bombers and land-based missiles in the 1970s. The Navy’s submarine missiles waited until the 1990s."
+    }
+  ],
+  "closing": "What else gets thrown out because people will laugh?",
+  "related": [
+    {
+      "id": "MD000222",
+      "why": "The real crisis, fifteen months before the film opened."
+    },
+    {
+      "id": "MD000032",
+      "why": "Kubrick’s next film, where the machines are calmer than the people."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "cold-war",
+      "name": "The Cold War"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Air Force’s answer to Hollywood, with the film to watch (National Security Archive)",
+      "url": "https://nsarchive2.gwu.edu/nukevault/ebb304/"
+    },
+    {
+      "kind": "read",
+      "title": "Who could give the order? The declassified papers (National Security Archive)",
+      "url": "https://nsarchive2.gwu.edu/news/19980319.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Air Force versus Hollywood: Documentary on “SAC Command Post” Tried to Rebut “Dr. Strangelove” and “Fail Safe”",
+      "publisher": "National Security Archive, George Washington University (William Burr)",
+      "url": "https://nsarchive2.gwu.edu/nukevault/ebb304/",
+      "accessed": "2026-12-29",
+      "supports": "Cover: the plot"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "Cover: without asking the president"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "Impossible: a dozen counts"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "Cover: criticized as implausible"
+    },
+    {
+      "title": "Stanley Kubrick interviewed by Joseph Gelmis (from The Film Director as Superstar, 1970)",
+      "publisher": "Scraps from the Loft",
+      "url": "https://scrapsfromtheloft.com/movies/stanley-kubrick-interview-joseph-gelmis/",
+      "accessed": "2026-12-29",
+      "supports": "Headline; Thrown out: a serious film"
+    },
+    {
+      "title": "Stanley Kubrick interviewed by Joseph Gelmis (from The Film Director as Superstar, 1970)",
+      "publisher": "Scraps from the Loft",
+      "url": "https://scrapsfromtheloft.com/movies/stanley-kubrick-interview-joseph-gelmis/",
+      "accessed": "2026-12-29",
+      "supports": "Thrown out: people will laugh"
+    },
+    {
+      "title": "Stanley Kubrick interviewed by Joseph Gelmis (from The Film Director as Superstar, 1970)",
+      "publisher": "Scraps from the Loft",
+      "url": "https://scrapsfromtheloft.com/movies/stanley-kubrick-interview-joseph-gelmis/",
+      "accessed": "2026-12-29",
+      "supports": "Turn; Thrown out: the most truthful"
+    },
+    {
+      "title": "Stanley Kubrick interviewed by Joseph Gelmis (from The Film Director as Superstar, 1970)",
+      "publisher": "Scraps from the Loft",
+      "url": "https://scrapsfromtheloft.com/movies/stanley-kubrick-interview-joseph-gelmis/",
+      "accessed": "2026-12-29",
+      "supports": "Thrown out: a nightmare comedy"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "Thrown out: Peter George and Red Alert"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "Impossible: the opening"
+    },
+    {
+      "title": "The Air Force versus Hollywood: Documentary on “SAC Command Post” Tried to Rebut “Dr. Strangelove” and “Fail Safe”",
+      "publisher": "National Security Archive, George Washington University (William Burr)",
+      "url": "https://nsarchive2.gwu.edu/nukevault/ebb304/",
+      "accessed": "2026-12-29",
+      "supports": "Impossible: the Air Force’s film"
+    },
+    {
+      "title": "The Air Force versus Hollywood: Documentary on “SAC Command Post” Tried to Rebut “Dr. Strangelove” and “Fail Safe”",
+      "publisher": "National Security Archive, George Washington University (William Burr)",
+      "url": "https://nsarchive2.gwu.edu/nukevault/ebb304/",
+      "accessed": "2026-12-29",
+      "supports": "Impossible: made at the same time"
+    },
+    {
+      "title": "The Air Force versus Hollywood: Documentary on “SAC Command Post” Tried to Rebut “Dr. Strangelove” and “Fail Safe”",
+      "publisher": "National Security Archive, George Washington University (William Burr)",
+      "url": "https://nsarchive2.gwu.edu/nukevault/ebb304/",
+      "accessed": "2026-12-29",
+      "supports": "Impossible: never used"
+    },
+    {
+      "title": "The Air Force versus Hollywood: Documentary on “SAC Command Post” Tried to Rebut “Dr. Strangelove” and “Fail Safe”",
+      "publisher": "National Security Archive, George Washington University (William Burr)",
+      "url": "https://nsarchive2.gwu.edu/nukevault/ebb304/",
+      "accessed": "2026-12-29",
+      "supports": "Impossible: online in 2010"
+    },
+    {
+      "title": "First Documented Evidence That U.S. Presidents Predelegated Nuclear Weapons Release Authority to the Military",
+      "publisher": "National Security Archive, George Washington University (1998)",
+      "url": "https://nsarchive2.gwu.edu/news/19980319.htm",
+      "accessed": "2026-12-29",
+      "supports": "Cover; The papers: advance authority"
+    },
+    {
+      "title": "First Documented Evidence That U.S. Presidents Predelegated Nuclear Weapons Release Authority to the Military",
+      "publisher": "National Security Archive, George Washington University (1998)",
+      "url": "https://nsarchive2.gwu.edu/news/19980319.htm",
+      "accessed": "2026-12-29",
+      "supports": "The papers: Eisenhower, from the 1950s"
+    },
+    {
+      "title": "First Documented Evidence That U.S. Presidents Predelegated Nuclear Weapons Release Authority to the Military",
+      "publisher": "National Security Archive, George Washington University (1998)",
+      "url": "https://nsarchive2.gwu.edu/news/19980319.htm",
+      "accessed": "2026-12-29",
+      "supports": "The papers: no time to reach him"
+    },
+    {
+      "title": "Newly Declassified Documents on Advance Presidential Authorization of Nuclear Weapons Use",
+      "publisher": "National Security Archive, George Washington University",
+      "url": "https://nsarchive2.gwu.edu/news/predelegation2/predel2.htm",
+      "accessed": "2026-12-29",
+      "supports": "The papers: not for a rogue general"
+    },
+    {
+      "title": "First Documented Evidence That U.S. Presidents Predelegated Nuclear Weapons Release Authority to the Military",
+      "publisher": "National Security Archive, George Washington University (1998)",
+      "url": "https://nsarchive2.gwu.edu/news/19980319.htm",
+      "accessed": "2026-12-29",
+      "supports": "The papers: the warning to Kennedy"
+    },
+    {
+      "title": "First Documented Evidence That U.S. Presidents Predelegated Nuclear Weapons Release Authority to the Military",
+      "publisher": "National Security Archive, George Washington University (1998)",
+      "url": "https://nsarchive2.gwu.edu/news/19980319.htm",
+      "accessed": "2026-12-29",
+      "supports": "The papers: March 1964"
+    },
+    {
+      "title": "First Documented Evidence That U.S. Presidents Predelegated Nuclear Weapons Release Authority to the Military",
+      "publisher": "National Security Archive, George Washington University (1998)",
+      "url": "https://nsarchive2.gwu.edu/news/19980319.htm",
+      "accessed": "2026-12-29",
+      "supports": "The papers: first published in 1998"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "No lock: nothing to prevent it"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "No lock: discipline"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "No lock: what the switches do"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "No lock: bombers and missiles, the 1970s"
+    },
+    {
+      "title": "Almost Everything in “Dr. Strangelove” Was True",
+      "publisher": "The New Yorker (Eric Schlosser; gives away the ending)",
+      "url": "https://www.newyorker.com/news/news-desk/almost-everything-in-dr-strangelove-was-true",
+      "accessed": "2026-12-29",
+      "supports": "No lock: while the film was in theaters"
+    },
+    {
+      "title": "Permissive Action Links",
+      "publisher": "Steven M. Bellovin, Columbia University",
+      "url": "https://www.cs.columbia.edu/~smb/nsam-160/pal.html",
+      "accessed": "2026-12-29",
+      "supports": "No lock: bombers and strategic missiles, by 1976/7"
+    },
+    {
+      "title": "Permissive Action Links",
+      "publisher": "Steven M. Bellovin, Columbia University",
+      "url": "https://www.cs.columbia.edu/~smb/nsam-160/pal.html",
+      "accessed": "2026-12-29",
+      "supports": "No lock: the Navy went without"
+    },
+    {
+      "title": "Summary of the 1992 Final Report of the Federal Advisory Committee on Nuclear Fail-Safe and Risk Reduction",
+      "publisher": "Nuclear Threat Initiative",
+      "url": "https://www.nti.org/wp-content/uploads/2026/06/NTI_Summary-of-the-Final-Report_r2.pdf",
+      "accessed": "2026-12-29",
+      "supports": "No lock: submarine missiles, the 1990s"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Dr._Strangelove_-_The_War_Room.png",
+    "description": "The War Room in Dr. Strangelove: men sit around a huge round table under a glowing ring of light, many holding telephones, with giant maps of the world dotted with lights behind them.",
+    "credit": "Trailer for Dr. Strangelove (1964), Columbia Pictures, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000776-drawing.svg",
+    "description": "A wastebasket heaped with crumpled pages. One page has folded itself into a paper airplane and is flying up and out. Label: PEOPLE WILL LAUGH."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

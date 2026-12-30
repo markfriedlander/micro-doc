@@ -1,0 +1,250 @@
+{
+  "id": "MD000019",
+  "subject": {
+    "title": "Machu Picchu",
+    "canon_ref": "canon.txt:822 Machu Picchu — Peru"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "c. 1450",
+    "kind": "built",
+    "start": 1450,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The mountain drains",
+  "turn": "How does a mountain city survive centuries of rain, untended?",
+  "body": "At Machu Picchu, Inca builders laid out agricultural terraces on a steep Andean site. Gravel and stones beneath the soil helped carry water away. That hidden drainage helps explain why so much of the settlement endured centuries of rain, long after the people who maintained it had gone.",
+  "story": [
+    {
+      "label": "The farmers",
+      "text": "July 24, 1911. The American explorer Hiram Bingham climbs toward some ruins, not expecting much, and finds people at home. Two farmers, Richarte and Alvarez, have lived up there for four years.\n\nNobody had farmed the place for centuries, Bingham supposed. Yet the old terraces still held rich soil. The farmers had cleared a few and planted maize, potatoes, beans and peppers. A small boy showed him the rest."
+    },
+    {
+      "label": "The pit",
+      "text": "In the 1990s an archaeologist from Peru’s National Institute of Culture dug test pits, and the engineer Kenneth Wright’s group studied the soil. One, in the plaza, went down nine feet or so: topsoil, gravel, then about a meter of loose granite chips, the stonecutters’ waste reused as a drain.\n\nBeneath it all lay a gold bracelet between two guard stones. Perhaps, the group wrote, an offering to Mother Earth.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000019-b2.svg",
+        "description": "A schematic slice down through the plaza: a thin line of grass, soil, a band of gravel, then a deep bed of angular stone chips, and at the very bottom a bracelet between two stones. Labelled THE PIT."
+      }
+    }
+  ],
+  "meaning": "The walls get the photographs. But by Wright’s estimate, about half of the Inca builders’ effort, maybe 60 percent, went underground, out of sight. Good drainage, he and his coauthors argue, is the secret of the city’s long life.",
+  "closing": "Look at the terraces and imagine where the rain goes.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Historic Sanctuary of Machu Picchu",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/274/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: steep ridge crossed by terraces"
+    },
+    {
+      "title": "Historic Sanctuary of Machu Picchu",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/274/",
+      "accessed": "2026-12-27",
+      "supports": "Cover, turn: abandoned in the sixteenth century"
+    },
+    {
+      "title": "Inca Land: Explorations in the Highlands of Peru",
+      "publisher": "Hiram Bingham (1922), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10772/pg10772.txt",
+      "accessed": "2026-12-27",
+      "supports": "The farmers: the date"
+    },
+    {
+      "title": "Inca Land: Explorations in the Highlands of Peru",
+      "publisher": "Hiram Bingham (1922), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10772/pg10772.txt",
+      "accessed": "2026-12-27",
+      "supports": "The farmers: not expecting much"
+    },
+    {
+      "title": "Inca Land: Explorations in the Highlands of Peru",
+      "publisher": "Hiram Bingham (1922), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10772/pg10772.txt",
+      "accessed": "2026-12-27",
+      "supports": "The farmers: two farmers were living there"
+    },
+    {
+      "title": "Inca Land: Explorations in the Highlands of Peru",
+      "publisher": "Hiram Bingham (1922), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10772/pg10772.txt",
+      "accessed": "2026-12-27",
+      "supports": "The farmers: four years; Bingham thought the canyon long empty"
+    },
+    {
+      "title": "Inca Land: Explorations in the Highlands of Peru",
+      "publisher": "Hiram Bingham (1922), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10772/pg10772.txt",
+      "accessed": "2026-12-27",
+      "supports": "The farmers: rich soil on the terraces"
+    },
+    {
+      "title": "Inca Land: Explorations in the Highlands of Peru",
+      "publisher": "Hiram Bingham (1922), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10772/pg10772.txt",
+      "accessed": "2026-12-27",
+      "supports": "The farmers: cleared terraces and crops"
+    },
+    {
+      "title": "Inca Land: Explorations in the Highlands of Peru",
+      "publisher": "Hiram Bingham (1922), Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/10772/pg10772.txt",
+      "accessed": "2026-12-27",
+      "supports": "The farmers: the boy guide"
+    },
+    {
+      "title": "A Marvel of Inca Engineering",
+      "publisher": "NOVA, PBS",
+      "url": "https://www.pbs.org/wgbh/nova/article/wright-inca-engineering/",
+      "accessed": "2026-12-27",
+      "supports": "The farmers: Bingham, American explorer, 1911"
+    },
+    {
+      "title": "A Marvel of Inca Engineering",
+      "publisher": "NOVA, PBS",
+      "url": "https://www.pbs.org/wgbh/nova/article/wright-inca-engineering/",
+      "accessed": "2026-12-27",
+      "supports": "The pit: nine feet down in the plaza, topsoil first"
+    },
+    {
+      "title": "A Marvel of Inca Engineering",
+      "publisher": "NOVA, PBS",
+      "url": "https://www.pbs.org/wgbh/nova/article/wright-inca-engineering/",
+      "accessed": "2026-12-27",
+      "supports": "The pit: gravelly soil, then a drain of waste rock from the stonecutting"
+    },
+    {
+      "title": "A Marvel of Inca Engineering",
+      "publisher": "NOVA, PBS",
+      "url": "https://www.pbs.org/wgbh/nova/article/wright-inca-engineering/",
+      "accessed": "2026-12-27",
+      "supports": "The pit: the bracelet at the bottom"
+    },
+    {
+      "title": "A Marvel of Inca Engineering",
+      "publisher": "NOVA, PBS",
+      "url": "https://www.pbs.org/wgbh/nova/article/wright-inca-engineering/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: Wright’s estimate, about 50 and maybe 60 percent, underground"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: gravel and stones drain the terraces"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: drainage explains the endurance"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pit: an INC archaeologist dug the pits; soil samples went to Wright and his coauthors"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pit: INC is Peru’s Instituto Nacional de Cultura"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pit: the date"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pit: chip layer about a meter thick"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pit: the bracelet, guard stones and possible offering"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: effort underground, the paper’s figure of some 60 percent"
+    },
+    {
+      "title": "Ancient Machu Picchu Drainage Engineering",
+      "publisher": "Journal of Hydraulic Engineering / WaterHistory.org",
+      "url": "https://www.waterhistory.org/histories/machupicchu/machupicchu.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: drainage as the secret of its longevity"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000019.jpg",
+    "render": "original",
+    "description": "Panoramic photograph of Machu Picchu showing the settlement and terraces",
+    "creator": "Brian Jeffery Beggerly",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APanorama_of_Machu_Picchu.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Panorama_of_Machu_Picchu.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Brian Jeffery Beggerly — Panoramic photograph of Machu Picchu showing the settlement and terraces",
+    "sha256": "8678ea1b4bd7ea8b4a84c82df438f5af940c051da7bee991e9917fdcf4222be6",
+    "accessed": "2026-11-30",
+    "modifications": "Not recorded by writer (batch-0001); compare file with file_url if needed",
+    "restrictions": "Attribution required if redistributed",
+    "bytes": 573721,
+    "width": 2000,
+    "height": 774
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000019-drawing.svg",
+    "description": "Cross-section of stepped terraces with topsoil over hidden gravel layers, rain falling and water draining out at each wall's foot."
+  },
+  "revision": 4,
+  "related": [
+    {
+      "id": "MD000216",
+      "why": "Terraces holding steep slopes: the Inca Andes and Mallorca"
+    },
+    {
+      "id": "MD000273",
+      "why": "Another famous stone city that depended on its waterworks."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "A marvel of Inca engineering: Kenneth Wright interviewed (NOVA)",
+      "url": "https://www.pbs.org/wgbh/nova/article/wright-inca-engineering/"
+    }
+  ]
+}

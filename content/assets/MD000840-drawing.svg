@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="24" width="56" height="84"/>
+    <rect x="114" y="24" width="56" height="84"/>
+    <path d="M42 33H74"/>
+    <path stroke-width="2.500" d="M38 44H78"/>
+    <g stroke-width="0.800">
+      <path d="M38 56H78M38 64H78M38 72H78M38 80H78M38 88H78M38 96H64"/>
+      <path d="M122 34H162M122 42H162M122 50H162M122 58H162M122 66H162M122 74H162M122 82H148"/>
+    </g>
+    <path stroke-width="2.500" d="M122 97H162"/>
+    <path stroke-dasharray="1 4" d="M82 44C104 46 94 94 114 97"/>
+  </g>
+  <text x="101" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE SAME LINE</text>
+</svg>

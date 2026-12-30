@@ -15,12 +15,14 @@ Every new subject is a **deep card** (`"format": 2`). The reader **swipes up** f
 | Part | Field | Rule |
 |---|---|---|
 | Cover line | `headline` | The first beat: a plain, concrete statement or scene. **≤ 60 characters.** It may name the subject. |
-| The turn | `turn` | Optional second beat, shown in italics after the headline: the twist, the tension or the question the subject answers. **≤ 70 characters.** Its answer must be the main point, not a side detail. |
+| The turn | `turn` | Optional: the twist, the tension or the question the story answers. **≤ 70 characters.** The app gives it **a page of its own, right after the cover**: a beat before the story begins. So it must read well alone, and the cover must not depend on it. Its answer must be the main point, not a side detail. |
 | Cover gist | `body` | **25–50 words.** The one thing worth knowing, complete on its own. Name the actual subject. `*Italics*` for titles only. |
 | Story | `story` | **0–8 beats** in order, each `{"label", "text", "picture"?}`. |
 | Meaning | `meaning` | Optional final page: what it adds up to, **≤ 45 words**. Interpretation is framed as interpretation. |
-| Closing | `closing` | One line, **≤ 90 characters**, not wrapped in asterisks. For a subject with a story, prefer a *why* or *how* question to turn over. For a work, "Start with: …" is welcome when it's the most useful thing to say. |
-| Links | `related` | Optional `[{"id", "why"}]`: other subjects in its constellation (below). |
+| Closing | `closing` | One line, **≤ 90 characters**, not wrapped in asterisks. It always gets **the last page to itself**, so it should be worth pausing on. For a subject with a story, prefer a *why* or *how* question to turn over. For a work, "Start with: …" is welcome when it's the most useful thing to say. |
+| Links | `related` | Optional `[{"id", "why"}]`: other subjects it lights up, new or already in the library. The app treats every link as two-way, so naming an older subject is enough; never edit the older card. |
+| Constellations | `constellations` | Optional `[{"id": "apollo-11", "name": "Apollo 11", "hub"?: true}]`: the named sets it belongs to (below). |
+| Reader links | `links` | Optional `[{"kind": "read"|"watch"|"listen"|"see", "title", "url"}]`: what the **Sources** page offers, hand-picked. **1–3 "read" links at most**: the best page for a curious reader to go further, not the fact-checking record. Add a "watch" (trailer, clip) or "see" (an image we link to) when it's worth a tap. The app adds the first source, the Listen/Watch link from `experience` and a linked image's page automatically, so only add what they don't cover. |
 | Category | `category` | Exactly one of: `Music, Film, Television, Literature, Art, Architecture, Design, Science, Technology, History, Philosophy, Religion, Places, Nature, Society, Living Well, Leadership` |
 | Date | `date.display` | What the header shows: "1942", "c. 380 BCE", "1440s", "1936–39". Null if no date is meaningful (e.g. a country, a practice). |
 
@@ -33,10 +35,11 @@ Every new subject is a **deep card** (`"format": 2`). The reader **swipes up** f
 - **One concrete instance per claim** on the same page. **One distinctive detail per subject that *is* the point.** Vary openings so subjects don't blur into one rhythm.
 - **Scene-setting in the present tense is fine** ("Edo, now Tokyo, around 1831."). Tell events in order.
 
-**How much depth.** Depth is earned, never padded.
-- A subject with nothing more to tell stays a cover (0 beats).
-- Most get **3–6 beats**; the richest up to 8.
-- Typical arcs:
+**How much depth. The subject decides, never a target, and shorter is the default** (owner, 2026-12-19). Ask how many distinct ideas this subject honestly holds, and give it one beat per idea: none for some, two for others, more where a concept needs room to be explained. There is no typical number. The library drifted to 6–7 beats for almost everything; the owner finds shorter cards read better, and varied length keeps every next subject a surprise. Works and places often need only a page or two beyond the cover, sometimes none; ideas, discoveries and practices may need more. Across a batch, lengths should genuinely differ. `meaning` is optional: leave it out when the story already lands.
+- **Test every beat:** would the reader miss this page if it were gone? If not, cut it. Cutting a weak beat is as good an edit as adding a strong one.
+- **A subject with nothing more to tell stays a cover** (0 beats). Don't pad toward a length.
+- **If a subject seems to want more than 8 beats**, it's probably a constellation: split it into a hub and satellites (below).
+- Arcs that often fit, as prompts, not quotas:
   - `work`: the making, how it was made, what to notice, how it was received, why it lasts
   - `moment` / `discovery`: the situation, the stakes, what happened, the hinge, what changed
   - `idea`: the question, the idea, one worked example, the strongest objection, why it endures
@@ -48,7 +51,8 @@ Every new subject is a **deep card** (`"format": 2`). The reader **swipes up** f
 - Some subjects anchor a **constellation**: a hub plus satellites, each a full subject of its own (Apollo 11 → Eagle, Armstrong, Tranquility Base…).
 - Satellites stand alone, list each other in `related`, and may link in the text with `[Neil Armstrong](MD000293)`; the app makes it tappable.
 - Link only subjects that exist or are assigned in the same batch.
-- The reading order deals members days apart, so each revives the others.
+- Every member carries `"constellations": [{"id", "name"}]`; the hub also has `"hub": true`. The id is a stable lowercase slug, and the name is short (≤ 40 characters). A later pack **joins** an existing constellation just by using the same id; the app merges membership across packs when the library loads, so earlier cards are never edited. Fellow members count as related automatically.
+- The reading order deals members days apart, so each revives the others. On the closing page, "More like this" brings a few unread relatives (related or fellow members, either direction) up next, only when the reader taps it.
 
 **Returning cards.** A subject the reader has finished may return as its drawing and title with "What do you remember?". Write so the drawing and the cover gist are what he'd hope to keep: they are the recall cue and the answer.
 
@@ -89,14 +93,14 @@ Types: `apple_music`, `youtube`, `web`. Only add one if you **confirmed the exac
 - Never guess an ID. No other link types or schemes.
 
 ## 5. Images
-Every card should have a purposeful image. The rules, in order:
+Every card should have a purposeful image. **We keep only images we may freely use** (public domain, CC0, CC BY/BY-SA with credit, US-government works such as NASA). Anything else (album and book covers, film and TV posters, modern photographs, museum photos with unclear rights) is **linked, not kept**: set `image.status` to `"linked"`, `file` to null, and `link` to a stable page where the reader can see it (the album's Apple Music page, the museum's object page, the Wikimedia file page), with `description` and `credit`. The app shows the card's drawing and offers the image as **See** on the Sources page. (Owner ruling, 2026-12-07; it replaces the earlier personal-use rule.) The rules, in order:
 1. **The real thing.** The actual painting, album cover, building or photograph of the place. Good sources:
    - Museum open-access collections (Art Institute of Chicago API, National Gallery of Art, the Met, Rijksmuseum)
    - Wikimedia Commons (record the licence and author shown on the file page)
    - iTunes Search API artwork for album covers (`artworkUrl100`, with `100x100` replaced by `1200x1200`)
    - Official press images
 2. **For ideas, practices and discoveries:** a simple original **diagram** in the house style is welcome. See `content/cards/MD0002.json` and its `assets/MD0002.svg`. It should be monochrome, thin strokes, no colour and no text other than a small uppercase label, and use `currentColor` so the app can tint it for paper or dark mode. Set `image.status` to `"diagram"`.
-   - **Films, TV, books, albums with no free image:** use the real poster or cover anyway (the owner's personal-use rule). Good sources are the iTunes Search API artwork, or the fair-use poster on English Wikipedia (`en.wikipedia.org` File pages; usually small, which is fine). A weak stand-in, like an unrelated photo of an actor, or nothing at all, is worse than the real poster at modest resolution.
+   - **Films, TV, books, albums:** their posters and covers are copyrighted, so **link** to them (status `"linked"`): the Apple Music album page, the publisher's or studio's page, or the English Wikipedia file page. Never download them.
 3. **Never** use a generated or drawn picture *in place of* a real work, building or person.
 4. If you can't find a suitable real image, set `image.status` to `"missing"` and explain in `image.notes`. The card can still ship and will use a text-only layout.
 
@@ -133,6 +137,7 @@ One JSON file per card: `content/cards/<ID>.json` (UTF-8, 2-space indent). Use o
   "meaning": "…",
   "closing": "…",
   "related": [ { "id": "MD000007", "why": "…" } ],
+  "constellations": [ { "id": "apollo-11", "name": "Apollo 11" } ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [

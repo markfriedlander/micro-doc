@@ -1,0 +1,258 @@
+{
+  "id": "MD000509",
+  "format": 2,
+  "subject": {
+    "title": "1984",
+    "canon_ref": "canon.txt:435 71. George Orwell – 1984"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1949",
+    "kind": "published",
+    "start": 1949,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A language that loses words every year, on purpose.",
+  "turn": "Can a thought survive when its word is gone?",
+  "body": "In George Orwell’s novel *1984*, published in 1949, a totalitarian Party is rewriting the dictionary. Its new English, Newspeak, sheds words so that rebellious thoughts will have nothing to be said in. Orwell gave the idea an appendix, and refused to cut it.",
+  "story": [
+    {
+      "label": "The dictionary",
+      "text": "Lunch in a canteen, deep underground. Syme, a language expert, is helping compile the Eleventh Edition of the Newspeak Dictionary. Winston Smith probably thinks the job is inventing words, he says. In fact they are destroying them, hundreds a day.\n\nWho needs “bad” when “ungood” will do? Why keep “excellent” and “splendid” when there is “plusgood,” or, for something stronger, “doubleplusgood”? He calls it beautiful."
+    },
+    {
+      "label": "Free",
+      "text": "The appendix takes one word as its example. “Free” survives in Newspeak, but only for things like a dog free from lice, or a field free from weeds.\n\n“Politically free” can no longer be said. As for the famous lines of the Declaration of Independence, on equality, liberty and the right to change a government, the nearest Newspeak could come is a single word: “crimethink.”"
+    },
+    {
+      "label": "Would it work?",
+      "text": "The *Stanford Encyclopedia of Philosophy* says the strong claim, that language determines thought, is commonly dismissed as implausible.\n\nGreek has separate words for light and dark blue. In a 2009 study, Greek speakers’ brains told them apart faster than English speakers’ did. English speakers still see both. Even Orwell’s appendix leaves a gap: a forbidden thought would be unthinkable “at least so far as thought is dependent on words.”"
+    },
+    {
+      "label": "The last pages",
+      "text": "An American book club first agreed to take the novel only if parts were cut, the appendix among them. Orwell refused, and the club took it anyway.\n\nRead those pages for their grammar. They look back on Newspeak in the past tense, in ordinary English. To the novelist Margaret Atwood, that can mean only one thing: the regime has fallen, and language has survived it."
+    }
+  ],
+  "closing": "What do you know perfectly well, but have no word for?",
+  "related": [
+    {
+      "id": "MD000191",
+      "why": "Another novel with a language of its own: Burgess’s teenage slang, Nadsat."
+    },
+    {
+      "id": "MD000237",
+      "why": "The Declaration whose famous lines Newspeak could only call crimethink."
+    },
+    {
+      "id": "MD000525",
+      "why": "The short book about a farm that Orwell published four years earlier."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "Headline: a language whose vocabulary shrinks every year"
+    },
+    {
+      "title": "Nineteen Eighty-Four",
+      "publisher": "The Orwell Foundation",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+      "accessed": "2026-12-21",
+      "supports": "Body: published in 1949"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body: on purpose, so rebellious thoughts cannot be expressed"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body: Newspeak is built on English"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "The dictionary: the canteen"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "The dictionary: Syme, a language expert on the Eleventh Edition"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "The dictionary: destroying words, hundreds a day"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "The dictionary: ungood, plusgood, doubleplusgood"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "The dictionary: he calls it beautiful"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "Free: the lice and weeds example"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "Free: 'politically free' cannot be said"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "Free: the Declaration of Independence becomes one word"
+    },
+    {
+      "title": "Nineteen Eighty-Four, by George Orwell (full text)",
+      "publisher": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "accessed": "2026-12-21",
+      "supports": "Would it work?: the appendix's own condition"
+    },
+    {
+      "title": "Whorfianism (supplement to Philosophy of Linguistics)",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/linguistics/whorfianism.html",
+      "accessed": "2026-12-21",
+      "supports": "Would it work?: the strong claim is that language determines thought"
+    },
+    {
+      "title": "Whorfianism (supplement to Philosophy of Linguistics)",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/linguistics/whorfianism.html",
+      "accessed": "2026-12-21",
+      "supports": "Would it work?: strong versions commonly dismissed as implausible"
+    },
+    {
+      "title": "Unconscious effects of language-specific terminology on preattentive color perception (Thierry et al., PNAS 2009)",
+      "publisher": "PubMed (abstract)",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19240215&retmode=text&rettype=abstract",
+      "accessed": "2026-12-21",
+      "supports": "Would it work?: brain signals show Greek speakers telling the two blues apart faster and more strongly"
+    },
+    {
+      "title": "Whorfianism (supplement to Philosophy of Linguistics)",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/linguistics/whorfianism.html",
+      "accessed": "2026-12-21",
+      "supports": "Would it work?: English speakers still see the difference"
+    },
+    {
+      "title": "Whorfianism (supplement to Philosophy of Linguistics)",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/linguistics/whorfianism.html",
+      "accessed": "2026-12-21",
+      "supports": "Would it work?: Greek's separate words for the two blues"
+    },
+    {
+      "title": "George Orwell: an exhibition from the Daniel J. Leab collection",
+      "publisher": "Brown University Library",
+      "url": "https://library.brown.edu/exhibits/archive/orwell/leab.html",
+      "accessed": "2026-12-21",
+      "supports": "Body and The last pages: the American (U.S.) club's condition"
+    },
+    {
+      "title": "George Orwell: an exhibition from the Daniel J. Leab collection",
+      "publisher": "Brown University Library",
+      "url": "https://library.brown.edu/exhibits/archive/orwell/leab.html",
+      "accessed": "2026-12-21",
+      "supports": "Body and The last pages: Orwell refused; the club took it"
+    },
+    {
+      "title": "Orwell and me, by Margaret Atwood",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2003/jun/16/georgeorwell.artsfeatures",
+      "accessed": "2026-12-21",
+      "supports": "The last pages: language has survived"
+    },
+    {
+      "title": "Nineteen Eighty-Four",
+      "publisher": "The Orwell Foundation",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+      "accessed": "2026-12-21",
+      "supports": "Body: a totalitarian Party"
+    },
+    {
+      "title": "Orwell and me, by Margaret Atwood",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2003/jun/16/georgeorwell.artsfeatures",
+      "accessed": "2026-12-21",
+      "supports": "The last pages: standard English, past tense, and what Atwood concludes"
+    },
+    {
+      "title": "Animal Farm",
+      "publisher": "The Orwell Foundation",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/animal-farm/",
+      "accessed": "2026-12-21",
+      "supports": "Related (Animal Farm): published in 1945, four years earlier"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Orwell and me, by Margaret Atwood (The Guardian)",
+      "url": "https://www.theguardian.com/books/2003/jun/16/georgeorwell.artsfeatures"
+    },
+    {
+      "kind": "read",
+      "title": "Politics and the English Language, Orwell’s 1946 essay (The Orwell Foundation)",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The dust jacket of the first British edition of Nineteen Eighty-Four (Secker & Warburg, London, 1949).",
+    "credit": "Secker & Warburg, 1949; shown on Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/File:1984_first_edition_cover.jpg"
+  },
+  "drawing": {
+    "file": "MD000509-drawing.svg",
+    "description": "Five dictionaries standing in a row on a shelf, each thinner than the one before, until the last is a single line. Labelled NEWSPEAK."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

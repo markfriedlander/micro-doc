@@ -1,0 +1,384 @@
+{
+  "id": "MD000502",
+  "subject": {
+    "title": "Isaac Newton – Calculus",
+    "canon_ref": "canon.txt:177 Isaac Newton – Calculus"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1665–66",
+    "kind": "discovered",
+    "start": 1665,
+    "end": 1666,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Newton pictured a curve as the path of a moving point.",
+  "turn": "He worked it out in the plague years. The world heard nothing.",
+  "body": "Calculus deals with change. Isaac Newton developed his version, which he called fluxions, largely in the plague years, when Cambridge closed and he, not yet 25, went home to Lincolnshire. He found that slopes and areas reverse each other. He was slow to print, and Leibniz, working independently, published first.",
+  "story": [
+    {
+      "label": "Flowing quantities",
+      "text": "Summer 1665. Plague has closed the university, and Newton, a new graduate, goes home to Lincolnshire. In under two years, there and back in Cambridge, he lays calculus’s foundations.\n\nHis picture is motion. A point traces a curve while its two coordinates flow with time. Newton called the flowing quantities fluents, and their speeds fluxions. Divide the vertical speed by the horizontal and you have the curve’s slope there."
+    },
+    {
+      "label": "Run it backwards",
+      "text": "Then he turned the question around: given the slope everywhere, find the curve. In a tract of October 1666 he solved such problems by running his method backwards, and found areas the same way.\n\nMacTutor calls the tract the first clear statement of the fundamental theorem of calculus. Newton saw that finding fluents from fluxions reverses finding slopes. Problems once solved by separate techniques now shared one method.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000502-b2.svg",
+        "description": "Two copies of the same rising curve: on the left, dashed tangent lines touching it at three points (the slopes); on the right, the area beneath it filled with vertical strokes. Curved arrows run both ways between them. Labelled SLOPES AND AREA."
+      }
+    },
+    {
+      "label": "In the drawer",
+      "text": "For decades he did not publish. In 1669 Isaac Barrow sent Newton’s tract *De Analysi* to London; Newton soon asked for it back, though it circulated in manuscript. His fuller treatise on fluxions, written in 1671, reached print only in 1736, in English, nine years after his death.\n\nMeanwhile, in Paris, Gottfried Leibniz worked out a calculus of his own. He published it in 1684.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000502-b3.jpg",
+        "description": "Title page of The Method of Fluxions and Infinite Series (London, 1736), John Colson’s English translation, “by the Inventor Sir Isaac Newton,” from “the Author’s Latin Original not yet made publick.”",
+        "creator": "Isaac Newton (author); John Colson (translator); printed by Henry Woodfall, London, 1736",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_method_of_fluxions_and_infinite_series_cover.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/The_method_of_fluxions_and_infinite_series_cover.jpg",
+        "license": "Public domain (published 1736)",
+        "credit": "Title page, The Method of Fluxions (1736), via Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "Downscaled from 2039 × 2912 to 2000 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "349cb4403218a11d27fdad3b6a29326cbcf23ce7ff92948be357e1c527b810b0",
+        "width": 1400,
+        "height": 2000,
+        "bytes": 402734
+      }
+    },
+    {
+      "label": "The verdict",
+      "text": "Decades later, a paper by Keill in the Royal Society’s *Transactions* accused Leibniz of plagiarism. Leibniz asked the Society to correct the wrong. Its president, since 1703, was Newton.\n\nThe committee it set up never asked Leibniz for his version of events. Its report, finding for Newton, was written by Newton himself, though not under his name. Then he reviewed it, anonymously."
+    }
+  ],
+  "meaning": "Britannica now gives the credit jointly to Newton and Leibniz. But today’s notation, dx and ∫, is Leibniz’s. He thought hard about notation, MacTutor says, while Newton wrote more for himself.",
+  "closing": "Why would a man so slow to print his calculus fight so hard, later, to own it?",
+  "related": [
+    {
+      "id": "MD000057",
+      "why": "The laws of motion and gravity Newton set out in the Principia, a physics of things in motion."
+    },
+    {
+      "id": "MD000418",
+      "why": "In the same plague years, Newton used Kepler’s third law to reach the inverse-square law."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Flowing quantities and Run it backwards: the October 1666 tract, unpublished but seen by many"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and Flowing quantities: a point tracing a curve, its coordinates moving"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Flowing quantities: fluents are the flowing quantities; fluxions their velocities, in the flux of time"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Flowing quantities: fluents named"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Flowing quantities: horizontal velocity x′ and vertical velocity y′; y′/x′ is the tangent"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Run it backwards: the converse problem, solved by antidifferentiation; areas too; first clear statement of the fundamental theorem"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Run it backwards: the converse problem (given the slope, find the curve)"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Leibniz cared about notation; Newton wrote for himself"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Leibniz's d and ∫ notation, written as today"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Flowing quantities: plague closed the university in summer 1665; Newton returned to Lincolnshire, under 25, less than two years"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Flowing quantities: at home he laid the foundations of calculus, before Leibniz's independent discovery"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Run it backwards: integration is the inverse of differentiation"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "Run it backwards: one method unified separate techniques for areas and tangents"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "Flowing quantities: a new graduate in April 1665"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "In the drawer: Barrow sent De Analysi to Collins in London in 1669"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "In the drawer: Newton asked for his manuscript back"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "In the drawer: the 1671 treatise first printed in Colson's English translation of 1736"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "Related (Kepler): in 1666 Newton used Kepler's third law to deduce the inverse-square law"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: Newton president of the Royal Society from 1703"
+    },
+    {
+      "title": "Isaac Newton (1643 - 1727) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: Newton wrote the committee's report, not under his name, then an anonymous review"
+    },
+    {
+      "title": "Gottfried Leibniz (1646 - 1716) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "accessed": "2026-12-19",
+      "supports": "In the drawer: Leibniz developed his calculus in Paris"
+    },
+    {
+      "title": "Gottfried Leibniz (1646 - 1716) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "accessed": "2026-12-19",
+      "supports": "Body and In the drawer: Leibniz published his differential calculus in 1684"
+    },
+    {
+      "title": "Gottfried Leibniz (1646 - 1716) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: Keill's paper in the Transactions accused Leibniz of plagiarism"
+    },
+    {
+      "title": "Gottfried Leibniz (1646 - 1716) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: Leibniz asked the Royal Society to correct the wrong"
+    },
+    {
+      "title": "Gottfried Leibniz (1646 - 1716) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: the committee did not ask Leibniz; Newton wrote its report, finding for himself"
+    },
+    {
+      "title": "Gottfried Leibniz (1646 - 1716) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Leibniz developed the notation used today"
+    },
+    {
+      "title": "Isaac Newton",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Isaac-Newton/The-Opticks",
+      "accessed": "2026-12-19",
+      "supports": "Turn and Body: plague closed the university in 1665; Newton stayed home"
+    },
+    {
+      "title": "Isaac Newton",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Isaac-Newton/The-Opticks",
+      "accessed": "2026-12-19",
+      "supports": "Turn and Flowing quantities: foundations of calculus in the plague years"
+    },
+    {
+      "title": "Isaac Newton",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Isaac-Newton/The-Opticks",
+      "accessed": "2026-12-19",
+      "supports": "Turn: the world heard nothing"
+    },
+    {
+      "title": "Isaac Newton",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Isaac-Newton/The-Opticks",
+      "accessed": "2026-12-19",
+      "supports": "Body: fluxions was Newton's own name for it"
+    },
+    {
+      "title": "Isaac Newton",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Isaac-Newton/The-Opticks",
+      "accessed": "2026-12-19",
+      "supports": "In the drawer: Newton died in 1727 (1736 is nine years later)"
+    },
+    {
+      "title": "Analysis (mathematics): Newton and Leibniz",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/analysis-mathematics/Newton-and-Leibniz",
+      "accessed": "2026-12-19",
+      "supports": "Body: calculus deals with rates of change, slopes and areas"
+    },
+    {
+      "title": "Analysis (mathematics): Newton and Leibniz",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/analysis-mathematics/Newton-and-Leibniz",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: credit for the discovery goes jointly to Leibniz and Newton"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-19",
+      "supports": "Run it backwards: for Newton, integration was finding fluents for a given fluxion, so its inverse relation to differentiation was implied"
+    },
+    {
+      "title": "Newton, Isaac (Dictionary of Scientific Biography)",
+      "publisher": "Dictionary of Scientific Biography, hosted by MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Newton.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Body and Flowing quantities: the work was not all done in Lincolnshire; at least one visit back to Cambridge in 1666"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-21",
+      "supports": "Closing and In the drawer: the 1669 De Analysi circulated in manuscript"
+    },
+    {
+      "title": "The rise of calculus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "accessed": "2026-12-21",
+      "supports": "In the drawer: his first own printed account of fluxions, De Quadratura, came in 1704"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The rise of calculus (MacTutor, St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/"
+    },
+    {
+      "kind": "read",
+      "title": "Gottfried Leibniz, and the priority dispute (MacTutor)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000502.jpg",
+    "render": "original",
+    "description": "Isaac Newton, painted by Godfrey Kneller in 1689, more than twenty years after the plague years.",
+    "creator": "Godfrey Kneller",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Portrait_of_Sir_Isaac_Newton%2C_1689.jpg",
+    "license": "Public domain (painting of 1689)",
+    "credit": "Godfrey Kneller, Isaac Newton (1689), via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 2218 × 2671 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "66cffbb4f1af6f543db93c4617768cd3d438fa75626ebb9b1f693dfabfcfa7b7",
+    "width": 1661,
+    "height": 2000,
+    "bytes": 774794
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000502-drawing.svg",
+    "description": "A curve on a pair of axes with a point moving along it; from the point, one arrow runs across and one runs up, its two flowing speeds, and a dashed tangent line touches the curve there. Labelled FLUXIONS."
+  },
+  "revision": 2
+}

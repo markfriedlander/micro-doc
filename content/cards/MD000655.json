@@ -1,0 +1,262 @@
+{
+  "id": "MD000655",
+  "subject": {
+    "title": "Radio (Marconi, Tesla)",
+    "canon_ref": "canon.txt:1224 Radio (Marconi, Tesla)"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1901–24",
+    "kind": "discovered",
+    "start": 1901,
+    "end": 1924,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Marconi listened for three dots from across the Atlantic.",
+  "turn": "If radio waves travel straight, how could they round the Earth?",
+  "body": "In December 1901 Guglielmo Marconi reported hearing Morse code sent from England while he sat in Newfoundland. Many had expected the Earth’s curve to block it. Radio, it turned out, has help: a layer high in the atmosphere that sends waves back down. The first clear evidence came in 1924.",
+  "story": [
+    {
+      "label": "The kite",
+      "text": "Newfoundland, December 1901. Marconi’s balloons have failed, and one kite has blown away. Kites are what hold up his aerial. Across the ocean, at Poldhu in Cornwall, a powerful transmitter sends the letter S: three dots.\n\nMarconi strains to hear, then passes the earpiece to his assistant. “Can you hear anything, Mr Kemp?” On December 12, by their account, they hear the dots, too faint to print on tape."
+    },
+    {
+      "label": "The ship",
+      "text": "Many doubted it. In February 1902 Marconi sailed west on the *Philadelphia* with a machine that printed what came in: messages from up to 1,551 miles away.\n\nThe ship brought a new puzzle. By night, signals carried more than twice as far as by day. Yet Newfoundland had been in daylight, and much farther than the ship’s daytime range. Later researchers concluded that Marconi may have heard only static."
+    },
+    {
+      "label": "Up or down",
+      "text": "In 1902 Arthur Kennelly and Oliver Heaviside had each suggested an answer overhead: a layer of the upper atmosphere that conducts electricity and guides the waves around the curve.\n\nNikola Tesla looked down instead. In a 1919 essay he argued that the signals ran through the ground. What he had seen, he wrote, showed “that there is no Heaviside layer, or if it exists, it is of no effect.”"
+    },
+    {
+      "label": "The mirror",
+      "text": "December 11, 1924. Edward Appleton and a research student, with a receiver at Oxford, tune in to a BBC transmitter in Bournemouth. One wave should come straight along the ground. Another, they suspect, goes up and bounces back.\n\nThe wavelength is slowly shifted. The two waves slip in and out of step, so the signal swells and fades. Counting the swells gives the height of the mirror: about 90 kilometers.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000655-b4.svg",
+        "description": "A schematic, not to scale: two aerials stand on the curved Earth, out of each other’s sight. A wave rises from one, meets a dashed layer in the sky and comes down to the other. Labelled OFF THE SKY."
+      }
+    }
+  ],
+  "meaning": "Marconi and Tesla are often set against each other over who came first. On how radio got around the Earth, both looked to the ground. The missing piece was overhead, and it changed between day and night.",
+  "closing": "Why might a distant station come in more clearly after dark?",
+  "related": [
+    {
+      "id": "MD000536",
+      "why": "The same dots and dashes, when they still needed a wire."
+    },
+    {
+      "id": "MD000397",
+      "why": "Radio shrunk to a pocket and pared to a dial."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Atlantic Crossing: the kite and the earpiece (Museum of the History of Science, Oxford)",
+      "url": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html"
+    },
+    {
+      "kind": "read",
+      "title": "Did the Supreme Court say Tesla invented radio? (The Mercurians)",
+      "url": "https://mercurians.org/nov98/misreading.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wireless World: Atlantic Crossing",
+      "publisher": "Museum of the History of Science, Oxford",
+      "url": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html",
+      "accessed": "2026-12-27",
+      "supports": "Turn, Body: straight-line waves and the Earth’s curve"
+    },
+    {
+      "title": "Wireless World: Atlantic Crossing",
+      "publisher": "Museum of the History of Science, Oxford",
+      "url": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, The kite: Poldhu, Cornwall; balloon or kite"
+    },
+    {
+      "title": "Wireless World: Atlantic Crossing",
+      "publisher": "Museum of the History of Science, Oxford",
+      "url": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html",
+      "accessed": "2026-12-27",
+      "supports": "The kite: balloons failed; a kite blown away"
+    },
+    {
+      "title": "Wireless World: Atlantic Crossing",
+      "publisher": "Museum of the History of Science, Oxford",
+      "url": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, Body, The kite: December 12, three dots"
+    },
+    {
+      "title": "Wireless World: Atlantic Crossing",
+      "publisher": "Museum of the History of Science, Oxford",
+      "url": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html",
+      "accessed": "2026-12-27",
+      "supports": "The kite: too faint for tape; doubts"
+    },
+    {
+      "title": "Wireless World: Atlantic Crossing",
+      "publisher": "Museum of the History of Science, Oxford",
+      "url": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html",
+      "accessed": "2026-12-27",
+      "supports": "The kite: Can you hear anything, Mr Kemp?"
+    },
+    {
+      "title": "Messages to Mid-Ocean (1902), from McClure’s Magazine",
+      "publisher": "United States Early Radio History",
+      "url": "https://earlyradiohistory.us/1902phil.htm",
+      "accessed": "2026-12-27",
+      "supports": "The ship: doubts; February 1902, sailing west"
+    },
+    {
+      "title": "Messages to Mid-Ocean (1902), from McClure’s Magazine",
+      "publisher": "United States Early Radio History",
+      "url": "https://earlyradiohistory.us/1902phil.htm",
+      "accessed": "2026-12-27",
+      "supports": "The ship: a machine printed messages from 1,551 miles"
+    },
+    {
+      "title": "Wireless telegraphic communication (Nobel Lecture, 1909), by Guglielmo Marconi",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The ship: night range more than double"
+    },
+    {
+      "title": "Messages to Mid-Ocean (1902), from McClure’s Magazine",
+      "publisher": "United States Early Radio History",
+      "url": "https://earlyradiohistory.us/1902phil.htm",
+      "accessed": "2026-12-27",
+      "supports": "The ship: Newfoundland was in daylight, far beyond the ship’s day range"
+    },
+    {
+      "title": "Marconi and the first transatlantic signal",
+      "publisher": "HistoryofInformation.com (Jeremy Norman)",
+      "url": "https://historyofinformation.com/detail.php?entryid=71",
+      "accessed": "2026-12-27",
+      "supports": "The ship: later doubts about the 1901 signal"
+    },
+    {
+      "title": "The Ionosphere (Nobel Lecture, 1947), by Edward V. Appleton",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/appleton-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body, Up or down: Kennelly and Heaviside, 1902"
+    },
+    {
+      "title": "The True Wireless (1919), by Nikola Tesla",
+      "publisher": "Electrical Experimenter, via Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_True_Wireless",
+      "accessed": "2026-12-27",
+      "supports": "Up or down: Tesla: through the ground"
+    },
+    {
+      "title": "The True Wireless (1919), by Nikola Tesla",
+      "publisher": "Electrical Experimenter, via Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_True_Wireless",
+      "accessed": "2026-12-27",
+      "supports": "Up or down: Tesla: no Heaviside layer"
+    },
+    {
+      "title": "The Ionosphere (Nobel Lecture, 1947), by Edward V. Appleton",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/appleton-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body, The mirror: December 11, 1924, with a research student"
+    },
+    {
+      "title": "The Ionosphere (Nobel Lecture, 1947), by Edward V. Appleton",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/appleton-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The mirror: a ground wave and an overhead wave"
+    },
+    {
+      "title": "The Ionosphere (Nobel Lecture, 1947), by Edward V. Appleton",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/appleton-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The mirror: shifting the wavelength makes the signal swell and fade"
+    },
+    {
+      "title": "The Ionosphere (Nobel Lecture, 1947), by Edward V. Appleton",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/appleton-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The mirror: about 90 km"
+    },
+    {
+      "title": "The Ionosphere (Nobel Lecture, 1947), by Edward V. Appleton",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/appleton-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: the layer established, by the 1924 run and a second set of measurements"
+    },
+    {
+      "title": "100 years of Appleton’s Oxford discovery of the ionosphere",
+      "publisher": "Department of Physics, University of Oxford",
+      "url": "https://www.physics.ox.ac.uk/news/100-years-appletons-oxford-discovery-ionosphere",
+      "accessed": "2026-12-27",
+      "supports": "Body: the first clear evidence, December 1924"
+    },
+    {
+      "title": "Misreading the Supreme Court: A Puzzling Chapter in the History of Radio",
+      "publisher": "Antenna, the Mercurians newsletter",
+      "url": "https://mercurians.org/nov98/misreading.html",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the who-came-first argument"
+    },
+    {
+      "title": "Wireless telegraphic communication (Nobel Lecture, 1909), by Guglielmo Marconi",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: Marconi looked to the ground"
+    },
+    {
+      "title": "Messages to Mid-Ocean (1902), from McClure’s Magazine",
+      "publisher": "United States Early Radio History",
+      "url": "https://earlyradiohistory.us/1902phil.htm",
+      "accessed": "2026-12-27",
+      "supports": "Meaning, Closing: the layer changes at night"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000655.jpg",
+    "render": "original",
+    "description": "Men wrestle a large linen kite upright on rough ground beside a stone building at St John’s, Newfoundland, December 1901, while a man at the left watches the line.",
+    "creator": "James M. Vey",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Marconi_at_newfoundland.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Marconi_at_newfoundland.jpg",
+    "license": "Public domain",
+    "credit": "James M. Vey, 1901. Public domain, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "None.",
+    "restrictions": null,
+    "sha256": "4da0cd28838719554448c9b7201809ae023f01d0124048c2f823f30ca732c01f",
+    "bytes": 202690,
+    "width": 1280,
+    "height": 691
+  },
+  "drawing": {
+    "file": "MD000655-drawing.svg",
+    "description": "A figure on a sea cliff holds an earpiece to one ear. A wire runs from the receiver up to a kite, and three dots drift in over the water. Labelled THREE DOTS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,335 @@
+{
+  "id": "MD000839",
+  "subject": {
+    "title": "Email and Instant Messaging",
+    "canon_ref": "canon.txt:1242"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1971",
+    "kind": "event",
+    "start": 1971,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "On one early system, typing email’s @ erased the line.",
+  "turn": "The man who chose it was reminded of that later.",
+  "body": "In late 1971, Ray Tomlinson sent mail from one computer to another over the ARPANET. He believed it was the first network email. To address it, he put @ between a person’s name and a machine’s. On a system called Multics, that key wiped out the line you were typing.",
+  "story": [
+    {
+      "label": "Side by side",
+      "text": "People sharing one computer could already leave each other mail. Tomlinson got it to cross a network. His two machines stood side by side, joined only through the ARPANET, and he wheeled his chair from one keyboard to the other.\n\nThe first message? “Most likely,” he wrote, “QUERTYIOP or something similar.” He’d forgotten. The first real one told his group that network mail existed, and how to use it."
+    },
+    {
+      "label": "The key",
+      "text": "Why @? It didn’t turn up in people’s names, so nobody could mistake where the name stopped and the machine began. And it said what he meant: this person is at that computer. “It is the only preposition on the keyboard,” he told NPR.\n\nNo, he had to tell people, he didn’t invent the sign. It had been around for centuries.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000839-b2.jpg",
+        "description": "A close view of a Teletype Model 33 keyboard, the kind Tomlinson typed on. On this one, @ shares a key with P. He remembered it as just to the right of P.",
+        "modifications": "Cropped from the 6000 × 4000 original to the 1500 × 1000 px around the P key, with sips.",
+        "creator": "stiefkind",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Teletype_Model_33_-_48930224272.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Teletype_Model_33_-_48930224272.jpg",
+        "license": "CC0 1.0",
+        "credit": "Photo: stiefkind, CC0, via Wikimedia Commons",
+        "accessed": "2026-12-29",
+        "restrictions": null,
+        "sha256": "dfa4716faa1351760f397b1820392087d2ce5746dc978eacca18363fa171345f",
+        "width": 1500,
+        "height": 1000,
+        "bytes": 263371
+      }
+    },
+    {
+      "label": "The wrong key",
+      "text": "Many Multics terminals had no control key, so ordinary characters did the editing. Type # and you erased a character. Type @ and you erased the line.\n\nTomlinson was “later reminded” of this. It caused, he wrote, “a fair amount of grief” there. Multics users typed -at instead. But when network people met in February 1973 to settle how mail should work, the summary gave the standard address as user@host."
+    },
+    {
+      "label": "Before the @",
+      "text": "Was it the first email? Only the first between computers, as far as he knew. At MIT in 1965, Tom Van Vleck and Noel Morris wrote a mail program for users of one shared machine. “We had only one computer,” Van Vleck explains.\n\nThat same year, they let users pop lines onto each other’s terminals: instant messages. He thinks such things were “probably” invented many times."
+    },
+    {
+      "label": "Another claim",
+      "text": "V.A. Shiva Ayyadurai says he invented email in 1978, at 14, with an office mail program he named EMAIL. He holds a 1982 copyright on it, and argues that earlier systems were “clearly not email.”\n\nHistorian Thomas Haigh answers that the copyright shows he wrote that program, not that it was the first. The Smithsonian, which took his papers, said exchanging messages by computer “predates the work of Ayyadurai.”"
+    }
+  ],
+  "closing": "Read your address aloud. The @ still says just what he meant.",
+  "related": [
+    {
+      "id": "MD000730",
+      "why": "The network that carried the message, and the students who wrote its rules."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The First Network Email, in Tomlinson’s words",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailmain.html"
+    },
+    {
+      "kind": "read",
+      "title": "The History of Electronic Mail, by Tom Van Vleck",
+      "url": "https://www.multicians.org/thvv/mail-history.html"
+    },
+    {
+      "kind": "see",
+      "title": "The two computers, side by side",
+      "url": "https://web.archive.org/web/20060506003700/http://openmap.bbn.com/~tomlinso/ray/ka10.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The First Network Email FAQ, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailside.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Turn, The wrong key: @ as the line-erase character; reminded later; grief"
+    },
+    {
+      "title": "The First Network Email FAQ, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailside.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: first, as far as he knew"
+    },
+    {
+      "title": "The First Network Email, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailmain.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: late 1971"
+    },
+    {
+      "title": "The First Network Email, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailmain.html",
+      "accessed": "2026-12-29",
+      "supports": "Body, The key: the at sign and the host name"
+    },
+    {
+      "title": "Multics tutorial: erasing",
+      "publisher": "Multics history archive, Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/multics-history/source/Multics/doc/facilities_data_dir/tut_erasing",
+      "accessed": "2026-12-29",
+      "supports": "Body, The wrong key: everything to the left"
+    },
+    {
+      "title": "The First Network Email, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailmain.html",
+      "accessed": "2026-12-29",
+      "supports": "Side by side: mail within one computer"
+    },
+    {
+      "title": "The First Network Email, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailmain.html",
+      "accessed": "2026-12-29",
+      "supports": "Side by side: only the network between them"
+    },
+    {
+      "title": "The Man Who Made You Put Away Your Pen (interview transcript, 2009)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/120364591",
+      "accessed": "2026-12-29",
+      "supports": "Side by side: the chair"
+    },
+    {
+      "title": "The First Network Email, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailmain.html",
+      "accessed": "2026-12-29",
+      "supports": "Side by side: forgotten"
+    },
+    {
+      "title": "The First Network Email, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailmain.html",
+      "accessed": "2026-12-29",
+      "supports": "Side by side: the announcement"
+    },
+    {
+      "title": "The First Network Email FAQ, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailside.html",
+      "accessed": "2026-12-29",
+      "supports": "The key: not in names"
+    },
+    {
+      "title": "The Man Who Made You Put Away Your Pen (interview transcript, 2009)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/120364591",
+      "accessed": "2026-12-29",
+      "supports": "The key: the preposition"
+    },
+    {
+      "title": "Frequently Made Mistakes, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060505223119/http://openmap.bbn.com/~tomlinso/ray/mistakes.html",
+      "accessed": "2026-12-29",
+      "supports": "The key: not his invention"
+    },
+    {
+      "title": "Frequently Made Mistakes, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060505223119/http://openmap.bbn.com/~tomlinso/ray/mistakes.html",
+      "accessed": "2026-12-29",
+      "supports": "The key, picture: where he remembered it"
+    },
+    {
+      "title": "The First Network Email FAQ, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailside.html",
+      "accessed": "2026-12-29",
+      "supports": "The wrong key: no control key"
+    },
+    {
+      "title": "The First Network Email FAQ, by Ray Tomlinson",
+      "publisher": "Ray Tomlinson’s page at BBN, via Internet Archive",
+      "url": "https://web.archive.org/web/20060506003539/http://openmap.bbn.com/~tomlinso/ray/firstemailside.html",
+      "accessed": "2026-12-29",
+      "supports": "The wrong key: printing characters for editing"
+    },
+    {
+      "title": "Multics tutorial: erasing",
+      "publisher": "Multics history archive, Massachusetts Institute of Technology",
+      "url": "https://web.mit.edu/multics-history/source/Multics/doc/facilities_data_dir/tut_erasing",
+      "accessed": "2026-12-29",
+      "supports": "The wrong key: the number sign"
+    },
+    {
+      "title": "The History of Electronic Mail, by Tom Van Vleck",
+      "publisher": "Multicians.org",
+      "url": "https://www.multicians.org/thvv/mail-history.html",
+      "accessed": "2026-12-29",
+      "supports": "The wrong key: the workaround"
+    },
+    {
+      "title": "RFC 469: Network Mail Meeting Summary, by M. Kudlick (1973)",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc469.txt",
+      "accessed": "2026-12-29",
+      "supports": "The wrong key: the 1973 meeting"
+    },
+    {
+      "title": "RFC 469: Network Mail Meeting Summary, by M. Kudlick (1973)",
+      "publisher": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc469.txt",
+      "accessed": "2026-12-29",
+      "supports": "The wrong key: the standard form"
+    },
+    {
+      "title": "The History of Electronic Mail, by Tom Van Vleck",
+      "publisher": "Multicians.org",
+      "url": "https://www.multicians.org/thvv/mail-history.html",
+      "accessed": "2026-12-29",
+      "supports": "Before the @: mail in 1965"
+    },
+    {
+      "title": "The History of Electronic Mail, by Tom Van Vleck",
+      "publisher": "Multicians.org",
+      "url": "https://www.multicians.org/thvv/mail-history.html",
+      "accessed": "2026-12-29",
+      "supports": "Before the @: instant messages"
+    },
+    {
+      "title": "The History of Electronic Mail, by Tom Van Vleck",
+      "publisher": "Multicians.org",
+      "url": "https://www.multicians.org/thvv/mail-history.html",
+      "accessed": "2026-12-29",
+      "supports": "Before the @: spring 1965"
+    },
+    {
+      "title": "The History of Electronic Mail, by Tom Van Vleck",
+      "publisher": "Multicians.org",
+      "url": "https://www.multicians.org/thvv/mail-history.html",
+      "accessed": "2026-12-29",
+      "supports": "Before the @: one computer"
+    },
+    {
+      "title": "The History of Electronic Mail, by Tom Van Vleck",
+      "publisher": "Multicians.org",
+      "url": "https://www.multicians.org/thvv/mail-history.html",
+      "accessed": "2026-12-29",
+      "supports": "Before the @: many inventions"
+    },
+    {
+      "title": "The Inventor of Email is V.A. Shiva Ayyadurai: The Facts",
+      "publisher": "inventorofemail.com",
+      "url": "https://www.inventorofemail.com/",
+      "accessed": "2026-12-29",
+      "supports": "Another claim: 1978"
+    },
+    {
+      "title": "The Inventor of Email is V.A. Shiva Ayyadurai: The Facts",
+      "publisher": "inventorofemail.com",
+      "url": "https://www.inventorofemail.com/",
+      "accessed": "2026-12-29",
+      "supports": "Another claim: the 1982 certificate"
+    },
+    {
+      "title": "The Inventor of Email is V.A. Shiva Ayyadurai: The Facts",
+      "publisher": "inventorofemail.com",
+      "url": "https://www.inventorofemail.com/",
+      "accessed": "2026-12-29",
+      "supports": "Another claim: his case against the earlier systems"
+    },
+    {
+      "title": "Invention of Email: A Response to the Washington Post Ombudsman, by Thomas Haigh (2012)",
+      "publisher": "SIGCIS, Society for the History of Technology",
+      "url": "https://www.sigcis.org/node/406",
+      "accessed": "2026-12-29",
+      "supports": "Another claim: what copyright covers"
+    },
+    {
+      "title": "Invention of Email: A Response to the Washington Post Ombudsman, by Thomas Haigh (2012)",
+      "publisher": "SIGCIS, Society for the History of Technology",
+      "url": "https://www.sigcis.org/node/406",
+      "accessed": "2026-12-29",
+      "supports": "Another claim: the Smithsonian’s statement"
+    },
+    {
+      "title": "Invention of Email: A Response to the Washington Post Ombudsman, by Thomas Haigh (2012)",
+      "publisher": "SIGCIS, Society for the History of Technology",
+      "url": "https://www.sigcis.org/node/406",
+      "accessed": "2026-12-29",
+      "supports": "Another claim: the Smithsonian on earlier messages"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000839.jpg",
+    "render": "original",
+    "description": "A beige Teletype Model 33, a printing terminal with round gray keys and a paper-tape punch at its side. Tomlinson typed his @ on a machine of this model.",
+    "modifications": "Downscaled from 6000 × 4000 to 2000 px on the long edge with sips. No crop.",
+    "creator": "stiefkind",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Teletype_Model_33_-_48930224272.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Teletype_Model_33_-_48930224272.jpg",
+    "license": "CC0 1.0",
+    "credit": "Photo: stiefkind, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "restrictions": null,
+    "sha256": "dc6aa7813ce510b1805ce4955a9eecb57ae3910c740ef321081d94795e944986",
+    "width": 2000,
+    "height": 1333,
+    "bytes": 339355
+  },
+  "drawing": {
+    "file": "MD000839-drawing.svg",
+    "description": "A key marked with an at sign. Above it, an arrow sweeps back along a line of typing that is now only dots. Label: LINE ERASED. A schematic, not a picture of a real terminal."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

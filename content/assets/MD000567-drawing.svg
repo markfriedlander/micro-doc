@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 23h14v8h-8l-3 3v-3h-3z"/>
+    <path d="M23 49h14M25.500 49a4.500 4.500 0 0 1 9 0M30 41v-1.500M24 43.500l-1-1M36 43.500l1-1"/>
+    <circle cx="30" cy="64" r="5"/><path d="M30 61.500v5"/>
+    <path d="M32.500 77a5.500 5.500 0 1 0 0 10a4.500 4.500 0 0 1 0-10z"/>
+    <path d="M25 95h10v10H25zM25 98h10"/>
+    <path d="M52 28h124M52 46h124M52 82h124M52 100h124" stroke-width="0.8"/>
+    <circle cx="56" cy="28" r="2.500" fill="currentColor"/>
+    <path d="M56 42.500v7M59 42.500v7M62 42.500v7M65 42.500v7M68 42.500v7M76 42.500v7M79 42.500v7M82 42.500v7M85 42.500v7M88 42.500v7M96 42.500v7M99 42.500v7M102 42.500v7M105 42.500v7M108 42.500v7M116 42.500v7M119 42.500v7M122 42.500v7M125 42.500v7M128 42.500v7M136 42.500v7M139 42.500v7M142 42.500v7M145 42.500v7M148 42.500v7M156 42.500v7M159 42.500v7M162 42.500v7M165 42.500v7M168 42.500v7" stroke-width="1"/>
+    <path d="M52 60h124v8H52z"/><path d="M52 60h3.100v8H52z" fill="currentColor"/>
+<path d="M56 82h8" stroke-width="2.5" stroke="currentColor"/><path d="M86 82h8" stroke-width="2.5" stroke="currentColor"/><path d="M116 82h8" stroke-width="2.5" stroke="currentColor"/><path d="M146 82h8" stroke-width="2.5" stroke="currentColor"/>
+    <circle cx="150" cy="100" r="2.500" fill="currentColor"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FIVE RHYTHMS</text>
+</svg>

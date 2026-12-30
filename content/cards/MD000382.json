@@ -1,0 +1,236 @@
+{
+  "id": "MD000382",
+  "subject": {
+    "title": "Teotihuacan — Mexico",
+    "canon_ref": "canon.txt:885 Teotihuacan — Mexico"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "1st–7th c. CE",
+    "kind": "built",
+    "start": 1,
+    "end": 700,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The Aztecs found the great city already in ruins.",
+  "turn": "So who built it, and what did they call it?",
+  "body": "Teotihuacan, about 50 km northeast of Mexico City, was built between the 1st and 7th centuries, and around 500 CE it was among the world’s largest cities. Who built it, and in what language, is unknown. Its name is Aztec: “the place where the gods were created.”",
+  "story": [
+    {
+      "label": "A city of many",
+      "text": "At its height, Britannica estimates, 125,000 to 200,000 people lived here, many in some 2,000 apartment compounds. Merchants came from great distances, and National Geographic notes evidence that Maya, Mixtec and Zapotec people may have lived here.\n\nA broad avenue runs 2.4 km, aimed at the sacred peak of Cerro Gordo. A river was rerouted to cross it."
+    },
+    {
+      "label": "Gods in the fire",
+      "text": "Around 550–570 CE, archaeologist Linda Manzanilla writes, the centre burned in a revolt; others say 650 or 750. Centuries later, Aztec pilgrims revered the ruins.\n\nFriar Sahagún recorded one legend. In darkness the gods met at Teotihuacan to make a sun. A god with costly offerings of quetzal feathers and gold flinched from the fire four times. Humble Nanahuatzin, crowned in paper, leapt in, and rose as the sun.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000382-b2.svg",
+        "description": "A fire on a hearth between two stepped pyramids, with a small figure leaping toward it and a sun rising above the larger pyramid."
+      }
+    }
+  ],
+  "closing": "Not why it fell, one archaeologist asks, but why did Teotihuacan last so long?",
+  "related": [
+    {
+      "id": "MD000044",
+      "why": "George Cowgill compares Teotihuacan’s pyramid-temples to the largest pyramids of Egypt; this is the greatest of those."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Pre-Hispanic City of Teotihuacan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/414/",
+      "accessed": "2026-12-19",
+      "supports": "Body: about 50 km from Mexico City; built 1st–7th centuries; the name means the place where the gods were created"
+    },
+    {
+      "title": "Teotihuacán",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Teotihuacan",
+      "accessed": "2026-12-19",
+      "supports": "Body: one of the world’s largest cities around 500 CE; A city of many: estimated 125,000–200,000"
+    },
+    {
+      "title": "Teotihuacán",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Teotihuacan",
+      "accessed": "2026-12-19",
+      "supports": "Body and turn: origin and language of the builders unknown"
+    },
+    {
+      "title": "Who built the great city of Teotihuacan?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/archaeology/teotihuacan/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and body: the Aztecs came on the abandoned site and gave it its name"
+    },
+    {
+      "title": "Teotihuacán",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Teotihuacan",
+      "accessed": "2026-12-19",
+      "supports": "A city of many: apartment compounds"
+    },
+    {
+      "title": "Teotihuacán",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Teotihuacan",
+      "accessed": "2026-12-19",
+      "supports": "A city of many: merchants from great distances"
+    },
+    {
+      "title": "Who built the great city of Teotihuacan?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/archaeology/teotihuacan/",
+      "accessed": "2026-12-19",
+      "supports": "A city of many: Maya, Mixtec and Zapotec residents, hedged"
+    },
+    {
+      "title": "Teotihuacán",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Teotihuacan",
+      "accessed": "2026-12-19",
+      "supports": "A city of many: the avenue’s length and its alignment on Cerro Gordo"
+    },
+    {
+      "title": "Pre-Hispanic City of Teotihuacan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/414/",
+      "accessed": "2026-12-19",
+      "supports": "A city of many: a river rerouted to cross the avenue"
+    },
+    {
+      "title": "Introduction: What Happened after the Fall of Teotihuacan?",
+      "publisher": "Latin American Antiquity (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/journals/latin-american-antiquity/article/introduction-what-happened-after-the-fall-of-teotihuacan/4D4C66E5D714E86E5F305A543E64529B",
+      "accessed": "2026-12-21",
+      "supports": "Gods in the fire: the centre’s Great Fire of about 550–570 and a revolt, per Manzanilla"
+    },
+    {
+      "title": "Teotihuacán",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Teotihuacan",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire: another account dates the burning to about 750; Aztec pilgrims later"
+    },
+    {
+      "title": "Pre-Hispanic City of Teotihuacan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/414/",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire: another account puts the fall about 650"
+    },
+    {
+      "title": "Aztec #3, from the Florentine Codex (Bernardino de Sahagún, c. 1565)",
+      "publisher": "The Ethics of Suicide Digital Archive, University of Utah",
+      "url": "https://ethicsofsuicide.lib.utah.edu/?p=2490",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire: the gods met at Teotihuacan in darkness to make a sun"
+    },
+    {
+      "title": "Aztec #3, from the Florentine Codex (Bernardino de Sahagún, c. 1565)",
+      "publisher": "The Ethics of Suicide Digital Archive, University of Utah",
+      "url": "https://ethicsofsuicide.lib.utah.edu/?p=2490",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire: Tecuciztecatl’s costly penance (quetzal feathers and gold)"
+    },
+    {
+      "title": "Aztec #3, from the Florentine Codex (Bernardino de Sahagún, c. 1565)",
+      "publisher": "The Ethics of Suicide Digital Archive, University of Utah",
+      "url": "https://ethicsofsuicide.lib.utah.edu/?p=2490",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire: he turned back four times"
+    },
+    {
+      "title": "Aztec #3, from the Florentine Codex (Bernardino de Sahagún, c. 1565)",
+      "publisher": "The Ethics of Suicide Digital Archive, University of Utah",
+      "url": "https://ethicsofsuicide.lib.utah.edu/?p=2490",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire: Nanahuatzin’s paper headdress"
+    },
+    {
+      "title": "Aztec #3, from the Florentine Codex (Bernardino de Sahagún, c. 1565)",
+      "publisher": "The Ethics of Suicide Digital Archive, University of Utah",
+      "url": "https://ethicsofsuicide.lib.utah.edu/?p=2490",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire: Nanahuatzin leapt in and rose as the sun"
+    },
+    {
+      "title": "Aztec #3, from the Florentine Codex (Bernardino de Sahagún, c. 1565)",
+      "publisher": "The Ethics of Suicide Digital Archive, University of Utah",
+      "url": "https://ethicsofsuicide.lib.utah.edu/?p=2490",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire: he rose as the sun"
+    },
+    {
+      "title": "Aztec #3, from the Florentine Codex (Bernardino de Sahagún, c. 1565)",
+      "publisher": "The Ethics of Suicide Digital Archive, University of Utah",
+      "url": "https://ethicsofsuicide.lib.utah.edu/?p=2490",
+      "accessed": "2026-12-19",
+      "supports": "Gods in the fire (drawing): the two hills are now called the pyramids of the sun and moon"
+    },
+    {
+      "title": "Who built the great city of Teotihuacan?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/archaeology/teotihuacan/",
+      "accessed": "2026-12-19",
+      "supports": "Related: Cowgill compares the pyramid-temples to Egypt’s largest"
+    },
+    {
+      "title": "Who built the great city of Teotihuacan?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/archaeology/teotihuacan/",
+      "accessed": "2026-12-19",
+      "supports": "Closing: Cowgill asks why it lasted so long"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Pre-Hispanic City of Teotihuacan (UNESCO)",
+      "url": "https://whc.unesco.org/en/list/414/"
+    },
+    {
+      "kind": "read",
+      "title": "The birth of the sun at Teotihuacan, from the Florentine Codex (University of Utah)",
+      "url": "https://ethicsofsuicide.lib.utah.edu/?p=2490"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000382.jpg",
+    "render": "original",
+    "description": "Looking north along the Avenue of the Dead to the Pyramid of the Moon, with the peak of Cerro Gordo rising behind it.",
+    "creator": "Arian Zwegers",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Teotihuacan,_Pyramid_of_the_Moon,_Cerro_Gordo,_and_the_Avenue_of_the_Dead_(20660408766).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Teotihuacan%2C_Pyramid_of_the_Moon%2C_Cerro_Gordo%2C_and_the_Avenue_of_the_Dead_%2820660408766%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Arian Zwegers, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 5184 × 3456 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "aeeeee2b17e323d3620ffa2f4a70ab31ff1a935698ff503697e5e418efc437fc",
+    "width": 2000,
+    "height": 1333,
+    "bytes": 610120
+  },
+  "drawing": {
+    "file": "MD000382-drawing.svg",
+    "description": "A long straight avenue running between low platforms to a stepped pyramid, with a mountain peak rising directly behind it on the same line."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

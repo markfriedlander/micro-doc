@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M51 18h98v98H51z"/>
+    <path d="M51 60h56M107 18v56M93 74h56M93 60v56" stroke-width="0.9"/>
+    <path d="M93 60h14v14H93z" fill="currentColor" stroke="none" opacity="0.25"/>
+    <path d="M51 60L107 18L149 74L93 116Z" stroke-width="2"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">49 - 24 = 25</text>
+</svg>

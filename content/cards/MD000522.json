@@ -1,0 +1,243 @@
+{
+  "id": "MD000522",
+  "subject": {
+    "title": "The Simpsons",
+    "canon_ref": "canon.txt:19 The Simpsons"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1989",
+    "kind": "premiered",
+    "start": 1989,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Matt Groening drew the Simpsons while he waited.",
+  "turn": "He was protecting his rabbits.",
+  "body": "*The Simpsons* began in a waiting room. Matt Groening had been asked to pitch cartoons for *The Tracey Ullman Show*, and realized Fox would own whatever he brought. So he kept the rabbits of his comic strip, *Life in Hell*, and quickly drew a family, mostly named after his own.",
+  "story": [
+    {
+      "label": "Traced",
+      "text": "The shorts began in 1987. Three animators worked 60- to 80-hour weeks to make about a minute and a half of film. Pressed for time, they simply traced Groening’s sketches, which may be why the early family looks so jagged.\n\nThe yellow may have been practical too. Bart, Lisa and Maggie have no hairline. Yellow, the animator David Silverman guesses, passes for hair and skin."
+    },
+    {
+      "label": "Keep it rough",
+      "text": "In 1989, with a half-hour series about to begin, the crew included animators from Hanna-Barbera and Disney. Keeping the roughness, Groening told NPR’s Terry Gross, was “a real struggle.”\n\nUnder the rough line was a rule. A cartoon character, he has said, should be recognizable in silhouette: Bart’s picket-fence hair, Marge’s beehive, Homer’s two little hairs."
+    }
+  ],
+  "meaning": "Groening drew the Simpsons so he wouldn’t have to risk *Life in Hell*. He kept the strip going until 2012. The family he drew in its place aired its 800th episode in 2026.",
+  "closing": "Why might the drawing he dashed off have outlived the one he was guarding?",
+  "related": [
+    {
+      "id": "MD000389",
+      "why": "An earlier comedy co-created by James L. Brooks, the producer who called Groening in"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Matt Groening Reveals the Location of the Real Springfield",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/matt-groening-reveals-the-location-of-the-real-springfield-60583379/",
+      "accessed": "2026-12-21",
+      "supports": "Body: Brooks asked him to pitch little cartoons for The Tracey Ullman Show on Fox"
+    },
+    {
+      "title": "Matt Groening Reveals the Location of the Real Springfield",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/matt-groening-reveals-the-location-of-the-real-springfield-60583379/",
+      "accessed": "2026-12-21",
+      "supports": "Body, Turn: he realized Fox would own it, and kept his rabbits"
+    },
+    {
+      "title": "Matt Groening Reveals the Location of the Real Springfield",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/matt-groening-reveals-the-location-of-the-real-springfield-60583379/",
+      "accessed": "2026-12-21",
+      "supports": "Headline, Body: he drew the family quickly while waiting"
+    },
+    {
+      "title": "Matt Groening Reveals the Location of the Real Springfield",
+      "publisher": "Smithsonian magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/matt-groening-reveals-the-location-of-the-real-springfield-60583379/",
+      "accessed": "2026-12-21",
+      "supports": "Body: Life in Hell was his comic strip"
+    },
+    {
+      "title": "30 Seasons Of 'The Simpsons': How Matt Groening's Cartoon Family Of 5 Became A TV Institution",
+      "publisher": "WBUR, Here & Now",
+      "url": "https://www.wbur.org/hereandnow/2019/05/10/the-simpsons-30-year-anniversary",
+      "accessed": "2026-12-21",
+      "supports": "Body: drawn in the waiting room"
+    },
+    {
+      "title": "30 Seasons Of 'The Simpsons': How Matt Groening's Cartoon Family Of 5 Became A TV Institution",
+      "publisher": "WBUR, Here & Now",
+      "url": "https://www.wbur.org/hereandnow/2019/05/10/the-simpsons-30-year-anniversary",
+      "accessed": "2026-12-21",
+      "supports": "Body: mostly named after his own family"
+    },
+    {
+      "title": "30 Seasons Of 'The Simpsons': How Matt Groening's Cartoon Family Of 5 Became A TV Institution",
+      "publisher": "WBUR, Here & Now",
+      "url": "https://www.wbur.org/hereandnow/2019/05/10/the-simpsons-30-year-anniversary",
+      "accessed": "2026-12-21",
+      "supports": "Related: James L. Brooks and The Mary Tyler Moore Show"
+    },
+    {
+      "title": "30 Seasons Of 'The Simpsons': How Matt Groening's Cartoon Family Of 5 Became A TV Institution",
+      "publisher": "WBUR, Here & Now",
+      "url": "https://www.wbur.org/hereandnow/2019/05/10/the-simpsons-30-year-anniversary",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: he did not want to risk the strip"
+    },
+    {
+      "title": "A Salute To 30 Years Of 'The Simpsons'",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2017/05/19/529130399/a-salute-to-30-years-of-the-simpsons",
+      "accessed": "2026-12-21",
+      "supports": "Traced: the shorts began in 1987"
+    },
+    {
+      "title": "How the look of 'The Simpsons' has changed over three decades of 2D animation",
+      "publisher": "Insider, via Yahoo",
+      "url": "https://news.yahoo.com/look-simpsons-changed-over-three-202630197.html",
+      "accessed": "2026-12-21",
+      "supports": "Traced: three animators"
+    },
+    {
+      "title": "How the look of 'The Simpsons' has changed over three decades of 2D animation",
+      "publisher": "Insider, via Yahoo",
+      "url": "https://news.yahoo.com/look-simpsons-changed-over-three-202630197.html",
+      "accessed": "2026-12-21",
+      "supports": "Traced: the hours and the length"
+    },
+    {
+      "title": "How the look of 'The Simpsons' has changed over three decades of 2D animation",
+      "publisher": "Insider, via Yahoo",
+      "url": "https://news.yahoo.com/look-simpsons-changed-over-three-202630197.html",
+      "accessed": "2026-12-21",
+      "supports": "Traced: they traced the drawings"
+    },
+    {
+      "title": "How the look of 'The Simpsons' has changed over three decades of 2D animation",
+      "publisher": "Insider, via Yahoo",
+      "url": "https://news.yahoo.com/look-simpsons-changed-over-three-202630197.html",
+      "accessed": "2026-12-21",
+      "supports": "Traced: tracing may explain the jagged look"
+    },
+    {
+      "title": "Interview with David Silverman",
+      "publisher": "The Simpsons Archive",
+      "url": "https://mail.simpsonsarchive.com/other/interviews/silverman96.html",
+      "accessed": "2026-12-21",
+      "supports": "Traced: no hairline (his “best guess”)"
+    },
+    {
+      "title": "Interview with David Silverman",
+      "publisher": "The Simpsons Archive",
+      "url": "https://mail.simpsonsarchive.com/other/interviews/silverman96.html",
+      "accessed": "2026-12-21",
+      "supports": "Traced: Silverman’s guess about yellow"
+    },
+    {
+      "title": "Prepare For 'The Simpsons' Marathon With Interviews From The 'Fresh Air' Archives",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2014/08/20/341884238/prepare-for-the-simpsons-marathon-with-interviews-from-the-fresh-air-archives",
+      "accessed": "2026-12-21",
+      "supports": "Date; Keep it rough: Christmas special in 1989, then the series"
+    },
+    {
+      "title": "Prepare For 'The Simpsons' Marathon With Interviews From The 'Fresh Air' Archives",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2014/08/20/341884238/prepare-for-the-simpsons-marathon-with-interviews-from-the-fresh-air-archives",
+      "accessed": "2026-12-21",
+      "supports": "Keep it rough: the 1989 interview with Terry Gross"
+    },
+    {
+      "title": "Prepare For 'The Simpsons' Marathon With Interviews From The 'Fresh Air' Archives (transcript)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/341884238",
+      "accessed": "2026-12-21",
+      "supports": "Keep it rough: a real struggle; animators from Hanna-Barbera and Disney"
+    },
+    {
+      "title": "Prepare For 'The Simpsons' Marathon With Interviews From The 'Fresh Air' Archives (transcript)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/341884238",
+      "accessed": "2026-12-21",
+      "supports": "Keep it rough: “a real struggle”"
+    },
+    {
+      "title": "Prepare For 'The Simpsons' Marathon With Interviews From The 'Fresh Air' Archives (transcript)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/341884238",
+      "accessed": "2026-12-21",
+      "supports": "Keep it rough: roughness"
+    },
+    {
+      "title": "Silhouettes and Profiles",
+      "publisher": "Austin Kleon",
+      "url": "https://austinkleon.com/2007/08/28/silhouettes-and-profiles/",
+      "accessed": "2026-12-21",
+      "supports": "Keep it rough: recognizable in silhouette"
+    },
+    {
+      "title": "Silhouettes and Profiles",
+      "publisher": "Austin Kleon",
+      "url": "https://austinkleon.com/2007/08/28/silhouettes-and-profiles/",
+      "accessed": "2026-12-21",
+      "supports": "Keep it rough: the hair"
+    },
+    {
+      "title": "Matthew Abram Groening (1954–)",
+      "publisher": "The Oregon Encyclopedia",
+      "url": "https://www.oregonencyclopedia.org/articles/groening-matt/",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Life in Hell ran until 2012"
+    },
+    {
+      "title": "Matthew Abram Groening (1954–)",
+      "publisher": "The Oregon Encyclopedia",
+      "url": "https://www.oregonencyclopedia.org/articles/groening-matt/",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: 800th episode in 2026"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Groening on his family, Portland and Springfield (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/arts-culture/matt-groening-reveals-the-location-of-the-real-springfield-60583379/"
+    },
+    {
+      "kind": "read",
+      "title": "How the look of The Simpsons changed (Insider, via Yahoo)",
+      "url": "https://news.yahoo.com/look-simpsons-changed-over-three-202630197.html"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://en.wikipedia.org/wiki/File:Simpsons_FamilyPicture.png",
+    "description": "Illustration of the Simpson family.",
+    "creator": "Matt Groening / Fox",
+    "credit": "Fox, via Wikipedia (non-free, linked only)",
+    "accessed": "2026-12-21"
+  },
+  "drawing": {
+    "file": "MD000522-drawing.svg",
+    "description": "Two waiting-room chairs beneath a clock. On one, a sketch pad with five quick figures; on the other, a closed case with two rabbit ears poking out."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

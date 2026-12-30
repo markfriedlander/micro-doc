@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 22v92M80 114h40"/>
+    <path d="M52 34l96 16"/>
+    <circle cx="100" cy="42" r="2.5"/>
+    <path d="M52 34l-14 30M52 34l14 30M36 64h32"/>
+    <path d="M148 50l-14 30M148 50l14 30M132 80h32"/>
+    <path d="M42 62V50l5 5 5-9 5 9 5-5v12z"/>
+    <circle cx="138" cy="70" r="2"/><path d="M138 72v6"/>
+    <circle cx="145" cy="70" r="2"/><path d="M145 72v6"/>
+    <circle cx="152" cy="70" r="2"/><path d="M152 72v6"/>
+    <circle cx="159" cy="70" r="2"/><path d="M159 72v6"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">BY WHAT POWER?</text>
+</svg>

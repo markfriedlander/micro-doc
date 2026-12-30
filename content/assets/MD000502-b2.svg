@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 108h74M108 108h74" stroke-width="1"/>
+    <path d="M22 104c14-2 26-10 36-24s20-30 32-40"/>
+    <circle cx="58" cy="80" r="2.6" fill="currentColor"/>
+    <circle cx="27" cy="103.3" r="2.2" fill="currentColor"/>
+    <circle cx="88" cy="41.7" r="2.2" fill="currentColor"/>
+    <path d="M17 104.7l20-2.9M78 50l18-15" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M38 107l42-52" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M112 104c14-2 26-10 36-24s20-30 32-40"/>
+    <path d="M130 108V99.5M138 108V95M146 108V83.5M154 108V71M162 108V58M170 108V48" stroke-width="0.9"/>
+    <path d="M70 30c18-14 42-14 60 0M125 24.5l5 5.5-7 1.5"/>
+    <path d="M130 122c-18 12-42 12-60 0M75 127.5l-5-5.5 7-1.5"/>
+  </g>
+  <text x="100" y="144" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SLOPES AND AREA</text>
+</svg>

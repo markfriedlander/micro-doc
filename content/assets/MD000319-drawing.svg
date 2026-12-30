@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 104h140M40 104q60 8 120 0" />
+    <path d="M78 104V96q0-6-6-6h-8v-8h-4"/>
+    <path d="M60 82V66h80v38H78"/>
+    <path d="M60 85h80" stroke-width="1"/>
+    <path d="M58 66q-2-10 8-10h70q10 0 8 10z"/>
+    <path d="M60 66q5 7 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" stroke-width="1"/>
+    <path d="M66 96l-30-8" />
+    <path d="M36 88l-6-1M36 88l-5 2M36 88l-6 4" stroke-width="1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FROSTING LAST</text>
+</svg>

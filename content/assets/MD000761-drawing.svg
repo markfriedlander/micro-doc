@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="28" y="10" width="144" height="112"/>
+    <rect x="35" y="17" width="130" height="94" stroke-width="1"/>
+    <path d="M42 22H72M57 22V30"/>
+    <path d="M57 32L49 25M57 32L65 25M57 32C64 42 66 58 60 74C59 80 58 90 57 100C56 90 55 80 54 74C48 58 50 42 57 32Z"/>
+    <path d="M63.500 44C72 46 76 58 72 70C68 72 64 72 61 70" stroke-width="1.2"/>
+    <path d="M66 46L66 71M70 50L69 71" stroke-width="0.800"/>
+    <circle cx="92" cy="54" r="8"/>
+    <path d="M88.500 57C90.500 60 93.500 60 95.500 57" stroke-width="1.1"/>
+    <path d="M78 111V80C78 70 84 66 92 66C100 66 106 70 106 80V111"/>
+    <circle cx="120" cy="50" r="8"/>
+    <path d="M116.500 53C118.500 56 121.500 56 123.500 53" stroke-width="1.1"/>
+    <path d="M109 68C112 64 116 62 120 62C128 62 133 66 133 74V111"/>
+    <path d="M136 50C142 54 156 54 162 50"/>
+    <path d="M141 51.500C141 42 143 39 149 39C155 39 157 42 157 51.500"/>
+    <path d="M142 53C142 61 145 64 149 64C153 64 156 61 156 53"/>
+    <path d="M143 65C146 69 152 69 155 65" stroke-width="1.2"/>
+    <path d="M137 111V80C137 72 141 68 149 68C157 68 161 72 161 80V111M149 78V111" />
+  </g>
+  <g fill="currentColor"><circle cx="89.500" cy="52.500" r="0.900"/><circle cx="94.500" cy="52.500" r="0.900"/><circle cx="117.500" cy="48.500" r="0.900"/><circle cx="122.500" cy="48.500" r="0.900"/><circle cx="58" cy="70" r="1"/>
+  <path d="M142 52C142 61 145 64 149 64C153 64 156 61 156 52C152 53.500 146 53.500 142 52Z"/></g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">LOOK THIS WAY</text>
+</svg>

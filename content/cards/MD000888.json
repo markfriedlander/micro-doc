@@ -1,0 +1,462 @@
+{
+  "id": "MD000888",
+  "subject": {
+    "title": "The Bhagavad Gita",
+    "canon_ref": "canon.txt:148 The Bhagavad Gita"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "c. 200 BCE–300 CE",
+    "kind": "era",
+    "start": -200,
+    "end": 300,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "Between two armies, an archer lets his bow fall.",
+  "turn": "Krishna tells him to fight. How did Gandhi find nonviolence there?",
+  "body": "The *Bhagavad Gita* is a Sanskrit poem inside the *Mahabharata*, an epic of war between cousins. As battle begins, Arjuna can’t bear to kill his own family. His charioteer is Krishna, who is God, and who answers him. Readers have drawn opposite lessons from what he says.",
+  "story": [
+    {
+      "label": "The bow",
+      "text": "The armies face each other. Arjuna asks Krishna to drive his chariot between them, so he can see the men he has to fight.\n\nHe sees uncles, brothers, cousins, friends. His mouth goes dry. “Shall I deal death on these,” he asks, in Edwin Arnold’s translation, “even though they seek to slay us?” He sinks down in the chariot. He won’t fight, he says."
+    },
+    {
+      "label": "The fruit",
+      "text": "Krishna’s answer fills most of the poem. The spirit doesn’t die, he says; it changes bodies the way we change clothes.\n\nBut how to act? “Let right deeds be thy motive, not the fruit which comes from them.” Do what’s right, and not for what it brings you. Think it over, he says near the end, then act as you will. Arjuna’s doubt is gone."
+    },
+    {
+      "label": "The vision",
+      "text": "In chapter eleven, Arjuna asks to see Krishna’s true form. He sees the whole universe in one body, and both armies pouring into its mouths. “Thou seest Me as Time who kills,” says Krishna. These men are as good as dead. Arjuna is only the instrument.\n\nRobert Oppenheimer, recalling the first atomic test, gave the line as “Now I am become Death, the destroyer of worlds.”"
+    },
+    {
+      "label": "The brothers",
+      "text": "England, near the end of Gandhi’s second year there. Two brothers are reading the *Gita* in Arnold’s English. They ask him to read the original with them.\n\n“I felt ashamed,” he wrote, “as I had read the divine poem neither in Sanskrit nor in Gujarati.” Some years later he was reading it daily. He came to think it the best book of all for “the knowledge of Truth.”"
+    },
+    {
+      "label": "No blame",
+      "text": "In 1897 Bal Gangadhar Tilak, a critic of British rule, defended King Shivaji for killing an enemy general in 1659. His newspaper’s report, in translation, has him say Krishna’s advice “is to kill even our teachers and our kinsmen.” No blame falls on someone acting without wanting “the fruit of his deeds.”\n\nJailed for sedition, then convicted again in 1908, he wrote a book on the *Gita* in Mandalay Jail."
+    },
+    {
+      "label": "The same fruit",
+      "text": "Gandhi took up the same idea and came out on the other side. Behind any violence, he argued, is someone who wants a result. Stop wanting it, and the temptation goes. The war in the poem, he felt, was the one inside us.\n\nHe granted that, by the letter of the *Gita*, war could be allowed. Forty years of trying to live by it had taught him otherwise."
+    }
+  ],
+  "meaning": "In 1919 Gandhi spoke in Tilak’s honour. Their ways differed, he said. But Tilak had lived by what he believed the *Gita* taught: he gave himself to his work and left the result to God.",
+  "closing": "If you wanted nothing back from it, what would you still do?",
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Song Celestial: Arnold’s translation, the one Gandhi read (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "Gandhi’s own introduction to the Gita (first chapter of this PDF)",
+      "url": "https://www.mkgandhi.org/ebks/message-of-the-gita.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "What Oppenheimer meant by the line (Alex Wellerstein)",
+      "url": "https://blog.nuclearsecrecy.com/?p=5149"
+    }
+  ],
+  "related": [
+    {
+      "id": "MD000537",
+      "why": "The dice game on the road to this war, and a question the hall never settled"
+    },
+    {
+      "id": "MD000716",
+      "why": "The ideal Gandhi drew from the *Gita*, tested by a butcher"
+    },
+    {
+      "id": "MD000597",
+      "why": "Three traditions on what counts in a deed: the harm, the intention or the wanting"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "south-asian-faiths",
+      "name": "Faiths Born in South Asia"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline and The bow: the bow slips from his hand"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline and The bow: between the two armies"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn and body: Krishna tells him to fight"
+    },
+    {
+      "title": "The Message of the Gita, from Gandhi’s introduction to his translation",
+      "publisher": "mkgandhi.org (Bombay Sarvodaya Mandal and Gandhi Research Foundation)",
+      "url": "https://mkgandhi.org/swmgandhi/chap01.php",
+      "accessed": "2026-12-29",
+      "supports": "Turn: Gandhi drew nonviolence (ahimsa) from the poem"
+    },
+    {
+      "title": "Krishna Vishvarupa",
+      "publisher": "Smithsonian National Museum of Asian Art",
+      "url": "https://www.si.edu/object/krishna-vishvarupa:fsg_S2018.1.3",
+      "accessed": "2026-12-29",
+      "supports": "Date: 200 BCE–300 CE; a sacred Hindu text"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: translated from Sanskrit; Krishna is God"
+    },
+    {
+      "title": "The Bhagavad Gītā",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/bhagavad-gita/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the Mahabharata tells of a war between cousins"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: Krishna is Arjuna’s charioteer"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The bow: whom he sees"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The bow: his body fails"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The bow: his question"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The bow: he sits down and lets the bow fall"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The bow: he says he will not fight"
+    },
+    {
+      "title": "The Bhagavad Gītā",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/bhagavad-gita/",
+      "accessed": "2026-12-29",
+      "supports": "The fruit: Krishna’s answer fills most of the poem"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The fruit: the spirit changes bodies like clothes"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The fruit: the motive, not the result"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The fruit: the choice is left to Arjuna"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The fruit: Arjuna agrees"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The vision: he asks to see Krishna’s true form"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The vision: the whole universe in one body"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The vision: both armies pour into the mouths"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The vision: Krishna as Time"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The vision: the warriors are already dead; Arjuna is the instrument"
+    },
+    {
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "publisher": "Project Gutenberg; translated by Sir Edwin Arnold",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+      "accessed": "2026-12-29",
+      "supports": "The vision: as good as dead"
+    },
+    {
+      "title": "Oppenheimer and the Gita",
+      "publisher": "Alex Wellerstein, Restricted Data: The Nuclear Secrecy Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5149",
+      "accessed": "2026-12-29",
+      "supports": "The vision: Oppenheimer’s version of the line"
+    },
+    {
+      "title": "Oppenheimer and the Gita",
+      "publisher": "Alex Wellerstein, Restricted Data: The Nuclear Secrecy Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5149",
+      "accessed": "2026-12-29",
+      "supports": "The vision: what he recalled at the first atomic test"
+    },
+    {
+      "title": "Oppenheimer and the Gita",
+      "publisher": "Alex Wellerstein, Restricted Data: The Nuclear Secrecy Blog",
+      "url": "https://blog.nuclearsecrecy.com/?p=5149",
+      "accessed": "2026-12-29",
+      "supports": "The vision: Death or Time"
+    },
+    {
+      "title": "Gandhi’s autobiography, part I, chapter 20: Acquaintance with Religions",
+      "publisher": "Frances Pritchett, Columbia University (franpritchett.com)",
+      "url": "https://franpritchett.com/00litlinks/gandhi/part1/120chapter.html",
+      "accessed": "2026-12-29",
+      "supports": "The brothers: when and whom he met"
+    },
+    {
+      "title": "Gandhi’s autobiography, part I, chapter 20: Acquaintance with Religions",
+      "publisher": "Frances Pritchett, Columbia University (franpritchett.com)",
+      "url": "https://franpritchett.com/00litlinks/gandhi/part1/120chapter.html",
+      "accessed": "2026-12-29",
+      "supports": "The brothers: they were reading Arnold and invited him to read the original"
+    },
+    {
+      "title": "Gandhi’s autobiography, part I, chapter 20: Acquaintance with Religions",
+      "publisher": "Frances Pritchett, Columbia University (franpritchett.com)",
+      "url": "https://franpritchett.com/00litlinks/gandhi/part1/120chapter.html",
+      "accessed": "2026-12-29",
+      "supports": "The brothers: he was ashamed"
+    },
+    {
+      "title": "Gandhi’s autobiography, part I, chapter 20: Acquaintance with Religions",
+      "publisher": "Frances Pritchett, Columbia University (franpritchett.com)",
+      "url": "https://franpritchett.com/00litlinks/gandhi/part1/120chapter.html",
+      "accessed": "2026-12-29",
+      "supports": "The brothers: daily reading, some years later"
+    },
+    {
+      "title": "Gandhi’s autobiography, part I, chapter 20: Acquaintance with Religions",
+      "publisher": "Frances Pritchett, Columbia University (franpritchett.com)",
+      "url": "https://franpritchett.com/00litlinks/gandhi/part1/120chapter.html",
+      "accessed": "2026-12-29",
+      "supports": "The brothers: what he came to think of it"
+    },
+    {
+      "title": "How Bal Gangadhar Tilak’s 1897 Trial Marked the ‘Criminalisation of Dissent’",
+      "publisher": "Sahapedia",
+      "url": "https://sahapedia.org/how-bal-gangadhar-tilaks-1897-trial-marked-criminalisation-dissent",
+      "accessed": "2026-12-29",
+      "supports": "No blame: Tilak, a critic of the British, and his newspaper Kesari"
+    },
+    {
+      "title": "How Bal Gangadhar Tilak’s 1897 Trial Marked the ‘Criminalisation of Dissent’",
+      "publisher": "Sahapedia",
+      "url": "https://sahapedia.org/how-bal-gangadhar-tilaks-1897-trial-marked-criminalisation-dissent",
+      "accessed": "2026-12-29",
+      "supports": "No blame: the king and the general"
+    },
+    {
+      "title": "How Bal Gangadhar Tilak’s 1897 Trial Marked the ‘Criminalisation of Dissent’",
+      "publisher": "Sahapedia",
+      "url": "https://sahapedia.org/how-bal-gangadhar-tilaks-1897-trial-marked-criminalisation-dissent",
+      "accessed": "2026-12-29",
+      "supports": "No blame: the Gita as Tilak’s answer (Kesari, 15 June 1897, in English translation, as quoted from Upton (2017) by Sahapedia; Upton not opened)"
+    },
+    {
+      "title": "How Bal Gangadhar Tilak’s 1897 Trial Marked the ‘Criminalisation of Dissent’",
+      "publisher": "Sahapedia",
+      "url": "https://sahapedia.org/how-bal-gangadhar-tilaks-1897-trial-marked-criminalisation-dissent",
+      "accessed": "2026-12-29",
+      "supports": "No blame: acting without wanting the fruit (Kesari, 15 June 1897, in English translation, as quoted from Upton (2017) by Sahapedia; Upton not opened)"
+    },
+    {
+      "title": "How Bal Gangadhar Tilak’s 1897 Trial Marked the ‘Criminalisation of Dissent’",
+      "publisher": "Sahapedia",
+      "url": "https://sahapedia.org/how-bal-gangadhar-tilaks-1897-trial-marked-criminalisation-dissent",
+      "accessed": "2026-12-29",
+      "supports": "No blame: the 1897 conviction, under the sedition law, in which that report was one of two texts"
+    },
+    {
+      "title": "Bhagavad-gita-rahasya: Author’s Preface",
+      "publisher": "B. G. Tilak, translated by B. S. Sukthankar; Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/bhagavad-gita-rahasya/d/doc1129048.html",
+      "accessed": "2026-12-29",
+      "supports": "No blame: the later conviction, in 1908, that sent him to Mandalay"
+    },
+    {
+      "title": "Bhagavad-gita-rahasya: Author’s Preface",
+      "publisher": "B. G. Tilak, translated by B. S. Sukthankar; Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/bhagavad-gita-rahasya/d/doc1129048.html",
+      "accessed": "2026-12-29",
+      "supports": "No blame: the book written in Mandalay Jail"
+    },
+    {
+      "title": "Bhagavad-gita-rahasya: Author’s Preface",
+      "publisher": "B. G. Tilak, translated by B. S. Sukthankar; Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/bhagavad-gita-rahasya/d/doc1129048.html",
+      "accessed": "2026-12-29",
+      "supports": "No blame: his reading, action rather than renunciation"
+    },
+    {
+      "title": "The Message of the Gita, from Gandhi’s introduction to his translation",
+      "publisher": "mkgandhi.org (Bombay Sarvodaya Mandal and Gandhi Research Foundation)",
+      "url": "https://mkgandhi.org/swmgandhi/chap01.php",
+      "accessed": "2026-12-29",
+      "supports": "The same fruit: without desire for the result, no temptation to violence"
+    },
+    {
+      "title": "The Message of the Gita, from Gandhi’s introduction to his translation",
+      "publisher": "mkgandhi.org (Bombay Sarvodaya Mandal and Gandhi Research Foundation)",
+      "url": "https://mkgandhi.org/swmgandhi/chap01.php",
+      "accessed": "2026-12-29",
+      "supports": "The same fruit: a wanted result behind any violence"
+    },
+    {
+      "title": "The Message of the Gita, from Gandhi’s introduction to his translation",
+      "publisher": "mkgandhi.org (Bombay Sarvodaya Mandal and Gandhi Research Foundation)",
+      "url": "https://mkgandhi.org/swmgandhi/chap01.php",
+      "accessed": "2026-12-29",
+      "supports": "The same fruit: the inner battle"
+    },
+    {
+      "title": "The Message of the Gita, from Gandhi’s introduction to his translation",
+      "publisher": "mkgandhi.org (Bombay Sarvodaya Mandal and Gandhi Research Foundation)",
+      "url": "https://mkgandhi.org/swmgandhi/chap01.php",
+      "accessed": "2026-12-29",
+      "supports": "The same fruit: what he conceded"
+    },
+    {
+      "title": "The Message of the Gita, from Gandhi’s introduction to his translation",
+      "publisher": "mkgandhi.org (Bombay Sarvodaya Mandal and Gandhi Research Foundation)",
+      "url": "https://mkgandhi.org/swmgandhi/chap01.php",
+      "accessed": "2026-12-29",
+      "supports": "The same fruit: forty years of trying"
+    },
+    {
+      "title": "The Message of the Gita, from Gandhi’s introduction to his translation",
+      "publisher": "mkgandhi.org (Bombay Sarvodaya Mandal and Gandhi Research Foundation)",
+      "url": "https://mkgandhi.org/swmgandhi/chap01.php",
+      "accessed": "2026-12-29",
+      "supports": "The same fruit: his conclusion"
+    },
+    {
+      "title": "Gandhi–Tilak Correspondence",
+      "publisher": "The Collected Works of Mahatma Gandhi, at mkgandhi.org",
+      "url": "https://www.mkgandhi.org/Selected%20Letters/gandhi-tilakcorr.php",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Gandhi’s speech in Tilak’s honour, 1919"
+    },
+    {
+      "title": "Gandhi–Tilak Correspondence",
+      "publisher": "The Collected Works of Mahatma Gandhi, at mkgandhi.org",
+      "url": "https://www.mkgandhi.org/Selected%20Letters/gandhi-tilakcorr.php",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Tilak lived by what he believed the Gita taught"
+    },
+    {
+      "title": "Gandhi–Tilak Correspondence",
+      "publisher": "The Collected Works of Mahatma Gandhi, at mkgandhi.org",
+      "url": "https://www.mkgandhi.org/Selected%20Letters/gandhi-tilakcorr.php",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: he left the result to God"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000888.jpg",
+    "render": "original",
+    "description": "Krishna Vishvarupa, a painting of about 1740 from Bilaspur, in northern India. Krishna shows his cosmic form, with rows of many-coloured faces and two wheels of arms. Below him a man with a bow and a woman raise their hands in worship.",
+    "creator": "Unknown artist, Bilaspur school",
+    "source_page": "https://www.si.edu/object/krishna-vishvarupa:fsg_S2018.1.3",
+    "file_url": "https://ids.si.edu/ids/deliveryService?id=FS-S2018.1.3_001crop",
+    "license": "Public domain (CC0, Smithsonian Open Access)",
+    "credit": "Krishna Vishvarupa, c. 1740. National Museum of Asian Art, Smithsonian Institution, Catherine and Ralph Benkaim Collection, S2018.1.3",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 2352 × 4000 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "a4a4f08ecd6bbdeadebe9a70c065667eb1830115c83d0875e2999f1220902ed4",
+    "width": 1176,
+    "height": 2000,
+    "bytes": 1287105
+  },
+  "drawing": {
+    "file": "MD000888-drawing.svg",
+    "description": "A bow and an arrow lie on open ground between two ranks of upright spears. Underneath: I will not fight."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

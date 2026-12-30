@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 116.7v-10h73.3v10"/>
+    <circle cx="43.3" cy="65.8" r="5.7"/>
+    <path d="M39.7 64.2h7.3M39.7 67.5h7.3" stroke-width="1"/>
+    <path d="M43.3 71.5v35.2"/>
+    <path d="M43.5 60.1L50 41.7H136.7" stroke-width="0.9"/>
+    <path d="M66.7 88.7v18M90 88.7v18M66.7 88.7c1.5 12 21.8 12 23.3 0"/>
+    <path d="M136.7 41.7L126.7 116.7M136.7 41.7L146.7 116.7"/>
+    <path d="M134.1 61.7h5.2M131.6 80h10.2M129.2 98.3h15" stroke-width="1"/>
+    <path d="M129.2 31c-5.4 4.4-5.6 11.6-1.5 16.5M122.8 23.4c-9.6 7.6-10.4 21.6-2.8 30.6M116.3 15.7c-14 11.6-15 32.2-3.9 44.7"/>
+    <path d="M144.1 31c5.4 4.4 5.6 11.6 1.5 16.5M150.6 23.4c9.6 7.6 10.4 21.6 2.8 30.6M157 15.7c14 11.6 15 32.2 3.9 44.7"/>
+  </g>
+  <g fill="currentColor"><circle cx="66.7" cy="88.7" r="2"/><circle cx="90" cy="88.7" r="2"/><circle cx="136.7" cy="40" r="2"/></g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ON THE AIR</text>
+</svg>

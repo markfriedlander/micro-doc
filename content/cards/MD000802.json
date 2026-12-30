@@ -1,0 +1,398 @@
+{
+  "id": "MD000802",
+  "subject": {
+    "title": "George Floyd Protests / BLM Movement (2020)",
+    "canon_ref": "canon.txt:1064"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "2020",
+    "kind": "event",
+    "start": 2020,
+    "end": 2020,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The police said he died after a “medical incident.”",
+  "turn": "A 17-year-old had filmed what they left out.",
+  "body": "On 25 May 2020 George Floyd, an unarmed Black man, was killed in Minneapolis by a white police officer who knelt on his neck. A bystander’s video travelled the world. That summer, millions of Americans marched.",
+  "story": [
+    {
+      "label": "The corner",
+      "text": "Darnella Frazier is taking her younger cousin to the shop for snacks. By the kerb, police officers are holding a man on the ground.\n\nShe walks her cousin to the door, sends her in alone, and goes back. Then she starts filming, for about ten minutes. “It wasn’t right,” she would tell a court. “He was suffering, he was in pain.”"
+    },
+    {
+      "label": "The statement",
+      "text": "Just after midnight the police put out their account. The man “physically resisted officers,” it said. Once in handcuffs, he “appeared to be suffering medical distress.”\n\nIt didn’t say that an officer, Derek Chauvin, had knelt on his neck. Frazier’s video showed it. The time was later put at nine minutes and 29 seconds. Within a day, four officers had been fired."
+    },
+    {
+      "label": "The name",
+      "text": "The words on the placards were seven years old. In 2013 George Zimmerman was acquitted over the shooting of Trayvon Martin, a Black teenager in Florida.\n\nAlicia Garza wrote a Facebook post to Black people about the worth of their lives. Her friend Patrisse Cullors shared it with a hashtag, #BlackLivesMatter. With Ayo Tometi, they built a movement on it."
+    },
+    {
+      "label": "June",
+      "text": "By July, polls suggested 15 to 26 million had protested.\n\nACLED, which tracks conflict, counted 89% of Black Lives Matter demonstrations non-violent to 4 June, then over 96% to 8 September. The rest had reported violence, looting or damage. Best’s Review put insured riot losses above $2 billion, a US record. By November ACLED counted at least 25 killed in the year’s unrest, nine of them Black Lives Matter demonstrators."
+    },
+    {
+      "label": "The jury",
+      "text": "Frazier told the 2021 trial she had stayed up nights apologizing to George Floyd for not doing more. “It’s not what I should have done,” she said. “It’s what he should have done.”\n\nConvicted of murder and manslaughter, Chauvin got 22½ years, with 21 federal years alongside. The three other officers were convicted too. An appeals court upheld the verdict in 2023; in August 2026 he challenged it again."
+    },
+    {
+      "label": "The city",
+      "text": "In 2021 Minneapolis voted on replacing its police department. Supporters wanted a complete overhaul to stop police violence. Opponents saw no concrete plan, and feared for places already hurt by crime. The voters said no.\n\nA federal reform plan was dropped in 2025: the Justice Department said it no longer served the public interest. The mayor said the city would do it anyway; a judge noted a similar state agreement."
+    }
+  ],
+  "meaning": "In June 2020, 67% of American adults told Pew they supported Black Lives Matter. By 2025 it was 52%, and 72% said the new attention to race hadn’t improved Black people’s lives. What should have followed is still argued over.",
+  "closing": "What would the record say if she had gone into the shop?",
+  "related": [
+    {
+      "id": "MD000258",
+      "why": "The song an earlier movement took as its anthem, written after a hotel turned its singer away."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Police Initially Called George Floyd’s Death A ‘Medical Incident’ (with the full police statement)",
+      "publisher": "Patch",
+      "url": "https://patch.com/minnesota/southwestminneapolis/police-initially-called-george-floyds-death-medical-incident",
+      "accessed": "2026-12-29",
+      "supports": "Headline: the statement’s title"
+    },
+    {
+      "title": "Darnella Frazier, Who Filmed George Floyd’s Murder, Wins An Honorary Pulitzer",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/06/11/1005601724/darnella-frazier-teen-who-filmed-george-floyds-murder-wins-pulitzer-prize-citati",
+      "accessed": "2026-12-29",
+      "supports": "Turn: her age; the video’s part"
+    },
+    {
+      "title": "Views of Race, Policing and Black Lives Matter in the 5 Years Since George Floyd’s Killing",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/race-and-ethnicity/2025/05/07/views-of-race-policing-and-black-lives-matter-in-the-5-years-since-george-floyds-killing/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the killing"
+    },
+    {
+      "title": "Views of Race, Policing and Black Lives Matter in the 5 Years Since George Floyd’s Killing",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/race-and-ethnicity/2025/05/07/views-of-race-policing-and-black-lives-matter-in-the-5-years-since-george-floyds-killing/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the marches"
+    },
+    {
+      "title": "Darnella Frazier, Who Filmed George Floyd’s Murder, Wins An Honorary Pulitzer",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/06/11/1005601724/darnella-frazier-teen-who-filmed-george-floyds-murder-wins-pulitzer-prize-citati",
+      "accessed": "2026-12-29",
+      "supports": "Body: the video’s reach"
+    },
+    {
+      "title": "‘It Wasn’t Right,’ Young Woman Who Recorded Chauvin And Floyd On Video Tells Court, by Bill Chappell",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/03/30/982729306/",
+      "accessed": "2026-12-29",
+      "supports": "The corner: the errand"
+    },
+    {
+      "title": "‘It Wasn’t Right,’ Young Woman Who Recorded Chauvin And Floyd On Video Tells Court, by Bill Chappell",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/03/30/982729306/",
+      "accessed": "2026-12-29",
+      "supports": "The corner: she sends her cousin in and goes back"
+    },
+    {
+      "title": "‘It Wasn’t Right,’ Young Woman Who Recorded Chauvin And Floyd On Video Tells Court, by Bill Chappell",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/03/30/982729306/",
+      "accessed": "2026-12-29",
+      "supports": "The corner: the length of the video"
+    },
+    {
+      "title": "‘It Wasn’t Right,’ Young Woman Who Recorded Chauvin And Floyd On Video Tells Court, by Bill Chappell",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/03/30/982729306/",
+      "accessed": "2026-12-29",
+      "supports": "The corner: her words in court"
+    },
+    {
+      "title": "Police Initially Called George Floyd’s Death A ‘Medical Incident’ (with the full police statement)",
+      "publisher": "Patch",
+      "url": "https://patch.com/minnesota/southwestminneapolis/police-initially-called-george-floyds-death-medical-incident",
+      "accessed": "2026-12-29",
+      "supports": "The statement: when it came out"
+    },
+    {
+      "title": "Police Initially Called George Floyd’s Death A ‘Medical Incident’ (with the full police statement)",
+      "publisher": "Patch",
+      "url": "https://patch.com/minnesota/southwestminneapolis/police-initially-called-george-floyds-death-medical-incident",
+      "accessed": "2026-12-29",
+      "supports": "The statement: what it said"
+    },
+    {
+      "title": "Darnella Frazier, Who Filmed George Floyd’s Murder, Wins An Honorary Pulitzer",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/06/11/1005601724/darnella-frazier-teen-who-filmed-george-floyds-murder-wins-pulitzer-prize-citati",
+      "accessed": "2026-12-29",
+      "supports": "The statement: what the video showed, and how long"
+    },
+    {
+      "title": "4 Minneapolis officers fired after death of black man who pleaded ‘I can’t breathe’ (Associated Press)",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/4-minneapolis-officers-fired-after-death-of-black-man-who-pleaded-i-cant-breathe",
+      "accessed": "2026-12-29",
+      "supports": "The statement: the firings"
+    },
+    {
+      "title": "Views of Race, Policing and Black Lives Matter in the 5 Years Since George Floyd’s Killing",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/race-and-ethnicity/2025/05/07/views-of-race-policing-and-black-lives-matter-in-the-5-years-since-george-floyds-killing/",
+      "accessed": "2026-12-29",
+      "supports": "The name: 2013"
+    },
+    {
+      "title": "Alicia Garza",
+      "publisher": "National Women’s History Museum",
+      "url": "https://www.womenshistory.org/education-resources/biographies/alicia-garza",
+      "accessed": "2026-12-29",
+      "supports": "The name: the post"
+    },
+    {
+      "title": "Alicia Garza",
+      "publisher": "National Women’s History Museum",
+      "url": "https://www.womenshistory.org/education-resources/biographies/alicia-garza",
+      "accessed": "2026-12-29",
+      "supports": "The name: the hashtag"
+    },
+    {
+      "title": "Alicia Garza",
+      "publisher": "National Women’s History Museum",
+      "url": "https://www.womenshistory.org/education-resources/biographies/alicia-garza",
+      "accessed": "2026-12-29",
+      "supports": "The name: the three founders"
+    },
+    {
+      "title": "Black Lives Matter May Be the Largest Movement in U.S. History (summary of the New York Times analysis, July 2020)",
+      "publisher": "Social Science Research Council, MediaWell",
+      "url": "https://just-tech.ssrc.org/citation/black-lives-matter-may-be-the-largest-movement-in-u-s-history/",
+      "accessed": "2026-12-29",
+      "supports": "June: the polls’ estimate, in the New York Times of early July 2020"
+    },
+    {
+      "title": "A Year of Racial Justice Protests: Key Trends in Demonstrations Supporting the BLM Movement, May 2021",
+      "publisher": "ACLED (Armed Conflict Location & Event Data)",
+      "url": "https://acleddata.com/report/year-racial-justice-protests-key-trends-demonstrations-supporting-blm-movement",
+      "accessed": "2026-12-29",
+      "supports": "June: 25 May to 4 June 2020"
+    },
+    {
+      "title": "A Year of Racial Justice Protests: Key Trends in Demonstrations Supporting the BLM Movement, May 2021",
+      "publisher": "ACLED (Armed Conflict Location & Event Data)",
+      "url": "https://acleddata.com/report/year-racial-justice-protests-key-trends-demonstrations-supporting-blm-movement",
+      "accessed": "2026-12-29",
+      "supports": "June: 4 June to 8 September 2020"
+    },
+    {
+      "title": "A Year of Racial Justice Protests: Key Trends in Demonstrations Supporting the BLM Movement, May 2021",
+      "publisher": "ACLED (Armed Conflict Location & Event Data)",
+      "url": "https://acleddata.com/report/year-racial-justice-protests-key-trends-demonstrations-supporting-blm-movement",
+      "accessed": "2026-12-29",
+      "supports": "June: what the rest involved"
+    },
+    {
+      "title": "Who Was Prepared for This? November 2020",
+      "publisher": "Best’s Review (AM Best)",
+      "url": "https://web.archive.org/web/2021/https://news.ambest.com/articlecontent.aspx?refnum=302166",
+      "accessed": "2026-12-29",
+      "supports": "June: the insured losses, 26 May to 8 June"
+    },
+    {
+      "title": "At least 25 Americans were killed during protests and political unrest in 2020, by Lois Beckett",
+      "publisher": "The Guardian, via Yahoo News",
+      "url": "https://news.yahoo.com/least-25-americans-were-killed-100048421.html",
+      "accessed": "2026-12-29",
+      "supports": "June: at least 25 killed, as ACLED counted them to 31 October 2020"
+    },
+    {
+      "title": "At least 25 Americans were killed during protests and political unrest in 2020, by Lois Beckett",
+      "publisher": "The Guardian, via Yahoo News",
+      "url": "https://news.yahoo.com/least-25-americans-were-killed-100048421.html",
+      "accessed": "2026-12-29",
+      "supports": "June: the demonstrators killed, as ACLED counted them to 31 October 2020"
+    },
+    {
+      "title": "Tearful witness regrets not doing more to possibly save George Floyd",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/tearful-witness-regrets-not-doing-more-possibly-save-george-floyd-n1262489",
+      "accessed": "2026-12-29",
+      "supports": "The jury: her nights"
+    },
+    {
+      "title": "Tearful witness regrets not doing more to possibly save George Floyd",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/tearful-witness-regrets-not-doing-more-possibly-save-george-floyd-n1262489",
+      "accessed": "2026-12-29",
+      "supports": "The jury: what he should have done"
+    },
+    {
+      "title": "Darnella Frazier, Who Filmed George Floyd’s Murder, Wins An Honorary Pulitzer",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/06/11/1005601724/darnella-frazier-teen-who-filmed-george-floyds-murder-wins-pulitzer-prize-citati",
+      "accessed": "2026-12-29",
+      "supports": "The jury: the verdict"
+    },
+    {
+      "title": "Derek Chauvin to ask U.S. Supreme Court to review conviction in George Floyd’s murder (Associated Press), 19 July 2023",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/derek-chauvin-ask-us-supreme-court-review-conviction-george-floyds-mur-rcna95233",
+      "accessed": "2026-12-29",
+      "supports": "The jury: the state sentence"
+    },
+    {
+      "title": "Derek Chauvin to ask U.S. Supreme Court to review conviction in George Floyd’s murder (Associated Press), 19 July 2023",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/derek-chauvin-ask-us-supreme-court-review-conviction-george-floyds-mur-rcna95233",
+      "accessed": "2026-12-29",
+      "supports": "The jury: the federal sentence, served alongside"
+    },
+    {
+      "title": "Last ex-cop convicted in George Floyd’s killing sentenced to nearly 5 years in prison, 7 August 2023",
+      "publisher": "MPR News",
+      "url": "https://www.mprnews.org/story/2023/08/07/last-excop-convicted-in-george-floyds-killing-faces-sentencing",
+      "accessed": "2026-12-29",
+      "supports": "The jury: Kueng and Lane in state court"
+    },
+    {
+      "title": "Last ex-cop convicted in George Floyd’s killing sentenced to nearly 5 years in prison, 7 August 2023",
+      "publisher": "MPR News",
+      "url": "https://www.mprnews.org/story/2023/08/07/last-excop-convicted-in-george-floyds-killing-faces-sentencing",
+      "accessed": "2026-12-29",
+      "supports": "The jury: Thao in state court"
+    },
+    {
+      "title": "Court of Appeals upholds Derek Chauvin’s convictions in murder of George Floyd, 17 April 2023",
+      "publisher": "Office of the Minnesota Attorney General",
+      "url": "https://ag.state.mn.us/Office/Communications/2023/04/17_Chauvin.asp",
+      "accessed": "2026-12-29",
+      "supports": "The jury: upheld in 2023"
+    },
+    {
+      "title": "Derek Chauvin again seeking to overturn state conviction, 18 August 2026",
+      "publisher": "MPR News",
+      "url": "https://www.mprnews.org/story/2026/08/18/derek-chauvin-again-seeks-to-overturn-state-conviction-in-george-floyd-murder",
+      "accessed": "2026-12-29",
+      "supports": "The jury: August 2026"
+    },
+    {
+      "title": "Minneapolis voters reject replacing police with new agency (Associated Press)",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/minneapolis-voters-reject-replacing-police-with-new-agency",
+      "accessed": "2026-12-29",
+      "supports": "The city: the vote"
+    },
+    {
+      "title": "Minneapolis voters reject replacing police with new agency (Associated Press)",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/minneapolis-voters-reject-replacing-police-with-new-agency",
+      "accessed": "2026-12-29",
+      "supports": "The city: supporters"
+    },
+    {
+      "title": "Minneapolis voters reject replacing police with new agency (Associated Press)",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/minneapolis-voters-reject-replacing-police-with-new-agency",
+      "accessed": "2026-12-29",
+      "supports": "The city: opponents"
+    },
+    {
+      "title": "Judge dismisses Department of Justice lawsuit and consent decree with Minneapolis police, 27 May 2025",
+      "publisher": "MPR News",
+      "url": "https://www.mprnews.org/story/2025/05/27/judge-dismisses-department-of-justice-lawsuit-and-consent-decree-with-minneapolis-police",
+      "accessed": "2026-12-29",
+      "supports": "The city: the plan dropped, and the Justice Department’s reason"
+    },
+    {
+      "title": "Judge dismisses Department of Justice lawsuit and consent decree with Minneapolis police, 27 May 2025",
+      "publisher": "MPR News",
+      "url": "https://www.mprnews.org/story/2025/05/27/judge-dismisses-department-of-justice-lawsuit-and-consent-decree-with-minneapolis-police",
+      "accessed": "2026-12-29",
+      "supports": "The city: the mayor"
+    },
+    {
+      "title": "Judge dismisses Department of Justice lawsuit and consent decree with Minneapolis police, 27 May 2025",
+      "publisher": "MPR News",
+      "url": "https://www.mprnews.org/story/2025/05/27/judge-dismisses-department-of-justice-lawsuit-and-consent-decree-with-minneapolis-police",
+      "accessed": "2026-12-29",
+      "supports": "The city: the judge on the state agreement"
+    },
+    {
+      "title": "Views of Race, Policing and Black Lives Matter in the 5 Years Since George Floyd’s Killing",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/race-and-ethnicity/2025/05/07/views-of-race-policing-and-black-lives-matter-in-the-5-years-since-george-floyds-killing/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: support in 2020 and 2025"
+    },
+    {
+      "title": "Views of Race, Policing and Black Lives Matter in the 5 Years Since George Floyd’s Killing",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/race-and-ethnicity/2025/05/07/views-of-race-policing-and-black-lives-matter-in-the-5-years-since-george-floyds-killing/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: 72%"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The first police statement, in full (Patch)",
+      "url": "https://patch.com/minnesota/southwestminneapolis/police-initially-called-george-floyds-death-medical-incident"
+    },
+    {
+      "kind": "read",
+      "title": "What Darnella Frazier told the court (NPR)",
+      "url": "https://www.npr.org/2021/03/30/982729306/"
+    },
+    {
+      "kind": "read",
+      "title": "Five years on: what Americans think changed (Pew)",
+      "url": "https://www.pewresearch.org/race-and-ethnicity/2025/05/07/views-of-race-policing-and-black-lives-matter-in-the-5-years-since-george-floyds-killing/"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000802.jpg",
+    "render": "original",
+    "description": "Washington, 6 June 2020: seen from far off, a vast crowd with signs and flags fills 16th Street up to the White House. Two people in the foreground have their backs to us; no face can be made out.",
+    "creator": "angela n.",
+    "source_page": "https://commons.wikimedia.org/wiki/File:16th_Street_NW_(49977864751).jpg",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/16th_Street_NW_%2849977864751%29.jpg/1920px-16th_Street_NW_%2849977864751%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "angela n., 6 June 2020, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Commons’ own 1920-pixel version of a 4230 × 2820 original; no other change.",
+    "restrictions": "Attribution required.",
+    "sha256": "f0f30d12b18cc92c030d1c467e38354b25b09c85e1ce9fd9735244701b9cb51c",
+    "width": 1920,
+    "height": 1280,
+    "bytes": 811716
+  },
+  "drawing": {
+    "file": "MD000802-drawing.svg",
+    "description": "A girl stands alone at a kerb with a phone held up in both hands. Behind her is a shop door, closed, with a small child behind the glass. What she is filming is outside the picture. Label: SHE WENT BACK."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

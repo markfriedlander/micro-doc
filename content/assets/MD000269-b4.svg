@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 108h80M110 108V20" stroke-width="0.8"/>
+    <rect x="120" y="34" width="26" height="38" stroke-width="1" stroke-dasharray="2 2"/>
+    <path d="M158 60l-3 48M156.5 82h20M175 82l2 26"/>
+    <rect x="34" y="58" width="22" height="14" rx="2"/>
+    <path d="M56 61l7-3v14l-7-3"/>
+    <circle cx="45" cy="65" r="3.5" stroke-width="1"/>
+    <path d="M45 72v8M45 80l-12 28M45 80l12 28M45 80v28" stroke-width="1.2"/>
+    <path d="M64 65l84 12" stroke-width="0.6" stroke-dasharray="1.5 3"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IN SITU</text>
+</svg>

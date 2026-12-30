@@ -1,0 +1,290 @@
+{
+  "id": "MD627402",
+  "format": 2,
+  "subject": {
+    "title": "The Cotton Club"
+  },
+  "kind": "place",
+  "category": "Music",
+  "date": {
+    "display": "c. 1923–40",
+    "kind": "era",
+    "start": 1923,
+    "end": 1940,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "A Harlem stage where Harlem was not welcome.",
+  "turn": "Then a radio microphone let the whole country in.",
+  "body": "The Cotton Club, at Lenox Avenue and West 142nd Street in Harlem, presented Black performers to a wealthy white audience. Duke Ellington’s orchestra became the house band in 1927. Radio broadcasts from the club carried his music across the United States.",
+  "story": [
+    {
+      "label": "The room",
+      "text": "Lenox Avenue and West 142nd Street. The gangster Owney Madden bought the club from the heavyweight champion Jack Johnson and gave it a name meant to appeal to white customers.\n\nThe musicologist Nate Sloan, who studied the club at Stanford, describes the set: murals of jungle scenes, and fake cotton trees rising from the stage to suggest a Southern plantation."
+    },
+    {
+      "label": "The door",
+      "text": "At first only white patrons were admitted. One encyclopedia says local protests opened the doors to Black customers in the winter of 1928, though prices stayed so high that the audience remained almost entirely white. Another account puts the opening in 1935.\n\nThe stage had a colour line of its own. Sloan found that the chorus dancers’ skin could be no darker than a brown paper bag."
+    },
+    {
+      "label": "Ellington",
+      "text": "When the house bandleader Andy Preer died in 1927, Duke Ellington’s orchestra took the job. The club marketed its sound as “jungle style.”\n\nSloan describes what was inside that label: brass that growled and went “wah-wah” through plungers, playing rooted in the blues, Ellington’s odd harmonies. Tricky Sam Nanton, he says, could make a trombone sound like a human voice talking."
+    },
+    {
+      "label": "The wire",
+      "text": "At first only New York could hear the band’s broadcasts from the club. Early in 1929 they went out over a national network. New York’s municipal archives credits the CBS broadcasts, more than the room itself, with the real surge in Ellington’s popularity, and calls him the first nationally broadcast African American bandleader.\n\nShort films for RKO followed."
+    },
+    {
+      "label": "The end",
+      "text": "Ellington left in 1931 and Cab Calloway’s band took over. After the Harlem riot of 1935 the club closed, reopened downtown on West 48th Street in 1936, and shut for good in 1940.\n\nNo film or recording of the revues survives. Sloan pieced them together from 78s, oral histories and Black newspapers."
+    }
+  ],
+  "meaning": "The Cotton Club sold a fantasy of Harlem and kept Harlem out, by rule and then by price. Radio took away the room and kept the music. It is fair to ask whether the microphone did more for Ellington than the tables ever did.",
+  "closing": "What did listeners at home hear that the people at the tables could not?",
+  "related": [
+    {
+      "id": "MD631604",
+      "why": "Ellington at Newport: the same bandleader, nearly three decades on"
+    },
+    {
+      "id": "MD631602",
+      "why": "Another Harlem room, where bebop took shape"
+    },
+    {
+      "id": "MD627406",
+      "why": "The Stonewall Inn: another New York club run by organized crime"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "nightclubs-and-music",
+      "name": "Nightclubs and Music"
+    },
+    {
+      "id": "jazz",
+      "name": "Jazz"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Honoring Duke Ellington (NYC Municipal Archives)",
+      "url": "https://www.archives.nyc/blog/2021/12/30/honoring-duke-ellington"
+    },
+    {
+      "kind": "see",
+      "title": "The Cotton Club, and Nate Sloan’s research on it (Stanford)",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem"
+    }
+  ],
+  "drawing": {
+    "file": "MD627402-drawing.svg",
+    "description": "A stage with a single microphone on a stand and, beside it, a rope barrier. From the microphone a wire runs up to a radio mast, and waves spread outward from the mast. Labelled: On the air."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "Headline: a Harlem stage that barred Harlem; meaning"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "Body, The room: the address; date: this account says 1922"
+    },
+    {
+      "title": "Honoring Duke Ellington",
+      "publisher": "NYC Department of Records & Information Services",
+      "url": "https://www.archives.nyc/blog/2021/12/30/honoring-duke-ellington",
+      "accessed": "2026-12-22",
+      "supports": "Body: a wealthy white audience"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "The room, The door: Madden, Johnson, the name; whites only until 1928"
+    },
+    {
+      "title": "Cotton Club",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cotton_Club",
+      "accessed": "2026-12-22",
+      "supports": "The room, date: Madden bought the club; 1923"
+    },
+    {
+      "title": "Cotton Club",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cotton_Club",
+      "accessed": "2026-12-22",
+      "supports": "The room: Madden the gangster"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "The room: run by mobsters"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "The room, meaning: the murals and the cotton trees"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "The room: Nate Sloan’s research at Stanford"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "The door, meaning: protests; Black patrons admitted in the winter of 1928, by this account"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "The door, meaning: the prices; the audience stayed white"
+    },
+    {
+      "title": "Cotton Club",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cotton_Club",
+      "accessed": "2026-12-22",
+      "supports": "The door: the other date, 1935"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "The door: the paper-bag rule"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "Body, Ellington: house band from 1927, after Preer’s death"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "Ellington: marketed as “jungle style”; the odd harmonies"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "Ellington: growls and wah-wahs through plungers"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "Ellington: Tricky Sam Nanton"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "Ellington: rooted in the blues"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "Turn, body, The wire, drawing: broadcast over a national network"
+    },
+    {
+      "title": "Honoring Duke Ellington",
+      "publisher": "NYC Department of Records & Information Services",
+      "url": "https://www.archives.nyc/blog/2021/12/30/honoring-duke-ellington",
+      "accessed": "2026-12-22",
+      "supports": "Turn, body, The wire, meaning: the CBS broadcasts; the first nationally broadcast African American bandleader"
+    },
+    {
+      "title": "Honoring Duke Ellington",
+      "publisher": "NYC Department of Records & Information Services",
+      "url": "https://www.archives.nyc/blog/2021/12/30/honoring-duke-ellington",
+      "accessed": "2026-12-22",
+      "supports": "The wire: short films for RKO"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "The end: Calloway replaces Ellington"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "The end: closed after the 1935 riots"
+    },
+    {
+      "title": "Cotton Club (Encyclopedia of African-American Culture and History)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cotton-club",
+      "accessed": "2026-12-22",
+      "supports": "The end, date: downtown in 1936, closed in 1940"
+    },
+    {
+      "title": "Stanford music scholar redefines the jazz and cabaret culture of 1920s Harlem",
+      "publisher": "Stanford Report, Stanford University",
+      "url": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+      "accessed": "2026-12-22",
+      "supports": "The end: no film or recording survives; how Sloan reconstructed the revues"
+    },
+    {
+      "title": "Cotton Club Broadcasts on NBC, by Ken Steiner",
+      "publisher": "Duke Ellington Music Society Bulletin",
+      "url": "https://tdwaw.ellingtonweb.ca/DEMS/DEMS-08-3-200812-200903-Complete.html",
+      "accessed": "2026-12-27",
+      "supports": "The wire: local broadcasts first, then the CBS network from February 1929"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "Stanford Report’s feature on Nate Sloan’s Cotton Club research, with video.",
+    "credit": "Stanford Report · Stanford University",
+    "link": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+    "creator": null,
+    "source_page": "https://news.stanford.edu/stories/2015/05/stanford-music-scholar-redefines-the-jazz-and-cabaret-culture-of-1920s-harlem",
+    "accessed": "2026-12-22",
+    "restrictions": "Linked, not kept; no free licence is stated."
+  },
+  "revision": 3,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude.ai web app (commission prompt)",
+    "model": "Fable 5.2"
+  }
+}

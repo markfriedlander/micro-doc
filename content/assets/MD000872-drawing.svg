@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="52" y="14" width="120" height="14" rx="7"/>
+    <circle cx="162" cy="20.200" r="3"/><path d="M164.300 22.500L167 25.200"/>
+    <path stroke-width="1" d="M60 21H84"/>
+    <path d="M52 36H172V53H52Z"/><path stroke-width="1" d="M64 42H150M64 47.500H132"/>
+    <path stroke-width="1.1" d="M58 62H150M58 67H115"/>
+    <path stroke-width="1.1" d="M58 75H168M58 80H126"/>
+    <path stroke-width="1.1" d="M58 88H138M58 93H108"/>
+    <path stroke-width="1.1" d="M58 101H156M58 106H119"/>
+    <path stroke-width="1.1" d="M58 114H128M58 119H101"/>
+    <circle cx="34" cy="44.500" r="10"/><circle stroke-width="0.9" cx="34" cy="44.500" r="7.200"/><path stroke-width="1.2" d="M36.800 41.600C35.500 39.800 31.600 40 31.400 42.300C31.300 45 36.900 44 36.900 46.900C36.700 49.300 32.500 49.300 31.100 47.300M34 38.800V50.200"/>
+    <path stroke-width="1" d="M10 40H19M7 45H18M10 50H19"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHO COMES FIRST?</text>
+</svg>

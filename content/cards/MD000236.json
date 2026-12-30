@@ -1,0 +1,280 @@
+{
+  "id": "MD000236",
+  "subject": {
+    "title": "John Locke – Two Treatises of Government",
+    "canon_ref": "canon.txt:114"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1689",
+    "kind": "published",
+    "start": 1689,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Where authority begins",
+  "turn": "He never signed it. He owned up only in his will.",
+  "body": "In the *Second Treatise of Government*, John Locke begins with people free and equal. For him, legitimate political authority rests on their consent. The idea turns an ordinary question about power around. Before asking what a government may do, Locke asks how it gets the right to act at all.",
+  "story": [
+    {
+      "label": "Older than it looks",
+      "text": "The *Two Treatises* came out in 1689, just after a revolution put William on England’s throne. The preface hopes to “make good his title, in the consent of the people.” It reads like a defense of something already done.\n\nScholars now date most of the writing to around 1679 to 1682, under Charles II. Then, it may have been meant to justify an uprising that hadn’t happened."
+    },
+    {
+      "label": "Unsigned",
+      "text": "Papers like that could kill. In June 1683 a plot against the king came to light; by September Locke was in Holland. That December Algernon Sidney was executed. The key “witness” was a sample of his own unpublished book, which defended a right to revolt.\n\nEven after the revolution Locke left his name off. When an old friend, James Tyrrell, guessed, he dodged. He admitted it only in his will."
+    },
+    {
+      "label": "Whose consent?",
+      "text": "Locke, secretary to Carolina’s owners, helped write its constitution, which gave freemen “absolute power and authority” over Black people they enslaved. From 1672 to 1675 he held shares in the slave-trading Royal African Company.\n\nSome say his book excused slavery; others, that it would condemn it. The historian Holly Brewer argues he turned against slavery, writing “well done” in 1699 by a report on ending land rewards for buying slaves."
+    }
+  ],
+  "closing": "What would count as giving your consent?",
+  "related": [
+    {
+      "id": "MD000237",
+      "why": "It rests government on “the consent of the governed,” the case Locke had argued"
+    },
+    {
+      "id": "MD000485",
+      "why": "The revolution his preface claimed to defend"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Second Treatise, with Locke’s preface (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/7370/pg7370-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "Locke’s life, his book and the slavery debate (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/locke/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Second Treatise of Government (with the preface to the Two Treatises)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7370/pg7370-images.html",
+      "supports": "Body, headline: free, equal, and only by consent",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Locke’s Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke-political/",
+      "supports": "Body: consent at the center of his account",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Date; Older than it looks: published 1689, written earlier",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Second Treatise of Government (with the preface to the Two Treatises)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/7370/pg7370-images.html",
+      "supports": "Older than it looks: the preface on King William",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke: Political Philosophy",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/locke-po/",
+      "supports": "Older than it looks: 1689, and when it was written",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke: Political Philosophy",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/locke-po/",
+      "supports": "Older than it looks: the two main datings",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Older than it looks: an uprising that had not happened",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Two treatises of government (catalogue record)",
+      "publisher": "Salisbury Cathedral Library",
+      "url": "https://collections.salisburycathedral.org.uk/b3553",
+      "supports": "Image description: out in 1689, dated 1690",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Algernon Sidney",
+      "publisher": "The First Amendment Encyclopedia, Middle Tennessee State University",
+      "url": "https://firstamendment.mtsu.edu/article/algernon-sidney/",
+      "supports": "Unsigned: Sidney’s trial and execution",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Algernon Sidney",
+      "publisher": "The First Amendment Encyclopedia, Middle Tennessee State University",
+      "url": "https://firstamendment.mtsu.edu/article/algernon-sidney/",
+      "supports": "Unsigned: what his book argued",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Sidney, Algernon, by C. H. Firth",
+      "publisher": "Dictionary of National Biography, 1885–1900 (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Sidney,_Algernon",
+      "supports": "Unsigned: December 1683",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Unsigned: the plot against the king, June 1683",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Unsigned: Locke leaves for Holland, 1683",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Unsigned: published without his name",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Locke, John (1632–1704)",
+      "publisher": "Encyclopedia of Philosophy, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/node/1218068",
+      "supports": "Unsigned: Tyrrell guesses",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Locke, John (1632–1704)",
+      "publisher": "Encyclopedia of Philosophy, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/node/1218068",
+      "supports": "The turn; Unsigned: the will",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Whose consent?: secretary to Carolina’s owners, and its constitution",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Whose consent?: what the constitution allowed",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "The Fundamental Constitutions of Carolina: March 1, 1669",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/17th_century/nc05.asp",
+      "supports": "Whose consent?: whose power, and over whom",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Slavery, Sovereignty, and “Inheritable Blood”: Reconsidering John Locke and the Origins of American Slavery, by Holly Brewer (PDF)",
+      "publisher": "American Historical Review 122 (4), 2017",
+      "url": "https://earlymodernjustice.org/wp-content/uploads/2025/04/SlaverySovereigntyInheritableBlood.pdf",
+      "supports": "Whose consent?: the shares, bought in 1672",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Slavery, Sovereignty, and “Inheritable Blood”: Reconsidering John Locke and the Origins of American Slavery, by Holly Brewer (PDF)",
+      "publisher": "American Historical Review 122 (4), 2017",
+      "url": "https://earlymodernjustice.org/wp-content/uploads/2025/04/SlaverySovereigntyInheritableBlood.pdf",
+      "supports": "Whose consent?: the shares, sold in 1675",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Slavery, Sovereignty, and “Inheritable Blood”: Reconsidering John Locke and the Origins of American Slavery, by Holly Brewer (PDF)",
+      "publisher": "American Historical Review 122 (4), 2017",
+      "url": "https://earlymodernjustice.org/wp-content/uploads/2025/04/SlaverySovereigntyInheritableBlood.pdf",
+      "supports": "Whose consent?: the company’s trade",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Whose consent?: the case that the book excused slavery",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "John Locke",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "supports": "Whose consent?: the case against",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "A New Narrative",
+      "publisher": "Terp Magazine, University of Maryland",
+      "url": "https://terp.umd.edu/a-new-narrative",
+      "supports": "Whose consent?: Brewer’s find",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Slavery, Sovereignty, and “Inheritable Blood”: Reconsidering John Locke and the Origins of American Slavery, by Holly Brewer (PDF)",
+      "publisher": "American Historical Review 122 (4), 2017",
+      "url": "https://earlymodernjustice.org/wp-content/uploads/2025/04/SlaverySovereigntyInheritableBlood.pdf",
+      "supports": "Whose consent?: Brewer’s view that he turned against slavery",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000236.jpg",
+    "render": "original",
+    "description": "Title page of the London first edition of John Locke’s Two Treatises of Government, which came out late in 1689 but is dated 1690. No author’s name appears on it.",
+    "creator": "John Locke (author); Awnsham Churchill (publisher); Library of Congress (digitization)",
+    "source_page": "https://www.loc.gov/item/2002710224/",
+    "file_url": "https://cdn.loc.gov/service/pnp/cph/3b20000/3b29000/3b29400/3b29497r.jpg",
+    "license": "Public domain; Library of Congress lists no known restrictions on publication",
+    "credit": "Library of Congress Prints and Photographs Division, LC-USZ62-82852",
+    "accessed": "2026-11-30",
+    "modifications": "None. Source original retained at its available 640 px long edge.",
+    "restrictions": null,
+    "sha256": "5b020ae12530aed79d2eb084c1e7d751f93fee23e9b1f71b0b0b63a1908889c2",
+    "bytes": 44201,
+    "width": 464,
+    "height": 640
+  },
+  "drawing": {
+    "file": "MD000236-drawing.svg",
+    "description": "Equal supports beneath a public building."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

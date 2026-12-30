@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 74Q50 70 58 74Q74 66 98 66Q124 66 134 78Q136 100 112 106H84Q64 104 56 90Q46 86 44 74Z"/>
+    <path d="M84 106L80 112H116L112 106"/>
+    <path d="M58 74Q56 80 48 80"/>
+    <ellipse cx="98" cy="73" rx="17" ry="3.500"/>
+    <path d="M132 74C140 60 158 66 154 80C151 91 142 94 133 92"/>
+    <path d="M135 80C140 70 149 72 147 80C145 86 140 87 135 86" stroke-width="0.9"/>
+    <path d="M49 70C41 60 47 53 50 42C55 52 59 61 52 70"/>
+    <path d="M50.500 66C48 62 50 59 50.500 55C53 59 54 63 51.500 66" stroke-width="0.8"/>
+    <path d="M153 84Q162 88 163 96" stroke-width="0.9"/>
+    <path d="M163 96L171 103V122H155V103Z"/>
+    <circle cx="163" cy="103" r="1.500"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">3,000 DRACHMAS</text>
+</svg>

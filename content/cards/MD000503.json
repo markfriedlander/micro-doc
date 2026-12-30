@@ -1,0 +1,265 @@
+{
+  "id": "MD000503",
+  "subject": {
+    "title": "John Stuart Mill — On Liberty",
+    "canon_ref": "canon.txt:1123 John Stuart Mill — On Liberty"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1859",
+    "kind": "published",
+    "start": 1859,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Mill’s essay draws one line: harm to others.",
+  "turn": "Public opinion, he warned, can tyrannise more deeply than law.",
+  "body": "In *On Liberty* (1859), John Stuart Mill argues that society may coerce its adult members, by law or by public opinion, only to prevent harm to others. Opinions should stay free too, unless they instigate harm: a truth never challenged becomes “a dead dogma, not a living truth.”",
+  "story": [
+    {
+      "label": "A deeper tyranny",
+      "text": "Mill knew the pressure first-hand. For years he was close to Harriet Taylor, then married. By all accounts the friendship was platonic, yet talk of scandal cost him many friends. They married in 1851.\n\nSociety, he wrote, can itself be the tyrant, acting not only through officials. Its penalties are usually milder than the law’s, but it leaves “fewer means of escape,” reaching into daily life, “enslaving the soul itself.”"
+    },
+    {
+      "label": "One simple principle",
+      "text": "His answer is “one very simple principle.” Power over anyone, by law or by “the moral coercion of public opinion,” is justified only to prevent harm to others.\n\nYou may reason with a person, plead, persuade. You may not compel him for his own good. “Over himself, over his own body and mind, the individual is sovereign.” Mill meant adults only, and he excluded whole societies he called backward."
+    },
+    {
+      "label": "Minus one",
+      "text": "If all mankind minus one held one opinion, Mill writes, silencing that one person would be no more justified than his silencing mankind.\n\nThe silenced view may be true, or hold part of the truth. Even a false one serves: in collision with error, the truth makes a “livelier impression.” As he puts it, “He who knows only his own side of the case, knows little of that.”"
+    }
+  ],
+  "closing": "When did you last hear the best case for a view you reject?",
+  "related": [
+    {
+      "id": "MD000236",
+      "why": "Locke asks how government gets the right to act at all; Mill asks where society’s power over one person must stop."
+    },
+    {
+      "id": "MD000368",
+      "why": "Hobbes would hand almost all power to one sovereign; Mill fences off a sphere no power may enter."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "Body and story: On Liberty published 1859"
+    },
+    {
+      "title": "On Liberty",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/On-Liberty",
+      "accessed": "2026-12-19",
+      "supports": "Body: the harm principle; society and government may not interfere for a person's own supposed good"
+    },
+    {
+      "title": "On Liberty",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/On-Liberty",
+      "accessed": "2026-12-19",
+      "supports": "Body: published 1859, dedicated to Harriet"
+    },
+    {
+      "title": "On Liberty",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/On-Liberty",
+      "accessed": "2026-12-19",
+      "supports": "Turn and A deeper tyranny: the case against 'the tyranny of the majority'"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "Body: a truth not discussed becomes a dead dogma"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "A deeper tyranny: enslaving the soul itself"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Turn and A deeper tyranny: social tyranny can be more formidable than political oppression; fewer means of escape; enslaving the soul"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "A deeper tyranny: society as tyrant, not restricted to acts of its officials"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "One simple principle: one very simple principle"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "One simple principle: law or the moral coercion of public opinion"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Headline, body (member of a civilised community) and One simple principle: power only to prevent harm to others; own good not a sufficient warrant"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "One simple principle: reason, persuade, entreat, but not compel"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "One simple principle: sovereign over his own body and mind"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "One simple principle: adults only"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "One simple principle: societies he called backward excluded"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Minus one: silencing one dissenter no more justified than silencing mankind"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Minus one: even a wrong opinion gives the truth a livelier impression by collision"
+    },
+    {
+      "title": "On Liberty, by John Stuart Mill (Walter Scott edition)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Minus one and closing: knowing only your own side"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "Minus one: the opinion may be true, false or partly true"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "A deeper tyranny: Mill met Harriet Taylor, who was married"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "A deeper tyranny: platonic; married 1851; the scandal caused a rift with many friends"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "A deeper tyranny: Mill felt Victorian judgmentalism first-hand, a subject of On Liberty"
+    },
+    {
+      "title": "John Stuart Mill",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill/",
+      "accessed": "2026-12-19",
+      "supports": "Turn and A deeper tyranny: social coercion as well as state coercion"
+    },
+    {
+      "title": "On Liberty",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body: opinions lose their immunity when their expression is a positive instigation to harm (the corn-dealer example)"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "On Liberty, the full text (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+    },
+    {
+      "kind": "read",
+      "title": "John Stuart Mill (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/mill/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000503.jpg",
+    "render": "original",
+    "description": "Title page of the first edition of On Liberty (London: John W. Parker and Son, 1859), from a 1974 facsimile.",
+    "creator": "John Stuart Mill (author); John W. Parker and Son (publisher); scan of a Xerox University Microfilms facsimile, cleaned and cropped by Yodin",
+    "source_page": "https://commons.wikimedia.org/wiki/File:On_Liberty_(first_edition_title_page_via_facsimile).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/On_Liberty_%28first_edition_title_page_via_facsimile%29.jpg",
+    "license": "Public domain (published 1859)",
+    "credit": "On Liberty, first edition title page (1859), via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 1740 × 2888 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "3979651dc3f640bc45509f27055476d3dab4624f45da9e99c5f95e4b116a04c8",
+    "width": 1205,
+    "height": 2000,
+    "bytes": 253016
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000503-drawing.svg",
+    "description": "Four tidy rows of identical small circles, a crowd of one mind, and apart from them a single standing figure with a speech bubble. Labelled MINUS ONE."
+  }
+}

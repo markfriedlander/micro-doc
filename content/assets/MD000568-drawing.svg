@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 52h62a5 5 0 0 1 5 5v18a5 5 0 0 1-5 5H66a5 5 0 0 1-5-5V57a5 5 0 0 1 5-5z"/>
+    <path d="M118 52V24h9v28M115 24h15"/>
+    <path d="M72 52v-8h12v8M78 44v-9M70 35h16"/>
+    <circle cx="78" cy="87" r="13"/><circle cx="116" cy="87" r="13"/>
+    <path d="M78 87h38"/>
+    <path d="M78 74v26M65 87h26M116 74v26M103 87h26" stroke-width="0.9"/>
+    <path d="M14 101h32M50 101h32M154 101h32"/>
+    <path d="M86 101l25 6M122 107l28-6"/>
+    <path d="M111 107l3 4M122 107l-4 5"/>
+    <path d="M20 101v6M42 101v6M54 101v6M78 101v6M158 101v6M182 101v6"/>
+  </g>
+  <g fill="currentColor"><circle cx="78" cy="87" r="2"/><circle cx="116" cy="87" r="2"/></g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">FIVE TONS</text>
+</svg>

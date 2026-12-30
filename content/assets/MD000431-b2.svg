@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 66C22 58 34 76 44 70S50 64 54 67S66 76 88 60"/>
+    <path d="M44 18C38 34 54 46 48 62S46 72 51 78S42 110 54 128"/>
+    <path d="M14 118C28 102 36 92 43 80S49 68 53 65S70 52 86 30"/>
+    <path d="M100 20V128" stroke-dasharray="2 4"/>
+    <path d="M114 72H190"/>
+    <path d="M152 20V128"/>
+    <path d="M116 108L188 36"/>
+    <circle cx="152" cy="72" r="4.5"/>
+  </g>
+  <text x="100" y="146" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">BEFORE / AFTER</text>
+</svg>

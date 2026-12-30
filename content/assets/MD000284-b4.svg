@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="38" r="10"/>
+    <path d="M100 20v-6M100 56v6M82 38h-6M118 38h6M87 25l-4-4M113 25l4-4M87 51l-4 4M113 51l4 4" stroke-width="1.1"/>
+    <path d="M28 76h144"/>
+    <circle cx="100" cy="96" r="10" stroke-width="1.1" stroke-dasharray="3 3"/>
+    <path d="M78 92q6-2 12 0M110 92q6-2 12 0M84 102q8-3 16 0t16 0M40 86q8-3 16 0t16 0M128 86q8-3 16 0t16 0M44 106q8-3 16 0M140 106q8-3 16 0" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">AS IT IS, AND IN IMAGES</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 44c18-10 32 10 50 0s32-10 50 0 22 6 40-2"/>
+    <rect x="44" y="70" width="112" height="44" rx="22"/>
+    <path d="M82.9 70v8M117.1 70v8M149.6 76.5l-5.7 5.6M50.4 76.5l5.7 5.6" stroke-width="1"/>
+    <path d="M82.9 106v8M117.1 106v8M149.6 107.5l-5.7-5.6M50.4 107.5l5.7-5.6" stroke-width="1"/>
+    <path d="M158 92l-5-6M158 92l5-6" stroke-width="1.2"/>
+    <path d="M42 92l-5 6M42 92l5 6" stroke-width="1.2"/>
+  </g>
+  <circle cx="100" cy="92" r="2" fill="currentColor"/>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">EIGHT BARS</text>
+</svg>

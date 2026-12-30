@@ -1,0 +1,361 @@
+{
+  "id": "MD000695",
+  "subject": {
+    "title": "Hitler Becomes Chancellor (1933)",
+    "canon_ref": "canon.txt:1022 Hitler Becomes Chancellor (1933)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1933",
+    "kind": "event",
+    "start": 1933,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "On 30 January 1933, Hitler was appointed, not elected.",
+  "turn": "Who opened the door, and what did they expect?",
+  "body": "President Paul von Hindenburg made Adolf Hitler chancellor of Germany. The Nazis were the largest party but had never won a majority and had just lost votes. A small circle of conservatives talked the president round, sure they could control Hitler. By 24 March his government could legislate without parliament.",
+  "story": [
+    {
+      "label": "Losing votes",
+      "text": "In July 1932 the Nazis won 37.3 percent, more than any other party. Hitler demanded to be chancellor. Hindenburg refused.\n\nIn November they fell to 33.1 percent. To many it looked like the party’s collapse, says the US Holocaust Memorial Museum. But no parties could agree on a coalition, and chancellors now governed mainly by the president’s support. So much depended on those who had his ear."
+    },
+    {
+      "label": "The taxi",
+      "text": "Franz von Papen, chancellor until November, wanted power back. On 4 January he met Hitler at a Cologne banker’s house.\n\nLater that month, state secretary Otto Meissner testified, he and the president’s son, Oskar, took a taxi, for secrecy, to Hitler. Oskar saw him alone for about an hour. On the way back Oskar said only that there was no help for it: the Nazis must be let in."
+    },
+    {
+      "label": "Into a corner",
+      "text": "Hindenburg hesitated until the end of January. Papen won him over, Meissner said, by arguing that the other right-wing parties in the government would restrict Hitler’s freedom of action.\n\nThe cabinet had three Nazis, counting Hitler, and eight other ministers. Papen was vice-chancellor. A fellow conservative, Ewald von Kleist-Schmenzin, reported his boast: “Within two months we’ll have pushed Hitler so far into the corner that he’ll squeak.”"
+    },
+    {
+      "label": "Fifty-two days",
+      "text": "The Reichstag burned in February. A decree suspended most basic rights. On 5 March, amid terror, the Nazis won 43.9 percent; conservative partners gave them a majority.\n\nOn 23 March, with SS men present and Communist seats annulled, parliament voted 444 to 94 to let Hitler’s government legislate alone. All 94 were Social Democrats. “Freedom and life can be taken from us,” said Otto Wels, “but not our honor.”",
+      "picture": {
+        "kind": "image",
+        "file": "MD000695-b4.jpg",
+        "description": "The Reichstag burning at night, February 1933: smoke over the dome, windows lit from within, a fire ladder against the wall. Over the columns, the words “Dem deutschen Volke”, to the German people.",
+        "creator": "Unknown photographer",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Firemen_work_on_the_burning_Reichstag_Building_in_February,_1933,_after_fire_broke_out_simultaneously_at_20_places...._-_NARA_-_535790.tif",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Firemen_work_on_the_burning_Reichstag_Building_in_February%2C_1933%2C_after_fire_broke_out_simultaneously_at_20_places...._-_NARA_-_535790.tif",
+        "license": "Public domain (as marked on Wikimedia Commons, from the US National Archives)",
+        "credit": "US National Archives (NAID 535790), via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Converted from TIFF to JPEG and downscaled from 3000 px to 2000 px on the long edge with sips. No crop.",
+        "sha256": "64274166183374fdc32b30e3d982bc322bb667623f3bb5dfe4b57915cc0363a0",
+        "width": 1560,
+        "height": 2000,
+        "bytes": 945637
+      }
+    }
+  ],
+  "meaning": "The appointment was legal. The men behind it thought they were using Hitler, and gave him the state. The regime that followed, with its allies and collaborators, murdered six million European Jews.",
+  "closing": "Why were they so sure they could control him?",
+  "related": [
+    {
+      "id": "MD000645",
+      "why": "The treaty whose “war guilt” clause Hitler’s party campaigned against"
+    },
+    {
+      "id": "MD000563",
+      "why": "Where the regime that began here led: about 1.1 million people murdered in one place"
+    },
+    {
+      "id": "MD000271",
+      "why": "How Germany remembers the victims now, one brass stone and one name at a time"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Nazi Rise to Power (US Holocaust Memorial Museum)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power"
+    },
+    {
+      "kind": "read",
+      "title": "Meissner’s testimony: the taxi, the hour alone, the argument that won",
+      "url": "https://germanhistorydocs.org/weimar-germany-1918-1933/otto-meissner-state-secretary-in-the-office-of-the-reich-president-on-the-developments-leading-to-hitler-s-appointment-retrospective-account-november-28-1945"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: Hindenburg appointed Hitler on 30 January 1933"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Cover: no party ever won a majority"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Turn and cover: the small circle that persuaded the president"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Cover: they were confident they could control him"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Cover and Fifty-two days: the Enabling Act let Hitler legislate without parliament"
+    },
+    {
+      "title": "Gesetz zur Behebung der Not von Volk und Reich („Ermächtigungsgesetz“), 1933",
+      "publisher": "1000dokumente.de (100(0) Schlüsseldokumente zur deutschen Geschichte)",
+      "url": "https://www.1000dokumente.de/Dokumente/Gesetz_zur_Behebung_der_Not_von_Volk_und_Reich_%28%22Erm%C3%A4chtigungsgesetz%22%2C_1933%29",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the law took effect on 24 March, the day after the vote"
+    },
+    {
+      "title": "Reichstagswahl 31. Juli 1932",
+      "publisher": "Deutsches Historisches Museum (LeMO)",
+      "url": "https://www.dhm.de/lemo/bestand/objekt/reichstagswahl-31-juli-1932.html",
+      "accessed": "2026-12-27",
+      "supports": "Losing votes: 37.3 percent in July 1932"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Losing votes: Hitler’s demand and Hindenburg’s refusal"
+    },
+    {
+      "title": "Die Reichstagswahl vom 5. März 1933",
+      "publisher": "Deutsches Historisches Museum (LeMO)",
+      "url": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/reichstagswahl-1933.html",
+      "accessed": "2026-12-27",
+      "supports": "Cover and Losing votes: 33.1 percent in November 1932"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Losing votes: it looked like collapse"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Losing votes: still the largest party; no coalition"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Losing votes: governments resting on the president’s support"
+    },
+    {
+      "title": "Banker Kurt Baron von Schröder’s Report on a Meeting between Hitler and Franz von Papen",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/ghdi:document-3941",
+      "accessed": "2026-12-27",
+      "supports": "The taxi: Papen resigned in November 1932"
+    },
+    {
+      "title": "Franz von Papen",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/franz-von-papen",
+      "accessed": "2026-12-27",
+      "supports": "The taxi: Papen wanted power back"
+    },
+    {
+      "title": "Banker Kurt Baron von Schröder’s Report on a Meeting between Hitler and Franz von Papen",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/ghdi:document-3941",
+      "accessed": "2026-12-27",
+      "supports": "The taxi: the 4 January meeting"
+    },
+    {
+      "title": "Otto Meissner on the Developments Leading to Hitler’s Appointment (affidavit, 28 November 1945)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/weimar-germany-1918-1933/otto-meissner-state-secretary-in-the-office-of-the-reich-president-on-the-developments-leading-to-hitler-s-appointment-retrospective-account-november-28-1945",
+      "accessed": "2026-12-27",
+      "supports": "The taxi: the secret ride"
+    },
+    {
+      "title": "Otto Meissner on the Developments Leading to Hitler’s Appointment (affidavit, 28 November 1945)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/weimar-germany-1918-1933/otto-meissner-state-secretary-in-the-office-of-the-reich-president-on-the-developments-leading-to-hitler-s-appointment-retrospective-account-november-28-1945",
+      "accessed": "2026-12-27",
+      "supports": "The taxi: about an hour alone"
+    },
+    {
+      "title": "Otto Meissner on the Developments Leading to Hitler’s Appointment (affidavit, 28 November 1945)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/weimar-germany-1918-1933/otto-meissner-state-secretary-in-the-office-of-the-reich-president-on-the-developments-leading-to-hitler-s-appointment-retrospective-account-november-28-1945",
+      "accessed": "2026-12-27",
+      "supports": "The taxi: the ride back"
+    },
+    {
+      "title": "Otto Meissner on the Developments Leading to Hitler’s Appointment (affidavit, 28 November 1945)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/weimar-germany-1918-1933/otto-meissner-state-secretary-in-the-office-of-the-reich-president-on-the-developments-leading-to-hitler-s-appointment-retrospective-account-november-28-1945",
+      "accessed": "2026-12-27",
+      "supports": "Into a corner: Hindenburg’s hesitation"
+    },
+    {
+      "title": "Otto Meissner on the Developments Leading to Hitler’s Appointment (affidavit, 28 November 1945)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/weimar-germany-1918-1933/otto-meissner-state-secretary-in-the-office-of-the-reich-president-on-the-developments-leading-to-hitler-s-appointment-retrospective-account-november-28-1945",
+      "accessed": "2026-12-27",
+      "supports": "Into a corner: Papen’s argument"
+    },
+    {
+      "title": "Franz von Papen",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/franz-von-papen",
+      "accessed": "2026-12-27",
+      "supports": "Into a corner: three Nazis, eight others; Papen vice-chancellor"
+    },
+    {
+      "title": "Franz von Papen",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/franz-von-papen",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the appointment was legal"
+    },
+    {
+      "title": "Reich Chancellor Adolf Hitler with his Cabinet (January 30, 1933)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/nazi-germany-1933-1945/reich-chancellor-adolf-hitler-with-his-cabinet-january-30-1933",
+      "accessed": "2026-12-27",
+      "supports": "Into a corner: Papen’s boast, as others heard it"
+    },
+    {
+      "title": "Franz von Papen (attributed remarks)",
+      "publisher": "Wikiquote (German)",
+      "url": "https://de.wikiquote.org/wiki/Franz_von_Papen",
+      "accessed": "2026-12-27",
+      "supports": "Into a corner: who reported it (Kleist-Schmenzin’s account, published 1959)"
+    },
+    {
+      "title": "Ewald von Kleist-Schmenzin",
+      "publisher": "Jewish Virtual Library",
+      "url": "https://www.jewishvirtuallibrary.org/ewald-von-kleist-schmenzin",
+      "accessed": "2026-12-27",
+      "supports": "Into a corner: a fellow conservative"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: the fire"
+    },
+    {
+      "title": "“Reichstag Fire Decree” (February 28, 1933)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/nazi-germany-1933-1945/decree-of-the-reich-president-for-the-protection-of-the-people-and-state-reichstag-fire-decree-february-28-1933",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: the decree"
+    },
+    {
+      "title": "Die Reichstagswahl vom 5. März 1933",
+      "publisher": "Deutsches Historisches Museum (LeMO)",
+      "url": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/reichstagswahl-1933.html",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: 43.9 percent on 5 March, no majority alone"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: an election amid terror"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: the majority came from the conservative partners"
+    },
+    {
+      "title": "23. März 1933: Ermächtigungsgesetz",
+      "publisher": "Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/1933-03-23-ermaechtigungsgesetz-938540",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: 444 to 94; only the Social Democrats against"
+    },
+    {
+      "title": "The Nazi Rise to Power",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: SS in the building"
+    },
+    {
+      "title": "23. März 1933: Ermächtigungsgesetz",
+      "publisher": "Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/1933-03-23-ermaechtigungsgesetz-938540",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: the Communists’ 81 seats annulled"
+    },
+    {
+      "title": "23. März 1933: Ermächtigungsgesetz",
+      "publisher": "Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/1933-03-23-ermaechtigungsgesetz-938540",
+      "accessed": "2026-12-27",
+      "supports": "Fifty-two days: Wels’s words (our translation)"
+    },
+    {
+      "title": "Introduction to the Holocaust",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the murder of six million Jews"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000695.jpg",
+    "render": "original",
+    "description": "Hitler, seated at center, listens to Franz von Papen, right, as Hermann Göring sits beside them and other ministers stand behind. All wear dark suits. The archive dates it 30 January 1933, after the new cabinet’s first meeting.",
+    "creator": "Unidentified photographer (Aktuelle-Bilder-Centrale, Georg Pahl)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-15348,_Reichskabinett_Adolf_Hitler.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bundesarchiv_Bild_102-15348%2C_Reichskabinett_Adolf_Hitler.jpg",
+    "license": "CC BY-SA 3.0 DE",
+    "credit": "Bundesarchiv, Bild 102-15348 / CC BY-SA 3.0 DE, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "None. The archive’s copy on Commons is only 800 × 548 px.",
+    "restrictions": "Attribution and share-alike required (CC BY-SA 3.0 DE).",
+    "sha256": "0de3df8c70efc4ebe82b64c0bd56c8c34bc0710f230c7abe55f5d11b1ecabe4a",
+    "bytes": 151438,
+    "width": 800,
+    "height": 548
+  },
+  "drawing": {
+    "file": "MD000695-drawing.svg",
+    "description": "A schematic cabinet table seen from above with eleven chairs. Three are dark, one of them at the head; eight are empty outlines. Labelled THREE OF ELEVEN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

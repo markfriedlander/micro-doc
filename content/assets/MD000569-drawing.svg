@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 104V50c0-14 6-24 13.5-28 7.5 4 13.5 14 13.5 28v54c0 8-27 8-27 0z"/>
+    <g stroke-width="1"><path d="M30 66a4.5 4 0 0 0 9 0"/><path d="M39 66a4.5 4 0 0 0 9 0"/><path d="M48 66a4.5 4 0 0 0 9 0"/><path d="M30 75a4.5 4 0 0 0 9 0"/><path d="M39 75a4.5 4 0 0 0 9 0"/><path d="M48 75a4.5 4 0 0 0 9 0"/><path d="M30 84a4.5 4 0 0 0 9 0"/><path d="M39 84a4.5 4 0 0 0 9 0"/><path d="M48 84a4.5 4 0 0 0 9 0"/><path d="M30 93a4.5 4 0 0 0 9 0"/><path d="M39 93a4.5 4 0 0 0 9 0"/><path d="M48 93a4.5 4 0 0 0 9 0"/><path d="M30 102a4.5 4 0 0 0 9 0"/><path d="M39 102a4.5 4 0 0 0 9 0"/><path d="M48 102a4.5 4 0 0 0 9 0"/></g>
+    <circle cx="38" cy="50" r="3.6"/><circle cx="49" cy="50" r="3.6"/>
+    <g fill="currentColor" stroke="none"><circle cx="39" cy="50" r="1.5"/><circle cx="50" cy="50" r="1.5"/></g>
+    <path d="M30 108c-10-6-14-20-12-34 6 6 10 14 12 22M57 108c10-6 14-20 12-34-6 6-10 14-12 22"/>
+    <circle cx="134" cy="66" r="42"/>
+    <path d="M112 86l10-14 7 8 9-13 14 19"/>
+    <path d="M107 92h54" stroke-width="1"/>
+    <g stroke-width="1" stroke-dasharray="1 4"><path d="M99 72l13-22 10 14 12-24 13 24 9-14 13 22"/><path d="M106 42h20M142 42h20M112 34h44M101 56h8M160 56h8"/></g>
+    <path d="M62 50h22" stroke-width="1" stroke-dasharray="3 3"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BREATH ON A MIRROR</text>
+</svg>

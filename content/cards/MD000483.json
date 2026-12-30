@@ -1,0 +1,205 @@
+{
+  "id": "MD000483",
+  "subject": {
+    "title": "Bahrain",
+    "canon_ref": "canon.txt:1313 Bahrain"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": null
+  },
+  "format": 2,
+  "headline": "Off Bahrain, sailors dived to the seabed for a drink.",
+  "turn": "Why call a country “two seas”?",
+  "body": "Bahrain, in the Gulf, means “two seas” in Arabic. Which two is disputed; one explanation: the salt sea, and fresh water from springs beneath it. Here stood the capital of Dilmun, a trading land a Sumerian myth calls pure. For millennia, pearls from its oyster beds shaped its economy.",
+  "story": [
+    {
+      "label": "Sweet water",
+      "text": "A sailor clutches an empty goatskin and leaps from the bow into the sea. He sinks some three fathoms, stays down half a minute, and surfaces with the bag swollen. His shipmates drink: cool fresh water, from springs under the sea around the island.\n\nAramco World described the scene in 1964. “Two seas,” it suggested, recalls an old belief in another sea beneath the seabed."
+    },
+    {
+      "label": "Dilmun",
+      "text": "On Bahrain’s north coast, people lived on one mound from about 2300 BC. UNESCO calls it the capital of Dilmun, a port trading between Mesopotamia and the Indus Valley.\n\nIn a Sumerian myth, Dilmun is pure, a land where the lion did not slay. The god Enki brings fresh water up from underground. Its “pools of salt water” turn fresh, and Dilmun becomes “an emporium on the quay.”"
+    }
+  ],
+  "meaning": null,
+  "closing": "Why does the myth of pure Dilmun turn on fresh water?",
+  "related": [
+    {
+      "id": "MD000273",
+      "why": "Another ancient trading capital whose life turned on water: Petra, in a dry land."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Land of the two seas (Aramco World, 1964)",
+      "url": "https://archive.aramcoworld.com/issue/196406/land.of.the.two.seas.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Qal’at al-Bahrain, capital of Dilmun (UNESCO)",
+      "url": "https://whc.unesco.org/en/list/1192/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Land of the Two Seas",
+      "publisher": "Aramco World (Saudi Aramco World), November/December 1964",
+      "url": "https://archive.aramcoworld.com/issue/196406/land.of.the.two.seas.htm",
+      "accessed": "2026-12-19",
+      "supports": "Headline and Sweet water: the diver with the goatskin, three fathoms down"
+    },
+    {
+      "title": "Land of the Two Seas",
+      "publisher": "Aramco World (Saudi Aramco World), November/December 1964",
+      "url": "https://archive.aramcoworld.com/issue/196406/land.of.the.two.seas.htm",
+      "accessed": "2026-12-19",
+      "supports": "Sweet water: half a minute down; the swollen bag to his shipmates"
+    },
+    {
+      "title": "Land of the Two Seas",
+      "publisher": "Aramco World (Saudi Aramco World), November/December 1964",
+      "url": "https://archive.aramcoworld.com/issue/196406/land.of.the.two.seas.htm",
+      "accessed": "2026-12-19",
+      "supports": "Sweet water: cool fresh water from submarine springs around the island"
+    },
+    {
+      "title": "Land of the Two Seas",
+      "publisher": "Aramco World (Saudi Aramco World), November/December 1964",
+      "url": "https://archive.aramcoworld.com/issue/196406/land.of.the.two.seas.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body and turn: one explanation of the name, from the sweet water beneath the salt sea; Arabic for “two seas”"
+    },
+    {
+      "title": "Bahrain",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bahrain",
+      "accessed": "2026-12-21",
+      "supports": "Body and turn: which two seas the name means is disputed"
+    },
+    {
+      "title": "Land of the Two Seas",
+      "publisher": "Aramco World (Saudi Aramco World), November/December 1964",
+      "url": "https://archive.aramcoworld.com/issue/196406/land.of.the.two.seas.htm",
+      "accessed": "2026-12-19",
+      "supports": "Sweet water: the name refers to an old belief in another sea beneath the sea bed"
+    },
+    {
+      "title": "Qal’at al-Bahrain – Ancient Harbour and Capital of Dilmun",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1192/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Dilmun: the capital of Dilmun"
+    },
+    {
+      "title": "Qal’at al-Bahrain – Ancient Harbour and Capital of Dilmun",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1192/",
+      "accessed": "2026-12-19",
+      "supports": "Dilmun: continuous presence from about 2300 BC on the tell"
+    },
+    {
+      "title": "Qal’at al-Bahrain – Ancient Harbour and Capital of Dilmun",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1192/",
+      "accessed": "2026-12-19",
+      "supports": "Dilmun: on the northern coast"
+    },
+    {
+      "title": "Qal’at al-Bahrain – Ancient Harbour and Capital of Dilmun",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1192/",
+      "accessed": "2026-12-19",
+      "supports": "Dilmun: trade between the Indus Valley and Mesopotamia"
+    },
+    {
+      "title": "Enki and Ninhursaĝa (translation)",
+      "publisher": "The Electronic Text Corpus of Sumerian Literature, University of Oxford (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://etcsl.orinst.ox.ac.uk/section1/tr111.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body and Dilmun: the myth calls Dilmun pure"
+    },
+    {
+      "title": "Enki and Ninhursaĝa (translation)",
+      "publisher": "The Electronic Text Corpus of Sumerian Literature, University of Oxford (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://etcsl.orinst.ox.ac.uk/section1/tr111.htm",
+      "accessed": "2026-12-19",
+      "supports": "Dilmun: the lion did not slay"
+    },
+    {
+      "title": "Enki and Ninhursaĝa (translation)",
+      "publisher": "The Electronic Text Corpus of Sumerian Literature, University of Oxford (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://etcsl.orinst.ox.ac.uk/section1/tr111.htm",
+      "accessed": "2026-12-19",
+      "supports": "Dilmun: fresh waters ran out of the ground from the waters running underground"
+    },
+    {
+      "title": "Enki and Ninhursaĝa (translation)",
+      "publisher": "The Electronic Text Corpus of Sumerian Literature, University of Oxford (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://etcsl.orinst.ox.ac.uk/section1/tr111.htm",
+      "accessed": "2026-12-19",
+      "supports": "Dilmun: pools of salt water became fresh"
+    },
+    {
+      "title": "Enki and Ninhursaĝa (translation)",
+      "publisher": "The Electronic Text Corpus of Sumerian Literature, University of Oxford (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://etcsl.orinst.ox.ac.uk/section1/tr111.htm",
+      "accessed": "2026-12-19",
+      "supports": "Dilmun: an emporium on the quay"
+    },
+    {
+      "title": "Pearling, Testimony of an Island Economy",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1364/",
+      "accessed": "2026-12-19",
+      "supports": "Body: pearls from the oyster beds shaped Bahrain’s economy"
+    },
+    {
+      "title": "Land of the Two Seas",
+      "publisher": "Aramco World (Saudi Aramco World), November/December 1964",
+      "url": "https://archive.aramcoworld.com/issue/196406/land.of.the.two.seas.htm",
+      "accessed": "2026-12-19",
+      "supports": "Body: pearls as a source of wealth (second source)"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000483.jpg",
+    "render": "original",
+    "description": "Excavated stone walls at Qal’at al-Bahrain (Bahrain Fort), the mound on Bahrain’s north coast where Dilmun’s capital stood, with the later fort rising behind, in 2008.",
+    "creator": "Peter from Riyadh, Saudi Arabia (Flickr)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_8.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bahrain_Fort_8.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Peter from Riyadh, Saudi Arabia, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 3264×2448 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "0a0ef9a80e25ccf0e47c0b96a5b9b1a32a57ef49c48cb88c05515ee1aa92e5c3",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 989979
+  },
+  "drawing": {
+    "file": "MD000483-drawing.svg",
+    "description": "A cross-section of the sea: a sailing boat on the surface, and below it a diver with a goatskin bag above a spring of fresh water rising through the seabed."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

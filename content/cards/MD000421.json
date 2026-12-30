@@ -1,0 +1,221 @@
+{
+  "id": "MD000421",
+  "subject": {
+    "title": "Mechanical Clock (China & Europe)",
+    "canon_ref": "canon.txt:1206 Mechanical Clock (China & Europe)"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1088–1300s",
+    "kind": "built",
+    "start": 1088,
+    "end": 1350,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A clock’s cleverest part is the one that stops it.",
+  "turn": "Why would a clock need a part that keeps holding it back?",
+  "body": "An escapement releases a clock’s power in small, regular amounts, the Science Museum Group explains. Su Song’s tower of 1088, in China, used a waterwheel held by a balancing lever and locks as one. Europe’s 1300s tower clocks used a falling weight and a swinging bar.",
+  "story": [
+    {
+      "label": "Su Song’s tower",
+      "text": "China, 1088. Su Song and his associates build a clock tower over 30 feet tall: a bronze armillary sphere on top, a turning celestial globe within, and five panels where figures ring bells and gongs and hold tablets showing the hour.\n\nWater pours into scoops on a great driving wheel. A balancing lever and locks hold the wheel and let it move only step by step."
+    },
+    {
+      "label": "Weight and swing",
+      "text": "In the first half of the 1300s, large mechanical clocks begin to appear in the towers of Italian cities. There is no record of working models before them. A falling weight drives them; a verge and foliot governs them: a bar with small weights, swinging back and forth on a vertical rod.\n\nIts error, two physicists estimate: some 15 minutes a day. Adequate, then, for most purposes.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000421-b2.svg",
+        "description": "A schematic verge and foliot: a horizontal bar with a small weight at each end, hung on a vertical rod, swinging back and forth as the arrow shows. Two small pallets reach out from the rod toward a crown wheel turned on its side, one catching a tooth near its top, the other a tooth near its bottom."
+      }
+    },
+    {
+      "label": "Full circle",
+      "text": "China’s mechanical knowledge went back thousands of years. Still, the Science Museum Group notes, the mechanical clock arrived there from Europe in the late 1500s.\n\nIn 1956, a Cambridge team translated the text describing Su Song’s tower, well known in China but not for its clockwork. That, the museum says, challenged the belief that mechanical clocks began entirely in Europe. Parts of the invention may have emerged in several places."
+    }
+  ],
+  "closing": "How could China, which built Su Song’s tower, later receive the clock from Europe?",
+  "related": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Scale model of Su Song’s Water-Balance Escapement (archived copy)",
+      "publisher": "Science Museum Group Collection",
+      "url": "https://web.archive.org/web/2024/https://collection.sciencemuseumgroup.org.uk/objects/co894/scale-model-of-su-songs-water-balance-escapement",
+      "accessed": "2026-12-19",
+      "supports": "Cover: what an escapement is; essential to mechanical clocks"
+    },
+    {
+      "title": "Scale model of Su Song’s Water-Balance Escapement (archived copy)",
+      "publisher": "Science Museum Group Collection",
+      "url": "https://web.archive.org/web/2024/https://collection.sciencemuseumgroup.org.uk/objects/co894/scale-model-of-su-songs-water-balance-escapement",
+      "accessed": "2026-12-19",
+      "supports": "Cover: Su Song’s tower of 1088; the museum’s shorthand: its waterwheel functioned as an escapement"
+    },
+    {
+      "title": "A Walk Through Time: A Revolution in Timekeeping",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution",
+      "accessed": "2026-12-19",
+      "supports": "Cover, Weight and swing: 14th-century Italian tower clocks, weight-driven, verge and foliot"
+    },
+    {
+      "title": "A Walk Through Time: A Revolution in Timekeeping",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution",
+      "accessed": "2026-12-19",
+      "supports": "Cover, Weight and swing: weight-driven, verge-and-foliot escapement; no record of earlier working models"
+    },
+    {
+      "title": "A Walk Through Time: Early Clocks",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks",
+      "accessed": "2026-12-19",
+      "supports": "Su Song’s tower: built 1088 by Su Sung and associates; water-driven escapement"
+    },
+    {
+      "title": "A Walk Through Time: Early Clocks",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks",
+      "accessed": "2026-12-19",
+      "supports": "Su Song’s tower: over 30 feet; armillary sphere; celestial globe; panels with figures, bells, gongs, tablets"
+    },
+    {
+      "title": "A Walk Through Time: Early Clocks",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks",
+      "accessed": "2026-12-19",
+      "supports": "Su Song’s tower: figures ringing bells or gongs and holding tablets for the hours"
+    },
+    {
+      "title": "Reconstruction designs of an early Chinese astronomical clock with a waterwheel steelyard clepsydra, by Hwang, Lin and Yan",
+      "publisher": "Mechanical Sciences (Copernicus Publications)",
+      "url": "https://ms.copernicus.org/articles/12/891/2021/",
+      "accessed": "2026-12-19",
+      "supports": "Su Song’s tower: water-receiving scoop on the waterwheel"
+    },
+    {
+      "title": "Reconstruction designs of an early Chinese astronomical clock with a waterwheel steelyard clepsydra, by Hwang, Lin and Yan",
+      "publisher": "Mechanical Sciences (Copernicus Publications)",
+      "url": "https://ms.copernicus.org/articles/12/891/2021/",
+      "accessed": "2026-12-19",
+      "supports": "Cover and Su Song’s tower: the balancing lever and locks control the movement of the driving wheel"
+    },
+    {
+      "title": "Reconstruction designs of an early Chinese astronomical clock with a waterwheel steelyard clepsydra, by Hwang, Lin and Yan",
+      "publisher": "Mechanical Sciences (Copernicus Publications)",
+      "url": "https://ms.copernicus.org/articles/12/891/2021/",
+      "accessed": "2026-12-19",
+      "supports": "Su Song’s tower: his book recorded the device in illustrations"
+    },
+    {
+      "title": "Dynamics of the verge and foliot clock escapement, by P. Hoyng and A. C. T. Nieuwenhuizen",
+      "publisher": "arXiv (SRON Netherlands Institute for Space Research)",
+      "url": "https://arxiv.org/pdf/1604.06681",
+      "accessed": "2026-12-19",
+      "supports": "Weight and swing: verge and foliot appeared around 1300; weights on the foliot tune the rate"
+    },
+    {
+      "title": "Dynamics of the verge and foliot clock escapement, by P. Hoyng and A. C. T. Nieuwenhuizen",
+      "publisher": "arXiv (SRON Netherlands Institute for Space Research)",
+      "url": "https://arxiv.org/pdf/1604.06681",
+      "accessed": "2026-12-19",
+      "supports": "Weight and swing: the foliot turns on the vertical verge"
+    },
+    {
+      "title": "Dynamics of the verge and foliot clock escapement, by P. Hoyng and A. C. T. Nieuwenhuizen",
+      "publisher": "arXiv (SRON Netherlands Institute for Space Research)",
+      "url": "https://arxiv.org/pdf/1604.06681",
+      "accessed": "2026-12-19",
+      "supports": "Weight and swing: some 15 min/day; adequate for most purposes"
+    },
+    {
+      "title": "Dynamics of the verge and foliot clock escapement, by P. Hoyng and A. C. T. Nieuwenhuizen",
+      "publisher": "arXiv (SRON Netherlands Institute for Space Research)",
+      "url": "https://arxiv.org/pdf/1604.06681",
+      "accessed": "2026-12-19",
+      "supports": "Weight and swing: adequate for most purposes"
+    },
+    {
+      "title": "Scale model of Su Song’s Water-Balance Escapement (archived copy)",
+      "publisher": "Science Museum Group Collection",
+      "url": "https://web.archive.org/web/2024/https://collection.sciencemuseumgroup.org.uk/objects/co894/scale-model-of-su-songs-water-balance-escapement",
+      "accessed": "2026-12-19",
+      "supports": "Full circle: tradition of mechanical knowledge; clock arrived from Europe in the late 1500s"
+    },
+    {
+      "title": "On the Origin of Clockwork, Perpetual Motion Devices, and the Compass, by Derek J. de Solla Price (1959)",
+      "publisher": "Smithsonian Institution, via Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/30001/pg30001-images.html",
+      "accessed": "2026-12-21",
+      "supports": "Full circle: the Cambridge team’s work in 1956"
+    },
+    {
+      "title": "On the Origin of Clockwork, Perpetual Motion Devices, and the Compass, by Derek J. de Solla Price (1959)",
+      "publisher": "Smithsonian Institution, via Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/30001/pg30001-images.html",
+      "accessed": "2026-12-21",
+      "supports": "Full circle: they translated texts well known in China but not recognized as important for clocks"
+    },
+    {
+      "title": "On the Origin of Clockwork, Perpetual Motion Devices, and the Compass, by Derek J. de Solla Price (1959)",
+      "publisher": "Smithsonian Institution, via Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/30001/pg30001-images.html",
+      "accessed": "2026-12-21",
+      "supports": "Full circle: Su Song’s text was the one they started from"
+    },
+    {
+      "title": "Scale model of Su Song’s Water-Balance Escapement (archived copy)",
+      "publisher": "Science Museum Group Collection",
+      "url": "https://web.archive.org/web/2024/https://collection.sciencemuseumgroup.org.uk/objects/co894/scale-model-of-su-songs-water-balance-escapement",
+      "accessed": "2026-12-19",
+      "supports": "Full circle: challenged the belief that clocks originated entirely in Europe; elements may have emerged in several places"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "A Walk Through Time: Early Clocks (NIST)",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks"
+    },
+    {
+      "kind": "read",
+      "title": "A Walk Through Time: A Revolution in Timekeeping (NIST)",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000421.jpg",
+    "render": "original",
+    "description": "Su Song’s illustration of his astronomical clock tower, from his book Xin yixiang fayao: the armillary sphere on the roof, the celestial globe in its box below, and the great driving wheel with its spokes and scoops, beside the water tanks. Reproduced from Joseph Needham’s Science and Civilisation in China.",
+    "creator": "Su Song (illustration, 1090s); scan from Joseph Needham, Science and Civilisation in China, vol. 4 part 2, by PericlesofAthens, cleaned by Aubry Gérard",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Clock_Tower_from_Su_Song%27s_Book.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Clock_Tower_from_Su_Song%27s_Book.JPG",
+    "license": "Public domain (PD-Art, PD-old)",
+    "credit": "Su Song, clock tower illustration from Xin yixiang fayao; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None; kept at the original 1051 × 1392 px, the size offered.",
+    "restrictions": null,
+    "sha256": "1ebad9f64f73dc7775a478779155136ffe51da8a037a6e9c48ea2dbef3e89cdd",
+    "width": 1051,
+    "height": 1392,
+    "bytes": 511044
+  },
+  "drawing": {
+    "file": "MD000421-drawing.svg",
+    "description": "A toothed wheel turned by a weight hanging on a cord from its axle, while a rocking pallet pivoted above it reaches down with two arms to catch the teeth, one at a time; small arrows at the top show the rocking. The label reads HOLD · RELEASE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

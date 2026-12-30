@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 40c4 10 16 16 16 30c0 9-7 16-16 16s-16-7-16-16c0-7 4-10 7-15c2 4 4 6 6 6c2-7-1-14 3-21z" stroke-width="1" stroke-dasharray="1.5 4"/>
+    <path d="M80 94l40 10M120 94l-40 10" stroke-width="2.2"/>
+    <g stroke-width="1.2" stroke-dasharray="5 4">
+      <path d="M100 30V12M100 112v14M70 72H34M130 72h36"/>
+    </g>
+    <path d="M96 15l4-5l4 5M96 123l4 5l4-5M37 68l-5 4l5 4M163 68l5 4l-5 4" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="143" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHICH WAY?</text>
+</svg>

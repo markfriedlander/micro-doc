@@ -1,0 +1,266 @@
+{
+  "id": "MD000831",
+  "subject": {
+    "title": "Bridge Over Troubled Water, the song — Simon & Garfunkel (1970)",
+    "canon_ref": "canon.txt:706"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1970",
+    "kind": "released",
+    "start": 1970,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Paul Simon wrote the song, then gave it away.",
+  "turn": "What did Garfunkel say when Simon offered it to him?",
+  "body": "The title song of *Bridge Over Troubled Water* (1970) is Paul Simon’s, but the lead voice is Art Garfunkel’s. It became their biggest hit, on what proved to be their last studio album together. How it came to be Garfunkel’s to sing depends on which of them you ask.",
+  "story": [
+    {
+      "label": "After you",
+      "text": "Simon told him, “I think you should sing it.” In 1972 he recalled the reply: “He didn’t want to sing it himself. He couldn’t hear it for himself.”\n\nA year later *Rolling Stone* asked Garfunkel: true? “False.” He’d said Simon could do a great job, he recalled, and Simon took it wrongly, as faint praise. Then Simon said he’d written it for him. “Crazy, I’ll do it,” Garfunkel answered."
+    },
+    {
+      "label": "The third verse",
+      "text": "The song had two verses. Garfunkel heard a bigger record and asked for a third. Simon wrote it in the studio, in a couple of hours by Garfunkel’s account, but said it didn’t fit as well as the others.\n\nThey saved the big sound for it: strings, the bass sliding up. Then Simon’s voice comes in. “Suddenly,” as Garfunkel put it, “Artie is not alone anymore.”"
+    },
+    {
+      "label": "Eleven songs",
+      "text": "There were meant to be twelve, Simon said. He wanted one called *Cuba Si, Nixon No*; Garfunkel wanted a Bach chorale. They fought, and the album went out with eleven.\n\nOne joke is buried in the fade of *So Long, Frank Lloyd Wright*. While Garfunkel sings his goodbye again and again, Simon and the engineer Roy Halee shout from the background: “So long already, Artie.”"
+    },
+    {
+      "label": "The lost child",
+      "text": "On stage Simon would sit to one side while the crowd cheered Garfunkel. “That’s my song, man,” he’d think. Not a very generous thought, he admitted.\n\nAt the last show of his farewell tour, in 2018, he sang it himself and called it “my lost child.” Garfunkel, asked by another interviewer if giving him the song had been generous, answered in one word: “Yes.”"
+    }
+  ],
+  "meaning": null,
+  "closing": "Start with: the title song. Listen for the last verse, when the second voice arrives.",
+  "related": [
+    {
+      "id": "MD000735",
+      "why": "Simon on his own, sixteen years later, with a word he couldn’t get rid of."
+    },
+    {
+      "id": "MD000461",
+      "why": "Their voices open this film: a placeholder the editors never took out."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Simon’s side: the 1972 interview (Rolling Stone)",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-paul-simon-19720720"
+    },
+    {
+      "kind": "read",
+      "title": "Garfunkel’s side: the 1973 interview (Rolling Stone)",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-art-garfunkel-19731011"
+    },
+    {
+      "kind": "read",
+      "title": "Garfunkel on making the song, decades later (American Songwriter)",
+      "url": "https://americansongwriter.com/a-conversation-with-garfunkel-vol-ii/"
+    }
+  ],
+  "constellations": null,
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Paul Simon: The Rolling Stone Interview (July 20, 1972)",
+      "publisher": "Rolling Stone, by Jon Landau",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-paul-simon-19720720",
+      "accessed": "2026-12-29",
+      "supports": "After you: Simon’s offer"
+    },
+    {
+      "title": "Paul Simon: The Rolling Stone Interview (July 20, 1972)",
+      "publisher": "Rolling Stone, by Jon Landau",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-paul-simon-19720720",
+      "accessed": "2026-12-29",
+      "supports": "After you: Simon’s account of the reply"
+    },
+    {
+      "title": "Paul Simon: The Rolling Stone Interview (July 20, 1972)",
+      "publisher": "Rolling Stone, by Jon Landau",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-paul-simon-19720720",
+      "accessed": "2026-12-29",
+      "supports": "Eleven songs: meant to be twelve; Simon’s song"
+    },
+    {
+      "title": "Paul Simon: The Rolling Stone Interview (July 20, 1972)",
+      "publisher": "Rolling Stone, by Jon Landau",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-paul-simon-19720720",
+      "accessed": "2026-12-29",
+      "supports": "Eleven songs: Garfunkel wanted a Bach chorale; they fought"
+    },
+    {
+      "title": "Paul Simon: The Rolling Stone Interview (July 20, 1972)",
+      "publisher": "Rolling Stone, by Jon Landau",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-paul-simon-19720720",
+      "accessed": "2026-12-29",
+      "supports": "The lost child: Simon off to the side during the cheers"
+    },
+    {
+      "title": "Paul Simon: The Rolling Stone Interview (July 20, 1972)",
+      "publisher": "Rolling Stone, by Jon Landau",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-paul-simon-19720720",
+      "accessed": "2026-12-29",
+      "supports": "The lost child: not a generous thought"
+    },
+    {
+      "title": "Art Garfunkel: The Rolling Stone Interview (October 11, 1973)",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-art-garfunkel-19731011",
+      "accessed": "2026-12-29",
+      "supports": "After you: Garfunkel denies it"
+    },
+    {
+      "title": "Art Garfunkel: The Rolling Stone Interview (October 11, 1973)",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-art-garfunkel-19731011",
+      "accessed": "2026-12-29",
+      "supports": "After you: Simon had written it for him, and Garfunkel said yes"
+    },
+    {
+      "title": "Art Garfunkel: The Rolling Stone Interview (October 11, 1973)",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-art-garfunkel-19731011",
+      "accessed": "2026-12-29",
+      "supports": "After you: he said Simon could do a great job; Simon answered that Garfunkel should"
+    },
+    {
+      "title": "Art Garfunkel: The Rolling Stone Interview (October 11, 1973)",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-art-garfunkel-19731011",
+      "accessed": "2026-12-29",
+      "supports": "After you: Simon took it wrongly, as less than full credit"
+    },
+    {
+      "title": "Art Garfunkel: The Rolling Stone Interview (October 11, 1973)",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-art-garfunkel-19731011",
+      "accessed": "2026-12-29",
+      "supports": "The third verse: a couple of hours in the studio"
+    },
+    {
+      "title": "Art Garfunkel: The Rolling Stone Interview (October 11, 1973)",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-art-garfunkel-19731011",
+      "accessed": "2026-12-29",
+      "supports": "Eleven songs: the shout in the fade"
+    },
+    {
+      "title": "Paul Simon: The Rolling Stone Interview (July 20, 1972)",
+      "publisher": "Rolling Stone, by Jon Landau",
+      "url": "https://www.rollingstone.com/music/features/the-rolling-stone-interview-paul-simon-19720720",
+      "accessed": "2026-12-29",
+      "supports": "Eleven songs: Roy Halee, engineer"
+    },
+    {
+      "title": "A Conversation with Garfunkel, Vol. II",
+      "publisher": "American Songwriter, by Paul Zollo",
+      "url": "https://americansongwriter.com/a-conversation-with-garfunkel-vol-ii/",
+      "accessed": "2026-12-29",
+      "supports": "The third verse: Garfunkel asked for it"
+    },
+    {
+      "title": "A Conversation with Garfunkel, Vol. II",
+      "publisher": "American Songwriter, by Paul Zollo",
+      "url": "https://americansongwriter.com/a-conversation-with-garfunkel-vol-ii/",
+      "accessed": "2026-12-29",
+      "supports": "The third verse: strings and bass arrive"
+    },
+    {
+      "title": "A Conversation with Garfunkel, Vol. II",
+      "publisher": "American Songwriter, by Paul Zollo",
+      "url": "https://americansongwriter.com/a-conversation-with-garfunkel-vol-ii/",
+      "accessed": "2026-12-29",
+      "supports": "The third verse and closing: Simon’s voice joins"
+    },
+    {
+      "title": "A Conversation with Garfunkel, Vol. II",
+      "publisher": "American Songwriter, by Paul Zollo",
+      "url": "https://americansongwriter.com/a-conversation-with-garfunkel-vol-ii/",
+      "accessed": "2026-12-29",
+      "supports": "The lost child: the interviewer’s question, answered “Yes”"
+    },
+    {
+      "title": "Paul Simon: Songwriting Legends",
+      "publisher": "Songfacts",
+      "url": "https://www.songfacts.com/blog/songwriting-legends/paul-simon",
+      "accessed": "2026-12-29",
+      "supports": "The third verse: Simon thought it fit less well"
+    },
+    {
+      "title": "Paul Simon: Songwriting Legends",
+      "publisher": "Songfacts",
+      "url": "https://www.songfacts.com/blog/songwriting-legends/paul-simon",
+      "accessed": "2026-12-29",
+      "supports": "Body: their biggest hit"
+    },
+    {
+      "title": "On This Day in 1969, Simon & Garfunkel Recorded a Legendary Song",
+      "publisher": "American Songwriter",
+      "url": "https://americansongwriter.com/on-this-day-in-1969-simon-garfunkel-recorded-a-legendary-song-with-a-creative-decision-that-paul-simon-would-eventually-regret/",
+      "accessed": "2026-12-29",
+      "supports": "Body: their last studio album"
+    },
+    {
+      "title": "Paul Simon Closes Out Farewell Tour With Euphoric Hometown Show",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-live-reviews/paul-simon-farewell-tour-final-show-corona-728079/",
+      "accessed": "2026-12-29",
+      "supports": "Headline: gave it away; The lost child"
+    },
+    {
+      "title": "Paul Simon Closes Out Farewell Tour With Euphoric Hometown Show",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-live-reviews/paul-simon-farewell-tour-final-show-corona-728079/",
+      "accessed": "2026-12-29",
+      "supports": "The lost child: his words at the final show"
+    },
+    {
+      "title": "Paul Simon Closes Out Farewell Tour With Euphoric Hometown Show",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-live-reviews/paul-simon-farewell-tour-final-show-corona-728079/",
+      "accessed": "2026-12-29",
+      "supports": "The lost child: the final stop of the farewell tour"
+    },
+    {
+      "title": "Paul Simon Closes Out Farewell Tour With Euphoric Hometown Show",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-live-reviews/paul-simon-farewell-tour-final-show-corona-728079/",
+      "accessed": "2026-12-29",
+      "supports": "Body: Garfunkel sings lead"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/bridge-over-troubled-water/324127933",
+      "label": "Play Bridge Over Troubled Water on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The cover of Bridge Over Troubled Water (1970), as shown on Apple Music.",
+    "credit": "Columbia Records; cover shown on Apple Music",
+    "link": "https://music.apple.com/us/album/bridge-over-troubled-water/324127933"
+  },
+  "drawing": {
+    "file": "MD000831-drawing.svg",
+    "description": "Two plain figures stand either side of one microphone, each holding out an open hand to offer it to the other. Labelled AFTER YOU."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

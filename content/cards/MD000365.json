@@ -1,0 +1,283 @@
+{
+  "id": "MD000365",
+  "format": 2,
+  "subject": {
+    "title": "Chichen Itza — Mexico",
+    "canon_ref": "canon.txt:884"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "c. 600–1200",
+    "kind": "era",
+    "start": 600,
+    "end": 1200,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "Each spring, a serpent of light slides down El Castillo.",
+  "turn": "Is the pyramid a calendar?",
+  "body": "El Castillo, the Pyramid of Kukulcán, stands at the centre of Chichén Itzá, one of the greatest Maya cities of Mexico’s Yucatán peninsula. Near the equinoxes, at sunset, its stepped terraces cast triangles of light down the north stairway: a serpent that meets the stone snake’s head at its foot.",
+  "story": [
+    {
+      "label": "365 steps",
+      "text": "Each of El Castillo’s four stairways has 91 steps, the Exploratorium notes; with a final step at the top, that makes 365, the days of a solar year. Ninety-one days, it adds, also roughly separate the solstices and equinoxes.\n\nMexico’s national institute of anthropology, INAH, calls the pyramid above all a representation of the solar calendar, “a monument to time itself.”"
+    },
+    {
+      "label": "The serpent",
+      "text": "The photographer Laura Gilpin noted the effect in 1948. In 1969 Jean-Jacques Rivard suggested the Maya might have seen it as Kukulcán, the feathered serpent. Thousands now gather to watch.\n\nWas it designed? The Exploratorium sees signs that it was, above all the great snake heads at the stair’s foot. Yet some scholars, INAH notes, doubt that Mesoamerican observers identified the equinox at all."
+    },
+    {
+      "label": "All year",
+      "text": "A 2026 study by four archaeoastronomers, reported by INAH, follows the light all year. A first triangle appears on 12 February. Seven hold from 15 to 25 March, with the equinox in the middle; an eighth comes on the 26th.\n\nOn 24 May, as the sun first passes overhead, the whole balustrade is lit. Around the winter solstice it stays dark: 52 days before, 52 after.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000365-b3.svg",
+        "description": "The stair’s balustrade as a long ramp with seven triangles of light along it and a snake’s head at its foot: the pattern the 2026 study reports from 15 to 25 March."
+      }
+    }
+  ],
+  "meaning": "Read this way, the equinox serpent is one moment in a year of light. The researchers suggest Maya observers could have used the pattern to find the equinox, other calendar dates and times for farming. Whether the builders intended any of it is still debated.",
+  "closing": "What would you notice if you watched the same stair at every sunset for a year?",
+  "related": [
+    {
+      "id": "MD000311",
+      "why": "Another monument whose builders set it by the sun’s turning points, there the solstices."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "El Castillo as an ancient observatory (Exploratorium)",
+      "url": "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html"
+    },
+    {
+      "kind": "read",
+      "title": "INAH on the year-round light pattern, 2026 (in Spanish)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ancient Observatories: Chichén Itzá — El Castillo",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: El Castillo, the Pyramid of Kukulkán, at the centre of Chichén Itzá"
+    },
+    {
+      "title": "Pre-Hispanic City of Chichen-Itza",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/483/",
+      "accessed": "2026-12-19",
+      "supports": "Body: one of the greatest Maya centres of the Yucatán peninsula"
+    },
+    {
+      "title": "Seeing with Maya Eyes (by Andrew L. Slayman, July/August 1996)",
+      "publisher": "Archaeology Magazine (Archaeological Institute of America)",
+      "url": "https://archive.archaeology.org/9607/abstracts/chichen.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: the setting sun casts a zigzag shadow along the northern staircase"
+    },
+    {
+      "title": "Seeing with Maya Eyes (by Andrew L. Slayman, July/August 1996)",
+      "publisher": "Archaeology Magazine (Archaeological Institute of America)",
+      "url": "https://archive.archaeology.org/9607/abstracts/chichen.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: triangles of light join the carved stone snake’s head at the foot"
+    },
+    {
+      "title": "Ancient Observatories: Chichén Itzá — El Castillo",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: the stepped terraces cast the triangles"
+    },
+    {
+      "title": "Ancient Observatories: Chichén Itzá — El Castillo",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+      "accessed": "2026-12-19",
+      "supports": "365 steps: four stairways of 91 steps plus a final step make 365"
+    },
+    {
+      "title": "Ancient Observatories: Chichén Itzá — El Castillo",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+      "accessed": "2026-12-19",
+      "supports": "365 steps: 91 days between the four phases of the solar year"
+    },
+    {
+      "title": "Chichén Itzá (archaeological zone)",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://lugares.inah.gob.mx/en/node/4335",
+      "accessed": "2026-12-19",
+      "supports": "365 steps: INAH calls it a representation of the solar calendar"
+    },
+    {
+      "title": "Chichén Itzá (archaeological zone)",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://lugares.inah.gob.mx/en/node/4335",
+      "accessed": "2026-12-19",
+      "supports": "Date: heyday around 600 to 1200 AD"
+    },
+    {
+      "title": "Chichén Itzá (archaeological zone)",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://lugares.inah.gob.mx/en/node/4335",
+      "accessed": "2026-12-19",
+      "supports": "The serpent: the serpent’s shadow descends at the equinoxes"
+    },
+    {
+      "title": "Seeing with Maya Eyes (by Andrew L. Slayman, July/August 1996)",
+      "publisher": "Archaeology Magazine (Archaeological Institute of America)",
+      "url": "https://archive.archaeology.org/9607/abstracts/chichen.html",
+      "accessed": "2026-12-19",
+      "supports": "The serpent: first noted in 1948 by Laura Gilpin; Rivard’s 1969 suggestion"
+    },
+    {
+      "title": "Ancient Observatories: Chichén Itzá — El Castillo",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+      "accessed": "2026-12-19",
+      "supports": "The serpent: thousands gather; Kukulkán the feathered serpent"
+    },
+    {
+      "title": "Ancient Observatories: Chichén Itzá — El Castillo",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+      "accessed": "2026-12-19",
+      "supports": "The serpent and meaning: intentional or accident?"
+    },
+    {
+      "title": "Ancient Observatories: Chichén Itzá — El Castillo",
+      "publisher": "Exploratorium",
+      "url": "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+      "accessed": "2026-12-19",
+      "supports": "The serpent: signs suggest it was deliberate, above all the snake heads"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The serpent and meaning: some scholars doubt the equinox was identified"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "All year: a 2026 study in Arqueología Mexicana by four archaeoastronomers"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Drawing: nine tiers, a temple on top, 30 metres high"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "All year: the first trace of light on 12 February"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "All year: seven triangles from 15 to 25 March, including the equinox"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "All year: the equinox in the middle of that span"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "All year: the eighth triangle on 26 March"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "All year: 24 May, the whole balustrade lit on the first zenith passage"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "All year: in shadow 52 days before and after the winter solstice"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: it could have marked the equinox, calendar dates and farming"
+    },
+    {
+      "title": "Boletín No. 180: Aspectos calendáricos y astronómicos de El Castillo de Chichén Itzá, en Arqueología Mexicana",
+      "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+      "url": "https://inah.gob.mx/images/boletines/2026/180/Boletin_180.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: also for agricultural purposes"
+    },
+    {
+      "title": "Temporal patterns in light and shadow at El Castillo: Implications for Maya archaeoastronomy",
+      "publisher": "HeritageDaily",
+      "url": "https://www.heritagedaily.com/2026/04/temporal-patterns-in-light-and-shadow-at-el-castillo-implications-for-maya-archaeoastronomy/157941",
+      "accessed": "2026-12-19",
+      "supports": "All year: the effect develops over a much longer stretch than one day"
+    },
+    {
+      "title": "Temporal patterns in light and shadow at El Castillo: Implications for Maya archaeoastronomy",
+      "publisher": "HeritageDaily",
+      "url": "https://www.heritagedaily.com/2026/04/temporal-patterns-in-light-and-shadow-at-el-castillo-implications-for-maya-archaeoastronomy/157941",
+      "accessed": "2026-12-19",
+      "supports": "All year: by May 24 the whole balustrade is lit, with the first zenith passage"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000365.jpg",
+    "render": "original",
+    "description": "El Castillo at Chichén Itzá on 21 March 2009, around the spring equinox, with a crowd gathered below; the photographer’s caption says it shows the serpent on the pyramid’s side.",
+    "creator": "Bmamlin",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_Temple_of_Kukulcan_Serpent.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Chichen_Itza_Temple_of_Kukulcan_Serpent.JPG",
+    "license": "Public domain (released by the author)",
+    "credit": "Bmamlin, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 4000 × 3000 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "8ebed0a58c67c39788e65ad6b9a9443dcf1f38373d26990d3d64922bf2113205",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 752980
+  },
+  "drawing": {
+    "file": "MD000365-drawing.svg",
+    "description": "A nine-tiered pyramid with a stair up its face and a zigzag of light down the stair’s edge to a snake’s head at the foot, under a small sun."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 104H188" stroke-width="1"/>
+    <path d="M136 104V78h4v-4h4v4h4v-4h4v4h4v-4h4v4h4v-4h4v4h4v-4h4v4h4v26"/>
+    <path d="M154 104v-12a6 6 0 0 1 12 0v12M160 86v18" stroke-width="1.2"/>
+    <path d="M146 74a10 10 0 0 1 20 0M154 64v-4h4v4" stroke-width="1.2"/>
+    <path d="M174 74V48h6v26M172 48h10v-7h-2v2h-2v-2h-2v2h-2v-2h-2z" stroke-width="1.2"/>
+    <circle cx="96" cy="84" r="2.4"/>
+    <path d="M96 87v9M96 90l-4 3M96 90l3 3M96 96l-3 8M96 96l3 8" stroke-width="1.2"/>
+    <path d="M108 106h3M120 106h3M132 106h3" stroke-width="1"/>
+    <path d="M18 104L42 50Q44 46 46 50L70 104"/>
+    <path d="M26 86h36M31 75h26M36 64h16M40 55h8" stroke-width="1"/>
+    <circle cx="44" cy="30" r="1.2" fill="currentColor"/>
+    <circle cx="60" cy="22" r="1" fill="currentColor"/>
+    <circle cx="30" cy="20" r="1" fill="currentColor"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">EXILE</text>
+</svg>

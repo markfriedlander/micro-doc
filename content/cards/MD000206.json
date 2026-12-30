@@ -1,0 +1,174 @@
+{
+  "id": "MD000206",
+  "subject": {
+    "title": "The Starry Night — Vincent van Gogh",
+    "canon_ref": "canon.txt:780"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "1889",
+    "kind": "painted",
+    "start": 1889,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A window and a world",
+  "turn": "Later that year, he wrote that his stars were too big.",
+  "body": "Before sunrise in Saint-Rémy, Vincent van Gogh saw the morning star from his window and wrote to Theo that it “looked very big.” In *The Starry Night*, he brings the cypress closer and adds a village he couldn’t see from there. The painting lets a remembered view keep changing.",
+  "story": [
+    {
+      "label": "By day",
+      "text": "The window had bars. Van Gogh had chosen to enter the asylum at Saint-Rémy that May, seeking relief from his illness, and he wouldn’t have been allowed out at night.\n\nSo in mid-June he painted the night by day, over several sessions, borrowing hills from one of his own pictures. That week the real moon was more than half full. He made it a crescent."
+    },
+    {
+      "label": "Too big",
+      "text": "In October his brother Theo wrote uneasily about “the village in the moonlight.” The search for style, he thought, hurt “the true sentiment of things.”\n\nIn November Vincent told the painter Émile Bernard, “once again I’m allowing myself to do stars too big.” He didn’t name the picture. He called it a “new setback” and said he’d had enough of that."
+    }
+  ],
+  "closing": "Look from the steady village to the restless sky. Are the stars too big?",
+  "related": [
+    {
+      "id": "MD000120",
+      "why": "Another famous sky with a verdict attached: this one is pencilled in the red."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-art",
+      "name": "Modern Art"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Richard Thomson’s short book on the painting (MoMA, free PDF)",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "The letter to Bernard, November 1889, in French and English (Van Gogh Museum)",
+      "url": "https://vangoghletters.org/en/let822"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Vincent van Gogh. The Starry Night. Saint Rémy, June 1889",
+      "publisher": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/works/79802?locale=en",
+      "accessed": "2026-12-29",
+      "supports": "Body: the village and the cypress"
+    },
+    {
+      "title": "Vincent van Gogh to Theo van Gogh: c. 2 June 1889",
+      "publisher": "WebExhibits",
+      "url": "https://www.webexhibits.org/vangogh/letter/20/593.htm?qp=impressionist",
+      "accessed": "2026-12-29",
+      "supports": "Body: the morning star"
+    },
+    {
+      "title": "Richard Thomson, Vincent van Gogh: The Starry Night (2008)",
+      "publisher": "Museum of Modern Art (book, PDF)",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf",
+      "accessed": "2026-12-29",
+      "supports": "By day: the barred window; not allowed out at night"
+    },
+    {
+      "title": "Richard Thomson, Vincent van Gogh: The Starry Night (2008)",
+      "publisher": "Museum of Modern Art (book, PDF)",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf",
+      "accessed": "2026-12-29",
+      "supports": "By day: he entered in May, by choice"
+    },
+    {
+      "title": "Vincent van Gogh. The Starry Night. Saint Rémy, June 1889",
+      "publisher": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/works/79802?locale=en",
+      "accessed": "2026-12-29",
+      "supports": "By day: seeking relief from his illness"
+    },
+    {
+      "title": "Vincent van Gogh. The Starry Night. Saint Rémy, June 1889",
+      "publisher": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/works/79802?locale=en",
+      "accessed": "2026-12-29",
+      "supports": "By day: painted in daytime, over several sessions, in mid-June"
+    },
+    {
+      "title": "Richard Thomson, Vincent van Gogh: The Starry Night (2008)",
+      "publisher": "Museum of Modern Art (book, PDF)",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf",
+      "accessed": "2026-12-29",
+      "supports": "By day: the hills come from his own picture"
+    },
+    {
+      "title": "Richard Thomson, Vincent van Gogh: The Starry Night (2008)",
+      "publisher": "Museum of Modern Art (book, PDF)",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf",
+      "accessed": "2026-12-29",
+      "supports": "By day: the real moon that week, and his crescent"
+    },
+    {
+      "title": "Theo van Gogh to Vincent van Gogh, October 1889",
+      "publisher": "WebExhibits",
+      "url": "https://www.webexhibits.org/vangogh/letter/20/T19.htm",
+      "accessed": "2026-12-29",
+      "supports": "Too big: Theo’s doubt"
+    },
+    {
+      "title": "Richard Thomson, Vincent van Gogh: The Starry Night (2008)",
+      "publisher": "Museum of Modern Art (book, PDF)",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Too big: Theo’s doubt was about The Starry Night, in October"
+    },
+    {
+      "title": "Richard Thomson, Vincent van Gogh: The Starry Night (2008)",
+      "publisher": "Museum of Modern Art (book, PDF)",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Too big: the letter to Bernard, in the wording the Van Gogh Museum’s edition also gives (letter 822)"
+    },
+    {
+      "title": "Richard Thomson, Vincent van Gogh: The Starry Night (2008)",
+      "publisher": "Museum of Modern Art (book, PDF)",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Too big: the date of the letter, and its bearing on The Starry Night"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000206.jpg",
+    "render": "original",
+    "description": "The Starry Night, Vincent van Gogh, Museum of Modern Art.",
+    "creator": "Vincent van Gogh",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/3840px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "license": "Public Domain Mark 1.0 on Wikimedia Commons",
+    "credit": "Vincent van Gogh, The Starry Night, MoMA",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to 2000 pixels on the long edge; no crop.",
+    "restrictions": null,
+    "sha256": "254e49100c93785d66900557f58dbd0c4913534c99d70e368ff78d085fe756bc",
+    "bytes": 1694160,
+    "width": 2000,
+    "height": 1584
+  },
+  "drawing": {
+    "file": "MD000206-drawing.svg",
+    "description": "A window frames one bright star before sunrise."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

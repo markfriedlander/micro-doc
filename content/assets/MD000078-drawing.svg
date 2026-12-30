@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 40V26H160V40"/>
+    <path d="M84 30h32v8h-32z" stroke-width="1"/>
+    <circle cx="90" cy="46" r="2.6" fill="currentColor" stroke="none"/>
+    <circle cx="104" cy="46" r="2.6" fill="currentColor" stroke="none"/>
+    <g transform="translate(56 74) rotate(-35)"><path d="M-6 0h12v9h-12z"/><path d="M-3 0l-2-5h10l-2 5"/></g>
+    <g transform="translate(100 74) rotate(0)"><path d="M-6 0h12v9h-12z"/><path d="M-3 0l-2-5h10l-2 5"/></g>
+    <g transform="translate(144 74) rotate(35)"><path d="M-6 0h12v9h-12z"/><path d="M-3 0l-2-5h10l-2 5"/></g>
+    <path d="M60 66L94 50M100 66V52M140 66L106 50" stroke-width="0.8" stroke-dasharray="2 2.5"/>
+    <path d="M43 96a3 3 0 0 1 6 0M55 96a3 3 0 0 1 6 0M67 96a3 3 0 0 1 6 0M79 96a3 3 0 0 1 6 0M91 96a3 3 0 0 1 6 0M103 96a3 3 0 0 1 6 0M115 96a3 3 0 0 1 6 0M127 96a3 3 0 0 1 6 0M139 96a3 3 0 0 1 6 0M151 96a3 3 0 0 1 6 0M49 104a3 3 0 0 1 6 0M61 104a3 3 0 0 1 6 0M73 104a3 3 0 0 1 6 0M85 104a3 3 0 0 1 6 0M97 104a3 3 0 0 1 6 0M109 104a3 3 0 0 1 6 0M121 104a3 3 0 0 1 6 0M133 104a3 3 0 0 1 6 0M145 104a3 3 0 0 1 6 0" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">THREE CAMERAS</text>
+</svg>

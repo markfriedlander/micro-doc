@@ -1,0 +1,198 @@
+{
+  "id": "MD000093",
+  "subject": {
+    "title": "Dickens – A Tale of Two Cities",
+    "canon_ref": "canon.txt:401"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1859",
+    "kind": "published",
+    "start": 1859,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "An age arguing with itself",
+  "turn": "Whose age, though? Read to the end of the sentence.",
+  "body": "Charles Dickens opens *A Tale of Two Cities* by calling its age the best and the worst at once. The opposites keep coming, from wisdom and foolishness to hope and despair. They prepare us for his story of the French Revolution.",
+  "story": [
+    {
+      "label": "Whose age?",
+      "text": "The story opens in 1775. Everyone is bound straight for Heaven, says Dickens, or straight for “the other way.”\n\nThen the sentence swerves. The period was “so far like the present period,” he writes, that some of its “noisiest authorities” insisted on describing it “in the superlative degree of comparison only.”\n\nThe present period was 1859. The noise was coming from his own day too."
+    },
+    {
+      "label": "The rapping",
+      "text": "Soon he offers an example. In 1762 a ghost was said to haunt a house in Cock Lane, London, rapping out messages. It was a fraud. Last year’s spirits, says Dickens, rapped too: “supernaturally deficient in originality.”\n\nHe had already mocked them in his magazine. The morning after Christmas, a spirit beats on the writer’s forehead. What do they call you? he asks.\n\n“Port!”"
+    }
+  ],
+  "closing": "Read the first sentence aloud, all the way to its last word: “only.”",
+  "constellations": [
+    {
+      "id": "age-of-revolutions",
+      "name": "The Age of Revolutions"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "“Well-Authenticated Rappings,” Dickens’s comic ghost report, 1858 (“Port!” is on the next page)",
+      "url": "https://www.djo.org.uk/household-words/volume-xvii/page-217.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Notes on Issue 1: Glossary (A Tale of Two Cities)",
+      "publisher": "Discovering Dickens, Stanford University",
+      "url": "https://dickens.stanford.edu/dickens/archive/tale/issue1_gloss.html",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the opposites prepare us for the French Revolution"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "publisher": "Project Gutenberg",
+      "url": "https://web.archive.org/web/2024/https://www.gutenberg.org/files/98/98-h/98-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Cover: best and worst, wisdom and foolishness"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "publisher": "Project Gutenberg",
+      "url": "https://web.archive.org/web/2024/https://www.gutenberg.org/files/98/98-h/98-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Cover: hope and despair"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "publisher": "Project Gutenberg",
+      "url": "https://web.archive.org/web/2024/https://www.gutenberg.org/files/98/98-h/98-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose age?: heaven or the other way"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "publisher": "Project Gutenberg",
+      "url": "https://web.archive.org/web/2024/https://www.gutenberg.org/files/98/98-h/98-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Whose age?: the end of the sentence"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "publisher": "Project Gutenberg",
+      "url": "https://web.archive.org/web/2024/https://www.gutenberg.org/files/98/98-h/98-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Whose age?: the story opens in 1775"
+    },
+    {
+      "title": "Notes on Issue 1: Glossary (A Tale of Two Cities)",
+      "publisher": "Discovering Dickens, Stanford University",
+      "url": "https://dickens.stanford.edu/dickens/archive/tale/issue1_gloss.html",
+      "accessed": "2026-12-27",
+      "supports": "Whose age?: the present period is 1859"
+    },
+    {
+      "title": "All the Year Round",
+      "publisher": "Dickens Journals Online, University of Buckingham",
+      "url": "https://www.djo.org.uk/all-the-year-round.html",
+      "accessed": "2026-12-27",
+      "supports": "Date: serialised in 1859 in Dickens's own journal"
+    },
+    {
+      "title": "Notes on Issue 1: Glossary (A Tale of Two Cities)",
+      "publisher": "Discovering Dickens, Stanford University",
+      "url": "https://dickens.stanford.edu/dickens/archive/tale/issue1_gloss.html",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: the Cock Lane ghost, 1762, London"
+    },
+    {
+      "title": "Notes on Issue 1: Glossary (A Tale of Two Cities)",
+      "publisher": "Discovering Dickens, Stanford University",
+      "url": "https://dickens.stanford.edu/dickens/archive/tale/issue1_gloss.html",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: exposed as a fraud"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "publisher": "Project Gutenberg",
+      "url": "https://web.archive.org/web/2024/https://www.gutenberg.org/files/98/98-h/98-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: the ghost and the modern spirits compared"
+    },
+    {
+      "title": "Well-Authenticated Rappings",
+      "publisher": "Dickens Journals Online, University of Buckingham",
+      "url": "https://www.djo.org.uk/indexes/articles/well-authenticated-rappings.html",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: Dickens wrote the piece mocking spiritualism, printed 20 February 1858"
+    },
+    {
+      "title": "Notes on Issue 1: Glossary (A Tale of Two Cities)",
+      "publisher": "Discovering Dickens, Stanford University",
+      "url": "https://dickens.stanford.edu/dickens/archive/tale/issue1_gloss.html",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: Dickens's own article in his magazine, February 1858"
+    },
+    {
+      "title": "Household Words, Volume XVII, page 217",
+      "publisher": "Dickens Journals Online, University of Buckingham",
+      "url": "https://www.djo.org.uk/household-words/volume-xvii/page-217.html",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: beats on the forehead"
+    },
+    {
+      "title": "Household Words, Volume XVII, page 217",
+      "publisher": "Dickens Journals Online, University of Buckingham",
+      "url": "https://www.djo.org.uk/household-words/volume-xvii/page-217.html",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: the morning after Christmas"
+    },
+    {
+      "title": "Household Words, Volume XVII, page 218",
+      "publisher": "Dickens Journals Online, University of Buckingham",
+      "url": "https://www.djo.org.uk/household-words/volume-xvii/page-218.html",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: asked what it is called"
+    },
+    {
+      "title": "Household Words, Volume XVII, page 218",
+      "publisher": "Dickens Journals Online, University of Buckingham",
+      "url": "https://www.djo.org.uk/household-words/volume-xvii/page-218.html",
+      "accessed": "2026-12-27",
+      "supports": "The rapping: the spirit is Port"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000093.jpg",
+    "render": "original",
+    "description": "Charles Dickens : A Tale of Two Cities . With Illustrations by H. K. Browne. London: Chapman and Hall, 1859. First edition",
+    "creator": "Hablot Knight Browne (Phiz). Photographer: Heritage Auctions, Inc. Dallas, Texas",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Charles_Dickens-_A_Tale_of_Two_Cities-With_Illustrations_by_H_K_Browne,_1859.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Charles_Dickens-_A_Tale_of_Two_Cities-With_Illustrations_by_H_K_Browne%2C_1859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "credit": "Hablot Knight Browne (Phiz). Photographer: Heritage Auctions, Inc. Dallas, Texas / Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Wikimedia 2000 px rendition of the 2699x2330 original; no crop",
+    "restrictions": null,
+    "sha256": "441e6a74b0396e119c72ccbb045d209d277c41a228618eaffdf6e8bd5b21f836",
+    "bytes": 800425,
+    "width": 2000,
+    "height": 1726
+  },
+  "drawing": {
+    "file": "MD000093-drawing.svg",
+    "description": "A perfectly level balance with a sun in one pan and a crescent moon in the other, the opposites weighing exactly the same."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

@@ -1,0 +1,232 @@
+{
+  "id": "MD000058",
+  "subject": {
+    "title": "Albert Einstein – Special Relativity",
+    "canon_ref": "canon.txt:208"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1905",
+    "kind": "published",
+    "start": 1905,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A longer path between ticks",
+  "turn": "To test it, two scientists bought their clocks plane tickets.",
+  "body": "In Albert Einstein’s special relativity, published in 1905, a moving clock runs slow. Picture a clock that ticks as light bounces between two mirrors. Watch it pass and the light traces a longer, slanted path. Light’s speed stays the same, so from your viewpoint each tick takes longer.",
+  "story": [
+    {
+      "label": "Four seats",
+      "text": "October 1971, Pan American Flight 106 to London. The physicist Joseph Hafele and the astronomer Richard Keating have four seats in tourist class: two for themselves, two for their equipment. With them go four atomic clocks.\n\nThe plan is to take them around the world twice, once each way, then compare them with clocks that stayed home in Washington. Most of the $8,000 budget goes on airline tickets."
+    },
+    {
+      "label": "East and west",
+      "text": "Why both ways? Because the clocks left in Washington are moving too: the turning Earth carries them east. Fly east and you outrun them, so the traveling clocks should lose time. Fly west, against the turn, and they should gain.\n\nHeight counts as well. In Einstein’s later theory, general relativity, clocks tick faster where gravity is weaker, so flying high speeds them up a little."
+    },
+    {
+      "label": "Home again",
+      "text": "With both effects added, theory says the clocks should lose about 40 billionths of a second going east, give or take 23, and gain about 275 going west. They come home having lost 59 and gained 273.\n\nGPS satellites live with the same two effects. Each day, speed sets their clocks back 7 millionths of a second and height pushes them 45 ahead. The system has to correct for both."
+    }
+  ],
+  "closing": "To someone speeding past you, your clock is the slow one.",
+  "related": [
+    {
+      "id": "MD810208",
+      "why": "Next, gravity: a galaxy cluster massive enough to bend light"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The flight, as Time reported it in October 1971",
+      "url": "https://content.time.com/time/magazine/article/0,9171,910115,00.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "From light clocks to time dilation",
+      "publisher": "Einstein-Online, Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover: the light’s longer path"
+    },
+    {
+      "title": "From light clocks to time dilation",
+      "publisher": "Einstein-Online, Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a clock of light and two mirrors"
+    },
+    {
+      "title": "From light clocks to time dilation",
+      "publisher": "Einstein-Online, Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the speed of light stays the same"
+    },
+    {
+      "title": "From light clocks to time dilation",
+      "publisher": "Einstein-Online, Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: each tick of the moving clock takes longer"
+    },
+    {
+      "title": "From light clocks to time dilation",
+      "publisher": "Einstein-Online, Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/",
+      "accessed": "2026-12-27",
+      "supports": "Closing: the effect works both ways"
+    },
+    {
+      "title": "Putting Einstein to the Test",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+      "accessed": "2026-12-27",
+      "supports": "Cover: published in 1905"
+    },
+    {
+      "title": "Putting Einstein to the Test",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+      "accessed": "2026-12-27",
+      "supports": "East and west: clocks tick faster where gravity is weaker"
+    },
+    {
+      "title": "Putting Einstein to the Test",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+      "accessed": "2026-12-27",
+      "supports": "Home again: speed sets GPS clocks back 7 microseconds a day"
+    },
+    {
+      "title": "Putting Einstein to the Test",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+      "accessed": "2026-12-27",
+      "supports": "Home again: weaker gravity puts them 45 microseconds ahead"
+    },
+    {
+      "title": "Putting Einstein to the Test",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+      "accessed": "2026-12-27",
+      "supports": "Home again: the system has to correct for relativity"
+    },
+    {
+      "title": "Science: A Question of Time",
+      "publisher": "Time, 18 October 1971",
+      "url": "https://content.time.com/time/magazine/article/0,9171,910115,00.html",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Four seats: the flight"
+    },
+    {
+      "title": "Science: A Question of Time",
+      "publisher": "Time, 18 October 1971",
+      "url": "https://content.time.com/time/magazine/article/0,9171,910115,00.html",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Four seats: two seats for the men, two for the gear"
+    },
+    {
+      "title": "Science: A Question of Time",
+      "publisher": "Time, 18 October 1971",
+      "url": "https://content.time.com/time/magazine/article/0,9171,910115,00.html",
+      "accessed": "2026-12-27",
+      "supports": "East and west: flying east outruns the clock on the ground"
+    },
+    {
+      "title": "Science: A Question of Time",
+      "publisher": "Time, 18 October 1971",
+      "url": "https://content.time.com/time/magazine/article/0,9171,910115,00.html",
+      "accessed": "2026-12-27",
+      "supports": "East and west: flying west works against the Earth’s turn"
+    },
+    {
+      "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment",
+      "publisher": "U.S. Naval Observatory, via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/407785",
+      "accessed": "2026-12-27",
+      "supports": "Four seats: four clocks, around the world twice, compared with clocks that stayed behind"
+    },
+    {
+      "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment",
+      "publisher": "U.S. Naval Observatory, via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/407785",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Four seats: most of $8,000 went on tickets, the clocks’ included"
+    },
+    {
+      "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment",
+      "publisher": "U.S. Naval Observatory, via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/407785",
+      "accessed": "2026-12-27",
+      "supports": "Four seats: October 1971"
+    },
+    {
+      "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment",
+      "publisher": "U.S. Naval Observatory, via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/407785",
+      "accessed": "2026-12-27",
+      "supports": "East and west: higher clocks run faster"
+    },
+    {
+      "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment",
+      "publisher": "U.S. Naval Observatory, via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/407785",
+      "accessed": "2026-12-27",
+      "supports": "Home again: the predictions"
+    },
+    {
+      "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment",
+      "publisher": "U.S. Naval Observatory, via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/407785",
+      "accessed": "2026-12-27",
+      "supports": "Home again: the results"
+    },
+    {
+      "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment",
+      "publisher": "U.S. Naval Observatory, via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/407785",
+      "accessed": "2026-12-27",
+      "supports": "Home again: GPS lives with both effects"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "render": "template",
+    "description": "Schematic of a light clock. At rest, light runs straight up between two mirrors; in a clock moving to the right, it traces a longer, slanted path up and down.",
+    "creator": "MicroDoc",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original MicroDoc artwork",
+    "credit": "MicroDoc",
+    "accessed": null,
+    "modifications": null,
+    "restrictions": null,
+    "file": "MD000058.svg",
+    "sha256": "0c723aa95f1a73a814a0f000888dc987b920b507d57255ff08f7cb629bc40c78",
+    "bytes": 904,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

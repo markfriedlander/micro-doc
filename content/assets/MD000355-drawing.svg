@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 116H54V96H84V76H114V56H144V36H174"/>
+    <path d="M36 110l3-4 3 4 3-4 3 4" stroke-width="1"/>
+    <path d="M66 90l3-4 3 4 3-4 3 4" stroke-width="1"/>
+    <path d="M96 70l3-4 3 4 3-4 3 4" stroke-width="1"/>
+    <path d="M126 50l3-4 3 4 3-4 3 4" stroke-width="1"/>
+    <circle cx="160" cy="16" r="2.5"/>
+    <path d="M160 19v9M160 28l-3 7M160 28l4 7M160 22l-4 4M160 22l5 2" stroke-width="1"/>
+    <path d="M24 122H174" stroke-width="1" stroke-dasharray="2 4"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STEP FIRST, FEAR TOO</text>
+</svg>

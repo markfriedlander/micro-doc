@@ -1,0 +1,168 @@
+{
+  "id": "MD000168",
+  "subject": {
+    "title": "Roman Roads & Aqueducts",
+    "canon_ref": "canon.txt:1204"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": null,
+  "format": 2,
+  "headline": "The patient slope",
+  "turn": "Elsewhere, two crews tunneled from opposite sides. They missed.",
+  "body": "The Pont du Gard is the conspicuous part of a Roman aqueduct some fifty kilometers long. Across that distance, the water’s route lost only about twelve meters in height. Gravity did the work, provided the builders could keep the channel descending by just enough as the land rose and fell.",
+  "story": [
+    {
+      "label": "Off the line",
+      "text": "Saldae, now Bejaïa in Algeria, in the early 150s CE. The engineer Nonius Datus, who had planned its aqueduct years before, is called back. On the way, bandits strip and wound him.\n\nAt the mountain, he wrote, they were crying over the tunnel. Two crews, meant to meet in the middle, had together dug farther than the mountain was wide. Each had veered to its own right.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000168-b1.svg",
+        "description": "A schematic plan, not a map: a mountain seen from above, a dotted straight line staked across it, and two tunnels entering from opposite sides, each bending to its own right and passing the other without meeting."
+      }
+    },
+    {
+      "label": "Three faces",
+      "text": "Datus gave each group its share of the digging, he wrote, and set marines to compete with auxiliary troops. The tunnels met. The water flowed.\n\nWe know because the tale was cut into a six-sided stone, under three carved women: Endurance, Courage and Hope. The historian Serafina Cuomo pictures the moment before water finally rushes through. Hope, she suggests, may be “the quintessential virtue of an engineer.”"
+    }
+  ],
+  "closing": "Imagine holding a gentle slope across an entire landscape.",
+  "related": [
+    {
+      "id": "MD000232",
+      "why": "Steering water by gradient: Roman aqueducts and Mesopotamian canals"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Fixing the aqueduct from hell (JSTOR Daily)",
+      "url": "https://daily.jstor.org/fixing-the-aqueduct-from-hell/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Fixing the Aqueduct from Hell, by Caroline Wazer",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/fixing-the-aqueduct-from-hell/",
+      "accessed": "2026-12-28",
+      "supports": "Off the line: Saldae is modern Bejaïa; Datus drafted the plans around 137"
+    },
+    {
+      "title": "The Pont du Gard (press kit)",
+      "publisher": "Site du Pont du Gard",
+      "url": "https://pontdugard.fr/sites/default/files/2025-06/Dossier%20de%20Presse%20Pont%20du%20Gard%20GB.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body: fifty kilometers, gravity-fed"
+    },
+    {
+      "title": "The Pont du Gard (press kit)",
+      "publisher": "Site du Pont du Gard",
+      "url": "https://pontdugard.fr/sites/default/files/2025-06/Dossier%20de%20Presse%20Pont%20du%20Gard%20GB.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Headline and body: a drop of about twelve meters over the whole route"
+    },
+    {
+      "title": "Fixing the Aqueduct from Hell, by Caroline Wazer",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/fixing-the-aqueduct-from-hell/",
+      "accessed": "2026-12-28",
+      "supports": "Off the line: called back in the early 150s"
+    },
+    {
+      "title": "ILS 5795 (Nonius Datus): Latin text, with Nicholas Horsfall’s translation",
+      "publisher": "Luca Graverini, University of Siena",
+      "url": "https://www.graverini.net/varia/popular-latin-literature/ils-5795-nonius-datus/",
+      "accessed": "2026-12-28",
+      "supports": "Off the line: the bandits"
+    },
+    {
+      "title": "Fixing the Aqueduct from Hell, by Caroline Wazer",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/fixing-the-aqueduct-from-hell/",
+      "accessed": "2026-12-28",
+      "supports": "Turn and Off the line: two crews, from each end, to meet in the middle"
+    },
+    {
+      "title": "ILS 5795 (Nonius Datus): Latin text, with Nicholas Horsfall’s translation",
+      "publisher": "Luca Graverini, University of Siena",
+      "url": "https://www.graverini.net/varia/popular-latin-literature/ils-5795-nonius-datus/",
+      "accessed": "2026-12-28",
+      "supports": "Off the line: crying over the tunnel; dug farther than the mountain is wide"
+    },
+    {
+      "title": "ILS 5795 (Nonius Datus): Latin text, with Nicholas Horsfall’s translation",
+      "publisher": "Luca Graverini, University of Siena",
+      "url": "https://www.graverini.net/varia/popular-latin-literature/ils-5795-nonius-datus/",
+      "accessed": "2026-12-28",
+      "supports": "Off the line and its drawing: each end turned to its own right; the line staked over the mountain"
+    },
+    {
+      "title": "How were aqueducts constructed?",
+      "publisher": "James Coverley",
+      "url": "https://jamescoverley.substack.com/p/how-were-aqueducts-constructed",
+      "accessed": "2026-12-28",
+      "supports": "Three faces: shares of digging, the competition, the tunnels meeting, the water (the inscription in translation)"
+    },
+    {
+      "title": "A Roman Engineer’s Tales, by Serafina Cuomo (notes)",
+      "publisher": "The Journal of Roman Studies, Cambridge",
+      "url": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/roman-engineers-tales/858289F1FEE803216E63CF01112A403E",
+      "accessed": "2026-12-28",
+      "supports": "Three faces: competition as an ancient way to drive the work"
+    },
+    {
+      "title": "Fixing the Aqueduct from Hell, by Caroline Wazer",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/fixing-the-aqueduct-from-hell/",
+      "accessed": "2026-12-28",
+      "supports": "Three faces: a six-sided stone with narratives and letters"
+    },
+    {
+      "title": "Fixing the Aqueduct from Hell, by Caroline Wazer",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/fixing-the-aqueduct-from-hell/",
+      "accessed": "2026-12-28",
+      "supports": "Three faces: the three women"
+    },
+    {
+      "title": "Fixing the Aqueduct from Hell, by Caroline Wazer",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/fixing-the-aqueduct-from-hell/",
+      "accessed": "2026-12-28",
+      "supports": "Three faces: Cuomo on hope"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000168.jpg",
+    "render": "original",
+    "description": "View along the water channel at the top of the Pont du Gard aqueduct bridge",
+    "creator": "Jacques Le Letty",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_aqueduc.jpg",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pont_du_Gard_aqueduc.jpg/3840px-Pont_du_Gard_aqueduc.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Jacques Le Letty / Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop. Wikimedia Commons display rendition, used after the original returned HTTP 429.",
+    "restrictions": "Attribution and share-alike apply to redistribution.",
+    "sha256": "0439767647333a7a97b42f16ba1af992be108ce2de93db77316dccae6972bb8f",
+    "bytes": 973355,
+    "width": 2000,
+    "height": 1500
+  },
+  "drawing": {
+    "file": "MD000168-drawing.svg",
+    "description": "A three-tier arched bridge across a valley carrying a channel that runs the width of the landscape, dropping only a hair below a dotted level line."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

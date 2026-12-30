@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 70l4-9 3 14 3-19 4 22 2-11 4 8 3-17 3 20 4-12 2 6 4-9 3 11 3-6 4 2"/>
+    <path d="M78 44h44v52H78z"/>
+    <path d="M88 52v36M100 52v36M112 52v36" stroke-width="1"/>
+    <path d="M84.5 66h7M96.5 74h7M108.5 60h7" stroke-width="2"/>
+    <path d="M128 70c7-12 14-12 21 0s14 12 21 0 14-12 21 0"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">POLISHED</text>
+</svg>

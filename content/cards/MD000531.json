@@ -1,0 +1,224 @@
+{
+  "id": "MD000531",
+  "subject": {
+    "title": "Cappadocia Rock Sites — Türkiye",
+    "canon_ref": "canon.txt:907"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "peak 9th–11th c.",
+    "kind": "built",
+    "start": 800,
+    "end": 1099,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "Here a church can lose its columns and keep its dome.",
+  "turn": "Then why did anyone carve them?",
+  "body": "In Cappadocia, in central Türkiye, Byzantine Christians carved churches out of soft volcanic rock, shaping domes, vaults and columns as they dug. The columns are imitations; rock does the holding. Where columns have worn away, stumps hang like stalactites. The domes are still up.",
+  "story": [
+    {
+      "label": "Taking away",
+      "text": "Volcanoes covered this plateau in ash, which became tuff, a stone soft enough to carve. UNESCO describes architecture here as made “by the removal of material rather than by putting it together.”\n\nAt least a thousand rock-cut churches and chapels survive. They borrow the forms of masonry ones, down to domes on columns. Now and then the outlines of stone blocks are even painted onto the rock.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000531-b1.svg",
+        "description": "A schematic cut through a rock-cut church: a dome between two vaults inside solid rock. Both columns have worn through, leaving stumps hanging from the ceiling and broken feet on the floor. Labelled STILL STANDING."
+      }
+    },
+    {
+      "label": "Saying church",
+      "text": "The architectural historian Robert Ousterhout argued that these borrowed forms were there to be read. Carved from the rock, a column need not carry anything to say “church.” Details were often exaggerated, one reviewer notes, as if to declare: “This is architecture.”\n\nHugh Jeffery, a scholar who toured them with him, sees play, too. Domes swell from flat ceilings. In one hall, carved columns pretend to brace a steep vault."
+    }
+  ],
+  "closing": "If a column holds up nothing but the idea of a church, is it still doing its job?",
+  "related": [
+    {
+      "id": "MD000273",
+      "why": "Another place made by cutting into rock rather than building up from it."
+    },
+    {
+      "id": "MD000125",
+      "why": "A Byzantine dome that had to be held up, and was made to look as if it hangs."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery (ANAMED)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/"
+    },
+    {
+      "kind": "read",
+      "title": "Göreme and the Rock Sites of Cappadocia (UNESCO)",
+      "url": "https://whc.unesco.org/en/list/357/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery",
+      "publisher": "ANAMED, Koç University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/",
+      "accessed": "2026-12-21",
+      "supports": "Saying church: Jeffery took part in Ousterhout’s tour of the churches"
+    },
+    {
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery",
+      "publisher": "ANAMED, Koç University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/",
+      "accessed": "2026-12-21",
+      "supports": "Saying church: Jeffery took Ousterhout’s course on the churches; games"
+    },
+    {
+      "title": "Göreme National Park and the Rock Sites of Cappadocia",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/357/",
+      "accessed": "2026-12-21",
+      "supports": "Taking away: architecture by removal"
+    },
+    {
+      "title": "Göreme National Park and the Rock Sites of Cappadocia",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/357/",
+      "accessed": "2026-12-21",
+      "supports": "Body: central Anatolia, volcanic landscape"
+    },
+    {
+      "title": "Göreme National Park and the Rock Sites of Cappadocia",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/357/",
+      "accessed": "2026-12-21",
+      "supports": "Body: rock-hewn sanctuaries, Byzantine"
+    },
+    {
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery",
+      "publisher": "ANAMED, Koç University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/",
+      "accessed": "2026-12-21",
+      "supports": "Taking away: ash covered the plateau"
+    },
+    {
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery",
+      "publisher": "ANAMED, Koç University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/",
+      "accessed": "2026-12-21",
+      "supports": "Body and Taking away: tuff is soft and easy to carve"
+    },
+    {
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery",
+      "publisher": "ANAMED, Koç University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/",
+      "accessed": "2026-12-21",
+      "supports": "Date: the ninth to eleventh centuries were the height of it"
+    },
+    {
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery",
+      "publisher": "ANAMED, Koç University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/",
+      "accessed": "2026-12-21",
+      "supports": "Taking away: copies of masonry; painted block outlines"
+    },
+    {
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery",
+      "publisher": "ANAMED, Koç University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/",
+      "accessed": "2026-12-21",
+      "supports": "Headline, body and the drawing: columns lost to erosion, domes still up"
+    },
+    {
+      "title": "Structural Games in Cappadocian Architecture, by Hugh Jeffery",
+      "publisher": "ANAMED, Koç University (Internet Archive copy)",
+      "url": "https://web.archive.org/web/20240724/https://anamed.ku.edu.tr/structural-games-in-cappadocian-architecture/",
+      "accessed": "2026-12-21",
+      "supports": "Saying church: the hall near the Direkli Kilise"
+    },
+    {
+      "title": "Review of Robert G. Ousterhout, Visualizing Community",
+      "publisher": "Bryn Mawr Classical Review (2017)",
+      "url": "https://bmcr.brynmawr.edu/?p=35487",
+      "accessed": "2026-12-21",
+      "supports": "Headline and Saying church: freed from gravity"
+    },
+    {
+      "title": "Review of Robert G. Ousterhout, Visualizing Community",
+      "publisher": "Bryn Mawr Classical Review (2017)",
+      "url": "https://bmcr.brynmawr.edu/?p=35487",
+      "accessed": "2026-12-21",
+      "supports": "Saying church: domes from flat ceilings"
+    },
+    {
+      "title": "Review of Robert G. Ousterhout, Visualizing Community",
+      "publisher": "Bryn Mawr Classical Review (2017)",
+      "url": "https://bmcr.brynmawr.edu/?p=35487",
+      "accessed": "2026-12-21",
+      "supports": "Saying church: Ousterhout on signification"
+    },
+    {
+      "title": "Review of Robert G. Ousterhout, Visualizing Community",
+      "publisher": "Bryn Mawr Classical Review (2017)",
+      "url": "https://bmcr.brynmawr.edu/?p=35487",
+      "accessed": "2026-12-21",
+      "supports": "Saying church and closing: the forms signify church"
+    },
+    {
+      "title": "Visualizing Community, by Robert Ousterhout (Dumbarton Oaks)",
+      "publisher": "Cornucopia (book description and review)",
+      "url": "https://www.cornucopia.net/store/books/visualizing-community/",
+      "accessed": "2026-12-21",
+      "supports": "Taking away: at least a thousand churches or chapels"
+    },
+    {
+      "title": "Visualizing Community, by Robert Ousterhout (Dumbarton Oaks)",
+      "publisher": "Cornucopia (book description and review)",
+      "url": "https://www.cornucopia.net/store/books/visualizing-community/",
+      "accessed": "2026-12-21",
+      "supports": "Saying church: exaggerated detail"
+    },
+    {
+      "title": "Monasteries?",
+      "publisher": "Biblical Archaeology Society Library",
+      "url": "https://library.biblicalarchaeology.org/article/monasteries/",
+      "accessed": "2026-12-21",
+      "supports": "Body: in rock-cut churches, columns support domes only figuratively"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000531.jpg",
+    "render": "original",
+    "description": "Looking up at a pale rock face at Karanlık Kilise, the Dark Church, in Göreme: rows of shallow blind arches cut into the stone, and above them a painted vault standing open to the sky.",
+    "creator": "Josep Renalias (Lohen11)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Karanl%C4%B1k_Kilise_-_Antiga_nau.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Karanl%C4%B1k_Kilise_-_Antiga_nau.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Josep Renalias (Lohen11), CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "Downscaled from 3024 × 4032 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required if redistributed",
+    "sha256": "330814976231cfff1e9c9bb6c81761e5daad8e667c8798fd092a81a9713f7b07",
+    "bytes": 1086801,
+    "width": 1500,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000531-drawing.svg",
+    "description": "A pointed cone of rock, cut away to show a small church hollowed inside it: a dome between two side vaults, resting on slim columns, with solid rock all around. Labelled CARVED FROM INSIDE."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "format": 2,
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

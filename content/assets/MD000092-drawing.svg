@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 100H180" stroke-width="1"/>
+    <circle cx="80" cy="52" r="4.5"/>
+    <path d="M84 56Q90 64 92 78L84 99M92 78L102 98"/>
+    <path d="M85 62L76 68L70 64"/>
+    <path d="M60 62l5-3 5 3v-8l-5-3-5 3zM65 59v-8" stroke-width="1.2"/>
+    <path d="M86 54C84 32 104 22 124 30C144 38 146 70 126 80C110 86 96 82 92 74"/>
+    <path d="M92 44Q118 50 140 68M96 76Q114 50 134 34" stroke-width="1"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">THE BURDEN</text>
+</svg>

@@ -1,0 +1,255 @@
+{
+  "id": "MD000827",
+  "subject": {
+    "title": "Midnight Cowboy (1969)",
+    "canon_ref": "canon.txt:508"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1969",
+    "kind": "released",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The studio itself gave Midnight Cowboy its X.",
+  "turn": "The board had said R. What else does the legend get wrong?",
+  "body": "*Midnight Cowboy* follows a young Texan who comes to New York to be a hustler, and the street grifter he meets there. It is the only X-rated film to win the Oscar for Best Picture. The X is often blamed on prudish censors.",
+  "story": [
+    {
+      "label": "The X",
+      "text": "American film ratings were new, begun in November 1968. An X kept out everyone under 16. The board gave this film an R.\n\nThe studio, United Artists, was nervous, says the film’s historian Glenn Frankel, “especially” about the gay sex. Its head, Arthur Krim, consulted a psychiatrist, who advised keeping the film’s “homosexual frame of reference” from adolescents. Conventional psychiatry then called homosexuality an illness. Krim chose the X himself."
+    },
+    {
+      "label": "Back to R",
+      "text": "After the Oscars, Krim asked for the R back, and in 1971 he got it. Legend says the board wanted one frame cut first, for show. Not true, says Frankel.\n\nThat February, a Cleveland newspaper explained the change: beside other films, this one now looked “fairly tame.”"
+    },
+    {
+      "label": "The cab",
+      "text": "Then there’s the line. Dustin Hoffman’s character, nearly hit by a cab, slaps its hood: “I’m walkin’ here!” Hoffman says a real cab jumped the light, and none of it was written. They restaged it; which take was used, he doesn’t know.\n\nThe director, John Schlesinger, thought the scene used an extra, and wasn’t improvised. Frankel found the cab in the script, without dialogue. Hoffman, he says, is “half right.”"
+    }
+  ],
+  "meaning": null,
+  "closing": "The cab was in the script. The line wasn’t.",
+  "related": [
+    {
+      "id": "MD000461",
+      "why": "Hoffman’s first big film, and why he thought he was wrong for it."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "new-hollywood",
+      "name": "New Hollywood"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Hoffman and Voight find their walks, from Frankel’s book",
+      "url": "https://www.moviemaker.com/exclusive-book-excerpt-shooting-midnight-cowboy-dustin-hoffman-jon-voight"
+    },
+    {
+      "kind": "watch",
+      "title": "The cab, in a clip from the trailer",
+      "url": "https://commons.wikimedia.org/wiki/File:I%27m_walkin%27_here!.webm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "‘Midnight Cowboy’ Rode to Success Despite Its X Rating",
+      "publisher": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/midnight-cowboy-success-x-rating-1235558891",
+      "accessed": "2026-12-29",
+      "supports": "Headline, turn, The X: the head of United Artists consulted a psychiatrist and rated it X himself"
+    },
+    {
+      "title": "‘Midnight Cowboy’ Rode to Success Despite Its X Rating",
+      "publisher": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/midnight-cowboy-success-x-rating-1235558891",
+      "accessed": "2026-12-29",
+      "supports": "Turn, The X: the board had said R"
+    },
+    {
+      "title": "‘Midnight Cowboy’ Rode to Success Despite Its X Rating",
+      "publisher": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/midnight-cowboy-success-x-rating-1235558891",
+      "accessed": "2026-12-29",
+      "supports": "Cover: a Texan, New York, a street grifter"
+    },
+    {
+      "title": "‘Midnight Cowboy’ Rode to Success Despite Its X Rating",
+      "publisher": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/midnight-cowboy-success-x-rating-1235558891",
+      "accessed": "2026-12-29",
+      "supports": "Cover: the only X-rated Best Picture; Back to R: 1971"
+    },
+    {
+      "title": "‘Midnight Cowboy’ Rode to Success Despite Its X Rating",
+      "publisher": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/midnight-cowboy-success-x-rating-1235558891",
+      "accessed": "2026-12-29",
+      "supports": "The X: nerves about the gay sex"
+    },
+    {
+      "title": "Only 7% of recent movies have received ratings as “X” (Cleveland Press, February 9, 1971)",
+      "publisher": "Cleveland Memory Project, Cleveland State University",
+      "url": "https://web.ulib.csuohio.edu/mastroianni/tm061.html",
+      "accessed": "2026-12-29",
+      "supports": "The X: the ratings began in November 1968"
+    },
+    {
+      "title": "Only 7% of recent movies have received ratings as “X” (Cleveland Press, February 9, 1971)",
+      "publisher": "Cleveland Memory Project, Cleveland State University",
+      "url": "https://web.ulib.csuohio.edu/mastroianni/tm061.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn, The X: a 1971 newspaper gives the same account"
+    },
+    {
+      "title": "Only 7% of recent movies have received ratings as “X” (Cleveland Press, February 9, 1971)",
+      "publisher": "Cleveland Memory Project, Cleveland State University",
+      "url": "https://web.ulib.csuohio.edu/mastroianni/tm061.html",
+      "accessed": "2026-12-29",
+      "supports": "Back to R: “fairly tame”; the R returns"
+    },
+    {
+      "title": "Only 7% of recent movies have received ratings as “X” (Cleveland Press, February 9, 1971)",
+      "publisher": "Cleveland Memory Project, Cleveland State University",
+      "url": "https://web.ulib.csuohio.edu/mastroianni/tm061.html",
+      "accessed": "2026-12-29",
+      "supports": "Back to R: still to come in February 1971"
+    },
+    {
+      "title": "Five Scandalous Film Rating Controversies",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2018/10/five-scandalous-film-rating-controversies/",
+      "accessed": "2026-12-29",
+      "supports": "The X: no one under 16"
+    },
+    {
+      "title": "We Love This Dirty Town (review of Glenn Frankel’s Shooting Midnight Cowboy)",
+      "publisher": "Bookforum",
+      "url": "https://bookforum.com/print/2801/the-making-of-midnight-cowboy-24395",
+      "accessed": "2026-12-29",
+      "supports": "The X: what the psychiatrist, Aaron Stern, advised"
+    },
+    {
+      "title": "Glenn Frankel interviewed by Nathan Cone (2021)",
+      "publisher": "Texas Public Radio",
+      "url": "https://www.tpr.org/arts-culture/2021-05-07/the-enduring-beauty-of-midnight-cowboy-and-a-partnership-forged-out-of-despair",
+      "accessed": "2026-12-29",
+      "supports": "The X: the psychiatry of the day"
+    },
+    {
+      "title": "Glenn Frankel on Shooting Midnight Cowboy, by David Stewart",
+      "publisher": "PleaseKillMe",
+      "url": "https://pleasekillme.com/?p=66797",
+      "accessed": "2026-12-29",
+      "supports": "Back to R: Krim asked for the R after the Oscars"
+    },
+    {
+      "title": "Glenn Frankel on Shooting Midnight Cowboy, by David Stewart",
+      "publisher": "PleaseKillMe",
+      "url": "https://pleasekillme.com/?p=66797",
+      "accessed": "2026-12-29",
+      "supports": "Cover, Back to R: the legend of the prudish board and the one frame"
+    },
+    {
+      "title": "Glenn Frankel on Shooting Midnight Cowboy, by David Stewart",
+      "publisher": "PleaseKillMe",
+      "url": "https://pleasekillme.com/?p=66797",
+      "accessed": "2026-12-29",
+      "supports": "Back to R: the one-frame legend isn’t true"
+    },
+    {
+      "title": "Dustin Hoffman remembers Midnight Cowboy’s Best Picture win 50 years later",
+      "publisher": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/lifestyle/dustin-hoffman-remembers-midnight-cowboys-150054771.html",
+      "accessed": "2026-12-29",
+      "supports": "The cab: Hoffman says the line was not scripted"
+    },
+    {
+      "title": "Dustin Hoffman remembers Midnight Cowboy’s Best Picture win 50 years later",
+      "publisher": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/lifestyle/dustin-hoffman-remembers-midnight-cowboys-150054771.html",
+      "accessed": "2026-12-29",
+      "supports": "The cab: Hoffman says a real cab jumped the signal"
+    },
+    {
+      "title": "Dustin Hoffman remembers Midnight Cowboy’s Best Picture win 50 years later",
+      "publisher": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/lifestyle/dustin-hoffman-remembers-midnight-cowboys-150054771.html",
+      "accessed": "2026-12-29",
+      "supports": "The cab: later versions were staged"
+    },
+    {
+      "title": "Dustin Hoffman remembers Midnight Cowboy’s Best Picture win 50 years later",
+      "publisher": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/lifestyle/dustin-hoffman-remembers-midnight-cowboys-150054771.html",
+      "accessed": "2026-12-29",
+      "supports": "The cab: he doesn’t know which take was used"
+    },
+    {
+      "title": "Midnight Cowboy, with an interview with John Schlesinger",
+      "publisher": "Cinephilia & Beyond",
+      "url": "https://cinephiliabeyond.org/midnight-cowboy/",
+      "accessed": "2026-12-29",
+      "supports": "The cab: the director thought it was an extra, and not improvised"
+    },
+    {
+      "title": "Glenn Frankel interviewed by Nathan Cone (2021)",
+      "publisher": "Texas Public Radio",
+      "url": "https://www.tpr.org/arts-culture/2021-05-07/the-enduring-beauty-of-midnight-cowboy-and-a-partnership-forged-out-of-despair",
+      "accessed": "2026-12-29",
+      "supports": "The cab, closing: the cab is in the script, the line isn’t"
+    },
+    {
+      "title": "Glenn Frankel interviewed by Nathan Cone (2021)",
+      "publisher": "Texas Public Radio",
+      "url": "https://www.tpr.org/arts-culture/2021-05-07/the-enduring-beauty-of-midnight-cowboy-and-a-partnership-forged-out-of-despair",
+      "accessed": "2026-12-29",
+      "supports": "The cab: in the script before filming"
+    },
+    {
+      "title": "Dustin Hoffman’s Quick Wit Created One Of The Most Famous Lines In Hollywood History",
+      "publisher": "SlashFilm",
+      "url": "https://www.slashfilm.com/782471/dustin-hoffmans-quick-wit-created-one-of-the-most-famous-lines-in-hollywood-history",
+      "accessed": "2026-12-29",
+      "supports": "The cab: the script’s own description"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000827.jpg",
+    "render": "original",
+    "description": "Dustin Hoffman on the set of *Midnight Cowboy*, 1968, in his character’s dark overcoat.",
+    "creator": "Bernard Gotfryd",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Dustin_Hoffman_on_the_set_of_%22Midnight_Cowboy%22.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Dustin_Hoffman_on_the_set_of_%22Midnight_Cowboy%22.jpg",
+    "license": "Public domain (Library of Congress: no known restrictions on publication)",
+    "credit": "Bernard Gotfryd, Library of Congress, LC-DIG-ds-13975",
+    "accessed": "2026-12-29",
+    "modifications": "1280-pixel rendering by Wikimedia Commons; not cropped",
+    "restrictions": null,
+    "sha256": "f1c6c7089a043ff31855dea354c15fc4b03b9d446a56279e1b4a41ff79d724b2",
+    "width": 1280,
+    "height": 1818,
+    "bytes": 426389
+  },
+  "drawing": {
+    "file": "MD000827-drawing.svg",
+    "description": "A figure in a crossing slaps the hood of a taxi that has stopped short. Label: NO DIALOGUE WRITTEN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

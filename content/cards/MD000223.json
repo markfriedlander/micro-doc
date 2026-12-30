@@ -1,0 +1,246 @@
+{
+  "id": "MD000223",
+  "subject": {
+    "title": "Discovery of Higgs Boson (2012)",
+    "canon_ref": "canon.txt:1073"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "2012",
+    "kind": "discovered",
+    "start": 2012,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Two traces of one particle",
+  "turn": "In 1964, an editor at CERN had turned the idea down.",
+  "body": "On July 4, 2012, the ATLAS and CMS teams at CERN announced a new particle consistent with the Higgs boson. They could not see the particle itself, only what it decayed into. The discovery depended on learning to recognize something by what it left behind.",
+  "story": [
+    {
+      "label": "Rejected",
+      "text": "Edinburgh, July 1964. Peter Higgs, a university lecturer, has worked out how a field filling space could give particles mass. He sends a short paper to the journal *Physics Letters*.\n\nIt is rejected. The editor, who is at CERN, suggests he develop it for another journal. Later a colleague back from CERN tells him the theorists there saw no relevance to their field."
+    },
+    {
+      "label": "One more remark",
+      "text": "Higgs was indignant. But he saw that the paper should have offered experimenters something. He added a few remarks, predicting new particles, and sent it to an American journal. One of those is now called the Higgs boson.\n\nFrançois Englert and Robert Brout had published the same mechanism first. Pointing to a particle was Higgs’s addition. “Otherwise,” he told the writer Tom Siegfried, “I might never have mentioned it.”"
+    },
+    {
+      "label": "Eyes covered",
+      "text": "2012. Both teams work partly blind: they fix their methods before looking at the data where the particle might be. Then they look. ATLAS finds a new particle with a mass of 126.0 billion electron volts; CMS, 125.3.\n\nOn July 4 Higgs is in the auditorium at CERN. Both teams publish in *Physics Letters B*, one half of the old *Physics Letters*, the journal that had said no."
+    }
+  ],
+  "closing": "What turns an idea into something you can go and look for?",
+  "related": [
+    {
+      "id": "MD000056",
+      "why": "Knowing the unseen by its traces: Higgs decays, a black hole's shadow"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "How did we discover the Higgs boson?",
+      "publisher": "CERN",
+      "url": "https://home.cern/science/physics/higgs-boson/how/",
+      "accessed": "2026-12-29",
+      "supports": "Body: ATLAS and CMS, 4 July 2012, a new particle consistent with the Higgs boson"
+    },
+    {
+      "title": "How did we discover the Higgs boson?",
+      "publisher": "CERN",
+      "url": "https://home.cern/science/physics/higgs-boson/how/",
+      "accessed": "2026-12-29",
+      "supports": "Body: seen only through its decay"
+    },
+    {
+      "title": "Evading the Goldstone Theorem: Nobel Lecture, 8 December 2013 (Peter Higgs)",
+      "publisher": "NobelPrize.org",
+      "url": "https://nobelprize.org/uploads/2018/06/higgs-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn and Rejected: rejected; the editor was at CERN and suggested another journal"
+    },
+    {
+      "title": "Evading the Goldstone Theorem: Nobel Lecture, 8 December 2013 (Peter Higgs)",
+      "publisher": "NobelPrize.org",
+      "url": "https://nobelprize.org/uploads/2018/06/higgs-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rejected: the paper went to Physics Letters on 31 July"
+    },
+    {
+      "title": "Evading the Goldstone Theorem: Nobel Lecture, 8 December 2013 (Peter Higgs)",
+      "publisher": "NobelPrize.org",
+      "url": "https://nobelprize.org/uploads/2018/06/higgs-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rejected: a lecturer in Edinburgh since 1960"
+    },
+    {
+      "title": "Evading the Goldstone Theorem: Nobel Lecture, 8 December 2013 (Peter Higgs)",
+      "publisher": "NobelPrize.org",
+      "url": "https://nobelprize.org/uploads/2018/06/higgs-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Rejected: CERN’s theorists saw no relevance"
+    },
+    {
+      "title": "Higgs owes his Nobel to an editor and a biologist (Tom Siegfried)",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/blog/context/higgs-owes-his-nobel-editor-and-biologist",
+      "accessed": "2026-12-29",
+      "supports": "Rejected: a field in space that gives particles mass"
+    },
+    {
+      "title": "Evading the Goldstone Theorem: Nobel Lecture, 8 December 2013 (Peter Higgs)",
+      "publisher": "NobelPrize.org",
+      "url": "https://nobelprize.org/uploads/2018/06/higgs-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One more remark: he was indignant"
+    },
+    {
+      "title": "Higgs owes his Nobel to an editor and a biologist (Tom Siegfried)",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/blog/context/higgs-owes-his-nobel-editor-and-biologist",
+      "accessed": "2026-12-29",
+      "supports": "One more remark: he realized it should have been experimentally interesting"
+    },
+    {
+      "title": "Evading the Goldstone Theorem: Nobel Lecture, 8 December 2013 (Peter Higgs)",
+      "publisher": "NobelPrize.org",
+      "url": "https://nobelprize.org/uploads/2018/06/higgs-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One more remark: he added possible physical consequences and sent it to Physical Review Letters"
+    },
+    {
+      "title": "Higgs owes his Nobel to an editor and a biologist (Tom Siegfried)",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/blog/context/higgs-owes-his-nobel-editor-and-biologist",
+      "accessed": "2026-12-29",
+      "supports": "One more remark: the added line predicted new particles, one now called the Higgs boson"
+    },
+    {
+      "title": "Evading the Goldstone Theorem: Nobel Lecture, 8 December 2013 (Peter Higgs)",
+      "publisher": "NobelPrize.org",
+      "url": "https://nobelprize.org/uploads/2018/06/higgs-lecture.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One more remark: Englert and Brout’s paper, received earlier, was already published"
+    },
+    {
+      "title": "Higgs owes his Nobel to an editor and a biologist (Tom Siegfried)",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/blog/context/higgs-owes-his-nobel-editor-and-biologist",
+      "accessed": "2026-12-29",
+      "supports": "One more remark: Higgs was the first to suggest the particle specifically"
+    },
+    {
+      "title": "Higgs owes his Nobel to an editor and a biologist (Tom Siegfried)",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/blog/context/higgs-owes-his-nobel-editor-and-biologist",
+      "accessed": "2026-12-29",
+      "supports": "One more remark: “I might never have mentioned it”"
+    },
+    {
+      "title": "Brief History of the Higgs Mechanism",
+      "publisher": "University of Edinburgh, School of Physics and Astronomy",
+      "url": "https://www.ph.ed.ac.uk/higgs/brief-history",
+      "accessed": "2026-12-29",
+      "supports": "One more remark: the revised paper’s last paragraph raised the particle"
+    },
+    {
+      "title": "Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC",
+      "publisher": "CMS Collaboration, arXiv",
+      "url": "https://arxiv.org/pdf/1207.7235",
+      "accessed": "2026-12-29",
+      "supports": "Eyes covered: CMS’s new analyses were done blind"
+    },
+    {
+      "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+      "publisher": "ATLAS Collaboration, arXiv",
+      "url": "https://arxiv.org/pdf/1207.7214",
+      "accessed": "2026-12-29",
+      "supports": "Eyes covered: ATLAS kept the region blinded"
+    },
+    {
+      "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC (abstract page)",
+      "publisher": "ATLAS Collaboration, arXiv",
+      "url": "https://arxiv.org/abs/1207.7214",
+      "accessed": "2026-12-29",
+      "supports": "Eyes covered: ATLAS’s mass, 126.0 GeV"
+    },
+    {
+      "title": "Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC (abstract page)",
+      "publisher": "CMS Collaboration, arXiv",
+      "url": "https://arxiv.org/abs/1207.7235",
+      "accessed": "2026-12-29",
+      "supports": "Eyes covered: CMS’s mass, 125.3 GeV"
+    },
+    {
+      "title": "Tears not ties as ‘Higgs-like’ particle found",
+      "publisher": "AFP, via Phys.org",
+      "url": "https://phys.org/news/2012-07-ties-higgs-like-particle.html",
+      "accessed": "2026-12-29",
+      "supports": "Eyes covered: Higgs and Englert in the auditorium"
+    },
+    {
+      "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+      "publisher": "ATLAS Collaboration, arXiv",
+      "url": "https://arxiv.org/pdf/1207.7214",
+      "accessed": "2026-12-29",
+      "supports": "Eyes covered: ATLAS’s paper in Physics Letters B"
+    },
+    {
+      "title": "Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC (abstract page)",
+      "publisher": "CMS Collaboration, arXiv",
+      "url": "https://arxiv.org/abs/1207.7235",
+      "accessed": "2026-12-29",
+      "supports": "Eyes covered: CMS’s paper in Physics Letters B"
+    },
+    {
+      "title": "Physics Letters B publications from 1967 to 2020 (Hendrik Weerts)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2007.05107",
+      "accessed": "2026-12-29",
+      "supports": "Eyes covered: Physics Letters split into A and B"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Higgs owes his Nobel to an editor and a biologist (Science News)",
+      "url": "https://www.sciencenews.org/blog/context/higgs-owes-his-nobel-editor-and-biologist"
+    },
+    {
+      "kind": "read",
+      "title": "Peter Higgs’s Nobel lecture, a few pages long (PDF)",
+      "url": "https://nobelprize.org/uploads/2018/06/higgs-lecture.pdf"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://atlas.cern/Updates/Press-Statement/10-year-higgs",
+    "description": "ATLAS event display of a Higgs candidate recorded on 10 June 2012, consistent with a decay to four muons.",
+    "creator": "ATLAS Collaboration / CERN",
+    "credit": "ATLAS Collaboration / CERN",
+    "accessed": "2026-11-30"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000223-drawing.svg",
+    "description": "A small central point with tracks branching outward."
+  },
+  "revision": 5
+}

@@ -15,14 +15,46 @@ Only status 'approved' or 'reference' cards are packed; the validator must pass.
 The same pack (same id + version) always has the same content; re-importing it is a no-op.
 """
 import argparse, datetime, hashlib, json, os, subprocess, sys, uuid, zipfile
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARDS, ASSETS = os.path.join(ROOT, "content/cards"), os.path.join(ROOT, "content/assets")
 KEEP = ("id", "subject", "kind", "category", "date", "headline", "body", "closing", "spoiler",
         "evidence_label", "sources", "experience", "image", "drawing")
-V2 = ("turn", "story", "meaning", "related", "format")   # deep-card fields (docs/FORMAT_V2.md); packed only when present
+V2 = ("turn", "story", "meaning", "related", "format", "links", "constellations")   # deep-card fields (docs/FORMAT_V2.md); packed only when present
 SCHEMA = "microdoc-pack-1"
 NAMESPACE = uuid.UUID("6f1c6a52-2d0e-4c5b-9a7e-6d1f3b0c8e21")   # pack_id = uuid5(NAMESPACE, title)
+
+
+# Drawings become PNG masks once: each is kept in .drawing-cache under a hash of the SVG and
+# of the converter, so an unchanged drawing is never drawn again and a changed one always is.
+DRAWN = os.path.join(ROOT, ".drawing-cache")
+CONVERTER = os.path.join(ROOT, "tools/svg2png.swift")
+
+
+def digest(*parts):
+    return hashlib.sha256(b"".join(parts)).hexdigest()[:32]
+
+
+def png_path(svg):
+    return os.path.join(DRAWN, digest(open(CONVERTER, "rb").read(), open(svg, "rb").read()) + ".png")
+
+
+def draw_all(svgs):
+    """Convert every SVG not converted yet, a few at a time, with the converter compiled once."""
+    os.makedirs(DRAWN, exist_ok=True)
+    todo = {out: svg for svg in svgs if not os.path.isfile(out := png_path(svg))}
+    if not todo: return
+    tool = os.path.join(DRAWN, "svg2png-" + digest(open(CONVERTER, "rb").read()))
+    if not os.path.isfile(tool):
+        subprocess.run(["swiftc", "-O", CONVERTER, "-o", tool + ".new"], check=True, capture_output=True)
+        os.replace(tool + ".new", tool)
+    def draw(item):
+        out, svg = item
+        subprocess.run([tool, svg, out + ".new"], check=True, capture_output=True)
+        os.replace(out + ".new", out)      # never leaves a half-written picture behind
+    with ThreadPoolExecutor(4) as pool: list(pool.map(draw, todo.items()))
+    print(f"drew {len(todo)} drawings")
 
 
 def id_range(spec):
@@ -43,7 +75,7 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "packs/published"))
     a = ap.parse_args()
 
-    if subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools/validate_cards.py"), CARDS, "--status", "approved,reference"],
+    if subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools/validate_cards.py"), CARDS, "--status", "approved,reference", "--no-quotes"],
                       capture_output=True).returncode != 0:
         sys.exit("validator reports errors; fix them first")
     wanted = None
@@ -58,6 +90,17 @@ def main():
         drafts = [f for f in sorted(os.listdir(draft_dir)) if f.endswith(".json")]
         entries = [e for e in entries if e[1] not in drafts] + [(draft_dir, f) for f in drafts]
         print(f"TEST BUILD: {len(drafts)} draft cards from {os.path.relpath(draft_dir, ROOT)}")
+    def drawn(svg): return open(png_path(svg), "rb").read()
+    svgs = set()
+    for cdir, f in entries:
+        c = json.load(open(os.path.join(cdir, f), encoding="utf-8"))
+        if wanted is not None and c["id"] not in wanted: continue
+        for pic in [c.get("image"), c.get("drawing")] + [b.get("picture") for b in c.get("story") or []]:
+            name = (pic or {}).get("file") or ""
+            for d in (os.path.join(os.path.dirname(cdir), "assets"), ASSETS):
+                if name.endswith(".svg") and os.path.isfile(os.path.join(d, name)):
+                    svgs.add(os.path.join(d, name)); break
+    draw_all(svgs)
     for cdir, f in entries:
         is_draft = cdir == draft_dir
         adir = os.path.join(os.path.dirname(cdir), "assets")
@@ -75,21 +118,16 @@ def main():
         if src and img.get("status") in ("obtained", "diagram"):
             if src.endswith(".svg"):
                 png = src[:-4] + ".png"
-                tmp = os.path.join("/tmp" if not os.environ.get("TMPDIR") else os.environ["TMPDIR"], png)
-                subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), asset(src), tmp],
-                               check=True, capture_output=True)
-                files[f"assets/{png}"] = open(tmp, "rb").read()
+                files[f"assets/{png}"] = drawn(asset(src))
                 img["file"] = png
             else:
                 files[f"assets/{src}"] = open(asset(src), "rb").read()
         card["image"] = {k: img.get(k) for k in ("status", "file", "render", "description", "credit", "license")}
+        if img.get("link"): card["image"]["link"] = img["link"]      # linked images (packed only when present)
         dr = c.get("drawing")
         if dr and dr.get("file", "").endswith(".svg") and os.path.isfile(asset(dr["file"])):
             png = dr["file"][:-4] + ".png"
-            tmp = os.path.join(os.environ.get("TMPDIR", "/tmp"), png)
-            subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), asset(dr["file"]), tmp],
-                           check=True, capture_output=True)
-            files[f"assets/{png}"] = open(tmp, "rb").read()
+            files[f"assets/{png}"] = drawn(asset(dr["file"]))
             card["drawing"] = {"file": png, "description": dr.get("description")}
         else:
             card["drawing"] = None
@@ -104,10 +142,7 @@ def main():
                     pf = pic["file"]
                     if pf.endswith(".svg"):
                         png = pf[:-4] + ".png"
-                        tmp = os.path.join(os.environ.get("TMPDIR", "/tmp"), png)
-                        subprocess.run(["swift", os.path.join(ROOT, "tools/svg2png.swift"), asset(pf), tmp],
-                                       check=True, capture_output=True)
-                        files[f"assets/{png}"] = open(tmp, "rb").read()
+                        files[f"assets/{png}"] = drawn(asset(pf))
                         pf = png
                     else:
                         files[f"assets/{pf}"] = open(asset(pf), "rb").read()

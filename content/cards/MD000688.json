@@ -1,0 +1,352 @@
+{
+  "id": "MD000688",
+  "subject": {
+    "title": "Ibsen – A Doll’s House",
+    "canon_ref": "canon.txt:411"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1879",
+    "kind": "published",
+    "start": 1879,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Before Nora, there was Laura Kieler.",
+  "turn": "So why did she ask Ibsen to say she was not Nora?",
+  "body": "In Henrik Ibsen’s *A Doll’s House* (1879), Nora has borrowed money in secret to save her husband’s life. A novelist Ibsen knew, Laura Kieler, had done much the same. The play needed a second printing within weeks. Soon the newspapers were saying that she was Nora.",
+  "story": [
+    {
+      "label": "The lark",
+      "text": "Laura Petersen, a young Norwegian, publishes a novel in answer to Ibsen’s play *Brand* and sends it to him. He invites her to visit his family in Dresden, and in 1871 she comes. The next summer she is with them almost daily. He calls her “the lark.”\n\nIn 1873 she marries a Danish teacher, Victor Kieler."
+    },
+    {
+      "label": "The loan",
+      "text": "Victor fell ill, probably with tuberculosis, and was advised to go south. He refused to ask his wealthy father for money. So Laura borrowed it in secret; he must have thought her writing had paid.\n\nHe recovered, but she could not repay. In 1878 she sent Ibsen a novel, hoping he would recommend it. Bad, hurried work, he answered. She must be hiding something, and her husband should be told."
+    },
+    {
+      "label": "The break",
+      "text": "She burned the manuscript. In desperation she wrote a bill of exchange; the bank refused it. Some accounts call it forgery; Ibsen’s publisher heard it was not.\n\nVictor was furious. Her newborn was taken, and she was committed to a mental hospital for about a month. The marriage ended, and she had to give up her children. Two years later he wanted her back. She agreed, to be with them."
+    },
+    {
+      "label": "The play",
+      "text": "Ibsen knew. In August 1878 he asked his publisher for news of her “sad catastrophe.” His first notes for the play are from October.\n\nThe curtain rises. A husband calls: “Is that my little lark twittering out there?”\n\nNora signed her father’s name to get her loan. Before 1879 was out, one writer assumed she was Laura Kieler, who, he said, had forged her husband’s name to pay for fashions."
+    },
+    {
+      "label": "Not Nora",
+      "text": "She kept asking Ibsen to deny it. In 1890 he told a friend that saying “she is not Nora” would be meaningless: he had never claimed she was. Only she or her husband could end the rumors; he served her best by silence.\n\nIn 1891 they talked alone for hours. By her account, the only one, she begged him. “No, no, it can’t be done. I can’t. It is impossible!”"
+    }
+  ],
+  "meaning": "Laura Kieler wrote about thirty literary works, gave more than a thousand lectures, and had a street in Bratislava named after her. Nora’s husband calls her his lark, his squirrel. The woman behind Nora spent years asking to be told apart from her.",
+  "closing": "What does a writer owe the person whose life is in the work?",
+  "related": [
+    {
+      "id": "MD000339",
+      "why": "Another life in someone else’s book: the woman behind Miriam read it as it was written."
+    },
+    {
+      "id": "MD000302",
+      "why": "A wife speaks for wives, on a stage in Athens in 431 BCE."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Laura Kieler: A Life Exploited (JSTOR Daily)",
+      "url": "https://daily.jstor.org/laura-kieler-a-life-exploited"
+    },
+    {
+      "kind": "read",
+      "title": "Read the play (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/2542"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Laura Kieler: A Life Exploited",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/laura-kieler-a-life-exploited",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover: Kieler as the source of Nora"
+    },
+    {
+      "title": "A Doll's House, by Henrik Ibsen",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2542/2542-h/2542-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "Cover, The play: Nora's loan and why"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Utgivelse (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_publication.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a second printing within weeks (published 4 December; publisher's letter of 20 December)"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "Cover, Not Nora: the newspapers"
+    },
+    {
+      "title": "Laura Kieler",
+      "publisher": "Dansk Kvindebiografisk Leksikon (lex.dk)",
+      "url": "https://kvindebiografiskleksikon.lex.dk/Laura_Kieler",
+      "accessed": "2026-12-27",
+      "supports": "The lark: her novel answering Brand"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The lark: the invitation; the summers in Dresden"
+    },
+    {
+      "title": "Laura Kieler",
+      "publisher": "Dansk Biografisk Leksikon (lex.dk)",
+      "url": "https://biografiskleksikon.lex.dk/Laura_Kieler",
+      "accessed": "2026-12-27",
+      "supports": "The lark: Ibsen's name for her"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The loan: the illness; he would not ask his father; she borrowed without his knowledge"
+    },
+    {
+      "title": "Kieler, Laura Anna Sophie Muller",
+      "publisher": "Nordic Women's Literature",
+      "url": "https://nordicwomensliterature.net/writer/kieler-laura-anna-sophie-muller",
+      "accessed": "2026-12-27",
+      "supports": "The break: the hospital"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The loan: he must have thought her writing paid"
+    },
+    {
+      "title": "Laura Kieler",
+      "publisher": "Dansk Biografisk Leksikon (lex.dk)",
+      "url": "https://biografiskleksikon.lex.dk/Laura_Kieler",
+      "accessed": "2026-12-27",
+      "supports": "The loan: he recovered; she could not repay"
+    },
+    {
+      "title": "Laura Kieler",
+      "publisher": "Dansk Biografisk Leksikon (lex.dk)",
+      "url": "https://biografiskleksikon.lex.dk/Laura_Kieler",
+      "accessed": "2026-12-27",
+      "supports": "The loan: she could not repay"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The loan: Ibsen on the manuscript, 26 March 1878"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The loan: she must be hiding something"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The loan: her husband should be told"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The break: the manuscript burned"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The break: the bill the bank refused"
+    },
+    {
+      "title": "On Ibsen’s Work: A Doll’s House (tells the whole plot)",
+      "publisher": "University of Oslo, Centre for Ibsen Studies",
+      "url": "https://hf.uio.no/is/english/services/virtual-ibsen-centre/on-ibsen-s-work/du",
+      "accessed": "2026-12-27",
+      "supports": "The break: some accounts call it forgery"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The break: the publisher had heard, by November 1878, that it was no real forgery"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The break: her baby, the hospital"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The break: the marriage dissolved; two years later"
+    },
+    {
+      "title": "A Doll's House, by Henrik Ibsen",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2542/2542-h/2542-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "The play, meaning: lark and squirrel"
+    },
+    {
+      "title": "A Doll's House, by Henrik Ibsen",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2542/2542-h/2542-h.htm",
+      "accessed": "2026-12-27",
+      "supports": "The play: the signature"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The play: Ibsen to his publisher, 2 August 1878"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The play: his first known notes for it"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "The play: J. P. Jacobsen's letter of 30 December 1879"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "Not Nora: several attempts"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "Not Nora: Ibsen to Frederika Limnell, 1 July 1890"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "Not Nora: only she or her husband could end the rumors"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "Not Nora: he served her best by silence"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "Not Nora: the last meeting, known only from her account"
+    },
+    {
+      "title": "Innledning til Et dukkehjem: Bakgrunn (Henrik Ibsens skrifter; in Norwegian, reveals the ending)",
+      "publisher": "University of Oslo, Henrik Ibsen's Writings",
+      "url": "https://www.ibsen.uio.no/DRINNL_Du%7cintro_background.xhtml",
+      "accessed": "2026-12-27",
+      "supports": "Not Nora: his answer, by her account"
+    },
+    {
+      "title": "Laura Kieler",
+      "publisher": "Dansk Kvindebiografisk Leksikon (lex.dk)",
+      "url": "https://kvindebiografiskleksikon.lex.dk/Laura_Kieler",
+      "accessed": "2026-12-27",
+      "supports": "The break: the divorce, the newborn, the hospital"
+    },
+    {
+      "title": "Laura Kieler",
+      "publisher": "Dansk Kvindebiografisk Leksikon (lex.dk)",
+      "url": "https://kvindebiografiskleksikon.lex.dk/Laura_Kieler",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: about thirty works"
+    },
+    {
+      "title": "Laura Kieler",
+      "publisher": "Dansk Kvindebiografisk Leksikon (lex.dk)",
+      "url": "https://kvindebiografiskleksikon.lex.dk/Laura_Kieler",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: more than a thousand lectures"
+    },
+    {
+      "title": "Laura Kieler",
+      "publisher": "Dansk Kvindebiografisk Leksikon (lex.dk)",
+      "url": "https://kvindebiografiskleksikon.lex.dk/Laura_Kieler",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the street"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000688.jpg",
+    "render": "original",
+    "description": "Studio portrait of the writer Laura Kieler: a woman with short curled hair and a dark high-collared dress, looking past the camera.",
+    "creator": "C. Rathsack",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Laura_Kieler.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Laura_Kieler.jpg",
+    "license": "Public domain",
+    "credit": "C. Rathsack, Royal Danish Library, via Wikimedia Commons (public domain)",
+    "accessed": "2026-12-27",
+    "modifications": "None",
+    "restrictions": null,
+    "sha256": "4318bd58bdb78a84d58593757bcd63ed95e23d93c9ac85e78b465e2f4ed22e1c",
+    "bytes": 192631,
+    "width": 1054,
+    "height": 1280
+  },
+  "drawing": {
+    "file": "MD000688-drawing.svg",
+    "description": "A small stage with a doll-like woman drawn only in dotted lines. Outside it, with her back to the stage, a real woman sits writing at a desk. Labelled NOT NORA."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

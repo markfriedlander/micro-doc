@@ -1,0 +1,208 @@
+{
+  "id": "MD000073",
+  "subject": {
+    "title": "Never Split the Difference — Chris Voss & Tahl Raz",
+    "canon_ref": "canon.txt:334"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": null,
+  "format": 2,
+  "headline": "Give the feeling a name",
+  "turn": "For six hours, no one behind the door answered.",
+  "body": "Chris Voss, a former FBI hostage negotiator, teaches a habit he calls labeling in *Never Split the Difference*, written with Tahl Raz. Say aloud, tentatively, the emotion you notice in the other person: it seems like something is bothering you. Then see what comes back.",
+  "story": [
+    {
+      "label": "The door",
+      "text": "Harlem, 1998. At least three armed fugitives are reported inside an apartment. A SWAT team waits behind Voss. With no phone number, he talks to the door.\n\n“It looks like you don’t want to go back to jail.” For six hours he repeats himself.\n\nAll three surrender. By his account, they hadn’t wanted to get caught or shot, “but you calmed us down.” They finally believed he wouldn’t go away."
+    },
+    {
+      "label": "Without the rifles",
+      "text": "One story, told by the negotiator, can’t show which part worked: the words, the patience or the armed team outside.\n\nA 2021 paper tried something milder, remarks like “You seem upset” at work. Across six studies, people put more trust in those who named an emotion. Telling a happy person they seemed upset did almost no harm. Telling an unhappy person they seemed happy cost trust."
+    }
+  ],
+  "closing": "Leave enough silence for them to correct your guess.",
+  "constellations": [
+    {
+      "id": "persuasion",
+      "name": "Persuasion and Hard Conversations"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why it pays to notice emotions at work (Stanford)",
+      "url": "https://www.gsb.stanford.edu/insights/all-feels-why-it-pays-notice-emotions-workplace"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "mixed",
+  "sources": [
+    {
+      "title": "5 Tactics to Win a Negotiation, According to an FBI Agent (by Chris Voss)",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2017/04/11/fbi-agent-win-negotiation-tactic",
+      "accessed": "2026-12-27",
+      "supports": "The door: Harlem, 1998, the hallway outside the apartment"
+    },
+    {
+      "title": "5 Tactics to Win a Negotiation, According to an FBI Agent (by Chris Voss)",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2017/04/11/fbi-agent-win-negotiation-tactic",
+      "accessed": "2026-12-27",
+      "supports": "The door: armed fugitives reported inside"
+    },
+    {
+      "title": "5 Tactics to Win a Negotiation, According to an FBI Agent (by Chris Voss)",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2017/04/11/fbi-agent-win-negotiation-tactic",
+      "accessed": "2026-12-27",
+      "supports": "The door; Without the rifles: SWAT behind him, snipers on the roofs"
+    },
+    {
+      "title": "5 Tactics to Win a Negotiation, According to an FBI Agent (by Chris Voss)",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2017/04/11/fbi-agent-win-negotiation-tactic",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The door: six hours, then all three surrender"
+    },
+    {
+      "title": "Why “emotional intelligence of steroids” leads to negotiating success",
+      "publisher": "Rise With Drew (quoting Never Split the Difference)",
+      "url": "https://risewithdrew.com/why-emotional-intelligence-of-steroids-leads-to-negotiating-success/",
+      "accessed": "2026-12-27",
+      "supports": "The door: no phone number"
+    },
+    {
+      "title": "Tactical Teacher, by Dale Ripley, quoting Never Split the Difference (Google Books extract)",
+      "publisher": "Solution Tree Press, via Google Books",
+      "url": "https://www.google.com/books/feeds/volumes?q=%22go+back+to+jail%22+%22guns+blazing%22+Voss",
+      "accessed": "2026-12-27",
+      "supports": "The door: his words to them"
+    },
+    {
+      "title": "Why “emotional intelligence of steroids” leads to negotiating success",
+      "publisher": "Rise With Drew (quoting Never Split the Difference)",
+      "url": "https://risewithdrew.com/why-emotional-intelligence-of-steroids-leads-to-negotiating-success/",
+      "accessed": "2026-12-27",
+      "supports": "The door: the same lines repeated"
+    },
+    {
+      "title": "Tactical Teacher, by Dale Ripley, quoting Never Split the Difference (Google Books extract)",
+      "publisher": "Solution Tree Press, via Google Books",
+      "url": "https://www.google.com/books/feeds/volumes?q=%22go+back+to+jail%22+%22guns+blazing%22+Voss",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The door: silence"
+    },
+    {
+      "title": "Why “emotional intelligence of steroids” leads to negotiating success",
+      "publisher": "Rise With Drew (quoting Never Split the Difference)",
+      "url": "https://risewithdrew.com/why-emotional-intelligence-of-steroids-leads-to-negotiating-success/",
+      "accessed": "2026-12-27",
+      "supports": "The door: the door opens"
+    },
+    {
+      "title": "Why “emotional intelligence of steroids” leads to negotiating success",
+      "publisher": "Rise With Drew (quoting Never Split the Difference)",
+      "url": "https://risewithdrew.com/why-emotional-intelligence-of-steroids-leads-to-negotiating-success/",
+      "accessed": "2026-12-27",
+      "supports": "The door: all three gave the same reason"
+    },
+    {
+      "title": "Why “emotional intelligence of steroids” leads to negotiating success",
+      "publisher": "Rise With Drew (quoting Never Split the Difference)",
+      "url": "https://risewithdrew.com/why-emotional-intelligence-of-steroids-leads-to-negotiating-success/",
+      "accessed": "2026-12-27",
+      "supports": "The door: he wouldn’t go away"
+    },
+    {
+      "title": "Never Split the Difference",
+      "publisher": "HarperCollins",
+      "url": "https://www.harpercollins.com/products/never-split-the-difference-chris-vosstahl-raz",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Voss is a former FBI hostage negotiator"
+    },
+    {
+      "title": "Never Split the Difference",
+      "publisher": "The Black Swan Group (Chris Voss's firm)",
+      "url": "https://www.blackswanltd.com/never-split-the-difference",
+      "accessed": "2026-12-27",
+      "supports": "Cover: written with Tahl Raz"
+    },
+    {
+      "title": "Why “emotional intelligence of steroids” leads to negotiating success",
+      "publisher": "Rise With Drew (quoting Never Split the Difference)",
+      "url": "https://risewithdrew.com/why-emotional-intelligence-of-steroids-leads-to-negotiating-success/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: labeling emotions, in the book"
+    },
+    {
+      "title": "The Black Swan Group Leadership Guide",
+      "publisher": "The Black Swan Group (Chris Voss's firm)",
+      "url": "https://info.blackswanltd.com/hubfs/The%20Black%20Swan%20Group%20Leadership%20Guide.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: labeling, phrased tentatively"
+    },
+    {
+      "title": "Emotional acknowledgment: How verbalizing others’ emotions fosters interpersonal trust (abstract)",
+      "publisher": "Yu, Berg and Zlatev, Organizational Behavior and Human Decision Processes (2021), via IDEAS/RePEc",
+      "url": "https://ideas.repec.org/a/eee/jobhdp/v164y2021icp116-135.html",
+      "accessed": "2026-12-27",
+      "supports": "Without the rifles: remarks like “You seem upset”"
+    },
+    {
+      "title": "Emotional acknowledgment: How verbalizing others’ emotions fosters interpersonal trust (abstract)",
+      "publisher": "Yu, Berg and Zlatev, Organizational Behavior and Human Decision Processes (2021), via IDEAS/RePEc",
+      "url": "https://ideas.repec.org/a/eee/jobhdp/v164y2021icp116-135.html",
+      "accessed": "2026-12-27",
+      "supports": "Without the rifles: six studies, more trust"
+    },
+    {
+      "title": "All the Feels: Why It Pays to Notice Emotions in the Workplace",
+      "publisher": "Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/insights/all-feels-why-it-pays-notice-emotions-workplace",
+      "accessed": "2026-12-27",
+      "supports": "Without the rifles: more trust in those who named an emotion; the workplace setting"
+    },
+    {
+      "title": "All the Feels: Why It Pays to Notice Emotions in the Workplace",
+      "publisher": "Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/insights/all-feels-why-it-pays-notice-emotions-workplace",
+      "accessed": "2026-12-27",
+      "supports": "Without the rifles: calling an unhappy person happy costs trust"
+    },
+    {
+      "title": "All the Feels: Why It Pays to Notice Emotions in the Workplace",
+      "publisher": "Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/insights/all-feels-why-it-pays-notice-emotions-workplace",
+      "accessed": "2026-12-27",
+      "supports": "Without the rifles: calling a happy person upset does almost no harm"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "render": "template",
+    "description": "A closed apartment door, with one speech bubble after another floating towards it.",
+    "creator": "MicroDoc",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original MicroDoc artwork",
+    "credit": "MicroDoc",
+    "accessed": null,
+    "modifications": null,
+    "restrictions": null,
+    "file": "MD000073.svg",
+    "sha256": "4f32a48153938da6bc40792fafb928fc6bffc85c32682f5dfca7bed67b97d60d",
+    "bytes": 764,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

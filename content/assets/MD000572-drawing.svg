@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 104V46a20 20 0 0 1 40 0v58zM18 104h52M44 26v78M24 66h40"/>
+    <path d="M59 42a7.500 7.500 0 1 1-6-9 6 6 0 0 0 6 9z" fill="currentColor" stroke="none"/>
+    <path d="M88 28h92"/>
+    <circle cx="112" cy="28" r="2" fill="currentColor"/><circle cx="160" cy="28" r="2" fill="currentColor"/>
+    <path d="M94 50c0-7 9-7 18-3 9-4 18-4 18 3 0 10-6 15-12 14-3 0-4-4-6-4s-3 4-6 4c-6 1-12-4-12-14z"/>
+    <path d="M99 52c3-3 7-3 9 1-3 2-7 2-9-1zM116 53c2-4 6-4 9-1-2 3-6 3-9 1z"/>
+    <path d="M94 50 112 28l18 22M130 51c6 8 1 14 5 22M94 51c-6 8-1 14-5 22"/>
+    <path d="M160 28v8M157 36h6v11h-6zM149 47h22"/>
+    <path d="M155 50h10l-1 44-3 4M155 50l1 41 2 3-1 4M155 58h10"/>
+    <path d="M157.500 94v7l2.500 9 2.500-9v-5M160 97v8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">AFTER CARNIVAL</text>
+</svg>

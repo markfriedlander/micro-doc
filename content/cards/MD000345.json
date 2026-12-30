@@ -1,0 +1,237 @@
+{
+  "id": "MD000345",
+  "subject": {
+    "title": "Eames Molded Plastic Chair — Charles & Ray Eames",
+    "canon_ref": "canon.txt:836 65.\tEames Molded Plastic Chair — Charles & Ray Eames"
+  },
+  "kind": "work",
+  "category": "Design",
+  "date": {
+    "display": "1950",
+    "kind": "released",
+    "start": 1950,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A chair molded from the stuff of wartime radar domes.",
+  "turn": "Why did a one-piece seat take ten years and three materials?",
+  "body": "The Eames Molded Plastic Chair, by Charles and Ray Eames, went into mass production for Herman Miller in 1950: seat and back in one fiberglass shell. Its maker, Zenith Plastics, had used fiberglass on airplane radar domes in the war.",
+  "story": [
+    {
+      "label": "Plywood cracks",
+      "text": "The idea came first: one shell, shaped to the body, comfortable without padding, quick to mass-produce. Through the early 1940s the Eameses tried it in molded plywood.\n\nThe Library of Congress tells what happened. Plywood could not take the stresses where seat met back. They gave up the single shell, and their 1946 chair came in two pieces."
+    },
+    {
+      "label": "Stamped metal",
+      "text": "1948. The Museum of Modern Art and a group of retailers open a competition for low-cost furniture, for small postwar homes. The Eameses team up with engineers from UCLA and propose seats stamped from aluminum or steel.\n\nThe entry shares second prize for seating, out of 3,000 entries. But the prototype, coated in neoprene, is too costly to produce."
+    },
+    {
+      "label": "Radar domes",
+      "text": "So they tried a material that, Herman Miller says, had not yet been used in a consumer product: plastic reinforced with fiberglass, which could be molded into organic shapes. Zenith Plastics had used it on airplane radar domes.\n\nZenith began mass-producing the chairs for Herman Miller in 1950. The fibers show through the surface; the V&A says the Eameses were the first to use that marbled look as decoration."
+    }
+  ],
+  "closing": "Why might the simplest shape be the slowest one to make?",
+  "related": [
+    {
+      "id": "MD000327",
+      "why": "The Eameses’ other famous chair, built from three molded plywood shells, the material that could not make this one in a single piece."
+    },
+    {
+      "id": "MD000267",
+      "why": "Another chair that began with a material: Breuer bent steel tubes; the Eameses molded fiberglass."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "design-icons",
+      "name": "Design Icons"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Furniture - The Work of Charles and Ray Eames: A Legacy of Invention",
+      "publisher": "Library of Congress (exhibition)",
+      "url": "https://www.loc.gov/exhibits/eames/furniture.html",
+      "accessed": "2026-12-19",
+      "supports": "Plywood cracks: the plywood chair as their first attempt at a single, unpadded, mass-producible shell"
+    },
+    {
+      "title": "Furniture - The Work of Charles and Ray Eames: A Legacy of Invention",
+      "publisher": "Library of Congress (exhibition)",
+      "url": "https://www.loc.gov/exhibits/eames/furniture.html",
+      "accessed": "2026-12-19",
+      "supports": "Plywood cracks: experiments through the early 1940s"
+    },
+    {
+      "title": "Furniture - The Work of Charles and Ray Eames: A Legacy of Invention",
+      "publisher": "Library of Congress (exhibition)",
+      "url": "https://www.loc.gov/exhibits/eames/furniture.html",
+      "accessed": "2026-12-19",
+      "supports": "Plywood cracks: plywood failed where seat met back; two-piece chair unveiled 1946"
+    },
+    {
+      "title": "Furniture - The Work of Charles and Ray Eames: A Legacy of Invention",
+      "publisher": "Library of Congress (exhibition)",
+      "url": "https://www.loc.gov/exhibits/eames/furniture.html",
+      "accessed": "2026-12-19",
+      "supports": "Plywood cracks: unveiled in 1946"
+    },
+    {
+      "title": "Furniture - The Work of Charles and Ray Eames: A Legacy of Invention",
+      "publisher": "Library of Congress (exhibition)",
+      "url": "https://www.loc.gov/exhibits/eames/furniture.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline, body and Radar domes: Zenith used fiberglass on airplane radar domes in the war"
+    },
+    {
+      "title": "Furniture - The Work of Charles and Ray Eames: A Legacy of Invention",
+      "publisher": "Library of Congress (exhibition)",
+      "url": "https://www.loc.gov/exhibits/eames/furniture.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Radar domes: Zenith began mass-producing the fiberglass chairs for Herman Miller in 1950"
+    },
+    {
+      "title": "Furniture - The Work of Charles and Ray Eames: A Legacy of Invention",
+      "publisher": "Library of Congress (exhibition)",
+      "url": "https://www.loc.gov/exhibits/eames/furniture.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: a one-piece shell for seat and back"
+    },
+    {
+      "title": "MoMA: International Competition for Low-Cost Furniture Design",
+      "publisher": "Eames Office",
+      "url": "https://www.eamesoffice.com/the-work/moma-international-competition-for-low-cost-furniture-design/",
+      "accessed": "2026-12-19",
+      "supports": "Stamped metal: MoMA and retailers organized the competition in 1948"
+    },
+    {
+      "title": "MoMA: International Competition for Low-Cost Furniture Design",
+      "publisher": "Eames Office",
+      "url": "https://www.eamesoffice.com/the-work/moma-international-competition-for-low-cost-furniture-design/",
+      "accessed": "2026-12-19",
+      "supports": "Stamped metal: the need for low-cost furniture for small postwar homes"
+    },
+    {
+      "title": "MoMA: International Competition for Low-Cost Furniture Design",
+      "publisher": "Eames Office",
+      "url": "https://www.eamesoffice.com/the-work/moma-international-competition-for-low-cost-furniture-design/",
+      "accessed": "2026-12-19",
+      "supports": "Stamped metal: with UCLA engineers; shared second prize for seating, out of 3,000 entries"
+    },
+    {
+      "title": "MoMA: International Competition for Low-Cost Furniture Design",
+      "publisher": "Eames Office",
+      "url": "https://www.eamesoffice.com/the-work/moma-international-competition-for-low-cost-furniture-design/",
+      "accessed": "2026-12-19",
+      "supports": "Stamped metal: seats stamped from aluminum or steel"
+    },
+    {
+      "title": "Shell Shorts",
+      "publisher": "Herman Miller (WHY magazine)",
+      "url": "https://www.hermanmiller.com/stories/why-magazine/shell-shorts/",
+      "accessed": "2026-12-19",
+      "supports": "Turn: a decade-long evolution before the 1950 debut"
+    },
+    {
+      "title": "Shell Shorts",
+      "publisher": "Herman Miller (WHY magazine)",
+      "url": "https://www.hermanmiller.com/stories/why-magazine/shell-shorts/",
+      "accessed": "2026-12-19",
+      "supports": "Stamped metal: a single shell in stamped metal; second place"
+    },
+    {
+      "title": "Shell Shorts",
+      "publisher": "Herman Miller (WHY magazine)",
+      "url": "https://www.hermanmiller.com/stories/why-magazine/shell-shorts/",
+      "accessed": "2026-12-19",
+      "supports": "Stamped metal: the neoprene-coated prototype was too costly to produce"
+    },
+    {
+      "title": "Shell Shorts",
+      "publisher": "Herman Miller (WHY magazine)",
+      "url": "https://www.hermanmiller.com/stories/why-magazine/shell-shorts/",
+      "accessed": "2026-12-19",
+      "supports": "Radar domes: fiberglass-reinforced plastic, moldable into organic shapes"
+    },
+    {
+      "title": "Shell Shorts",
+      "publisher": "Herman Miller (WHY magazine)",
+      "url": "https://www.hermanmiller.com/stories/why-magazine/shell-shorts/",
+      "accessed": "2026-12-19",
+      "supports": "Radar domes: not yet used in a consumer product"
+    },
+    {
+      "title": "Armchair (DAW), Charles and Ray Eames, 1950",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O142142",
+      "accessed": "2026-12-19",
+      "supports": "Radar domes: the Eameses first to use the marbled fiberglass strands as decoration"
+    },
+    {
+      "title": "Armchair (DAW), Charles and Ray Eames, 1950",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O142142",
+      "accessed": "2026-12-19",
+      "supports": "Body: made by Zenith Plastics for Herman Miller"
+    },
+    {
+      "title": "\"LAX\" Armchair, Designed 1948-1950",
+      "publisher": "Philadelphia Museum of Art",
+      "url": "https://philamuseum.org/collection/object/140320",
+      "accessed": "2026-12-19",
+      "supports": "Stamped metal: the metal version won second prize in 1948; fiberglass in production two years later"
+    },
+    {
+      "title": "Armchair (DAW), Charles and Ray Eames, 1950",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O142142",
+      "accessed": "2026-12-19",
+      "supports": "Radar domes: the fibers show in the shell"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Shell Shorts: how the Eames shell chairs got the way they are (Herman Miller)",
+      "url": "https://www.hermanmiller.com/stories/why-magazine/shell-shorts/"
+    },
+    {
+      "kind": "read",
+      "title": "The Work of Charles and Ray Eames: Furniture (Library of Congress)",
+      "url": "https://www.loc.gov/exhibits/eames/furniture.html"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000345.jpg",
+    "render": "original",
+    "description": "A vintage Eames fiberglass side chair by Herman Miller, dark brown, on a metal stacking base, its fiberglass texture visible in the shell.",
+    "creator": "Yaz Vintage (Yusuf Özcan)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Eames_fiberglass_side_chairs_DSS_by_Herman_Miller_(Yaz_Vintage).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Eames_fiberglass_side_chairs_DSS_by_Herman_Miller_%28Yaz_Vintage%29.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Yaz Vintage – yazsanat.com, CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None: original file, 1440 × 1800 px.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "c58934c5bed59a6dc64dea17266b1995b62cc9836fabf4b05f7abf9d30c68340",
+    "width": 1440,
+    "height": 1800,
+    "bytes": 404645
+  },
+  "drawing": {
+    "file": "MD000345-drawing.svg",
+    "description": "Three chair shells in side view, left to right: a plywood seat and back that do not join, with a small crack at the corner; a one-piece shell of sheet metal; and a one-piece shell standing on legs. Labelled ONE SHELL."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

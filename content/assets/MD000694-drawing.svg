@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 48C28 40 40 28 56 26C72 24 82 38 98 38C116 38 126 22 144 22C162 22 176 36 190 42" stroke-width="0.9"/>
+    <path d="M10 64C30 60 42 48 60 48C80 48 90 58 108 56C128 54 140 44 156 46C172 48 182 56 190 58" stroke-width="1.2"/>
+    <path d="M10 116H190"/>
+    <path d="M112 116V66H124V116M110 66H126M112 78H124M112 90H124M118 66V78M118 90V103M112 103H124"/>
+    <path d="M58 116V86M58 86L85 66L112 86M54 89L58 86M74 116V97H86V116" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M28 116V108M28 74L18 90H23L15 108H41L33 90H38L28 74z"/>
+    <path d="M146 116V109M146 80L137 94H142L134 109H158L150 94H155L146 80z"/>
+    <path d="M176 116V108M176 70L165 88H171L162 108H190L181 88H187L176 70z"/>
+    <path d="M99 116V111M99 97L93 111H105L99 97z" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="135" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SOMEONE LIVED HERE</text>
+</svg>

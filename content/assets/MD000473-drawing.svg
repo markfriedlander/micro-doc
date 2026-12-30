@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 112c8-6 12 6 20 0s12 6 20 0 12 6 20 0 12 6 20 0 12 6 20 0 12 6 20 0 12 6 20 0 12 6 20 0"/>
+    <path d="M28 122c8-5 12 5 20 0s12 5 20 0 12 5 20 0 12 5 20 0 12 5 20 0 12 5 20 0 12 5 20 0" stroke-width="1" stroke-dasharray="2 3"/>
+    <circle cx="100" cy="58" r="4"/>
+    <path d="M100 62v26M100 88l-6 18M100 88l6 18"/>
+    <path d="M100 68c-12-14-30-20-52-18 10 6 14 12 16 20 8-6 20-6 36-2z"/>
+    <path d="M100 68c12-14 30-20 52-18-10 6-14 12-16 20-8-6-20-6-36-2z"/>
+    <circle cx="100" cy="16" r="3" stroke-width="1"/>
+    <path d="M100 8v-3M108 16h3M92 16h-3M106 10l2-2M94 10l-2-2" stroke-width="1"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.5">THE MIND IS ITS OWN PLACE</text>
+</svg>

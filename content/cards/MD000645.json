@@ -1,0 +1,293 @@
+{
+  "id": "MD000645",
+  "subject": {
+    "title": "Treaty of Versailles (1919)",
+    "canon_ref": "canon.txt:1020"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1919",
+    "kind": "event",
+    "start": 1919,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The “war guilt clause” never uses the word “guilt.”",
+  "turn": "So who put the guilt in?",
+  "body": "In Article 231 of the Treaty of Versailles (1919), Germany accepts “responsibility” for the losses it and its allies caused their enemies in the First World War. The US State Department’s annotated edition says it was written to settle liability. Germany heard a verdict, and fought it for years.",
+  "story": [
+    {
+      "label": "Two articles",
+      "text": "Paris, April 1919. The Allies want Germany to pay for the war, and know it can’t pay for it all.\n\nSo the drafters split the problem. Article 231 makes Germany and its allies responsible for all the damage, in a war “imposed” by their aggression. Article 232 admits Germany can’t repay it all, and sets limits. That part was there to justify taking less to the French and British public."
+    },
+    {
+      "label": "On my lips",
+      "text": "7 May 1919. At the Trianon Palace, Versailles, the German foreign minister, Count Brockdorff-Rantzau, is handed the text, and at once reads out a statement: “We are required to admit that we alone are war-guilty; such an admission on my lips would be a lie.” He does concede some responsibility.\n\nHis delegation’s translation has Germany responsible “als Urheber,” as author. At home, Article 231 becomes the *Schuldartikel*, the guilt article."
+    },
+    {
+      "label": "The same words",
+      "text": "The treaties with Austria and Hungary carried the same clause. Neither country, the State Department’s annotators wrote, found “guilt” in it.\n\nThe Allies never corrected the German reading. They saw no use, the annotators say, in denying “an implication which they believed to be true, even though not intended.” On 16 June, their formal reply said it outright: Germany had “planned and started the war.”"
+    },
+    {
+      "label": "All or nothing",
+      "text": "On 22 June, Germany’s National Assembly voted 237 to 138 to sign, but not to accept Article 231. The Allies answered that the treaty must be signed whole. The next day Germany gave in, “yielding to superior force.”\n\nIn William Orpen’s painting of the signing, the statesmen sit in a low row under the great mirrors, and a German delegate signs with his back to us."
+    },
+    {
+      "label": "Long after",
+      "text": "Germany’s Foreign Office had a department for rebutting the charge. Undoing the treaty became a cause that, the US Holocaust Memorial Museum says, gave the radical right, Hitler’s party included, credibility with voters. In 1937 Hitler announced that he was withdrawing Germany’s signature from the clause.\n\nThe guilt reading outlived him. The museum’s own page says the clause made Germany accept “complete responsibility for initiating World War I.”"
+    }
+  ],
+  "meaning": "One way to see it: the drafters were writing a bill, and the Germans were reading a judgment. The Allies let that reading stand, because they agreed with the judgment, and had said so.",
+  "closing": "Why might one sentence hurt more than the bill that came with it?",
+  "related": [
+    {
+      "id": "MD000278",
+      "why": "The war this treaty ended, told from its last morning."
+    },
+    {
+      "id": "MD000608",
+      "why": "The German Empire was proclaimed in the same Hall of Mirrors in 1871."
+    },
+    {
+      "id": "MD000362",
+      "why": "The palace itself, when kings lived there."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Article 231 was written, and read (Office of the Historian)",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1"
+    },
+    {
+      "kind": "read",
+      "title": "The German reply of 7 May 1919, in full",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv03/d11"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Versailles Treaty, June 28, 1919: Part VIII, Reparation",
+      "publisher": "Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/partviii.asp",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body, Two articles: the text of Article 231, first half"
+    },
+    {
+      "title": "The Versailles Treaty, June 28, 1919: Part VIII, Reparation",
+      "publisher": "Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/partviii.asp",
+      "accessed": "2026-12-27",
+      "supports": "Body: whose losses are meant"
+    },
+    {
+      "title": "The Versailles Treaty, June 28, 1919: Part VIII, Reparation",
+      "publisher": "Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/partviii.asp",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body, Two articles: the text of Article 231, second half"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "Body: written to settle liability for damage"
+    },
+    {
+      "title": "The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/collections/item/object/20780",
+      "accessed": "2026-12-27",
+      "supports": "Body, All or nothing: signed 28 June 1919 in the Hall of Mirrors; Orpen’s painting"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "Two articles: April 1919, two clauses, one to establish and one to limit"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "Two articles: why the second part was there"
+    },
+    {
+      "title": "The Versailles Treaty, June 28, 1919: Part VIII, Reparation",
+      "publisher": "Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/partviii.asp",
+      "accessed": "2026-12-27",
+      "supports": "Two articles: Article 232’s limits: damage to civilians and a further list"
+    },
+    {
+      "title": "The Versailles Treaty, June 28, 1919: Part VIII, Reparation",
+      "publisher": "Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/partviii.asp",
+      "accessed": "2026-12-27",
+      "supports": "Two articles: Germany can’t repay it all"
+    },
+    {
+      "title": "Peace Congress (Versailles), Plenary Session of May 7, 1919",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv03/d11",
+      "accessed": "2026-12-27",
+      "supports": "On my lips: the text handed over before he speaks"
+    },
+    {
+      "title": "Peace Congress (Versailles), Plenary Session of May 7, 1919",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv03/d11",
+      "accessed": "2026-12-27",
+      "supports": "On my lips: a statement read out, straight after the text is handed over"
+    },
+    {
+      "title": "Peace Congress (Versailles), Plenary Session of May 7, 1919",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv03/d11",
+      "accessed": "2026-12-27",
+      "supports": "On my lips: the reply"
+    },
+    {
+      "title": "Peace Congress (Versailles), Plenary Session of May 7, 1919",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv03/d11",
+      "accessed": "2026-12-27",
+      "supports": "On my lips: some responsibility granted"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "On my lips: the translation"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "On my lips: the Schuldartikel"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "The same words: carried over literally"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "The same words: no guilt found there"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "The same words, meaning: why the Allies did not correct the German reading"
+    },
+    {
+      "title": "Reply of the Allied and Associated Powers to the observations of the German Delegation on the conditions of peace (June 16)",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv06/d93",
+      "accessed": "2026-12-27",
+      "supports": "The same words, meaning: the Allies state the judgment outright"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "All or nothing: Article 231 excepted, and the vote"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "All or nothing: the Allied answer"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "All or nothing: 23 June"
+    },
+    {
+      "title": "Kriegsschuldfrage (The War Guilt Question, in German)",
+      "publisher": "Deutsches Historisches Museum, LeMO",
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/kriegsschuldfrage.html",
+      "accessed": "2026-12-27",
+      "supports": "Long after: the Foreign Office’s war guilt department"
+    },
+    {
+      "title": "Treaty of Versailles",
+      "publisher": "Holocaust Encyclopedia, United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-i-treaties-and-reparations",
+      "accessed": "2026-12-27",
+      "supports": "Long after: revision and the radical right"
+    },
+    {
+      "title": "Papers Relating to the Foreign Relations of the United States: the Treaty of Versailles, annotated, Articles 231 to 244",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1",
+      "accessed": "2026-12-27",
+      "supports": "Long after: Hitler, 30 January 1937"
+    },
+    {
+      "title": "Peace Congress (Versailles), Plenary Session of May 7, 1919",
+      "publisher": "US Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv03/d11",
+      "accessed": "2026-12-27",
+      "supports": "On my lips: the place and the man"
+    },
+    {
+      "title": "Treaty of Versailles",
+      "publisher": "Holocaust Encyclopedia, United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-i-treaties-and-reparations",
+      "accessed": "2026-12-27",
+      "supports": "Long after: the museum’s wording"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000645.jpg",
+    "render": "original",
+    "description": "William Orpen’s painting of the signing: a row of statesmen at a long table, small beneath the arches and dark mirrors of the Hall of Mirrors, as the German delegate Johannes Bell signs with his back to us and Hermann Müller leans over him.",
+    "creator": "William Orpen",
+    "source_page": "https://commons.wikimedia.org/wiki/File:William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg",
+    "license": "Public domain",
+    "credit": "William Orpen, 1919; Imperial War Museums (Art.IWM ART 2856), public domain, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 2271×2720 to a 2,000 px long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "1b41ea4ea22abfef0a1c0e09260d47c3acb8af5da97d10f3032cc40093ececb8",
+    "bytes": 1035571,
+    "width": 1670,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000645-drawing.svg",
+    "description": "One page of ruled lines, with a single line drawn solid. Dotted lines lead from it both ways: left to a column of sums, right to a judge’s gavel. The label reads ARTICLE 231."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

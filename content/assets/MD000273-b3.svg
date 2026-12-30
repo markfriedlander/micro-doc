@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 40h120v62H40z"/>
+    <path d="M40 30h120" stroke-dasharray="4 3"/>
+    <path d="M100 30v10"/>
+    <path d="M88 59h24v24H88z"/>
+    <path d="M96 59v-3h8v3M96 83v3h8v-3M88 67h-3v8h3M112 67h3v8h-3" stroke-width="1"/>
+    <path d="M52 52c3-2 6 2 9 0M138 54c3-2 6 2 9 0M56 90c3-2 6 2 9 0M132 92c3-2 6 2 9 0M70 70c3-2 6 2 9 0M122 72c3-2 6 2 9 0" stroke-width="1"/>
+    <circle cx="52" cy="116" r="3" stroke-width="1"/><circle cx="72" cy="116" r="3" stroke-width="1"/><circle cx="92" cy="116" r="3" stroke-width="1"/><circle cx="112" cy="116" r="3" stroke-width="1"/><circle cx="132" cy="116" r="3" stroke-width="1"/><circle cx="152" cy="116" r="3" stroke-width="1"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE POOL</text>
+</svg>

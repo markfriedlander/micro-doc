@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 70h76M10 78h76"/>
+    <path d="M36 56h12v36H36z" stroke-width="1"/>
+    <path d="M30 64c8-10 18-4 22 4s-8 16-16 10 2-18 12-16 10 10 4 16-16 2-14-8 12-12 18-4" stroke-width="1.2"/>
+    <path d="M24 98L64 40" stroke-width="2"/>
+    <path d="M114 70h76M114 78h76"/>
+    <path d="M140 56h12v36h-12z" stroke-width="1"/>
+    <path d="M134 64c8-10 18-4 22 4s-8 16-16 10 2-18 12-16 10 10 4 16-16 2-14-8 12-12 18-4" stroke-width="1.2"/>
+    <path d="M146 66V30" stroke-width="2"/>
+    <path d="M142 34l4-6 4 6" stroke-width="1"/>
+    <path d="M100 40v70" stroke-width="0.7" stroke-dasharray="2 3"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SWORD OR PIN</text>
+</svg>

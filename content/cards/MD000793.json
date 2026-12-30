@@ -1,0 +1,233 @@
+{
+  "id": "MD000793",
+  "subject": {
+    "title": "King Kong (1933)",
+    "canon_ref": "canon.txt:506"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1933",
+    "kind": "released",
+    "start": 1933,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "King Kong was eighteen inches tall, in rabbit fur.",
+  "turn": "The man who built him was never happy with the fur.",
+  "body": "The giant ape of *King Kong* (1933) is mostly puppets, eighteen inches to two feet tall, moved by hand and photographed one frame at a time. The animators’ fingers kept ruffling his coat, so on screen it never quite lies still. It’s a flaw. It also makes him look furious.",
+  "story": [
+    {
+      "label": "Rabbit fur",
+      "text": "Marcel Delgado was working in a grocery store when Willis O’Brien, who animated dinosaurs, met him in an art class and lured him away.\n\nFor Kong he built metal bones and rubber muscles that stretched and tightened. Then he was handed rabbit fur. “I never was satisfied with that,” he recalled, “because I knew it would show the fingerprints of the animators.”"
+    },
+    {
+      "label": "Kong’s mad",
+      "text": "Each second of film took twenty-four exposures, and before each one somebody reached in and moved the ape a little. Just as Delgado had feared, the fur moved too.\n\nThe animators cringed. Then, the story goes, a studio executive saw the footage. “Hey! Look! Kong’s mad!” He thought the ape was bristling."
+    },
+    {
+      "label": "Whose chest?",
+      "text": "Others are in there too. Merian C. Cooper, who conceived the film, acted out moves for the animators. Many who knew him said they saw him there.\n\nWhen Kong beats his chest, it’s a man’s. A kettledrum failed; so did a chair, or the floor. “If wood will not take the place of flesh,” the sound chief reportedly said, “then let’s use flesh.” He took a drumstick to his assistant."
+    }
+  ],
+  "closing": "Watch the fur. Someone’s hand was just there.",
+  "related": [
+    {
+      "id": "MD000427",
+      "why": "Another film whose impossible things were built small, by hand."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "links": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Behind the Camera: King Kong",
+      "publisher": "Turner Classic Movies (Frank Miller)",
+      "url": "https://www.tcm.com/articles/158010/behind-the-camera",
+      "accessed": "2026-12-29",
+      "supports": "Body: one frame at a time"
+    },
+    {
+      "title": "'King Kong': The Eighth Wonder of the World",
+      "publisher": "NPR (Robert Malesky)",
+      "url": "https://www.npr.org/2008/06/29/92000622/king-kong-the-eighth-wonder-of-the-world",
+      "accessed": "2026-12-29",
+      "supports": "Headline: eighteen inches; a puppet"
+    },
+    {
+      "title": "Trade Secrets about The Eighth Wonder of the World",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/404772/trade-secrets-about-the-eighth-wonder-of-the-world",
+      "accessed": "2026-12-29",
+      "supports": "Headline: eighteen inches; rabbit fur"
+    },
+    {
+      "title": "Trade Secrets about The Eighth Wonder of the World",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/404772/trade-secrets-about-the-eighth-wonder-of-the-world",
+      "accessed": "2026-12-29",
+      "supports": "Body: more than one puppet; two feet"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Turn; Rabbit fur: never satisfied; fingerprints"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Body: 1933"
+    },
+    {
+      "title": "Behind the Camera: King Kong",
+      "publisher": "Turner Classic Movies (Frank Miller)",
+      "url": "https://www.tcm.com/articles/158010/behind-the-camera",
+      "accessed": "2026-12-29",
+      "supports": "Body: the fur never still; the flaw"
+    },
+    {
+      "title": "Retrotechtacular: The Revolutionary Visual Effects of King Kong",
+      "publisher": "Hackaday",
+      "url": "https://hackaday.com/2023/03/10/retrotechtacular-the-revolutionary-visual-effects-of-king-kong",
+      "accessed": "2026-12-29",
+      "supports": "Body: the mistake helped"
+    },
+    {
+      "title": "Trade Secrets about The Eighth Wonder of the World",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/404772/trade-secrets-about-the-eighth-wonder-of-the-world",
+      "accessed": "2026-12-29",
+      "supports": "Body: mostly (life-size parts for close-ups)"
+    },
+    {
+      "title": "Trade Secrets about The Eighth Wonder of the World",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/404772/trade-secrets-about-the-eighth-wonder-of-the-world",
+      "accessed": "2026-12-29",
+      "supports": "Rabbit fur: O’Brien animated dinosaurs"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Rabbit fur: art class; grocery store"
+    },
+    {
+      "title": "Behind the Camera: King Kong",
+      "publisher": "Turner Classic Movies (Frank Miller)",
+      "url": "https://www.tcm.com/articles/158010/behind-the-camera",
+      "accessed": "2026-12-29",
+      "supports": "Rabbit fur: metal bones"
+    },
+    {
+      "title": "Behind the Camera: King Kong",
+      "publisher": "Turner Classic Movies (Frank Miller)",
+      "url": "https://www.tcm.com/articles/158010/behind-the-camera",
+      "accessed": "2026-12-29",
+      "supports": "Rabbit fur: metal bones; muscles stretched and tightened"
+    },
+    {
+      "title": "Behind the Camera: King Kong",
+      "publisher": "Turner Classic Movies (Frank Miller)",
+      "url": "https://www.tcm.com/articles/158010/behind-the-camera",
+      "accessed": "2026-12-29",
+      "supports": "Kong’s mad: 24 exposures"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Kong’s mad: the fur moved; cringed; the executive"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Kong’s mad: as Delgado feared; bristling"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Whose chest?: Cooper conceived the film"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Whose chest?: acted out the moves; seen in Kong"
+    },
+    {
+      "title": "Kong’s sounds (quoting filmsound.org)",
+      "publisher": "U.S.O. Project",
+      "url": "https://usoproject.blogspot.com/2009/07/?m=1",
+      "accessed": "2026-12-29",
+      "supports": "Whose chest?: the drumstick and the assistant"
+    },
+    {
+      "title": "King Kong: The origin of sci-fi movie sounds",
+      "publisher": "kottke.org, quoting Aaron Reese at Hopes&Fears",
+      "url": "https://kottke.org/tag/King%20Kong",
+      "accessed": "2026-12-29",
+      "supports": "Whose chest?: the quotation"
+    },
+    {
+      "title": "King Kong: The origin of sci-fi movie sounds",
+      "publisher": "kottke.org, quoting Aaron Reese at Hopes&Fears",
+      "url": "https://kottke.org/tag/King%20Kong",
+      "accessed": "2026-12-29",
+      "supports": "Whose chest?: the floor"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Whose chest?: the kettledrum; the cane chair"
+    },
+    {
+      "title": "King Kong",
+      "publisher": "Invention & Technology (American Heritage)",
+      "url": "https://inventionandtech.com/node/86642",
+      "accessed": "2026-12-29",
+      "supports": "Whose chest?: the sound chief; same story"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:King_Kong_vs_Tyrannosaurus.jpg",
+    "description": "A 1933 publicity picture for King Kong: Kong swings a branch at a tyrannosaur in a dark jungle, while Fay Wray watches from a tree stump at the upper right.",
+    "credit": "Studio publicity photograph, 1933, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000793-drawing.svg",
+    "description": "Two fingers and a thumb reach in from the right and press the shoulder of a small standing ape puppet. The fur is ruffled where they touch. A ruler beside him runs from floor to head. Label: EIGHTEEN INCHES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 24v92M60 24v92M80 24v92M100 24v92M120 24v92M140 24v92M160 24v92M30 34h140M30 54h140M30 74h140M30 94h140M30 112h140" stroke-width="0.7"/>
+    <circle cx="104" cy="70" r="34" stroke-dasharray="3 3"/>
+    <path d="M98 70h12M104 64v12" stroke-width="1.2"/>
+    <path d="M62 112L148 28" stroke-width="2.2"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STRUCK OFF</text>
+</svg>

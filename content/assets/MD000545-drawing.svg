@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 20h44M14 28h36M14 36h40M14 44h30M14 52h42M14 60h34M14 68h38M14 76h44M14 84h28M14 92h40M14 100h34M14 108h42M14 116h30" stroke-width="1"/>
+    <path d="M64 64h12M72 60l5 4-5 4" stroke-width="1"/>
+    <rect x="86" y="12" width="66" height="108" rx="6"/>
+    <rect x="94" y="20" width="50" height="34" rx="2"/>
+    <path d="M99 28h26M99 36h32M99 44h22" stroke-width="1"/>
+    <rect x="96" y="32.500" width="46" height="7" stroke-width="1"/>
+    <circle cx="119" cy="87" r="25"/>
+    <circle cx="119" cy="87" r="8"/>
+    <path d="M119 68a19 19 0 0 1 17 11M138 73l-2 6-6-1" stroke-width="1"/>
+    <path d="M190 104c-12-2-24-6-34-12-6-3-10-6-15-7-5-1-6 5-2 7 7 4 13 9 18 15 7 7 18 12 33 14"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">KEEP TURNING</text>
+</svg>

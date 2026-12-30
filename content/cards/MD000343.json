@@ -1,0 +1,220 @@
+{
+  "id": "MD000343",
+  "subject": {
+    "title": "Las Meninas — Diego Velázquez",
+    "canon_ref": "canon.txt:777 9.\tLas Meninas — Diego Velázquez"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "1656",
+    "kind": "painted",
+    "start": 1656,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The painter looks up from his canvas, straight at you.",
+  "turn": "Who is standing where you are standing?",
+  "body": "In *Las Meninas* (1656), Diego Velázquez paints the Infanta Margarita among her attendants, and himself, brush in hand, at an enormous canvas we see only from behind. He seems to look straight at us. A mirror on the far wall holds the blurred king and queen.",
+  "story": [
+    {
+      "label": "The mirror",
+      "text": "At the back hangs a mirror in a heavy ebony frame. The Met’s 1989 catalogue calls it the key: in it, blurred, are King Philip IV and Queen Mariana.\n\nOn one reading, they stand in front of the picture, where we stand, and Velázquez seems to be painting us. The catalogue calls it an unsolved enigma. Gombrich called it “the most daring case of drawing the beholder into the picture.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000343-b1.svg",
+        "description": "One possible reading, not a certainty: a schematic plan of the room seen from above, not a measured one: the mirror on the back wall, the painter’s canvas and the figures in the room, and two dashed sightlines running from the mirror out past the open front of the picture to two figures standing where the viewer stands. Labelled PLAN, SCHEMATIC."
+      }
+    },
+    {
+      "label": "Forty-four answers",
+      "text": "Few could see it at first: it hung in private apartments of the Alcázar, the royal palace in Madrid. It soon counted as a masterwork all the same. Is the whole scene itself a reflection in a mirror? That speculation, the Museu Picasso says, has long been central.\n\nFrom August to December 1957, Picasso answered in paint: 44 interpretations, 14 of the Infanta alone, each canvas dated on the back."
+    }
+  ],
+  "closing": "If the king and queen stand where you stand, who is the painting for?",
+  "related": [
+    {
+      "id": "MD000325",
+      "why": "Another mirror at the back of a room; van Eyck’s painting belonged to the Spanish kings and hung in their palace in Madrid."
+    },
+    {
+      "id": "MD000040",
+      "why": "Picasso again: in 1957 he made 44 interpretations of Las Meninas, now kept together in Barcelona."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Forgetting Velázquez: Las Meninas (Museu Picasso, Barcelona)",
+      "url": "https://museupicassobcn.cat/microsite/oblidant-velazquez-las-meninas/Forgetting_Velazquez_Las_Meninas.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Velázquez, Las Meninas",
+      "publisher": "ColourLex (quoting the Metropolitan Museum of Art’s 1989 Velázquez catalogue, by Alfonso E. Pérez Sánchez and Julián Gállego)",
+      "url": "https://colourlex.com/project/velazquez-las-meninas/",
+      "accessed": "2026-12-19",
+      "supports": "Body and date: Velázquez painted Las Meninas in 1656"
+    },
+    {
+      "title": "Velázquez, Las Meninas",
+      "publisher": "ColourLex (quoting the Metropolitan Museum of Art’s 1989 Velázquez catalogue, by Alfonso E. Pérez Sánchez and Julián Gállego)",
+      "url": "https://colourlex.com/project/velazquez-las-meninas/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the Infanta Margarita among her attendants"
+    },
+    {
+      "title": "Velázquez, Las Meninas",
+      "publisher": "ColourLex (quoting the Metropolitan Museum of Art’s 1989 Velázquez catalogue, by Alfonso E. Pérez Sánchez and Julián Gállego)",
+      "url": "https://colourlex.com/project/velazquez-las-meninas/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and body: Velázquez at an enormous canvas seen from behind, seeming to look at the viewer"
+    },
+    {
+      "title": "Velázquez, Las Meninas",
+      "publisher": "ColourLex (quoting the Metropolitan Museum of Art’s 1989 Velázquez catalogue, by Alfonso E. Pérez Sánchez and Julián Gállego)",
+      "url": "https://colourlex.com/project/velazquez-las-meninas/",
+      "accessed": "2026-12-19",
+      "supports": "Turn, body and The mirror: the mirror in an ebony frame, the 'key', reflecting the blurred king and queen"
+    },
+    {
+      "title": "Velázquez, Las Meninas",
+      "publisher": "ColourLex (quoting the Metropolitan Museum of Art’s 1989 Velázquez catalogue, by Alfonso E. Pérez Sánchez and Julián Gállego)",
+      "url": "https://colourlex.com/project/velazquez-las-meninas/",
+      "accessed": "2026-12-19",
+      "supports": "The mirror: the reflected figures are King Philip IV and Queen Mariana"
+    },
+    {
+      "title": "Velázquez, Las Meninas",
+      "publisher": "ColourLex (quoting the Metropolitan Museum of Art’s 1989 Velázquez catalogue, by Alfonso E. Pérez Sánchez and Julián Gállego)",
+      "url": "https://colourlex.com/project/velazquez-las-meninas/",
+      "accessed": "2026-12-19",
+      "supports": "The mirror: the reflected figures are King Philip IV and Queen Mariana"
+    },
+    {
+      "title": "Velázquez, Las Meninas",
+      "publisher": "ColourLex (quoting the Metropolitan Museum of Art’s 1989 Velázquez catalogue, by Alfonso E. Pérez Sánchez and Julián Gállego)",
+      "url": "https://colourlex.com/project/velazquez-las-meninas/",
+      "accessed": "2026-12-19",
+      "supports": "Image: the canvas is in the Prado, 318 x 276 cm"
+    },
+    {
+      "title": "Velázquez, Las Meninas",
+      "publisher": "ColourLex (quoting the Metropolitan Museum of Art’s 1989 Velázquez catalogue, by Alfonso E. Pérez Sánchez and Julián Gállego)",
+      "url": "https://colourlex.com/project/velazquez-las-meninas/",
+      "accessed": "2026-12-19",
+      "supports": "The mirror: the catalogue calls the painting an unsolved enigma"
+    },
+    {
+      "title": "Forgetting Velázquez. Las Meninas (exhibition guide)",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/microsite/oblidant-velazquez-las-meninas/Forgetting_Velazquez_Las_Meninas.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The mirror: Gombrich's phrase"
+    },
+    {
+      "title": "Forgetting Velázquez. Las Meninas (exhibition guide)",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/microsite/oblidant-velazquez-las-meninas/Forgetting_Velazquez_Las_Meninas.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The mirror: the royal reflection extends the picture's space into the viewer's"
+    },
+    {
+      "title": "Forgetting Velázquez. Las Meninas (exhibition guide)",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/microsite/oblidant-velazquez-las-meninas/Forgetting_Velazquez_Las_Meninas.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Fifty-eight answers: speculation that the whole canvas is a mirror reflection has long been central"
+    },
+    {
+      "title": "Forgetting Velázquez. Las Meninas: exhibition areas",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/microsite/oblidant-velazquez-las-meninas/ambits_sala_a_en.htm",
+      "accessed": "2026-12-19",
+      "supports": "Fifty-eight answers: it was kept in the private apartments at the Alcázar, yet soon counted as a masterwork"
+    },
+    {
+      "title": "Forgetting Velázquez. Las Meninas: exhibition areas",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/microsite/oblidant-velazquez-las-meninas/ambits_sala_a_en.htm",
+      "accessed": "2026-12-19",
+      "supports": "Fifty-eight answers: Picasso's analysis, August to December 1957; 44 interpretations in a suite of 58 works"
+    },
+    {
+      "title": "Forgetting Velázquez. Las Meninas (exhibition guide)",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/microsite/oblidant-velazquez-las-meninas/Forgetting_Velazquez_Las_Meninas.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Fifty-eight answers: fourteen of them are of the Infanta"
+    },
+    {
+      "title": "Why and how a new presentation of Las Meninas",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/en/whats-on/news/why-and-how-new-presentation-las-meninas",
+      "accessed": "2026-12-19",
+      "supports": "Fifty-eight answers: Picasso insisted the series stay together and gave it to the museum in 1968"
+    },
+    {
+      "title": "Why and how a new presentation of Las Meninas",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/en/whats-on/news/why-and-how-new-presentation-las-meninas",
+      "accessed": "2026-12-19",
+      "supports": "Fifty-eight answers: he dated every canvas on the back"
+    },
+    {
+      "title": "The Arnolfini Portrait",
+      "publisher": "The National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-19",
+      "supports": "Related (Arnolfini): the van Eyck, with its mirror, passed into the Spanish royal collection"
+    },
+    {
+      "title": "The Arnolfini Portrait",
+      "publisher": "The National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-19",
+      "supports": "Related (Arnolfini): in the 1700 royal inventory it was still in the palace at Madrid"
+    },
+    {
+      "title": "Forgetting Velázquez. Las Meninas (exhibition guide)",
+      "publisher": "Museu Picasso, Barcelona",
+      "url": "https://museupicassobcn.cat/microsite/oblidant-velazquez-las-meninas/Forgetting_Velazquez_Las_Meninas.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Fifty-eight answers: the Alcázar, the royal palace in Madrid"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000343.jpg",
+    "render": "original",
+    "description": "Las Meninas by Diego Velázquez (1656, Museo del Prado): the Infanta Margarita with her maids of honour, two dwarfs and a dog; Velázquez at a large canvas on the left; a mirror on the back wall and a man in a lit doorway.",
+    "creator": "Diego Velázquez",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/3840px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+    "license": "Public domain (faithful reproduction of a 1656 painting; PD-Art per the Commons file page)",
+    "credit": "Diego Velázquez, Las Meninas, 1656, Museo del Prado; photograph from The Prado in Google Earth, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Wikimedia's 3840 px rendition of the 26065 × 30000 px original, downscaled to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "1af497bda3b45d36fbae2dd6917fbeb8e92192ae9a462897b4a380d1e5f0047d",
+    "width": 1737,
+    "height": 2000,
+    "bytes": 734773
+  },
+  "drawing": {
+    "file": "MD000343-drawing.svg",
+    "description": "The tall back of a canvas with the painter beside it, a small framed mirror on the far wall holding two tiny heads, and an open doorway with a figure on the steps."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

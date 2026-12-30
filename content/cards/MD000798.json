@@ -1,0 +1,308 @@
+{
+  "id": "MD000798",
+  "subject": {
+    "title": "Angkor Wat — Cambodia",
+    "canon_ref": "canon.txt:818"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "12th century",
+    "kind": "built",
+    "start": 1113,
+    "end": 1150,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1632 a Japanese pilgrim wrote his name on Angkor Wat.",
+  "turn": "Pilgrims like him believed they had reached India.",
+  "body": "King Suryavarman II built Angkor Wat, in Cambodia, for the Hindu god Vishnu in the 12th century. Later it became a Buddhist shrine. Japanese pilgrims took it for Jetavana, the monastery in India where the Buddha is said to have lived. The oldest known plan of the temple is Japanese.",
+  "story": [
+    {
+      "label": "The pillar",
+      "text": "New Year, 1632. Morimoto Ukondayu Kazufusa has crossed “thousands of miles by sea,” he writes in ink on a stone pillar, to offer four images of the Buddha. He asks prosperity for his father, who is living, and prays for his mother, who is not.\n\nHis is the longest of fourteen Japanese inscriptions there. Most give little more than a name and a home town."
+    },
+    {
+      "label": "The plan",
+      "text": "Morimoto got home as Japan was closing. From 1635, returning from abroad could mean death. Yet a lord’s essays, two centuries on, say he reached “India,” visited Jetavana and sketched it.\n\nA copy of a plan labelled Jetavana survives in Mito. It shows a moat, and galleries within galleries: Angkor Wat. Who drew it isn’t settled. A note credits an interpreter; the scholar Yoshiaki Ishizawa suspected an alias, perhaps Morimoto’s.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000798-b2.jpg",
+        "description": "The Jetavana plan, in black and white: a broad moat crossed by four causeways, square galleries nested inside one another, and small Japanese-looking pavilions. The entrance side is at the bottom.",
+        "creator": "Unknown Japanese artist, 17th century; the surviving copy is believed to date from 1715",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Japan_angkor.JPG",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Japan_angkor.JPG",
+        "license": "Public domain",
+        "credit": "Plan of Angkor Wat as Jetavana, 17th century, copy in the Shokokan Museum, Mito, via Wikimedia Commons (public domain)",
+        "accessed": "2026-12-29",
+        "modifications": "None; the source file is only 646×617 px and is used as is (no upscaling).",
+        "restrictions": null,
+        "sha256": "cbda89d4c047fdc642b2986e327829b1f921dca0c8d65683c48502cd70aad960",
+        "width": 646,
+        "height": 617,
+        "bytes": 477144
+      }
+    },
+    {
+      "label": "Never lost",
+      "text": "In the 19th century, France told a story of a lost city in the jungle. Its own officers noted monks worshipping there. One French expedition set up its base in pilgrims’ huts at the temple’s foot.\n\nIn 2019 archaeologists published dates from the mounds where people had lived around the temple. The dates had a gap, perhaps a change of use, but Angkor Wat, they concluded, “was never completely abandoned.”"
+    }
+  ],
+  "meaning": "The pilgrims had the wrong country and the wrong monastery. They were right that the Buddha was honoured there. A temple made for one god had become holy to another faith, and people had kept coming.",
+  "closing": "Was he lost, if the place he reached was holy to him?",
+  "related": [
+    {
+      "id": "MD000766",
+      "why": "The country around it, and the dancer who kept its royal dance alive."
+    },
+    {
+      "id": "MD000125",
+      "why": "Another great building made for one faith and then used by another."
+    },
+    {
+      "id": "MD000266",
+      "why": "A Buddhist temple from the start, on Java, some three centuries older."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Yoshiaki Ishizawa on the pilgrims and their plan (PDF)",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Angkor, the “lost” city and the archaeological park (ISEAS Library)",
+      "url": "https://www.iseas.edu.sg/library/blog/highlights-happenings/angkor"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline; The pillar: Morimoto’s inscription, 1632"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn: they thought it was in southern India"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Turn, body: the pilgrims took it for Jetavana"
+    },
+    {
+      "title": "Unfinished Business: Buddhist Reuse of Angkor Wat and Its Historical and Political Significance (Jinah Kim, 2010)",
+      "publisher": "Artibus Asiae, copy at the Courtauld Institute of Art",
+      "url": "https://courtauld.ac.uk/wp-content/uploads/2022/06/JinahKimAngkorWat.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body, meaning: a temple of Vishnu that later became a Buddhist holy place"
+    },
+    {
+      "title": "Unfinished Business: Buddhist Reuse of Angkor Wat and Its Historical and Political Significance (Jinah Kim, 2010)",
+      "publisher": "Artibus Asiae, copy at the Courtauld Institute of Art",
+      "url": "https://courtauld.ac.uk/wp-content/uploads/2022/06/JinahKimAngkorWat.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body; date: built by Suryavarman II in the 12th century, for Vishnu"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: what Jetavana was"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: the oldest existing plan"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body; The plan: the plan is Japanese, and the surviving sheet is thought to be a copy"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pillar: thousands of miles by sea"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pillar: for his father, and for his late mother"
+    },
+    {
+      "title": "An Ancient Japanese Map is a Time Portal to Angkor Wat in the 17th Century",
+      "publisher": "Hello Angkor",
+      "url": "https://helloangkor.com/an-ancient-japanese-map-a-time-portal-to-angkor-wat-in-the-17th-century/",
+      "accessed": "2026-12-29",
+      "supports": "The pillar: fourteen inscriptions"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pillar: his is the only long one; most give name and birthplace"
+    },
+    {
+      "title": "Symposium Shows Cambodian-Japanese Ties",
+      "publisher": "The Cambodia Daily",
+      "url": "https://english.cambodiadaily.com/?p=64908",
+      "accessed": "2026-12-29",
+      "supports": "Headline; The pillar: Morimoto, 1632, four images of the Buddha"
+    },
+    {
+      "title": "The World's Oldest Plan of Angkor",
+      "publisher": "Angkor Database",
+      "url": "https://angkordatabase.asia/publications/the-worlds-oldest-plan-of-angkor",
+      "accessed": "2026-12-29",
+      "supports": "The pillar: his pious purpose"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The plan: the 1635 ban"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The plan: the lord’s essays, 1821 to 1841"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The plan: he visited Jetavana and sketched it"
+    },
+    {
+      "title": "The World's Oldest Plan of Angkor",
+      "publisher": "Angkor Database",
+      "url": "https://angkordatabase.asia/publications/the-worlds-oldest-plan-of-angkor",
+      "accessed": "2026-12-29",
+      "supports": "The plan: kept in Mito"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The plan: the note on the back, naming an interpreter"
+    },
+    {
+      "title": "The World’s Oldest Plan of Angkor Vat: The Japanese So-called Jetavana, an Illustrated Plan of the Seventeenth Century (Yoshiaki Ishizawa, 2015)",
+      "publisher": "UDAYA, Journal of Khmer Studies, via Angkor Database",
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-worlds-oldest-plan-of-angkor/03_Yoshiaki-Ishizawa.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The plan: who drew it is not settled"
+    },
+    {
+      "title": "The World's Oldest Plan of Angkor",
+      "publisher": "Angkor Database",
+      "url": "https://angkordatabase.asia/publications/the-worlds-oldest-plan-of-angkor",
+      "accessed": "2026-12-29",
+      "supports": "The plan: an interpreter; an alias; Morimoto the likely author"
+    },
+    {
+      "title": "Unfinished Business: Buddhist Reuse of Angkor Wat and Its Historical and Political Significance (Jinah Kim, 2010)",
+      "publisher": "Artibus Asiae, copy at the Courtauld Institute of Art",
+      "url": "https://courtauld.ac.uk/wp-content/uploads/2022/06/JinahKimAngkorWat.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The plan: a moat, and galleries within galleries"
+    },
+    {
+      "title": "Angkor, the city, and Angkor, the archaeological park",
+      "publisher": "ISEAS – Yusof Ishak Institute Library",
+      "url": "https://www.iseas.edu.sg/library/blog/highlights-happenings/angkor",
+      "accessed": "2026-12-29",
+      "supports": "Never lost: the lost-city story, and the officers’ own notes"
+    },
+    {
+      "title": "Angkor, the city, and Angkor, the archaeological park",
+      "publisher": "ISEAS – Yusof Ishak Institute Library",
+      "url": "https://www.iseas.edu.sg/library/blog/highlights-happenings/angkor",
+      "accessed": "2026-12-29",
+      "supports": "Never lost: the expedition’s base"
+    },
+    {
+      "title": "Temple occupation and the tempo of collapse at Angkor Wat, Cambodia (Carter et al., 2019), abstract",
+      "publisher": "PNAS, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1821879116&format=json&resultType=core",
+      "accessed": "2026-12-29",
+      "supports": "Never lost: never completely abandoned"
+    },
+    {
+      "title": "Temple occupation and the tempo of collapse at Angkor Wat, Cambodia (Carter et al., 2019), abstract",
+      "publisher": "PNAS, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1821879116&format=json&resultType=core",
+      "accessed": "2026-12-29",
+      "supports": "Never lost: one gap in the dates, and their suggested reason"
+    },
+    {
+      "title": "Temple occupation and the tempo of collapse at Angkor Wat, Cambodia (Carter et al., 2019), abstract",
+      "publisher": "PNAS, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1821879116&format=json&resultType=core",
+      "accessed": "2026-12-29",
+      "supports": "Never lost: residential use"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000798.jpg",
+    "render": "original",
+    "description": "Angkor Wat from the air: the temple’s towers in a clearing, ringed by forest, inside a wide rectangular moat with a causeway across it.",
+    "creator": "Charles J Sharp",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Angkor-Wat-from-the-air.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Angkor-Wat-from-the-air.JPG",
+    "license": "CC BY 2.5",
+    "credit": "Charles J Sharp, CC BY 2.5, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 2272 × 1704 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.5).",
+    "sha256": "a72b6feb61feaf4d41448038e142f6cacc761c3ec27b9d7fc716d528192b0629",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 700822
+  },
+  "drawing": {
+    "file": "MD000798-drawing.svg",
+    "description": "A pilgrim in a wide sedge hat, seen from behind with a staff, looks across the moat at Angkor Wat’s five towers."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,340 @@
+{
+  "id": "MD000282",
+  "subject": {
+    "title": "Faraday’s ring experiment",
+    "canon_ref": "canon.txt:190 32.\tMichael Faraday – Electromagnetism"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1831",
+    "kind": "discovered",
+    "start": 1831,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "August 1831: Faraday’s needle jumped, then went still.",
+  "body": "In August 1831 Michael Faraday wound two coils of wire on an iron ring. On 29 August, connecting a battery to one made a needle wired to the other jump, then settle; disconnecting it made the needle jump the other way. In the ring, current came only from change.",
+  "closing": "Why does a generator have to keep turning?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Michael Faraday’s ring-coil apparatus",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+      "accessed": "2026-12-17",
+      "supports": "Body and The ring: success with the ring on 29 August 1831"
+    },
+    {
+      "title": "Michael Faraday’s ring-coil apparatus",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+      "accessed": "2026-12-17",
+      "supports": "Body: current in one coil induced a brief current in the other"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "Body and On, steady, off: the needle was affected at once, then came to rest while the contact continued"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "Body and On, steady, off: the needle came to rest as if indifferent"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "Body and On, steady, off: breaking contact deflected the needle the opposite way"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "Body, On, steady, off and Meaning: a continuing current caused no deflection"
+    },
+    {
+      "title": "September 4, 1821 and August 29, 1831: Faraday and Electromagnetism",
+      "publisher": "APS News, American Physical Society (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.aps.org/apsnews/2001/08/faraday-electromagnetism",
+      "accessed": "2026-12-17",
+      "supports": "The question: a blacksmith's son"
+    },
+    {
+      "title": "September 4, 1821 and August 29, 1831: Faraday and Electromagnetism",
+      "publisher": "APS News, American Physical Society (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.aps.org/apsnews/2001/08/faraday-electromagnetism",
+      "accessed": "2026-12-17",
+      "supports": "The question: apprenticed to a bookbinder at 14"
+    },
+    {
+      "title": "Michael Faraday’s electric magnetic rotation apparatus (motor)",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-electric-magnetic-rotation-apparatus-motor",
+      "accessed": "2026-12-17",
+      "supports": "The question: self-taught"
+    },
+    {
+      "title": "Michael Faraday’s electric magnetic rotation apparatus (motor)",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-electric-magnetic-rotation-apparatus-motor",
+      "accessed": "2026-12-17",
+      "supports": "The question: Ørsted's 1820 discovery that a current produces a magnetic field"
+    },
+    {
+      "title": "Michael Faraday’s electric magnetic rotation apparatus (motor)",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-electric-magnetic-rotation-apparatus-motor",
+      "accessed": "2026-12-17",
+      "supports": "The question: in 1821 Faraday built the first electric motor"
+    },
+    {
+      "title": "Michael Faraday’s electric magnetic rotation apparatus (motor)",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-electric-magnetic-rotation-apparatus-motor",
+      "accessed": "2026-12-17",
+      "supports": "The question: the 1821 date"
+    },
+    {
+      "title": "Michael Faraday’s ring-coil apparatus",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+      "accessed": "2026-12-17",
+      "supports": "The question: through the 1820s he sought to make electricity from magnetism"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "The question: Faraday's hope of obtaining electricity from magnetism"
+    },
+    {
+      "title": "Michael Faraday’s ring-coil apparatus",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+      "accessed": "2026-12-17",
+      "supports": "The ring: made in the Royal Institution's basement laboratory, August 1831"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "The ring: a welded iron ring six inches across"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "The ring: coil B connected to a galvanometer"
+    },
+    {
+      "title": "Michael Faraday’s generator",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator",
+      "accessed": "2026-12-17",
+      "supports": "The ring: a galvanometer detects current"
+    },
+    {
+      "title": "Michael Faraday’s ring-coil apparatus",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+      "accessed": "2026-12-17",
+      "supports": "The ring: wire made for bonnets"
+    },
+    {
+      "title": "Michael Faraday’s ring-coil apparatus",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+      "accessed": "2026-12-17",
+      "supports": "The ring: coils wound on opposite sides and insulated with cotton"
+    },
+    {
+      "title": "Michael Faraday’s ring-coil apparatus",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+      "accessed": "2026-12-17",
+      "supports": "The ring: probably about ten working days"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "Making it move: with a stronger battery the needle spun round four or five times"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "Making it move: with the contact continued, the needle stayed indifferent"
+    },
+    {
+      "title": "Michael Faraday’s generator",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator",
+      "accessed": "2026-12-17",
+      "supports": "Making it move: a magnet moved back and forth through a coil set the needle leaping"
+    },
+    {
+      "title": "September 4, 1821 and August 29, 1831: Faraday and Electromagnetism",
+      "publisher": "APS News, American Physical Society (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.aps.org/apsnews/2001/08/faraday-electromagnetism",
+      "accessed": "2026-12-17",
+      "supports": "Making it move: a copper disc rotated between the poles of a magnet induced a current"
+    },
+    {
+      "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, 1839)",
+      "publisher": "Faraday Museum, Instituto Superior Técnico, Lisbon",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html",
+      "accessed": "2026-12-17",
+      "supports": "Making it move: 'a permanent current of electricity' (the disc)"
+    },
+    {
+      "title": "September 4, 1821 and August 29, 1831: Faraday and Electromagnetism",
+      "publisher": "APS News, American Physical Society (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.aps.org/apsnews/2001/08/faraday-electromagnetism",
+      "accessed": "2026-12-17",
+      "supports": "Making it move: now known as the principle of the dynamo"
+    },
+    {
+      "title": "Safety at sea and lighthouses",
+      "publisher": "Gresham College",
+      "url": "https://www.gresham.ac.uk/watch-now/safety-sea-and-lighthouses",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere now: Holmes proposed a magneto-electric generator (steam-driven) based on Faraday's 1831 discovery"
+    },
+    {
+      "title": "Safety at sea and lighthouses",
+      "publisher": "Gresham College",
+      "url": "https://www.gresham.ac.uk/watch-now/safety-sea-and-lighthouses",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere now: in 1858 Holmes installed his light at South Foreland Lighthouse; 8 December, Faraday present"
+    },
+    {
+      "title": "September 4, 1821 and August 29, 1831: Faraday and Electromagnetism",
+      "publisher": "APS News, American Physical Society (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.aps.org/apsnews/2001/08/faraday-electromagnetism",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere now: the ring was the first transformer; modern transformers use the same principle"
+    },
+    {
+      "title": "September 4, 1821 and August 29, 1831: Faraday and Electromagnetism",
+      "publisher": "APS News, American Physical Society (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2025/https://www.aps.org/apsnews/2001/08/faraday-electromagnetism",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere now: modern transformers are still constructed on the same principle"
+    },
+    {
+      "title": "Michael Faraday’s generator",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere now and Meaning: virtually all electric power uses Faraday's principles, whatever the fuel"
+    },
+    {
+      "title": "Michael Faraday’s generator",
+      "publisher": "Royal Institution",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere now: the fuels drive a generator"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Faraday_ring_transformer.jpg",
+    "description": "Faraday’s induction ring of 1831, its iron ring wrapped in cotton-covered coils, as photographed for the Proceedings of the Institution of Electrical Engineers in 1922.",
+    "credit": "Proc. Institution of Electrical Engineers, 1922; public domain in the U.S., via Wikimedia Commons"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000282-drawing.svg",
+    "description": "An iron ring with a coil on each side: the left coil wired to a small battery, the right coil to a dial whose needle is tilted. Labelled INDUCTION."
+  },
+  "format": 2,
+  "turn": "Why did a steady current do nothing at all?",
+  "story": [
+    {
+      "label": "The question",
+      "text": "Faraday, a blacksmith’s son, was apprenticed to a bookbinder at 14 and taught himself science. In 1820 Hans Christian Ørsted showed that an electric current makes a magnetic field. In 1821 Faraday used that to build the first electric motor.\n\nCould it run the other way? Could magnetism make electricity? Through the 1820s, Faraday kept looking."
+    },
+    {
+      "label": "The ring",
+      "text": "A basement laboratory at the Royal Institution, August 1831. Faraday has a welded iron ring six inches across. On one side he winds coil A; on the other, coil B, wired to a galvanometer, a needle that swings when current flows.\n\nThe wire was made for bonnets. Winding and insulating the coils with cotton probably took about ten working days, the Royal Institution reckons."
+    },
+    {
+      "label": "On, steady, off",
+      "text": "On 29 August he connects coil A to a battery. “The galvanometer was immediately affected.” But with the battery still connected, “the needle soon came to rest in its natural position, as if quite indifferent.”\n\nHe breaks the contact. The needle swings again, “in the contrary direction.” On: a kick. Steady: nothing. Off: a kick the other way. In the ring, B gets current only when A’s current changes.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000282-b3.svg",
+        "description": "A schematic, not a measured trace. Above, the battery: off, then on for a long stretch, then off. Below, the needle in outline: a swing up when it switches on, rest while the current stays steady, a swing the other way when it switches off. Labelled ONLY AT THE SWITCH."
+      }
+    },
+    {
+      "label": "Making it move",
+      "text": "With a stronger battery each kick spun the needle round “four or five times.” A steady current still did nothing.\n\nThen motion did the work. Moving a magnet back and forth through a coil set a galvanometer needle leaping. Turning a copper disc between a magnet’s poles gave, in Faraday’s words, “a permanent current of electricity”: what we now call the principle of the dynamo.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000282-b4.jpg",
+        "render": "original",
+        "description": "An 1884 engraving of a Faraday disc: a copper disc (D), turned by a crank, spins between the poles of a horseshoe magnet (A); a spring contact (m) on its rim and the axle carry the current to binding posts (B, B′).",
+        "creator": "Émile Alglave and J. Boulard, The Electric Light (1884), fig. 142",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Faraday_disk_generator.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Faraday_disk_generator.jpg",
+        "license": "Public domain (published 1884)",
+        "credit": "Alglave & Boulard, The Electric Light (1884); public domain, via Wikimedia Commons",
+        "accessed": "2026-12-17",
+        "modifications": "None; used at the file’s full 1920 × 1500 px.",
+        "restrictions": null,
+        "sha256": "1f8e5140d0019560e9fec2f7dcf7d4318e9939c38c326fd306793ce27910f926",
+        "bytes": 1373930,
+        "width": 1920,
+        "height": 1500
+      }
+    },
+    {
+      "label": "Everywhere now",
+      "text": "In 1858, Gresham College reports, Frederick Holmes installed a generator-driven light at South Foreland lighthouse, and on 8 December it first shone across the English Channel, with Faraday present. Modern transformers, the American Physical Society adds, are still built on the ring’s principle.\n\nToday, says the Royal Institution, virtually all electric power is produced using Faraday’s principles. Coal, gas, nuclear, water or wind: each drives a generator."
+    }
+  ],
+  "meaning": "Faraday’s ring showed that a steady current in one coil induces nothing in the other; only switching on or off does. Motion could do it too. That kicking needle held the principle behind virtually all of today’s electric power.",
+  "related": [
+    {
+      "id": "MD000172",
+      "why": "The coal, oil and gas whose energy drives the generators that run on Faraday’s principle."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The ring itself, in the Faraday Museum (Royal Institution)",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus"
+    },
+    {
+      "kind": "read",
+      "title": "Faraday’s own account of the ring, paragraphs 27–32 (Experimental Researches)",
+      "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "MD000224",
+  "subject": {
+    "title": "Ptolemy – Almagest (geocentric model)",
+    "canon_ref": "canon.txt:163"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": null,
+  "format": 2,
+  "headline": "A circle that carries a circle",
+  "turn": "Ptolemy said he timed the Sun with great care. Did he?",
+  "body": "In Ptolemy’s *Almagest*, a planet could move on a small circle whose center traveled around Earth on a larger one. That let the planet appear to double back. The Earth-centered picture is obsolete, but the geometry keeps a lovely question: how do you turn smooth motion into a loop?",
+  "story": [
+    {
+      "label": "2 p.m.",
+      "text": "Alexandria, September 25, 132. Ptolemy says he has timed the autumn equinox, “with the greatest care,” at two in the afternoon.\n\nBut the Sun’s motion can be calculated backward. In the 1970s the physicist Robert Newton did so, and put that equinox at about 9:54 the morning before. Ptolemy was some 28 hours late."
+    },
+    {
+      "label": "The sum",
+      "text": "Hipparchus, an earlier astronomer, had timed an autumn equinox 278 years before, and had put the year’s length slightly too long.\n\nTake his equinox. Add 278 of his years. You land on Ptolemy’s day, a little before two in the afternoon.\n\nSums like this, Newton showed, give all four of Ptolemy’s solar timings, to the hour. He called him “the most successful fraud in the history of science.”"
+    },
+    {
+      "label": "The defense",
+      "text": "Others read it more gently. The *Dictionary of Scientific Biography* finds forgery implausible. More likely, it says, Ptolemy knew Hipparchus’s figure and chose, from his own observations, those that best agreed with it.\n\nThe American Institute of Physics’ history pages add that he lacked our ideas of error ranges and averages. When measurements disagreed, he had to pick. And he was writing a textbook, with sample data."
+    },
+    {
+      "label": "The circles",
+      "text": "The circles were no fake. Circles on circles were an old idea, but their loops came out all alike, and real ones vary. Ptolemy’s most original touch was an off-center point, later called the equant, from which the motion looks even.\n\nHis model could forecast a planet’s place to within a few degrees, good enough to stay in use for some 1,500 years."
+    }
+  ],
+  "closing": "If a measurement disagreed with a theory you trusted, which would you doubt?",
+  "related": [
+    {
+      "id": "MD000152",
+      "why": "Copernicus objected to the equant, Ptolemy’s off-center point, and rebuilt the heavens."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Ptolemy: Scientist or Fraud?",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/cosmology/ideas/ptolemy.htm",
+      "accessed": "2026-12-29",
+      "supports": "The defense: selection from his observations, in the AIP’s view"
+    },
+    {
+      "title": "Ptolemy: Scientist or Fraud?",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/cosmology/ideas/ptolemy.htm",
+      "accessed": "2026-12-29",
+      "supports": "The defense: no idea of error ranges or averages"
+    },
+    {
+      "title": "Ptolemy: Scientist or Fraud?",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/cosmology/ideas/ptolemy.htm",
+      "accessed": "2026-12-29",
+      "supports": "The defense: he had to select"
+    },
+    {
+      "title": "Ptolemy: Scientist or Fraud?",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/cosmology/ideas/ptolemy.htm",
+      "accessed": "2026-12-29",
+      "supports": "The defense: a textbook with sample data"
+    },
+    {
+      "title": "The Cosmic Perspective, Chapter 3",
+      "publisher": "Pearson, hosted by Queens College",
+      "url": "https://physics.qc.cuny.edu/uploads/27/Astronomy%20eText/M03_BENN8085_07_SE_C03.pdf#page=9",
+      "accessed": "2026-12-29",
+      "supports": "Body: a small circle whose center moved around Earth on a larger one"
+    },
+    {
+      "title": "The Cosmic Perspective, Chapter 3",
+      "publisher": "Pearson, hosted by Queens College",
+      "url": "https://physics.qc.cuny.edu/uploads/27/Astronomy%20eText/M03_BENN8085_07_SE_C03.pdf#page=9",
+      "accessed": "2026-12-29",
+      "supports": "Body: the small circles make a loop in which the planet seems to go backward"
+    },
+    {
+      "title": "Science: The Ptruth About Ptolemy",
+      "publisher": "Time, November 28, 1977",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,919182,00.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn and 2 p.m.: the equinox at 2 p.m., with the greatest care"
+    },
+    {
+      "title": "Science: The Ptruth About Ptolemy",
+      "publisher": "Time, November 28, 1977",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,919182,00.html",
+      "accessed": "2026-12-29",
+      "supports": "2 p.m.: Newton’s back-calculation, 9:54 a.m. the day before"
+    },
+    {
+      "title": "The Strange Case of Claudius Ptolemy (Robert R. Newton), APL Technical Digest",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://www.jhuapl.edu/techdigest/Content/techdigest/pdf/APL-V16-N02/APL-16-02-Newton.pdf",
+      "accessed": "2026-12-29",
+      "supports": "2 p.m.: about 28 hours"
+    },
+    {
+      "title": "The Strange Case of Claudius Ptolemy (Robert R. Newton), APL Technical Digest",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://www.jhuapl.edu/techdigest/Content/techdigest/pdf/APL-V16-N02/APL-16-02-Newton.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The sum: Hipparchus made the starting equinox observations, on Rhodes"
+    },
+    {
+      "title": "The Strange Case of Claudius Ptolemy (Robert R. Newton), APL Technical Digest",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://www.jhuapl.edu/techdigest/Content/techdigest/pdf/APL-V16-N02/APL-16-02-Newton.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The sum: the rule gives each of Ptolemy’s four times to the hour"
+    },
+    {
+      "title": "Ptolemy (Dictionary of Scientific Biography)",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ptolemy.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The sum: Hipparchus’s year was too long"
+    },
+    {
+      "title": "Science: The Ptruth About Ptolemy",
+      "publisher": "Time, November 28, 1977",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,919182,00.html",
+      "accessed": "2026-12-29",
+      "supports": "The sum: “the most successful fraud in the history of science”"
+    },
+    {
+      "title": "Ptolemy (Dictionary of Scientific Biography)",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ptolemy.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The defense: forgery implausible; selection likely"
+    },
+    {
+      "title": "Ptolemy (Dictionary of Scientific Biography)",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ptolemy.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The circles: the simple epicycle was older, and gave loops of one size"
+    },
+    {
+      "title": "Ptolemy (Dictionary of Scientific Biography)",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ptolemy.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The circles: the equant was Ptolemy’s original element"
+    },
+    {
+      "title": "The Cosmic Perspective, Chapter 3",
+      "publisher": "Pearson, hosted by Queens College",
+      "url": "https://physics.qc.cuny.edu/uploads/27/Astronomy%20eText/M03_BENN8085_07_SE_C03.pdf#page=9",
+      "accessed": "2026-12-29",
+      "supports": "The circles: forecasts to within a few degrees"
+    },
+    {
+      "title": "The Cosmic Perspective, Chapter 3",
+      "publisher": "Pearson, hosted by Queens College",
+      "url": "https://physics.qc.cuny.edu/uploads/27/Astronomy%20eText/M03_BENN8085_07_SE_C03.pdf#page=9",
+      "accessed": "2026-12-29",
+      "supports": "The circles: good enough to stay in use for the next 1,500 years"
+    },
+    {
+      "title": "The Strange Case of Claudius Ptolemy (Robert R. Newton), APL Technical Digest",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://www.jhuapl.edu/techdigest/Content/techdigest/pdf/APL-V16-N02/APL-16-02-Newton.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The sum: he claimed four solar timings"
+    },
+    {
+      "title": "Ptolemy (Dictionary of Scientific Biography)",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ptolemy.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Related: Copernicus objected to the equant"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Ptolemy: Scientist or Fraud? (American Institute of Physics)",
+      "url": "https://history.aip.org/exhibits/cosmology/ideas/ptolemy.htm"
+    },
+    {
+      "kind": "read",
+      "title": "Robert Newton’s case against Ptolemy, in his own words (PDF)",
+      "url": "https://www.jhuapl.edu/techdigest/Content/techdigest/pdf/APL-V16-N02/APL-16-02-Newton.pdf"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.aip.org/library/initial-conditions-episode-11-the-legacy-of-ptolemys-almagest",
+    "description": "Title page of the American Institute of Physics’s 1528 Venetian printing of Ptolemy’s Almagest.",
+    "creator": "Claudius Ptolemy (author); George of Trebizond (Latin translation); American Institute of Physics (image source)",
+    "credit": "Niels Bohr Library & Archives, American Institute of Physics",
+    "accessed": "2026-11-30"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000224-drawing.svg",
+    "description": "A smaller circle rides the edge of a larger circle."
+  },
+  "revision": 5
+}

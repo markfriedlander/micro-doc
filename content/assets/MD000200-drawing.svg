@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="92" cy="54" rx="48" ry="11"/>
+    <path d="M44 54v40a48 11 0 0 0 96 0v-40"/>
+    <path d="M44.0 58.0C44.0 65.0 47.7 69.2 47.7 62.2C47.7 74.2 58.1 77.8 58.1 65.8C58.1 72.8 73.6 75.2 73.6 68.2C73.6 80.2 92.0 81.0 92.0 69.0C92.0 76.0 110.4 75.2 110.4 68.2C110.4 80.2 125.9 77.8 125.9 65.8C125.9 72.8 136.3 69.2 136.3 62.2C136.3 74.2 140.0 70.0 140.0 58.0" stroke-width="1.2"/>
+    <path d="M30 98q0 14 62 14t62-14M92 112v6M70 120h44" stroke-width="1.2"/>
+    <path d="M52 50.7v-13M60 58.5v-13M68 48.8v-13M76 59.7v-13M84 48.0v-13M92 60.0v-13M100 48.0v-13M108 59.7v-13M116 48.8v-13M124 58.5v-13M132 50.7v-13" stroke-width="1.2"/>
+    <path d="M166 104v-34"/><path d="M166 66q-6-6 0-14 6 8 0 14z" fill="currentColor" stroke-width="1"/>
+    <path d="M158 104q8 4 16 0" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE TWELFTH SONG</text>
+</svg>

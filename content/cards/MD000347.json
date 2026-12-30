@@ -1,0 +1,267 @@
+{
+  "id": "MD000347",
+  "subject": {
+    "title": "Pantheon (Rome) — Italy",
+    "canon_ref": "canon.txt:881 7.\tPantheon (Rome) — Italy"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "110s–120s CE",
+    "kind": "built",
+    "start": 112,
+    "end": 128,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The Pantheon names a builder dead for over a century.",
+  "turn": "So who built it? Its bricks hold a clue.",
+  "body": "Rome’s Pantheon bears the name of Marcus Agrippa, who began a temple here in 27 BCE and died in 12 BCE. The domed building standing now was a complete rebuild, finished under the emperor Hadrian, who, an ancient biography says, put original builders’ names on his restorations.",
+  "story": [
+    {
+      "label": "Agrippa’s temple",
+      "text": "27 BCE. Marcus Agrippa, Augustus’s trusted deputy, begins a temple among his buildings on Rome’s Campus Martius. He wanted, the historian Cassius Dio writes, to name it after Augustus, who declined. So statues of Augustus and Agrippa stood in its porch instead.\n\nThe temple burned in 80 CE and was restored. Under Trajan, lightning struck, and it burned again."
+    },
+    {
+      "label": "Hadrian’s habit",
+      "text": "What stands now is no repair: even its foundations, Platner and Ashby’s 1929 dictionary notes, date from the rebuilding. Britannica places it under Hadrian, between 118 and 128.\n\nWhy Agrippa’s name, then? Hadrian built “without number,” says the *Historia Augusta*, an ancient biography, but put his own name only on the temple of his father, Trajan. He dedicated his restorations, the Pantheon among them, in their original builders’ names."
+    },
+    {
+      "label": "The bricks",
+      "text": "That story rests on the *Historia Augusta*, which one Ancient History magazine blog calls perhaps not the most trustworthy source. Firmer evidence sits in the walls: brick stamps, long read as Hadrian’s.\n\nRe-reading them, the scholar Lise Hetland points to many from Trajan’s reign. Work began under Trajan, she argues, and ended under Hadrian. A 2017 review says every author of a recent book on the Pantheon accepts it."
+    }
+  ],
+  "meaning": "One reading: the Pantheon’s credit keeps being given away. Agrippa offered it to Augustus; Hadrian, it seems, handed it back to Agrippa; the bricks now share it with Trajan. The name on the porch records a founder, not the builder.",
+  "closing": "Who put another man’s name on a rebuilt temple, and why?",
+  "related": [
+    {
+      "id": "MD000288",
+      "why": "Why the Pantheon’s concrete dome, the largest unreinforced one in the world, has stood since Hadrian’s day."
+    },
+    {
+      "id": "MD000042",
+      "why": "Another dome that seemed impossible: Brunelleschi’s, in Florence, raised without supports. Researchers who modelled later Renaissance domes argue the same principles held it up."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Pantheon",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Pantheon-building-Rome-Italy",
+      "accessed": "2026-12-19",
+      "supports": "Body and Agrippa’s temple: begun by Agrippa in 27 BCE"
+    },
+    {
+      "title": "Pantheon",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Pantheon-building-Rome-Italy",
+      "accessed": "2026-12-19",
+      "supports": "Body and Hadrian’s habit: completely rebuilt by Hadrian between 118 and 128"
+    },
+    {
+      "title": "Marcus Vipsanius Agrippa",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Marcus-Vipsanius-Agrippa",
+      "accessed": "2026-12-19",
+      "supports": "Body: Agrippa died in 12 BCE"
+    },
+    {
+      "title": "Marcus Vipsanius Agrippa",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Marcus-Vipsanius-Agrippa",
+      "accessed": "2026-12-19",
+      "supports": "Agrippa’s temple: Augustus’s trusted deputy"
+    },
+    {
+      "title": "Pantheon, in Platner and Ashby, A Topographical Dictionary of Ancient Rome (1929)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html",
+      "accessed": "2026-12-19",
+      "supports": "Agrippa’s temple: one of Agrippa’s buildings on the Campus Martius"
+    },
+    {
+      "title": "Pantheon, in Platner and Ashby, A Topographical Dictionary of Ancient Rome (1929)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html",
+      "accessed": "2026-12-19",
+      "supports": "Agrippa’s temple: the inscription dates it to 27 BCE"
+    },
+    {
+      "title": "Pantheon, in Platner and Ashby, A Topographical Dictionary of Ancient Rome (1929)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html",
+      "accessed": "2026-12-19",
+      "supports": "Agrippa’s temple: statues of Agrippa and Augustus in the porch"
+    },
+    {
+      "title": "Pantheon, in Platner and Ashby, A Topographical Dictionary of Ancient Rome (1929)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html",
+      "accessed": "2026-12-19",
+      "supports": "Agrippa’s temple: burned in 80 and restored"
+    },
+    {
+      "title": "Pantheon, in Platner and Ashby, A Topographical Dictionary of Ancient Rome (1929)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html",
+      "accessed": "2026-12-19",
+      "supports": "Agrippa’s temple: struck by lightning and burned under Trajan"
+    },
+    {
+      "title": "Pantheon, in Platner and Ashby, A Topographical Dictionary of Ancient Rome (1929)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html",
+      "accessed": "2026-12-19",
+      "supports": "Hadrian’s habit: even the foundations date from the rebuilding"
+    },
+    {
+      "title": "Pantheon, in Platner and Ashby, A Topographical Dictionary of Ancient Rome (1929)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Hadrian’s habit: the inscription probably placed by Hadrian, by his principle"
+    },
+    {
+      "title": "Pantheon, in Platner and Ashby, A Topographical Dictionary of Ancient Rome (1929)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html",
+      "accessed": "2026-12-19",
+      "supports": "The bricks: brick stamps of Hadrian’s time in the drum"
+    },
+    {
+      "title": "Cassius Dio, Roman History, Book LIII (Loeb Classical Library translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/53*.html",
+      "accessed": "2026-12-19",
+      "supports": "Agrippa’s temple: Agrippa wanted to name it after Augustus, who declined; statues in the ante-room"
+    },
+    {
+      "title": "Historia Augusta: The Life of Hadrian (Loeb Classical Library translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Hadrian/2*.html",
+      "accessed": "2026-12-19",
+      "supports": "Hadrian’s habit: built without number, own name only on Trajan’s temple"
+    },
+    {
+      "title": "Historia Augusta: The Life of Hadrian (Loeb Classical Library translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Hadrian/2*.html",
+      "accessed": "2026-12-19",
+      "supports": "Hadrian’s habit: restorations dedicated in the names of the original builders"
+    },
+    {
+      "title": "Historia Augusta: The Life of Hadrian (Loeb Classical Library translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Hadrian/2*.html",
+      "accessed": "2026-12-19",
+      "supports": "The bricks: examination of the bricks showed the building is Hadrian’s"
+    },
+    {
+      "title": "Bricks of the Pantheon, by Josho Brouwers",
+      "publisher": "Karwansaray Publishers (Ancient History magazine blog), April 2017",
+      "url": "https://www.karwansaraypublishers.com/blogs/ancient-history-blog/bricks-of-the-pantheon",
+      "accessed": "2026-12-19",
+      "supports": "The bricks: the Historia Augusta, perhaps not the most trustworthy source"
+    },
+    {
+      "title": "Bricks of the Pantheon, by Josho Brouwers",
+      "publisher": "Karwansaray Publishers (Ancient History magazine blog), April 2017",
+      "url": "https://www.karwansaraypublishers.com/blogs/ancient-history-blog/bricks-of-the-pantheon",
+      "accessed": "2026-12-19",
+      "supports": "The bricks: the date rests largely on brick stamps"
+    },
+    {
+      "title": "Bricks of the Pantheon, by Josho Brouwers",
+      "publisher": "Karwansaray Publishers (Ancient History magazine blog), April 2017",
+      "url": "https://www.karwansaraypublishers.com/blogs/ancient-history-blog/bricks-of-the-pantheon",
+      "accessed": "2026-12-19",
+      "supports": "The bricks: many stamps from Trajan’s reign"
+    },
+    {
+      "title": "Review of The Pantheon: From Antiquity to the Present, by Rabun Taylor",
+      "publisher": "American Journal of Archaeology (Archaeological Institute of America), October 2017",
+      "url": "https://ajaonline.org/?p=4807",
+      "accessed": "2026-12-19",
+      "supports": "The bricks and date: begun under Trajan, finished under Hadrian; accepted by the book’s authors"
+    },
+    {
+      "title": "Pantheon",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Pantheon-building-Rome-Italy",
+      "accessed": "2026-12-19",
+      "supports": "Constellation: a church since 609"
+    },
+    {
+      "title": "MIT News: Ancient Roman concrete and its durability",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+      "accessed": "2026-12-19",
+      "supports": "Related MD000288: the world’s largest unreinforced concrete dome"
+    },
+    {
+      "title": "How Renaissance Architects Designed Italy’s Imposing Domes",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://web.archive.org/web/2023/https://www.smithsonianmag.com/smart-news/how-renaissance-duomos-were-built-180974965/",
+      "accessed": "2026-12-21",
+      "supports": "Related MD000042: researchers who modelled the Sangallo domes argue the same principles apply to Brunelleschi’s"
+    },
+    {
+      "title": "How Renaissance Architects Designed Italy’s Imposing Domes",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://web.archive.org/web/2023/https://www.smithsonianmag.com/smart-news/how-renaissance-duomos-were-built-180974965/",
+      "accessed": "2026-12-21",
+      "supports": "Related MD000042: Brunelleschi’s dome among those built without supports"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Pantheon, in Platner and Ashby’s Topographical Dictionary of Ancient Rome (LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pantheon.html"
+    },
+    {
+      "kind": "read",
+      "title": "Bricks of the Pantheon (Ancient History magazine blog)",
+      "url": "https://www.karwansaraypublishers.com/blogs/ancient-history-blog/bricks-of-the-pantheon"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000347.jpg",
+    "render": "original",
+    "description": "The Pantheon’s porch and dome seen from the Piazza della Rotonda, with the fountain and obelisk in front, in a photograph by the Brogi studio, about 1875 to 1907.",
+    "creator": "Brogi (photographic studio)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Voorgevel_van_het_Pantheon_te_Rome,_RP-F-F01158-K.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Voorgevel_van_het_Pantheon_te_Rome%2C_RP-F-F01158-K.jpg",
+    "license": "CC0 1.0 (Rijksmuseum, public domain)",
+    "credit": "Brogi, Voorgevel van het Pantheon te Rome, c. 1875–1907. Rijksmuseum, Amsterdam (RP-F-F01158-K), CC0",
+    "accessed": "2026-12-19",
+    "modifications": "Cropped from the 4062 × 2964 px album-page scan to the photograph itself (2600 × 2015 px), then downscaled to 2000 px on the long edge with Pillow.",
+    "restrictions": null,
+    "sha256": "b52fc559e8b5bfce6bf129159b62dc8a15da00ab51dee7cef7a0b492ef82a3b0",
+    "width": 2000,
+    "height": 1550,
+    "bytes": 627859
+  },
+  "drawing": {
+    "file": "MD000347-drawing.svg",
+    "description": "The Pantheon’s porch in front view, with the dome rising behind the pediment and a band of lettering across the frieze; below the steps, a course of bricks, one marked with a tiny round stamp. Labelled M·AGRIPPA."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

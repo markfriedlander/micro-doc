@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 110h152M24 116h152"/>
+    <path d="M74 98V34l44-10v64"/>
+    <path d="M74 44l44-10" />
+    <ellipse cx="64" cy="100" rx="11" ry="8" transform="rotate(-18 64 100)" fill="currentColor"/>
+    <ellipse cx="108" cy="90" rx="11" ry="8" transform="rotate(-18 108 90)" fill="currentColor"/>
+    <path d="M118 52c10-2 14 2 19 8" stroke-width="1"/>
+    <path d="M134 58l10-2 20 22-14 14-20-22z"/>
+    <circle cx="140" cy="63" r="1.8"/>
+    <path d="M143 74l9-9M148 79l9-9" stroke-width="1" stroke-dasharray="2 2.5"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">UNCLAIMED</text>
+</svg>

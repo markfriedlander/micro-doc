@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 45C80 14 120 14 130 45"/>
+    <path d="M40 58L100 34l60 24z"/>
+    <path d="M40 58h120v10H40z"/>
+    <path d="M58 63h10M71 63h22M96 63h8M107 63h14M124 63h18" stroke-width="1"/>
+    <path d="M46 68v40M61 68v40M76 68v40M91 68v40M109 68v40M124 68v40M139 68v40M154 68v40"/>
+    <path d="M36 108h128"/>
+    <path d="M36 112h128v12H36zM36 118h128" stroke-width="1"/>
+    <path d="M52 112v6M84 112v6M116 112v6M148 112v6M68 118v6M100 118v6M132 118v6" stroke-width="1"/>
+    <circle cx="108" cy="115" r="1.6" stroke-width="1"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">M·AGRIPPA</text>
+</svg>

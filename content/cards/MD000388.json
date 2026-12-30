@@ -1,0 +1,236 @@
+{
+  "id": "MD000388",
+  "subject": {
+    "title": "The Federalist Papers",
+    "canon_ref": "canon.txt:126 The Federalist Papers"
+  },
+  "kind": "idea",
+  "category": "Society",
+  "date": {
+    "display": "1787–88",
+    "kind": "published",
+    "start": 1787,
+    "end": 1788,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Eighty-five essays, one pen name, three authors.",
+  "turn": "Why would a bigger republic be safer for liberty?",
+  "body": "*The Federalist* was 85 essays urging New Yorkers to ratify the Constitution, printed in New York newspapers in 1787 and 1788 under the pen name “Publius.” Hamilton, Madison and Jay wrote them. One of the most famous, No. 10, argues that a republic’s size can protect its freedom.",
+  "story": [
+    {
+      "label": "Small is free",
+      "text": "The Constitution’s critics had a respected argument. Antifederalists such as Brutus, citing Montesquieu, held that a republic could stay free only if it was confined to a small territory.\n\nA national government over so wide a country, they warned, would be so remote from ordinary Americans that it would become tyrannical. Let the states keep governing, they said."
+    },
+    {
+      "label": "Air to fire",
+      "text": "Madison, as Publius, starts No. 10 with the danger: faction. He means citizens united by a passion or interest against the rights of others, or the community’s lasting interests.\n\nYou could cure it by abolishing liberty, but “Liberty is to faction what air is to fire.” Its causes are “sown in the nature of man.” So the effects must be controlled instead."
+    },
+    {
+      "label": "Extend the sphere",
+      "text": "His answer turns the critics’ rule around. In a small society, he argues, there will probably be fewer parties, so a majority more often shares one party and can plan oppression more easily.\n\n“Extend the sphere,” and you take in more parties and interests, so a majority is less likely to share a motive to invade others’ rights. A factious leader may kindle a flame in one state, not all.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000388-b3.svg",
+        "description": "Two circles: a small one where one large group fills most of the space beside a single small one, and a large one holding many small groups of different shapes, none dominant."
+      }
+    }
+  ],
+  "closing": "No. 51 adds: “If men were angels, no government would be necessary.” So what do you build?",
+  "related": [
+    {
+      "id": "MD000049",
+      "why": "The Constitution these essays were written to persuade New Yorkers to ratify."
+    },
+    {
+      "id": "MD000143",
+      "why": "No. 10 argues that a pure democracy, citizens governing in person as in Athens, has no cure for faction."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Federalist Papers: Primary Documents in American History",
+      "publisher": "Library of Congress Research Guides",
+      "url": "https://guides.loc.gov/federalist-papers",
+      "accessed": "2026-12-19",
+      "supports": "Body: 85 essays urging New York to ratify, by Hamilton, Madison and Jay, in New York newspapers 1787–88 as Publius"
+    },
+    {
+      "title": "Federalist Papers: Primary Documents in American History",
+      "publisher": "Library of Congress Research Guides",
+      "url": "https://guides.loc.gov/federalist-papers",
+      "accessed": "2026-12-19",
+      "supports": "Body: 85 essays urging New York to ratify the Constitution"
+    },
+    {
+      "title": "James Madison, Federalist No. 10 (introduction and text)",
+      "publisher": "Center for Political Thought and Leadership, Arizona State University",
+      "url": "https://civics.asu.edu/sites/default/files/2021-06/Q83-84%20-%20Madison%2C%20Federalist%2010%20_CPTL.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: No. 10 is one of the most famous; it counters the view that a free republic must be small"
+    },
+    {
+      "title": "James Madison, Federalist No. 10 (introduction and text)",
+      "publisher": "Center for Political Thought and Leadership, Arizona State University",
+      "url": "https://civics.asu.edu/sites/default/files/2021-06/Q83-84%20-%20Madison%2C%20Federalist%2010%20_CPTL.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: No. 10 counters the view that a free republic must be small; size helps against faction"
+    },
+    {
+      "title": "Federalist 10",
+      "publisher": "Teaching American History (Ashland University)",
+      "url": "https://teachingamericanhistory.org/document/federalist-10-2/",
+      "accessed": "2026-12-19",
+      "supports": "Small is free: Antifederalists like Brutus; a remote national government would become tyrannical"
+    },
+    {
+      "title": "Federalist 10",
+      "publisher": "Teaching American History (Ashland University)",
+      "url": "https://teachingamericanhistory.org/document/federalist-10-2/",
+      "accessed": "2026-12-19",
+      "supports": "Small is free: Montesquieu cited by Brutus; a republic free only if small; the states should keep governing"
+    },
+    {
+      "title": "Federalist Papers: Primary Documents in American History",
+      "publisher": "Library of Congress Research Guides",
+      "url": "https://guides.loc.gov/federalist-papers",
+      "accessed": "2026-12-19",
+      "supports": "Air to fire: Madison wrote No. 10 as Publius"
+    },
+    {
+      "title": "The Federalist Papers: No. 10",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "accessed": "2026-12-19",
+      "supports": "Air to fire: Madison’s definition of faction"
+    },
+    {
+      "title": "James Madison, Federalist No. 10 (introduction and text)",
+      "publisher": "Center for Political Thought and Leadership, Arizona State University",
+      "url": "https://civics.asu.edu/sites/default/files/2021-06/Q83-84%20-%20Madison%2C%20Federalist%2010%20_CPTL.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Air to fire: curing faction by destroying liberty; air to fire"
+    },
+    {
+      "title": "The Federalist Papers: No. 10",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "accessed": "2026-12-19",
+      "supports": "Air to fire: one cure is destroying liberty"
+    },
+    {
+      "title": "The Federalist Papers: No. 10",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "accessed": "2026-12-19",
+      "supports": "Air to fire: causes sown in the nature of man"
+    },
+    {
+      "title": "The Federalist Papers: No. 10",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "accessed": "2026-12-19",
+      "supports": "Air to fire: the causes cannot be removed, so control the effects"
+    },
+    {
+      "title": "The Federalist Papers: No. 10",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "accessed": "2026-12-19",
+      "supports": "Extend the sphere: a small society has few parties, an easy majority and easy concert of oppression"
+    },
+    {
+      "title": "The Federalist Papers: No. 10",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "accessed": "2026-12-19",
+      "supports": "Extend the sphere: a small majority can more easily plan oppression"
+    },
+    {
+      "title": "The Federalist Papers: No. 10",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "accessed": "2026-12-19",
+      "supports": "Extend the sphere: the larger sphere makes a common motive among a majority less probable"
+    },
+    {
+      "title": "James Madison, Federalist No. 10 (introduction and text)",
+      "publisher": "Center for Political Thought and Leadership, Arizona State University",
+      "url": "https://civics.asu.edu/sites/default/files/2021-06/Q83-84%20-%20Madison%2C%20Federalist%2010%20_CPTL.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Extend the sphere: a flame in one state will not spread"
+    },
+    {
+      "title": "Federalist 10",
+      "publisher": "Teaching American History (Ashland University)",
+      "url": "https://teachingamericanhistory.org/document/federalist-10-2/",
+      "accessed": "2026-12-19",
+      "supports": "Extend the sphere: Madison argued against the authorities that a large, diverse republic was more likely to preserve freedom"
+    },
+    {
+      "title": "The Federalist Papers: No. 10",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "accessed": "2026-12-19",
+      "supports": "Related (Athens): a pure democracy admits no cure for faction"
+    },
+    {
+      "title": "The Federalist Papers: No. 51",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+      "accessed": "2026-12-19",
+      "supports": "Closing: the angels line, from No. 51"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Federalist No. 10, full text (Avalon Project, Yale Law School)",
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp"
+    },
+    {
+      "kind": "read",
+      "title": "The Federalist Papers: a research guide (Library of Congress)",
+      "url": "https://guides.loc.gov/federalist-papers"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000388.jpg",
+    "render": "original",
+    "description": "Title page of the first volume of The Federalist, 1788.",
+    "creator": "Alexander Hamilton, James Madison and John Jay (text); scan uploaded to German Wikipedia by Anathema",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Federalist-1788.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Federalist-1788.jpg",
+    "license": "Public domain",
+    "credit": "The Federalist (1788), title page; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None; kept at the original 636 × 1159 px, the size offered.",
+    "restrictions": null,
+    "sha256": "4466aee50476b57fcbd13a91eab171fe1b43c04b908eb7fa1c1122cbac4e0406",
+    "width": 636,
+    "height": 1159,
+    "bytes": 277628
+  },
+  "drawing": {
+    "file": "MD000388-drawing.svg",
+    "description": "Three quill pens slanting in from different directions to meet at a single nib, which draws one line of writing; the label reads PUBLIUS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

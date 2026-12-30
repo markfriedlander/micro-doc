@@ -1,0 +1,326 @@
+{
+  "id": "MD000552",
+  "subject": {
+    "title": "Photography (Daguerre and Talbot)",
+    "canon_ref": "canon.txt:1217 Photography (Daguerre, Talbot)"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1839",
+    "kind": "event",
+    "start": 1839,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Henry Talbot couldn’t draw, so he let the light do it.",
+  "turn": "A rival’s pictures were sharper. His could be copied.",
+  "body": "In 1839 two men working independently announced photography: Louis Daguerre in France, Henry Fox Talbot in England. Daguerre’s picture was crystal clear, on silver, one of a kind. Talbot’s was softer, on paper. But it was a negative, and from one negative many pictures can be printed.",
+  "story": [
+    {
+      "label": "Lake Como",
+      "text": "October 1833, Lake Como. Talbot is trying to sketch through a prism, a drawing aid in which everything looks beautiful. Then he takes his eye away. “The faithless pencil had only left traces on the paper melancholy to behold.”\n\nHe thinks of the images a camera’s lens throws on paper, “creations of a moment.” How charming it would be, he later wrote, if they could “imprint themselves durably.”"
+    },
+    {
+      "label": "The window",
+      "text": "Back in England, he washes paper with a little salt, then silver nitrate, and it blackens fast in sunlight. In August 1835 he points a camera obscura at a window of his house, Lacock Abbey. The negative is about an inch square. When new, says his note, you could count some 200 panes with a lens.\n\nHe had his picture. Yet for three years, he admitted, “not much was added.”"
+    },
+    {
+      "label": "January 1839",
+      "text": "Then came the news from Paris: Daguerre had done it. Talbot had hoped to be “the first to announce to the world the existence of the New Art.” He rushed a paper into print.\n\nDaguerre polished a silver-plated copper sheet, made it sensitive with iodine, exposed it in a camera and brought up the image with warm mercury vapour. The result was crystal clear.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000552-b3.jpg",
+        "description": "Daguerre’s view of the Boulevard du Temple, Paris, about 1838: roofs, chimneys, windows and rows of small trees in fine detail along a street that looks almost empty.",
+        "creator": "Louis Daguerre",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Boulevard_du_Temple_by_Daguerre.jpg",
+        "license": "Public domain",
+        "credit": "Louis Daguerre, about 1838; public domain, via Wikimedia Commons",
+        "modifications": "Downscaled to 2000 px wide with sips; no crop.",
+        "accessed": "2026-12-21",
+        "restrictions": null,
+        "sha256": "a14319a7e260da5a003b39723184876870ec78a28de83e6d3cb2d4d91f347f58",
+        "width": 2000,
+        "height": 1436,
+        "bytes": 776043
+      }
+    },
+    {
+      "label": "One or many",
+      "text": "A daguerreotype is the plate itself. There is no second one.\n\nTalbot’s paper came out reversed: where light fell, it went dark. So he laid it on a fresh sheet of sensitive paper and put both in the sun. Dark and light swapped back, and he had a true picture. The negative was still there, ready to do it again.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000552-b4.svg",
+        "description": "A diagram. Above, a framed plate showing a house, and a line that stops. Below, a dark negative of the same house, with an arrow to three identical prints. Labelled ONE / MANY."
+      }
+    },
+    {
+      "label": "Who won",
+      "text": "At first, Daguerre. His process was sharper and, except in Britain, free to use: France had given him a pension for life. Talbot patented his improved version in 1841 and charged fees. Cornell’s library calls the daguerreotype the dominant form until 1855.\n\nBut in 1851 Frederick Scott Archer announced sharp negatives on glass. Printing from a negative became the basis of photography for that century and the next."
+    }
+  ],
+  "meaning": "Daguerre made the finer picture. Talbot made a picture that could make pictures. It took years, and other people’s work, to show how much that mattered.",
+  "closing": "In 1839, would you have bet on the sharper picture or the copyable one?",
+  "related": [
+    {
+      "id": "MD000016",
+      "why": "Another invention whose power lay in making the same thing again."
+    },
+    {
+      "id": "MD000053",
+      "why": "Another story of looking through a lens: Hooke’s flea, and Leeuwenhoek’s little animals."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Daguerre and Talbot (Dawn’s Early Light: The First 50 Years of American Photography)",
+      "publisher": "Cornell University Library",
+      "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot",
+      "accessed": "2026-12-21",
+      "supports": "Body: two men, working independently, 1839"
+    },
+    {
+      "title": "Daguerre and Talbot (Dawn’s Early Light: The First 50 Years of American Photography)",
+      "publisher": "Cornell University Library",
+      "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot",
+      "accessed": "2026-12-21",
+      "supports": "Turn, body, January 1839: sharp against soft"
+    },
+    {
+      "title": "Daguerre and Talbot (Dawn’s Early Light: The First 50 Years of American Photography)",
+      "publisher": "Cornell University Library",
+      "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot",
+      "accessed": "2026-12-21",
+      "supports": "Body, One or many: a daguerreotype cannot be duplicated"
+    },
+    {
+      "title": "Daguerre and Talbot (Dawn’s Early Light: The First 50 Years of American Photography)",
+      "publisher": "Cornell University Library",
+      "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot",
+      "accessed": "2026-12-21",
+      "supports": "January 1839: rushed into print"
+    },
+    {
+      "title": "Daguerre and Talbot (Dawn’s Early Light: The First 50 Years of American Photography)",
+      "publisher": "Cornell University Library",
+      "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot",
+      "accessed": "2026-12-21",
+      "supports": "Who won: the pension; Talbot’s patent and fees"
+    },
+    {
+      "title": "Daguerre and Talbot (Dawn’s Early Light: The First 50 Years of American Photography)",
+      "publisher": "Cornell University Library",
+      "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot",
+      "accessed": "2026-12-21",
+      "supports": "Who won: dominant to 1855"
+    },
+    {
+      "title": "Daguerre and Talbot (Dawn’s Early Light: The First 50 Years of American Photography)",
+      "publisher": "Cornell University Library",
+      "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot",
+      "accessed": "2026-12-21",
+      "supports": "Who won, meaning: the negative became the basis"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "Headline, Lake Como: October 1833, sketching with little success"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "Headline, Lake Como: the faithless pencil"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "Headline: he could not draw"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "Lake Como: creations of a moment"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "Lake Como: how charming it would be"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "The window: a little salt, then silver nitrate"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "The window: it blackens fast"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "The window: salt and silver in the summer of 1835"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "The window: Lacock Abbey was his home"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "The window: three years with little added"
+    },
+    {
+      "title": "The Latticed Window at Lacock Abbey, photographed by Talbot in 1835",
+      "publisher": "EdinPhoto",
+      "url": "https://edinphoto.org.uk/1_P/1_photographers_talbot_smm_latticed_window.htm",
+      "accessed": "2026-12-21",
+      "supports": "The window: an inch square, 1835, the oldest negative"
+    },
+    {
+      "title": "The Latticed Window at Lacock Abbey, photographed by Talbot in 1835",
+      "publisher": "EdinPhoto",
+      "url": "https://edinphoto.org.uk/1_P/1_photographers_talbot_smm_latticed_window.htm",
+      "accessed": "2026-12-21",
+      "supports": "The window: his note"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "January 1839: he had hoped to be first"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "January 1839: Daguerre’s announcement"
+    },
+    {
+      "title": "Photography: Processes and Techniques",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/info/collection-selection-boxes-photography-processes-and-techniques",
+      "accessed": "2026-12-21",
+      "supports": "January 1839: how a daguerreotype is made"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "One or many: light darkens the paper"
+    },
+    {
+      "title": "The Pencil of Nature, by William Henry Fox Talbot (1844–46)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt",
+      "accessed": "2026-12-21",
+      "supports": "One or many: laid on a second sheet, in the sun"
+    },
+    {
+      "title": "Inventors of photography: exploring Victorian photographic techniques",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/inventors-of-photography-exploring-victorian-photographic-techniques",
+      "accessed": "2026-12-21",
+      "supports": "Body, One or many: many images from one negative"
+    },
+    {
+      "title": "Inventors of photography: exploring Victorian photographic techniques",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/inventors-of-photography-exploring-victorian-photographic-techniques",
+      "accessed": "2026-12-21",
+      "supports": "Who won: Archer, 1851"
+    },
+    {
+      "title": "Inventors of photography: exploring Victorian photographic techniques",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/inventors-of-photography-exploring-victorian-photographic-techniques",
+      "accessed": "2026-12-21",
+      "supports": "Who won: free except in Britain"
+    },
+    {
+      "title": "Inventors of photography: exploring Victorian photographic techniques",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/inventors-of-photography-exploring-victorian-photographic-techniques",
+      "accessed": "2026-12-21",
+      "supports": "Who won: Talbot’s 1841 patent"
+    },
+    {
+      "title": "Inventors of photography: exploring Victorian photographic techniques",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/inventors-of-photography-exploring-victorian-photographic-techniques",
+      "accessed": "2026-12-21",
+      "supports": "Who won: sharp glass negatives, copied"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Talbot tells the story himself, in The Pencil of Nature (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/33447/pg33447.txt"
+    },
+    {
+      "kind": "read",
+      "title": "Daguerre and Talbot compared (Cornell University Library)",
+      "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000552.jpg",
+    "render": "original",
+    "description": "A tiny faded lilac negative of a latticed window, mounted on black, beside Talbot’s handwritten note: “Latticed Window (with the Camera Obscura) August 1835. When first made, the squares of glass about 200 in number could be counted, with help of a lens.”",
+    "creator": "William Henry Fox Talbot",
+    "source_page": "https://commons.wikimedia.org/wiki/File:William_Henry_Fox_Talbot,_Windows_From_Inside_South_Gallery,_Lacock_Abbey,_1835.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/William_Henry_Fox_Talbot%2C_Windows_From_Inside_South_Gallery%2C_Lacock_Abbey%2C_1835.jpg",
+    "license": "Public domain",
+    "credit": "William Henry Fox Talbot, 1835, Science Museum Group collection; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "None.",
+    "restrictions": null,
+    "sha256": "09e9a635d2660fdb4f312ebcbd52b413653c661ba1513a2d691d2a0835a5ade5",
+    "bytes": 125693,
+    "width": 1536,
+    "height": 918
+  },
+  "drawing": {
+    "file": "MD000552-drawing.svg",
+    "description": "A small sun holds out a pencil, which draws a latticed window on a sheet of paper. Labelled NO HANDS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

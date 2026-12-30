@@ -1,0 +1,195 @@
+{
+  "id": "MD000877",
+  "subject": {
+    "title": "The Apartment (1960)",
+    "canon_ref": "canon.txt:545"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1960",
+    "kind": "released",
+    "start": 1960,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Two lovers borrow a man’s flat. Where does he go?",
+  "turn": "Fifteen years later, he got a film of his own.",
+  "body": "Billy Wilder said the idea came from the man who lends lovers his apartment in *Brief Encounter* (1945). His note, as he recalled it: “Movie about the guy who climbs into the warm bed left by two lovers.” In *The Apartment*, he’s Jack Lemmon, and the borrowers are his bosses.",
+  "story": [
+    {
+      "label": "The far desks",
+      "text": "Wilder first planned a play. But a stage couldn’t show the office properly, so it became a film.\n\nLemmon’s C.C. Baxter sits at desk 861 of an insurance company, in a room that seems to have no end. The art director, Alexandre Trauner, made the desks smaller and smaller toward the back. Wilder remembered the tiny ones “with dwarfs sitting in them”; Trauner said children. Behind them were cutouts.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000877-b1.svg",
+        "description": "Rows of desks run toward a vanishing point, each row smaller than the one in front, with a person at every desk. In the last two rows the people are flat cutouts. Label: DESK 861. Schematic, not a plan of the set."
+      }
+    },
+    {
+      "label": "The key",
+      "text": "Baxter lends out his key hoping for promotion. Roger Ebert describes him pacing the sidewalk, looking up “at his own lighted window.” Wandering the streets in the rain gives him a bad cold.\n\nIt was the key that people remembered. For years afterward, Lemmon said, they would come up to him and ask: “Hey, Jack, can I have the key?”"
+    }
+  ],
+  "closing": "Which minor character would you follow home?",
+  "related": [
+    {
+      "id": "MD000542",
+      "why": "Wilder and Lemmon’s comedy of the year before. This one was planned while that was in the works."
+    },
+    {
+      "id": "MD000251",
+      "why": "Wilder and Fred MacMurray, sixteen years earlier, with another insurance company."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Wilder, Diamond and Lemmon came to make it (TCM; gives away a plot turn)",
+      "url": "https://www.tcm.com/articles/190950/the-big-idea-the-apartment"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Apartment (1960)",
+      "publisher": "BFI",
+      "url": "https://www.bfi.org.uk/film/13f711b3-fee4-5ae2-ab0e-88c99bfeed9d/the-apartment",
+      "accessed": "2026-12-29",
+      "supports": "Body and The key: Baxter lends his apartment to his seniors, hoping for promotion"
+    },
+    {
+      "title": "The Apartment (1960), archived copy (gives away the ending)",
+      "publisher": "AFI Catalog of Feature Films",
+      "url": "https://web.archive.org/web/20230915061147/https://catalog.afi.com/Catalog/moviedetails/53080",
+      "accessed": "2026-12-29",
+      "supports": "Headline and body: the idea came from the man who lends the apartment in Brief Encounter"
+    },
+    {
+      "title": "The Apartment (1960), archived copy (gives away the ending)",
+      "publisher": "AFI Catalog of Feature Films",
+      "url": "https://web.archive.org/web/20230915061147/https://catalog.afi.com/Catalog/moviedetails/53080",
+      "accessed": "2026-12-29",
+      "supports": "Body: Wilder’s note, as he described it in a later interview"
+    },
+    {
+      "title": "The Apartment (1960), archived copy (gives away the ending)",
+      "publisher": "AFI Catalog of Feature Films",
+      "url": "https://web.archive.org/web/20230915061147/https://catalog.afi.com/Catalog/moviedetails/53080",
+      "accessed": "2026-12-29",
+      "supports": "The far desks: first planned as a play"
+    },
+    {
+      "title": "The Apartment (1960), archived copy (gives away the ending)",
+      "publisher": "AFI Catalog of Feature Films",
+      "url": "https://web.archive.org/web/20230915061147/https://catalog.afi.com/Catalog/moviedetails/53080",
+      "accessed": "2026-12-29",
+      "supports": "The far desks: smaller desks, then cutouts"
+    },
+    {
+      "title": "The Apartment (1960), archived copy (gives away the ending)",
+      "publisher": "AFI Catalog of Feature Films",
+      "url": "https://web.archive.org/web/20230915061147/https://catalog.afi.com/Catalog/moviedetails/53080",
+      "accessed": "2026-12-29",
+      "supports": "The far desks: who sat at the back"
+    },
+    {
+      "title": "This Month in Film History: O Brothel, Where Art Thou? (gives away the ending)",
+      "publisher": "CineMontage, Motion Picture Editors Guild",
+      "url": "https://cinemontage.org/?p=21957",
+      "accessed": "2026-12-29",
+      "supports": "The far desks: Wilder’s account"
+    },
+    {
+      "title": "Das Appartement (in German; gives away the ending)",
+      "publisher": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/lernen/filmbildung/filmkanon/43581/das-appartement/",
+      "accessed": "2026-12-29",
+      "supports": "The far desks: the desks shrink from the third row back"
+    },
+    {
+      "title": "The Apartment, by Kyle Westphal (gives away the ending)",
+      "publisher": "Library of Congress, National Film Registry",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/apartment.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The far desks: desk 861 at an insurance firm"
+    },
+    {
+      "title": "The Apartment, a Great Movie essay by Roger Ebert, archived copy (gives away the ending)",
+      "publisher": "RogerEbert.com",
+      "url": "https://web.archive.org/web/20201228224526/https://www.rogerebert.com/reviews/great-movie-the-apartment-1960",
+      "accessed": "2026-12-29",
+      "supports": "The far desks: a room that seems endless"
+    },
+    {
+      "title": "The Apartment, a Great Movie essay by Roger Ebert, archived copy (gives away the ending)",
+      "publisher": "RogerEbert.com",
+      "url": "https://web.archive.org/web/20201228224526/https://www.rogerebert.com/reviews/great-movie-the-apartment-1960",
+      "accessed": "2026-12-29",
+      "supports": "The key: outside his own window"
+    },
+    {
+      "title": "Behind the Camera: The Apartment (gives away plot details)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/190951/behind-the-camera-the-apartment",
+      "accessed": "2026-12-29",
+      "supports": "The key: the cold"
+    },
+    {
+      "title": "Behind the Camera: The Apartment (gives away plot details)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/190951/behind-the-camera-the-apartment",
+      "accessed": "2026-12-29",
+      "supports": "The key: what people said to Lemmon"
+    },
+    {
+      "title": "The Big Idea: The Apartment (gives away a plot turn)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/190950/the-big-idea-the-apartment",
+      "accessed": "2026-12-29",
+      "supports": "Related link: planned while Some Like It Hot was in the works"
+    },
+    {
+      "title": "The Big Idea: The Apartment (gives away a plot turn)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/190950/the-big-idea-the-apartment",
+      "accessed": "2026-12-29",
+      "supports": "Related link: MacMurray, directed by Wilder in Double Indemnity (1944)"
+    }
+  ],
+  "experience": [
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=OcslkrBMLGc",
+      "label": "Watch the trailer"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "Theatrical poster for The Apartment, 1960.",
+    "credit": "United Artists, 1960, via Wikimedia Commons (linked only)",
+    "link": "https://commons.wikimedia.org/wiki/File:The_Apartment_(1960_poster).jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_Apartment_(1960_poster).jpg"
+  },
+  "drawing": {
+    "file": "MD000877-drawing.svg",
+    "description": "An apartment house at night with one window filled in by two dark figures. On the pavement below, a small man in a hat looks up at it. Label: HIS OWN WINDOW."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

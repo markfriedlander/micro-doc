@@ -1,0 +1,301 @@
+{
+  "id": "MD000657",
+  "subject": {
+    "title": "First Cities & Irrigation Civilizations — Mesopotamia, Nile, Indus",
+    "canon_ref": "canon.txt:1253"
+  },
+  "kind": "moment",
+  "category": "Nature",
+  "date": {
+    "display": "c. 4000–2500 BCE",
+    "kind": "era",
+    "start": -4000,
+    "end": -2500,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "One of the first cities grew from the outside in.",
+  "turn": "Did a city need canals, or a king?",
+  "body": "The old story of the first cities has a river, canals and a king who gathers everyone in. Tell Brak, in Syria, doesn’t fit it. Around 6,000 years ago, separate settlements grew toward one another until they made a city, without irrigated fields or, it seems, orders to gather.",
+  "story": [
+    {
+      "label": "Walking the fields",
+      "text": "For three seasons Jason Ur walked the farmland around Tell Brak’s mound, bent double, hunting broken pottery. Early pieces lay in small pockets, well away from it. Later ones spread out around them.\n\nThe gaps had filled in, over centuries, into a 130-hectare city with a bureaucracy and a ruling class. But at first the outlying villages weren’t tightly controlled, Ur says, so his team assumes people came by choice."
+    },
+    {
+      "label": "The flood",
+      "text": "Karl Wittfogel’s “hydraulic hypothesis” tied irrigation to despotic rule. Ancient Egypt, with its river and its kings, looks like the perfect case.\n\nThe historian Joseph Manning finds no evidence there for the link. For most of Egypt’s history, he writes, the land was farmed in basins that the river flooded and left each year. Central control was an ideology. The real handling of the water was spread out."
+    },
+    {
+      "label": "Uruk",
+      "text": "Uruk, in southern Iraq, comes closer to the old story. By about 3200 BCE it was the largest settlement in the region, if not the world. Clay tablets there recorded workers’ rations, so someone was organizing a great deal.\n\nBut the Met has city rulers gaining importance only gradually, in the centuries after 2900 BCE. Uruk’s massive wall, by tradition King Gilgamesh’s work, belongs to that later age."
+    },
+    {
+      "label": "No palace",
+      "text": "Mohenjo-daro, on the Indus, was carefully planned, with drains and streets at right angles. Yet a century of study has turned up none of the palaces or grand tombs of Egypt and Mesopotamia.\n\nThe archaeologist Adam Green takes that at face value: there was no ruling class. A reviewer at Harappa.com doubts it. The cultures around the Indus, and those that followed, all seem to have had ruling elites."
+    }
+  ],
+  "meaning": "There may never have been one recipe. Ur’s own conclusion is modest: Tell Brak doesn’t disprove the old model, but it suggests “multiple paths to urbanism.”",
+  "closing": "If nobody ordered it, why might people have moved closer together?",
+  "related": [
+    {
+      "id": "MD000521",
+      "why": "The king of Uruk and his wall, as the poem tells it."
+    },
+    {
+      "id": "MD000151",
+      "why": "The clay tablets that counted a city’s goods, and turned into writing."
+    },
+    {
+      "id": "MD000232",
+      "why": "How canals and basins put a river to work."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Outside-In Ur-banism: Jason Ur at Tell Brak (Harvard Magazine)",
+      "url": "https://www.harvardmagazine.com/node/1380"
+    },
+    {
+      "kind": "read",
+      "title": "Did the Indus cities have rulers? (Harappa.com)",
+      "url": "https://www.harappa.com/content/killing-priest-king-addressing-egalitarianism-indus-civilization"
+    },
+    {
+      "kind": "see",
+      "title": "Tell Brak from the air, 1939",
+      "url": "https://commons.wikimedia.org/wiki/File:Ifpo_20062bis_Syrie,_gouvernorat_d%27Hassak%C3%A9,_district_d%27Hassak%C3%A9,_Tell_Brak,_vue_a%C3%A9rienne_oblique.jpg"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The ancient Mesopotamian settlement of Tell Brak (Paul Gleason)",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/node/1380",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body: settlements grew into the city"
+    },
+    {
+      "title": "Urbanization at Tell Brak (Heather Pringle)",
+      "publisher": "Archaeology Magazine, Archaeological Institute of America",
+      "url": "https://archaeology.org/issues/online/collection/urbanization-at-tell-brak/",
+      "accessed": "2026-12-27",
+      "supports": "Headline: from the outside in; one of the first cities"
+    },
+    {
+      "title": "Urbanization at Tell Brak (Heather Pringle)",
+      "publisher": "Archaeology Magazine, Archaeological Institute of America",
+      "url": "https://archaeology.org/issues/online/collection/urbanization-at-tell-brak/",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the pattern"
+    },
+    {
+      "title": "Urbanization at Tell Brak (Heather Pringle)",
+      "publisher": "Archaeology Magazine, Archaeological Institute of America",
+      "url": "https://archaeology.org/issues/online/collection/urbanization-at-tell-brak/",
+      "accessed": "2026-12-27",
+      "supports": "Body: the old story of kings; some 6,000 years ago"
+    },
+    {
+      "title": "The Spatial Dimensions of Early Mesopotamian Urbanism: The Tell Brak Suburban Survey, 2003–2006 (Ur, Karsgaard and Oates, 2011)",
+      "publisher": "IRAQ, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/iraq/article/spatial-dimensions-of-early-mesopotamian-urbanism-the-tell-brak-suburban-survey-20032006/6AA163FD9D120A6042DB9E876E4A20AD",
+      "accessed": "2026-12-27",
+      "supports": "Body, Walking the fields: separate zones into a 130-hectare city, over centuries, without irrigation"
+    },
+    {
+      "title": "The ancient Mesopotamian settlement of Tell Brak (Paul Gleason)",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/node/1380",
+      "accessed": "2026-12-27",
+      "supports": "Walking the fields: three seasons on foot"
+    },
+    {
+      "title": "The ancient Mesopotamian settlement of Tell Brak (Paul Gleason)",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/node/1380",
+      "accessed": "2026-12-27",
+      "supports": "Walking the fields: the oldest sherds"
+    },
+    {
+      "title": "The ancient Mesopotamian settlement of Tell Brak (Paul Gleason)",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/node/1380",
+      "accessed": "2026-12-27",
+      "supports": "Walking the fields: the later sherds"
+    },
+    {
+      "title": "Urbanization at Tell Brak (Heather Pringle)",
+      "publisher": "Archaeology Magazine, Archaeological Institute of America",
+      "url": "https://archaeology.org/issues/online/collection/urbanization-at-tell-brak/",
+      "accessed": "2026-12-27",
+      "supports": "Walking the fields: a bureaucracy and a ruling class"
+    },
+    {
+      "title": "Urbanization at Tell Brak (Heather Pringle)",
+      "publisher": "Archaeology Magazine, Archaeological Institute of America",
+      "url": "https://archaeology.org/issues/online/collection/urbanization-at-tell-brak/",
+      "accessed": "2026-12-27",
+      "supports": "Walking the fields: loose control at first"
+    },
+    {
+      "title": "Urbanization at Tell Brak (Heather Pringle)",
+      "publisher": "Archaeology Magazine, Archaeological Institute of America",
+      "url": "https://archaeology.org/issues/online/collection/urbanization-at-tell-brak/",
+      "accessed": "2026-12-27",
+      "supports": "Body, Walking the fields: by choice"
+    },
+    {
+      "title": "État et irrigation en Égypte antique (Joseph G. Manning, abstract in French and English)",
+      "publisher": "Annales. Histoire, Sciences Sociales, Cambridge University Press",
+      "url": "https://cambridge.org/core/journals/annales-histoire-sciences-sociales/article/etat-et-irrigation-en-egypte-antique/AA22F009BDD39BDF2287A391781D88E9",
+      "accessed": "2026-12-27",
+      "supports": "The flood: Wittfogel’s theory; no evidence in Egypt"
+    },
+    {
+      "title": "État et irrigation en Égypte antique (Joseph G. Manning, abstract in French and English)",
+      "publisher": "Annales. Histoire, Sciences Sociales, Cambridge University Press",
+      "url": "https://cambridge.org/core/journals/annales-histoire-sciences-sociales/article/etat-et-irrigation-en-egypte-antique/AA22F009BDD39BDF2287A391781D88E9",
+      "accessed": "2026-12-27",
+      "supports": "The flood: claimed control and actual control"
+    },
+    {
+      "title": "État et irrigation en Égypte antique (Joseph G. Manning, abstract in French and English)",
+      "publisher": "Annales. Histoire, Sciences Sociales, Cambridge University Press",
+      "url": "https://cambridge.org/core/journals/annales-histoire-sciences-sociales/article/etat-et-irrigation-en-egypte-antique/AA22F009BDD39BDF2287A391781D88E9",
+      "accessed": "2026-12-27",
+      "supports": "The flood: flood basins and the yearly flood"
+    },
+    {
+      "title": "Uruk: The First City",
+      "publisher": "The Metropolitan Museum of Art (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/toah/hd/uruk/hd_uruk.htm",
+      "accessed": "2026-12-27",
+      "supports": "Uruk: the largest settlement"
+    },
+    {
+      "title": "Uruk: The First City",
+      "publisher": "The Metropolitan Museum of Art (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/toah/hd/uruk/hd_uruk.htm",
+      "accessed": "2026-12-27",
+      "supports": "Uruk: the tablets"
+    },
+    {
+      "title": "Uruk: The First City",
+      "publisher": "The Metropolitan Museum of Art (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/toah/hd/uruk/hd_uruk.htm",
+      "accessed": "2026-12-27",
+      "supports": "Uruk: rulers grow in importance gradually"
+    },
+    {
+      "title": "Uruk: The First City",
+      "publisher": "The Metropolitan Museum of Art (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/toah/hd/uruk/hd_uruk.htm",
+      "accessed": "2026-12-27",
+      "supports": "Uruk: the wall"
+    },
+    {
+      "title": "Archaeological Ruins at Moenjodaro",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/138",
+      "accessed": "2026-12-27",
+      "supports": "No palace, date: planned, 3rd millennium BC"
+    },
+    {
+      "title": "Archaeological Ruins at Moenjodaro",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/138",
+      "accessed": "2026-12-27",
+      "supports": "No palace: right angles and drains"
+    },
+    {
+      "title": "Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization (on the paper by Adam S. Green)",
+      "publisher": "Harappa.com",
+      "url": "https://www.harappa.com/content/killing-priest-king-addressing-egalitarianism-indus-civilization",
+      "accessed": "2026-12-27",
+      "supports": "No palace: no palaces or grand tombs, then or since"
+    },
+    {
+      "title": "Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization (on the paper by Adam S. Green)",
+      "publisher": "Harappa.com",
+      "url": "https://www.harappa.com/content/killing-priest-king-addressing-egalitarianism-indus-civilization",
+      "accessed": "2026-12-27",
+      "supports": "No palace: a century of looking"
+    },
+    {
+      "title": "Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization (on the paper by Adam S. Green)",
+      "publisher": "Harappa.com",
+      "url": "https://www.harappa.com/content/killing-priest-king-addressing-egalitarianism-indus-civilization",
+      "accessed": "2026-12-27",
+      "supports": "No palace: nothing found since has changed this"
+    },
+    {
+      "title": "Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization (on the paper by Adam S. Green)",
+      "publisher": "Harappa.com",
+      "url": "https://www.harappa.com/content/killing-priest-king-addressing-egalitarianism-indus-civilization",
+      "accessed": "2026-12-27",
+      "supports": "No palace: the reviewer’s doubt"
+    },
+    {
+      "title": "Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization (on the paper by Adam S. Green)",
+      "publisher": "Harappa.com",
+      "url": "https://www.harappa.com/content/killing-priest-king-addressing-egalitarianism-indus-civilization",
+      "accessed": "2026-12-27",
+      "supports": "No palace: no ruling class"
+    },
+    {
+      "title": "Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization (on the paper by Adam S. Green)",
+      "publisher": "Harappa.com",
+      "url": "https://www.harappa.com/content/killing-priest-king-addressing-egalitarianism-indus-civilization",
+      "accessed": "2026-12-27",
+      "supports": "No palace: the reviewer’s reason for doubt"
+    },
+    {
+      "title": "Eye idol, 1988.323.8",
+      "publisher": "The Metropolitan Museum of Art (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.metmuseum.org/art/collection/search/327377",
+      "accessed": "2026-12-27",
+      "supports": "Image: found at Tell Brak in thousands, probably offerings"
+    },
+    {
+      "title": "The ancient Mesopotamian settlement of Tell Brak (Paul Gleason)",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/node/1380",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: Ur’s conclusion"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000657.jpg",
+    "render": "original",
+    "description": "A small stone figure from Tell Brak, carved about 3700–3500 BCE: a flat body with no arms or face, only two large eyes. It is 3.6 cm tall. The Met says thousands were found there, probably left as offerings.",
+    "creator": "Unknown maker, Tell Brak",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Eye_idol_MET_DP222643.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Eye_idol_MET_DP222643.jpg",
+    "license": "CC0 1.0",
+    "credit": "The Metropolitan Museum of Art, 1988.323.8, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 3000×4000 to a 2,000 px long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "73ac010f4c50a09e0952dc84ef3bcce9c0cc84bab98f49bbf54a9504853df09a",
+    "bytes": 200428,
+    "width": 1500,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000657-drawing.svg",
+    "description": "A schematic plan, not a survey map: a central mound in the middle, with three clusters of small houses set apart from it. Short arrows run from each cluster inward. The label reads OUTSIDE IN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

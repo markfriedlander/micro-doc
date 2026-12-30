@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 52V16H142V100H58V64"/>
+    <path d="M87 45H96M104 45H113V54M113 62V71H104M96 71H87V62M87 54V45"/>
+    <circle cx="100" cy="58" r="5"/><circle cx="100" cy="58" r="1" fill="currentColor" stroke="none"/>
+    <path d="M64 24q3-2 6 0t6 0M124 24q3-2 6 0t6 0M64 92q3-2 6 0t6 0M124 92q3-2 6 0t6 0" stroke-width="0.8"/>
+    <path d="M58 52H79M58 64H79" stroke-width="1"/>
+    <path d="M79 52V37H121V79H79V64" stroke-width="0.8"/>
+    <path d="M63 58L91 58" stroke-width="1" stroke-dasharray="2 2"/><path d="M88.6 56.3L91 58L88.6 59.7" stroke-width="1"/>
+    <path d="M118 58H109M100 40V49M100 76V67" stroke-width="1"/>
+    <path d="M111.4 56.3L109 58L111.4 59.7M98.3 46.6L100 49L101.7 46.6M98.3 69.4L100 67L101.7 69.4" stroke-width="1"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">FOUR DOORS</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 96C12 88 16 82 24 79"/>
+    <path d="M192 96C188 88 184 82 176 79"/>
+    <path d="M12 92l4-4M15 94l5-5M184 88l4 4M180 89l5 5" stroke-width="0.8"/>
+    
+    <path d="M66 92V28M74 92V28M66 28H74M66 40H74M66 54H74M66 68H74"/>
+    <path d="M126 92V28M134 92V28M126 28H134M126 40H134M126 54H134M126 68H134"/>
+    <path d="M20 75H180M20 78H180" stroke-width="1.2"/>
+    <path d="M22 72Q48 56 70 32Q100 92 130 32Q152 56 178 72" stroke-width="1.2"/>
+    <path d="M76 42.8V75 M82 51.2V75 M88 57.2V75 M94 60.8V75 M100 62V75 M106 60.8V75 M112 57.2V75 M118 51.2V75 M124 42.8V75 M30 66.6V75 M36 62.2V75 M42 57.6V75 M48 52.6V75 M54 47.4V75 M60 41.9V75 M66 36V75 M136 38V75 M142 43.7V75 M148 49.2V75 M154 54.3V75 M160 59.2V75 M166 63.7V75 M172 68V75" stroke-width="0.6"/>
+    <path d="M10 96H190" stroke-width="0.8"/>
+    <path d="M40 102q4-2 8 0M92 103q4-2 8 0M146 102q4-2 8 0" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">INTERNATIONAL ORANGE</text>
+</svg>

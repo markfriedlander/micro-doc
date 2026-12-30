@@ -1,0 +1,224 @@
+{
+  "id": "MD000861",
+  "subject": {
+    "title": "Shane (1953)",
+    "canon_ref": "canon.txt:510"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1953",
+    "kind": "released",
+    "start": 1953,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Movie cowboys were using their six-guns like guitars.",
+  "turn": "George Stevens had been to war. How should a gunshot sound?",
+  "body": "In *Shane* (1953), a former gunslinger tries to put that life behind him. Its director, George Stevens, had spent three years at war, leading camera crews. He wanted audiences to feel what a bullet does. “A gunshot, for our purposes,” he said, “is a holocaust.”",
+  "story": [
+    {
+      "label": "What he had filmed",
+      "text": "Before the war Stevens made light films: the dances of *Swing Time*, the adventures of *Gunga Din*. In uniform he led camera crews, and filmed on D-Day.\n\nThen Dachau, days after the camp was freed. He had become, says the writer Mark Harris, “a collector of visual evidence.” Stevens felt the place had robbed him of his ability to be funny."
+    },
+    {
+      "label": "Like guitars",
+      "text": "In Germany after the war, Harris says, Stevens was horrified to see small children running around in cowboy outfits, shooting cap pistols.\n\nThen he came home and went to a John Wayne western. As his son, George Stevens Jr., tells it, he watched men shoot one another, fall over, get up and shoot some more, “using six-guns like guitars.”"
+    },
+    {
+      "label": "One shot",
+      "text": "So in *Shane*, his son says, guns are fired on just three occasions. Stevens wanted each one to startle. To make the sound bigger, a gun was recorded being fired into a garbage can, says the writer John Farr.\n\nActors who were to be shot wore leather belts. As the prop gun went off, a crew member yanked the belt, and the man jerked backward."
+    },
+    {
+      "label": "The echo",
+      "text": "Others in Hollywood were listening. Warren Beatty said he asked Stevens about it, and tried to copy the sound for *Bonnie and Clyde*. Sam Peckinpah claimed that *Shane* began the trend toward more graphic violence on screen.\n\nStevens had wanted, his son wrote, “to undermine the glamor of gunplay.” He may also have shown others how to make it thrilling."
+    }
+  ],
+  "closing": "Why might a few gunshots stay with you longer than hundreds?",
+  "related": [
+    {
+      "id": "MD000625",
+      "why": "A western from the year before, where the whole town would rather stay out of the fight."
+    },
+    {
+      "id": "MD000810",
+      "why": "Where Warren Beatty tried to copy the sound of Shane’s guns."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Stevens before and after the war (Indiana University)",
+      "url": "https://blogs.iu.edu/establishingshot/2018/09/03/a-place-in-cinema-george-stevenss-american-trilogy/"
+    },
+    {
+      "kind": "watch",
+      "title": "Mark Harris on Stevens, Dachau and Shane (C-SPAN)",
+      "url": "https://archive.org/details/CSPAN3_20140701_004000_The_True_Glory_and_George_Stevens"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "A Place in Cinema: George Stevens’s “American” Trilogy (September 3, 2018)",
+      "publisher": "Indiana University, Establishing Shot",
+      "url": "https://blogs.iu.edu/establishingshot/2018/09/03/a-place-in-cinema-george-stevenss-american-trilogy/",
+      "accessed": "2026-12-29",
+      "supports": "Body, One shot: his words about the film"
+    },
+    {
+      "title": "Shane at 70: George Stevens Jr. on his father’s film (2023; gives away the ending)",
+      "publisher": "Gold Derby",
+      "url": "https://www.goldderby.com/article/2023/shane-academy-museum-screening/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Like guitars: the John Wayne western, as his son tells it"
+    },
+    {
+      "title": "Shane, AFI Top 100 (July 23, 2007)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/afi-top-100/150886/shane-1952",
+      "accessed": "2026-12-29",
+      "supports": "Body: the story, and Stevens"
+    },
+    {
+      "title": "Shane (1953), AFI Catalog (Internet Archive copy; gives away the ending)",
+      "publisher": "American Film Institute",
+      "url": "https://web.archive.org/web/2023/https://catalog.afi.com/Catalog/moviedetails/51022",
+      "accessed": "2026-12-29",
+      "supports": "Body, date: released in 1953"
+    },
+    {
+      "title": "A Place in Cinema: George Stevens’s “American” Trilogy (September 3, 2018)",
+      "publisher": "Indiana University, Establishing Shot",
+      "url": "https://blogs.iu.edu/establishingshot/2018/09/03/a-place-in-cinema-george-stevenss-american-trilogy/",
+      "accessed": "2026-12-29",
+      "supports": "What he had filmed: the films before the war"
+    },
+    {
+      "title": "Shane at 70: George Stevens Jr. on his father’s film (2023; gives away the ending)",
+      "publisher": "Gold Derby",
+      "url": "https://www.goldderby.com/article/2023/shane-academy-museum-screening/",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Body, What he had filmed: camera crews, D-Day"
+    },
+    {
+      "title": "The True Glory and George Stevens: Mark Harris interviewed, American History TV (2014; automatic transcript)",
+      "publisher": "C-SPAN, at the Internet Archive",
+      "url": "https://archive.org/details/CSPAN3_20140701_004000_The_True_Glory_and_George_Stevens",
+      "accessed": "2026-12-29",
+      "supports": "What he had filmed: Dachau, days after"
+    },
+    {
+      "title": "The True Glory and George Stevens: Mark Harris interviewed, American History TV (2014; automatic transcript)",
+      "publisher": "C-SPAN, at the Internet Archive",
+      "url": "https://archive.org/details/CSPAN3_20140701_004000_The_True_Glory_and_George_Stevens",
+      "accessed": "2026-12-29",
+      "supports": "What he had filmed: evidence"
+    },
+    {
+      "title": "The True Glory and George Stevens: Mark Harris interviewed, American History TV (2014; automatic transcript)",
+      "publisher": "C-SPAN, at the Internet Archive",
+      "url": "https://archive.org/details/CSPAN3_20140701_004000_The_True_Glory_and_George_Stevens",
+      "accessed": "2026-12-29",
+      "supports": "What he had filmed: no more comedies"
+    },
+    {
+      "title": "The True Glory and George Stevens: Mark Harris interviewed, American History TV (2014; automatic transcript)",
+      "publisher": "C-SPAN, at the Internet Archive",
+      "url": "https://archive.org/details/CSPAN3_20140701_004000_The_True_Glory_and_George_Stevens",
+      "accessed": "2026-12-29",
+      "supports": "Like guitars: the children with cap pistols (automatic transcript, stumble included)"
+    },
+    {
+      "title": "The True Glory and George Stevens: Mark Harris interviewed, American History TV (2014; automatic transcript)",
+      "publisher": "C-SPAN, at the Internet Archive",
+      "url": "https://archive.org/details/CSPAN3_20140701_004000_The_True_Glory_and_George_Stevens",
+      "accessed": "2026-12-29",
+      "supports": "Like guitars, One shot: what he wanted"
+    },
+    {
+      "title": "Shane at 70: George Stevens Jr. on his father’s film (2023; gives away the ending)",
+      "publisher": "Gold Derby",
+      "url": "https://www.goldderby.com/article/2023/shane-academy-museum-screening/",
+      "accessed": "2026-12-29",
+      "supports": "Body, Like guitars: three years at war"
+    },
+    {
+      "title": "Shane at 70: George Stevens Jr. on his father’s film (2023; gives away the ending)",
+      "publisher": "Gold Derby",
+      "url": "https://www.goldderby.com/article/2023/shane-academy-museum-screening/",
+      "accessed": "2026-12-29",
+      "supports": "One shot: three occasions"
+    },
+    {
+      "title": "Why We Always Come Back to “Shane” (gives away the ending)",
+      "publisher": "Best Movies by Farr",
+      "url": "https://bestmoviesbyfarr.com/western/why-we-always-come-back-to-shane/",
+      "accessed": "2026-12-29",
+      "supports": "One shot: the garbage can"
+    },
+    {
+      "title": "Shane (film) (gives away the ending)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shane_(film)",
+      "accessed": "2026-12-29",
+      "supports": "One shot: the garbage can again (here, a large-caliber weapon)"
+    },
+    {
+      "title": "Shane (1953), AFI Catalog (Internet Archive copy; gives away the ending)",
+      "publisher": "American Film Institute",
+      "url": "https://web.archive.org/web/2023/https://catalog.afi.com/Catalog/moviedetails/51022",
+      "accessed": "2026-12-29",
+      "supports": "One shot: the belts"
+    },
+    {
+      "title": "Shane (1953), AFI Catalog (Internet Archive copy; gives away the ending)",
+      "publisher": "American Film Institute",
+      "url": "https://web.archive.org/web/2023/https://catalog.afi.com/Catalog/moviedetails/51022",
+      "accessed": "2026-12-29",
+      "supports": "The echo: Beatty"
+    },
+    {
+      "title": "George Stevens Jr. Looks Back on His Famous Director Dad (2022)",
+      "publisher": "TheWrap",
+      "url": "https://www.thewrap.com/george-stevens-jr-memoir-director-dad/",
+      "accessed": "2026-12-29",
+      "supports": "The echo: what he wanted, in his son’s memoir"
+    },
+    {
+      "title": "Why We Always Come Back to “Shane” (gives away the ending)",
+      "publisher": "Best Movies by Farr",
+      "url": "https://bestmoviesbyfarr.com/western/why-we-always-come-back-to-shane/",
+      "accessed": "2026-12-29",
+      "supports": "The echo: Peckinpah"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The American poster for the film’s 1953 release.",
+    "credit": "Paramount Pictures, 1953; via Heritage Auctions and Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Shane_(1953_poster).jpg"
+  },
+  "drawing": {
+    "file": "MD000861-drawing.svg",
+    "description": "A revolver points down into an open garbage can, and rings of sound burst out of it. Label: ONE SHOT. Schematic: how the sound was made bigger, by one account."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

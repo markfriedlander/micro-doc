@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 18v28h9.0q11.0 0 11.0 -14.0t-11.0 -14.0zM90 18h-20v28h20M70 32.0h15.0M130 23q-2-5-10.0-5q-10.0 0-10.0 7t10.0 7t10.0 7t-10.0 7q-8.0 0-10.0-5M150 18v28M170 18L150 34.239999999999995M157.2 29.200000000000003L170 46" stroke-width="1.2"/>
+    <path d="M22 61h156" stroke-width="1" stroke-dasharray="1 5"/>
+    <rect x="22" y="70" width="36" height="42"/>
+    <path d="M30 77v28h9.0q11.0 0 11.0 -14.0t-11.0 -14.0z" stroke-width="2.5"/>
+    <path d="M73 91h14M113 91h14M153 91h14" stroke-width="2"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THREE GUESSED, ONE MISSED</text>
+</svg>

@@ -1,0 +1,315 @@
+{
+  "id": "MD000671",
+  "subject": {
+    "title": "Television (Philo Farnsworth, RCA)",
+    "canon_ref": "canon.txt:1226"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1927",
+    "kind": "event",
+    "start": 1927,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A schoolboy drew television on the blackboard in 1922.",
+  "turn": "His teacher kept a sketch. Could it beat RCA?",
+  "body": "At fifteen, Philo Farnsworth showed his science teacher in Idaho a new kind of camera: electricity, not spinning discs, would scan a picture line by line. In 1927 he made it work. The giant RCA disputed his patent and lost, then agreed to pay his company royalties.",
+  "story": [
+    {
+      "label": "The field",
+      "text": "Early television used spinning discs or mirrors to cut a picture into lines. That limited how fast, and how sharp, it could be.\n\nIn 1921, plowing on his family’s farm, Farnsworth, fourteen, saw that electrons might do the work instead. Legend says the furrows showed him how. In his tube, light would become a pattern of electric charge, read off row by row, the way a plow crosses a field.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000671-b1.svg",
+        "description": "A field plowed back and forth in rows, and above it a television screen whose lines, thicker in places, make the picture of a tree. Label: LINE BY LINE."
+      }
+    },
+    {
+      "label": "One black line",
+      "text": "San Francisco, September 7, 1927. In an upstairs laboratory on Green Street, Farnsworth, now twenty-one, sends his first picture: a single black line. Later comes a dollar sign, which amuses his bankers.\n\nIn 1931 David Sarnoff, president of RCA, offers $100,000 for everything, Farnsworth’s services included. The answer is no. “There’s nothing here we’ll need,” says Sarnoff, as the biographer Paul Schatzkin tells it."
+    },
+    {
+      "label": "The sketch",
+      "text": "In 1932 RCA attacks the patent. Its engineer Vladimir Zworykin had applied for one in 1923, while at Westinghouse. Farnsworth had filed in 1927. Can he prove his idea is older?\n\nThe lawyers find his old teacher, Justin Tolman. As Farnsworth’s wife told it, Tolman remembers the blackboard, then takes a worn notebook page from his pocket. On it is the tube, drawn by the boy in 1922."
+    },
+    {
+      "label": "What won",
+      "text": "The Indiana Historical Bureau says the sketch won the case. Schatzkin says the examiners threw it out: it was undated, and Tolman was no expert.\n\nThe ruling he quotes turns on something plainer: what each man had filed. Farnsworth’s patent described forming an “electrical image” and scanning it. Zworykin’s application, it found, had not disclosed a device that would do that. In 1935 the Patent Office awarded priority to Farnsworth."
+    },
+    {
+      "label": "Many parents",
+      "text": "In 1939 RCA agreed to pay royalties to Farnsworth’s company, the first it had ever paid. Still, “television had many parents,” says the Linda Hall Library. Farnsworth’s camera needed extremely bright lights. Zworykin’s could store a charge between scans.\n\nIn 1957 Farnsworth went on a television quiz show, *I’ve Got a Secret*. None of the panelists recognized him."
+    }
+  ],
+  "closing": "Who invents a thing: the first to imagine it, or the first to show how it works?",
+  "related": [
+    {
+      "id": "MD000655",
+      "why": "The wireless that came first, before it carried pictures"
+    },
+    {
+      "id": "MD000583",
+      "why": "Another machine that began with a teacher and an odd experiment"
+    },
+    {
+      "id": "MD000018",
+      "why": "In 1969, television brought pictures from the Moon"
+    },
+    {
+      "id": "MD000078",
+      "why": "What people went on to do with the machine"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Philo Farnsworth, by Benjamin Gross (Linda Hall Library)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/"
+    },
+    {
+      "kind": "read",
+      "title": "Farnsworth’s 1927 patent application, with its drawings",
+      "url": "https://patents.google.com/patent/US1773980A/en"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, Body and The field: in 1922 he sketched a camera tube for his teacher"
+    },
+    {
+      "title": "The Boy Who Invented Television (Paul Schatzkin)",
+      "publisher": "TeamCom Books, via World Radio History",
+      "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Boy-Who-Invented-Television-Schatzkin-2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline and The sketch: the diagrams were on the blackboard"
+    },
+    {
+      "title": "The Boy Who Invented Television (Paul Schatzkin)",
+      "publisher": "TeamCom Books, via World Radio History",
+      "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Boy-Who-Invented-Television-Schatzkin-2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body: he was fifteen when he showed Tolman"
+    },
+    {
+      "title": "Television: Who Invented What – and When? (Paul Schatzkin)",
+      "publisher": "Farnovision",
+      "url": "https://farnovision.com/wp/no-iconoscope-in-1923/",
+      "accessed": "2026-12-27",
+      "supports": "The field: the older, mechanical way"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "The field: the limits of the older way"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "The field: the idea while plowing, at fourteen"
+    },
+    {
+      "title": "Electrical Engineer Philo Farnsworth (Neil Postman)",
+      "publisher": "Time",
+      "url": "https://content.time.com/time/magazine/article/0,9171,990620,00.html",
+      "accessed": "2026-12-27",
+      "supports": "The field: the furrows are a legend"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "The field: how the tube works"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "Body and One black line: the first picture"
+    },
+    {
+      "title": "The Boy Who Invented Television (Paul Schatzkin)",
+      "publisher": "TeamCom Books, via World Radio History",
+      "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Boy-Who-Invented-Television-Schatzkin-2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One black line: his age (born 1906)"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "One black line: where"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "One black line: the dollar sign"
+    },
+    {
+      "title": "The Boy Who Invented Television (Paul Schatzkin)",
+      "publisher": "TeamCom Books, via World Radio History",
+      "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Boy-Who-Invented-Television-Schatzkin-2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One black line: Sarnoff's offer"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "One black line: Sarnoff ran RCA"
+    },
+    {
+      "title": "The Boy Who Invented Television (Paul Schatzkin)",
+      "publisher": "TeamCom Books, via World Radio History",
+      "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Boy-Who-Invented-Television-Schatzkin-2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "One black line: Sarnoff's words"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "The sketch: RCA's case"
+    },
+    {
+      "title": "Television: Who Invented What – and When? (Paul Schatzkin)",
+      "publisher": "Farnovision",
+      "url": "https://farnovision.com/wp/no-iconoscope-in-1923/",
+      "accessed": "2026-12-27",
+      "supports": "The sketch: Zworykin was at Westinghouse in 1923"
+    },
+    {
+      "title": "US Patent 1,773,980, Television System (filed January 7, 1927)",
+      "publisher": "Google Patents",
+      "url": "https://patents.google.com/patent/US1773980A/en",
+      "accessed": "2026-12-27",
+      "supports": "The sketch: Farnsworth filed in 1927"
+    },
+    {
+      "title": "The Boy Who Invented Television (Paul Schatzkin)",
+      "publisher": "TeamCom Books, via World Radio History",
+      "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Boy-Who-Invented-Television-Schatzkin-2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The sketch: the notebook page"
+    },
+    {
+      "title": "Philo T. Farnsworth: The Father of Television, Part II",
+      "publisher": "Indiana Historical Bureau",
+      "url": "https://www.in.gov/history/about-indiana-history-and-trivia/explore-indiana-history-by-topic/marking-hoosier-history-archive/philo-t-farnsworth-the-father-of-television-part-ii/",
+      "accessed": "2026-12-27",
+      "supports": "Turn, What won: the other account, that the sketch won the case"
+    },
+    {
+      "title": "The Farnsworth Invention: Fact -v- Fiction, Act 2 Scene 6 (Paul Schatzkin)",
+      "publisher": "thefarnsworthinvention.com",
+      "url": "https://thefarnsworthinvention.com/act2s6.html",
+      "accessed": "2026-12-27",
+      "supports": "What won: Schatzkin’s account, that the examiners rejected the sketch"
+    },
+    {
+      "title": "US Patent 1,773,980, Television System (filed January 7, 1927)",
+      "publisher": "Google Patents",
+      "url": "https://patents.google.com/patent/US1773980A/en",
+      "accessed": "2026-12-27",
+      "supports": "What won: the claim"
+    },
+    {
+      "title": "The Boy Who Invented Television (Paul Schatzkin)",
+      "publisher": "TeamCom Books, via World Radio History",
+      "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Boy-Who-Invented-Television-Schatzkin-2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "What won: Zworykin's application did not describe such a device"
+    },
+    {
+      "title": "Television: Who Invented What – and When? (Paul Schatzkin)",
+      "publisher": "Farnovision",
+      "url": "https://farnovision.com/wp/no-iconoscope-in-1923/",
+      "accessed": "2026-12-27",
+      "supports": "Body and What won: the 1935 ruling"
+    },
+    {
+      "title": "The Boy Who Invented Television (Paul Schatzkin)",
+      "publisher": "TeamCom Books, via World Radio History",
+      "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Boy-Who-Invented-Television-Schatzkin-2007.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body and Many parents: RCA agreed to pay, for the first time"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "Many parents: the phrase"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "Many parents: the flaw in his camera"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "Many parents: Zworykin's camera"
+    },
+    {
+      "title": "Philo Farnsworth, Scientist of the Day (Benjamin Gross)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+      "accessed": "2026-12-27",
+      "supports": "Many parents: the quiz show"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000671.jpg",
+    "render": "original",
+    "description": "Sheet 1 of Philo Farnsworth’s television patent, filed January 7, 1927: at lower left, a lens focuses a scene onto his camera tube, wired to the rest of the transmitter.",
+    "creator": "Philo T. Farnsworth (inventor)",
+    "source_page": "https://patents.google.com/patent/US1773980A/en",
+    "file_url": "https://patentimages.storage.googleapis.com/9c/38/78/071c4692be0e92/US1773980.pdf",
+    "license": "Public domain (US patent drawing, 1930)",
+    "credit": "US Patent 1,773,980, sheet 1; US Patent Office, public domain",
+    "accessed": "2026-12-27",
+    "modifications": "page 1 extracted from the patent PDF, blank margins trimmed, downscaled to 2000 px",
+    "restrictions": null,
+    "sha256": "9d3097f89ec754b8fe5f19a6fdf092762dee959268d246f1ebcc4ce44014a09a",
+    "bytes": 419197,
+    "width": 1293,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000671-drawing.svg",
+    "description": "A blackboard with a chalk diagram of a camera tube, and beside it a torn notebook page with the same tube drawn small. Label: THE STUDENT’S SKETCH."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

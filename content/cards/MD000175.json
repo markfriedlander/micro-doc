@@ -1,0 +1,271 @@
+{
+  "id": "MD000175",
+  "subject": {
+    "title": "The Code of Hammurabi",
+    "canon_ref": "canon.txt:120"
+  },
+  "kind": "idea",
+  "category": "Society",
+  "date": {
+    "display": "c. 1750 BCE",
+    "kind": "created",
+    "start": -1750,
+    "end": null,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "If this, then that",
+  "turn": "It ends by cursing anyone who changes it. Someone did.",
+  "body": "Hammurabi’s stele is less a modern legal code than a collection of rulings, 282 by the usual count, each built as “if this, then that.” Law 196 takes an eye for an eye, which the Louvre reads as proportional punishment. A commoner’s eye, or a slave’s, costs money.",
+  "story": [
+    {
+      "label": "The curse",
+      "text": "After the laws, the king speaks. Let the wronged man “come and stand before this my image,” he says, read the stone and learn what is just.\n\nThen he warns the kings to come. If one of them should “change my monument, efface my name, write his name there,” may the gods break his scepter, send him rebellion and famine, and give him “a life that is like unto death.”"
+    },
+    {
+      "label": "The blank",
+      "text": "Nearly six centuries later the Elamite king Shutruk-Nahhunte carried the stone off to Susa, in today’s Iran, as spoils of war. At least five columns of laws were ground away and the stone polished smooth, most likely to make room for his own name.\n\nIt was never carved. When French excavators dug up the stele in the winter of 1901–02, the space was still empty.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000175-b2.svg",
+        "description": "A schematic front of the stele: the king standing before the seated god at the top, lines of writing below, then a smooth empty band where the laws were erased"
+      }
+    },
+    {
+      "label": "The copies",
+      "text": "The missing laws weren’t entirely lost, because scribes had copied the text onto clay. Copies made for the library of Ashurbanipal, an Assyrian king of the seventh century BCE, supplied three of them. With later finds, close to thirty are now known, whole or in part.\n\nHow many are still missing, nobody can say."
+    }
+  ],
+  "closing": "What kept the king’s words alive: the stone, the curse or the copying?",
+  "related": [
+    {
+      "id": "MD000151",
+      "why": "Mesopotamian clay: from counting goods to writing laws"
+    },
+    {
+      "id": "MD000165",
+      "why": "Ancient Near Eastern law, compared: Hammurabi and Sinai"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The laws, and the curses at the end (Yale’s Avalon Project)",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp"
+    },
+    {
+      "kind": "read",
+      "title": "How the missing laws are numbered, and why there is no law 13",
+      "url": "https://teachers.plea.org/newsletter/2017/the-plea-hammurabis-code/36.2-3"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Code of Hammurabi",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "accessed": "2026-12-28",
+      "supports": "Date and body: engraved around 1750 BC; case law, not a modern code"
+    },
+    {
+      "title": "The Code of Hammurabi",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "accessed": "2026-12-28",
+      "supports": "Body: 282 rulings by the usual count"
+    },
+    {
+      "title": "The Code of Hammurabi",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "accessed": "2026-12-28",
+      "supports": "Headline, body and drawing: if, then"
+    },
+    {
+      "title": "The Code of Hammurabi",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "accessed": "2026-12-28",
+      "supports": "Body: the Louvre reads law 196 as proportional punishment"
+    },
+    {
+      "title": "The Avalon Project: Code of Hammurabi (translation by L. W. King)",
+      "publisher": "Yale Law School, Lillian Goldman Law Library",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-12-28",
+      "supports": "Body: law 196"
+    },
+    {
+      "title": "The Avalon Project: Code of Hammurabi (translation by L. W. King)",
+      "publisher": "Yale Law School, Lillian Goldman Law Library",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-12-28",
+      "supports": "Body: law 198, the eye is paid for in money (King’s “freed man” is the Akkadian muškēnum, a commoner)"
+    },
+    {
+      "title": "§ 198 - eHammurabi",
+      "publisher": "OMNIKA Foundation",
+      "url": "https://www.ehammurabi.org/law/198",
+      "accessed": "2026-12-28",
+      "supports": "Body: the man in law 198 is a muškēnum, a commoner"
+    },
+    {
+      "title": "The Avalon Project: Code of Hammurabi (translation by L. W. King)",
+      "publisher": "Yale Law School, Lillian Goldman Law Library",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-12-28",
+      "supports": "Body: law 199, a slave’s eye is paid for"
+    },
+    {
+      "title": "The Avalon Project: Code of Hammurabi (translation by L. W. King)",
+      "publisher": "Yale Law School, Lillian Goldman Law Library",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-12-28",
+      "supports": "The curse: the wronged man may come and read"
+    },
+    {
+      "title": "The Avalon Project: Code of Hammurabi (translation by L. W. King)",
+      "publisher": "Yale Law School, Lillian Goldman Law Library",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The curse: whoever changes the monument or writes his own name on it"
+    },
+    {
+      "title": "The Avalon Project: Code of Hammurabi (translation by L. W. King)",
+      "publisher": "Yale Law School, Lillian Goldman Law Library",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-12-28",
+      "supports": "The curse: a broken scepter"
+    },
+    {
+      "title": "The Avalon Project: Code of Hammurabi (translation by L. W. King)",
+      "publisher": "Yale Law School, Lillian Goldman Law Library",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-12-28",
+      "supports": "The curse: rebellion and famine"
+    },
+    {
+      "title": "The Avalon Project: Code of Hammurabi (translation by L. W. King)",
+      "publisher": "Yale Law School, Lillian Goldman Law Library",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-12-28",
+      "supports": "The curse: a life like death"
+    },
+    {
+      "title": "The Code of Hammurabi",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "accessed": "2026-12-28",
+      "supports": "The blank: taken to Susa, in Iran, as spoil by Shutruk-Nahhunte (c. 1185–1160 BC)"
+    },
+    {
+      "title": "The Oldest Code of Laws in the World, translated by C. H. W. Johns (1903)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/17150/17150-h/17150-h.htm",
+      "accessed": "2026-12-28",
+      "supports": "The blank: five columns erased and repolished, for the conqueror’s own name"
+    },
+    {
+      "title": "The Discovery of Hammurabi’s Code",
+      "publisher": "Public Legal Education Association of Saskatchewan",
+      "url": "https://teachers.plea.org/newsletter/2017/the-plea-hammurabis-code/36.2-3",
+      "accessed": "2026-12-28",
+      "supports": "The blank: at least two more columns were likely lost"
+    },
+    {
+      "title": "The Discovery of Hammurabi’s Code",
+      "publisher": "Public Legal Education Association of Saskatchewan",
+      "url": "https://teachers.plea.org/newsletter/2017/the-plea-hammurabis-code/36.2-3",
+      "accessed": "2026-12-28",
+      "supports": "The blank and its picture: the new inscription never came; a blank space below the laws on the front"
+    },
+    {
+      "title": "Code of Hammurabi: Ancient Babylonian Laws",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/39393-code-of-hammurabi.html",
+      "accessed": "2026-12-28",
+      "supports": "The blank: scholars believe an Elamite ruler erased part of it for his own inscription"
+    },
+    {
+      "title": "Code de Hammurabi (SB 8), collection record",
+      "publisher": "Musée du Louvre",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
+      "accessed": "2026-12-28",
+      "supports": "The blank: found 1901–1902"
+    },
+    {
+      "title": "The Relations between the Laws of Babylonia and the Laws of the Hebrew Peoples, by C. H. W. Johns (1914)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/46050/pg46050-images.html",
+      "accessed": "2026-12-28",
+      "supports": "The copies: clay copies made for Ashurbanipal’s library, now in the British Museum"
+    },
+    {
+      "title": "The Oldest Code of Laws in the World, translated by C. H. W. Johns (1903)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/17150/17150-h/17150-h.htm",
+      "accessed": "2026-12-28",
+      "supports": "The copies: three missing laws known from those copies"
+    },
+    {
+      "title": "The Discovery of Hammurabi’s Code",
+      "publisher": "Public Legal Education Association of Saskatchewan",
+      "url": "https://teachers.plea.org/newsletter/2017/the-plea-hammurabis-code/36.2-3",
+      "accessed": "2026-12-28",
+      "supports": "The copies: from three missing laws to nearly thirty"
+    },
+    {
+      "title": "The Discovery of Hammurabi’s Code",
+      "publisher": "Public Legal Education Association of Saskatchewan",
+      "url": "https://teachers.plea.org/newsletter/2017/the-plea-hammurabis-code/36.2-3",
+      "accessed": "2026-12-28",
+      "supports": "The blank: dug up over the winter of 1901–02"
+    },
+    {
+      "title": "The Discovery of Hammurabi’s Code",
+      "publisher": "Public Legal Education Association of Saskatchewan",
+      "url": "https://teachers.plea.org/newsletter/2017/the-plea-hammurabis-code/36.2-3",
+      "accessed": "2026-12-28",
+      "supports": "The copies: how many are still missing is unknown"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000175.jpg",
+    "render": "original",
+    "description": "The upper part of Hammurabi’s stele in the Louvre, its surface covered in small cuneiform signs",
+    "creator": "Rama",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Code_de_lois-Hammurabi-Louvre-HR.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Code_de_lois-Hammurabi-Louvre-HR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0 fr",
+    "credit": "Rama / Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Wikimedia 2000 px rendition of the 2784x4391 original; no crop",
+    "restrictions": "Attribution required if redistributed; share-alike",
+    "sha256": "1390dadc9eab40044d7bb5d2e311f26a50b538a01a0c2f55698920ead3d2e0ab",
+    "bytes": 260825,
+    "width": 1268,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000175-drawing.svg",
+    "description": "A tall rounded stele with horizontal lines of text and an eye above a balance scale"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

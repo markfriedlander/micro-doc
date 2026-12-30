@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 112h140" stroke-width="0.8"/>
+    <path d="M110 112V90M110 96l-14-12M110 92l14-14M110 100l18-8M110 102l-16-4M96 84l-4-6M124 78l3-6"/>
+    <path d="M100 74c-4-8 2-14 0-22 6 5 8 12 6 18M112 68c-2-9 4-16 3-26 7 7 9 16 5 24M122 74c0-6 4-9 4-15 4 5 4 11 1 16" stroke-width="1.2"/>
+    <path d="M52 110c0-3 2-5 5-5h10c3 0 3 3 1 4l-6 2c-2 1-4 1-6 1h-4zM66 112c0-3 2-5 5-5h10c3 0 3 3 1 4l-6 2c-2 1-4 1-6 1h-4z" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HERE AM I</text>
+</svg>

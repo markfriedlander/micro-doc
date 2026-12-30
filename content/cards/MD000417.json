@@ -1,0 +1,253 @@
+{
+  "id": "MD000417",
+  "subject": {
+    "title": "Fall of Constantinople (1453)",
+    "canon_ref": "canon.txt:993"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1453",
+    "kind": "event",
+    "start": 1453,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A cannon founder offered his skill to Constantinople.",
+  "turn": "The emperor couldn’t afford him. The sultan could.",
+  "body": "In 1452 Orban, a Hungarian who cast bronze guns, came to Constantinople. Emperor Constantine XI could barely pay him, so he went to Sultan Mehmed II and built him a giant gun. On May 29, 1453, Mehmed’s army broke through land walls that had held for a thousand years.",
+  "story": [
+    {
+      "label": "The land walls",
+      "text": "Constantinople sat on a triangle: sea on two sides, and on the third, the land walls first built by Theodosius in the early 400s. UNESCO gives them as 6,650 meters, with a second line of defense.\n\nThe city had faced siege after siege. In a thousand years, the historian Roger Crowley writes, no army had found a way to crack those land walls."
+    },
+    {
+      "label": "Orban",
+      "text": "Early 1452. Orban offers Constantine XI the most prized skill of the age: casting large bronze guns. The emperor is interested but short of money. Orban’s small stipend is not even paid regularly.\n\nSo he travels to Mehmed at Edirne. Can he make a gun to smash the walls? Orban’s answer: “I can shatter to dust not only these walls … but the very walls of Babylon itself.”"
+    },
+    {
+      "label": "Stones in mud",
+      "text": "From April the guns pounded the walls: Orban’s 27-foot monster, built for a stone ball of some 1,500 pounds, and dozens more. The monster soon cracked; smaller bombards did the real damage.\n\nThe defenders answered with earth. Nightly, men and women rebuilt the breaches with timber and soil, which smothered the balls, Crowley writes, like stones thrown into mud. By May 28 the guns had fired for 47 days."
+    },
+    {
+      "label": "May 29",
+      "text": "At 1:30 in the morning on May 29, 1453, the final assault rolled forward along the walls. After hours of fighting, a big cannon hit the earthen stockade and opened a hole. Ottoman troops poured through, and the city was sacked.\n\nKritovoulos, a Greek who served Mehmed, says the sultan entered and wept: “What a city we have given over to plunder and destruction!”"
+    }
+  ],
+  "meaning": "Crowley reads 1453 as the end of medieval siege warfare, opening an age of massed artillery that ran to the Somme. And the guns that did it came from a man the city had once employed.",
+  "closing": "Would the walls have held if the emperor could have paid Orban?",
+  "related": [
+    {
+      "id": "MD000125",
+      "why": "The great domed church at the heart of the city Mehmed took."
+    },
+    {
+      "id": "MD000330",
+      "why": "The other fall of Rome: the western empire, nearly a thousand years earlier."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Orban: early 1452, Orban, a Hungarian cannon founder, offers Constantine XI the most prized skill of the age, casting large bronze guns"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Turn, body and Orban: interested but short of funds; the small stipend was not even paid regularly; Orban went to the sultan at Edirne"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "The land walls: sea on two sides, the Walls of Theodosius on the third; in a thousand years no army had cracked the land walls (body: walls that had held for a thousand years)"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Orban: Mehmed’s question and Orban’s answer"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Stones in mud: the guns were in place from early April"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Stones in mud: men and women rebuilt at night with stakes, timber and earth, which smothered the balls like stones thrown into mud"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Stones in mud: 47 days of firing by May 28"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Body and May 29: the assault at 1:30 a.m. on May 29, 1453; a big cannon opened a hole in the stockade; the city was sacked"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Body and May 29: the final assault began at 1:30 in the morning on May 29, 1453"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Crowley’s reading, the end of medieval siege warfare and massed artillery to the Somme"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: the guns were made by a Hungarian once employed to defend the city"
+    },
+    {
+      "title": "Medieval Bombards at the Siege of Constantinople",
+      "publisher": "Warfare History Network",
+      "url": "https://warfarehistorynetwork.com/article/medieval-bombards-at-the-siege-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Stones in mud: a Hungarian, Urban (Orban), hired by Mehmed; the largest bombard 27 feet long, firing a 1,500-pound stone ball"
+    },
+    {
+      "title": "Medieval Bombards at the Siege of Constantinople",
+      "publisher": "Warfare History Network",
+      "url": "https://warfarehistorynetwork.com/article/medieval-bombards-at-the-siege-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Body: Mehmed hired the Hungarian to make his guns"
+    },
+    {
+      "title": "Historic Areas of Istanbul",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/356/",
+      "accessed": "2026-12-19",
+      "supports": "The land walls: built initially by Theodosius in the early fifth century"
+    },
+    {
+      "title": "Historic Areas of Istanbul",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/356/",
+      "accessed": "2026-12-19",
+      "supports": "The land walls: 6,650 meters with a second line of defence"
+    },
+    {
+      "title": "Michael Kritovoulos, The Siege of Constantinople, 1453 (from History of Mehmed the Conqueror, trans. Charles T. Riggs), in Middle and Early Modern Ages: A Primary Source Reader (Oregon State University; Internet Archive copy)",
+      "publisher": "Oregon State University Open Educational Resources",
+      "url": "https://web.archive.org/web/2024id_/https://open.oregonstate.education/middleearlymodernages/chapter/kritovoulos-siege-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "May 29: Kritovoulos, a Greek who served Mehmed"
+    },
+    {
+      "title": "Michael Kritovoulos, The Siege of Constantinople, 1453 (from History of Mehmed the Conqueror, trans. Charles T. Riggs), in Middle and Early Modern Ages: A Primary Source Reader (Oregon State University; Internet Archive copy)",
+      "publisher": "Oregon State University Open Educational Resources",
+      "url": "https://web.archive.org/web/2024id_/https://open.oregonstate.education/middleearlymodernages/chapter/kritovoulos-siege-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "May 29: the sultan entered the city and wept"
+    },
+    {
+      "title": "Michael Kritovoulos, The Siege of Constantinople, 1453 (from History of Mehmed the Conqueror, trans. Charles T. Riggs), in Middle and Early Modern Ages: A Primary Source Reader (Oregon State University; Internet Archive copy)",
+      "publisher": "Oregon State University Open Educational Resources",
+      "url": "https://web.archive.org/web/2024id_/https://open.oregonstate.education/middleearlymodernages/chapter/kritovoulos-siege-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "May 29: after the capture the sultan entered the city"
+    },
+    {
+      "title": "Michael Kritovoulos, The Siege of Constantinople, 1453 (from History of Mehmed the Conqueror, trans. Charles T. Riggs), in Middle and Early Modern Ages: A Primary Source Reader (Oregon State University; Internet Archive copy)",
+      "publisher": "Oregon State University Open Educational Resources",
+      "url": "https://web.archive.org/web/2024id_/https://open.oregonstate.education/middleearlymodernages/chapter/kritovoulos-siege-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "Stones in mud: the great gun was cast at the sultan’s expense (the sultan could pay)"
+    },
+    {
+      "title": "Michael Kritovoulos, The Siege of Constantinople, 1453 (from History of Mehmed the Conqueror, trans. Charles T. Riggs), in Middle and Early Modern Ages: A Primary Source Reader (Oregon State University; Internet Archive copy)",
+      "publisher": "Oregon State University Open Educational Resources",
+      "url": "https://web.archive.org/web/2024id_/https://open.oregonstate.education/middleearlymodernages/chapter/kritovoulos-siege-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "May 29: the earthen stockade (palisade) at the battered wall"
+    },
+    {
+      "title": "Medieval Bombards at the Siege of Constantinople",
+      "publisher": "Warfare History Network",
+      "url": "https://warfarehistorynetwork.com/article/medieval-bombards-at-the-siege-of-constantinople/",
+      "accessed": "2026-12-19",
+      "supports": "The land walls: the city had faced siege after siege"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-21",
+      "supports": "Stones in mud: the giant gun soon cracked"
+    },
+    {
+      "title": "The Guns of Constantinople",
+      "publisher": "HistoryNet (Roger Crowley)",
+      "url": "https://historynet.com/the-guns-of-constantinople/",
+      "accessed": "2026-12-21",
+      "supports": "Stones in mud: the smaller bombards did the real damage"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Guns of Constantinople, by Roger Crowley (HistoryNet)",
+      "url": "https://historynet.com/the-guns-of-constantinople/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000417.jpg",
+    "render": "original",
+    "description": "Ruined brick and stone sections of the Byzantine land walls of Constantinople, with an overgrown moat, in Istanbul, photographed in November 2019.",
+    "creator": "Middle East Minorities",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_ruins,_Istanbul,_Turkey,_2019.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Theodosian_Walls_ruins%2C_Istanbul%2C_Turkey%2C_2019.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Middle East Minorities (middleeastminorities.org), CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 4032 × 3024 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "7f252f055ba1c0a2d0a815a1827add9c60d941b77d5dd4b5f949ff6edfd5a0f6",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 1248918
+  },
+  "drawing": {
+    "file": "MD000417-drawing.svg",
+    "description": "Two sections of a crenellated wall with a jagged breach between them, the gap plugged by a heap of earth with a stone ball sunk in its top, and a cannon aimed from the left."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

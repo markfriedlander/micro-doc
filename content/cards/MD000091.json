@@ -1,0 +1,268 @@
+{
+  "id": "MD000091",
+  "subject": {
+    "title": "The Canterbury Tales",
+    "canon_ref": "canon.txt:380"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "late 1300s",
+    "kind": "created",
+    "start": null,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Everyone is promised a turn",
+  "turn": "Even the one whose rhymes the Host can’t bear.",
+  "body": "Boccaccio’s *Decameron* gives its hundred tales to ten nobles fleeing plague. Chaucer’s *Canterbury Tales*, from the late 1300s, gives its telling to pilgrims of many ranks, Knight to Pardoner, in English when most of the upper class spoke French. He planned 120 tales and never finished.",
+  "story": [
+    {
+      "label": "The Miller",
+      "text": "The Knight goes first, and the gentlefolk admire his tale. The Host turns to the Monk.\n\nThe Miller, so drunk he can hardly sit his horse, wants to go now. Some better man first, says the Host. “I will speak, or else go my way!”\n\n“Tell on, in the Devil’s name!” So much for rank. His tale fools a carpenter. The Reeve, once a carpenter, replies with a fooled miller."
+    },
+    {
+      "label": "The quiet one",
+      "text": "Later the Host notices a man who stares at the ground and chats with no one. It’s Chaucer, riding in his own poem. He knows one tale, he says, a rhyme about a knight, Sir Thopas.\n\nThe Host cuts in: “Thy drasty ryming is nat worth a tord.” Drasty meant filthy.\n\nIt’s the best rhyme I know, Chaucer protests. No more rhyme. So Chaucer offers “a little thing in prose.”"
+    }
+  ],
+  "closing": "Why would Chaucer give himself the rhyme that gets cut off?",
+  "related": [
+    {
+      "id": "MD000092",
+      "why": "Pilgrimage stories: the real road to Canterbury, the allegorical one"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The tales in modern English (Tatlock and MacKaye, 1912)",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Geoffrey Chaucer",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/geoffrey-chaucer",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the Decameron’s ten nobles fleeing plague"
+    },
+    {
+      "title": "Geoffrey Chaucer",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/geoffrey-chaucer",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a hundred tales"
+    },
+    {
+      "title": "Geoffrey Chaucer",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/geoffrey-chaucer",
+      "accessed": "2026-12-27",
+      "supports": "Cover: tellers from the Knight to the Pardoner"
+    },
+    {
+      "title": "Geoffrey Chaucer",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/geoffrey-chaucer",
+      "accessed": "2026-12-27",
+      "supports": "Cover: in English, when most of the upper class spoke French"
+    },
+    {
+      "title": "Geoffrey Chaucer",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/geoffrey-chaucer",
+      "accessed": "2026-12-27",
+      "supports": "Cover: 120 tales planned"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "Headline: every pilgrim is to tell tales, by the Host’s plan"
+    },
+    {
+      "title": "An early printed Chaucer: Canterbury Tales",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/collection-highlights/an-early-printed-chaucer/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: late 1300s, unfinished, told by pilgrims"
+    },
+    {
+      "title": "Geoffrey Chaucer",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/geoffrey-chaucer",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: the order you would expect is by rank"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: the gentlefolk admire the Knight’s tale"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: the Host turns to the Monk"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: so drunk he can hardly sit his horse"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: the Host tells him to wait"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: his ultimatum"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: the Host gives in"
+    },
+    {
+      "title": "Geoffrey Chaucer",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/geoffrey-chaucer",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: the Reeve’s revenge"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one: staring at the ground"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one: he talks to nobody"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one: the only tale he knows"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The Miller: a carpenter fooled"
+    },
+    {
+      "title": "Geoffrey Chaucer",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/geoffrey-chaucer",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one: a “Chaucer” is among the pilgrims"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one: the tale of Sir Thopas is Chaucer’s, and the Host stops it"
+    },
+    {
+      "title": "Chaucer’s Works, Volume 4: The Canterbury Tales, edited by Walter W. Skeat",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/22120/pg22120-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Turn, The quiet one: the Host’s verdict, in Chaucer’s words"
+    },
+    {
+      "title": "Chaucer’s Works, Volume 5: Notes to the Canterbury Tales, by Walter W. Skeat",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/43016/pg43016-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one: drasty means filthy; “drafty” is a misprint"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one, closing: Chaucer protests"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one: no more rhyme"
+    },
+    {
+      "title": "The Complete Poetical Works of Geoffrey Chaucer, Now First Put Into Modern English (Tatlock and MacKaye, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/79952.html.images",
+      "accessed": "2026-12-27",
+      "supports": "The quiet one: he offers prose"
+    },
+    {
+      "title": "File: Geoffrey Chaucer, Tale of Melibee, Ellesmere Chaucer, mssEL 26 C 9, folio 153v",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Geoffrey_Chaucer,_Tale_of_Melibee,_Ellesmere_Chaucer,_mssEL_26_C_9,_folio_153v.jpg",
+      "accessed": "2026-12-27",
+      "supports": "Cover picture: Chaucer’s portrait beside the Tale of Melibee"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000091.jpg",
+    "render": "original",
+    "description": "Ellesmere Chaucer (Huntington Library mssEL 26 C 9), folio 153v: Chaucer on horseback as one of the pilgrims, beside the opening of the Tale of Melibee, the prose tale he tells after the Host cuts off his rhyme; English, c. 1400–1410",
+    "creator": "Unknown artist, England, 1400-1410 (per Wikimedia Commons); text by Geoffrey Chaucer",
+    "source_page": "https://hdl.huntington.org/digital/collection/p15150coll7/id/2671",
+    "file_url": "https://hdl.huntington.org/digital/iiif/p15150coll7/2671/full/full/0/default.jpg",
+    "license": "Public domain (medieval manuscript; Wikimedia Commons states the work is in the public domain in its country of origin)",
+    "credit": "Ellesmere Chaucer, mssEL 26 C 9, fol. 153v. The Huntington Library, San Marino, California",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled from 2393 × 3000 px to 2000 px long edge with sips; no crop (the library's colour bar and scale are left in)",
+    "restrictions": "Huntington asks requesters to check its reproduction terms; credit the Huntington Library",
+    "sha256": "396e30620d31e24e16a4aea21778f7af190c15ed3a867327ad87b27cbfbd44ad",
+    "bytes": 861696,
+    "width": 1595,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000091-drawing.svg",
+    "description": "A line of small mismatched pilgrim figures on a winding road toward a distant spire, one speech mark above the line"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

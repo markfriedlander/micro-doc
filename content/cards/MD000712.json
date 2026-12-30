@@ -1,0 +1,329 @@
+{
+  "id": "MD000712",
+  "subject": {
+    "title": "Bulgaria",
+    "canon_ref": "canon.txt:1326"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "Bulgaria has a national holiday for its alphabet.",
+  "turn": "It once threatened to block an EU deal over one letter.",
+  "body": "Every 24 May, students and teachers march through Bulgaria for the alphabet better known abroad as Cyrillic. Nobody can say for certain who made it. Researchers think it was most probably scholars in medieval Bulgaria. Today more than 250 million people use its letters.",
+  "story": [
+    {
+      "label": "The pupils",
+      "text": "In 886 the pupils of two Byzantine scholars, the brothers Cyril and Methodius, reached Pliska, then Bulgaria’s capital. They had been driven out of Moravia.\n\nBulgaria’s ruler, Boris, paid for them to teach and translate in the people’s own language, not Greek. They brought the alphabet Cyril had made, Glagolitic. A simpler one gradually replaced it. Cyril was already dead, but it was later named for him.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000712-b1.jpg",
+        "description": "A page of the Codex Suprasliensis, copied in Cyrillic about a thousand years ago: the largest surviving Bulgarian manuscript of the Preslav school. In the margin of another page someone wrote, “Lord have mercy on Retko. Amen.”",
+        "creator": "Unknown scribe(s); one is known as Retko",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Codex_Suprasliensis_(5859187).jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Codex_Suprasliensis_%285859187%29.jpg/1920px-Codex_Suprasliensis_%285859187%29.jpg",
+        "license": "Public domain (per Wikimedia Commons file page)",
+        "credit": "National Library of Poland (Polona), via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Commons’ 1920-pixel-wide rendering, downscaled to 2000 px on the long edge with sips; no crop",
+        "restrictions": null,
+        "sha256": "62991fecab8750b3554328bad9f4630478cb3d0ae39a72b81a48b4bbf94a5dfc",
+        "width": 1513,
+        "height": 2000,
+        "bytes": 921174
+      }
+    },
+    {
+      "label": "The icon",
+      "text": "Plovdiv, 1850. Bulgaria was under Ottoman rule, the city under strong Greek influence. Nayden Gerov opened a Bulgarian school. It needed a name.\n\nAt Salcho Chomakov’s house, Gerov told the story of Cyril and Methodius. Chomakov was delighted. They chose the name and ordered an icon.\n\nOn 11 May 1851 the school held its first feast. People found it odd; only by the fourth or fifth year did they come.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000712-b2.jpg",
+        "description": "Half a century on: a crowd of all ages, children in front, fills a hillside at Petrich for the feast of Cyril and Methodius, 11 May 1900.",
+        "creator": "Unknown photographer",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Saints_Cyril_and_Methodius_Celebration_in_Petrich_-_11_May_1900.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Saints_Cyril_and_Methodius_Celebration_in_Petrich_-_11_May_1900.jpg",
+        "license": "Public domain (per Wikimedia Commons file page)",
+        "credit": "Petrich History Museum, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "none; the largest size offered (768 × 578)",
+        "restrictions": null,
+        "sha256": "ae26996fcb3f9243e3fb7f2631ca90e62accb8f3d2383295b0f78a41758ae1b2",
+        "width": 768,
+        "height": 578,
+        "bytes": 151390
+      }
+    },
+    {
+      "label": "One letter",
+      "text": "Bulgaria joined the European Union in 2007 with its own spelling of the euro: евро, *evro*, as Bulgarians say it. The European Central Bank wanted еуро.\n\nThat October Bulgaria threatened not to sign an EU agreement with Montenegro. “This is part of our national identity,” a spokeswoman said. A stopgap let it through: the text said EUR.\n\nBulgaria adopted the euro on 1 January 2026. Its €1 coin says ЕВРО."
+    }
+  ],
+  "closing": "Which letter of your alphabet would you argue for?",
+  "related": [
+    {
+      "id": "MD000640",
+      "why": "A people who kept their country in a song while it was off the map."
+    },
+    {
+      "id": "MD000068",
+      "why": "Another country whose language makes it stand out in Europe."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the holiday began, and spread town by town (Archaeology in Bulgaria)",
+      "url": "https://archaeologyinbulgaria.com/2016/05/24/bulgaria-marks-165-years-since-1st-celebration-of-day-of-bulgarian-cyrillic-alphabet-and-culture-day-of-st-cyril-and-st-methodius"
+    },
+    {
+      "kind": "see",
+      "title": "The Bulgarian euro coins (European Central Bank)",
+      "url": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Bulgarian alphabets",
+      "publisher": "Institute for Bulgarian Language, Bulgarian Academy of Sciences",
+      "url": "https://ibl.bas.bg/?p=28299",
+      "accessed": "2026-12-27",
+      "supports": "Body: probably made by scholars at Preslav; authorship unknown"
+    },
+    {
+      "title": "Bulgarian alphabets",
+      "publisher": "Institute for Bulgarian Language, Bulgarian Academy of Sciences",
+      "url": "https://ibl.bas.bg/?p=28299",
+      "accessed": "2026-12-27",
+      "supports": "Body: more than 250 million people"
+    },
+    {
+      "title": "Bulgaria Marks 165 Years since 1st Celebration of Day of Bulgarian (Cyrillic) Alphabet and Culture",
+      "publisher": "Archaeology in Bulgaria",
+      "url": "https://archaeologyinbulgaria.com/2016/05/24/bulgaria-marks-165-years-since-1st-celebration-of-day-of-bulgarian-cyrillic-alphabet-and-culture-day-of-st-cyril-and-st-methodius",
+      "accessed": "2026-12-27",
+      "supports": "Headline: a national holiday since 1990"
+    },
+    {
+      "title": "Bulgaria Marks 165 Years since 1st Celebration of Day of Bulgarian (Cyrillic) Alphabet and Culture",
+      "publisher": "Archaeology in Bulgaria",
+      "url": "https://archaeologyinbulgaria.com/2016/05/24/bulgaria-marks-165-years-since-1st-celebration-of-day-of-bulgarian-cyrillic-alphabet-and-culture-day-of-st-cyril-and-st-methodius",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body: the day of the alphabet, known abroad as Cyrillic"
+    },
+    {
+      "title": "Bulgaria celebrates May 24 with solemn processions and rich cultural program",
+      "publisher": "Radio Bulgaria (Bulgarian National Radio)",
+      "url": "https://bnrnews.bg/en/post/474096/bulgaria-celebrates-may-24-with-solemn-processions-and-rich-cultural-program",
+      "accessed": "2026-12-27",
+      "supports": "Body: the marches, as on 24 May 2026"
+    },
+    {
+      "title": "Bulgarian alphabets",
+      "publisher": "Institute for Bulgarian Language, Bulgarian Academy of Sciences",
+      "url": "https://ibl.bas.bg/?p=28299",
+      "accessed": "2026-12-27",
+      "supports": "The pupils: Pliska, 886"
+    },
+    {
+      "title": "Bulgarian alphabets",
+      "publisher": "Institute for Bulgarian Language, Bulgarian Academy of Sciences",
+      "url": "https://ibl.bas.bg/?p=28299",
+      "accessed": "2026-12-27",
+      "supports": "The pupils: Boris paid, so that Greek could be replaced"
+    },
+    {
+      "title": "Bulgaria Marks 165 Years since 1st Celebration of Day of Bulgarian (Cyrillic) Alphabet and Culture",
+      "publisher": "Archaeology in Bulgaria",
+      "url": "https://archaeologyinbulgaria.com/2016/05/24/bulgaria-marks-165-years-since-1st-celebration-of-day-of-bulgarian-cyrillic-alphabet-and-culture-day-of-st-cyril-and-st-methodius",
+      "accessed": "2026-12-27",
+      "supports": "The pupils: driven out of Moravia; Byzantine; brought Glagolitic"
+    },
+    {
+      "title": "Naissance d’une langue écrite et d’une littérature slaves (in French)",
+      "publisher": "Ca’ Foscari University of Venice (HITRADE)",
+      "url": "https://open.unive.it/hitrade/books/NikolovNaissance.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pupils: Glagolitic, by Cyril, gradually replaced by the simpler Cyrillic; no certainty about its author (French)"
+    },
+    {
+      "title": "Naissance d’une langue écrite et d’une littérature slaves (in French)",
+      "publisher": "Ca’ Foscari University of Venice (HITRADE)",
+      "url": "https://open.unive.it/hitrade/books/NikolovNaissance.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pupils: Cyril died in 869 (French)"
+    },
+    {
+      "title": "Bulgarian alphabets",
+      "publisher": "Institute for Bulgarian Language, Bulgarian Academy of Sciences",
+      "url": "https://ibl.bas.bg/?p=28299",
+      "accessed": "2026-12-27",
+      "supports": "The pupils: named after Cyril later"
+    },
+    {
+      "title": "The Tenth-Century Old Bulgarian Manuscript Codex Suprasliensis in the Context of Byzantine-Slavonic Relationships",
+      "publisher": "Ministry of Foreign Affairs, Bulgaria, with the Bulgarian Academy of Sciences",
+      "url": "https://mfa.bg/upload/113653/codex_suprasliensis_070811.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pupils, picture: the codex"
+    },
+    {
+      "title": "The Tenth-Century Old Bulgarian Manuscript Codex Suprasliensis in the Context of Byzantine-Slavonic Relationships",
+      "publisher": "Ministry of Foreign Affairs, Bulgaria, with the Bulgarian Academy of Sciences",
+      "url": "https://mfa.bg/upload/113653/codex_suprasliensis_070811.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The pupils, picture: the margin note"
+    },
+    {
+      "title": "Bulgaria Marks 165 Years since 1st Celebration of Day of Bulgarian (Cyrillic) Alphabet and Culture",
+      "publisher": "Archaeology in Bulgaria",
+      "url": "https://archaeologyinbulgaria.com/2016/05/24/bulgaria-marks-165-years-since-1st-celebration-of-day-of-bulgarian-cyrillic-alphabet-and-culture-day-of-st-cyril-and-st-methodius",
+      "accessed": "2026-12-27",
+      "supports": "The icon: Ottoman rule"
+    },
+    {
+      "title": "Nayden Gerov and the Bulgarian national movement in Plovdiv in the 1850s (abstract)",
+      "publisher": "Institute for Historical Studies, Bulgarian Academy of Sciences, via CEEOL",
+      "url": "https://ceeol.com/search/article-detail?id=592402",
+      "accessed": "2026-12-27",
+      "supports": "The icon: Greek influence in Plovdiv"
+    },
+    {
+      "title": "The oldest operating school in Plovdiv needs expansion, but there is no shortage of challenges",
+      "publisher": "Radio Bulgaria (Bulgarian National Radio)",
+      "url": "https://bnrnews.bg/en/post/98942/the-oldest-operating-school-in-plovdiv-needs-expansion-but-there-is-no-shortage-of-challenges",
+      "accessed": "2026-12-27",
+      "supports": "The icon: Gerov’s school, 1850"
+    },
+    {
+      "title": "The oldest operating school in Plovdiv needs expansion, but there is no shortage of challenges",
+      "publisher": "Radio Bulgaria (Bulgarian National Radio)",
+      "url": "https://bnrnews.bg/en/post/98942/the-oldest-operating-school-in-plovdiv-needs-expansion-but-there-is-no-shortage-of-challenges",
+      "accessed": "2026-12-27",
+      "supports": "The icon: the city’s first Bulgarian school"
+    },
+    {
+      "title": "May 11, 1851. In Plovdiv, the tradition of celebrating the holy brothers Cyril and Methodius was initiated",
+      "publisher": "Fakti.bg",
+      "url": "https://fakti.bg/en/bulgaria/780417-11-mai-1851-g-v-plovdiv-postavat-nachaloto-na-tradiciata-na-chestvane-na-svetite-brata-kiril-i-metodii",
+      "accessed": "2026-12-27",
+      "supports": "The icon: the evening at Chomakov’s, from Gerov’s 1894 memoirs"
+    },
+    {
+      "title": "May 11, 1851. In Plovdiv, the tradition of celebrating the holy brothers Cyril and Methodius was initiated",
+      "publisher": "Fakti.bg",
+      "url": "https://fakti.bg/en/bulgaria/780417-11-mai-1851-g-v-plovdiv-postavat-nachaloto-na-tradiciata-na-chestvane-na-svetite-brata-kiril-i-metodii",
+      "accessed": "2026-12-27",
+      "supports": "The icon: the icon"
+    },
+    {
+      "title": "May 11, 1851. In Plovdiv, the tradition of celebrating the holy brothers Cyril and Methodius was initiated",
+      "publisher": "Fakti.bg",
+      "url": "https://fakti.bg/en/bulgaria/780417-11-mai-1851-g-v-plovdiv-postavat-nachaloto-na-tradiciata-na-chestvane-na-svetite-brata-kiril-i-metodii",
+      "accessed": "2026-12-27",
+      "supports": "The icon: 11 May 1851"
+    },
+    {
+      "title": "May 11, 1851. In Plovdiv, the tradition of celebrating the holy brothers Cyril and Methodius was initiated",
+      "publisher": "Fakti.bg",
+      "url": "https://fakti.bg/en/bulgaria/780417-11-mai-1851-g-v-plovdiv-postavat-nachaloto-na-tradiciata-na-chestvane-na-svetite-brata-kiril-i-metodii",
+      "accessed": "2026-12-27",
+      "supports": "The icon: odd at first"
+    },
+    {
+      "title": "EU and Bulgaria in alphabet row",
+      "publisher": "BBC News",
+      "url": "https://news.bbc.co.uk/2/hi/business/7041384.stm",
+      "accessed": "2026-12-27",
+      "supports": "Turn, One letter: Bulgaria would not sign unless the word was right"
+    },
+    {
+      "title": "EU and Bulgaria in alphabet row",
+      "publisher": "BBC News",
+      "url": "https://news.bbc.co.uk/2/hi/business/7041384.stm",
+      "accessed": "2026-12-27",
+      "supports": "One letter: the spokeswoman"
+    },
+    {
+      "title": "EU and Bulgaria in alphabet row",
+      "publisher": "BBC News",
+      "url": "https://news.bbc.co.uk/2/hi/business/7041384.stm",
+      "accessed": "2026-12-27",
+      "supports": "One letter: evro in the accession treaty"
+    },
+    {
+      "title": "Bulgaria euro row may come up at summit",
+      "publisher": "EUobserver",
+      "url": "https://euobserver.com/article/24967",
+      "accessed": "2026-12-27",
+      "supports": "Turn, One letter: the two spellings, one letter apart"
+    },
+    {
+      "title": "EU Vows Quick Resolution to Currency Row with Bulgaria",
+      "publisher": "Novinite (Sofia News Agency)",
+      "url": "https://www.novinite.com/articles/86432/EU+Vows+Quick+Resolution+to+Currency+Row+with+Bulgaria",
+      "accessed": "2026-12-27",
+      "supports": "One letter: as Bulgarians pronounce it"
+    },
+    {
+      "title": "EU Vows Quick Resolution to Currency Row with Bulgaria",
+      "publisher": "Novinite (Sofia News Agency)",
+      "url": "https://www.novinite.com/articles/86432/EU+Vows+Quick+Resolution+to+Currency+Row+with+Bulgaria",
+      "accessed": "2026-12-27",
+      "supports": "One letter: the stopgap"
+    },
+    {
+      "title": "Bulgarian alphabets",
+      "publisher": "Institute for Bulgarian Language, Bulgarian Academy of Sciences",
+      "url": "https://ibl.bas.bg/?p=28299",
+      "accessed": "2026-12-27",
+      "supports": "One letter: joined in 2007 with a third alphabet"
+    },
+    {
+      "title": "Bulgaria joins the euro area",
+      "publisher": "European Central Bank",
+      "url": "https://ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html",
+      "accessed": "2026-12-27",
+      "supports": "One letter: the euro, 1 January 2026"
+    },
+    {
+      "title": "Bulgaria: national sides of the euro coins",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+      "accessed": "2026-12-27",
+      "supports": "One letter: the coins"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000712.jpg",
+    "render": "original",
+    "description": "Marchers carry an icon of Cyril and Methodius down a street in Gabrovo in the school parade of 24 May 2005. The banner names the day of Bulgarian education and culture.",
+    "creator": "Jackanapes (Wikipedia user)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:24_may_gabrovo_street_parade.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/24_may_gabrovo_street_parade.jpg",
+    "license": "Public domain (released by the photographer)",
+    "credit": "Jackanapes, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "none; the largest size offered (640 × 479)",
+    "restrictions": null,
+    "sha256": "ba0390df50fec11540c482fb8715eeb9d407f20717d0818a46a4611017f24367",
+    "width": 640,
+    "height": 479,
+    "bytes": 122584
+  },
+  "drawing": {
+    "file": "MD000712-drawing.svg",
+    "description": "The word евро in large Cyrillic capitals, ЕВРО. Above its second letter floats the one the European Central Bank wanted there instead, a dotted У. Labelled ONE LETTER."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

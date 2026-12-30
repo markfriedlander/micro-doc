@@ -1,0 +1,261 @@
+{
+  "id": "MD000583",
+  "subject": {
+    "title": "Telephone (Alexander Graham Bell)",
+    "canon_ref": "canon.txt:1219"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1876",
+    "kind": "designed",
+    "start": 1876,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "To draw a voice, Alexander Graham Bell used a corpse’s ear.",
+  "turn": "How does an ear turn into a telephone?",
+  "body": "In 1874, hoping to let deaf pupils see the shapes of speech, Bell built a machine around a real human ear. A voice shook the eardrum, and a stylus drew the wave. He later credited that ear with the insight behind his telephone, patented in 1876.",
+  "story": [
+    {
+      "label": "A real ear",
+      "text": "Bell taught deaf pupils in Boston. He wanted them to compare a hearing person’s vowels with their own, drawn as lines. He asked an ear specialist, Clarence Blake, to help him imitate an ear. Blake suggested a real one.\n\nHe prepared it: eardrum, tiny bones, a stylus of hay on smoked glass. Whose ear? One scholar thinks it was likely an executed criminal’s, or a poor person’s, the body unclaimed."
+    },
+    {
+      "label": "Bone and iron",
+      "text": "What struck Bell was the mismatch. The eardrum was “thin as tissue paper,” yet it moved bones far heavier than itself.\n\nSo, he wondered, why shouldn’t a larger, thicker membrane move a piece of iron in front of an electromagnet? Iron moving near a magnet’s coil can stir a current in the wire. Speak, and the current would rise and fall with the voice.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000583-b2.svg",
+        "description": "Two schematics, one above the other. Above, sound waves strike a thin membrane that moves a chain of small bones. Below, they strike a thicker membrane that moves a piece of iron beside a coil, and the wire carries a wave away. Labelled FROM BONE TO IRON."
+      }
+    },
+    {
+      "label": "Down the wire",
+      "text": "June 1875. Testing a telegraph, Bell’s assistant, Thomas Watson, plucks a steel reed. In the next room Bell hears it, faintly: the wire has carried a note. He sketches a membrane stretched over an electromagnet.\n\nOn March 10, 1876, three days after his patent, Bell speaks into a newer transmitter. His notebook records: “Mr. Watson – Come here – I want to see you.” In another room, Watson hears him."
+    }
+  ],
+  "meaning": "As a teaching tool, the ear machine failed. But Bell’s background was in hearing and speech, not electricity, and that may have been his advantage: he began with how an ear listens, then asked a wire to do the same.",
+  "closing": "What might a teacher of speech notice that a telegraph expert would miss?",
+  "related": [
+    {
+      "id": "MD000536",
+      "why": "The wire before the voice: Morse’s telegraph could send marks, not speech."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Rebuilding Bell and Blake’s ear machine (Science Museum Group Journal)",
+      "url": "https://dx.doi.org/10.15180/191206/001"
+    },
+    {
+      "kind": "read",
+      "title": "The Pluck Heard ’Round the World (American Heritage)",
+      "url": "https://americanheritage.com/pluck-heard-round-world"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Writing sound with a human ear: reconstructing Bell and Blake’s 1874 ear phonautograph",
+      "publisher": "Science Museum Group Journal (Tom Everrett)",
+      "url": "https://dx.doi.org/10.15180/191206/001",
+      "accessed": "2026-12-21",
+      "supports": "Body; A real ear: a tool for deaf pupils to see vowels and compare"
+    },
+    {
+      "title": "Writing sound with a human ear: reconstructing Bell and Blake’s 1874 ear phonautograph",
+      "publisher": "Science Museum Group Journal (Tom Everrett)",
+      "url": "https://dx.doi.org/10.15180/191206/001",
+      "accessed": "2026-12-21",
+      "supports": "Body: 1874, a real human ear, smoked glass"
+    },
+    {
+      "title": "Writing sound with a human ear: reconstructing Bell and Blake’s 1874 ear phonautograph",
+      "publisher": "Science Museum Group Journal (Tom Everrett)",
+      "url": "https://dx.doi.org/10.15180/191206/001",
+      "accessed": "2026-12-21",
+      "supports": "A real ear: whose ear it was"
+    },
+    {
+      "title": "Writing sound with a human ear: reconstructing Bell and Blake’s 1874 ear phonautograph",
+      "publisher": "Science Museum Group Journal (Tom Everrett)",
+      "url": "https://dx.doi.org/10.15180/191206/001",
+      "accessed": "2026-12-21",
+      "supports": "Body: Bell credited the ear with the insight"
+    },
+    {
+      "title": "Writing sound with a human ear: reconstructing Bell and Blake’s 1874 ear phonautograph",
+      "publisher": "Science Museum Group Journal (Tom Everrett)",
+      "url": "https://dx.doi.org/10.15180/191206/001",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: failed as a teaching tool"
+    },
+    {
+      "title": "The Telephone: A Lecture Entitled Researches in Electric Telephony",
+      "publisher": "Alexander Graham Bell, lecture of 1877, published 1878 (Internet Archive)",
+      "url": "https://archive.org/download/telephonelecture00bellrich/telephonelecture00bellrich_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Headline; body: a voice moves the stylus, which draws"
+    },
+    {
+      "title": "The Telephone: A Lecture Entitled Researches in Electric Telephony",
+      "publisher": "Alexander Graham Bell, lecture of 1877, published 1878 (Internet Archive)",
+      "url": "https://archive.org/download/telephonelecture00bellrich/telephonelecture00bellrich_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "A real ear: Blake’s suggestion"
+    },
+    {
+      "title": "The Telephone: A Lecture Entitled Researches in Electric Telephony",
+      "publisher": "Alexander Graham Bell, lecture of 1877, published 1878 (Internet Archive)",
+      "url": "https://archive.org/download/telephonelecture00bellrich/telephonelecture00bellrich_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "A real ear: an ear specialist in Boston"
+    },
+    {
+      "title": "The Telephone: A Lecture Entitled Researches in Electric Telephony",
+      "publisher": "Alexander Graham Bell, lecture of 1877, published 1878 (Internet Archive)",
+      "url": "https://archive.org/download/telephonelecture00bellrich/telephonelecture00bellrich_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "A real ear: Blake prepared it"
+    },
+    {
+      "title": "The Telephone: A Lecture Entitled Researches in Electric Telephony",
+      "publisher": "Alexander Graham Bell, lecture of 1877, published 1878 (Internet Archive)",
+      "url": "https://archive.org/download/telephonelecture00bellrich/telephonelecture00bellrich_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "A real ear: stylus of hay"
+    },
+    {
+      "title": "The Telephone: A Lecture Entitled Researches in Electric Telephony",
+      "publisher": "Alexander Graham Bell, lecture of 1877, published 1878 (Internet Archive)",
+      "url": "https://archive.org/download/telephonelecture00bellrich/telephonelecture00bellrich_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Bone and iron: thin as tissue paper, heavy bones"
+    },
+    {
+      "title": "The Telephone: A Lecture Entitled Researches in Electric Telephony",
+      "publisher": "Alexander Graham Bell, lecture of 1877, published 1878 (Internet Archive)",
+      "url": "https://archive.org/download/telephonelecture00bellrich/telephonelecture00bellrich_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "Bone and iron: the question"
+    },
+    {
+      "title": "Studying Sound: Alexander Graham Bell (1847–1922)",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://amhistory.si.edu/documentsgallery/exhibitions/hear-my-voice/3.html",
+      "accessed": "2026-12-21",
+      "supports": "Headline: a corpse’s ear"
+    },
+    {
+      "title": "Studying Sound: Alexander Graham Bell (1847–1922)",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://amhistory.si.edu/documentsgallery/exhibitions/hear-my-voice/3.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: idea for the telephone, 1876 patent"
+    },
+    {
+      "title": "Studying Sound: Alexander Graham Bell (1847–1922)",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://amhistory.si.edu/documentsgallery/exhibitions/hear-my-voice/3.html",
+      "accessed": "2026-12-21",
+      "supports": "A real ear: Boston"
+    },
+    {
+      "title": "Studying Sound: Alexander Graham Bell (1847–1922)",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://amhistory.si.edu/documentsgallery/exhibitions/hear-my-voice/3.html",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: hearing and speech, not electricity"
+    },
+    {
+      "title": "The Pluck Heard ’Round the World",
+      "publisher": "American Heritage (Edwin S. Grosvenor)",
+      "url": "https://americanheritage.com/pluck-heard-round-world",
+      "accessed": "2026-12-21",
+      "supports": "Bone and iron: a moving magnet stirs a current"
+    },
+    {
+      "title": "The Pluck Heard ’Round the World",
+      "publisher": "American Heritage (Edwin S. Grosvenor)",
+      "url": "https://americanheritage.com/pluck-heard-round-world",
+      "accessed": "2026-12-21",
+      "supports": "Down the wire: June 1875"
+    },
+    {
+      "title": "The Pluck Heard ’Round the World",
+      "publisher": "American Heritage (Edwin S. Grosvenor)",
+      "url": "https://americanheritage.com/pluck-heard-round-world",
+      "accessed": "2026-12-21",
+      "supports": "Down the wire: the plucked reed"
+    },
+    {
+      "title": "The Pluck Heard ’Round the World",
+      "publisher": "American Heritage (Edwin S. Grosvenor)",
+      "url": "https://americanheritage.com/pluck-heard-round-world",
+      "accessed": "2026-12-21",
+      "supports": "Down the wire: the sketch"
+    },
+    {
+      "title": "Scientist of the Day: Alexander Graham Bell",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/alexander-graham-bell/",
+      "accessed": "2026-12-21",
+      "supports": "Down the wire: March 10, 1876, three days after the patent"
+    },
+    {
+      "title": "Scientist of the Day: Alexander Graham Bell",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/alexander-graham-bell/",
+      "accessed": "2026-12-21",
+      "supports": "Down the wire: the words in Bell’s notebook"
+    },
+    {
+      "title": "The Telephonic Bell",
+      "publisher": "IEEE Global Museum",
+      "url": "https://history.ieee.org/programs/ieee-global-museum/the-telephonic-bell/",
+      "accessed": "2026-12-21",
+      "supports": "Bone and iron: a current that follows the voice"
+    },
+    {
+      "title": "The Telephonic Bell",
+      "publisher": "IEEE Global Museum",
+      "url": "https://history.ieee.org/programs/ieee-global-museum/the-telephonic-bell/",
+      "accessed": "2026-12-21",
+      "supports": "Down the wire: a call sent and received"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000583.jpg",
+    "render": "original",
+    "description": "Bell and Blake’s ear phonautograph, as pictured in the published text of his 1877 lecture: a mouthpiece at the top, the human ear specimen below it, and a hay stylus reaching down toward the plate of smoked glass.",
+    "creator": "Unknown engraver, for Alexander Graham Bell",
+    "source_page": "https://archive.org/details/telephonelecture00bellrich",
+    "file_url": "https://archive.org/download/telephonelecture00bellrich/page/21.jpg",
+    "license": "Public domain (published 1878)",
+    "credit": "Fig. 21 in Alexander Graham Bell, Researches in Electric Telephony (1878). University of California Libraries, via Internet Archive",
+    "modifications": "Cropped from page 21 to the figure; no resizing.",
+    "restrictions": null,
+    "accessed": "2026-12-21",
+    "sha256": "b4166699182e3f4276f6733ce9e7c8351661fc49950b8330bb8bcae9dbbfdc74",
+    "width": 1410,
+    "height": 1635,
+    "bytes": 484293
+  },
+  "drawing": {
+    "file": "MD000583-drawing.svg",
+    "description": "A human ear joined to a thin stylus, which draws the wave of a voice across a glass plate. Labelled 1874."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

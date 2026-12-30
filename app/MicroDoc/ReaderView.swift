@@ -2,6 +2,7 @@
 //  down for the previous one; sideways moves through a subject's own pages
 //  (CardView). No feed, no autoplay. The library has an explicit end.
 
+import StoreKit
 import SwiftUI
 import SafariServices
 
@@ -10,6 +11,7 @@ import SafariServices
 struct ReaderView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.colorScheme) private var systemScheme
+    @Environment(\.colorSchemeContrast) private var contrast
     @Environment(\.scenePhase) private var scenePhase
 
     /// The vertical pager's own position. Changes are handed to the model only once a
@@ -21,6 +23,8 @@ struct ReaderView: View {
     var body: some View {
         @Bindable var model = model
         let scheme = resolvedScheme
+        // The one palette, chosen here and handed to every screen and sheet.
+        let palette = Palette.of(scheme, contrast)
         GeometryReader { outer in
             let safe = outer.safeAreaInsets
             ScrollView(.vertical) {
@@ -52,18 +56,19 @@ struct ReaderView: View {
                 if scrollIdle, let p, p != model.page { model.page = p }
             }
             .onChange(of: model.page, initial: true) { _, p in
-                // Programmatic moves (jumps, BACK, the antenna) drive the pager.
+                // Programmatic moves (jumps, BACK, tests) drive the pager.
                 if position != p { position = p }
             }
             .ignoresSafeArea()
         }
-        .background(Palette.of(scheme).background.ignoresSafeArea())
+        .background(palette.background.ignoresSafeArea())
         .preferredColorScheme(model.appearance == .system ? nil : scheme)
         .environment(\.colorScheme, scheme)
+        .environment(\.palette, palette)
         .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
         .fullScreenCover(item: Binding(get: { model.browserURL.map(IdentifiedURL.init) },
                                        set: { model.browserURL = $0?.url })) { item in
-            SourceBrowser(url: item.url, reader: model.sourcesInReader,
+            SourceBrowser(url: item.url, reader: model.sourcesInReader && model.browserAllowsReader,
                           style: model.sourcesDark ? (scheme == .dark ? .dark : .light) : .light)
                 .ignoresSafeArea()
         }
@@ -73,29 +78,49 @@ struct ReaderView: View {
                 ImageViewer(card: card)
                     .environment(model)
                     .environment(\.colorScheme, scheme)
+                    .environment(\.palette, palette)
             }
         }
-        .sheet(item: $model.pendingImport) { preview in
+        .sheet(isPresented: Binding(get: { model.linksCardID != nil }, set: { if !$0 { model.linksCardID = nil } }),
+               onDismiss: { model.openPendingLink() }) {
+            if let c = model.cards.first(where: { $0.id == model.linksCardID }) {
+                LinksView(card: c).environment(model).environment(\.colorScheme, scheme).environment(\.palette, palette)
+                    .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
+            }
+        }
+        .sheet(isPresented: Binding(get: { model.openMaking != nil }, set: { if !$0 { model.openMaking = nil } })) {
+            if let id = model.openMaking {
+                MakingView(packID: id).environment(model).environment(\.colorScheme, scheme).environment(\.palette, palette)
+                    .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
+            }
+        }
+        .sheet(item: $model.pendingImport, onDismiss: { model.openArrived() }) { preview in
             ImportView(preview: preview)
                 .environment(model)
                 .environment(\.colorScheme, scheme)
+                .environment(\.palette, palette)
+                .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
                 .interactiveDismissDisabled()
         }
         .alert(model.importMessage ?? "", isPresented: Binding(get: { model.importMessage != nil },
                                                              set: { if !$0 { model.importMessage = nil } })) {
             Button("OK", role: .cancel) { model.importMessage = nil }
         }
-        .onOpenURL { url in model.beginImport(url) }
+        .onOpenURL { url in model.receive(url) }
         .sheet(item: $model.browse, onDismiss: { model.completePendingJump() }) { target in
             BrowseView(target: target)
                 .environment(model)
                 .environment(\.colorScheme, scheme)
+                .environment(\.palette, palette)
+                .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
         }
         .onChange(of: scheme, initial: true) { _, s in model.effectiveColorScheme = s }
         .onChange(of: scenePhase) { _, phase in
-            if phase == .background { model.commitDwell() }
+            if phase == .background { model.commitDwell(); model.publishWidgetPictures() }
+            if phase == .active { model.resumeActivity(); Task { await model.resumeAsking() } }
         }
         .statusBarHidden(false)
+        .modifier(RatingWhenDue())
     }
 
     private var resolvedScheme: ColorScheme {
@@ -119,28 +144,77 @@ private struct IdentifiedURL: Identifiable {
     var id: String { url.absoluteString }
 }
 
-/// The explicit end of the library: no infinite anything.
+/// The explicit end of the library: no infinite anything. Says plainly where you
+/// are and offers the way back to the beginning.
 struct EndPage: View {
     let total: Int
     let read: Int
     var safeArea = EdgeInsets()
-    @Environment(\.colorScheme) private var scheme
+    @Environment(AppModel.self) private var model
+    @Environment(\.palette) private var p
 
     var body: some View {
-        let p = Palette.of(scheme)
+        PageFrame(safeArea: safeArea) {
+            HStack { Text("END OF THE LIBRARY"); Spacer() }
+                .frame(minHeight: PageMetrics.headerMin)
+        } middle: {
+            // The page scrolls only when it can't fit (the largest text sizes).
+            ViewThatFits(in: .vertical) {
+                content
+                ScrollView { content }
+            }
+        } footer: {
+            Button("MICRODOC") { model.browse = .canon }
+                .buttonStyle(.plain).frame(minHeight: PageMetrics.footerMin).hitTarget()
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .accessibilityLabel("MicroDoc, My Canon").accessibilityInputLabels(["MicroDoc", "My Canon"])
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .background(p.background)
+    }
+
+    private var content: some View {
         VStack(alignment: .leading, spacing: 16) {
             Spacer()
-            Text("That's the library, for now.")
+            Text("You\u{2019}ve reached the end of the library.")
                 .font(Typeface.endTitle).foregroundStyle(p.headline)
-            Text("\(read) of \(total) subjects read. New ones arrive as you add packs.")
+                .fixedSize(horizontal: false, vertical: true)
+            Text("\(read) of \(total) subjects read. The library is finite on purpose; new subjects arrive with updates and packs.")
                 .font(Typeface.body).foregroundStyle(p.body)
+                .fixedSize(horizontal: false, vertical: true)
+            Button { model.startOver() } label: {
+                Text("Start again from the beginning ›")
+                    .font(Typeface.body).foregroundStyle(p.headline)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.vertical, 10)
+            }
+            .hitTarget()
+            .buttonStyle(.plain)
+            Text("Or swipe down to go back.").smallNote(p)
+                .fixedSize(horizontal: false, vertical: true)
             Spacer()
-            Rectangle().fill(p.hairline).frame(height: 1)
-            Text("MICRODOC").font(Typeface.label).tracking(1).foregroundStyle(p.secondary)
-                .frame(minHeight: 32)
         }
-        .padding(.horizontal, 24).padding(.top, safeArea.top + 12).padding(.bottom, safeArea.bottom + 8)
-        .background(p.background)
+    }
+}
+
+/// Waits out a quiet stay on a subject's last page, looks again, and only then notes the
+/// request and makes it. Turning a page or opening anything cancels the wait.
+private struct RatingWhenDue: ViewModifier {
+    @Environment(AppModel.self) private var model
+    @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.requestReview) private var requestReview
+
+    private struct Moment: Equatable { let page: Int, due: Bool }
+    private var due: Bool { RatingAsk.verdict(model.ratingFacts(inFront: scenePhase == .active)) == .ask }
+
+    func body(content: Content) -> some View {
+        content.task(id: Moment(page: model.page, due: due)) {
+            guard due else { return }
+            try? await Task.sleep(for: .seconds(RatingAsk.quietSeconds))
+            guard !Task.isCancelled, due else { return }
+            RatingAsk.askedVersion = RatingAsk.version
+            requestReview()
+        }
     }
 }
 

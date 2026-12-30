@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112h172"/>
+    <path d="M22 26h70v46H22zM22 77h70" />
+    <path d="M30 38h24M30 46h34M30 54h18" stroke-width="1"/>
+    <path d="M120 112V34h44v78"/>
+    <path d="M120 34l26 9v64l-26 5"/>
+    <circle cx="141" cy="77" r="1.400"/>
+    <path d="M40 112V96h30v16M36 96h38" />
+    <path d="M58 96v-5h10v5" stroke-width="1"/>
+    <circle cx="176" cy="93" r="3.500"/>
+    <path d="M176 97v9M176 106l-3 6M176 106l3 6M176 100l-5 3M176 100l5 2"/>
+    <circle cx="102" cy="74" r="4.500"/>
+    <path d="M102 79c-5 2-6 6-6 11v8h12v-8c0-5-1-9-6-11zM99 98v14M105 98v14M107 84l8 6"/>
+  </g>
+  <text x="100" y="135" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE OPEN DOOR</text>
+</svg>

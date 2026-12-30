@@ -1,0 +1,288 @@
+{
+  "id": "MD000810",
+  "subject": {
+    "title": "Bonnie and Clyde (1967)",
+    "canon_ref": "canon.txt:507"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1967",
+    "kind": "released",
+    "start": 1967,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A critic panned the film, then panned his own review.",
+  "turn": "What had he missed the first time?",
+  "body": "In 1967 Newsweek’s Joe Morgenstern called *Bonnie and Clyde* “a squalid shoot-’em-up for the moron trade.” A week later, in the same magazine, he called that review “grossly unfair.” Arthur Penn’s film, with Warren Beatty and Faye Dunaway as the outlaws, is jaunty and comic, until it isn’t.",
+  "story": [
+    {
+      "label": "The second look",
+      "text": "Morgenstern first saw it at a press screening, with Beatty sitting close by. “I was not ready for the violence and kind of shrank from it,” he said later.\n\nUneasy, he went back on the day it opened, with his wife and a crowd that loved it. He began a new review at once. The old one was already on the presses, so Newsweek ran both, a week apart."
+    },
+    {
+      "label": "“It’s a comedy”",
+      "text": "Pauline Kael, writing in The New Yorker, watched the audience too. Early on, a woman in her row kept telling her friends, “It’s a comedy. It’s a comedy.” After a while she said nothing.\n\nKael thought this was how the film works. A spoof tells you “we were only kidding.” This one, she wrote, disrupts us with “And you thought we were only kidding.”"
+    },
+    {
+      "label": "The real pair",
+      "text": "The real couple had an image too. In April 1933 police came to their hideout in Joplin, Missouri. Two officers, Harry McGinnis and John Wesley Harryman, were shot dead. The gang fled, leaving film behind.\n\nIn one snapshot Bonnie Parker poses with a pistol and a cigar. Papers nationwide ran it. She hated it, one writer says. By 1934 they were believed to have committed 13 murders.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000810-b3.jpg",
+        "description": "The government’s wanted notice for the real pair, May 21, 1934. Between columns of aliases, scars and relatives are two snapshots: Bonnie Parker leaning on a car, and Clyde Barrow sitting in front of one.",
+        "creator": "Division of Investigation, U.S. Department of Justice (now the FBI)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bonnie_%26_Clyde_wanted_poster,_1934.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bonnie_%26_Clyde_wanted_poster%2C_1934.jpg",
+        "license": "Public domain (work of the U.S. federal government)",
+        "credit": "Identification Order No. 1227, U.S. Department of Justice, May 21, 1934; scan from RR Auction, via Wikimedia Commons",
+        "accessed": "2026-12-29",
+        "modifications": "None; the largest file offered (997 × 1000).",
+        "restrictions": null,
+        "sha256": "8d89a11f82e02bdfee220672fb537f283d0c24e57c271d765e34543e569cf2bf",
+        "width": 997,
+        "height": 1000,
+        "bytes": 449178
+      }
+    }
+  ],
+  "meaning": "The film isn’t the record. The widow and son of Frank Hamer, the lawman who hunted the real pair, sued over how it showed him, and won a settlement.",
+  "closing": "If you watch it, notice the moment you stop laughing.",
+  "related": [
+    {
+      "id": "MD000461",
+      "why": "Another of the five films up for Best Picture that year."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "new-hollywood",
+      "name": "New Hollywood"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The critic who changed his mind (Den of Geek)",
+      "url": "https://www.denofgeek.com/movies/bonnie-clyde-and-the-film-critic-who-helped-change-its-fate"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Critics’ Corner: Bonnie and Clyde",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/24137/critics-corner-bonnie-and-clyde-the-critics-corner-bonnie-and-clyde",
+      "accessed": "2026-12-29",
+      "supports": "Headline, cover: the first review"
+    },
+    {
+      "title": "Critics’ Corner: Bonnie and Clyde",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/24137/critics-corner-bonnie-and-clyde-the-critics-corner-bonnie-and-clyde",
+      "accessed": "2026-12-29",
+      "supports": "Headline, cover: the retraction, a week later"
+    },
+    {
+      "title": "‘Bonnie and Clyde,’ Still Bold 40 Years Later",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2007/08/13/12753252/bonnie-and-clyde-still-bold-40-years-later",
+      "accessed": "2026-12-29",
+      "supports": "Cover, date: Penn, Dunaway, Beatty"
+    },
+    {
+      "title": "‘Bonnie and Clyde,’ Still Bold 40 Years Later",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2007/08/13/12753252/bonnie-and-clyde-still-bold-40-years-later",
+      "accessed": "2026-12-29",
+      "supports": "Cover, date: 1967"
+    },
+    {
+      "title": "Bonnie and Clyde, by Richard Schickel (gives away the film)",
+      "publisher": "Library of Congress, National Film Registry",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/bonnie_clyde.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Cover: jaunty, then deadly"
+    },
+    {
+      "title": "Bonnie & Clyde, and the Film Critic Who Helped Change its Fate",
+      "publisher": "Den of Geek",
+      "url": "https://www.denofgeek.com/movies/bonnie-clyde-and-the-film-critic-who-helped-change-its-fate",
+      "accessed": "2026-12-29",
+      "supports": "The second look: Beatty close by"
+    },
+    {
+      "title": "Bonnie & Clyde, and the Film Critic Who Helped Change its Fate",
+      "publisher": "Den of Geek",
+      "url": "https://www.denofgeek.com/movies/bonnie-clyde-and-the-film-critic-who-helped-change-its-fate",
+      "accessed": "2026-12-29",
+      "supports": "The second look: he shrank from the violence"
+    },
+    {
+      "title": "Bonnie & Clyde, and the Film Critic Who Helped Change its Fate",
+      "publisher": "Den of Geek",
+      "url": "https://www.denofgeek.com/movies/bonnie-clyde-and-the-film-critic-who-helped-change-its-fate",
+      "accessed": "2026-12-29",
+      "supports": "The second look: back with his wife, on release day"
+    },
+    {
+      "title": "Bonnie & Clyde, and the Film Critic Who Helped Change its Fate",
+      "publisher": "Den of Geek",
+      "url": "https://www.denofgeek.com/movies/bonnie-clyde-and-the-film-critic-who-helped-change-its-fate",
+      "accessed": "2026-12-29",
+      "supports": "The second look: the crowd"
+    },
+    {
+      "title": "Bonnie & Clyde, and the Film Critic Who Helped Change its Fate",
+      "publisher": "Den of Geek",
+      "url": "https://www.denofgeek.com/movies/bonnie-clyde-and-the-film-critic-who-helped-change-its-fate",
+      "accessed": "2026-12-29",
+      "supports": "The second look: a new review at once, the old one on the presses"
+    },
+    {
+      "title": "Bonnie & Clyde, and the Film Critic Who Helped Change its Fate",
+      "publisher": "Den of Geek",
+      "url": "https://www.denofgeek.com/movies/bonnie-clyde-and-the-film-critic-who-helped-change-its-fate",
+      "accessed": "2026-12-29",
+      "supports": "The second look: both ran, a week apart"
+    },
+    {
+      "title": "Bonnie and Clyde, by Pauline Kael, 1967 (gives away the film)",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1967/10/21/bonnie-and-clyde",
+      "accessed": "2026-12-29",
+      "supports": "“It’s a comedy”: the woman in Kael’s row"
+    },
+    {
+      "title": "Bonnie and Clyde, by Pauline Kael, 1967 (gives away the film)",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1967/10/21/bonnie-and-clyde",
+      "accessed": "2026-12-29",
+      "supports": "“It’s a comedy”: only kidding"
+    },
+    {
+      "title": "Bonnie and Clyde, by Pauline Kael, 1967 (gives away the film)",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1967/10/21/bonnie-and-clyde",
+      "accessed": "2026-12-29",
+      "supports": "“It’s a comedy”: it unsettles its audience on purpose"
+    },
+    {
+      "title": "Bonnie & Clyde (transcript) (gives away the ending)",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/films/bonnieclyde/",
+      "accessed": "2026-12-29",
+      "supports": "The real pair: the Joplin raid"
+    },
+    {
+      "title": "Globe photos of Bonnie and Clyde helped make them celebrities (gives away the ending)",
+      "publisher": "The Joplin Globe, via Yahoo News",
+      "url": "https://news.yahoo.com/globe-photos-bonnie-clyde-helped-223300119.html",
+      "accessed": "2026-12-29",
+      "supports": "The real pair: the two officers"
+    },
+    {
+      "title": "Bonnie & Clyde (transcript) (gives away the ending)",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/films/bonnieclyde/",
+      "accessed": "2026-12-29",
+      "supports": "The real pair: film left behind"
+    },
+    {
+      "title": "Bonnie & Clyde (transcript) (gives away the ending)",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/films/bonnieclyde/",
+      "accessed": "2026-12-29",
+      "supports": "The real pair: pistol and cigar"
+    },
+    {
+      "title": "Bonnie & Clyde (transcript) (gives away the ending)",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/films/bonnieclyde/",
+      "accessed": "2026-12-29",
+      "supports": "The real pair: she hated it"
+    },
+    {
+      "title": "Bonnie & Clyde (transcript) (gives away the ending)",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/films/bonnieclyde/",
+      "accessed": "2026-12-29",
+      "supports": "The real pair: across the country"
+    },
+    {
+      "title": "Bonnie and Clyde (gives away the ending)",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/history/famous-cases/bonnie-and-clyde",
+      "accessed": "2026-12-29",
+      "supports": "The real pair: 13 murders"
+    },
+    {
+      "title": "Bonnie and Clyde (gives away the ending)",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/history/famous-cases/bonnie-and-clyde",
+      "accessed": "2026-12-29",
+      "supports": "The real pair: 1934"
+    },
+    {
+      "title": "Hamer, Francis Augustus (gives away the ending)",
+      "publisher": "Handbook of Texas, Texas State Historical Association",
+      "url": "https://www.tshaonline.org/handbook/entries/hamer-francis-augustus",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the lawsuit"
+    },
+    {
+      "title": "Hamer, Francis Augustus (gives away the ending)",
+      "publisher": "Handbook of Texas, Texas State Historical Association",
+      "url": "https://www.tshaonline.org/handbook/entries/hamer-francis-augustus",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the settlement"
+    },
+    {
+      "title": "Hamer, Francis Augustus (gives away the ending)",
+      "publisher": "Handbook of Texas, Texas State Historical Association",
+      "url": "https://www.tshaonline.org/handbook/entries/hamer-francis-augustus",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Hamer hunted them"
+    },
+    {
+      "title": "Bonnie & Clyde, and the Film Critic Who Helped Change its Fate",
+      "publisher": "Den of Geek",
+      "url": "https://www.denofgeek.com/movies/bonnie-clyde-and-the-film-critic-who-helped-change-its-fate",
+      "accessed": "2026-12-29",
+      "supports": "Link reason: The Graduate, also nominated"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://en.wikipedia.org/wiki/File:Bonnie_and_Clyde_(1967_teaser_poster).jpg",
+    "description": "The film’s 1967 teaser poster, on its Wikipedia file page.",
+    "creator": null,
+    "source_page": "https://en.wikipedia.org/wiki/File:Bonnie_and_Clyde_(1967_teaser_poster).jpg",
+    "file_url": null,
+    "credit": "Warner Bros.–Seven Arts, 1967, via Wikipedia",
+    "accessed": "2026-12-29",
+    "modifications": null,
+    "restrictions": null,
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000810-drawing.svg",
+    "description": "A row of five people in a cinema, under the projector’s beam. Four are laughing; the woman in the middle has stopped. Label: IT’S A COMEDY."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

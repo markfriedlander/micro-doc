@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M20 44h160"/>
+    <path d="M20 40v8M36 41v6M52 41v6M68 41v6M84 41v6M100 41v6M116 41v6M132 41v6M148 41v6M164 41v6M180 40v8"/>
+    <path d="M176 50l-136 34M180 50l0 34"/>
+    <rect x="40" y="84" width="140" height="30"/>
+    <path d="M52 99h20" stroke-width="2"/>
+    <path d="M80 99h88" stroke-dasharray="2 4"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ABOUT 50 DAYS</text>
+</svg>

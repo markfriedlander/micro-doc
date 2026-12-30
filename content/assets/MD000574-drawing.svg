@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 18h116v96H70z"/>
+    <path d="M10 114h52"/>
+    <path d="M22 62h20v14H22zM42 66l9-3v12l-9-3"/>
+    <path d="M32 76v26M20 102h24M32 84l-8 18M32 84l8 18"/>
+    <circle cx="23" cy="108" r="4"/><circle cx="41" cy="108" r="4"/>
+    <path d="M55 69h42" stroke-dasharray="2 4" stroke-width="1"/>
+    <circle cx="108" cy="68" r="8"/>
+    <path d="M108 76v20M108 82l-9 9M108 82l9 9M108 96l-6 18M108 96l6 18"/>
+    <circle cx="105" cy="67" r="1" fill="currentColor"/>
+    <path d="M138 18v96M174 18v96M138 114h15V54l3-6 3 6v60h15"/>
+    <path d="M138 26h36M138 33h36" />
+    <path d="M153 25h6v9h-6z"/>
+    <circle cx="146" cy="40" r="4" stroke-width="1.200"/>
+    <path d="M146 33v3M144 44l-3 9M146 44v10M148 44l2 8" stroke-width="1.200"/>
+  </g>
+  <text x="128" y="133" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NO FACES</text>
+</svg>

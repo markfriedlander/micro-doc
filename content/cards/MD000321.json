@@ -1,0 +1,336 @@
+{
+  "id": "MD000321",
+  "subject": {
+    "title": "Virginia Woolf – To the Lighthouse",
+    "canon_ref": "canon.txt:418"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1927",
+    "kind": "published",
+    "start": 1927,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A boy longs to sail to the lighthouse. “It won’t be fine.”",
+  "turn": "Woolf wanted a new name for books like this one. “Elegy?”",
+  "body": "Virginia Woolf’s *To the Lighthouse* (1927) puts her parents and her childhood summers in Cornwall into the Ramsay family on Skye, in three parts shaped like an H. Wanting a new word for such books, she tried: “Elegy?” Writing it, she said, laid her obsession with them to rest.",
+  "story": [
+    {
+      "label": "The plan",
+      "text": "May 1925. Woolf is impatient to stop writing journalism and get on to her next book. It is to have “father’s character done complete in it; and mother’s; and St. Ives; and childhood.”\n\nAt its centre she already sees her father, sitting in a boat, reciting “We perished, each alone,” while he crushes a dying mackerel."
+    },
+    {
+      "label": "St Ives",
+      "text": "Her father, Leslie Stephen, had taken the lease of Talland House in St Ives, Cornwall, in 1881. For several months a year it was the family’s home, above the bay, looking across to Godrevy Lighthouse.\n\n“Probably nothing that we had as children was quite so important to us as our summer in Cornwall,” she wrote. The novel moves the house to Skye and keeps the view."
+    },
+    {
+      "label": "The first page",
+      "text": "The book opens on a conditional yes. “Yes, of course, if it’s fine to-morrow,” says Mrs Ramsay, and her son James, six, is filled with joy at the trip to the lighthouse.\n\nThen his father stops at the drawing-room window: “But it won’t be fine.” Had there been an axe or a poker handy, Woolf writes, James would have seized it."
+    },
+    {
+      "label": "An H",
+      "text": "Before she began, Woolf sketched the book’s shape in her notes as a letter H, the scholar Hans Walter Gabler reports. Its uprights are two days: ‘The Window’ and ‘The Lighthouse’.\n\nThe crossbar is ‘Time Passes’, which Woolf called a corridor. It pushes the two days ten years apart, in ten sections. At one point the house is empty and the doors are locked.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000321-b4.svg",
+        "description": "A capital H drawn as a plan: two tall blocks for the two days, joined by a narrow corridor marked with ten small ticks for the ten years between them. Label: TIME PASSES."
+      }
+    },
+    {
+      "label": "Elegy?",
+      "text": "June 1925, and she is still making it up. “The sea is to be heard all through it.”\n\nThen a doubt about what to call such a book. She had “an idea that I will invent a new name for my books to supplant ‘novel’.” She tried one out in her diary, with a question mark: “But what? Elegy?”"
+    },
+    {
+      "label": "Laid to rest",
+      "text": "Later, in the memoir ‘A Sketch of the Past’, Woolf explained. Until her forties, her mother’s presence obsessed her. Then, walking round Tavistock Square, she made up the book “in a great, apparently involuntary, rush.”\n\n“When it was written, I ceased to be obsessed by my mother. I no longer hear her voice; I do not see her.”"
+    }
+  ],
+  "meaning": "Woolf gave the Ramsays two days and set ten years between them. She was not sure what to call the result. Her own account suggests the writing worked as an elegy does: afterwards, she no longer heard the voice.",
+  "closing": "Why put ten years of time passing at the centre of a book about her parents?",
+  "related": [
+    {
+      "id": "MD000303",
+      "why": "The novel Woolf was just publishing: in the same May 1925 diary entry she says she is scarcely nervous about it and longs to get on to To the Lighthouse."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modernist-novel",
+      "name": "The Modernist Novel"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "From Memory to Fiction: An Essay in Genetic Criticism (Hans Walter Gabler, Text Genetics in Literary Modernism and Other Essays)",
+      "publisher": "Open Book Publishers",
+      "url": "https://books.openedition.org/obp/5477",
+      "accessed": "2026-12-17",
+      "supports": "Date: published 5 May 1927"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "The plan: father's character, mother's, St Ives, childhood"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "The plan: the father in a boat with a dying mackerel"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "The plan: eager to stop journalism and get on to To the Lighthouse"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "The plan: dated May 14 1925 (entry heading)"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Related (Mrs. Dalloway): newly out and being reviewed in May 1925, when she is scarcely nervous about it"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Related (Mrs. Dalloway): the reviews arriving in the next day's entry"
+    },
+    {
+      "title": "Virginia Woolf's Cornwall",
+      "publisher": "Great British Life (Cornwall Life)",
+      "url": "https://www.greatbritishlife.co.uk/magazines/cornwall/22619966.virginia-woolfs-cornwall-writer-sea/",
+      "accessed": "2026-12-17",
+      "supports": "St Ives: Talland House lease, 1881"
+    },
+    {
+      "title": "Virginia Woolf's Cornwall",
+      "publisher": "Great British Life (Cornwall Life)",
+      "url": "https://www.greatbritishlife.co.uk/magazines/cornwall/22619966.virginia-woolfs-cornwall-writer-sea/",
+      "accessed": "2026-12-17",
+      "supports": "St Ives: several months a year, above St Ives Bay"
+    },
+    {
+      "title": "Virginia Woolf's Cornwall",
+      "publisher": "Great British Life (Cornwall Life)",
+      "url": "https://www.greatbritishlife.co.uk/magazines/cornwall/22619966.virginia-woolfs-cornwall-writer-sea/",
+      "accessed": "2026-12-17",
+      "supports": "St Ives and cover: the novel recreates Talland House and the view to Godrevy"
+    },
+    {
+      "title": "Virginia Woolf's Cornwall",
+      "publisher": "Great British Life (Cornwall Life)",
+      "url": "https://www.greatbritishlife.co.uk/magazines/cornwall/22619966.virginia-woolfs-cornwall-writer-sea/",
+      "accessed": "2026-12-17",
+      "supports": "St Ives: 'our summer in Cornwall'"
+    },
+    {
+      "title": "To the Lighthouse, first edition text (Hogarth Press, 1927)",
+      "publisher": "Columbia University (Edward Mendelson's Virginia Woolf pages)",
+      "url": "https://www.columbia.edu/~em36/VirginiaWoolf/ToTheLighthouse-FirstEdition-TextOnly.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Cover and St Ives: the house is on the Isle of Skye"
+    },
+    {
+      "title": "To the Lighthouse, first edition text (Hogarth Press, 1927)",
+      "publisher": "Columbia University (Edward Mendelson's Virginia Woolf pages)",
+      "url": "https://www.columbia.edu/~em36/VirginiaWoolf/ToTheLighthouse-FirstEdition-TextOnly.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The first page: Mrs Ramsay's conditional yes"
+    },
+    {
+      "title": "To the Lighthouse, first edition text (Hogarth Press, 1927)",
+      "publisher": "Columbia University (Edward Mendelson's Virginia Woolf pages)",
+      "url": "https://www.columbia.edu/~em36/VirginiaWoolf/ToTheLighthouse-FirstEdition-TextOnly.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The first page: James, six"
+    },
+    {
+      "title": "To the Lighthouse, first edition text (Hogarth Press, 1927)",
+      "publisher": "Columbia University (Edward Mendelson's Virginia Woolf pages)",
+      "url": "https://www.columbia.edu/~em36/VirginiaWoolf/ToTheLighthouse-FirstEdition-TextOnly.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The first page: 'it won't be fine'"
+    },
+    {
+      "title": "To the Lighthouse, first edition text (Hogarth Press, 1927)",
+      "publisher": "Columbia University (Edward Mendelson's Virginia Woolf pages)",
+      "url": "https://www.columbia.edu/~em36/VirginiaWoolf/ToTheLighthouse-FirstEdition-TextOnly.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The first page: the axe or poker"
+    },
+    {
+      "title": "From Memory to Fiction: An Essay in Genetic Criticism (Hans Walter Gabler, Text Genetics in Literary Modernism and Other Essays)",
+      "publisher": "Open Book Publishers",
+      "url": "https://books.openedition.org/obp/5477",
+      "accessed": "2026-12-17",
+      "supports": "An H and cover: the H-shaped plan in 'Notes for Writing'; three sections"
+    },
+    {
+      "title": "From Memory to Fiction: An Essay in Genetic Criticism (Hans Walter Gabler, Text Genetics in Literary Modernism and Other Essays)",
+      "publisher": "Open Book Publishers",
+      "url": "https://books.openedition.org/obp/5477",
+      "accessed": "2026-12-17",
+      "supports": "An H: made before writing"
+    },
+    {
+      "title": "From Memory to Fiction: An Essay in Genetic Criticism (Hans Walter Gabler, Text Genetics in Literary Modernism and Other Essays)",
+      "publisher": "Open Book Publishers",
+      "url": "https://books.openedition.org/obp/5477",
+      "accessed": "2026-12-17",
+      "supports": "An H: Time Passes a corridor, Woolf's own term"
+    },
+    {
+      "title": "From Memory to Fiction: An Essay in Genetic Criticism (Hans Walter Gabler, Text Genetics in Literary Modernism and Other Essays)",
+      "publisher": "Open Book Publishers",
+      "url": "https://books.openedition.org/obp/5477",
+      "accessed": "2026-12-17",
+      "supports": "An H: ten years apart"
+    },
+    {
+      "title": "From Memory to Fiction: An Essay in Genetic Criticism (Hans Walter Gabler, Text Genetics in Literary Modernism and Other Essays)",
+      "publisher": "Open Book Publishers",
+      "url": "https://books.openedition.org/obp/5477",
+      "accessed": "2026-12-17",
+      "supports": "An H: ten segments"
+    },
+    {
+      "title": "To the Lighthouse, first edition text (Hogarth Press, 1927)",
+      "publisher": "Columbia University (Edward Mendelson's Virginia Woolf pages)",
+      "url": "https://www.columbia.edu/~em36/VirginiaWoolf/ToTheLighthouse-FirstEdition-TextOnly.pdf",
+      "accessed": "2026-12-17",
+      "supports": "An H: at one point the house is empty and the doors locked"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "Elegy?: the sea heard all through it"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "Elegy?: a new name for her books"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "Elegy?: June 1925 entry, still making up To the Lighthouse (heading is garbled in the scan; month read from it)"
+    },
+    {
+      "title": "Virginia Woolf's Comments on To the Lighthouse (Virginia Woolf Seminar, University of Alabama in Huntsville; archived copy)",
+      "publisher": "University of Alabama in Huntsville, via the Internet Archive",
+      "url": "https://web.archive.org/web/2020/https://www.uah.edu/woolf/lightwoolfcomm.html",
+      "accessed": "2026-12-17",
+      "supports": "Laid to rest: until her forties her mother's presence obsessed her"
+    },
+    {
+      "title": "Virginia Woolf's Comments on To the Lighthouse (Virginia Woolf Seminar, University of Alabama in Huntsville; archived copy)",
+      "publisher": "University of Alabama in Huntsville, via the Internet Archive",
+      "url": "https://web.archive.org/web/2020/https://www.uah.edu/woolf/lightwoolfcomm.html",
+      "accessed": "2026-12-17",
+      "supports": "Laid to rest: Tavistock Square, the involuntary rush"
+    },
+    {
+      "title": "Virginia Woolf's Comments on To the Lighthouse (Virginia Woolf Seminar, University of Alabama in Huntsville; archived copy)",
+      "publisher": "University of Alabama in Huntsville, via the Internet Archive",
+      "url": "https://web.archive.org/web/2020/https://www.uah.edu/woolf/lightwoolfcomm.html",
+      "accessed": "2026-12-17",
+      "supports": "Laid to rest and meaning: no longer obsessed; no longer hears her voice"
+    },
+    {
+      "title": "Virginia Woolf's Comments on To the Lighthouse (Virginia Woolf Seminar, University of Alabama in Huntsville; archived copy)",
+      "publisher": "University of Alabama in Huntsville, via the Internet Archive",
+      "url": "https://web.archive.org/web/2020/https://www.uah.edu/woolf/lightwoolfcomm.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover: writing of her parents laid an obsession to rest (1928 diary; Sketch)"
+    },
+    {
+      "title": "Virginia Woolf's Comments on To the Lighthouse (Virginia Woolf Seminar, University of Alabama in Huntsville; archived copy)",
+      "publisher": "University of Alabama in Huntsville, via the Internet Archive",
+      "url": "https://web.archive.org/web/2020/https://www.uah.edu/woolf/lightwoolfcomm.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover: 'laid it to rest'"
+    },
+    {
+      "title": "A Writer's Diary, by Virginia Woolf (1953), full text",
+      "publisher": "Internet Archive (Digital Library of India scan)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.509772/2015.509772.A-Writers_djvu.txt",
+      "accessed": "2026-12-17",
+      "supports": "Related (Mrs Dalloway): the May 1925 entry on Mrs. D's reviews"
+    },
+    {
+      "title": "To the Lighthouse, first edition text (Hogarth Press, 1927)",
+      "publisher": "Columbia University (Edward Mendelson's Virginia Woolf pages)",
+      "url": "https://www.columbia.edu/~em36/VirginiaWoolf/ToTheLighthouse-FirstEdition-TextOnly.pdf",
+      "accessed": "2026-12-17",
+      "supports": "The first page: James's joy"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read the first edition text (Columbia University, PDF)",
+      "url": "https://www.columbia.edu/~em36/VirginiaWoolf/ToTheLighthouse-FirstEdition-TextOnly.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "How Woolf turned memory into the novel (Gabler, open access)",
+      "url": "https://books.openedition.org/obp/5477"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000321.jpg",
+    "render": "original",
+    "description": "Godrevy Lighthouse on its island in St Ives Bay, Cornwall: the light Woolf could see across the bay from Talland House as a child.",
+    "creator": "Darren Shilson",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Godrevy_Lighthouse_(50016334312).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Godrevy_Lighthouse_%2850016334312%29.jpg",
+    "license": "CC0 1.0",
+    "credit": "Darren Shilson, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 3888 x 3100 px to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "2dfbc544e6b3a9eaa3c2f6c4f0261e2b2155dab74b96c288276a60a02bb1997f",
+    "width": 2000,
+    "height": 1594,
+    "bytes": 285182
+  },
+  "drawing": {
+    "file": "MD000321-drawing.svg",
+    "description": "A lighthouse on a rock far across a calm sea, seen from a window frame in the foreground. Label: TO THE LIGHTHOUSE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

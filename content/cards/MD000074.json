@@ -1,0 +1,183 @@
+{
+  "id": "MD000074",
+  "subject": {
+    "title": "Influence — Robert B. Cialdini",
+    "canon_ref": "canon.txt:302"
+  },
+  "kind": "practice",
+  "category": "Living Well",
+  "date": null,
+  "format": 2,
+  "headline": "A favor can change the next ask",
+  "turn": "Even when the favor comes from someone rude.",
+  "body": "In *Influence*, Robert B. Cialdini describes the pull to give back to people who have given to us. One of his examples is a 1971 experiment by Dennis Regan, in which a free Coke helped sell raffle tickets. Later work suggests that the pull fades with time.",
+  "story": [
+    {
+      "label": "The phone call",
+      "text": "A Stanford freshman waits to take part in a study of art. The secretary has stepped out. Her phone rings, and the student sitting nearby finally picks it up.\n\n“Look, I don’t work here, lady, for chrissake.” He hangs up on her.\n\nIt’s staged. He works for Regan, the psychologist. Some freshmen hear this call. Others hear him answer politely."
+    },
+    {
+      "label": "The Coke",
+      "text": "In a break he slips out. For some freshmen he returns with two Cokes: “I bought one for you, too.” Later he passes a note. He’s selling raffle tickets. Any takers?\n\nWith his Coke, freshmen bought 1.73 tickets on average; with no Coke at all, 0.92. In these small groups, the rude man who brought a Coke (1.60) outsold the polite man with none (1.00)."
+    },
+    {
+      "label": "A week later",
+      "text": "Regan’s simplest reading: they felt they owed him, whether or not they liked him.\n\nThe debt seems to shrink. In a small 1997 experiment, by a later paper’s reckoning, the tendency to return a favor such as a free soda fell 64 percent in a week. In that paper’s own, larger study, former hospital patients were less likely to donate the longer the hospital waited to ask."
+    }
+  ],
+  "closing": "Would you say yes if the favor had never happened?",
+  "related": [
+    {
+      "id": "MD000182",
+      "why": "Cialdini's sequel: what comes before the ask"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "persuasion",
+      "name": "Persuasion and Hard Conversations"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Cialdini on reciprocity, and the hotel that won him over (ASU)",
+      "url": "https://blogs.wpcarey.asu.edu/20061206-gentle-science-persuasion-part-two-reciprocity"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "well_supported",
+  "sources": [
+    {
+      "title": "The gentle science of persuasion, part two: Reciprocity",
+      "publisher": "W. P. Carey School of Business, Arizona State University",
+      "url": "https://blogs.wpcarey.asu.edu/20061206-gentle-science-persuasion-part-two-reciprocity",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: the pull to give back"
+    },
+    {
+      "title": "How to make reciprocity work online: 14 surprising insights",
+      "publisher": "Conversion",
+      "url": "https://conversion.com/?p=396",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Regan’s study is an example in Influence"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: Stanford freshmen, recruited for a study of aesthetics"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: what he said"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: he hangs up on her"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The phone call: others heard a polite answer"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The Coke: his line"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The Coke: the note"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The Coke: the averages"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The Coke: Table 1 on page 633: rude with his Coke 1.60, polite with no Coke 1.00"
+    },
+    {
+      "title": "Effects of a Favor and Liking on Compliance",
+      "publisher": "Dennis T. Regan, Journal of Experimental Social Psychology (1971)",
+      "url": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/regan_1971_reciprocity.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A week later: Regan’s simplest reading, that they felt they owed him"
+    },
+    {
+      "title": "Field study of charitable giving reveals that reciprocity decays over time",
+      "publisher": "Chuan, Kessler and Milkman, PNAS (2018), via the Wharton School",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/10/2018_PNAS.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A week later: the 1997 experiment and the free soda"
+    },
+    {
+      "title": "Field study of charitable giving reveals that reciprocity decays over time",
+      "publisher": "Chuan, Kessler and Milkman, PNAS (2018), via the Wharton School",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/10/2018_PNAS.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover; A week later: how fast the pull faded in that experiment"
+    },
+    {
+      "title": "Field study of charitable giving reveals that reciprocity decays over time",
+      "publisher": "Chuan, Kessler and Milkman, PNAS (2018), via the Wharton School",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/10/2018_PNAS.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A week later: the earlier studies were small"
+    },
+    {
+      "title": "Field study of charitable giving reveals that reciprocity decays over time",
+      "publisher": "Chuan, Kessler and Milkman, PNAS (2018), via the Wharton School",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/10/2018_PNAS.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover; A week later: the hospital study"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "render": "template",
+    "description": "A bottle of soda tied by a loose string to a raffle ticket.",
+    "creator": "MicroDoc",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original MicroDoc artwork",
+    "credit": "MicroDoc",
+    "accessed": null,
+    "modifications": null,
+    "restrictions": null,
+    "file": "MD000074.svg",
+    "sha256": "91fde95cae386cec8cd7898e2ee998ecbea6bcce8f8cdf72f46c3590da16ba77",
+    "bytes": 792,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

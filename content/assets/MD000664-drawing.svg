@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M98.9 38.9A34 34 0 1 0 103.4 44.9"/>
+    <path d="M101.1 85.1A34 34 0 1 0 96.6 79.1"/>
+    <path d="M96.5 42.1A30 30 0 1 0 100.9 48.7"/>
+    <path d="M103.5 81.9A30 30 0 1 0 99.1 75.3"/>
+    <path d="M115 62Q131 48 147 62Q131 76 115 62Z"/>
+    <circle cx="131" cy="62" r="6.4"/>
+  </g>
+  <circle cx="131" cy="62" r="2.8" fill="currentColor" stroke="none"/>
+  <text x="101" y="122" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">GOOD LUCK</text>
+</svg>

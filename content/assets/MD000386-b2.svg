@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 40C80 40 92 70 112 70M44 70h68M44 100C80 100 92 70 112 70M112 70h66" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M22 34h16v10H22zM22 64h16v10H22zM22 94h16v10H22z" stroke-width="1.2"/>
+    <circle cx="26" cy="46" r="2"/><circle cx="34" cy="46" r="2"/><circle cx="26" cy="76" r="2"/><circle cx="34" cy="76" r="2"/><circle cx="26" cy="106" r="2"/><circle cx="34" cy="106" r="2"/>
+    <path d="M136 60h34v-16h-34zM140 44v-6h26v6" stroke-width="1.5"/>
+    <circle cx="143" cy="65" r="6"/><circle cx="163" cy="65" r="6"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THREE CARTS, ONE VEHICLE</text>
+</svg>

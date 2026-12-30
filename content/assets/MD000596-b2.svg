@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 78V62H20C22 55 29 52 37 53L34 58C30 58 28 60 28 62H32V78ZM22 78V104H27V78"/>
+    <path d="M62 62H72M67 62V98"/>
+    <path d="M98 72L124 60V68L98 80ZM98 88L124 76V84L98 96ZM111 62V92"/>
+    <path d="M144 80L166 58L188 80M149 76V104H183V76"/>
+    <circle cx="166" cy="84" r="3.500"/><path d="M160 104V96C160 90 172 90 172 96V104"/>
+    <path d="M150 48L147 54M162 42L159 48M174 42L171 48M186 48L183 54" stroke-width="1"/>
+    <g stroke-width="1" stroke-dasharray="2 3"><path d="M38 80H55M76 80H91M130 80H141"/></g>
+  </g>
+  <text x="101" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">IN ORDER TO</text>
+</svg>

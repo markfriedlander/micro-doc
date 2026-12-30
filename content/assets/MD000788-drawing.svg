@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 112H192"/>
+    <path d="M14 100C14 90 18 87 30 86L44 84H62L112 85C120 86 122 92 122 100"/>
+    <path d="M14 100H26M46 100H88M108 100H122"/>
+    <path d="M44 84L54 70"/>
+    <circle cx="36" cy="102" r="9.500"/><circle cx="36" cy="102" r="3"/><circle cx="98" cy="102" r="9.500"/><circle cx="98" cy="102" r="3"/>
+    <path stroke-width="1.1" d="M66 85V98M86 85V98M80 90H83"/>
+    <path d="M67 79C67 76 70 75 72 77L82 77C84 75 87 76 87 79"/>
+    <path stroke-width="1.1" d="M87 80C90 80 90 84 92 84C94 84 93 79 95 79C97 79 96 84 98 84C100 84 99 79 101 79C103 79 103 82 104 85"/>
+    <circle cx="161" cy="55" r="6"/>
+    <path d="M160 61C159 70 158 77 158 84M158 84L150 97L146 111M158 84L166 96L172 111M160 66L151 75L146 84M160 66L171 71L169 59"/>
+    <rect x="166.500" y="48" width="5" height="13" rx="1" fill="currentColor"/><path d="M171 48V37"/>
+    <path stroke-width="1.1" d="M176 40C179 43 179 47 176 50M180 37C185 42 185 48 180 53"/>
+  </g>
+  <text x="101" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PARKED</text>
+</svg>

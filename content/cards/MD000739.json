@@ -1,0 +1,382 @@
+{
+  "id": "MD000739",
+  "subject": {
+    "title": "Pearl Harbor (1941)",
+    "canon_ref": "canon.txt:1025"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1941",
+    "kind": "event",
+    "start": 1941,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The warning reached Honolulu 22 minutes before the bombs.",
+  "turn": "Then it went out for delivery, by motorcycle.",
+  "body": "On December 7, 1941, Japan’s surprise attack on Pearl Harbor killed about 2,400 Americans and led the United States into World War II. A warning from the Army’s chief of staff, George Marshall, was already in Honolulu, in code, and not marked urgent.",
+  "story": [
+    {
+      "label": "One o’clock",
+      "text": "Washington, late that Sunday morning. Marshall reads a long Japanese note, intercepted and decoded, and an order to Japan’s envoys: deliver it at 1 p.m.\n\n“Something is going to happen at one o’clock,” he says. In Hawaii, that will be 7:30 in the morning. He writes to his commanders in longhand: “Just what significance the hour set may have we do not know but be on alert accordingly.”"
+    },
+    {
+      "label": "The quick way",
+      "text": "Marshall sends an officer to ask how long it will take. Thirty minutes, he is told. He isn’t told that the Army’s radio has lost contact with Honolulu.\n\nSo a signal officer picks what seems the fastest way left: Western Union to San Francisco, then commercial radio across the Pacific. At 7:33 the message is in the RCA office in Honolulu, one telegram among the day’s deliveries."
+    },
+    {
+      "label": "Other signs",
+      "text": "At 6:45 the destroyer *Ward* had fired on a small submarine near the harbor entrance, sunk it, and reported it.\n\nAt 7:02 two privates at a radar station saw a formation larger than any they had seen, coming from the north. They phoned it in. A lieutenant on his second day of training took it for American bombers due from the West Coast. Don’t worry, he said.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000739-b3.jpg",
+        "description": "The original radar plot from the Opana station, dated 7 December 1941: a hand-marked sheet with the outline of Oahu near the bottom and lines of small dashes running down toward it from the north.",
+        "creator": "U.S. Army Privates Joseph Lockard and George Elliott, and others",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Opana_Radar_Original_Plot_Dec_7,_1941.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Opana_Radar_Original_Plot_Dec_7%2C_1941.jpg",
+        "license": "Public domain (U.S. Army)",
+        "credit": "U.S. Army, via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Downscaled from 2841 × 4137 to 1800 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "4a199cd0ed30f25d6f0b90cdd0d7c4bda5ff0dfad9bd877ae47ee11a432afa11",
+        "width": 1236,
+        "height": 1800,
+        "bytes": 504545
+      }
+    },
+    {
+      "label": "The ride",
+      "text": "Tadao Fuchikami, an RCA messenger, sees that one telegram is for the general in command, and plans other stops on the way. He rides through the attack. Sentries stop him twice.\n\nThe Army’s investigators put his arrival at 11:45. His statement, dated that day but written, his manager noted, two days later, says about 10:15. Decoding took until 2:58 p.m., seven hours after the attack began."
+    },
+    {
+      "label": "Crystal clear",
+      "text": "Fuchikami learned what he had carried about ten years later. “I was shocked to find out it was a warning,” he said. The Army’s official history put him on a bicycle.\n\nIn 1962 the historian Roberta Wohlstetter argued that the signs had been lost among others pointing elsewhere. “After the event, of course, a signal is always crystal clear,” she wrote."
+    }
+  ],
+  "closing": "What might be on its way to you now, not marked urgent?",
+  "related": [
+    {
+      "id": "MD000727",
+      "why": "How the war had begun in Europe in 1939, with a faked attack."
+    },
+    {
+      "id": "MD000685",
+      "why": "The bomb used on Japan in 1945, and the man who tried to stop it."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The messenger visits the film set of his own ride (Cycle World, 1969)",
+      "url": "https://magazine.cycleworld.com/article/1969/8/1/tora-tora-tora"
+    },
+    {
+      "kind": "read",
+      "title": "Pearl Harbor: Who Blundered? by T. N. Dupuy (American Heritage)",
+      "url": "https://www.americanheritage.com/pearl-harbor-who-blundered"
+    },
+    {
+      "kind": "read",
+      "title": "The morning minute by minute (National Park Service)",
+      "url": "https://www.nps.gov/perl/learn/historyculture/timeline.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Remembering Pearl Harbor: Minute by Minute",
+      "publisher": "U.S. National Park Service, Pearl Harbor National Memorial",
+      "url": "https://www.nps.gov/perl/learn/historyculture/timeline.htm",
+      "accessed": "2026-12-28",
+      "supports": "Other signs: the radar formation was larger than any they had seen"
+    },
+    {
+      "title": "Army Pearl Harbor Board report, chapter 3: Critical Period, October 1 to December 7, 1941",
+      "publisher": "U.S. Army Pearl Harbor Board, via ibiblio",
+      "url": "https://ibiblio.org/pha/pha/army/chap_3c.html",
+      "accessed": "2026-12-28",
+      "supports": "Headline, The quick way: arrived 7:33, 22 minutes before the attack"
+    },
+    {
+      "title": "People: the casualties of Pearl Harbor",
+      "publisher": "U.S. National Park Service, Pearl Harbor National Memorial",
+      "url": "https://www.nps.gov/perl/learn/historyculture/people.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body: about 2,400 killed (some sources give 2,403)"
+    },
+    {
+      "title": "Telegram alerting Washington, D.C., to Pearl Harbor attack recovered 85 years after surprise bombing",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/pearl-harbor-telegram-alert-recovered-display-national-archives/",
+      "accessed": "2026-12-28",
+      "supports": "Body: a surprise attack that led the US into the war"
+    },
+    {
+      "title": "Chief of Staff: Prewar Plans and Preparations, chapter 15, by Mark S. Watson",
+      "publisher": "U.S. Army in World War II (official history), via HyperWar",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-WD-Plans/USA-WD-Plans-15.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: not marked urgent, and in code"
+    },
+    {
+      "title": "Marshall questioned on delay due to sending final warning through commercial channels (The Evening Star, December 7, 1945)",
+      "publisher": "The Evening Star, transcribed at TimeGhost Army",
+      "url": "https://community.timeghost.tv/t/marshall-questioned-on-pearl-harbor-final-warning-delay-12-7-45/12494",
+      "accessed": "2026-12-28",
+      "supports": "One o’clock: the note, intercepted and decoded; written after 11 a.m."
+    },
+    {
+      "title": "Marshall questioned on delay due to sending final warning through commercial channels (The Evening Star, December 7, 1945)",
+      "publisher": "The Evening Star, transcribed at TimeGhost Army",
+      "url": "https://community.timeghost.tv/t/marshall-questioned-on-pearl-harbor-final-warning-delay-12-7-45/12494",
+      "accessed": "2026-12-28",
+      "supports": "One o’clock: the instruction to deliver at 1 p.m."
+    },
+    {
+      "title": "Pearl Harbor: Who Blundered? by Colonel T. N. Dupuy (February 1962)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/pearl-harbor-who-blundered?page=4",
+      "accessed": "2026-12-28",
+      "supports": "One o’clock: late Sunday morning"
+    },
+    {
+      "title": "Marshall questioned on delay due to sending final warning through commercial channels (The Evening Star, December 7, 1945)",
+      "publisher": "The Evening Star, transcribed at TimeGhost Army",
+      "url": "https://community.timeghost.tv/t/marshall-questioned-on-pearl-harbor-final-warning-delay-12-7-45/12494",
+      "accessed": "2026-12-28",
+      "supports": "One o’clock: written in longhand"
+    },
+    {
+      "title": "Pearl Harbor: Who Blundered? by Colonel T. N. Dupuy (February 1962)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/pearl-harbor-who-blundered?page=4",
+      "accessed": "2026-12-28",
+      "supports": "One o’clock: Marshall’s remark"
+    },
+    {
+      "title": "Pearl Harbor: Who Blundered? by Colonel T. N. Dupuy (February 1962)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/pearl-harbor-who-blundered?page=4",
+      "accessed": "2026-12-28",
+      "supports": "One o’clock: the time difference (noon in Washington was 6:30 in Hawaii)"
+    },
+    {
+      "title": "Army Pearl Harbor Board report, chapter 3: Critical Period, October 1 to December 7, 1941",
+      "publisher": "U.S. Army Pearl Harbor Board, via ibiblio",
+      "url": "https://ibiblio.org/pha/pha/army/chap_3c.html",
+      "accessed": "2026-12-28",
+      "supports": "One o’clock: the words of the message"
+    },
+    {
+      "title": "Pearl Harbor: Who Blundered? by Colonel T. N. Dupuy (February 1962)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/pearl-harbor-who-blundered?page=4",
+      "accessed": "2026-12-28",
+      "supports": "The quick way: thirty minutes, he was told"
+    },
+    {
+      "title": "Chief of Staff: Prewar Plans and Preparations, chapter 15, by Mark S. Watson",
+      "publisher": "U.S. Army in World War II (official history), via HyperWar",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-WD-Plans/USA-WD-Plans-15.html",
+      "accessed": "2026-12-28",
+      "supports": "The quick way: Marshall was not told that Army radio had lost contact"
+    },
+    {
+      "title": "Army Pearl Harbor Board report, chapter 3: Critical Period, October 1 to December 7, 1941",
+      "publisher": "U.S. Army Pearl Harbor Board, via ibiblio",
+      "url": "https://ibiblio.org/pha/pha/army/chap_3c.html",
+      "accessed": "2026-12-28",
+      "supports": "The quick way: Western Union chosen as the fastest"
+    },
+    {
+      "title": "Pearl Harbor: Who Blundered? by Colonel T. N. Dupuy (February 1962)",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/pearl-harbor-who-blundered?page=4",
+      "accessed": "2026-12-28",
+      "supports": "The quick way: the route, and the RCA office at 7:33"
+    },
+    {
+      "title": "USS Ward Action Report, December 13, 1941",
+      "publisher": "U.S. Navy, via HyperWar",
+      "url": "https://ibiblio.org/hyperwar/USN/ships/logs/DD/dd139-Pearl.html",
+      "accessed": "2026-12-28",
+      "supports": "Other signs: Ward fired at 6:45 and sank a submarine"
+    },
+    {
+      "title": "USS Ward Action Report, December 13, 1941",
+      "publisher": "U.S. Navy, via HyperWar",
+      "url": "https://ibiblio.org/hyperwar/USN/ships/logs/DD/dd139-Pearl.html",
+      "accessed": "2026-12-28",
+      "supports": "Other signs: near the harbor entrance; reported"
+    },
+    {
+      "title": "Remembering Pearl Harbor: Minute by Minute",
+      "publisher": "U.S. National Park Service, Pearl Harbor National Memorial",
+      "url": "https://www.nps.gov/perl/learn/historyculture/timeline.htm",
+      "accessed": "2026-12-28",
+      "supports": "Other signs: Ward reported the attack"
+    },
+    {
+      "title": "Opana Mobile Radar Site",
+      "publisher": "U.S. National Park Service, Pearl Harbor National Memorial",
+      "url": "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm",
+      "accessed": "2026-12-28",
+      "supports": "Other signs: two privates, 7:02"
+    },
+    {
+      "title": "Opana Mobile Radar Site",
+      "publisher": "U.S. National Park Service, Pearl Harbor National Memorial",
+      "url": "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm",
+      "accessed": "2026-12-28",
+      "supports": "Other signs: the lieutenant’s answer"
+    },
+    {
+      "title": "Tora! Tora! Tora!, by Frank Taylor (August 1969)",
+      "publisher": "Cycle World",
+      "url": "https://magazine.cycleworld.com/article/1969/8/1/tora-tora-tora",
+      "accessed": "2026-12-28",
+      "supports": "The ride: he notices the telegram for the general and plans stops on the way"
+    },
+    {
+      "title": "Tora! Tora! Tora!, by Frank Taylor (August 1969)",
+      "publisher": "Cycle World",
+      "url": "https://magazine.cycleworld.com/article/1969/8/1/tora-tora-tora",
+      "accessed": "2026-12-28",
+      "supports": "The ride: other stops first"
+    },
+    {
+      "title": "Tora! Tora! Tora!, by Frank Taylor (August 1969)",
+      "publisher": "Cycle World",
+      "url": "https://magazine.cycleworld.com/article/1969/8/1/tora-tora-tora",
+      "accessed": "2026-12-28",
+      "supports": "The ride: through the attack (in this telling, the planes come over as he sets out)"
+    },
+    {
+      "title": "Tora! Tora! Tora!, by Frank Taylor (August 1969)",
+      "publisher": "Cycle World",
+      "url": "https://magazine.cycleworld.com/article/1969/8/1/tora-tora-tora",
+      "accessed": "2026-12-28",
+      "supports": "The ride: stopped twice"
+    },
+    {
+      "title": "Army Pearl Harbor Board report, chapter 3: Critical Period, October 1 to December 7, 1941",
+      "publisher": "U.S. Army Pearl Harbor Board, via ibiblio",
+      "url": "https://ibiblio.org/pha/pha/army/chap_3c.html",
+      "accessed": "2026-12-28",
+      "supports": "The ride: the Army’s time of delivery"
+    },
+    {
+      "title": "“He was no coward”: Tadao Fuchikami, Messenger Boy #9, by Valarie J. Anderson",
+      "publisher": "valarieanderson.com",
+      "url": "https://www.valarieanderson.com/post/2019/12/07/he-was-no-coward-tadao-fuchikami-messenger-boy-9",
+      "accessed": "2026-12-28",
+      "supports": "The ride: his own statement of the time"
+    },
+    {
+      "title": "“He was no coward”: Tadao Fuchikami, Messenger Boy #9, by Valarie J. Anderson",
+      "publisher": "valarieanderson.com",
+      "url": "https://www.valarieanderson.com/post/2019/12/07/he-was-no-coward-tadao-fuchikami-messenger-boy-9",
+      "accessed": "2026-12-28",
+      "supports": "The ride: the statement is dated that day"
+    },
+    {
+      "title": "“He was no coward”: Tadao Fuchikami, Messenger Boy #9, by Valarie J. Anderson",
+      "publisher": "valarieanderson.com",
+      "url": "https://www.valarieanderson.com/post/2019/12/07/he-was-no-coward-tadao-fuchikami-messenger-boy-9",
+      "accessed": "2026-12-28",
+      "supports": "The ride: written two days later, his manager noted"
+    },
+    {
+      "title": "“He was no coward”: Tadao Fuchikami, Messenger Boy #9, by Valarie J. Anderson",
+      "publisher": "valarieanderson.com",
+      "url": "https://www.valarieanderson.com/post/2019/12/07/he-was-no-coward-tadao-fuchikami-messenger-boy-9",
+      "accessed": "2026-12-28",
+      "supports": "The ride: George Street was his manager"
+    },
+    {
+      "title": "“He was no coward”: Tadao Fuchikami, Messenger Boy #9, by Valarie J. Anderson",
+      "publisher": "valarieanderson.com",
+      "url": "https://www.valarieanderson.com/post/2019/12/07/he-was-no-coward-tadao-fuchikami-messenger-boy-9",
+      "accessed": "2026-12-28",
+      "supports": "The ride: through the attack (in this telling, it has already begun)"
+    },
+    {
+      "title": "Army Pearl Harbor Board report, chapter 3: Critical Period, October 1 to December 7, 1941",
+      "publisher": "U.S. Army Pearl Harbor Board, via ibiblio",
+      "url": "https://ibiblio.org/pha/pha/army/chap_3c.html",
+      "accessed": "2026-12-28",
+      "supports": "The ride: decoded and delivered at 2:58 p.m."
+    },
+    {
+      "title": "Tora! Tora! Tora!, by Frank Taylor (August 1969)",
+      "publisher": "Cycle World",
+      "url": "https://magazine.cycleworld.com/article/1969/8/1/tora-tora-tora",
+      "accessed": "2026-12-28",
+      "supports": "Crystal clear: ten years before he learned its import"
+    },
+    {
+      "title": "Tora! Tora! Tora!, by Frank Taylor (August 1969)",
+      "publisher": "Cycle World",
+      "url": "https://magazine.cycleworld.com/article/1969/8/1/tora-tora-tora",
+      "accessed": "2026-12-28",
+      "supports": "Crystal clear: his words"
+    },
+    {
+      "title": "Chief of Staff: Prewar Plans and Preparations, chapter 15, by Mark S. Watson",
+      "publisher": "U.S. Army in World War II (official history), via HyperWar",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-WD-Plans/USA-WD-Plans-15.html",
+      "accessed": "2026-12-28",
+      "supports": "Crystal clear: the official history’s bicycle"
+    },
+    {
+      "title": "Could 9-11 Have Been Predicted? by Robert Divine",
+      "publisher": "History News Network",
+      "url": "https://historynewsnetwork.org/article/749",
+      "accessed": "2026-12-28",
+      "supports": "Crystal clear: Wohlstetter’s argument, 1962"
+    },
+    {
+      "title": "Could 9-11 Have Been Predicted? by Robert Divine",
+      "publisher": "History News Network",
+      "url": "https://historynewsnetwork.org/article/749",
+      "accessed": "2026-12-28",
+      "supports": "Crystal clear: Wohlstetter’s words"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000739.jpg",
+    "render": "original",
+    "description": "Pearl Harbor photographed from a Japanese plane shortly after the attack began: ships moored around Ford Island, and a white column of water rising where a torpedo has just struck a battleship on the far side.",
+    "creator": "Imperial Japanese Navy photographer",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+    "license": "Public domain",
+    "credit": "Imperial Japanese Navy; Naval History and Heritage Command, via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 6404 × 4543 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "87df390aa49fbfa0a130a224765678b649941531d94923e9413f6e03af119ef4",
+    "width": 2000,
+    "height": 1419,
+    "bytes": 671281
+  },
+  "drawing": {
+    "file": "MD000739-drawing.svg",
+    "description": "A messenger on a motorcycle carries a sealed envelope on his back while three small planes cross the sky ahead of him. Label: NOT MARKED URGENT. Schematic: not a portrait, and not an exact Indian Scout."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": null
+}

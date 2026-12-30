@@ -1,0 +1,325 @@
+{
+  "id": "MD000728",
+  "subject": {
+    "title": "Joseph Lister – Antiseptics in Surgery",
+    "canon_ref": "canon.txt:196"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1865",
+    "kind": "event",
+    "start": 1865,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Joseph Lister operated in a fog of his own making.",
+  "turn": "He was right about the germs, and wrong about the air.",
+  "body": "In 1865 Joseph Lister, a Glasgow surgeon who had read Pasteur, began killing germs in wounds with carbolic acid. Deaths after amputation in his wards fell. Then he sprayed the air as well. In 1890 he said he was ashamed of the spray. Clean hands and instruments had mattered more.",
+  "story": [
+    {
+      "label": "The boy’s leg",
+      "text": "August 1865, Glasgow. A cart wheel has broken James Greenlees’s leg and torn the skin. He is eleven. Such limbs were often cut off.\n\nPasteur had blamed decay on living particles in the air. Carlisle had treated its sewage with carbolic acid. Lister has the wound dressed with lint dipped in it. An earlier try, on someone else, had failed. This time, after six weeks, the bones are firmly joined."
+    },
+    {
+      "label": "The fog",
+      "text": "In his wards, deaths after amputation went from 16 in 35 to 6 in 40. The numbers were too small to settle it, he said.\n\nFrom 1871 he went after the air too. In 1875 he showed British doctors his steam spray, “little coarser than a London fog.” They must see germs with the “mental eye,” he told them, as distinctly as flies.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000728-b2.jpg",
+        "description": "An operation under the spray, from Watson Cheyne’s Antiseptic Surgery (1882). On a stool at the left, a small steam boiler sends a fine cone of carbolic mist across the patient to the surgeon’s hands.",
+        "creator": "Engraving signed by the engraver (name not clearly legible), in W. Watson Cheyne, Antiseptic Surgery (London, 1882), Fig. 23",
+        "source_page": "https://wellcomecollection.org/works/mrk66n9c",
+        "file_url": "https://iiif.wellcomecollection.org/image/b21303162_0101.jp2/full/full/0/default.jpg",
+        "license": "Public domain (Public Domain Mark, Wellcome Collection)",
+        "credit": "W. Watson Cheyne, Antiseptic Surgery (1882), Fig. 23. Wellcome Collection",
+        "accessed": "2026-12-27",
+        "modifications": "Cropped from the page scan to the engraving, turned upright, converted to greyscale and contrast raised to remove the yellow of the paper",
+        "restrictions": null,
+        "sha256": "5c0ddaa208dd18d7bc2cc4e234254f801486fb55d5e9a05a78ef7583bda4c152",
+        "width": 2052,
+        "height": 1214,
+        "bytes": 717433
+      }
+    },
+    {
+      "label": "The towel",
+      "text": "Many people now thought the spray was the essential part, wrote Watson Cheyne, Lister’s assistant, in 1882. It was the least necessary. The air held few harmful germs.\n\nHe had watched an experienced surgeon, during a difficult operation, wipe his hands on a dry towel and put them straight back into the wound. The patient died of septic poisoning."
+    },
+    {
+      "label": "Ashamed",
+      "text": "Berlin, 1890, a medical congress. “I feel ashamed,” Lister says, that he ever recommended the spray for killing germs in the air. It drew in fresh air as it spread, and many germs passed through alive. He had given it up three years earlier.\n\nIt had done some good by accident, he added. It kept washing the surgeon’s hands: an “unconscious caretaker.”"
+    }
+  ],
+  "closing": "How would you find out which of your precautions is doing the work?",
+  "related": [
+    {
+      "id": "MD000715",
+      "why": "The germ theory Lister built on, and a public test of it in a farmyard."
+    },
+    {
+      "id": "MD000580",
+      "why": "Another doctor who tried an idea on a boy, and then checked it."
+    },
+    {
+      "id": "MD000015",
+      "why": "A later answer to infected wounds: a drug that works inside the body."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Lister’s Glasgow: his antiseptic practice (Royal College of Physicians and Surgeons of Glasgow)",
+      "url": "https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-antiseptic-practice"
+    },
+    {
+      "kind": "read",
+      "title": "Lister’s own short account, 1867 (Fordham University)",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1867lister.asp"
+    },
+    {
+      "kind": "read",
+      "title": "How Listerism declined, and persisted (Medical History, PDF)",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/03053A9C14913C75DBDF4441E0288213/S0025727300059470a.pdf/listerism_its_decline_and_its_persistence_the_introduction_of_aseptic_surgical_techniques_in_three_british_teaching_hospitals_189099.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Lister's Antiseptic Practice",
+      "publisher": "Royal College of Physicians and Surgeons of Glasgow",
+      "url": "https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-antiseptic-practice",
+      "accessed": "2026-12-27",
+      "supports": "The boy’s leg: James Greenlees, a cart, a broken leg with the skin torn"
+    },
+    {
+      "title": "Joseph Lister and the story of antiseptic surgery",
+      "publisher": "Hektoen International",
+      "url": "https://hekint.org/2017/01/22/joseph-lister-and-the-story-of-antiseptic-surgery/",
+      "accessed": "2026-12-27",
+      "supports": "Body: Lister read Pasteur before 1865"
+    },
+    {
+      "title": "Joseph Lister and the story of antiseptic surgery",
+      "publisher": "Hektoen International",
+      "url": "https://hekint.org/2017/01/22/joseph-lister-and-the-story-of-antiseptic-surgery/",
+      "accessed": "2026-12-27",
+      "supports": "The fog: the spray’s years of use, from 1871"
+    },
+    {
+      "title": "Lister's Antiseptic Practice",
+      "publisher": "Royal College of Physicians and Surgeons of Glasgow",
+      "url": "https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-antiseptic-practice",
+      "accessed": "2026-12-27",
+      "supports": "Body / Turn: Lister sprayed carbolic acid to kill germs in the air as well as in wounds"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The boy’s leg: eleven years old, August 1865, Glasgow, the wheel of a cart"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The boy’s leg: an earlier attempt had failed"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The boy’s leg: Carlisle’s sewage and carbolic acid"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The boy’s leg: lint dipped in carbolic acid laid on the wound"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The boy’s leg: after six weeks the bones had joined"
+    },
+    {
+      "title": "Antiseptic Principle Of The Practice Of Surgery, 1867",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1867lister.asp",
+      "accessed": "2026-12-27",
+      "supports": "The boy’s leg: limbs like this were otherwise condemned to amputation"
+    },
+    {
+      "title": "Antiseptic Principle Of The Practice Of Surgery, 1867",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/mod/1867lister.asp",
+      "accessed": "2026-12-27",
+      "supports": "Body / The boy’s leg: Pasteur’s living particles in the air, and the idea of killing them in the wound"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body / The fog: amputation deaths before"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body / The fog: amputation deaths during"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The fog: Lister’s own caution about the numbers"
+    },
+    {
+      "title": "Antiseptic Surgery: its principles, practice, history and results, by W. Watson Cheyne (1882), full text",
+      "publisher": "Wellcome Collection",
+      "url": "https://api.wellcomecollection.org/text/v1/b21303162",
+      "accessed": "2026-12-27",
+      "supports": "The fog: the spray was tried in 1871"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The fog: date of the demonstration"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The fog: the demonstration to the British Medical Association (1875)"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Headline / The fog: the steam spray compared with a London fog"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The fog: seeing germs with the mental eye, like flies"
+    },
+    {
+      "title": "Listerism, its Decline and its Persistence, by T. H. Pennington",
+      "publisher": "Medical History (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/03053A9C14913C75DBDF4441E0288213/S0025727300059470a.pdf/listerism_its_decline_and_its_persistence_the_introduction_of_aseptic_surgical_techniques_in_three_british_teaching_hospitals_189099.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The towel: Watson Cheyne was Lister’s assistant"
+    },
+    {
+      "title": "Antiseptic Surgery: its principles, practice, history and results, by W. Watson Cheyne (1882), full text",
+      "publisher": "Wellcome Collection",
+      "url": "https://api.wellcomecollection.org/text/v1/b21303162",
+      "accessed": "2026-12-27",
+      "supports": "The towel: many thought the spray was the essential part"
+    },
+    {
+      "title": "Antiseptic Surgery: its principles, practice, history and results, by W. Watson Cheyne (1882), full text",
+      "publisher": "Wellcome Collection",
+      "url": "https://api.wellcomecollection.org/text/v1/b21303162",
+      "accessed": "2026-12-27",
+      "supports": "Body / The towel: purifying the air was the least necessary precaution"
+    },
+    {
+      "title": "Antiseptic Surgery: its principles, practice, history and results, by W. Watson Cheyne (1882), full text",
+      "publisher": "Wellcome Collection",
+      "url": "https://api.wellcomecollection.org/text/v1/b21303162",
+      "accessed": "2026-12-27",
+      "supports": "The towel: the surgeon who wiped his hands"
+    },
+    {
+      "title": "Antiseptic Surgery: its principles, practice, history and results, by W. Watson Cheyne (1882), full text",
+      "publisher": "Wellcome Collection",
+      "url": "https://api.wellcomecollection.org/text/v1/b21303162",
+      "accessed": "2026-12-27",
+      "supports": "The fog, picture: the figure in Cheyne’s book"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Ashamed: three years since the spray was given up"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body / Ashamed: Lister’s words in 1890"
+    },
+    {
+      "title": "The Collected Papers of Joseph, Baron Lister, vol. II",
+      "publisher": "Internet Archive (University of Toronto copy)",
+      "url": "https://archive.org/stream/collectedpaperso02listuoft/collectedpaperso02listuoft_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Ashamed: fresh air drawn in, microbes left alive"
+    },
+    {
+      "title": "Listerism, its Decline and its Persistence, by T. H. Pennington",
+      "publisher": "Medical History (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/03053A9C14913C75DBDF4441E0288213/S0025727300059470a.pdf/listerism_its_decline_and_its_persistence_the_introduction_of_aseptic_surgical_techniques_in_three_british_teaching_hospitals_189099.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Ashamed: useless for its purpose, but it kept hands clean by accident"
+    },
+    {
+      "title": "Joseph Lister and the story of antiseptic surgery",
+      "publisher": "Hektoen International",
+      "url": "https://hekint.org/2017/01/22/joseph-lister-and-the-story-of-antiseptic-surgery/",
+      "accessed": "2026-12-27",
+      "supports": "Ashamed: the meeting in Berlin, 1890"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000728.jpg",
+    "render": "original",
+    "description": "A carbolic steam spray made in London by Krohne & Sesemann: a small metal boiler with a wooden handle, a burner below, and a tube drawing carbolic acid up from a glass jar to the nozzle.",
+    "creator": "Krohne & Sesemann (maker); photograph, Wellcome Collection",
+    "source_page": "https://wellcomecollection.org/works/fqena3yd",
+    "file_url": "https://iiif.wellcomecollection.org/image/L0001799/full/1517,/0/default.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Carbolic spray, made in London by Krohne & Sesemann. Wellcome Collection, CC BY 4.0",
+    "accessed": "2026-12-27",
+    "modifications": "none",
+    "restrictions": "Attribution required if redistributed (CC BY 4.0)",
+    "sha256": "615260c7ad5a613869ba66017bfd0f98d03ce368e82fc4c7dd73deb30a74c623",
+    "width": 1517,
+    "height": 1241,
+    "bytes": 477489
+  },
+  "drawing": {
+    "file": "MD000728-drawing.svg",
+    "description": "A steam spray sends its mist up into the air. Below it, a towel hangs on a rail, dotted with germs the mist never touches. Labelled THE OTHER WAY IN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

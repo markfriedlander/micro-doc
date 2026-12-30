@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 108H186"/>
+    <circle cx="84" cy="50" r="9"/>
+    <path d="M76 57C62 61 50 73 45 90C43 98 41 104 40 108"/>
+    <path d="M83 60C82 70 80 80 77 89"/>
+    <path d="M40 108H92C99 108 99 98 92 97L62 95"/>
+    <path d="M78 64C84 76 92 80 102 75"/>
+    <g transform="translate(103 76) rotate(24)"><rect x="-3.200" y="-24" width="6.400" height="24" rx="3.200"/><path stroke-width="1" d="M0 -20V-4M3.200 -9L6 -14"/></g>
+    <g transform="translate(150 104)">
+      <ellipse cx="-7" cy="-1" rx="2.600" ry="2" fill="currentColor" stroke="none"/>
+      <ellipse cx="-2.500" cy="-1.200" rx="2" ry="1.500" fill="currentColor" stroke="none"/>
+      <ellipse cx="3" cy="-1.200" rx="3.800" ry="2.500" fill="currentColor" stroke="none"/>
+      <path stroke-width="0.800" d="M-9 -2.500L-12 -6M-8.200 -2.800L-10 -7M-4 0L-6 4M-2.500 0L-2.500 4M-1 0L1.500 4"/>
+    </g>
+    <path stroke-width="1" stroke-dasharray="1 4" d="M118 66C130 72 138 82 143 94"/>
+  </g>
+  <text x="101" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">EVERY LIVING BEING</text>
+</svg>

@@ -1,5 +1,6 @@
 {
   "id": "MD000010",
+  "format": 2,
   "subject": {
     "title": "Moby-Dick",
     "canon_ref": "canon.txt:403 Melville – Moby-Dick"
@@ -15,34 +16,161 @@
     "era": "CE"
   },
   "headline": "A book bigger than its chase",
-  "body": "Herman Melville’s *Moby-Dick* was a commercial failure in its first American edition. A Melville revival in the 1920s brought critical reassessment, and the book is now read as a classic roomy enough for both Ahab’s whale hunt and long philosophical digressions. The chase supplies the urgency. The detours supply the scale.",
+  "turn": "Its first readers never got the epilogue.",
+  "body": "Herman Melville’s *Moby-Dick* was a commercial failure in its first American edition. A Melville revival in the 1920s brought critical reassessment, and the book is now read as a classic roomy enough for both Ahab’s whale hunt and philosophical digressions. The chase supplies the urgency. The detours supply the scale.",
+  "story": [
+    {
+      "label": "The lost ending",
+      "text": "London, October 1851. Richard Bentley publishes the novel in three volumes as *The Whale*, weeks before New York gets it as *Moby-Dick*.\n\nThe epilogue, which explains how Ishmael is there to tell the story, is missing. An editor had cut other passages on purpose, but *Smithsonian* says this was probably an accident: Bentley misplaced it while moving other sections around."
+    },
+    {
+      "label": "The rule",
+      "text": "Critics noticed. *The Spectator* cited a rule that a novel should hold nothing “physically impossible for the writer to have known,” and said Melville “hardly steers clear” of it. A New York magazine reprinted the savage review.\n\nMelville discovered what had happened only when his copies of the London edition arrived, months later."
+    },
+    {
+      "label": "Something of both",
+      "text": "The lost page can’t explain everything. The American edition had the epilogue, and three years on, its first printing of 2,915 copies still hadn’t sold out.\n\nThe book itself was hard to place. Not a romance, said the London *Leader* in 1851, nor a treatise on whales, but “something of both: a strange, wild work.” That review meant it kindly."
+    }
+  ],
   "closing": "Give the book permission to wander.",
+  "related": [
+    {
+      "id": "MD000047",
+      "why": "A narrator back from a voyage tells of an obsessed man: Ahab, Kurtz"
+    },
+    {
+      "id": "MD000187",
+      "why": "American Renaissance: Melville and Emerson, a decade apart"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Mixed reviews for Moby-Dick (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/smart-news/discover-the-origins-and-early-criticism-of-herman-melvilles-great-american-novel-moby-dick-180985272/"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
     {
-      "title": "Moby-Dick, or The Plurality of the Whale",
+      "title": "Herman Melville’s Great American Novel, ‘Moby-Dick,’ Only Got Mixed Reviews When It First Hit Bookstores",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/discover-the-origins-and-early-criticism-of-herman-melvilles-great-american-novel-moby-dick-180985272/",
+      "accessed": "2026-12-27",
+      "supports": "The lost ending: London, October 18; New York, November 14"
+    },
+    {
+      "title": "Herman Melville’s Great American Novel, ‘Moby-Dick,’ Only Got Mixed Reviews When It First Hit Bookstores",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/discover-the-origins-and-early-criticism-of-herman-melvilles-great-american-novel-moby-dick-180985272/",
+      "accessed": "2026-12-27",
+      "supports": "The lost ending: probably misplaced, not censored"
+    },
+    {
+      "title": "Herman Melville’s Great American Novel, ‘Moby-Dick,’ Only Got Mixed Reviews When It First Hit Bookstores",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/discover-the-origins-and-early-criticism-of-herman-melvilles-great-american-novel-moby-dick-180985272/",
+      "accessed": "2026-12-27",
+      "supports": "The lost ending: three volumes"
+    },
+    {
+      "title": "Herman Melville’s Great American Novel, ‘Moby-Dick,’ Only Got Mixed Reviews When It First Hit Bookstores",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/discover-the-origins-and-early-criticism-of-herman-melvilles-great-american-novel-moby-dick-180985272/",
+      "accessed": "2026-12-27",
+      "supports": "Something of both: 2,915 copies"
+    },
+    {
+      "title": "Herman Melville’s Great American Novel, ‘Moby-Dick,’ Only Got Mixed Reviews When It First Hit Bookstores",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/discover-the-origins-and-early-criticism-of-herman-melvilles-great-american-novel-moby-dick-180985272/",
+      "accessed": "2026-12-27",
+      "supports": "Something of both: not sold out after three years"
+    },
+    {
+      "title": "Moby-Dick Side-by-Side: The American and British First Editions",
+      "publisher": "Melville Electronic Library",
+      "url": "https://melville.electroniclibrary.org/moby-dick-side-by-side",
+      "accessed": "2026-12-27",
+      "supports": "The lost ending: other passages cut"
+    },
+    {
+      "title": "Moby-Dick Side-by-Side: The American and British First Editions",
+      "publisher": "Melville Electronic Library",
+      "url": "https://melville.electroniclibrary.org/moby-dick-side-by-side",
+      "accessed": "2026-12-27",
+      "supports": "Turn and The rule: British reviewers lacked the epilogue and objected"
+    },
+    {
+      "title": "Moby-Dick: publishing history and contemporary reviews",
+      "publisher": "The Life and Works of Herman Melville (melville.org)",
+      "url": "https://www.melville.org/hmmoby.htm",
+      "accessed": "2026-12-27",
+      "supports": "The lost ending: what the epilogue explains; omitted from Bentley’s edition only"
+    },
+    {
+      "title": "Moby-Dick: publishing history and contemporary reviews",
+      "publisher": "The Life and Works of Herman Melville (melville.org)",
+      "url": "https://www.melville.org/hmmoby.htm",
+      "accessed": "2026-12-27",
+      "supports": "The rule: the Spectator’s rule"
+    },
+    {
+      "title": "Moby-Dick: publishing history and contemporary reviews",
+      "publisher": "The Life and Works of Herman Melville (melville.org)",
+      "url": "https://www.melville.org/hmmoby.htm",
+      "accessed": "2026-12-27",
+      "supports": "The rule: Melville “hardly steers clear”"
+    },
+    {
+      "title": "Moby-Dick: publishing history and contemporary reviews",
+      "publisher": "The Life and Works of Herman Melville (melville.org)",
+      "url": "https://www.melville.org/hmmoby.htm",
+      "accessed": "2026-12-27",
+      "supports": "Something of both: the London Leader, November 8, 1851"
+    },
+    {
+      "title": "Moby-Dick: publishing history and contemporary reviews",
+      "publisher": "The Life and Works of Herman Melville (melville.org)",
+      "url": "https://www.melville.org/hmmoby.htm",
+      "accessed": "2026-12-27",
+      "supports": "Something of both: the Leader was favourable"
+    },
+    {
+      "title": "October 18, 1851: Melville’s Moby-Dick is published in London as The Whale",
+      "publisher": "Library of America, Reader’s Almanac",
+      "url": "https://blog.loa.org/2010/10/october-18-1851-melvilles-moby-dick-is.html",
+      "accessed": "2026-12-27",
+      "supports": "The rule: reprinted in New York"
+    },
+    {
+      "title": "October 18, 1851: Melville’s Moby-Dick is published in London as The Whale",
+      "publisher": "Library of America, Reader’s Almanac",
+      "url": "https://blog.loa.org/2010/10/october-18-1851-melvilles-moby-dick-is.html",
+      "accessed": "2026-12-27",
+      "supports": "The rule: Melville learns of the omission months later"
+    },
+    {
+      "title": "Moby-Dick (exhibition), Internet Archive copy",
       "publisher": "Dartmouth Libraries",
-      "url": "https://www.library.dartmouth.edu/exhibits/moby-dick",
-      "accessed": "2026-11-30",
-      "supports": "The American first edition sold poorly",
-      "quote": "The first American edition, published with Melville’s final copy edits, was also a commercial failure."
+      "url": "https://web.archive.org/web/2024/https://www.library.dartmouth.edu/exhibits/moby-dick",
+      "accessed": "2026-12-27",
+      "supports": "Body: the first American edition failed commercially"
+    },
+    {
+      "title": "Moby-Dick (exhibition), Internet Archive copy",
+      "publisher": "Dartmouth Libraries",
+      "url": "https://web.archive.org/web/2024/https://www.library.dartmouth.edu/exhibits/moby-dick",
+      "accessed": "2026-12-27",
+      "supports": "Body: long philosophical digressions"
     },
     {
       "title": "NHPRC News, August 2024",
       "publisher": "National Archives",
       "url": "https://www.archives.gov/nhprc/newsletter/august2024",
-      "accessed": "2026-11-30",
-      "supports": "The critical revival came in the 1920s",
-      "quote": "A \"Melville Revival\" in the 1920s brought about a critical reassessment of his work."
-    },
-    {
-      "title": "Moby-Dick, or The Plurality of the Whale",
-      "publisher": "Dartmouth Libraries",
-      "url": "https://www.library.dartmouth.edu/exhibits/moby-dick",
-      "accessed": "2026-11-30",
-      "supports": "The novel includes philosophical digressions alongside the whale chase",
-      "quote": "the novel’s philosophical digressions"
+      "accessed": "2026-12-27",
+      "supports": "Body: the 1920s revival; now a classic"
     }
   ],
   "experience": [],
@@ -57,7 +185,6 @@
     "license": "Public domain (Wikimedia Commons)",
     "credit": "Herman Melville (author); Harper & Brothers (printer and publisher) — Title page of the first American edition of Moby-Dick, Harper & Brothers, 1851",
     "sha256": "749c3a8da0c3d0eead281c36f6e9cc7f50f10a1a418ae5966e8b930594be5251",
-    "notes": null,
     "accessed": "2026-11-30",
     "modifications": "Not recorded by writer (batch-0001); compare file with file_url if needed",
     "restrictions": null,
@@ -65,21 +192,15 @@
     "width": 840,
     "height": 1380
   },
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli",
-    "model": "GPT-6"
-  },
-  "status": "approved",
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-11-30",
-    "review": "content/reviews/MD000010.json",
-    "revision_notes": "Fact-check fix: revival brought critical reassessment (NHPRC wording)."
-  },
   "drawing": {
     "file": "MD000010-drawing.svg",
     "description": "A whaleboat and a whale's fluke on one horizon, joined by a dotted path that loops and wanders through big digressions before it arrives."
   },
-  "revision": 2
+  "revision": 4,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
 }

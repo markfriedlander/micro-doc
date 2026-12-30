@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 108h160"/>
+    <path d="M28 108V76c4-4 8-4 12 0v32M24 76h20M30 76l4-14 4 14M34 62v-6"/>
+    <path d="M28 84h12M28 96h12" stroke-width="1"/>
+    <path d="M44 108V88h48v20M50 88v-4M60 88v-4M70 88v-4M80 88v-4M88 88v-4" stroke-width="1.2"/>
+    <path d="M108 108V80h26v28h-26zM108 80l4-6h18l4 6M114 92h14" stroke-width="1.2"/>
+    <path d="M142 108V84h28v24h-28zM142 84l4-6h20l4 6M148 96h16" stroke-width="1.2"/>
+    <path d="M112 74l-6-12M150 78l-6-12" stroke-width="1" stroke-dasharray="1.5 2.5"/>
+    <path d="M100 52h14v10h-14zM104 52v10M140 56h14v10h-14zM144 56v10" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BOOKS IN CHESTS</text>
+</svg>

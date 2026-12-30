@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="46" y="30" width="22" height="26" rx="3"/><path transform="translate(57 43)" d="M-3.5 0a3.5 4 0 1 0 7 0a3.5 4 0 1 0-7 0M1 1.5l3 3.5" stroke-width="1.2"/>
+    <rect x="74" y="30" width="22" height="26" rx="3"/><path transform="translate(85 43)" d="M-4.5-4l2.2 8L0-2l2.3 6L4.5-4" stroke-width="1.2"/>
+    <rect x="102" y="30" width="22" height="26" rx="3"/><path transform="translate(113 43)" d="M3-4h-6v8h6M-3 0h5" stroke-width="1.2"/>
+    <rect x="130" y="30" width="22" height="26" rx="3"/><path transform="translate(141 43)" d="M-3 4v-8h3.2a2.3 2.3 0 0 1 0 4.6H-3M0 .6L3 4" stroke-width="1.2"/>
+    <rect x="60" y="64" width="22" height="26" rx="3"/><path transform="translate(71 77)" d="M-3.5 4L0-4l3.5 8M-2.2 1.2h4.4" stroke-width="1.2"/>
+    <rect x="88" y="64" width="22" height="26" rx="3"/><path transform="translate(99 77)" d="M3-2.8C1.5-4.6-3-4.4-3-2S3-.2 3 2-1.8 4.6-3.2 2.6" stroke-width="1.2"/>
+    <rect x="116" y="64" width="22" height="26" rx="3"/><path transform="translate(127 77)" d="M-3-4v8h1.8a4 4 0 0 0 0-8Z" stroke-width="1.2"/>
+    <path d="M46 25H124Q127 25 127 28V57Q127 60 124 60H88Q85 60 85 63V91Q85 94 82 94H60Q56 94 56 90V63Q56 60 53 60H45Q42 60 42 57V28Q42 25 46 25Z" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="57" cy="43" r="21" stroke-width="1"/>
+  </g>
+  <text x="100" y="122" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">ONE TAP</text>
+</svg>

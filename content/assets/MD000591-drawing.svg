@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112h172M14 112V26h172v86"/>
+    <circle cx="32" cy="69" r="5"/>
+    <path d="M32 74v20M32 94l-5 18M32 94l5 18M32 80l9-5M32 80l-6 8"/>
+    <path d="M47 75V112M41 112h12"/><rect x="44" y="66" width="6" height="9" rx="3"/>
+    <path d="M96 75V112M90 112h12"/><rect x="93" y="66" width="6" height="9" rx="3"/>
+    <path d="M172 75V112M166 112h12"/><rect x="169" y="66" width="6" height="9" rx="3"/>
+    <path d="M56 62q5 8 0 16"/>
+    <path d="M66 56q8 14 0 28M77 50q11 20 0 40" stroke-width="1.2"/>
+    <path d="M112 44q14 26 0 52M128 40q16 30 0 60M144 36q18 34 0 68" stroke-width="1" stroke-dasharray="2 4"/>
+    <path d="M88 60V48M104 60V48M88 48l9-7"/>
+    <path d="M164 60V48M180 60V48M164 48h16"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THREE MICROPHONES</text>
+</svg>

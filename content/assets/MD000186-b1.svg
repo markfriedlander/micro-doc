@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 104h140M44 104v14M156 104v14"/>
+    <circle cx="74" cy="89" r="15"/>
+    <path d="M59 89q15 7 30 0" stroke-width="1"/>
+    <path d="M112 80h24v24h-24zM112 80l7-7h24l-7 7M143 73v24l-7 7"/>
+    <path d="M80 26q20-16 40 0q-20 16-40 0z"/>
+    <circle cx="100" cy="26" r="6"/>
+    <path d="M94 42L80 66M106 42L122 64" stroke-dasharray="2 5"/>
+  </g>
+  <circle cx="100" cy="26" r="2.2" fill="currentColor"/>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="8" letter-spacing="2">WHICH IS WHICH?</text>
+</svg>

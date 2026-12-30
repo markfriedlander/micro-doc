@@ -1,0 +1,208 @@
+{
+  "id": "MD000439",
+  "format": 2,
+  "subject": {
+    "title": "Miguel de Cervantes – Don Quixote",
+    "canon_ref": "canon.txt:134"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1605–15",
+    "kind": "published",
+    "start": 1605,
+    "end": 1615,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Don Quixote overhears strangers discussing a fake sequel.",
+  "turn": "It’s a fake sequel. So he changes his route to prove it wrong.",
+  "body": "*Don Quixote*, Miguel de Cervantes’s novel in two parts (1605 and 1615), began as a parody of chivalric romances: an aging gentleman, his head turned by reading them, rides out as a knight. Its success brought a spurious sequel in 1614, and Cervantes answered it inside his own Part Two.",
+  "story": [
+    {
+      "label": "In print",
+      "text": "Early in Part Two comes news. Sancho has heard that their adventures are in a book. Don Quixote can hardly believe it: the blood of his enemies is not yet dry on his sword, and already his deeds are in print.\n\nThe bachelor Samson Carrasco confirms it. More than twelve thousand copies are in print, he says. Don Quixote now has readers, and he will meet them."
+    },
+    {
+      "label": "The impostor",
+      "text": "At an inn, through a thin partition, Don Quixote hears two gentlemen about to read a “Second Part” of his history, by one Avellaneda. They show him the book. He finds Sancho’s wife misnamed. And the book, they tell him, has the knight tilting at the ring in Saragossa.\n\n“For that very reason,” he declares, “I will not set foot in Saragossa.” So he will expose the writer’s lie.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000439-b2.jpg",
+        "description": "Title page of Avellaneda’s spurious Second Part, Tarragona, 1614: “Segundo tomo del ingenioso hidalgo Don Quixote de la Mancha … compuesto por el Licenciado Alonso Fernandez de Avellaneda,” with a woodcut of a knight with a lance (Austrian National Library copy, digitized by Google Books).",
+        "creator": "Alonso Fernández de Avellaneda (pseudonym); printed by Felipe Roberto, Tarragona",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Segundo_Tomo_del_Ingenioso_Hidalgo_Don_Quixote_de_la_Mancha_que_contiene_su_tercera_salida_y_es_la_quinta_parte_de_sus_auenturas.pdf",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Segundo_Tomo_del_Ingenioso_Hidalgo_Don_Quixote_de_la_Mancha_que_contiene_su_tercera_salida_y_es_la_quinta_parte_de_sus_auenturas.pdf/page7-960px-Segundo_Tomo_del_Ingenioso_Hidalgo_Don_Quixote_de_la_Mancha_que_contiene_su_tercera_salida_y_es_la_quinta_parte_de_sus_auenturas.pdf.jpg",
+        "license": "Public domain (1614), via Wikimedia Commons",
+        "credit": "Austrian National Library copy via Google Books (public domain), Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "page 7 of the scanned PDF, as rendered by Wikimedia at 960 px wide; no crop",
+        "restrictions": null,
+        "sha256": "84af4111b38e09dca474f81c51ff276a1df145ecfaf66e35299af55606602a63",
+        "width": 960,
+        "height": 1459,
+        "bytes": 298100
+      }
+    },
+    {
+      "label": "On the record",
+      "text": "Later, at another inn, a traveller gives his name: Don Álvaro Tarfe. Don Quixote remembers it from the impostor’s book, and the man agrees he is that same Don Álvaro.\n\nSo Don Quixote has the local alcalde take a formal declaration: Don Álvaro does not know this Don Quixote, who is not the one in Avellaneda’s book. Knight and squire are delighted, the narrator adds, as if it mattered."
+    }
+  ],
+  "closing": "Start with: Part Two, chapter 59, where Don Quixote first meets his counterfeit.",
+  "related": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Don Quixote, translated by John Ormsby (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Don Quixote (Encyclopaedia Britannica, archived copy)",
+      "publisher": "Encyclopaedia Britannica, via the Internet Archive",
+      "url": "https://web.archive.org/web/2025/https://www.britannica.com/topic/Don-Quixote-novel",
+      "accessed": "2026-12-19",
+      "supports": "Body: a novel in two parts, 1605 and 1615, by Miguel de Cervantes"
+    },
+    {
+      "title": "Don Quixote (Encyclopaedia Britannica, archived copy)",
+      "publisher": "Encyclopaedia Britannica, via the Internet Archive",
+      "url": "https://web.archive.org/web/2025/https://www.britannica.com/topic/Don-Quixote-novel",
+      "accessed": "2026-12-19",
+      "supports": "Body: a parody of chivalric romances; an aging knight bemused by reading them"
+    },
+    {
+      "title": "Don Quixote (Encyclopaedia Britannica, archived copy)",
+      "publisher": "Encyclopaedia Britannica, via the Internet Archive",
+      "url": "https://web.archive.org/web/2025/https://www.britannica.com/topic/Don-Quixote-novel",
+      "accessed": "2026-12-19",
+      "supports": "Body and turn: a spurious sequel in 1614 by “Avellaneda”, which Cervantes addressed in his Part Two"
+    },
+    {
+      "title": "Cervantes and Avellaneda, the mysterious author of the sequel to Don Quixote",
+      "publisher": "Alfonso Martín Jiménez, Universidad de Valladolid (author’s university blog)",
+      "url": "https://alfonsomartinjimenez.blogs.uva.es/publicaciones-en-internet/article-cervantes-and-avellaneda-the-mysterious-author-of-the-sequel-to-don-quixote/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the 1614 sequel was signed with a false name, and its prologue attacked Cervantes"
+    },
+    {
+      "title": "Don Quixote (Encyclopaedia Britannica, archived copy)",
+      "publisher": "Encyclopaedia Britannica, via the Internet Archive",
+      "url": "https://web.archive.org/web/2025/https://www.britannica.com/topic/Don-Quixote-novel",
+      "accessed": "2026-12-19",
+      "supports": "Meaning and In print: widely and immediately translated; a prototype of the modern novel"
+    },
+    {
+      "title": "Don Quixote (Encyclopaedia Britannica, archived copy)",
+      "publisher": "Encyclopaedia Britannica, via the Internet Archive",
+      "url": "https://web.archive.org/web/2025/https://www.britannica.com/topic/Don-Quixote-novel",
+      "accessed": "2026-12-22",
+      "supports": "Meaning: a prototype of the modern novel partly for its many differing voices"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-22",
+      "supports": "In print: early in Part Two (chapter 2), Sancho brings word that the history is in books"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-19",
+      "supports": "In print: he waits to hear how he had been put into a book; the blood not yet dry on his sword"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-19",
+      "supports": "In print: Samson Carrasco says more than twelve thousand volumes are in print"
+    },
+    {
+      "title": "Cervantes and Avellaneda, the mysterious author of the sequel to Don Quixote",
+      "publisher": "Alfonso Martín Jiménez, Universidad de Valladolid (author’s university blog)",
+      "url": "https://alfonsomartinjimenez.blogs.uva.es/publicaciones-en-internet/article-cervantes-and-avellaneda-the-mysterious-author-of-the-sequel-to-don-quixote/",
+      "accessed": "2026-12-19",
+      "supports": "The impostor and closing: Cervantes first mentions Avellaneda’s book in chapter 59 of Part Two, where Don Quixote meets a man holding it"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The impostor: through a thin partition he overhears two men propose reading another chapter of the Second Part"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-19",
+      "supports": "The impostor: the book gets Sancho’s wife’s name wrong"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Turn and The impostor: the new history has him tilting at the ring in Saragossa; so he will not set foot there, to expose the writer’s lie"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-19",
+      "supports": "On the record: Don Álvaro Tarfe, who appears in the Second Part, says he is the same"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-19",
+      "supports": "On the record: the declaration before the alcalde that he did not know this Don Quixote, who was not the one in Avellaneda’s book"
+    },
+    {
+      "title": "Don Quixote, by Miguel de Cervantes Saavedra, translated by John Ormsby",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/996/pg996-images.html",
+      "accessed": "2026-12-19",
+      "supports": "On the record: knight and squire delighted, as if it mattered"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000439.jpg",
+    "render": "original",
+    "description": "Don Quixote in his chair among his books, sword raised, surrounded by the knights, monsters and ladies of the romances he has read: the first of Gustave Doré’s illustrations for the novel (1863), engraved by Héliodore Pisan.",
+    "creator": "Gustave Doré (design), engraved by Héliodore Pisan",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Don_Quixote_1.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Don_Quixote_1.jpg",
+    "license": "Public domain (1863), via Wikimedia Commons",
+    "credit": "Gustave Doré, 1863 (public domain), via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "none; the file is 959 × 1210 px, kept at that size",
+    "restrictions": null,
+    "sha256": "e7dbb208b28b6f661ac6cadfd02c11092955e4b55bd450df4ad8a3da7bed5633",
+    "width": 959,
+    "height": 1210,
+    "bytes": 420250
+  },
+  "drawing": {
+    "file": "MD000439-drawing.svg",
+    "description": "Two open books side by side, each with the same little knight and lance on its page; the second book and its knight are dashed, a copy."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "meaning": "*Don Quixote* is considered a prototype of the modern novel, Britannica notes, partly for its many differing voices. Part Two can feel modern for another reason: its hero knows he is in a book and defends his own truth against a counterfeit.",
+  "revision": 2
+}

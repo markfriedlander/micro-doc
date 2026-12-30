@@ -1,0 +1,377 @@
+{
+  "id": "MD000729",
+  "subject": {
+    "title": "Protestant Reformation (Christianity)",
+    "canon_ref": "canon.txt:1180"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": {
+    "display": "1520s",
+    "kind": "era",
+    "start": 1521,
+    "end": 1529,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In Zurich, the Reformation began with sausages.",
+  "turn": "If only Scripture decides, who decides what Scripture says?",
+  "body": "The Protestant Reformation set the Bible above popes and councils. Martin Luther told an emperor so in 1521. The next year, men in Zurich ate sausages in Lent, since Scripture didn’t forbid it. By 1529 the reformers were split over what four words of Scripture meant.",
+  "story": [
+    {
+      "label": "One monk",
+      "text": "Worms, 1521. Will Luther take back his books? He trusts neither popes nor councils alone, he says; they have often erred. Unless Scripture or reason proves him wrong, he won’t. “My conscience is captive to the Word of God.”\n\nThe next morning Emperor Charles V replies. It is certain, he says, that a single monk is wrong when he opposes what all Christendom has held for over a thousand years."
+    },
+    {
+      "label": "Two sausages",
+      "text": "Zurich, March 9, 1522, the first Sunday of Lent. Meat is forbidden. In Christoph Froschauer’s print shop, a dozen men share two smoked sausages, cut small. The priest Huldrych Zwingli is there. He eats none.\n\nTwo weeks later he defends them from the pulpit. The Bible, he argues, makes no such rule. Fast if you wish, “but leave Christians a free choice.” A year on, Zurich drops the fasts."
+    },
+    {
+      "label": "The river",
+      "text": "Felix Manz had worked with Zwingli on a new Bible translation. He took the rule further: finding no infant baptism in the Bible, he baptised adults. Zwingli and the city government opposed him.\n\nOn January 5, 1527, Zurich drowned Manz in the river Limmat. His teaching, the sentence said, harmed “the unified usage of all Christendom” and led to sedition. The first charge sounds like the emperor’s answer to Luther.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000729-b3.jpg",
+        "description": "The drowning of Felix Manz, drawn in 1605–06 for a copy of Heinrich Bullinger’s Reformation chronicle. Crowds line both banks of the Limmat. In midstream, a boat with several men aboard lies beside a small hut on stilts.",
+        "creator": "Heinrich Thomann (also spelled Thommann)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ertraenkung_felix_manz.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ertraenkung_felix_manz.jpg",
+        "license": "Public domain",
+        "credit": "Heinrich Thomann, the drowning of Felix Manz (1605–06), from a copy of Bullinger’s Reformation chronicle, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "none",
+        "restrictions": null,
+        "sha256": "d3a5241f9f48990ac2d7e9b8fe38e6555e37ccadca6256830b8062b546581270",
+        "width": 940,
+        "height": 595,
+        "bytes": 144627
+      }
+    },
+    {
+      "label": "The protest",
+      "text": "Speyer, April 1529. The empire’s assembly votes to stop the new movement spreading. Five princes and fourteen cities protest. On the soul’s salvation, they say, “each stands for himself and must give account before God.”\n\nAnd Scripture? In all that Christians need to know, it is “clear and bright enough to illumine all darkness.” From this comes the name their opponents gave them: Protestants."
+    },
+    {
+      "label": "The chalk",
+      "text": "Marburg, that October. Luther and Zwingli meet over four words: “This is my body.” Luther says Christ’s body is truly in the bread. Zwingli says the bread is a symbol.\n\nLuther chalks the words on the table and covers them with a velvet cloth. He won’t be moved from them. They sign fifteen articles. They agree on baptising infants. The last one admits that they can’t agree about the bread."
+    }
+  ],
+  "meaning": "The reformers took the last word from popes and councils and gave it to a book. One way to see what followed: a book can’t say which of its readers is right. Somebody still had to, or nobody did.",
+  "closing": "Whom do you trust to tell you what a text really means?",
+  "related": [
+    {
+      "id": "MD000451",
+      "why": "Four years before Worms: Luther’s theses, a letter to an archbishop, and a door."
+    },
+    {
+      "id": "MD000348",
+      "why": "The older way to settle what Christians believe: call a council."
+    },
+    {
+      "id": "MD000016",
+      "why": "The press: Zwingli’s sermon on the sausages was soon printed by the man who served them."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How a couple of sausages triggered the Swiss Reformation (swissinfo.ch)",
+      "url": "https://www.swissinfo.ch/eng/culture/fasting-and-furious_how-a-couple-of-sausages-triggered-the-swiss-reformation/43049172"
+    },
+    {
+      "kind": "read",
+      "title": "Luther and the emperor at Worms, in their own words (GHDI)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521"
+    },
+    {
+      "kind": "read",
+      "title": "The argument at Marburg, as it was reported (University of Washington)",
+      "url": "https://courses.washington.edu/hsteu402/Marburg%20Debate.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "How a couple of sausages triggered the Swiss Reformation",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/culture/fasting-and-furious_how-a-couple-of-sausages-triggered-the-swiss-reformation/43049172",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the Reformation in Switzerland began with sausages"
+    },
+    {
+      "title": "How a couple of sausages triggered the Swiss Reformation",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/culture/fasting-and-furious_how-a-couple-of-sausages-triggered-the-swiss-reformation/43049172",
+      "accessed": "2026-12-27",
+      "supports": "Two sausages: March 9, 1522, the first Sunday of Lent, a printer’s workshop"
+    },
+    {
+      "title": "How a couple of sausages triggered the Swiss Reformation",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/culture/fasting-and-furious_how-a-couple-of-sausages-triggered-the-swiss-reformation/43049172",
+      "accessed": "2026-12-27",
+      "supports": "Two sausages: about a dozen men, Froschauer’s shop"
+    },
+    {
+      "title": "How a couple of sausages triggered the Swiss Reformation",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/culture/fasting-and-furious_how-a-couple-of-sausages-triggered-the-swiss-reformation/43049172",
+      "accessed": "2026-12-27",
+      "supports": "Two sausages: meat in Lent was forbidden"
+    },
+    {
+      "title": "How a couple of sausages triggered the Swiss Reformation",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/culture/fasting-and-furious_how-a-couple-of-sausages-triggered-the-swiss-reformation/43049172",
+      "accessed": "2026-12-27",
+      "supports": "Two sausages: two smoked sausages cut small; Zwingli eats nothing"
+    },
+    {
+      "title": "How a couple of sausages triggered the Swiss Reformation",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/culture/fasting-and-furious_how-a-couple-of-sausages-triggered-the-swiss-reformation/43049172",
+      "accessed": "2026-12-27",
+      "supports": "Body / Two sausages: two weeks later he preaches that the Bible has no dietary rules"
+    },
+    {
+      "title": "How a couple of sausages triggered the Swiss Reformation",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/culture/fasting-and-furious_how-a-couple-of-sausages-triggered-the-swiss-reformation/43049172",
+      "accessed": "2026-12-27",
+      "supports": "Two sausages: a year later the fasts are abolished"
+    },
+    {
+      "title": "The Affair of the Sausages and Religious Freedom",
+      "publisher": "University of Chicago Divinity School",
+      "url": "https://divinity.uchicago.edu/sightings/articles/affair-sausages-and-religious-freedom",
+      "accessed": "2026-12-27",
+      "supports": "Two sausages: Zwingli defends them from the pulpit"
+    },
+    {
+      "title": "The Affair of the Sausages and Religious Freedom",
+      "publisher": "University of Chicago Divinity School",
+      "url": "https://divinity.uchicago.edu/sightings/articles/affair-sausages-and-religious-freedom",
+      "accessed": "2026-12-27",
+      "supports": "Two sausages: Zwingli’s words"
+    },
+    {
+      "title": "The Affair of the Sausages and Religious Freedom",
+      "publisher": "University of Chicago Divinity School",
+      "url": "https://divinity.uchicago.edu/sightings/articles/affair-sausages-and-religious-freedom",
+      "accessed": "2026-12-27",
+      "supports": "Body / Two sausages: the reasoning: Lenten fasts are not prescribed in the Bible"
+    },
+    {
+      "title": "Luther and Emperor Charles V at the Diet of Worms (1521)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521",
+      "accessed": "2026-12-27",
+      "supports": "Body / One monk: neither popes nor councils alone; conscience captive to the Word of God"
+    },
+    {
+      "title": "Luther and Emperor Charles V at the Diet of Worms (1521)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521",
+      "accessed": "2026-12-27",
+      "supports": "One monk: conscience captive; he will not recant"
+    },
+    {
+      "title": "Luther and Emperor Charles V at the Diet of Worms (1521)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521",
+      "accessed": "2026-12-27",
+      "supports": "One monk: the emperor answers the next morning"
+    },
+    {
+      "title": "Luther and Emperor Charles V at the Diet of Worms (1521)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521",
+      "accessed": "2026-12-27",
+      "supports": "One monk / The river: the emperor’s argument"
+    },
+    {
+      "title": "Luther and Emperor Charles V at the Diet of Worms (1521)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521",
+      "accessed": "2026-12-27",
+      "supports": "Body: what the exchange was about"
+    },
+    {
+      "title": "The Anabaptist Felix Manz meets a terrible end",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/business/the-reformation-eats-its-young_the-anabaptist-felix-manz-meets-a-terrible-end/43485650",
+      "accessed": "2026-12-27",
+      "supports": "The river: Manz had worked with Zwingli on a Bible translation"
+    },
+    {
+      "title": "The Anabaptist Felix Manz meets a terrible end",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/business/the-reformation-eats-its-young_the-anabaptist-felix-manz-meets-a-terrible-end/43485650",
+      "accessed": "2026-12-27",
+      "supports": "The river: Scripture as the only guide; no infant baptism in the Bible"
+    },
+    {
+      "title": "The Anabaptist Felix Manz meets a terrible end",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/business/the-reformation-eats-its-young_the-anabaptist-felix-manz-meets-a-terrible-end/43485650",
+      "accessed": "2026-12-27",
+      "supports": "The river: baptism for those who can profess their faith; Zwingli and the government against"
+    },
+    {
+      "title": "The Anabaptist Felix Manz meets a terrible end",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/business/the-reformation-eats-its-young_the-anabaptist-felix-manz-meets-a-terrible-end/43485650",
+      "accessed": "2026-12-27",
+      "supports": "The river: he baptised adults"
+    },
+    {
+      "title": "The Anabaptist Felix Manz meets a terrible end",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/business/the-reformation-eats-its-young_the-anabaptist-felix-manz-meets-a-terrible-end/43485650",
+      "accessed": "2026-12-27",
+      "supports": "The river: drowned in the Limmat, January 5, 1527"
+    },
+    {
+      "title": "Manz, Felix (ca. 1498-1527)",
+      "publisher": "Global Anabaptist Mennonite Encyclopedia Online (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://gameo.org/index.php?title=Manz,_Felix_(ca._1498-1527)",
+      "accessed": "2026-12-27",
+      "supports": "The river: the words of the sentence"
+    },
+    {
+      "title": "The Anabaptist Felix Manz meets a terrible end",
+      "publisher": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/business/the-reformation-eats-its-young_the-anabaptist-felix-manz-meets-a-terrible-end/43485650",
+      "accessed": "2026-12-27",
+      "supports": "The river, picture: the drawing in the Bullinger chronicle copy, 1605"
+    },
+    {
+      "title": "Schlaglicht 1529: die „Protestation“, by Axel Gotthard",
+      "publisher": "Bundeszentrale für politische Bildung (Germany)",
+      "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/reformation/235571/schlaglicht-1529-die-protestation/",
+      "accessed": "2026-12-27",
+      "supports": "The protest: the majority resolution of 1529 aimed to stop the movement expanding"
+    },
+    {
+      "title": "The Augsburg Confession: Historical Introduction, by J. M. Reu",
+      "publisher": "Project Wittenberg",
+      "url": "https://projectwittenberg.org/etext/reu/ac/origin-1.asc",
+      "accessed": "2026-12-27",
+      "supports": "The protest: five princes signed on April 20"
+    },
+    {
+      "title": "The Augsburg Confession: Historical Introduction, by J. M. Reu",
+      "publisher": "Project Wittenberg",
+      "url": "https://projectwittenberg.org/etext/reu/ac/origin-1.asc",
+      "accessed": "2026-12-27",
+      "supports": "The protest: fourteen cities joined"
+    },
+    {
+      "title": "The Augsburg Confession: Historical Introduction, by J. M. Reu",
+      "publisher": "Project Wittenberg",
+      "url": "https://projectwittenberg.org/etext/reu/ac/origin-1.asc",
+      "accessed": "2026-12-27",
+      "supports": "The protest: each must answer to God for himself"
+    },
+    {
+      "title": "The Augsburg Confession: Historical Introduction, by J. M. Reu",
+      "publisher": "Project Wittenberg",
+      "url": "https://projectwittenberg.org/etext/reu/ac/origin-1.asc",
+      "accessed": "2026-12-27",
+      "supports": "The protest: Scripture is clear enough"
+    },
+    {
+      "title": "Schlaglicht 1529: die „Protestation“, by Axel Gotthard",
+      "publisher": "Bundeszentrale für politische Bildung (Germany)",
+      "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/reformation/235571/schlaglicht-1529-die-protestation/",
+      "accessed": "2026-12-27",
+      "supports": "The protest: the name began as their opponents’ polemical label"
+    },
+    {
+      "title": "Turning Point: Luther’s Lost Opportunity",
+      "publisher": "Christian History (Christianity Today)",
+      "url": "https://www.christianitytoday.com/history/issues/issue-81/turning-point-luthers-lost-opportunity.html",
+      "accessed": "2026-12-27",
+      "supports": "The chalk: Marburg, October 1529"
+    },
+    {
+      "title": "Turning Point: Luther’s Lost Opportunity",
+      "publisher": "Christian History (Christianity Today)",
+      "url": "https://www.christianitytoday.com/history/issues/issue-81/turning-point-luthers-lost-opportunity.html",
+      "accessed": "2026-12-27",
+      "supports": "The chalk: the two readings"
+    },
+    {
+      "title": "Turning Point: Luther’s Lost Opportunity",
+      "publisher": "Christian History (Christianity Today)",
+      "url": "https://www.christianitytoday.com/history/issues/issue-81/turning-point-luthers-lost-opportunity.html",
+      "accessed": "2026-12-27",
+      "supports": "The chalk: Luther’s reading"
+    },
+    {
+      "title": "The Marburg Colloquy, 1529 (from the reports of the debate)",
+      "publisher": "University of Washington, Department of History",
+      "url": "https://courses.washington.edu/hsteu402/Marburg%20Debate.htm",
+      "accessed": "2026-12-27",
+      "supports": "The chalk: the words in chalk under a velvet cloth"
+    },
+    {
+      "title": "The Marburg Colloquy—The Marburg Articles (1529)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-marburg-colloquy-the-marburg-articles-1529",
+      "accessed": "2026-12-27",
+      "supports": "The chalk: fifteen articles; they could not agree on the bread and wine"
+    },
+    {
+      "title": "The Marburg Colloquy—The Marburg Articles (1529)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-marburg-colloquy-the-marburg-articles-1529",
+      "accessed": "2026-12-27",
+      "supports": "The chalk: they did agree that infant baptism is correct"
+    },
+    {
+      "title": "The Marburg Colloquy—The Marburg Articles (1529)",
+      "publisher": "German History in Documents and Images (German Historical Institute)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-marburg-colloquy-the-marburg-articles-1529",
+      "accessed": "2026-12-27",
+      "supports": "Body: the movement split"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000729.jpg",
+    "render": "original",
+    "description": "“The light is set upon the candlestick,” a Dutch print of about 1640–84. Reformers from different lands and centuries, Luther and Zwingli among them, share one table and one candle, set on a book marked as the Gospel. A cardinal, a devil, the pope and a monk try in vain to blow it out.",
+    "creator": "Anonymous; published by Hugo Allart, Amsterdam",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Het_licht_is_op_de_kandelaar_gestelt_RP-P-OB-78.422.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Het_licht_is_op_de_kandelaar_gestelt_RP-P-OB-78.422.jpg",
+    "license": "Public domain",
+    "credit": "Het licht is op de kandelaar gestelt, anonymous, 1640–84. Rijksmuseum, Amsterdam (RP-P-OB-78.422), via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px with sips; no crop",
+    "restrictions": null,
+    "sha256": "756e1640459a67acb350ec25c91725595a87d2e656aee20821f1b67b3b783aaf",
+    "width": 2000,
+    "height": 1588,
+    "bytes": 1519109
+  },
+  "drawing": {
+    "file": "MD000729-drawing.svg",
+    "description": "An open book. A single line rises from its spine, forks, and forks again. Labelled ONE BOOK. A schematic picture of the problem, not a family tree of churches."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

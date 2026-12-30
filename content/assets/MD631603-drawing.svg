@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="58" r="46"/>
+    <circle cx="100" cy="58" r="20" stroke-width="1"/>
+    <path d="M100.0 38.0L100.0 12.0" stroke-width="1"/>
+    <circle cx="108.5" cy="23.6" r="2.2"/>
+    <path d="M105.0 30.1a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M110.0 40.7L123.0 18.2" stroke-width="1"/>
+    <circle cx="123.3" cy="32.2" r="2.2"/>
+    <path d="M119.8 38.7a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M117.3 48.0L139.8 35.0" stroke-width="1"/>
+    <circle cx="131.9" cy="47.0" r="2.2"/>
+    <path d="M128.4 53.5a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M120.0 58.0L146.0 58.0" stroke-width="1"/>
+    <circle cx="131.9" cy="64.0" r="2.2"/>
+    <path d="M128.4 70.5a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M117.3 68.0L139.8 81.0" stroke-width="1"/>
+    <circle cx="123.3" cy="78.8" r="2.2"/>
+    <path d="M119.8 85.3a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M110.0 75.3L123.0 97.8" stroke-width="1"/>
+    <circle cx="108.5" cy="87.4" r="2.2"/>
+    <path d="M105.0 93.9a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M100.0 78.0L100.0 104.0" stroke-width="1"/>
+    <circle cx="91.5" cy="87.4" r="2.2"/>
+    <path d="M88.0 93.9a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M90.0 75.3L77.0 97.8" stroke-width="1"/>
+    <circle cx="76.7" cy="78.8" r="2.2"/>
+    <path d="M73.2 85.3a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M82.7 68.0L60.2 81.0" stroke-width="1"/>
+    <circle cx="68.1" cy="64.0" r="2.2"/>
+    <path d="M64.6 70.5a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M80.0 58.0L54.0 58.0" stroke-width="1"/>
+    <circle cx="68.1" cy="47.0" r="2.2"/>
+    <path d="M64.6 53.5a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M82.7 48.0L60.2 35.0" stroke-width="1"/>
+    <circle cx="76.7" cy="32.2" r="2.2"/>
+    <path d="M73.2 38.7a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <path d="M90.0 40.7L77.0 18.2" stroke-width="1"/>
+    <circle cx="91.5" cy="23.6" r="2.2"/>
+    <path d="M88.0 30.1a3.5 3.5 0 0 1 7 0" stroke-width="1.2"/>
+    <rect x="88" y="52" width="24" height="12" rx="1" stroke-width="1"/>
+    <path d="M94 52v12M100 52v12M106 52v12" stroke-width="1"/>
+    <path d="M94 52v7M100 52v7M106 52v7" stroke-width="2.4"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWELVE SIGNS</text>
+</svg>

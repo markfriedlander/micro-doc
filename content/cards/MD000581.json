@@ -1,0 +1,271 @@
+{
+  "id": "MD000581",
+  "subject": {
+    "title": "Ludwig Wittgenstein — Tractatus Logico-Philosophicus",
+    "canon_ref": "canon.txt:1130 Ludwig Wittgenstein — Tractatus Logico-Philosophicus"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1921",
+    "kind": "published",
+    "start": 1921,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Wittgenstein said his book had an unwritten part.",
+  "turn": "Why would he call the missing part the important one?",
+  "body": "Ludwig Wittgenstein drafted the *Tractatus Logico-Philosophicus* during the First World War. It argues that language makes sense by picturing facts. Ethics pictures none, so it can’t be put into words. Yet the point of the book, he told a publisher, was ethical.",
+  "story": [
+    {
+      "label": "The model",
+      "text": "The idea is said to have come from a courtroom, where a traffic accident was shown with a model: vehicles here, people there.\n\nYou can grasp what such a model claims before you know whether it’s true. Each piece stands for something, and their arrangement says how things stood. A sentence, Wittgenstein decided, works the same way. “The proposition is a picture of reality.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000581-b1.svg",
+        "description": "On a small table, a toy car, a figure and a signpost; beside it, the same three at full size in a street. Dotted lines join each piece to what it stands for. Labelled EACH PART FOR A PART."
+      }
+    },
+    {
+      "label": "What can be said",
+      "text": "So a sentence has sense if it pictures a way things could be. “It is raining” does: it matches the world or it doesn’t. “It is raining or it is not raining” pictures no particular weather at all.\n\nNow try “Cruelty is wrong.” What arrangement of things does that picture? In the world, he writes, everything “happens as it does happen. In it there is no value.”"
+    },
+    {
+      "label": "The unwritten part",
+      "text": "It sounds as if he is throwing ethics out. But for him these were the important problems.\n\nHoping the editor Ludwig von Ficker would publish the book, he explained that it had two parts: “of the one which is here, and of everything which I have not written. And precisely this second part is the important one.” The book marks off the ethical from the inside, by silence."
+    },
+    {
+      "label": "The ladder",
+      "text": "There is a catch. The book’s own sentences don’t picture facts either. He says so himself: whoever understands him sees they are “senseless,” and must “throw away the ladder, after he has climbed up on it.” Then the last line: “Whereof one cannot speak, thereof one must be silent.”\n\nBertrand Russell, introducing the book, noticed that Wittgenstein “manages to say a good deal about what cannot be said.”"
+    },
+    {
+      "label": "Coming back",
+      "text": "Believing he had solved philosophy’s problems, Wittgenstein went to teach elementary school in rural Austria.\n\nIn 1929 he returned to Cambridge. By 1931 he was calling his early work “dogmatic.” Later his attention moved from logic to ordinary language, and what people do with it. Often, he wrote, “the meaning of a word is its use in the language.”"
+    }
+  ],
+  "closing": "What matters to you that no sentence could picture?",
+  "related": [
+    {
+      "id": "MD000317",
+      "why": "The Tao Te Ching also finds the use of a thing in the part that isn’t there"
+    },
+    {
+      "id": "MD0004",
+      "why": "Another climb: Plato’s prisoner, too, must leave the shadows on the wall behind"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Ludwig Wittgenstein",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "accessed": "2026-12-21",
+      "supports": "Date: published in German in 1921, in English in 1922"
+    },
+    {
+      "title": "Ludwig Wittgenstein",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "accessed": "2026-12-21",
+      "supports": "Cover: drafted during the First World War"
+    },
+    {
+      "title": "Ludwig Wittgenstein",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "accessed": "2026-12-21",
+      "supports": "What can be said: true or false by matching reality; the raining example"
+    },
+    {
+      "title": "Ludwig Wittgenstein",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "accessed": "2026-12-21",
+      "supports": "The model: each element represents an object"
+    },
+    {
+      "title": "Ludwig Wittgenstein",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "accessed": "2026-12-21",
+      "supports": "The ladder: the book oversteps its own limits"
+    },
+    {
+      "title": "Ludwig Wittgenstein",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "accessed": "2026-12-21",
+      "supports": "Coming back: 'dogmatic' by 1931"
+    },
+    {
+      "title": "Ludwig Wittgenstein",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "accessed": "2026-12-21",
+      "supports": "Coming back: from one form to the many uses of language"
+    },
+    {
+      "title": "Ludwig Wittgenstein",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "accessed": "2026-12-21",
+      "supports": "Coming back: meaning as use ('for a large class of cases')"
+    },
+    {
+      "title": "Tractatus Logico-Philosophicus (C. K. Ogden’s translation, with Bertrand Russell’s introduction)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The model: 4.01"
+    },
+    {
+      "title": "Tractatus Logico-Philosophicus (C. K. Ogden’s translation, with Bertrand Russell’s introduction)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+      "accessed": "2026-12-21",
+      "supports": "What can be said: 6.41, no value in the world"
+    },
+    {
+      "title": "Tractatus Logico-Philosophicus (C. K. Ogden’s translation, with Bertrand Russell’s introduction)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Cover and What can be said: 6.421, ethics cannot be expressed"
+    },
+    {
+      "title": "Tractatus Logico-Philosophicus (C. K. Ogden’s translation, with Bertrand Russell’s introduction)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The ladder: 6.54"
+    },
+    {
+      "title": "Tractatus Logico-Philosophicus (C. K. Ogden’s translation, with Bertrand Russell’s introduction)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The ladder: 6.54, his propositions are senseless"
+    },
+    {
+      "title": "Tractatus Logico-Philosophicus (C. K. Ogden’s translation, with Bertrand Russell’s introduction)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The ladder: proposition 7"
+    },
+    {
+      "title": "Tractatus Logico-Philosophicus (C. K. Ogden’s translation, with Bertrand Russell’s introduction)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The ladder: Russell's introduction"
+    },
+    {
+      "title": "Wittgenstein’s ‘Picture Theory’ and the Æsthetic Experience of Clear Thoughts (Dawn M. Phillips, 2011)",
+      "publisher": "Wittgenstein Archives at the University of Bergen",
+      "url": "https://wab.uib.no/ojs/index.php/agora-ontos/article/download/1957/2437",
+      "accessed": "2026-12-21",
+      "supports": "The model: the courtroom model of a traffic accident"
+    },
+    {
+      "title": "Wittgenstein’s ‘Picture Theory’ and the Æsthetic Experience of Clear Thoughts (Dawn M. Phillips, 2011)",
+      "publisher": "Wittgenstein Archives at the University of Bergen",
+      "url": "https://wab.uib.no/ojs/index.php/agora-ontos/article/download/1957/2437",
+      "accessed": "2026-12-21",
+      "supports": "The model: grasped before it is compared with the world"
+    },
+    {
+      "title": "“There are, indeed, things that cannot be put into words”",
+      "publisher": "KIT Scientific Publishing, OpenEdition Books",
+      "url": "https://books.openedition.org/ksp/1855",
+      "accessed": "2026-12-21",
+      "supports": "Headline, turn and The unwritten part: the letter to Ficker"
+    },
+    {
+      "title": "Ludwig Wittgenstein (1889–1951)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/wittgens/",
+      "accessed": "2026-12-21",
+      "supports": "Cover and The unwritten part: the point was ethical"
+    },
+    {
+      "title": "Ludwig Wittgenstein (1889–1951)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/wittgens/",
+      "accessed": "2026-12-21",
+      "supports": "Coming back: schoolteacher, then Cambridge in 1929"
+    },
+    {
+      "title": "Ludwig Wittgenstein (1889–1951)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/wittgens/",
+      "accessed": "2026-12-21",
+      "supports": "Coming back: 1929"
+    },
+    {
+      "title": "‘The riddle does not exist’ (Andrea Reichenberger, 2006)",
+      "publisher": "Wittgenstein Archives at the University of Bergen",
+      "url": "https://wab.uib.no/agora/alws/reichenberger2006.html",
+      "accessed": "2026-12-21",
+      "supports": "The unwritten part: he hoped Ficker would publish it; he saw these as the important problems"
+    },
+    {
+      "title": "‘The riddle does not exist’ (Andrea Reichenberger, 2006)",
+      "publisher": "Wittgenstein Archives at the University of Bergen",
+      "url": "https://wab.uib.no/agora/alws/reichenberger2006.html",
+      "accessed": "2026-12-21",
+      "supports": "Cover and The unwritten part: the limit drawn from inside, by silence"
+    },
+    {
+      "title": "File:Ludwig Wittgenstein.jpg",
+      "publisher": "Wikimedia Commons (Austrian National Library)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ludwig_Wittgenstein.jpg",
+      "accessed": "2026-12-21",
+      "supports": "Image: Moritz Nähr's portrait, 1930"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Tractatus itself, in Ogden’s translation (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/5740"
+    },
+    {
+      "kind": "read",
+      "title": "Wittgenstein (Internet Encyclopedia of Philosophy)",
+      "url": "https://iep.utm.edu/wittgens/"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000581.jpg",
+    "render": "original",
+    "description": "Black-and-white portrait of Wittgenstein at about forty, in a tweed jacket and open collar, looking away to the right.",
+    "creator": "Moritz Nähr (1859–1945)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Wittgenstein.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ludwig_Wittgenstein.jpg",
+    "license": "Public domain",
+    "credit": "Moritz Nähr, 1930. Austrian National Library, Pf 42.805 : C (1)",
+    "accessed": "2026-12-21",
+    "modifications": "downscaled from 4984 × 7286 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "a32f865ab64f1bb17421ec6f2322081ef0c6a71dd572d94339c7072f66b6f912",
+    "bytes": 482360,
+    "width": 1368,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000581-drawing.svg",
+    "description": "Below a horizontal line, a house, a tree and a car. A ladder rises from them, through the line, into empty space. Labelled WHAT CAN BE SAID."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

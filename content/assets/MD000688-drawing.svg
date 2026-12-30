@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 112H112M24 112V30H106V112"/>
+    <path d="M24 30c4 12 14 14 20 2c5 12 16 12 21 0c5 12 16 12 21 0c6 12 16 10 20-2" stroke-width="1"/>
+    <path d="M24 38c10 14 9 34 0 48M106 38c-10 14-9 34 0 48" stroke-width="1"/>
+    <circle cx="65" cy="62" r="5.5" stroke-dasharray="2 2"/>
+    <path d="M65 68l-5 8l-12 32h34l-12-32zM60 76h10M61 74l-9 10M69 74l9 10" stroke-dasharray="2 2"/>
+    <circle cx="142" cy="64" r="6" fill="currentColor"/>
+    <path d="M142 70c-7 2-9 12-8 22l-6 20h20l2-18M137 58c-3-3 0-7 5-6"/>
+    <path d="M144 77l14 9l8-2"/>
+    <path d="M152 90H188M157 90v22M184 90v22M128 112H190"/>
+    <path d="M166 84l7-10" stroke-width="1.2"/>
+    <path d="M162 88h14M163 86.500h11" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOT NORA</text>
+</svg>

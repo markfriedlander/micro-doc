@@ -1,0 +1,183 @@
+{
+  "id": "MD000180",
+  "subject": {
+    "title": "Avenida Brasil",
+    "canon_ref": "canon.txt:86"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "2012",
+    "kind": "premiered",
+    "start": 2012,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "When the streets went quiet",
+  "turn": "At the power grid, they were waiting for the credits.",
+  "body": "The Brazilian telenovela *Avenida Brasil* follows Nina’s pursuit of revenge against her stepmother, Carminha. When its last episode aired in October 2012, the streets emptied. Even President Dilma Rousseff had put off a rally. There’s something almost unimaginable now about a story that could give a whole country an appointment.",
+  "story": [
+    {
+      "label": "The rally",
+      "text": "Rousseff’s party asked her to move a Friday rally in São Paulo to Saturday, clear of the finale. She agreed, and that Friday spoke in Salvador instead.\n\nThere the party planned an earlier start, and big screens for anyone not home in time. Opponents went to court. The judge banned the screening and sent police to check: any set showing the episode was to be sealed and seized."
+    },
+    {
+      "label": "The credits",
+      "text": "The national grid operator got ready. People would put things off until the end, then shower, open the fridge and switch on lights, all at once. One night in July had been “as if the whole city of Rio de Janeiro lit up at once.”\n\nIt kept power in reserve. No big blackout was reported. On one monitored line in São Paulo state, load jumped 25 percent in ten minutes."
+    }
+  ],
+  "closing": "Picture that many living rooms keeping the same hour.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Hit soap opera ends in Brazil, but no blackouts",
+      "publisher": "Associated Press, via The Washington Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2012/https://www.washingtontimes.com/news/2012/oct/19/hit-soap-opera-ends-in-brazil-but-no-blackouts/",
+      "supports": "Cover: the date, the premise and Rousseff’s postponed rally",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Avenida Brasil é a novela mais vendida da Globo no exterior",
+      "publisher": "Rede Globo",
+      "url": "https://redeglobo.globo.com/novelas/noticia/2013/07/avenida-brasil-e-novela-mais-vendida-da-globo-no-exterior.html",
+      "supports": "Cover: Nina’s revenge against her stepmother Carminha",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Las telenovelas brasileñas se abren paso en el ‘streaming’ para sobrevivir",
+      "publisher": "El País",
+      "url": "https://elpais.com/america/2025-01-27/las-telenovelas-brasilenas-se-abren-paso-en-el-streaming-para-sobrevivir.html",
+      "supports": "Cover: the streets emptied",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "PT de Salvador é proibido de exibir último capítulo de Avenida Brasil em comício",
+      "publisher": "Agência Estado, via Estado de Minas",
+      "url": "https://www.em.com.br/app/noticia/politica/2012/10/19/interna_politica,324407/amp.html",
+      "supports": "The rally: the party asked her to move São Paulo to Saturday, away from the finale; she agreed",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "PT de Salvador é proibido de exibir último capítulo de Avenida Brasil em comício",
+      "publisher": "Agência Estado, via Estado de Minas",
+      "url": "https://www.em.com.br/app/noticia/politica/2012/10/19/interna_politica,324407/amp.html",
+      "supports": "The rally: that Friday she took part in the Salvador rally instead",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "PT de Salvador é proibido de exibir último capítulo de Avenida Brasil em comício",
+      "publisher": "Agência Estado, via Estado de Minas",
+      "url": "https://www.em.com.br/app/noticia/politica/2012/10/19/interna_politica,324407/amp.html",
+      "supports": "The rally: big screens for latecomers who could not get home in time",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Justiça proíbe novela em comício com Dilma em Salvador",
+      "publisher": "Jornal do Brasil",
+      "url": "https://www.jb.com.br/pais/noticias/2012/10/18/amp/justica-proibe-novela-em-comicio-com-dilma-em-salvador.html",
+      "supports": "The rally: the start was brought forward so as not to clash with the show",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Justiça proíbe novela em comício com Dilma em Salvador",
+      "publisher": "Jornal do Brasil",
+      "url": "https://www.jb.com.br/pais/noticias/2012/10/18/amp/justica-proibe-novela-em-comicio-com-dilma-em-salvador.html",
+      "supports": "The rally: a judge banned the showing, on a complaint from the rival campaign, the day before the finale",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "PT de Salvador é proibido de exibir último capítulo de Avenida Brasil em comício",
+      "publisher": "Agência Estado, via Estado de Minas",
+      "url": "https://www.em.com.br/app/noticia/politica/2012/10/19/interna_politica,324407/amp.html",
+      "supports": "The rally: police told to attend; any set showing the episode to be sealed and seized",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Um pouco de novela, mas o foco foi política",
+      "publisher": "BNews",
+      "url": "https://www.bnews.com.br/noticias/eleicoes/45878-um-pouco-de-novela-mas-o-foco-foi-politica.html",
+      "supports": "The rally: the rally took place on Friday 19 October with Rousseff; the screening was announced and then blocked by the court",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "ONS prepara esquema especial de consumo de energia para final da novela “Avenida Brasil”",
+      "publisher": "Estado de Minas",
+      "url": "https://www.em.com.br/app/noticia/economia/2012/10/19/internas_economia,324393/ons-prepara-esquema-especial-de-consumo-de-energia-para-final-da-novela-avenida-brasil.shtml",
+      "supports": "The credits: the operator expected people to put things off until after the show",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "ONS prepara esquema especial de consumo de energia para final da novela “Avenida Brasil”",
+      "publisher": "Estado de Minas",
+      "url": "https://www.em.com.br/app/noticia/economia/2012/10/19/internas_economia,324393/ons-prepara-esquema-especial-de-consumo-de-energia-para-final-da-novela-avenida-brasil.shtml",
+      "supports": "The credits: showers, fridges and lights, all in a short time",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "O impacto da audiência na QEE",
+      "publisher": "O Setor Elétrico",
+      "url": "https://www.osetoreletrico.com.br/o-impacto-da-audiencia-na-qee/",
+      "supports": "The credits: the July night, in the operator’s words (our translation)",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "O impacto da audiência na QEE",
+      "publisher": "O Setor Elétrico",
+      "url": "https://www.osetoreletrico.com.br/o-impacto-da-audiencia-na-qee/",
+      "supports": "The credits: the operator kept generating capacity in reserve",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Hit soap opera ends in Brazil, but no blackouts",
+      "publisher": "Associated Press, via The Washington Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2012/https://www.washingtontimes.com/news/2012/oct/19/hit-soap-opera-ends-in-brazil-but-no-blackouts/",
+      "supports": "The credits: no big blackout reported",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "O impacto da audiência na QEE",
+      "publisher": "O Setor Elétrico",
+      "url": "https://www.osetoreletrico.com.br/o-impacto-da-audiencia-na-qee/",
+      "supports": "The credits: the line they monitored, in the Alto Tietê region of São Paulo state",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "O impacto da audiência na QEE",
+      "publisher": "O Setor Elétrico",
+      "url": "https://www.osetoreletrico.com.br/o-impacto-da-audiencia-na-qee/",
+      "supports": "The credits: up 25 percent in ten minutes",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://redeglobo.globo.com/novelas/noticia/2013/07/avenida-brasil-e-novela-mais-vendida-da-globo-no-exterior.html",
+    "description": "A scene from the beginning of Avenida Brasil.",
+    "creator": "Globo",
+    "credit": "Photo: Globo",
+    "accessed": "2026-11-30"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000180-drawing.svg",
+    "description": "Three television screens on one quiet street."
+  },
+  "revision": 3,
+  "links": [
+    {
+      "kind": "read",
+      "title": "The night on the power grid, measured (O Setor Elétrico, in Portuguese)",
+      "url": "https://www.osetoreletrico.com.br/o-impacto-da-audiencia-na-qee/"
+    }
+  ]
+}

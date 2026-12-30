@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 60V22h172v38M14 84v36h172V84"/>
+    <path d="M14 60h16M46 60h42M104 60h48M170 60h16"/>
+    <path d="M14 84h46M76 84h44M136 84h50"/>
+    <path d="M72 22v38M130 22v38M48 84v36M106 84v36M150 84v36" />
+    <path d="M52 30h12v8H52zM110 30h12v8h-12zM168 30h10v8h-10zM86 106h12v8H86zM112 106h12v8h-12z" stroke-width="1"/>
+    <path d="M20 72C36 74 36 62 34 48c-2-12 10-10 8 4-1 12 6 20 20 20 8 0 4 12 4 22 0 14 10 12 8 0-1-12 0-22 10-22 14 0 10-12 10-22 0-14 10-12 8 0-2 14 2 22 14 22 12 0 8 12 8 22 0 14 10 12 8 0-1-12 2-22 12-22 14 0 12-12 12-22 0-14 10-12 8 0-2 14 4 22 16 22" stroke-dasharray="0.100 3.600" stroke-width="2"/>
+    <path d="M176 68l6 4-6 4"/>
+    <circle cx="18" cy="72" r="3" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE TAKE</text>
+</svg>

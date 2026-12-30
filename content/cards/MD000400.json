@@ -1,0 +1,271 @@
+{
+  "id": "MD000400",
+  "subject": {
+    "title": "Black Death in Europe (1347–1351)",
+    "canon_ref": "canon.txt:991 Black Death in Europe (1347–1351)"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1347–50",
+    "kind": "event",
+    "start": 1347,
+    "end": 1350,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1349, England outlawed paying workers more than before.",
+  "turn": "So many had died that the survivors’ work was suddenly worth more.",
+  "body": "The Black Death, the bubonic plague of 1347–50, killed at least a third of Europe’s people. In England so few workers were left that lords had to compete for them. England tried to freeze wages by law. Many workers held out anyway.",
+  "story": [
+    {
+      "label": "Florence, 1348",
+      "text": "Florence, spring 1348. Giovanni Boccaccio’s Decameron describes the plague taking hold: swellings in groin or armpit, “some of which grew as large as a common apple.”\n\nNeighbours drag the dead out to the doors. One bier carries husband and wife, or father and son. In England, the first outbreak, from 1348 to 1350, killed somewhere between a third and a half of the people; estimates differ."
+    },
+    {
+      "label": "Triple wages",
+      "text": "A chronicle kept at Rochester’s cathedral priory, written by 1350, complains that so few workers were left that the humble “turned up their noses at employment.” They would scarcely serve the eminent “unless for triple wages.” Churchmen and knights, it claims, now had to thresh corn and plough.\n\nThe Washington University historian Christine Johnson finds ample evidence that workers won higher wages, and scant evidence that lords did the fieldwork."
+    },
+    {
+      "label": "Frozen pay",
+      "text": "The landowners’ answer was law. The Ordinance of Labourers of 1349, then the Statute of 1351, froze wages at pre-plague rates.\n\nAble men and women under sixty, with no trade, land or other living and serving no one else, had to take suitable work at the old wage. Quitting early without cause meant jail. Paying or taking more meant paying double; lords who broke the rule paid triple."
+    },
+    {
+      "label": "John Death",
+      "text": "Many refused. Court records from 1352 name John Death of Wroughton, who demanded an “excess” of six shillings and eightpence for reaping John Lovel’s corn. In 1374, twelve labourers of Bardney, four of them women, refused the set wage and left town the same day for better pay.\n\nWages rose, Johnson writes, and inequality lessened, though the social order stayed in place."
+    }
+  ],
+  "meaning": "How far and how fast wages rose is still argued: an LSE economic historian calls the evidence behind medieval wage figures problematic. What is plain is the aim of the laws of 1349 and 1351: to force labourers back to pre-plague rates.",
+  "closing": "What is a day’s work worth when so many of the workers are gone?",
+  "related": [],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "Body: the 1347–50 outbreak killed at least a third of Europe's population"
+    },
+    {
+      "title": "The Black Death: economy (archived teaching project page)",
+      "publisher": "Cardiff University (archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20070430031619/http://www.cf.ac.uk/hisar/teach/history/projects/plague/economy.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Florence, 1348: the lower estimate for the first outbreak in England (1348–50), about 30–40%"
+    },
+    {
+      "title": "The Black Death: economy (archived teaching project page)",
+      "publisher": "Cardiff University (archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20070430031619/http://www.cf.ac.uk/hisar/teach/history/projects/plague/economy.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: labour scarce; landlords had to compete for labour"
+    },
+    {
+      "title": "Medieval Sourcebook: Boccaccio: The Decameron - Introduction",
+      "publisher": "Internet History Sourcebooks Project, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/boccacio2.asp",
+      "accessed": "2026-12-19",
+      "supports": "Florence, 1348: Boccaccio's account of the plague in Florence, from the beginning of spring"
+    },
+    {
+      "title": "Medieval Sourcebook: Boccaccio: The Decameron - Introduction",
+      "publisher": "Internet History Sourcebooks Project, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/boccacio2.asp",
+      "accessed": "2026-12-19",
+      "supports": "Florence, 1348: swellings in the groin or armpits as large as an apple"
+    },
+    {
+      "title": "Medieval Sourcebook: Boccaccio: The Decameron - Introduction",
+      "publisher": "Internet History Sourcebooks Project, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/boccacio2.asp",
+      "accessed": "2026-12-19",
+      "supports": "Florence, 1348: neighbours drag corpses out and lay them at the doors"
+    },
+    {
+      "title": "Medieval Sourcebook: Boccaccio: The Decameron - Introduction",
+      "publisher": "Internet History Sourcebooks Project, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/source/boccacio2.asp",
+      "accessed": "2026-12-19",
+      "supports": "Florence, 1348: one bier for husband and wife, father and son"
+    },
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "Triple wages: the Rochester chronicle, written no later than 1350"
+    },
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "Triple wages: the humble turned up their noses; triple wages"
+    },
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "Triple wages: churchmen and knights forced to thresh and plough"
+    },
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "Triple wages: ample evidence of higher wages, scant evidence that worthies did fieldwork"
+    },
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "Frozen pay: Ordinance (1349) and Statute (1351) froze wages at pre-plague levels"
+    },
+    {
+      "title": "The Statute of Laborers; 1351",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/statlab.asp",
+      "accessed": "2026-12-19",
+      "supports": "Frozen pay: able-bodied men and women under sixty without trade, craft, land or other means of living, not serving another"
+    },
+    {
+      "title": "The Statute of Laborers; 1351",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/statlab.asp",
+      "accessed": "2026-12-19",
+      "supports": "Frozen pay: such a person, considering his station, must serve in suitable service when sought"
+    },
+    {
+      "title": "Ordinance of Laborers, 1349",
+      "publisher": "Internet History Sourcebooks Project, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/seth/ordinance-labourers.asp",
+      "accessed": "2026-12-19",
+      "supports": "Frozen pay and body: the ordinance tried, in vain, to freeze wages at their pre-plague levels"
+    },
+    {
+      "title": "The Statute of Laborers; 1351",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/statlab.asp",
+      "accessed": "2026-12-19",
+      "supports": "Turn: so many labourers had died that the rest could command higher wages"
+    },
+    {
+      "title": "The Statute of Laborers; 1351",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/statlab.asp",
+      "accessed": "2026-12-19",
+      "supports": "Frozen pay: leaving service before the agreed term, without permission or reasonable cause, meant imprisonment"
+    },
+    {
+      "title": "The Statute of Laborers; 1351",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/statlab.asp",
+      "accessed": "2026-12-19",
+      "supports": "Frozen pay: paying or receiving more incurred a double penalty"
+    },
+    {
+      "title": "The Statute of Laborers; 1351",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/statlab.asp",
+      "accessed": "2026-12-19",
+      "supports": "Frozen pay: lords of towns or manors who acted against the ordinance faced a triple penalty"
+    },
+    {
+      "title": "The Statute of Laborers; 1351",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/medieval/statlab.asp",
+      "accessed": "2026-12-19",
+      "supports": "Frozen pay: the triple penalty for such lords"
+    },
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "John Death: 1352 court record of John Death of Wroughton"
+    },
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "John Death: the Bardney labourers of 1374 left for higher wages"
+    },
+    {
+      "title": "How the Black Death made life better",
+      "publisher": "Washington University in St. Louis, Humanities",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better",
+      "accessed": "2026-12-19",
+      "supports": "John Death: wages rose, inequality lessened, hierarchies remained"
+    },
+    {
+      "title": "It’s not just about the money: a reappraisal of Medieval English agricultural wages",
+      "publisher": "London School of Economics",
+      "url": "https://www.lse.ac.uk/research/research-for-the-world/economics/its-not-just-about-the-money-a-reappraisal-of-medieval-english-agricultural-wages",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: some historians believe wages rose, but the evidence is problematic"
+    },
+    {
+      "title": "It’s not just about the money: a reappraisal of Medieval English agricultural wages",
+      "publisher": "London School of Economics",
+      "url": "https://www.lse.ac.uk/research/research-for-the-world/economics/its-not-just-about-the-money-a-reappraisal-of-medieval-english-agricultural-wages",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: the labour laws tried to force pre-plague wage rates"
+    },
+    {
+      "title": "It’s not just about the money: a reappraisal of Medieval English agricultural wages",
+      "publisher": "London School of Economics",
+      "url": "https://www.lse.ac.uk/research/research-for-the-world/economics/its-not-just-about-the-money-a-reappraisal-of-medieval-english-agricultural-wages",
+      "accessed": "2026-12-21",
+      "supports": "Florence, 1348: the higher estimate, half of England's population in 1348–50"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the Black Death made life better (Washington University in St. Louis)",
+      "url": "https://humanities.washu.edu/news/how-black-death-made-life-better"
+    },
+    {
+      "kind": "read",
+      "title": "Boccaccio on the plague in Florence, 1348 (Fordham Medieval Sourcebook)",
+      "url": "https://sourcebooks.fordham.edu/source/boccacio2.asp"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000400.jpg",
+    "render": "original",
+    "description": "A medieval miniature of the plague at Tournai: townspeople carry plain wooden coffins on their shoulders, others dig graves on a grassy hill, and two men lower a coffin into the ground.",
+    "creator": "Pierart dou Tielt (fl. 1340–1360), c. 1353, for the chronicle of Gilles Li Muisis (Royal Library of Belgium, MS 13076-77, f. 24v)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Doutielt3.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Doutielt3.jpg",
+    "license": "Public domain",
+    "credit": "Pierart dou Tielt, burying plague victims at Tournai, from the chronicle of Gilles Li Muisis (Royal Library of Belgium, MS 13076-77), public domain, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "None: the Commons file at its own size, 801 × 482 px.",
+    "restrictions": null,
+    "sha256": "f9351f19f90ae35320a79ccfd0bf3579289c6eaf72df2887517a89688dd73076",
+    "width": 801,
+    "height": 482,
+    "bytes": 118788
+  },
+  "drawing": {
+    "file": "MD000400-drawing.svg",
+    "description": "A single reaper with a sickle in a wide, empty field of standing grain, and beside him a small stack of three coins."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

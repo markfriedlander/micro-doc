@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 56C62 30 128 26 156 52C130 74 72 78 44 56Z"/>
+    <circle cx="101" cy="51" r="11"/>
+    <circle cx="101" cy="51" r="4" fill="currentColor" stroke="none"/>
+    <path d="M50 38C70 18 126 14 152 34" stroke-width="1"/>
+    <path d="M124 70C124 70 111 89 111 98A13 13 0 0 0 137 98C137 89 124 70 124 70Z" fill="currentColor"/>
+    <path d="M124 79L141 62" stroke-width="1"/>
+    <circle cx="142.6" cy="60.4" r="2.6" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">THE ONE RED PIECE</text>
+</svg>

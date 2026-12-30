@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 24h140c4 0 7 3 7 7v66c0 4-3 7-7 7H30c-4 0-7-3-7-7V31c0-4 3-7 7-7z"/>
+    <path d="M100 32v64" stroke-width="0.75"/>
+    <path d="M62 44v40M42 64h40M48 50l28 28M76 50L48 78" stroke-width="2"/>
+    <path d="M116 64h42M148 54l12 10-12 10M116 64l-5-6M116 64l-5 6M122 64l-5-6M122 64l-5 6" stroke-width="2"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">AN + LIFE</text>
+</svg>

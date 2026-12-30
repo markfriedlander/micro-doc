@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="30" width="8" height="13" rx="4"/>
+    <path d="M30 36H38" stroke-width="0.8"/>
+    <path d="M27 40Q27 48 34 48Q41 48 41 40M34 48V54M29 54H39" stroke-width="1.1"/>
+    <path d="M20 78H40M40 78C46 78 50 76 54 70V86C50 80 46 78 40 78"/>
+    <path d="M26 78v-5M31 78v-5M36 78v-5" stroke-width="1.2"/>
+    <path d="M22 78q4 6 12 4" stroke-width="1"/>
+    <path d="M72 44 L73 42.1 L74 41 L75 41.4 L76 43 L77 45 L78 46.6 L79 47 L80 45.9 L81 44 L82 42.1 L83 41 L84 41.4 L85 43 L86 45 L87 46.6 L88 47 L89 45.9 L90 44 L91 42.1 L92 41 L93 41.4 L94 43 L95 45 L96 46.6 L97 47 L98 45.9 L99 44 L100 42.1 M114 44 L115 42.1 L116 41 L117 41.4 L118 43 L119 45 L120 46.6 L121 47 L122 45.9 L123 44 L124 42.1 L125 41 L126 41.4 L127 43 L128 45 L129 46.6 L130 47 L131 45.9 L132 44 L133 42.1 L134 41 L135 41.4 L136 43 L137 45 L138 46.6 L139 47 L140 45.9 M154 44 L155 42.1 L156 41 L157 41.4 L158 43 L159 45 L160 46.6 L161 47 L162 45.9 L163 44 L164 42.1 L165 41 L166 41.4 L167 43 L168 45 L169 46.6 L170 47 L171 45.9 L172 44 L173 42.1 L174 41 L175 41.4 L176 43 L177 45 L178 46.6 L179 47 L180 45.9 L181 44 L182 42.1" stroke-width="1.2"/>
+    <path d="M64 78H182" stroke-width="0.6" stroke-dasharray="1 3"/>
+    <path d="M64 44H182" stroke-width="0.6" stroke-dasharray="1 3"/>
+    <path d="M103 76H111A2 2 0 0 1 111 80H103A2 2 0 0 1 103 76ZM143 76H151A2 2 0 0 1 151 80H143A2 2 0 0 1 143 76Z" fill="currentColor" stroke="none"/>
+    <path d="M107 52V70M147 52V70" stroke-width="0.6" stroke-dasharray="1 2"/>
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">BETWEEN THE LINES</text>
+</svg>

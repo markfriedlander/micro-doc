@@ -1,0 +1,258 @@
+{
+  "id": "MD000562",
+  "subject": {
+    "title": "Belize",
+    "canon_ref": "canon.txt:1318 Belize"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "Nearly 30,000 Belizeans voted. Officially, it didn’t count.",
+  "turn": "What can an unofficial vote do?",
+  "body": "Belize, a small country on the Caribbean, has the longest barrier reef in the Northern Hemisphere. By 2012 its government had signed contracts for drilling offshore. Refused an official referendum, campaigners ran their own. Of nearly 30,000 people who voted, 96 percent said no.",
+  "story": [
+    {
+      "label": "The Blue Hole",
+      "text": "The government had signed the offshore oil contracts in 2004 and 2007. Then word spread that they took in the Great Blue Hole: a flooded cave in a ring of coral, part of the country’s World Heritage reef.\n\nPeople had a stake in that water. In 2016 WWF said tourism and fishing supported the incomes of more than 190,000 people, in a country then of about 350,000."
+    },
+    {
+      "label": "Leap day",
+      "text": "Campaigners gathered signatures to force an official referendum. The government rejected 8,000 of them, giving poor penmanship as a main reason, says Oceana, the group behind the drive. That left too few.\n\nSo on February 29, 2012, they opened 51 polling stations of their own. Volunteers counted until three in the morning, checking names for anyone who had voted twice. The noes came to 28,208."
+    },
+    {
+      "label": "The official one",
+      "text": "In 2013 Belize’s Supreme Court threw out the contracts: nobody had assessed what they might do to the environment. In 2017 parliament voted, unanimously, to ban offshore oil in all the country’s waters, with no end date.\n\nThen, in 2023, after another petition, a second law: before any government changes that ban, it must hold a referendum. An official one."
+    }
+  ],
+  "closing": "What would you vote on, even if nobody had to listen?",
+  "related": [
+    {
+      "id": "MD000514",
+      "why": "Another Caribbean country and its coral, this time on dry land"
+    },
+    {
+      "id": "MD000172",
+      "why": "How drilling for oil replaced skimming it"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "environmental-movement",
+      "name": "The Environmental Movement"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Great Blue Hole from space, and how it formed (NASA)",
+      "url": "https://earthobservatory.nasa.gov/images/37741/great-blue-hole-belize"
+    },
+    {
+      "kind": "read",
+      "title": "The morning after the vote (Amandala, Belize)",
+      "url": "https://amandala.com.bz/news/?p=261567"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Belize Barrier Reef Reserve System",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/764/",
+      "accessed": "2026-12-21",
+      "supports": "Body: the longest barrier reef in the hemisphere"
+    },
+    {
+      "title": "Belize",
+      "publisher": "The Commonwealth",
+      "url": "https://thecommonwealth.org/our-member-countries/belize",
+      "accessed": "2026-12-21",
+      "supports": "Body: on the Caribbean"
+    },
+    {
+      "title": "Belize bans offshore oil drilling along barrier reef system, by Sandra Cuffe",
+      "publisher": "Mongabay",
+      "url": "https://news.mongabay.com/2015/12/belize-bans-offshore-oil-drilling-along-barrier-reef-system/",
+      "accessed": "2026-12-21",
+      "supports": "Body, headline: nearly 30,000 voters; 96 percent; The Blue Hole: a country of about 350,000"
+    },
+    {
+      "title": "Belize bans offshore oil drilling along barrier reef system, by Sandra Cuffe",
+      "publisher": "Mongabay",
+      "url": "https://news.mongabay.com/2015/12/belize-bans-offshore-oil-drilling-along-barrier-reef-system/",
+      "accessed": "2026-12-21",
+      "supports": "The Blue Hole: the contracts of 2004 and 2007; The official one: struck down"
+    },
+    {
+      "title": "Belize bans offshore oil drilling along barrier reef system, by Sandra Cuffe",
+      "publisher": "Mongabay",
+      "url": "https://news.mongabay.com/2015/12/belize-bans-offshore-oil-drilling-along-barrier-reef-system/",
+      "accessed": "2026-12-21",
+      "supports": "The Blue Hole: word spreads"
+    },
+    {
+      "title": "Belize bans offshore oil drilling along barrier reef system, by Sandra Cuffe",
+      "publisher": "Mongabay",
+      "url": "https://news.mongabay.com/2015/12/belize-bans-offshore-oil-drilling-along-barrier-reef-system/",
+      "accessed": "2026-12-21",
+      "supports": "The official one: why the court struck them down"
+    },
+    {
+      "title": "Victory! Offshore Oil Drilling Stopped in Belize",
+      "publisher": "Oceana",
+      "url": "https://usa.oceana.org/?p=7114",
+      "accessed": "2026-12-21",
+      "supports": "Body: drilling contracts signed by the government"
+    },
+    {
+      "title": "“We noh want no offshore drilling”",
+      "publisher": "Amandala",
+      "url": "https://amandala.com.bz/news/?p=261567",
+      "accessed": "2026-12-21",
+      "supports": "Leap day: too few signatures were left"
+    },
+    {
+      "title": "“We noh want no offshore drilling”",
+      "publisher": "Amandala",
+      "url": "https://amandala.com.bz/news/?p=261567",
+      "accessed": "2026-12-21",
+      "supports": "Headline, turn: an unofficial vote"
+    },
+    {
+      "title": "“We noh want no offshore drilling”",
+      "publisher": "Amandala",
+      "url": "https://amandala.com.bz/news/?p=261567",
+      "accessed": "2026-12-21",
+      "supports": "Leap day: the date and the noes"
+    },
+    {
+      "title": "CEO Note: 30,000 Strong Against Drilling in Belize",
+      "publisher": "Oceana",
+      "url": "https://usa.oceana.org/blog/ceo-note-30000-strong-against-drilling-belize/",
+      "accessed": "2026-12-21",
+      "supports": "Leap day: the rejected signatures and the reason given"
+    },
+    {
+      "title": "Offshore Oil",
+      "publisher": "Oceana Belize",
+      "url": "https://belize.oceana.org/our-campaigns/offshore-oil/",
+      "accessed": "2026-12-21",
+      "supports": "Leap day: 51 polling stations"
+    },
+    {
+      "title": "Over 29,000 vote in Oceana’s Referendum",
+      "publisher": "Channel 5 Belize",
+      "url": "https://archive.channel5belize.com/?p=67646",
+      "accessed": "2026-12-21",
+      "supports": "Leap day: counting until three"
+    },
+    {
+      "title": "Over 29,000 vote in Oceana’s Referendum",
+      "publisher": "Channel 5 Belize",
+      "url": "https://archive.channel5belize.com/?p=67646",
+      "accessed": "2026-12-21",
+      "supports": "Leap day: volunteers"
+    },
+    {
+      "title": "Over 29,000 vote in Oceana’s Referendum",
+      "publisher": "Channel 5 Belize",
+      "url": "https://archive.channel5belize.com/?p=67646",
+      "accessed": "2026-12-21",
+      "supports": "Leap day: checking for double votes"
+    },
+    {
+      "title": "Belize suspends oil exploration near World Heritage Site after public outcry, by Shreya Dasgupta",
+      "publisher": "Mongabay",
+      "url": "https://news.mongabay.com/2016/10/belize-suspends-oil-exploration-near-world-heritage-site-after-public-outcry",
+      "accessed": "2026-12-21",
+      "supports": "The Blue Hole: incomes from tourism and fishing (WWF, 2016)"
+    },
+    {
+      "title": "Great Blue Hole, Belize",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/images/37741/great-blue-hole-belize",
+      "accessed": "2026-12-21",
+      "supports": "The Blue Hole: a cave in the reef; World Heritage"
+    },
+    {
+      "title": "Great Blue Hole, Belize",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/images/37741/great-blue-hole-belize",
+      "accessed": "2026-12-21",
+      "supports": "The Blue Hole: a cave in the atoll"
+    },
+    {
+      "title": "Great Blue Hole, Belize",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/images/37741/great-blue-hole-belize",
+      "accessed": "2026-12-21",
+      "supports": "The Blue Hole: the ring of coral"
+    },
+    {
+      "title": "Offshore Oil",
+      "publisher": "Oceana Belize",
+      "url": "https://belize.oceana.org/our-campaigns/offshore-oil/",
+      "accessed": "2026-12-21",
+      "supports": "The official one: unanimous, indefinite"
+    },
+    {
+      "title": "Decision 42 COM 7A.43: Belize Barrier Reef Reserve System",
+      "publisher": "UNESCO World Heritage Committee",
+      "url": "https://whc.unesco.org/en/decisions/?id_decision=7216",
+      "accessed": "2026-12-21",
+      "supports": "The official one: all the country’s waters"
+    },
+    {
+      "title": "Offshore oil exploration in Belize now requires a national referendum",
+      "publisher": "The San Pedro Sun",
+      "url": "https://www.sanpedrosun.com/?p=99343",
+      "accessed": "2026-12-21",
+      "supports": "The official one: the 2023 law"
+    },
+    {
+      "title": "Offshore oil exploration in Belize now requires a national referendum",
+      "publisher": "The San Pedro Sun",
+      "url": "https://www.sanpedrosun.com/?p=99343",
+      "accessed": "2026-12-21",
+      "supports": "The official one: any change to the ban"
+    },
+    {
+      "title": "Offshore oil exploration in Belize now requires a national referendum",
+      "publisher": "The San Pedro Sun",
+      "url": "https://www.sanpedrosun.com/?p=99343",
+      "accessed": "2026-12-21",
+      "supports": "The official one: after another petition"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000562.jpg",
+    "render": "original",
+    "description": "Lighthouse Reef, an atoll off Belize, from a NASA satellite in March 2009: a long pale-green shape in dark sea. The small dark dot near its middle is the Great Blue Hole.",
+    "creator": "Jesse Allen, NASA Earth Observatory, using EO-1 ALI data",
+    "source_page": "https://earthobservatory.nasa.gov/images/37741/great-blue-hole-belize",
+    "file_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/37000/37741/greatbluehole_ali_2009083_lrg.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA image by Jesse Allen, using EO-1 ALI data courtesy of the NASA EO-1 Team",
+    "accessed": "2026-12-21",
+    "modifications": "downscaled from 2743 × 4072 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "1e4067c481cc0da710db275e4b7a70d525847f8d2524805ed53a65eac2619435",
+    "width": 1347,
+    "height": 2000,
+    "bytes": 543270
+  },
+  "drawing": {
+    "file": "MD000562-drawing.svg",
+    "description": "A marked ballot paper falls, not into a ballot box, but into the Great Blue Hole and its ring of coral. Labelled: 29 February 2012."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

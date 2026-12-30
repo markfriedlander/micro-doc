@@ -1,0 +1,330 @@
+{
+  "id": "MD000785",
+  "subject": {
+    "title": "United Nations Founded (1945)",
+    "canon_ref": "canon.txt:1028"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1945",
+    "kind": "founded",
+    "start": 1945,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "They lost the vote on the veto. Then they signed anyway.",
+  "turn": "In 1945, fifty countries built the UN around a rule many disliked.",
+  "body": "San Francisco, spring 1945. Delegates from fifty countries are writing a charter for a body meant to end war. Four big powers drafted the outline. The veto was settled at Yalta, by Roosevelt, Churchill and Stalin: in votes on anything but procedure, one permanent member’s no stops the Security Council.",
+  "story": [
+    {
+      "label": "The objection",
+      "text": "The permanent members will be the United States, the Soviet Union, Britain, China and France. As drafted, a power can’t vote on settling its own quarrel. Australia’s H. V. Evatt asks for another limit: no veto while the Council is only helping two sides settle.\n\nOtherwise, he cables home, one nation could stop it stepping in early, before force is used. He calls that a “glaring defect.” Many countries agree."
+    },
+    {
+      "label": "One step further",
+      "text": "In early June the Soviet side goes further: even discussing a dispute should need the consent of all five. The Americans and British refuse; China and France lean their way.\n\nIn Moscow on June 6 the US envoy Harry Hopkins raises it with Stalin, and cables that evening: “Stalin agrees to accept the United States position.” The Council will be free to talk. On matters of substance, the veto remains."
+    },
+    {
+      "label": "The torn draft",
+      "text": "Senator Tom Connally makes the big powers’ case. By his own account, he told delegates they could go home and say they had defeated the veto. “But you can also say, ‘We tore up the charter!’” Then he ripped up his copy and threw down the scraps.\n\nEvatt’s limit is voted on: ten for, twenty against, fifteen abstaining. The veto itself then passes, thirty to two; again fifteen abstain."
+    },
+    {
+      "label": "The signing",
+      "text": "On June 26 they sign, Australia included. Evatt has lost on the veto, but not on everything. He counts among his gains the General Assembly’s right to discuss anything within the charter’s scope.\n\nAlger Hiss, who ran the conference’s secretariat, flew the signed charter to Washington. It was thought so valuable, he recalled, that it had a parachute attached. He didn’t."
+    }
+  ],
+  "meaning": "Truman wrote that the US Senate would have passed nothing without the veto. Evatt, before the vote, had seen the catch: the big powers could veto changes to the charter too. They still can.",
+  "closing": "Would you sign a rule you had just tried to change?",
+  "related": [
+    {
+      "id": "MD000405",
+      "why": "What the new body wrote next: a list of rights for everyone, everywhere."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The San Francisco Conference",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+      "accessed": "2026-12-29",
+      "supports": "Turn and body: fifty countries"
+    },
+    {
+      "title": "The San Francisco Conference",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+      "accessed": "2026-12-29",
+      "supports": "Body: a body meant to end war"
+    },
+    {
+      "title": "The Formation of the United Nations, 1945",
+      "publisher": "Office of the Historian, US Department of State",
+      "url": "https://history.state.gov/milestones/1937-1945/un",
+      "accessed": "2026-12-29",
+      "supports": "Body: the four powers’ outline"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: the outline left the vote open"
+    },
+    {
+      "title": "The Formation of the United Nations, 1945",
+      "publisher": "Office of the Historian, US Department of State",
+      "url": "https://history.state.gov/milestones/1937-1945/un",
+      "accessed": "2026-12-29",
+      "supports": "Body: settled at Yalta"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: Churchill, Roosevelt and Stalin at Yalta"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body and One step further: no veto on procedure"
+    },
+    {
+      "title": "UN Charter, Chapter V: The Security Council (Articles 23–32)",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/un-charter/chapter-5",
+      "accessed": "2026-12-29",
+      "supports": "Body, The objection and One step further: which votes the veto covers, and who must abstain"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The objection: as drafted, a party to a dispute abstains when it is being settled"
+    },
+    {
+      "title": "The San Francisco Conference",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+      "accessed": "2026-12-29",
+      "supports": "The objection: the five"
+    },
+    {
+      "title": "Evatt to Makin, cablegram, 23 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/123-evatt-to-makin/",
+      "accessed": "2026-12-29",
+      "supports": "The objection: the limit Evatt asked for"
+    },
+    {
+      "title": "Evatt to Chifley, cablegram, 11 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/109-evatt-to-chifley/",
+      "accessed": "2026-12-29",
+      "supports": "The objection: the glaring defect"
+    },
+    {
+      "title": "Evatt to Chifley, cablegram, 11 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/109-evatt-to-chifley/",
+      "accessed": "2026-12-29",
+      "supports": "Turn and The objection: many countries agreed"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One step further: the Soviet position"
+    },
+    {
+      "title": "Foreign Relations of the United States, 1945, vol. I, Document 281",
+      "publisher": "Office of the Historian, US Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1945v01/d281",
+      "accessed": "2026-12-29",
+      "supports": "One step further: the Americans hold"
+    },
+    {
+      "title": "Forde and Evatt to Chifley, cablegram, 4 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/101-forde-and-evatt-to-chifley/",
+      "supports": "One step further: Britain, China and France",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Forde and Evatt to Chifley, cablegram, 4 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/101-forde-and-evatt-to-chifley/",
+      "supports": "One step further: China and France",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One step further: Hopkins raises it on June 6"
+    },
+    {
+      "title": "Foreign Relations of the United States, 1945, vol. I, Document 281",
+      "publisher": "Office of the Historian, US Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1945v01/d281",
+      "accessed": "2026-12-29",
+      "supports": "One step further: Hopkins’s cable"
+    },
+    {
+      "title": "Foreign Relations of the United States, 1945, vol. I, Document 281",
+      "publisher": "Office of the Historian, US Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1945v01/d281",
+      "accessed": "2026-12-29",
+      "supports": "One step further: he cables that evening"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One step further: the result"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The torn draft: Connally’s words, from his own account"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The torn draft: the scraps"
+    },
+    {
+      "title": "Evatt to Chifley, cablegram, 13 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/110-evatt-to-chifley/",
+      "accessed": "2026-12-29",
+      "supports": "Headline and The torn draft: the vote on Evatt’s amendment"
+    },
+    {
+      "title": "Evatt to Chifley, cablegram, 13 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/110-evatt-to-chifley/",
+      "accessed": "2026-12-29",
+      "supports": "The torn draft: the abstentions"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The torn draft: the veto itself passes"
+    },
+    {
+      "title": "The San Francisco Conference",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference",
+      "accessed": "2026-12-29",
+      "supports": "The signing: the date"
+    },
+    {
+      "title": "Evatt to Makin, cablegram, 23 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/123-evatt-to-makin/",
+      "accessed": "2026-12-29",
+      "supports": "The signing: the Assembly’s right to discuss"
+    },
+    {
+      "title": "United Nations Oral History: interview with Alger Hiss (1990)",
+      "publisher": "United Nations Digital Library",
+      "url": "https://digitallibrary.un.org/record/474711/files/HissTranscript.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The signing: Hiss carries the charter"
+    },
+    {
+      "title": "United Nations Oral History: interview with Alger Hiss (1990)",
+      "publisher": "United Nations Digital Library",
+      "url": "https://digitallibrary.un.org/record/474711/files/HissTranscript.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The signing: the parachute, by Hiss’s account"
+    },
+    {
+      "title": "The Second Original United Nations Charter, by David Langbart",
+      "publisher": "US National Archives",
+      "url": "https://text-message.blogs.archives.gov/2019/09/10/the-second-original-united-nations-charter",
+      "accessed": "2026-12-29",
+      "supports": "The signing: Hiss’s role"
+    },
+    {
+      "title": "The San Francisco Conference and the Evitable UN Vetoes, by Robert A. James",
+      "publisher": "Journal of National Security Law & Policy (Georgetown)",
+      "url": "https://nationalsecurity.law.georgetown.edu/wp-content/uploads/2024/01/The_San_Francisco_Conference_and_the_Evitable_UN_Vetoes.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Truman on the Senate"
+    },
+    {
+      "title": "Evatt to Chifley, cablegram, 11 June 1945",
+      "publisher": "Documents on Australian Foreign Policy, vol. 8 (DFAT)",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/109-evatt-to-chifley/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Evatt sees the catch"
+    },
+    {
+      "title": "UN Charter, Chapter XVIII: Amendments (Articles 108–109)",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/un-charter/chapter-18",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: they still can"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Evatt’s cable home, minutes after the vote",
+      "url": "https://wragge.github.io/dfat-documents-web/volumes/volume-8-1945/110-evatt-to-chifley/"
+    },
+    {
+      "kind": "read",
+      "title": "The San Francisco Conference (United Nations)",
+      "url": "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000785.jpg",
+    "render": "original",
+    "description": "The signed UN Charter, open at two signature pages. On the left are the signatures for the Soviet Union; on the right, those for Britain and the United States. Tom Connally’s bold signature is third in the American list.",
+    "creator": "United Nations Conference on International Organization, 1945; scan from the U.S. National Archives",
+    "source_page": "https://docsteach.org/document/charter-united-nations/",
+    "file_url": "https://www.visitthecapitol.gov/sites/default/files/images/exhibitions/artifacts/D-1182c.jpg",
+    "license": "Public domain (“Public Domain, Free of Known Copyright Restrictions,” National Archives, for the charter, NAID 5730932)",
+    "credit": "UN Charter, 26 June 1945. General Records of the U.S. Government, National Archives. Public domain",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 3000 × 1994 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "bfb398098a228b69fb6455b2aeb1296f22b022b1ad83d2ae16eceee04cff7079",
+    "width": 2000,
+    "height": 1329,
+    "bytes": 439271
+  },
+  "drawing": {
+    "file": "MD000785-drawing.svg",
+    "description": "A bound book, the UN Charter, coming down under an open parachute, with a bird on either side. Labelled THE CHARTER, 1945."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

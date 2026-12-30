@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 22v84M84 106h32M100 106l-6-6h12z"/>
+    <circle cx="100" cy="20" r="2.5"/>
+    <path d="M52 34h96"/>
+    <path d="M52 34l-16 34M52 34l16 34M148 34l-16 34M148 34l16 34" stroke-width="1"/>
+    <path d="M34 68q18 12 36 0zM130 68q18 12 36 0z"/>
+    <path d="M44 62h14v6H44zM46 58h12v4H46z" stroke-width="1"/>
+    <path d="M140 62h14v6h-14zM142 58h12v4h-12z" stroke-width="1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">À CHARGE ET À DÉCHARGE</text>
+</svg>

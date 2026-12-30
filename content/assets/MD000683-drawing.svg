@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 118 H186"/>
+<circle cx="36" cy="60" r="8"/><path d="M36 68 V94 M36 94 L28 118 M36 94 L44 118 M36 76 L52 84 M36 76 L26 90"/>
+<path d="M66 18 H94"/><circle cx="64" cy="18" r="2" fill="currentColor"/><circle cx="96" cy="18" r="2" fill="currentColor"/>
+<path d="M69 18 Q72 66 68 116 M75 18 Q78 66 75 116 M81 18 Q84 66 81 116 M87 18 Q89 66 87 116 M92 18 Q90 66 94 116"/>
+<path d="M108 108 H122 M110 108 V118 M120 108 V118"/>
+<path d="M130 98 H144 M132 98 V118 M142 98 V118 M144 98 V78"/>
+<path d="M152 118 V108 H184 V118 M157 108 V98 H180 V108"/>
+<path d="M160 98 V82 H176 V98 M160 82 V50 L164 56 L168 46 L172 56 L176 50 V82 M156 76 H160 M176 76 H180 M156 76 V98 M180 76 V98"/>
+</g>
+<text x="101" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">CHOOSE FIRST</text>
+</svg>

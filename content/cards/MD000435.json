@@ -1,0 +1,302 @@
+{
+  "id": "MD000435",
+  "format": 2,
+  "subject": {
+    "title": "William Harvey – Circulation of Blood",
+    "canon_ref": "canon.txt:171"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1628",
+    "kind": "published",
+    "start": 1628,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "Half an hour of heartbeats: more blood than the body holds.",
+  "turn": "Where could so much blood come from?",
+  "body": "In *On the Motion of the Heart and Blood in Animals* (1628), the English physician William Harvey argued that the heart drives the same blood round the body in a circle. His strongest case was a sum: the heart sends out far more blood than the body could ever replace.",
+  "story": [
+    {
+      "label": "The old map",
+      "text": "Galen’s ideas had held sway in Europe for nearly 1,500 years. Dark blood, he taught, formed in the liver and travelled out through the veins to nourish the body, which used it up. So it had to be constantly replenished.\n\nTo reach the heart’s left side, the account went, blood percolated through the wall between the ventricles. Harvey was blunt: “By Hercules! no such pores can be demonstrated.”"
+    },
+    {
+      "label": "The sum",
+      "text": "Harvey asked a plain question: how much? In a dead body, he found, the left ventricle holds upwards of two ounces. Suppose only a small part, as little as an eighth, goes out with each beat. In half an hour the heart beats over a thousand times.\n\nMultiply. Whatever share you assume, he wrote, the total is “a larger quantity in every case than is contained in the whole body!”"
+    },
+    {
+      "label": "In a circle",
+      "text": "Food could not supply so much, Harvey reasoned, without the veins running dry and the arteries bursting. Unless the blood somehow found its way from the arteries back into the veins.\n\n“I began to think whether there might not be a Motion, As It Were, In A Circle.” His conclusion: the blood moves in a circle, ceaselessly, and moving it is the whole purpose of the heart’s beat."
+    },
+    {
+      "label": "The arm",
+      "text": "He gave readers a test anyone could watch. Tie an arm above the elbow, as for bleeding. Knots rise along the veins: valves.\n\nPush the blood up past a valve, and keep a finger on the vein below. The stretch between stays empty; nothing runs back down. The valves let venous blood move only toward the heart. Repeat it a thousand times, Harvey adds, and reckon the blood.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000435-b4.svg",
+        "description": "Schematic of Harvey’s second figure: a vein with one valve, a finger pressing below it, and the emptied stretch of vein between finger and valve; an arrow points toward the heart."
+      }
+    },
+    {
+      "label": "The gap",
+      "text": "Harvey knew how it would land. His idea was so new, he wrote, that “I tremble lest I have mankind at large for my enemies.” Some doctors accused him of quackery, and his practice suffered.\n\nOne gap remained: he could not show how blood crossed from arteries to veins. Four years after his death, Marcello Malpighi found the passages under a microscope: the capillaries."
+    }
+  ],
+  "closing": "What else might give way if someone simply asked: how much?",
+  "related": [
+    {
+      "id": "MD000349",
+      "why": "Galen, whose teaching on the blood Harvey’s sum overturned."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "On the Motion of the Heart and Blood in Animals, Willis translation (Internet Modern History Sourcebook, Fordham)",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp"
+    },
+    {
+      "kind": "read",
+      "title": "William Harvey, Scientist of the Day (Linda Hall Library)",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/william-harvey"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "William Harvey - Scientist of the Day",
+      "publisher": "Linda Hall Library (William B. Ashworth, Jr.)",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/william-harvey",
+      "accessed": "2026-12-19",
+      "supports": "Body: in 1628 Harvey published De motu cordis, making the case for circulation"
+    },
+    {
+      "title": "William Harvey - Scientist of the Day",
+      "publisher": "Linda Hall Library (William B. Ashworth, Jr.)",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/william-harvey",
+      "accessed": "2026-12-19",
+      "supports": "Body: in it he made the case for blood circulation"
+    },
+    {
+      "title": "William Harvey - Scientist of the Day",
+      "publisher": "Linda Hall Library (William B. Ashworth, Jr.)",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/william-harvey",
+      "accessed": "2026-12-19",
+      "supports": "Body: an English physician"
+    },
+    {
+      "title": "This Doctor Upended Everything We Knew About the Human Heart",
+      "publisher": "National Geographic (Bernat Hernández)",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/history-william-harvey-medicine-heart",
+      "accessed": "2026-12-19",
+      "supports": "Body: his strongest evidence, that the body could not replenish so much blood"
+    },
+    {
+      "title": "This Doctor Upended Everything We Knew About the Human Heart",
+      "publisher": "National Geographic (Bernat Hernández)",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/history-william-harvey-medicine-heart",
+      "accessed": "2026-12-19",
+      "supports": "The old map: theories popular in Europe for nearly 1,500 years"
+    },
+    {
+      "title": "This Doctor Upended Everything We Knew About the Human Heart",
+      "publisher": "National Geographic (Bernat Hernández)",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/history-william-harvey-medicine-heart",
+      "accessed": "2026-12-19",
+      "supports": "The old map: Galen’s blood formed in the liver, nourished the body through the veins, was consumed and constantly replenished"
+    },
+    {
+      "title": "This Doctor Upended Everything We Knew About the Human Heart",
+      "publisher": "National Geographic (Bernat Hernández)",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/history-william-harvey-medicine-heart",
+      "accessed": "2026-12-19",
+      "supports": "The old map: the blood was consumed and had to be constantly replenished"
+    },
+    {
+      "title": "William Harvey - Scientist of the Day",
+      "publisher": "Linda Hall Library (William B. Ashworth, Jr.)",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/william-harvey",
+      "accessed": "2026-12-19",
+      "supports": "The old map: blood was thought to percolate through the wall of the heart into the left ventricle"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The old map: no pores in the septum can be shown"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The sum: in the dead body the left ventricle holds upwards of two ounces"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The sum: suppose a fourth to an eighth of its charge goes out each beat"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The sum: over a thousand beats in half an hour; more than the whole body contains in every case"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The sum: a larger quantity in every case than the whole body contains"
+    },
+    {
+      "title": "William Harvey - Scientist of the Day",
+      "publisher": "Linda Hall Library (William B. Ashworth, Jr.)",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/william-harvey",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The sum: half an hour’s output far greater than the body’s total blood"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "In a circle: food could not supply it without the veins draining and the arteries bursting"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "In a circle: unless blood found its way from arteries into veins; the motion in a circle"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "In a circle: his conclusion, the blood moves in a circle, ceaselessly"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "In a circle: this is the sole end of the heart’s motion"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The arm: tie the arm above the elbow as for bleeding; knots formed by valves"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The arm: the knots are formed by valves"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The arm: press blood past a valve, finger below, no influx from above, the stretch between emptied"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The arm: the stretch between finger and valve is emptied"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The arm: repeat it a thousand times and compute the quantity"
+    },
+    {
+      "title": "William Harvey - Scientist of the Day",
+      "publisher": "Linda Hall Library (William B. Ashworth, Jr.)",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/william-harvey",
+      "accessed": "2026-12-19",
+      "supports": "The arm and the cover image: the plate’s four figures show valves let venous blood move only toward the heart"
+    },
+    {
+      "title": "William Harvey (1578-1657): On The Motion Of The Heart And Blood In Animals, 1628 (trans. Robert Willis)",
+      "publisher": "Internet Modern History Sourcebook, Fordham University",
+      "url": "https://sourcebooks.fordham.edu/mod/1628harvey-blood.asp",
+      "accessed": "2026-12-19",
+      "supports": "The gap: so novel that he trembled lest mankind be his enemies"
+    },
+    {
+      "title": "This Doctor Upended Everything We Knew About the Human Heart",
+      "publisher": "National Geographic (Bernat Hernández)",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/history-william-harvey-medicine-heart",
+      "accessed": "2026-12-19",
+      "supports": "The gap: accusations of quackery; his practice suffered"
+    },
+    {
+      "title": "William Harvey - Scientist of the Day",
+      "publisher": "Linda Hall Library (William B. Ashworth, Jr.)",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/william-harvey",
+      "accessed": "2026-12-19",
+      "supports": "The gap: he could not demonstrate connections between arteries and veins"
+    },
+    {
+      "title": "This Doctor Upended Everything We Knew About the Human Heart",
+      "publisher": "National Geographic (Bernat Hernández)",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/history-william-harvey-medicine-heart",
+      "accessed": "2026-12-19",
+      "supports": "The gap: four years after his death, Malpighi found the capillaries with a microscope"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000435.jpg",
+    "render": "original",
+    "description": "The plate from Harvey’s De motu cordis (Frankfurt, 1628), in the Bibliothèque nationale de France copy: four figures of a bound forearm, the hand gripping a staff, with fingers pressing the swollen veins to show their valves.",
+    "creator": "Unknown engraver, for William Harvey, Exercitatio anatomica de motu cordis et sanguinis in animalibus (Frankfurt, 1628)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Illustrations_de_Exercitatio_anatomica_de_motu_cordis_et_sanguinis_in_animalibus..._-_(Non_identifi%C3%A9)_;_William_Harvey,_aut._du_texte_-_btv1b2100015j_(2_of_2).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Illustrations_de_Exercitatio_anatomica_de_motu_cordis_et_sanguinis_in_animalibus..._-_%28Non_identifi%C3%A9%29_%3B_William_Harvey%2C_aut._du_texte_-_btv1b2100015j_%282_of_2%29.jpg",
+    "license": "Public domain (1628); Bibliothèque nationale de France, via Wikimedia Commons",
+    "credit": "Bibliothèque nationale de France (public domain), via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "none; kept at the file’s full size, 1024 × 1536 px",
+    "restrictions": null,
+    "sha256": "e717f26f7ad6d9c48db10a7bda588c91584e9eabc1512ef79cf2a6459e4347c2",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 296902
+  },
+  "drawing": {
+    "file": "MD000435-drawing.svg",
+    "description": "A heart at the centre of a closed loop, arrows running out along one side and back along the other: the same blood, going round."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

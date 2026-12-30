@@ -1,0 +1,225 @@
+{
+  "id": "MD000067",
+  "subject": {
+    "title": "New Zealand",
+    "canon_ref": "canon.txt:1425"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "Where the long voyages led",
+  "turn": "Some five centuries later, a stranger lands and is understood.",
+  "body": "New Zealand was one of the last large land areas on earth to be settled by humans. Its first settlers came from East Polynesia, probably between 1250 and 1300, navigating by winds, currents and stars. Few places show so clearly how far those voyages reached.",
+  "story": [
+    {
+      "label": "The interpreter",
+      "text": "October 1769. James Cook’s first landing has left a Māori man, Te Maro, shot dead. The next day armed warriors face the British across a river.\n\nThis time Cook brings Tupaia, a priest and navigator from Raiatea, in the Society Islands. He speaks in his own language, and “they perfectly understood him.”\n\nThe calm didn’t last. A fight over a sword ended with a chief shot."
+    },
+    {
+      "label": "Asking for Tupaia",
+      "text": "Māori had been cut off from their homeland for perhaps 500 years, writes Tupaia’s biographer Joan Druett. Hundreds came to hear him preach. Priests discussed religion with him.\n\nHe died on the way to England, in 1770. When Cook returned in 1773, a canoe met his boat. One of the first things its people asked for was Tupaia.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000067-b2.jpg",
+        "description": "Tupaia’s own painting, 1769: a Māori man in a cloak holds out a crayfish on a string, and the Endeavour’s botanist, Joseph Banks, offers a piece of cloth in return.",
+        "creator": "Tupaia",
+        "source_page": "https://commons.wikimedia.org/wiki/File:A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_piece_of_cloth,_c._1769.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_piece_of_cloth%2C_c._1769.jpg",
+        "license": "Public domain",
+        "credit": "Tupaia, 1769. British Library, Add MS 15508, f. 12, via Wikimedia Commons. Public domain.",
+        "accessed": "2026-12-27",
+        "modifications": "original 1600x1075, unmodified",
+        "restrictions": null,
+        "sha256": "7d56ba7207283b24320bbcd3fb4c9415b258a76bcc09f5c440502a3ea3d92e6b",
+        "bytes": 277167,
+        "width": 1600,
+        "height": 1075
+      }
+    }
+  ],
+  "closing": "Find the islands on a map that puts the Pacific in the middle.",
+  "related": [
+    {
+      "id": "MD000415",
+      "why": "Another country whose first people had to cross the sea to reach it"
+    },
+    {
+      "id": "MD000123",
+      "why": "Another Pacific island, and what its people carved there"
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Tupaia, by his biographer (Te Ara)",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print"
+    },
+    {
+      "kind": "read",
+      "title": "On tour with Tupaia (Natural History Museum)",
+      "url": "https://www.nhm.ac.uk/discover/on-tour-with-tupaia.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Māori arrival and settlement",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/20261029172200/https://teara.govt.nz/en/history/page-1",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: first arrivals from East Polynesia, about 1250-1300"
+    },
+    {
+      "title": "Māori arrival and settlement",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/20261029172200/https://teara.govt.nz/en/history/page-1",
+      "accessed": "2026-12-27",
+      "supports": "Cover: winds, currents and stars"
+    },
+    {
+      "title": "Guidance on biodiversity offsetting in New Zealand",
+      "publisher": "New Zealand Department of Conservation",
+      "url": "https://www.doc.govt.nz/about-us/our-policies-and-plans/guidance-on-biodiversity-offsetting/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: one of the last large land areas settled"
+    },
+    {
+      "title": "On tour with Tupaia",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/on-tour-with-tupaia.html",
+      "accessed": "2026-12-27",
+      "supports": "The interpreter: the first landing and Te Maro"
+    },
+    {
+      "title": "Tupaia (Joan Druett), Dictionary of New Zealand Biography",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print",
+      "accessed": "2026-12-27",
+      "supports": "The interpreter: Cook brings Tupaia the next day; the warriors"
+    },
+    {
+      "title": "Captain Cook’s Journal During His First Voyage Round the World",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8106/pg8106-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The interpreter: across the river, with weapons"
+    },
+    {
+      "title": "Captain Cook’s Journal During His First Voyage Round the World",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/8106/pg8106-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The interpreter: Tupaia is understood"
+    },
+    {
+      "title": "On tour with Tupaia",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/on-tour-with-tupaia.html",
+      "accessed": "2026-12-27",
+      "supports": "The interpreter: who Tupaia was"
+    },
+    {
+      "title": "Tupaia (Joan Druett), Dictionary of New Zealand Biography",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print",
+      "accessed": "2026-12-27",
+      "supports": "The interpreter: Te Maro was shot dead"
+    },
+    {
+      "title": "Tupaia (Joan Druett), Dictionary of New Zealand Biography",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print",
+      "accessed": "2026-12-27",
+      "supports": "The interpreter: from Raiatea, in the Society Islands"
+    },
+    {
+      "title": "Tupaia (Joan Druett), Dictionary of New Zealand Biography",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print",
+      "accessed": "2026-12-27",
+      "supports": "The interpreter: the fight and the chief"
+    },
+    {
+      "title": "Tupaia (Joan Druett), Dictionary of New Zealand Biography",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print",
+      "accessed": "2026-12-27",
+      "supports": "Asking for Tupaia, picture: Tupaia’s drawing of Banks and the crayfish"
+    },
+    {
+      "title": "Tupaia (Joan Druett), Dictionary of New Zealand Biography",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Asking for Tupaia: perhaps 500 years apart"
+    },
+    {
+      "title": "Tupaia (Joan Druett), Dictionary of New Zealand Biography",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print",
+      "accessed": "2026-12-27",
+      "supports": "Asking for Tupaia: hundreds came; priests discussed religion with him"
+    },
+    {
+      "title": "Tupaia (Joan Druett), Dictionary of New Zealand Biography",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://web.archive.org/web/2025/https://teara.govt.nz/en/biographies/6t2/tupaia/print",
+      "accessed": "2026-12-27",
+      "supports": "Asking for Tupaia: he was bound for England"
+    },
+    {
+      "title": "On tour with Tupaia",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/on-tour-with-tupaia.html",
+      "accessed": "2026-12-27",
+      "supports": "Asking for Tupaia: his death"
+    },
+    {
+      "title": "A Voyage Towards the South Pole and Round the World, Volume 1 (James Cook)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15777/pg15777-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Asking for Tupaia: the date of Cook’s return, May 1773"
+    },
+    {
+      "title": "A Voyage Towards the South Pole and Round the World, Volume 1 (James Cook)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/15777/pg15777-images.html",
+      "accessed": "2026-12-27",
+      "supports": "Asking for Tupaia: the canoe’s question"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "render": "original",
+    "description": "Cape Reinga lighthouse against green hills, with a signpost in front giving distances to London, Tokyo, Los Angeles and other far-off places",
+    "creator": "Webgoddess~commonswiki",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACape_reinga.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Cape_reinga.JPG",
+    "license": "Public domain dedication",
+    "credit": "Webgoddess~commonswiki via Wikimedia Commons. Public domain dedication.",
+    "accessed": "2026-11-30",
+    "modifications": "original 1120x1584, unmodified (an earlier 2000 px file was stretched from a smaller one)",
+    "restrictions": null,
+    "file": "MD000067.jpg",
+    "sha256": "25bad1a498e18dd11d46758612f956821fa6f58f45ec020fd192f35a3b50c89d",
+    "bytes": 200634,
+    "width": 1120,
+    "height": 1584
+  },
+  "drawing": {
+    "file": "MD000067-drawing.svg",
+    "description": "A schematic outline of New Zealand’s two main islands, a dashed voyage line from a scatter of distant islands, and a few stars to steer by."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 64h84M96 112h84M96 28v92M180 28v92"/>
+    <path d="M108 64V46q0-4 4-4h12q4 0 4 4v18M110 42v-5h16v5M108 52h20" stroke-width="1.2"/>
+    <path d="M141 64V44h10v20M143 44v-5h6v5M139 38l-4-2M139 41h-4" stroke-width="1.2" stroke-dasharray="2 2.4"/>
+    <path d="M162 64V50h12v14M164 50q-1-6 4-6 5 0 4 6" stroke-width="1.2" stroke-dasharray="2 2.4"/>
+    <path d="M106 112V96h12v16M124 112V96h12v16M142 112V96h12v16M160 112V96h12v16" stroke-width="1"/>
+    <circle cx="34" cy="62" r="5"/>
+    <path d="M34 67v28M34 95l-6 25M34 95l6 25M34 74l-8 13M34 74l10 8"/>
+    <circle cx="62" cy="60" r="5"/>
+    <path d="M62 65v30M62 95l-6 25M62 95l6 25M62 73l-7 13M62 73l22-15"/>
+    <path d="M14 120h172"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHY A JELLY?</text>
+</svg>

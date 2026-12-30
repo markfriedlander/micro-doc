@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 100H186"/>
+    <path d="M52 56V100M88 56V100"/>
+    <path d="M52 60L36 68V108L52 100"/>
+    <path d="M44 64V104M40 66V106" stroke-width="1"/>
+    <path d="M88 60L104 68V108L88 100"/>
+    <path d="M96 64V104M100 66V106" stroke-width="1"/>
+    <circle cx="62" cy="83" r="2.2"/>
+    <path d="M62 85.5v8.5m0 0l-2.5 4.5m2.5-4.5l2.5 4.5"/>
+    <circle cx="72" cy="81.5" r="2.4"/>
+    <path d="M72 84.2v9.4m0 0l-2.8 5m2.8-5l2.8 5"/>
+    <circle cx="80" cy="84" r="2"/>
+    <path d="M80 86.3v7.5m0 0l-2.3 4.4m2.3-4.4l2.3 4.4"/>
+    <circle cx="116" cy="82.5" r="2.3"/>
+    <path d="M116 85v8.8m0 0l-2.6 4.6m2.6-4.6l2.6 4.6"/>
+    <circle cx="127" cy="83.5" r="2.1"/>
+    <path d="M127 85.9v7.9m0 0l-2.4 4.4m2.4-4.4l2.4 4.4"/>
+    <path d="M140 80h4M144 78.5v3M144 80H164"/>
+    <path d="M154 80v-4.5M158 80v-4.5M162 80v-4.5M152.8 75.5h2.4M156.8 75.5h2.4M160.8 75.5h2.4" stroke-width="1"/>
+    <path d="M150 80v5h18v-5"/>
+    <path d="M164 80l8-8"/>
+    <path d="M171 71l8-13M173 73l14-8M179 58Q187 58 187 65"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="186" cy="46" r="1.6"/>
+    <circle cx="176" cy="40" r="1.6"/>
+  </g>
+  <path d="M187.5 46V39M177.5 40V33" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FOR ALL THE PEOPLE</text>
+</svg>

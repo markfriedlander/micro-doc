@@ -1,0 +1,281 @@
+{
+  "id": "MD000056",
+  "subject": {
+    "title": "Black Hole Imaging (Event Horizon Telescope, 2019)",
+    "canon_ref": "canon.txt:250"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "2019",
+    "kind": "published",
+    "start": 2019,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A telescope the size of Earth",
+  "turn": "How do you know you aren’t seeing what you hope to see?",
+  "body": "The Event Horizon Telescope linked radio observatories around the world, using atomic clocks to line up their measurements. Together they worked like a telescope as big as Earth. In 2019 that reach gave astronomers the first image of a black hole, in the galaxy M87.",
+  "story": [
+    {
+      "label": "No talking",
+      "text": "The telescopes record radio waves, not a picture. Turning those into an image takes choices, and people who hope for a ring might choose their way to one.\n\nSo in 2018 the fifty or so imaging scientists split into four teams, each working alone. They may not discuss their images, or even which telescope’s data might be poor. The silence lasts seven weeks."
+    },
+    {
+      "label": "Four rings",
+      "text": "The first image from Kazunori Akiyama’s group shows a ring. He is excited, and worried too: “maybe I was the only person getting that black hole image.”\n\nThe teams meet at Harvard. Their images aren’t identical, but all show a lopsided ring, brighter to the south. There is cheering.\n\nThen they go on with better data and thousands of settings. The picture released in April 2019 averages three imaging methods.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000056-b2.jpg",
+        "description": "The four teams’ first images of M87*, made without contact between them: four blurry orange rings of different shapes, each brighter at the bottom and dark in the middle.",
+        "creator": "Event Horizon Telescope Collaboration",
+        "source_page": "https://arxiv.org/abs/1906.11241",
+        "file_url": "https://arxiv.org/pdf/1906.11241",
+        "license": "CC BY 3.0",
+        "credit": "EHT Collaboration et al. 2019, “First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole”, ApJL 875, L4, Figure 4, doi:10.3847/2041-8213/ab0e85. CC BY 3.0. Panels rearranged.",
+        "accessed": "2026-12-27",
+        "modifications": "Figure 4 extracted from the paper’s PDF; the row of four panels rearranged two by two (teams 1 and 2 above, 3 and 4 below), panel edges trimmed by a pixel or two; colour bars, team names and scale marks left out",
+        "restrictions": "Keep the attribution, title, journal citation and DOI (10.3847/2041-8213/ab0e85) on redistribution.",
+        "sha256": "f70224315ab97cd20dd807a09e84c1d7da6e311f0df0b2aaeec014c35682833a",
+        "width": 1020,
+        "height": 1020,
+        "bytes": 80084
+      }
+    }
+  ],
+  "closing": "Look at the dark center inside the bright ring.",
+  "related": [
+    {
+      "id": "MD810207",
+      "why": "Same telescope, three years later: our own galaxy's black hole"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    },
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the four teams made the picture (Physics Today)",
+      "url": "https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "What it took to capture a black hole",
+      "publisher": "Physics Today, American Institute of Physics",
+      "url": "https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole",
+      "accessed": "2026-12-27",
+      "supports": "No talking: fifty or so scientists, four groups"
+    },
+    {
+      "title": "What it took to capture a black hole",
+      "publisher": "Physics Today, American Institute of Physics",
+      "url": "https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole",
+      "accessed": "2026-12-27",
+      "supports": "No talking: the imaging work was done in 2018"
+    },
+    {
+      "title": "What it took to capture a black hole",
+      "publisher": "Physics Today, American Institute of Physics",
+      "url": "https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: not identical, but alike"
+    },
+    {
+      "title": "Working together as a “virtual telescope,” observatories around the world produce first direct images of a black hole",
+      "publisher": "MIT School of Science",
+      "url": "https://science.mit.edu/working-together-black-hole/",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: Akiyama’s excitement"
+    },
+    {
+      "title": "Working together as a “virtual telescope,” observatories around the world produce first direct images of a black hole",
+      "publisher": "MIT School of Science",
+      "url": "https://science.mit.edu/working-together-black-hole/",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: Akiyama’s worry"
+    },
+    {
+      "title": "Working together as a “virtual telescope,” observatories around the world produce first direct images of a black hole",
+      "publisher": "MIT School of Science",
+      "url": "https://science.mit.edu/working-together-black-hole/",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: the teams meet at Harvard; cheering"
+    },
+    {
+      "title": "What it took to capture a black hole",
+      "publisher": "Physics Today, American Institute of Physics",
+      "url": "https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: a ring around darkness"
+    },
+    {
+      "title": "What it took to capture a black hole",
+      "publisher": "Physics Today, American Institute of Physics",
+      "url": "https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole",
+      "accessed": "2026-12-27",
+      "supports": "Turn; No talking: a ring was what they hoped for"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "Turn; No talking: why the teams were kept apart"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "No talking: what they could not discuss"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "No talking: seven weeks without contact"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "No talking: making an image takes choices"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "Four rings; picture: a lopsided ring in all four, brighter in the south"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: brighter to the south"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: the blind images used early data"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: the later images used the finished science release of the data"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: a second stage of imaging followed"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11241",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: thousands of settings"
+    },
+    {
+      "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+      "publisher": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (arXiv copy)",
+      "url": "https://arxiv.org/pdf/1906.11238",
+      "accessed": "2026-12-27",
+      "supports": "Four rings: the published picture averages three methods"
+    },
+    {
+      "title": "Working together as a “virtual telescope,” observatories around the world produce first direct images of a black hole",
+      "publisher": "MIT School of Science",
+      "url": "https://science.mit.edu/working-together-black-hole/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the first image, in M87, by linked observatories"
+    },
+    {
+      "title": "Working together as a “virtual telescope,” observatories around the world produce first direct images of a black hole",
+      "publisher": "MIT School of Science",
+      "url": "https://science.mit.edu/working-together-black-hole/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover: as big as Earth"
+    },
+    {
+      "title": "Working together as a “virtual telescope,” observatories around the world produce first direct images of a black hole",
+      "publisher": "MIT School of Science",
+      "url": "https://science.mit.edu/working-together-black-hole/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: atomic clocks line up the data"
+    },
+    {
+      "title": "Working together as a “virtual telescope,” observatories around the world produce first direct images of a black hole",
+      "publisher": "MIT School of Science",
+      "url": "https://science.mit.edu/working-together-black-hole/",
+      "accessed": "2026-12-27",
+      "supports": "No talking: telescopes record radio waves, not pictures"
+    },
+    {
+      "title": "Working together as a “virtual telescope,” observatories around the world produce first direct images of a black hole",
+      "publisher": "MIT School of Science",
+      "url": "https://science.mit.edu/working-together-black-hole/",
+      "accessed": "2026-12-27",
+      "supports": "Closing: dark center inside a bright ring"
+    },
+    {
+      "title": "Astronomers reveal first image of the black hole at the heart of our galaxy",
+      "publisher": "European Southern Observatory (ESO)",
+      "url": "https://www.eso.org/public/news/eso2208-eht-mw/",
+      "accessed": "2026-12-27",
+      "supports": "Related link: same telescope, our own galaxy’s black hole, 2022"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000056.jpg",
+    "render": "original",
+    "description": "First Event Horizon Telescope image of M87*, released in April 2019",
+    "creator": "Event Horizon Telescope Collaboration",
+    "source_page": "https://messenger.eso.org/public/images/eso1907a/",
+    "file_url": "https://cdn.eso.org/images/publicationjpg/eso1907a.jpg",
+    "license": "CC BY 4.0 under ESO’s media policy",
+    "credit": "EHT Collaboration",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to 2000 px with sips; no crop",
+    "restrictions": "Retain the visible credit and indicate changes on redistribution.",
+    "sha256": "aa262da9b48dbd46e29ceee11ae26a6923c6f8c4d12349a295542b37358ed90a",
+    "bytes": 100835,
+    "width": 2000,
+    "height": 1165
+  },
+  "drawing": {
+    "file": "MD000056-drawing.svg",
+    "description": "A globe ringed with small radio dishes linked by dotted baselines, aimed at a bright ring around an empty dark centre."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

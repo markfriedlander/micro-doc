@@ -7,27 +7,140 @@
   "kind": "work",
   "category": "Art",
   "date": null,
+  "format": 2,
   "headline": "Where the smile goes soft",
-  "body": "In the *Mona Lisa*, Leonardo da Vinci used glazes to ease the transitions from light to shadow, a technique called sfumato. At the corners of the mouth, the smile seems to dissolve into the cheeks. There’s just enough softness to make the expression feel as if it might change.",
-  "closing": "Try following the smile all the way to either corner.",
+  "turn": "Look straight at it, and it begins to leave.",
+  "body": "In the *Mona Lisa*, Leonardo da Vinci used glazes to give contours a smoky softness, a technique called sfumato. At the corners of the mouth, the smile seems to dissolve into shadow. Many art historians say that blur is why her expression seems to change.",
+  "story": [
+    {
+      "label": "The ride home",
+      "text": "Margaret Livingstone, a Harvard neuroscientist, is writing a book about art and the brain. In E. H. Gombrich’s *The Story of Art* she finds a piece of advice, as she recalls it: you’ve seen this painting a hundred times, but look at it.\n\nSo she does, and something flickers. Riding her bike home, she realizes what. “The smile came and went as a function of where my eyes were.”"
+    },
+    {
+      "label": "Beside the point",
+      "text": "Livingstone credits our eyes instead. The center of our gaze picks out detail. The edges miss detail but catch shadows. Look at her eyes, she says, and the shadows around her cheeks widen the smile. Look at her mouth, and it seems to vanish.\n\nTo forge the *Mona Lisa* well, Livingstone adds, you’d have to paint the mouth while looking away from it."
+    }
+  ],
+  "closing": "Look her in the eyes, and let the smile come to you.",
+  "related": [
+    {
+      "id": "MD000118",
+      "why": "Leonardo's two most famous paintings, and how fragile each became"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "italian-renaissance",
+      "name": "The Italian Renaissance"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Her smile, filtered three ways (Livingstone Lab, Harvard)",
+      "url": "https://livingstone.hms.harvard.edu/node/50"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
     {
-      "title": "From the Mona Lisa to the Wedding Feast at Cana",
-      "publisher": "Musée du Louvre",
-      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
-      "supports": "Leonardo used glazes to soften contours",
-      "quote": "Leonardo da Vinci’s sfumato technique, based on the use of glazes to create a ‘smoky’ effect with subtle contours and contrasts.",
-      "accessed": "2026-11-30"
+      "title": "Vision and Art",
+      "publisher": "Livingstone Lab, Harvard Medical School",
+      "url": "https://livingstone.hms.harvard.edu/node/50",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Beside the point: the smile vanishes when you look at the mouth"
     },
     {
-      "title": "Sublimation and Secularisation: Leonardo’s Mona Lisa",
-      "publisher": "Alexander Nagel / NYU Institute of Fine Arts",
-      "url": "https://www.ifa.nyu.edu/assets/pdfs/faculty/nagel_PDFs/Prado_Portraits_small.pdf#page=5",
-      "supports": "Describes how the corners of the mouth sit under the cheek",
-      "quote": "the corners of the mouth tucked under the flesh of the cheek.",
-      "accessed": "2026-11-30"
+      "title": "Vision and Art",
+      "publisher": "Livingstone Lab, Harvard Medical School",
+      "url": "https://livingstone.hms.harvard.edu/node/50",
+      "accessed": "2026-12-27",
+      "supports": "Beside the point, closing: look at her eyes and you see the smile"
+    },
+    {
+      "title": "Ways of seeing",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2012/11/ways-of-seeing",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the art historians’ explanation"
+    },
+    {
+      "title": "Ways of seeing",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2012/11/ways-of-seeing",
+      "accessed": "2026-12-27",
+      "supports": "Beside the point: Livingstone’s explanation instead"
+    },
+    {
+      "title": "Ways of seeing",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2012/11/ways-of-seeing",
+      "accessed": "2026-12-27",
+      "supports": "Beside the point: from her eyes, the cheek shadows expand the smile"
+    },
+    {
+      "title": "Ways of seeing",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2012/11/ways-of-seeing",
+      "accessed": "2026-12-27",
+      "supports": "Beside the point: the edge of vision is poor at detail"
+    },
+    {
+      "title": "What Is It With Mona Lisa's Smile? It's You!",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://www.nytimes.com/2000/11/21/science/what-is-it-with-mona-lisa-s-smile-it-s-you.html",
+      "accessed": "2026-12-27",
+      "supports": "The ride home: writing a book about art and the brain"
+    },
+    {
+      "title": "What Is It With Mona Lisa's Smile? It's You!",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://www.nytimes.com/2000/11/21/science/what-is-it-with-mona-lisa-s-smile-it-s-you.html",
+      "accessed": "2026-12-27",
+      "supports": "The ride home: Gombrich’s advice, as she recalls it"
+    },
+    {
+      "title": "What Is It With Mona Lisa's Smile? It's You!",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://www.nytimes.com/2000/11/21/science/what-is-it-with-mona-lisa-s-smile-it-s-you.html",
+      "accessed": "2026-12-27",
+      "supports": "The ride home: a flickering; the realization on the bike"
+    },
+    {
+      "title": "What Is It With Mona Lisa's Smile? It's You!",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://www.nytimes.com/2000/11/21/science/what-is-it-with-mona-lisa-s-smile-it-s-you.html",
+      "accessed": "2026-12-27",
+      "supports": "The ride home: the smile depends on where she looks"
+    },
+    {
+      "title": "What Is It With Mona Lisa's Smile? It's You!",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://www.nytimes.com/2000/11/21/science/what-is-it-with-mona-lisa-s-smile-it-s-you.html",
+      "accessed": "2026-12-27",
+      "supports": "Beside the point: center for detail, edges for shadows"
+    },
+    {
+      "title": "What Is It With Mona Lisa's Smile? It's You!",
+      "publisher": "The New York Times (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://www.nytimes.com/2000/11/21/science/what-is-it-with-mona-lisa-s-smile-it-s-you.html",
+      "accessed": "2026-12-27",
+      "supports": "Beside the point: the forger’s problem"
+    },
+    {
+      "title": "From the 'Mona Lisa' to 'The Wedding Feast at Cana'",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover: glazes and sfumato"
+    },
+    {
+      "title": "From the 'Mona Lisa' to 'The Wedding Feast at Cana'",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+      "accessed": "2026-12-27",
+      "supports": "Related link: how fragile the painting became"
     }
   ],
   "experience": [],
@@ -43,28 +156,21 @@
     "accessed": "2026-11-30",
     "modifications": "Resampled to a 2000 px long edge and encoded as JPEG; no crop",
     "restrictions": null,
-    "notes": null,
     "file": "MD000038.jpg",
     "sha256": "10513f0a4c66cc7ef043cc44382fa09799165e12498a31b0992c67a38176afc4",
     "bytes": 690777,
     "width": 1338,
     "height": 2000
   },
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli",
-    "model": "GPT-6"
-  },
-  "status": "approved",
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-12-01",
-    "review": "content/reviews/MD000038.json",
-    "revision_notes": null
-  },
   "drawing": {
     "file": "MD000038-drawing.svg",
     "description": "A single smile line, solid at the centre, breaking into ever finer dashes and dots as it reaches each corner."
   },
-  "revision": 2
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
 }

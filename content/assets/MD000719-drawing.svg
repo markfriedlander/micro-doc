@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="28" y="30" width="112" height="86" rx="2"/>
+    <circle cx="34" cy="36" r="0.9" fill="currentColor"/><circle cx="134" cy="36" r="0.9" fill="currentColor"/><circle cx="34" cy="110" r="0.9" fill="currentColor"/><circle cx="134" cy="110" r="0.9" fill="currentColor"/>
+    <rect x="40" y="60" width="14" height="30"/><path d="M54 60V90M54 67.500H57M54 75H57M54 82.500H57"/>
+    <circle cx="44.500" cy="66" r="0.8"/><circle cx="44.500" cy="84" r="0.8"/>
+    <path d="M57 62H112C117 62 120 68 120 75C120 82 117 88 112 88H57Z"/>
+    <circle cx="104" cy="75" r="5"/>
+    <path d="M127 101L111 76C108 71 103 71 102.500 76" stroke-width="1.8"/><circle cx="128" cy="103" r="2.500"/>
+    <path d="M72 44V104" stroke-width="2"/><circle cx="72" cy="40" r="4"/><path d="M66 56H78M66 94H78"/>
+    <path d="M160 106c-3 -4 1 -9 6 -8c5 -1 9 3 7 7c-1 5 -10 6 -13 1Z"/><path stroke-width="0.8" d="M163 102c2 1 2 3 4 4M167 100c1 2 3 2 4 4"/>
+    <path stroke-width="0.8" d="M156 113.500H178"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.5">PIN, HOOK, COVER</text>
+</svg>

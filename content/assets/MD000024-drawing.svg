@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 99 L128 47 Q139 40 145 47 Q150 55 140 61 L52 106"/>
+    <circle cx="47" cy="104" r="4.5"/>
+    <path d="M58 94 l4 6"/>
+    <circle cx="150" cy="96" r="12"/>
+    <path d="M141 88 q6 8 0 16 M159 88 q-6 8 0 16"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">$1.10</text>
+</svg>

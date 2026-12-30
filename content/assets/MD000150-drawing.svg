@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 100H180" stroke-width="1"/>
+    <path d="M30 100V34H170V100"/>
+    <path d="M52 34V45M74 34V45M96 34V45M118 34V45M140 34V45M162 34V45M30 45H170M63 45V56M85 45V56M107 45V56M129 45V56M151 45V56M30 56H170M52 56V67M74 56V67M96 56V67M118 56V67M140 56V67M162 56V67M30 67H170M63 67V78M85 67V78M107 67V78M129 67V78M151 67V78M30 78H170M52 78V89M74 78V89M96 78V89M118 78V89M140 78V89M162 78V89M30 89H170M63 89V100M85 89V100M107 89V100M129 89V100M151 89V100" stroke-width="0.6"/>
+    <path d="M54 86c4-2 6-8 3-8s-3 8 3 8c4 0 6-8 3-8s-3 8 3 8c4 0 6-8 3-8s-3 8 3 8c4 0 6-8 3-8s-3 8 3 8c4 0 6-8 3-8s-3 8 3 8c4 0 6-8 3-8s-3 8 3 8c4 0 6-8 3-8s-3 8 3 8c4 0 6-2 8-4" stroke-width="1.4"/>
+    <path d="M112 85c3-3 6-3 8 0s5 3 8-1" stroke-width="1.4"/>
+    <path d="M58 113v-11c0-2 1.500-3 3-3h4c1.500 0 3 1 3 3v11zM61.500 99v-3h3v3M58 105h10" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">DARAA, 2011</text>
+</svg>

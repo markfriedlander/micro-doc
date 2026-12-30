@@ -1,0 +1,314 @@
+{
+  "id": "MD000535",
+  "subject": {
+    "title": "Joseph Smith (Mormonism / Latter-day Saints)",
+    "canon_ref": "canon.txt:1163"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": {
+    "display": "1830",
+    "kind": "founded",
+    "start": 1830,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A farmer’s son went into the woods to ask God a question.",
+  "turn": "What if God had not finished speaking?",
+  "body": "Joseph Smith said that God and Jesus appeared to him when he was fourteen and told him every church was wrong. In 1830 he founded what became The Church of Jesus Christ of Latter-day Saints. Its founding claim: revelation did not end with the Bible.",
+  "story": [
+    {
+      "label": "The grove",
+      "text": "In the best-known account, from 1838, it is early spring, 1820. Revivals are stirring his part of New York, and Methodists, Presbyterians and Baptists compete for converts. Which is right? Smith reads in the Epistle of James that whoever lacks wisdom should “ask of God.”\n\nSo he goes into the woods and prays aloud. Two figures appear in light, he says, and he is told to join no church."
+    },
+    {
+      "label": "The preacher",
+      "text": "A few days later, Smith recalled, he told a Methodist preacher, who answered with contempt. There were no visions or revelations now; “all such things had ceased with the apostles.”\n\nSmith’s tellings vary in detail, and his church’s own essay says historical research alone can prove neither the vision nor the case against it. But between him and the preacher lay one question: had God stopped speaking?"
+    },
+    {
+      "label": "More scripture",
+      "text": "In 1830 Smith published the *Book of Mormon*, about Israelites led to the Americas and visited by the risen Christ. He said an angel had shown him golden plates, and that he translated them under divine guidance. Latter-day Saints hold it as scripture. Critics disagree about its origin; some think Smith wrote it alone.\n\nThe Bible, writes historian Richard Bushman, lost “its monopoly on the word of God.”",
+      "picture": {
+        "kind": "image",
+        "file": "MD000535-b3.jpg",
+        "description": "The title page of an 1830 copy of the Book of Mormon, printed at Palmyra, New York. It calls the book “an account written by the hand of Mormon, upon plates taken from the plates of Nephi.”",
+        "creator": "Joseph Smith; printed by E. B. Grandin, Palmyra",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Book_of_Mormon-_An_Account_Written_by_the_Hand_of_Mormon_upon_Plates_Taken_from_the_Plates_of_Nephi.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/The_Book_of_Mormon-_An_Account_Written_by_the_Hand_of_Mormon_upon_Plates_Taken_from_the_Plates_of_Nephi.jpg",
+        "license": "Public domain",
+        "credit": "Library of Congress, public domain, via Wikimedia Commons",
+        "accessed": "2026-12-21",
+        "modifications": "Downscaled from 3081 × 4568 to 2000 px on the long edge with sips. No crop.",
+        "restrictions": null,
+        "sha256": "66f82777bfb557dcac7085f4605fa9771f3b91a482ede01383d0acac704ab8ce",
+        "bytes": 724916,
+        "width": 1349,
+        "height": 2000
+      }
+    },
+    {
+      "label": "Still speaking",
+      "text": "When questions arose, Smith would call on God and dictate words in the voice of the Lord. Many of these became scripture. The faith’s ninth article says God “will yet reveal many great and important things.”\n\nIn 1844 a mob shot Smith and his brother Hyrum in an Illinois jail. Those who followed Brigham Young went to Utah. Revelation, they hold, continued through the church’s presidents."
+    },
+    {
+      "label": "What it can change",
+      "text": "Smith, citing revelation, introduced plural marriage. Congress outlawed it. In 1890, after what the church describes as another revelation, its president issued the manifesto that led to its end.\n\nFrom the mid-1800s the church did not ordain men of Black African descent to its priesthood. In June 1978 its leaders announced a revelation lifting the bar. Today it disavows the theories once offered to explain it."
+    }
+  ],
+  "meaning": "One way to see it: a closed scripture asks to be interpreted; an open one asks you to keep listening. That gives believers somewhere to take new questions. It also raises an old one, for them and for doubters: how would you know?",
+  "closing": "If someone told you God had just spoken to them, what would you ask first?",
+  "related": [
+    {
+      "id": "MD000420",
+      "why": "An apostle whose own turning point was, in his words, a revelation."
+    },
+    {
+      "id": "MD000437",
+      "why": "Another man who went off alone to pray and came back, believers hold, with a revelation."
+    },
+    {
+      "id": "MD000451",
+      "why": "An earlier break: one man’s argument with his church, carried by the printing press."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Joseph Smith, by Richard L. Bushman (Britannica)",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844"
+    },
+    {
+      "kind": "read",
+      "title": "First Vision Accounts (the church’s own essay)",
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts?lang=eng"
+    },
+    {
+      "kind": "read",
+      "title": "Smith’s history in manuscript (The Joseph Smith Papers)",
+      "url": "https://www.josephsmithpapers.org/paper-summary/history-circa-june-1839-circa-1841-draft-2/3"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "Headline: a farmer’s son"
+    },
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "Body: at fourteen; God and Jesus appeared; all the churches wrong"
+    },
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "Body and date: the church organized in 1830"
+    },
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "More scripture: an angel, golden plates, translation under divine guidance"
+    },
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "More scripture: Israelites in the Americas; a visit from Christ after his resurrection"
+    },
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "Turn, body and More scripture: the Bible’s monopoly broken"
+    },
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "Still speaking: dictated in the voice of the Lord"
+    },
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "Still speaking: killed in jail, 27 June 1844"
+    },
+    {
+      "title": "Joseph Smith, by Richard L. Bushman",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844",
+      "accessed": "2026-12-21",
+      "supports": "Still speaking: Brigham Young; Utah"
+    },
+    {
+      "title": "Book of Mormon",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Book-of-Mormon",
+      "accessed": "2026-12-21",
+      "supports": "More scripture: critics disagree about its origin"
+    },
+    {
+      "title": "History, circa June 1839–circa 1841 [Draft 2], page 3",
+      "publisher": "The Joseph Smith Papers",
+      "url": "https://www.josephsmithpapers.org/paper-summary/history-circa-june-1839-circa-1841-draft-2/3",
+      "accessed": "2026-12-21",
+      "supports": "The grove: into the woods, early spring 1820"
+    },
+    {
+      "title": "History, circa June 1839–circa 1841 [Draft 2], page 3",
+      "publisher": "The Joseph Smith Papers",
+      "url": "https://www.josephsmithpapers.org/paper-summary/history-circa-june-1839-circa-1841-draft-2/3",
+      "accessed": "2026-12-21",
+      "supports": "The grove: two figures in light; join none of the churches"
+    },
+    {
+      "title": "History, circa June 1839–circa 1841 [Draft 2], page 3",
+      "publisher": "The Joseph Smith Papers",
+      "url": "https://www.josephsmithpapers.org/paper-summary/history-circa-june-1839-circa-1841-draft-2/3",
+      "accessed": "2026-12-21",
+      "supports": "The preacher: contempt; no visions or revelations in these days"
+    },
+    {
+      "title": "Joseph Smith—History 1",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "The preacher: such things ceased with the apostles"
+    },
+    {
+      "title": "Joseph Smith—History 1",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "The grove: three denominations competing"
+    },
+    {
+      "title": "Joseph Smith—History 1",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "The grove: the Epistle of James"
+    },
+    {
+      "title": "First Vision Accounts (Gospel Topics Essays)",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "The preacher: details vary between accounts"
+    },
+    {
+      "title": "First Vision Accounts (Gospel Topics Essays)",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "The preacher: history alone cannot settle it"
+    },
+    {
+      "title": "First Vision Accounts (Gospel Topics Essays)",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "The grove: the best-known account is that of 1838"
+    },
+    {
+      "title": "The Articles of Faith",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "Still speaking: the ninth article of faith"
+    },
+    {
+      "title": "Official Declaration 1",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/1?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "What it can change: plural marriage begun, after a revelation to Smith"
+    },
+    {
+      "title": "Official Declaration 1",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/1?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "What it can change: outlawed by the United States"
+    },
+    {
+      "title": "Official Declaration 1",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/1?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "What it can change: the manifesto of 1890"
+    },
+    {
+      "title": "Race and the Priesthood (Gospel Topics Essays)",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/race-and-the-priesthood?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "What it can change: mid-1800s to 1978"
+    },
+    {
+      "title": "Race and the Priesthood (Gospel Topics Essays)",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/race-and-the-priesthood?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "What it can change: the church disavows the old theories"
+    },
+    {
+      "title": "Official Declaration 2",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/2?lang=eng",
+      "accessed": "2026-12-21",
+      "supports": "What it can change and Still speaking: the 1978 revelation through the church’s president"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000535.jpg",
+    "render": "original",
+    "description": "A painted portrait of Joseph Smith, about 1842: dark coat, high white collar and cravat, one hand resting in the foreground, with a dim landscape behind him.",
+    "creator": "Unknown; possibly William Warner Major",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Smith,_Jr._portrait_owned_by_Joseph_Smith_III.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Joseph_Smith%2C_Jr._portrait_owned_by_Joseph_Smith_III.jpg",
+    "license": "Public domain",
+    "credit": "Community of Christ archives (painting, c. 1842), public domain, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "None: original 747 × 1000 px kept, the only size offered; no crop.",
+    "restrictions": null,
+    "sha256": "07879edf12a69478f314b883bb12bb158a694837e238a7105566f8b910510a2d",
+    "bytes": 291159,
+    "width": 747,
+    "height": 1000
+  },
+  "drawing": {
+    "file": "MD000535-drawing.svg",
+    "description": "A small figure kneels among tall bare trees, with a faint shaft of light, drawn in dashes, falling through the clearing. Labelled ASK OF GOD."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "format": 2,
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

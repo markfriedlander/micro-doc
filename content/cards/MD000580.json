@@ -1,0 +1,339 @@
+{
+  "id": "MD000580",
+  "subject": {
+    "title": "Edward Jenner – Smallpox Vaccine",
+    "canon_ref": "canon.txt:183"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1796",
+    "kind": "discovered",
+    "start": 1796,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Jenner tried to give an eight-year-old boy smallpox.",
+  "turn": "Farm country already trusted cowpox. Jenner put it to the test.",
+  "body": "In 1796 the English doctor Edward Jenner put matter from a dairymaid’s cowpox sore into James Phipps’s arm. Weeks later he put in smallpox. “No disease followed.” That test became the basis for vaccination, and in 1980 the world was declared free of smallpox.",
+  "story": [
+    {
+      "label": "Farm knowledge",
+      "text": "Cowpox was a mild disease that people caught from cows. In south-west England it was recognised that it also protected them from smallpox afterwards.\n\nSome acted on it. In 1774, during a smallpox outbreak, a farmer named Benjamin Jesty deliberately gave cowpox to his wife and two sons. It was thirty-one years before a medical journal recorded it."
+    },
+    {
+      "label": "The boy",
+      "text": "May 1796. Sarah Nelmes, a dairymaid, has caught cowpox from her master’s cows through a scratch from a thorn. Jenner takes matter from the sore on her hand.\n\nOn 14 May he puts it into two shallow cuts in the arm of James Phipps, his gardener’s son. On the ninth day the boy is chilly, with a slight headache. The next day he is “perfectly well.”"
+    },
+    {
+      "label": "The test",
+      "text": "People were already being given smallpox on purpose, through a scratch in the arm. It was risky, but less deadly than catching it. The practice handed Jenner a test: would it take in Phipps?\n\nOn 1 July he puts fresh smallpox matter into both the boy’s arms. Nothing. Months later he tries again. Nothing. But one boy isn’t proof, and in 1797 the Royal Society turns his paper down."
+    },
+    {
+      "label": "No cow needed",
+      "text": "Spring 1798: cowpox is back. Jenner takes it from a cow to William Summers, five. From his arm it goes to a second child, then a third, a fourth, a fifth. It loses nothing on the way.\n\nHis nephew tries smallpox on two of them. Neither falls ill. To be sure the matter works, he also gives it to someone who never had cowpox. That patient gets smallpox.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000580-b4.svg",
+        "description": "A cow, then a row of five children, with an arrow from each to the next: cowpox passed from arm to arm. Labelled ONE COW, FIVE CHILDREN."
+      }
+    },
+    {
+      "label": "A living chain",
+      "text": "The chain could cross an ocean. Dried on thread or sealed between glass plates, the vaccine was unreliable on journeys and in warm climates.\n\nSo in 1803 a Spanish expedition sailed for the Americas with twenty-two orphan boys, aged three to nine. Two at a time, every ninth or tenth day, they were vaccinated from the arms of the last pair. The vaccine arrived alive."
+    }
+  ],
+  "meaning": "Jenner didn’t discover that cowpox protects. He did what turns a saying into medicine: tested it, checked the test, showed it could be passed on, and published it for others to try.",
+  "closing": "What do people around you swear by that nobody has tested?",
+  "related": [
+    {
+      "id": "MD000015",
+      "why": "Another cure that needed more than its first observation: Fleming saw the mould, and others made it a medicine."
+    },
+    {
+      "id": "MD000452",
+      "why": "Francis Bacon’s rule, nearly two centuries earlier: count the cases where a thing is absent, too."
+    },
+    {
+      "id": "MD000356",
+      "why": "Thucydides saw a plague from the inside, and wrote down its symptoms for whoever met it next."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Jenner’s tests, explained (James Lind Library)",
+      "url": "https://www.jameslindlibrary.org/articles/edward-jenners-1798-report-of-challenge-experiments-demonstrating-the-protective-effects-of-cowpox-against-smallpox/"
+    },
+    {
+      "kind": "read",
+      "title": "How children carried the vaccine around the world (JSTOR Daily)",
+      "url": "https://daily.jstor.org/how-children-took-the-smallpox-vaccine-around-the-world"
+    },
+    {
+      "kind": "read",
+      "title": "Jenner’s own account, 1798 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": "well_supported",
+  "sources": [
+    {
+      "title": "Edward Jenner’s 1798 report of challenge experiments demonstrating the protective effects of cowpox against smallpox",
+      "publisher": "The James Lind Library",
+      "url": "https://www.jameslindlibrary.org/articles/edward-jenners-1798-report-of-challenge-experiments-demonstrating-the-protective-effects-of-cowpox-against-smallpox/",
+      "accessed": "2026-12-21",
+      "supports": "Turn; Farm knowledge; Meaning: known in south-west England"
+    },
+    {
+      "title": "Edward Jenner’s 1798 report of challenge experiments demonstrating the protective effects of cowpox against smallpox",
+      "publisher": "The James Lind Library",
+      "url": "https://www.jameslindlibrary.org/articles/edward-jenners-1798-report-of-challenge-experiments-demonstrating-the-protective-effects-of-cowpox-against-smallpox/",
+      "accessed": "2026-12-21",
+      "supports": "Farm knowledge: Benjamin Jesty, 1774"
+    },
+    {
+      "title": "Edward Jenner’s 1798 report of challenge experiments demonstrating the protective effects of cowpox against smallpox",
+      "publisher": "The James Lind Library",
+      "url": "https://www.jameslindlibrary.org/articles/edward-jenners-1798-report-of-challenge-experiments-demonstrating-the-protective-effects-of-cowpox-against-smallpox/",
+      "accessed": "2026-12-21",
+      "supports": "Farm knowledge: Jesty’s wife and two sons"
+    },
+    {
+      "title": "Edward Jenner’s 1798 report of challenge experiments demonstrating the protective effects of cowpox against smallpox",
+      "publisher": "The James Lind Library",
+      "url": "https://www.jameslindlibrary.org/articles/edward-jenners-1798-report-of-challenge-experiments-demonstrating-the-protective-effects-of-cowpox-against-smallpox/",
+      "accessed": "2026-12-21",
+      "supports": "Farm knowledge: recorded 31 years later"
+    },
+    {
+      "title": "Edward Jenner’s 1798 report of challenge experiments demonstrating the protective effects of cowpox against smallpox",
+      "publisher": "The James Lind Library",
+      "url": "https://www.jameslindlibrary.org/articles/edward-jenners-1798-report-of-challenge-experiments-demonstrating-the-protective-effects-of-cowpox-against-smallpox/",
+      "accessed": "2026-12-21",
+      "supports": "The test: the Royal Society"
+    },
+    {
+      "title": "Edward Jenner’s 1798 report of challenge experiments demonstrating the protective effects of cowpox against smallpox",
+      "publisher": "The James Lind Library",
+      "url": "https://www.jameslindlibrary.org/articles/edward-jenners-1798-report-of-challenge-experiments-demonstrating-the-protective-effects-of-cowpox-against-smallpox/",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: he published it"
+    },
+    {
+      "title": "History of Smallpox",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/smallpox/about/history.html",
+      "accessed": "2026-12-21",
+      "supports": "Headline; Body; The boy: James Phipps, eight, the gardener’s son"
+    },
+    {
+      "title": "History of Smallpox",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/smallpox/about/history.html",
+      "accessed": "2026-12-21",
+      "supports": "The test: variolation was less deadly than smallpox caught naturally"
+    },
+    {
+      "title": "History of Smallpox",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/smallpox/about/history.html",
+      "accessed": "2026-12-21",
+      "supports": "The test: smallpox given through a scratch"
+    },
+    {
+      "title": "History of Smallpox",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/smallpox/about/history.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: the basis for vaccination"
+    },
+    {
+      "title": "History of Smallpox",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/smallpox/about/history.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: declared free of smallpox in 1980"
+    },
+    {
+      "title": "How Children Took the Smallpox Vaccine around the World",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/how-children-took-the-smallpox-vaccine-around-the-world",
+      "accessed": "2026-12-21",
+      "supports": "Farm knowledge: cowpox was milder"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The boy: Sarah Nelmes"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The boy: the thorn"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The boy: 14 May, two shallow cuts"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The boy: the ninth day, then perfectly well"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The boy: perfectly well"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Headline; Body; The test: 1 July, smallpox matter"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Headline: Jenner’s own phrase for these tests"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "No cow needed: checking the matter"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body; The test: both arms, no disease"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "The test: tried again months later"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "No cow needed: William Summers"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "No cow needed: five children, nothing lost"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "No cow needed: the nephew tests two"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "No cow needed: neither fell ill"
+    },
+    {
+      "title": "An Inquiry into the Causes and Effects of the Variolæ Vaccinæ (Edward Jenner, 1798)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/29414/29414-h/29414-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "No cow needed: the comparison patient"
+    },
+    {
+      "title": "How Children Took the Smallpox Vaccine around the World",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/how-children-took-the-smallpox-vaccine-around-the-world",
+      "accessed": "2026-12-21",
+      "supports": "A living chain: thread and glass were unreliable"
+    },
+    {
+      "title": "How Children Took the Smallpox Vaccine around the World",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/how-children-took-the-smallpox-vaccine-around-the-world",
+      "accessed": "2026-12-21",
+      "supports": "A living chain: thread and glass"
+    },
+    {
+      "title": "How Children Took the Smallpox Vaccine around the World",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/how-children-took-the-smallpox-vaccine-around-the-world",
+      "accessed": "2026-12-21",
+      "supports": "A living chain: twenty-two orphan boys"
+    },
+    {
+      "title": "How Children Took the Smallpox Vaccine around the World",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/how-children-took-the-smallpox-vaccine-around-the-world",
+      "accessed": "2026-12-21",
+      "supports": "A living chain: in pairs, arm to arm"
+    },
+    {
+      "title": "How Children Took the Smallpox Vaccine around the World",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/how-children-took-the-smallpox-vaccine-around-the-world",
+      "accessed": "2026-12-21",
+      "supports": "A living chain: it stayed active"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000580.jpg",
+    "render": "original",
+    "description": "Jenner’s 1798 book, open at Case XVII, the boy’s case. The facing plate shows Sarah Nelmes’s hand with its cowpox sores. (The small one on the finger was copied from another patient.)",
+    "creator": "Edward Jenner (book, 1798); photograph by Wellcome Images",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_hand_of_Sarah_Nelmes_infected_with_the_cowpox._Wellcome_L0043483.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/The_hand_of_Sarah_Nelmes_infected_with_the_cowpox._Wellcome_L0043483.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Wellcome Collection, L0043483. CC BY 4.0",
+    "accessed": "2026-12-21",
+    "modifications": "downscaled to 2000 px with sips; no crop",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "42b9a9684b8889f3e08b2a62752363e5c6b55c4e006a5d8174191ce5b3849ab2",
+    "width": 2000,
+    "height": 1340,
+    "bytes": 397305
+  },
+  "drawing": {
+    "file": "MD000580-drawing.svg",
+    "description": "A boy with a small cow’s head on his chest and a lancet at each arm. The lancets carry spots, for smallpox; his skin stays clear. Labelled THE TEST."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

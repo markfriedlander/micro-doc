@@ -1,0 +1,224 @@
+{
+  "id": "MD000508",
+  "subject": {
+    "title": "Poems of Robert Burns",
+    "canon_ref": "canon.txt:394 Burns – Poems"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1786",
+    "kind": "published",
+    "start": 1786,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Robert Burns wrote an apology to a mouse.",
+  "turn": "By the last verse, he envies it.",
+  "body": "Robert Burns’s *To a Mouse*, dated 1785, speaks to a field mouse whose nest the poet’s plough has just broken open. It gave us the proverb about best-laid schemes, then ends somewhere darker. It was published the next year in *Poems, Chiefly in the Scottish Dialect*.",
+  "story": [
+    {
+      "label": "The nest",
+      "text": "November 1785, says the poem’s title; Mossgiel farm, says an editor’s note. In Burns’s lines a plough crashes through a nest of leaves and stubble.\n\nA farmhand named Blane later said he chased the mouse with the plough-spade, and that Burns rebuked him: what harm had the poor mouse done? In the poem Burns is sorry that “man’s dominion / Has broken nature’s social union.” He calls himself her “fellow-mortal.”"
+    },
+    {
+      "label": "The schemes",
+      "text": "The mouse had planned ahead. She saw winter coming and built somewhere snug. So Burns consoles her: “The best-laid schemes o’ mice an’ men / Gang aft agley,” often go awry.\n\nThat line became a proverb. But one more verse follows. She is blest compared with him, he says: “The present only toucheth thee.” He looks back on dreary prospects, “An’ forward, tho’ I canna see, / I guess an’ fear!”"
+    },
+    {
+      "label": "His own scheme",
+      "text": "By 1786 Burns had a plan: Jamaica, as a book-keeper on a plantation worked by enslaved people. He printed his poems partly to pay the fare.\n\nHis chest was bound for the port, he wrote, when a friend got a letter. Its writer thought Edinburgh would encourage Burns. It “overthrew all my schemes, by opening new prospects.” He went there instead. This time the scheme that went agley was his."
+    }
+  ],
+  "closing": "If only the present could touch you, what would you stop fearing?",
+  "related": [
+    {
+      "id": "MD000097",
+      "why": "Steinbeck took his title from this poem’s most famous line."
+    },
+    {
+      "id": "MD000246",
+      "why": "Another poem from a stubble field: Keats walked past one, then wrote To Autumn."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "To a Mouse",
+      "publisher": "National Trust for Scotland",
+      "url": "https://www.nts.org.uk/stories/to-a-mouse",
+      "accessed": "2026-12-21",
+      "supports": "Body / The nest: written in 1785, when Burns was farming; published the next year in Poems, Chiefly in the Scottish Dialect"
+    },
+    {
+      "title": "To a Mouse",
+      "publisher": "National Trust for Scotland",
+      "url": "https://www.nts.org.uk/stories/to-a-mouse",
+      "accessed": "2026-12-21",
+      "supports": "Headline / body: the wrecked nest prompts the poem"
+    },
+    {
+      "title": "To a Mouse",
+      "publisher": "National Trust for Scotland",
+      "url": "https://www.nts.org.uk/stories/to-a-mouse",
+      "accessed": "2026-12-21",
+      "supports": "Body / The schemes / related: the famous line became a proverb and gave Steinbeck his title"
+    },
+    {
+      "title": "The Complete Works of Robert Burns, edited by Allan Cunningham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/18500/pg18500.txt",
+      "accessed": "2026-12-21",
+      "supports": "The nest: November 1785, from the poem's own title"
+    },
+    {
+      "title": "The Complete Works of Robert Burns, edited by Allan Cunningham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/18500/pg18500.txt",
+      "accessed": "2026-12-21",
+      "supports": "The nest: Mossgiel farm; Blane's account"
+    },
+    {
+      "title": "The Complete Works of Robert Burns, edited by Allan Cunningham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/18500/pg18500.txt",
+      "accessed": "2026-12-21",
+      "supports": "The nest: what Burns asked"
+    },
+    {
+      "title": "The Complete Works of Robert Burns, edited by Allan Cunningham",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/18500/pg18500.txt",
+      "accessed": "2026-12-21",
+      "supports": "The nest: Mossgiel"
+    },
+    {
+      "title": "To a Mouse",
+      "publisher": "BBC Scotland: Robert Burns",
+      "url": "https://www.bbc.co.uk/arts/robertburns/works/to_a_mouse/",
+      "accessed": "2026-12-21",
+      "supports": "The nest: the apology"
+    },
+    {
+      "title": "To a Mouse",
+      "publisher": "BBC Scotland: Robert Burns",
+      "url": "https://www.bbc.co.uk/arts/robertburns/works/to_a_mouse/",
+      "accessed": "2026-12-21",
+      "supports": "The nest: fellow-mortal"
+    },
+    {
+      "title": "To a Mouse",
+      "publisher": "BBC Scotland: Robert Burns",
+      "url": "https://www.bbc.co.uk/arts/robertburns/works/to_a_mouse/",
+      "accessed": "2026-12-21",
+      "supports": "The nest: the blade (coulter) crashes through"
+    },
+    {
+      "title": "To a Mouse",
+      "publisher": "BBC Scotland: Robert Burns",
+      "url": "https://www.bbc.co.uk/arts/robertburns/works/to_a_mouse/",
+      "accessed": "2026-12-21",
+      "supports": "The schemes: the mouse saw winter coming and built"
+    },
+    {
+      "title": "To a Mouse",
+      "publisher": "BBC Scotland: Robert Burns",
+      "url": "https://www.bbc.co.uk/arts/robertburns/works/to_a_mouse/",
+      "accessed": "2026-12-21",
+      "supports": "The schemes: the proverb"
+    },
+    {
+      "title": "To a Mouse",
+      "publisher": "BBC Scotland: Robert Burns",
+      "url": "https://www.bbc.co.uk/arts/robertburns/works/to_a_mouse/",
+      "accessed": "2026-12-21",
+      "supports": "Turn / The schemes: the last verse"
+    },
+    {
+      "title": "Burns and Georgian print culture",
+      "publisher": "National Trust for Scotland",
+      "url": "https://www.nts.org.uk/collections/themes/burns-and-georgian-print-culture",
+      "accessed": "2026-12-21",
+      "supports": "His own scheme: the plantation job, and the book as a way to raise the fare"
+    },
+    {
+      "title": "Burns and Georgian print culture",
+      "publisher": "National Trust for Scotland",
+      "url": "https://www.nts.org.uk/collections/themes/burns-and-georgian-print-culture",
+      "accessed": "2026-12-21",
+      "supports": "His own scheme: he never went"
+    },
+    {
+      "title": "The Letters of Robert Burns",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/9863/9863-h/9863-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "His own scheme: the chest, the letter and the schemes (to Dr Moore, 1787)"
+    },
+    {
+      "title": "The Letters of Robert Burns",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/9863/9863-h/9863-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "His own scheme: the letter"
+    },
+    {
+      "title": "The Letters of Robert Burns",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/9863/9863-h/9863-h.htm",
+      "accessed": "2026-12-21",
+      "supports": "His own scheme: encouragement in Edinburgh, and he went"
+    },
+    {
+      "title": "Mapping Keats’s Progress: 19 September 1819",
+      "publisher": "University of Victoria",
+      "url": "https://johnkeats.uvic.ca/1819-09-19.html",
+      "accessed": "2026-12-21",
+      "supports": "Related (Keats): the stubble field he walked past before writing To Autumn"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "To a Mouse, read closely by Ishbel McFarlane (Scottish Poetry Library)",
+      "url": "https://www.scottishpoetrylibrary.org.uk/poem/mouse/"
+    },
+    {
+      "kind": "read",
+      "title": "Burns and Georgian print culture (National Trust for Scotland)",
+      "url": "https://www.nts.org.uk/collections/themes/burns-and-georgian-print-culture"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000508.jpg",
+    "render": "original",
+    "description": "Robert Burns, painted by Alexander Nasmyth in 1828, after the poet’s death: he stands with folded arms on a path at dusk, in hat, brown coat and boots, with the arch of the Brig o’ Doon behind him.",
+    "creator": "Alexander Nasmyth",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_Nasmyth_-_Robert_Burns,_1759_-_1796._Poet_-_Google_Art_Project.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Alexander_Nasmyth_-_Robert_Burns%2C_1759_-_1796._Poet_-_Google_Art_Project.jpg",
+    "license": "Public domain (painting of 1828; artist died 1840)",
+    "credit": "Alexander Nasmyth, Robert Burns (1828), National Galleries of Scotland, via Google Art Project / Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "Downscaled from 2914 × 4001 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "871cd2b14ab63bb322274bbeeb9d9dba7d61e597712fad4aeb3d266466e466d2",
+    "width": 1456,
+    "height": 2000,
+    "bytes": 802064
+  },
+  "drawing": {
+    "file": "MD000508-drawing.svg",
+    "description": "A plough blade cutting down through stubbled ground into a small round nest, and a mouse running clear of it across the stubble. Labelled NOVEMBER 1785."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,372 @@
+{
+  "id": "MD000325",
+  "subject": {
+    "title": "The Arnolfini Portrait — Jan van Eyck",
+    "canon_ref": "canon.txt:774 The Arnolfini Portrait — Jan van Eyck"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "1434",
+    "kind": "painted",
+    "start": 1434,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Above the mirror, the painter signed: Jan van Eyck was here.",
+  "turn": "What was he there to witness? Nobody is sure anymore.",
+  "body": "Jan van Eyck’s *Arnolfini Portrait* (1434), in the National Gallery, shows a richly dressed couple, probably in a reception room in Bruges. A mirror reflects two men at the door. For years it was read as a wedding witnessed by the painter. The Gallery no longer reads it that way.",
+  "story": [
+    {
+      "label": "The room",
+      "text": "1434, probably Bruges. A richly dressed man and woman stand in a room so convincing it looks as if Van Eyck simply removed a wall.\n\nLook closer, says the National Gallery. The chandelier cannot fit the space, there is no fireplace, the bed is too short and the mirror seems impossibly large. Every object was chosen to proclaim the couple’s wealth and status."
+    },
+    {
+      "label": "The mirror",
+      "text": "In the middle of the back wall hangs a convex mirror, its frame set with ten tiny painted scenes from the Passion of Christ.\n\nIn its glass you see the couple from behind and, beyond them, a door. Two men are coming in. One raises his arm. Just above, in flamboyant script: *Johannes de Eyck fuit hic. 1434.* Jan van Eyck was here.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000325-b2.jpg",
+        "description": "Detail of the painting: the signature “Johannes de Eyck fuit hic 1434” above the convex mirror, whose frame holds ten small roundels; in the glass, the couple seen from behind and two small figures in the doorway.",
+        "creator": "Jan van Eyck",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg",
+        "license": "Public domain (Wikimedia Commons; the painting dates from 1434)",
+        "credit": "Jan van Eyck, The Arnolfini Portrait, 1434. National Gallery, London (public domain, via Wikimedia Commons)",
+        "accessed": "2026-12-17",
+        "modifications": "Cropped to the signature and mirror (1050 × 1210 px region of the 4386 × 6000 original); not scaled.",
+        "restrictions": null,
+        "sha256": "1c75f06a9c128a01024aebd95d6b9a24d349d2d01c466b6052aedd4dcf98c6c1",
+        "width": 1050,
+        "height": 1210,
+        "bytes": 278702
+      }
+    },
+    {
+      "label": "A wedding",
+      "text": "1934. The art historian Erwin Panofsky reads the scene as a clandestine marriage. The groom’s raised forearm is an oath. The painter, reflected in the mirror, is the witness, and his signature, Panofsky concludes, gives the picture the power of a legal document.\n\nFor many years, the National Gallery says, that is how the painting was understood."
+    },
+    {
+      "label": "The wrong groom",
+      "text": "The groom even had a name. From 1861 it was universally assumed, Margaret Koster writes, that the couple were Giovanni di Arrigo Arnolfini, of a merchant family from Lucca, and his wife Jeanne Cenami.\n\nThen a document found by Jacques Paviot undid it. Giovanni di Arrigo married only in 1447, thirteen years after the painting and six years after Van Eyck’s death. So, Lorne Campbell showed, it cannot be him."
+    },
+    {
+      "label": "A wife who had died",
+      "text": "The likelier sitter is another Giovanni: Giovanni di Nicolao Arnolfini, in Bruges since 1419 or earlier. In 1426 he married Costanza Trenta.\n\nThen another document surfaced. On 26 February 1433, Costanza’s mother wrote a letter mentioning that her daughter was no longer alive. That is the year before the date above the mirror."
+    },
+    {
+      "label": "Two answers",
+      "text": "So who is she? Campbell tentatively suggested an unrecorded second wife. The National Gallery now calls her probably his second wife, identity unknown, and the raised hand apparently a greeting.\n\nKoster proposes something stranger: a portrait in memory of Costanza. In the chandelier, a candle burns on his side; on hers, Koster sees the remains of a burnt-out one. The living, she suggests, and the dead."
+    }
+  ],
+  "meaning": "Van Eyck painted a room that looks like a record and isn’t quite one. Its one plain statement is his own: he was here. Who the couple were, and what he came to see, scholars still argue; the Gallery calls the woman’s identity unknown.",
+  "closing": "Why would a painter sign a portrait the way a witness signs a document?",
+  "related": [
+    {
+      "id": "MD000119",
+      "why": "Two centuries on and further north, Vermeer also built light from tiny touches of paint: the Mauritshuis says he painted his pearl with only two strokes of white."
+    },
+    {
+      "id": "MD000039",
+      "why": "Another picture from the Low Countries that feels like a moment you have walked in on."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Arnolfini Portrait, with its full provenance (National Gallery)",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+    },
+    {
+      "kind": "read",
+      "title": "“A simple solution”: the memorial theory (Margaret Koster, Apollo, 2003)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988"
+    },
+    {
+      "kind": "watch",
+      "title": "A closer look at The Arnolfini Portrait (National Gallery)",
+      "url": "https://www.youtube.com/watch?v=wM6d9BOj4Ww"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "Cover, The room: a richly dressed couple; probably Giovanni di Nicolao di Arnolfini, merchant in Bruges, and his wife"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The room: reception room of a house in Bruges, within the likely identification"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "Date: signed and dated 1434; Headline and The mirror: the signature 'Jan van Eyck was here' above the mirror"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The mirror: the mirror reflects two men coming in, one raising his arm"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "The mirror: the couple seen from behind, a door between them"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "The mirror: ten roundels with scenes from the Passion of Christ"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "The mirror: ten spokes on the frame"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "The room: looks as if a wall were removed, but inconsistent"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "The room: chandelier, fireplace, bed, mirror"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "The room: objects chosen to proclaim wealth and status"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "Cover, A wedding, Turn: long read as a marriage ceremony, no longer"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wedding: Panofsky (1934) read a clandestine marriage witnessed by the painter in the mirror"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wedding: the signature as legal document"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wedding: 1934 date of Panofsky's treatment"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wedding: the groom's raised forearm as part of the oath, in Panofsky's reading"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "The wrong groom: from 1861, assumed to be Giovanni di Arrigo and Jeanne Cenami"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "The wrong groom: a Lucca merchant family"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "The wrong groom: Campbell's conclusion that it cannot be Giovanni di Arrigo, who married only in 1447, 13 years after the painting, six years after van Eyck's death"
+    },
+    {
+      "title": "Review of Lorne Campbell, The Fifteenth Century Netherlandish Schools, and another catalogue (Larry Silver, 1999)",
+      "publisher": "caa.reviews (College Art Association)",
+      "url": "https://m.caareviews.org/reviews/193",
+      "accessed": "2026-12-27",
+      "supports": "The wrong groom: the document showing the 1447 marriage was found by Jacques Paviot"
+    },
+    {
+      "title": "Jan van Eyck (active 1422, died 1441)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/artists/jan-van-eyck",
+      "accessed": "2026-12-17",
+      "supports": "The wrong groom: Van Eyck died in 1441 (1447 is six years later)"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wife who had died: Giovanni di Nicolao in Bruges since 1419 or earlier"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wife who had died: married Costanza Trenta in 1426"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wife who had died: her mother's letter of 26 February 1433"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wife who had died: the letter says Costanza is no longer alive; the year before the painting's date"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: Campbell's 'putative second wife'"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: probably his second wife, identity unknown"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: the raised hand apparently a greeting"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: Koster's view, a posthumous portrait of Costanza"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: the burnt-out candle, and Koster's reading of the two candles"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: one lit candle and one snuffed out"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: Campbell's assumed second wife is unrecorded"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "A wife who had died: the letter mentions Costanza is no longer alive"
+    },
+    {
+      "title": "The Arnolfini double portrait: a simple solution (Margaret L. Koster, Apollo, September 2003; Internet Archive copy of The Free Library text)",
+      "publisher": "Apollo (via The Free Library, archived by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: a burnt-out candle in the chandelier"
+    },
+    {
+      "title": "Jan van Eyck, The Arnolfini Portrait (NG186)",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "accessed": "2026-12-17",
+      "supports": "The wrong groom: the Arnolfini were a family of Italian merchants"
+    },
+    {
+      "title": "Girl with a Pearl Earring",
+      "publisher": "Mauritshuis",
+      "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/",
+      "accessed": "2026-12-17",
+      "supports": "Related (Vermeer): the pearl painted with only two strokes of white"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000325.jpg",
+    "render": "original",
+    "description": "The Arnolfini Portrait (1434): a man in a dark fur-trimmed robe and broad hat and a woman in a green gown stand hand in hand in a room probably in Bruges, a convex mirror on the wall between them and a small dog at their feet.",
+    "creator": "Jan van Eyck",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg",
+    "license": "Public domain (Wikimedia Commons; the painting dates from 1434)",
+    "credit": "Jan van Eyck, The Arnolfini Portrait, 1434. National Gallery, London (public domain, via Wikimedia Commons)",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 4386 × 6000 to 2000 px tall with sips; no crop.",
+    "restrictions": null,
+    "sha256": "e914bacb5de273c1093a161b9b0615d1a12da91dc4bb22a1da49471e873be063",
+    "width": 1462,
+    "height": 2000,
+    "bytes": 598133
+  },
+  "drawing": {
+    "file": "MD000325-drawing.svg",
+    "description": "A round convex mirror with ten small roundels on its frame; in its glass, a tiny doorway with two small figures, one with a raised arm. A looping flourish of signature runs above it. Labelled FUIT HIC."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

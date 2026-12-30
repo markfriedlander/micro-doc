@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 108h150"/>
+    <path d="M40 108V62l40-24 40 24v46"/>
+    <path d="M74 108V88h12v20"/>
+    <path d="M52 70h10v10H52zM98 70h10v10H98z" stroke-width="1"/>
+    <path d="M58 46c-2-8 4-10 3-16 5 5 4 9 7 11 1-6 5-8 5-13 4 6 5 11 2 18M92 44c0-6 4-8 4-13 4 5 5 9 2 15" stroke-width="1.2"/>
+    <path d="M138 98h28v-12h-28zM142 86v-6h20v6" stroke-width="1.2"/>
+    <circle cx="144" cy="102" r="5"/><circle cx="160" cy="102" r="5"/>
+    <path d="M166 92h8" stroke-width="1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE NARROW DOOR</text>
+</svg>

@@ -1,0 +1,267 @@
+{
+  "id": "MD000547",
+  "subject": {
+    "title": "St. Basil’s Cathedral (Red Square) — Russia",
+    "canon_ref": "canon.txt:908"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "1555–61",
+    "kind": "built",
+    "start": 1555,
+    "end": 1561,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "St. Basil was a barefoot holy man in the streets of Moscow.",
+  "turn": "How did he take over Ivan the Terrible’s victory church?",
+  "body": "The cathedral on Red Square was built in 1555–61 to mark Ivan the Terrible’s victory over Kazan. Officially it is the Cathedral of the Intercession: nine churches on one foundation. In 1588 a tenth was added, over Basil’s grave. That one gave the whole its name.",
+  "story": [
+    {
+      "label": "A war calendar",
+      "text": "Eight churches ring a tall one in the middle. Nearly all their dedications belong to the war of 1552. The middle one is for October 1, the feast of the Intercession, when the great assault on Kazan began. Another is for October 2, when the city fell; another for the day the tsar came home.\n\nJust one of the nine has no link to Kazan. It honours an icon.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000547-b1.svg",
+        "description": "A schematic plan, not to scale: one eight-sided church at the centre, four large and four small ones around it, and a shaded tenth added at one corner. Labelled NINE, THEN ONE."
+      }
+    },
+    {
+      "label": "The holy fool",
+      "text": "By tradition, Basil trained as a cobbler, lived on alms and went barefoot in summer heat and winter frost. Muscovites took such men for prophets, the English envoy Giles Fletcher wrote, and let them say whatever they liked, even about the tsar.\n\nFletcher, sent to Russia in 1588, also wrote of Basil, who would reprove the old emperor “for all his crueltie and oppressions done towards his people.”"
+    },
+    {
+      "label": "The tenth church",
+      "text": "Basil died in the 1550s and was buried where the cathedral now stands. In 1588 he was declared a saint, and Ivan’s son, Tsar Fyodor, had a church built over the grave.\n\nThe others held services on major feasts. Basil’s held them daily, and pilgrims came to a tomb they believed could heal. People said they were going to St. Basil’s. In time, that meant all of it."
+    }
+  ],
+  "meaning": "A tsar put up a monument to his conquest. The people who used it, day after day, called it after a man said to have scolded him.",
+  "closing": "Whose name sticks to a building: the one who ordered it, or the one people came for?",
+  "related": [
+    {
+      "id": "MD000218",
+      "why": "The square it stands on, and the walled one next door."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Blessed Basil, the man who got away with scolding Ivan the Terrible (Russia Beyond)",
+      "url": "https://www.rbth.com/history/327004-blessed-basil"
+    },
+    {
+      "kind": "read",
+      "title": "Inside the cathedral, chapel by chapel, in photographs (The Moscow Times)",
+      "url": "https://www.themoscowtimes.com/2022/01/17/architectural-treasures-of-moscow-st-basils-cathedral-a76060"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Russia’s defining monument, by William Brumfield",
+      "publisher": "Russia Beyond",
+      "url": "https://www.rbth.com/articles/2012/07/27/russias_defining_monument_16783.html",
+      "accessed": "2026-12-21",
+      "supports": "Body: the proper name"
+    },
+    {
+      "title": "Russia’s defining monument, by William Brumfield",
+      "publisher": "Russia Beyond",
+      "url": "https://www.rbth.com/articles/2012/07/27/russias_defining_monument_16783.html",
+      "accessed": "2026-12-21",
+      "supports": "Body, A war calendar: ordered by Ivan IV for Kazan"
+    },
+    {
+      "title": "Russia’s defining monument, by William Brumfield",
+      "publisher": "Russia Beyond",
+      "url": "https://www.rbth.com/articles/2012/07/27/russias_defining_monument_16783.html",
+      "accessed": "2026-12-21",
+      "supports": "A war calendar and its picture: eight around one"
+    },
+    {
+      "title": "Russia’s defining monument, by William Brumfield",
+      "publisher": "Russia Beyond",
+      "url": "https://www.rbth.com/articles/2012/07/27/russias_defining_monument_16783.html",
+      "accessed": "2026-12-21",
+      "supports": "A war calendar, picture: small and large churches alternate"
+    },
+    {
+      "title": "Russia’s defining monument, by William Brumfield",
+      "publisher": "Russia Beyond",
+      "url": "https://www.rbth.com/articles/2012/07/27/russias_defining_monument_16783.html",
+      "accessed": "2026-12-21",
+      "supports": "The holy fool: lived on alms"
+    },
+    {
+      "title": "Saint Basil’s Cathedral",
+      "publisher": "State Historical Museum, Moscow",
+      "url": "https://en.shm.ru/museum/hvb/",
+      "accessed": "2026-12-21",
+      "supports": "Body: built 1555–61, by order of Ivan, for the victory over Kazan"
+    },
+    {
+      "title": "Saint Basil’s Cathedral",
+      "publisher": "State Historical Museum, Moscow",
+      "url": "https://en.shm.ru/museum/hvb/",
+      "accessed": "2026-12-21",
+      "supports": "Body, The tenth church: the 1588 church on Basil’s grave"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "Body, A war calendar: nine churches on one foundation"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "A war calendar: October 1"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "A war calendar: October 2 and the tsar’s return"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "A war calendar: the one exception"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "The tenth church: canonization in 1588; death in the 1550s (this source says 1557, Brockhaus-Efron 1552)"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "The tenth church: Tsar Fyodor’s order"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "The tenth church: pilgrims"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "Body, turn, The tenth church: daily services gave the name"
+    },
+    {
+      "title": "The Cathedral of Blessed Basil of Moscow",
+      "publisher": "OrthoChristian.com (Sretensky Monastery)",
+      "url": "https://orthochristian.com/162924.html",
+      "accessed": "2026-12-21",
+      "supports": "The tenth church: the others only on feasts"
+    },
+    {
+      "title": "Blessed Basil of Moscow the Fool-For-Christ",
+      "publisher": "Orthodox Church in America",
+      "url": "https://www.oca.org/saints/lives/2023/08/02/102185-blessed-basil-of-moscow-the-fool-for-christ",
+      "accessed": "2026-12-21",
+      "supports": "Headline, The holy fool: barefoot in Moscow"
+    },
+    {
+      "title": "Blessed Basil of Moscow the Fool-For-Christ",
+      "publisher": "Orthodox Church in America",
+      "url": "https://www.oca.org/saints/lives/2023/08/02/102185-blessed-basil-of-moscow-the-fool-for-christ",
+      "accessed": "2026-12-21",
+      "supports": "The holy fool: trained as a cobbler"
+    },
+    {
+      "title": "Blessed Basil of Moscow the Fool-For-Christ",
+      "publisher": "Orthodox Church in America",
+      "url": "https://www.oca.org/saints/lives/2023/08/02/102185-blessed-basil-of-moscow-the-fool-for-christ",
+      "accessed": "2026-12-21",
+      "supports": "The tenth church: buried in the churchyard where the cathedral was built"
+    },
+    {
+      "title": "Russia at the Close of the Sixteenth Century (Giles Fletcher, Of the Russe Common Wealth, 1591; Hakluyt Society edition, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/russiaatcloseofs20bond/russiaatcloseofs20bond_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "The holy fool: taken for prophets, free to speak, even of the highest"
+    },
+    {
+      "title": "Russia at the Close of the Sixteenth Century (Giles Fletcher, Of the Russe Common Wealth, 1591; Hakluyt Society edition, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/russiaatcloseofs20bond/russiaatcloseofs20bond_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "The holy fool, meaning: Basil reproved Ivan"
+    },
+    {
+      "title": "Russia at the Close of the Sixteenth Century (Giles Fletcher, Of the Russe Common Wealth, 1591; Hakluyt Society edition, scanned text)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/russiaatcloseofs20bond/russiaatcloseofs20bond_djvu.txt",
+      "accessed": "2026-12-21",
+      "supports": "The holy fool: Fletcher sent to Russia in 1588"
+    },
+    {
+      "title": "Architectural Treasures of Moscow: St. Basil’s Cathedral",
+      "publisher": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2022/01/17/architectural-treasures-of-moscow-st-basils-cathedral-a76060",
+      "accessed": "2026-12-21",
+      "supports": "The tenth church: how the name spread"
+    },
+    {
+      "title": "Василий Блаженный (Brockhaus and Efron Encyclopedic Dictionary)",
+      "publisher": "Wikisource (Russian)",
+      "url": "https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%91%D0%BB%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9",
+      "accessed": "2026-12-21",
+      "supports": "The tenth church: died in the 1550s (this source says 1552)"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000547.jpg",
+    "render": "original",
+    "description": "The painted domes of St. Basil’s Cathedral against a blue sky, seen over trees: a tall tent-shaped tower with a gold dome at the centre, striped and studded onion domes around it, and one small dome set much lower.",
+    "creator": "Юрий Д.К. (Wikimedia Commons)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Moscow_-_2025_-_St._Basil%27s_Cathedral_from_Middle_Trade_Rows.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Moscow_-_2025_-_St._Basil%27s_Cathedral_from_Middle_Trade_Rows.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Юрий Д.К. / Wikimedia Commons, CC BY 4.0",
+    "accessed": "2026-12-21",
+    "modifications": "downscaled to 2000 px with sips; no crop",
+    "restrictions": "Attribution required if redistributed",
+    "sha256": "c0601236aa6503914412d931b8b4d48179f2be9f0572a94b44b756d4b89f74cf",
+    "width": 2000,
+    "height": 1549,
+    "bytes": 723089
+  },
+  "drawing": {
+    "file": "MD000547-drawing.svg",
+    "description": "Bare footprints cross open ground to a small, low church standing beside a cluster of tall onion-domed towers. Labelled BAREFOOT."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

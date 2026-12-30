@@ -1,0 +1,195 @@
+{
+  "id": "MD000170",
+  "subject": {
+    "title": "Airplane (Wright Brothers)",
+    "canon_ref": "canon.txt:1222"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1903",
+    "kind": "event",
+    "start": 1903,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A plane you could lean into",
+  "turn": "How do you stay level in the air? A cardboard box held a clue.",
+  "body": "The Wright brothers’ 1903 Flyer banked by twisting its wings. Its pilot lay on his stomach in a cradle wired to both wingtips and shifted his hips. Conventional wisdom wanted planes that steadied themselves; the Wrights wanted one that, like a bicycle, its rider keeps balanced.",
+  "story": [
+    {
+      "label": "The box",
+      "text": "Summer 1899, as Orville’s authorized biography tells it. A customer comes into the Wrights’ bicycle shop for an inner tube. Wilbur takes one from its pasteboard box and toys with it as they talk.\n\nIt twists. The sides stay stiff, but top and bottom tilt differently at each end. Couldn’t wings do that?\n\nThe next spring he told the engineer Octave Chanute how to see it with a cardboard tube.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000170-b1.svg",
+        "description": "A long, narrow box twisted by its ends: the near end turns one way, the far end the other, so its top slopes differently at each end, like a warped wing"
+      }
+    },
+    {
+      "label": "A night awake",
+      "text": "Their 1902 glider had the hip cradle and a fixed tail. But about one time in fifty it slid sideways and a wing end spun into the sand. “Well-digging,” they called it.\n\nOne night, says that biography, which he checked, Orville drank extra coffee and lay awake for hours. At breakfast he announced: the tail must move. Wilbur agreed, and added: wire it to the wing-warping. One shift, both jobs."
+    }
+  ],
+  "closing": "Picture steering a plane with your hips.",
+  "related": [
+    {
+      "id": "MD000292",
+      "why": "Learning control in flight: wing-warping, and a lander built for no air"
+    },
+    {
+      "id": "MD000555",
+      "why": "In 1935 a newspaper called a new bomber “too much airplane for one man to fly.”"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Wilbur’s letter to Chanute, 1900: “afflicted with the belief that flight is possible”",
+      "url": "https://invention.psychology.msstate.edu/i/Wrights/library/Chanute_Wright_correspond/May13-1900.html"
+    },
+    {
+      "kind": "read",
+      "title": "Try the box experiment yourself (Wright Brothers Aeroplane Company)",
+      "url": "https://wright-brothers.org/Adventure_Wing/Workshop/Box_Experiment/Box_Experiment.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Road to First Flight",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/roadtofirstflight.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body: they rejected the usual aim of built-in stability; control should depend on the pilot, as on a bicycle"
+    },
+    {
+      "title": "The Wright Flyer",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/wrightflyer.htm",
+      "accessed": "2026-12-28",
+      "supports": "Date, body and image: the first successful heavier-than-air powered aircraft, December 17, 1903"
+    },
+    {
+      "title": "The Wright Flyer",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/wrightflyer.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body and A night awake: the 1903 pilot lay prone in a hip cradle that warped the wings and controlled the rudder"
+    },
+    {
+      "title": "F/A-18 Active Aeroelastic Wing",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/x-53/",
+      "accessed": "2026-12-28",
+      "supports": "Headline and body: the Flyer banked by twisting its wingtips"
+    },
+    {
+      "title": "F/A-18 Active Aeroelastic Wing",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/x-53/",
+      "accessed": "2026-12-28",
+      "supports": "Body, closing and drawing: the pilot shifted his hips in a saddle cabled to both wingtips"
+    },
+    {
+      "title": "The Wright Brothers: A Biography Authorized by Orville Wright, by Fred C. Kelly (1943)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67672/pg67672-images.html",
+      "accessed": "2026-12-28",
+      "supports": "The box: a customer, an inner tube, and Wilbur toying with its box while they talked"
+    },
+    {
+      "title": "The Wright Brothers: A Biography Authorized by Orville Wright, by Fred C. Kelly (1943)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67672/pg67672-images.html",
+      "accessed": "2026-12-28",
+      "supports": "The box: rigid sides, but top and bottom could take different angles at opposite ends"
+    },
+    {
+      "title": "The Wright Brothers: A Biography Authorized by Orville Wright, by Fred C. Kelly (1943)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67672/pg67672-images.html",
+      "accessed": "2026-12-28",
+      "supports": "The box: summer 1899 (the test kite followed a few weeks later)"
+    },
+    {
+      "title": "The Wright Brothers: A Biography Authorized by Orville Wright, by Fred C. Kelly (1943)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67672/pg67672-images.html",
+      "accessed": "2026-12-28",
+      "supports": "The box and A night awake: Orville read and checked the manuscript of Kelly’s biography"
+    },
+    {
+      "title": "Wilbur Wright to Octave Chanute, May 13, 1900",
+      "publisher": "Mississippi State University, The Wright Brothers library",
+      "url": "https://invention.psychology.msstate.edu/i/Wrights/library/Chanute_Wright_correspond/May13-1900.html",
+      "accessed": "2026-12-28",
+      "supports": "The box: Wilbur invites Chanute to see the effect with a cardboard tube"
+    },
+    {
+      "title": "Road to First Flight",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/roadtofirstflight.htm",
+      "accessed": "2026-12-28",
+      "supports": "The box: Wilbur’s idea also drew on watching birds"
+    },
+    {
+      "title": "The Wright Brothers: A Biography Authorized by Orville Wright, by Fred C. Kelly (1943)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67672/pg67672-images.html",
+      "accessed": "2026-12-28",
+      "supports": "A night awake: the 1902 glider’s hip cradle"
+    },
+    {
+      "title": "The Wright Brothers: A Biography Authorized by Orville Wright, by Fred C. Kelly (1943)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67672/pg67672-images.html",
+      "accessed": "2026-12-28",
+      "supports": "A night awake: about one time in fifty it slid sideways to the ground"
+    },
+    {
+      "title": "The Wright Brothers: A Biography Authorized by Orville Wright, by Fred C. Kelly (1943)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67672/pg67672-images.html",
+      "accessed": "2026-12-28",
+      "supports": "A night awake: a wing end struck the sand, spinning; they called it well-digging"
+    },
+    {
+      "title": "The Wright Brothers: A Biography Authorized by Orville Wright, by Fred C. Kelly (1943)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/67672/pg67672-images.html",
+      "accessed": "2026-12-28",
+      "supports": "A night awake: extra coffee, hours awake"
+    },
+    {
+      "title": "Road to First Flight",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/roadtofirstflight.htm",
+      "accessed": "2026-12-28",
+      "supports": "A night awake: Orville proposed the movable tail, Wilbur linked it to the warping"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+    "description": "First powered flight of the Wright Flyer, December 17, 1903",
+    "credit": "John T. Daniels / Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000170-drawing.svg",
+    "description": "A head-on Wright Flyer: the prone pilot's hips are wired to both wingtips, which twist up on one side and down on the other as he shifts."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

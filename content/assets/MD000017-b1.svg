@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="38" y="24" width="124" height="86" rx="4"/>
+    <rect x="50" y="38" width="42" height="54"/>
+    <circle cx="71" cy="57" r="8.5"/>
+    <path d="M55 92C55 78 62 72 71 72S87 78 87 92"/>
+    <path d="M104 44H150M104 55H142M104 66H148" stroke-width="1"/>
+    <g transform="rotate(-16 80 72)">
+      <rect x="42" y="59" width="76" height="26" rx="2" stroke-width="2.4"/>
+      <path d="M56 72H102M94 65.500L102 72L94 78.500" stroke-width="2.400"/>
+    </g>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NO WAY BACK</text>
+</svg>

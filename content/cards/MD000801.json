@@ -1,0 +1,379 @@
+{
+  "id": "MD000801",
+  "subject": {
+    "title": "Nuremberg Trials (1945–1946)",
+    "canon_ref": "canon.txt:1029"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1945–46",
+    "kind": "event",
+    "start": 1945,
+    "end": 1946,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Britain wanted the top Nazis executed without a trial.",
+  "turn": "Could the winners judge the losers by a law that bound them both?",
+  "body": "Instead, judges from Britain, the United States, France and the Soviet Union tried 22 Nazi leaders at Nuremberg. On 1 October 1946 twelve were sentenced to death and seven to prison. Three were acquitted. The judgment recorded that approximately six million Jews were murdered.",
+  "story": [
+    {
+      "label": "Without trial",
+      "text": "In April 1945 the British government set out its reasons. For Hitler and his chief associates, “execution without trial is the preferable course.” A fair trial would be very long. People might call it “a ‘put-up job.’”\n\nStalin had already disagreed. There must be no executions without trial, Churchill reported him saying in October 1944, or the world would say “we were afraid to try them.”"
+    },
+    {
+      "label": "The chalice",
+      "text": "21 November 1945. Robert Jackson opens for the United States. Four nations, he says, have chosen to “stay the hand of vengeance.”\n\nThen a warning. “To pass these defendants a poisoned chalice is to put it to our own lips as well.” The law must condemn aggression by any nation, even those now judging. Critics said the charge of aggressive war was itself law made after the fact."
+    },
+    {
+      "label": "The witness",
+      "text": "The case rests largely on the Nazis’ own documents, some found in salt mines and behind false walls. But people testify too.\n\nOn 28 January 1946 Marie-Claude Vaillant-Couturier describes Auschwitz. Of the 230 Frenchwomen in her convoy, 49 came back.\n\nA lawyer for the SS cross-examines her. How can she be in such good health? Was she treated well? “Like the others,” she says."
+    },
+    {
+      "label": "The admiral",
+      "text": "Admiral Karl Dönitz is charged over U-boats that sank ships without warning. The court doesn’t allow the defence “you did it too.”\n\nBut his lawyer questions the American admiral Chester Nimitz, who answers: the United States did it in the Pacific, from its first day at war. The judges say Dönitz broke submarine law but don’t sentence him for it. He gets ten years, for aggressive war and war crimes.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000801-b4.jpg",
+        "description": "A courtroom sketch in ink: the admirals Dönitz, in dark glasses, and Raeder lean together in the dock. Beside them, a lectern with a microphone; below, a faint study of another man in a buttoned jacket.",
+        "creator": "Ed Vebell, U.S. Army",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Courtroom_sketch_of_2_German_Admirals_created_during_the_Trial_of_German_Major_War_Criminals_at_Nuremberg_-_Ed_Vebell.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Courtroom_sketch_of_2_German_Admirals_created_during_the_Trial_of_German_Major_War_Criminals_at_Nuremberg_-_Ed_Vebell.jpg",
+        "license": "Public domain (work of a U.S. Army soldier on duty)",
+        "credit": "Ed Vebell, 1945. United States Holocaust Memorial Museum, via Wikimedia Commons",
+        "accessed": "2026-12-29",
+        "modifications": "None. 800 × 596 is the only size offered.",
+        "restrictions": null,
+        "sha256": "6268ccba61dfa1e941c8fd0f987b6ab2182aca6e5f87093ada40ca3952fbce5d",
+        "width": 800,
+        "height": 596,
+        "bytes": 68592
+      }
+    },
+    {
+      "label": "Katyn",
+      "text": "One crime was not faced. The indictment said the Germans had killed 11,000 Polish officers in the Katyn woods. The Soviets had brought that charge, and the Soviets had done it: their own papers list 21,857 victims, at Katyn and elsewhere.\n\nThe court heard three witnesses a side. The Soviet prosecutor left Katyn out of his summing-up against Göring, and it was dropped. Moscow admitted it in 1990."
+    }
+  ],
+  "meaning": "One reading: it was a victors’ court that sometimes rose above that, and sometimes didn’t. What it left is a public record, drawn largely from the Nazis’ own papers, of what they had done.",
+  "closing": "What can a trial do that an execution cannot?",
+  "related": [
+    {
+      "id": "MD000563",
+      "why": "The place Marie-Claude Vaillant-Couturier described to the court."
+    },
+    {
+      "id": "MD000727",
+      "why": "The faked attack that opened the war, explained in a sworn statement read at this trial."
+    },
+    {
+      "id": "MD000405",
+      "why": "What the nations wrote down two years after the verdicts: rights for everyone, everywhere."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "International Military Tribunal at Nuremberg",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/international-military-tribunal-at-nuremberg",
+      "accessed": "2026-12-29",
+      "supports": "Body: 22 stood trial"
+    },
+    {
+      "title": "Aide-Memoire from the United Kingdom, April 23, 1945",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/jack02.asp",
+      "accessed": "2026-12-29",
+      "supports": "Headline and Without trial: Britain’s position, 23 April 1945"
+    },
+    {
+      "title": "Judgment of the International Military Tribunal: opening and evidence",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/judgen.asp",
+      "accessed": "2026-12-29",
+      "supports": "Body: the four governments"
+    },
+    {
+      "title": "Verdicts of the IMT",
+      "publisher": "Memorium Nuremberg Trials, Nuremberg Municipal Museums",
+      "url": "https://museums.nuernberg.de/memorium-nuremberg-trials/the-nuremberg-trials/the-international-military-tribunal/verdicts",
+      "accessed": "2026-12-29",
+      "supports": "Body: the verdicts"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, 1 October 1946: the judgment",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/10-01-46.asp",
+      "accessed": "2026-12-29",
+      "supports": "Body: six million (in the judgment on Kaltenbrunner)"
+    },
+    {
+      "title": "Aide-Memoire from the United Kingdom, April 23, 1945",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/jack02.asp",
+      "accessed": "2026-12-29",
+      "supports": "Without trial: Hitler and his associates, a very long trial"
+    },
+    {
+      "title": "Aide-Memoire from the United Kingdom, April 23, 1945",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/jack02.asp",
+      "accessed": "2026-12-29",
+      "supports": "Without trial: a put-up job"
+    },
+    {
+      "title": "The British Prime Minister (Churchill) to President Roosevelt, 22 October 1944",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1944v04/d931",
+      "accessed": "2026-12-29",
+      "supports": "Without trial: Stalin (“U. J.”) as Churchill reported him"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Second Day, 21 November 1945",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/11-21-45.asp",
+      "accessed": "2026-12-29",
+      "supports": "The chalice: the hand of vengeance"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Second Day, 21 November 1945",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/11-21-45.asp",
+      "accessed": "2026-12-29",
+      "supports": "The chalice: the poisoned chalice"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Second Day, 21 November 1945",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/11-21-45.asp",
+      "accessed": "2026-12-29",
+      "supports": "The chalice and turn: the law binds everyone"
+    },
+    {
+      "title": "German Admirals on Trial, by Alan Rems",
+      "publisher": "Naval History Magazine, U.S. Naval Institute",
+      "url": "https://www.usni.org/magazines/naval-history/2021/december/german-admirals-trial",
+      "accessed": "2026-12-29",
+      "supports": "The chalice: the criticism"
+    },
+    {
+      "title": "Judgment of the International Military Tribunal: opening and evidence",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/judgen.asp",
+      "accessed": "2026-12-29",
+      "supports": "The witness and meaning: the Nazis’ own documents"
+    },
+    {
+      "title": "Judgment of the International Military Tribunal: opening and evidence",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/judgen.asp",
+      "accessed": "2026-12-29",
+      "supports": "The witness: where the papers were found"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Forty-Fourth Day, 28 January 1946",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/01-28-46.asp",
+      "accessed": "2026-12-29",
+      "supports": "The witness: 49 of 230"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Forty-Fourth Day, 28 January 1946",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/01-28-46.asp",
+      "accessed": "2026-12-29",
+      "supports": "The witness: the lawyer for the SS"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Forty-Fourth Day, 28 January 1946",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/01-28-46.asp",
+      "accessed": "2026-12-29",
+      "supports": "The witness: his question about her health"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Forty-Fourth Day, 28 January 1946",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/01-28-46.asp",
+      "accessed": "2026-12-29",
+      "supports": "The witness: 230 Frenchwomen"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Forty-Fourth Day, 28 January 1946",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/01-28-46.asp",
+      "accessed": "2026-12-29",
+      "supports": "The witness: the last question"
+    },
+    {
+      "title": "Nuremberg Trial Proceedings, Forty-Fourth Day, 28 January 1946",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/01-28-46.asp",
+      "accessed": "2026-12-29",
+      "supports": "The witness: her answer"
+    },
+    {
+      "title": "Götterdämmerung: German Admirals on Trial, by Alan P. Rems",
+      "publisher": "Naval History Magazine, U.S. Naval Institute",
+      "url": "https://www.usni.org/magazines/naval-history/2015/december/gotterdammerung-german-admirals-trial",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: what U-boats did"
+    },
+    {
+      "title": "Götterdämmerung: German Admirals on Trial, by Alan P. Rems",
+      "publisher": "Naval History Magazine, U.S. Naval Institute",
+      "url": "https://www.usni.org/magazines/naval-history/2015/december/gotterdammerung-german-admirals-trial",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: the barred defence"
+    },
+    {
+      "title": "Götterdämmerung: German Admirals on Trial, by Alan P. Rems",
+      "publisher": "Naval History Magazine, U.S. Naval Institute",
+      "url": "https://www.usni.org/magazines/naval-history/2015/december/gotterdammerung-german-admirals-trial",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: the question to Nimitz"
+    },
+    {
+      "title": "Judgment: Doenitz",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/juddoeni.asp",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: Nimitz’s answer"
+    },
+    {
+      "title": "Judgment: Doenitz",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/juddoeni.asp",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: he broke submarine law"
+    },
+    {
+      "title": "Judgment: Doenitz",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/juddoeni.asp",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: the sentence"
+    },
+    {
+      "title": "Judgment: Doenitz",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/juddoeni.asp",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: what he was convicted of (Count Two, crimes against peace; Count Three, war crimes)"
+    },
+    {
+      "title": "Judgment: Doenitz",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/imt/juddoeni.asp",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: aggressive war"
+    },
+    {
+      "title": "Verdicts of the IMT",
+      "publisher": "Memorium Nuremberg Trials, Nuremberg Municipal Museums",
+      "url": "https://museums.nuernberg.de/memorium-nuremberg-trials/the-nuremberg-trials/the-international-military-tribunal/verdicts",
+      "accessed": "2026-12-29",
+      "supports": "The admiral: ten years"
+    },
+    {
+      "title": "Nuremberg testimony on Katyn, 1–2 July 1946",
+      "publisher": "Seventeen Moments in Soviet History (Michigan State University)",
+      "url": "https://soviethistory.msu.edu/1943/katyn-forest-massacre/katyn-forest-massacre-texts/nuremburg-testimony-on-katyn/",
+      "accessed": "2026-12-29",
+      "supports": "Katyn: the charge in the indictment"
+    },
+    {
+      "title": "The Katyn Forest Massacre: Interim Report, 2 July 1952",
+      "publisher": "U.S. House of Representatives (via GovInfo)",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-11578_00_00-144-2430-0000/pdf/SERIALSET-11578_00_00-144-2430-0000.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Katyn: three witnesses a side"
+    },
+    {
+      "title": "The Katyn Forest Massacre: Interim Report, 2 July 1952",
+      "publisher": "U.S. House of Representatives (via GovInfo)",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-11578_00_00-144-2430-0000/pdf/SERIALSET-11578_00_00-144-2430-0000.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Katyn: left out, and dropped"
+    },
+    {
+      "title": "The Katyn Forest Massacre: Interim Report, 2 July 1952",
+      "publisher": "U.S. House of Representatives (via GovInfo)",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-11578_00_00-144-2430-0000/pdf/SERIALSET-11578_00_00-144-2430-0000.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Katyn: dropped by the tribunal"
+    },
+    {
+      "title": "Remembering Katyn, 70 years later, by Adam Easton",
+      "publisher": "BBC News",
+      "url": "https://news.bbc.co.uk/2/hi/europe/8606126.stm",
+      "accessed": "2026-12-29",
+      "supports": "Katyn: the true toll, in Soviet documents"
+    },
+    {
+      "title": "Remembering Katyn, 70 years later, by Adam Easton",
+      "publisher": "BBC News",
+      "url": "https://news.bbc.co.uk/2/hi/europe/8606126.stm",
+      "accessed": "2026-12-29",
+      "supports": "Katyn: there and at other sites"
+    },
+    {
+      "title": "Remembering Katyn, 70 years later, by Adam Easton",
+      "publisher": "BBC News",
+      "url": "https://news.bbc.co.uk/2/hi/europe/8606126.stm",
+      "accessed": "2026-12-29",
+      "supports": "Katyn: who did it, and the admission in 1990"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Jackson’s opening speech, in full (Yale Law School)",
+      "url": "https://avalon.law.yale.edu/imt/11-21-45.asp"
+    },
+    {
+      "kind": "read",
+      "title": "How Dönitz’s lawyer made the court look in the mirror (Naval History)",
+      "url": "https://www.usni.org/magazines/naval-history/2015/december/gotterdammerung-german-admirals-trial"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000801.jpg",
+    "render": "original",
+    "description": "Two American soldiers among shelves and shoulder-high stacks of paper: German documents gathered as evidence for the Nuremberg trial.",
+    "creator": "Charles W. Alexander, U.S. Army",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Evidence_in_Nuremberg_trials.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Evidence_in_Nuremberg_trials.jpg",
+    "license": "Public domain (work of a U.S. Army soldier on duty)",
+    "credit": "Charles W. Alexander, U.S. Army, 1945–46. United States Holocaust Memorial Museum, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "No crop; re-saved with sips at its original 1579 × 1200 (Commons version corrected for lens lean).",
+    "restrictions": null,
+    "sha256": "f439afe827526f9cb1605491b0eb899621dd234927f332ed939355d503464933",
+    "width": 1579,
+    "height": 1200,
+    "bytes": 1152411
+  },
+  "drawing": {
+    "file": "MD000801-drawing.svg",
+    "description": "Two facing benches seen from the side: a raised one with four judges, a lower one with a row of defendants behind a rail. On a small table between them, at the same distance from both, stands a single cup. Label: ONE CUP."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

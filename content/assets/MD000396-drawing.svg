@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 14h108v106H46z" stroke-width="1"/>
+    <path d="M60 30l-6 40 8 40M66 30l-2 40-4 40"/>
+    <path d="M58 22a5 6 0 1 0 0.1 0" />
+    <path d="M80 26l-8 24 10 20-6 40M88 26l4 24-6 20 6 40"/>
+    <path d="M84 18a5 6 0 1 0 0.1 0"/>
+    <path d="M102 28l-6 22 8 18-4 42M110 28l2 22-4 18 6 42"/>
+    <path d="M106 20a5 6 0 1 0 0.1 0"/>
+    <path d="M124 34l-4 26 6 50M134 34l2 26-6 50"/>
+    <path d="M123 22l6-6 6 6v10l-6 4-6-4z"/>
+    <path d="M126 24v6M132 24v6" stroke-width="1"/>
+    <path d="M138 84l-6 14 10 10M150 82l2 16-10 10"/>
+    <path d="M138 66l6-6 6 6v10l-6 4-6-4z"/>
+    <path d="M141 68v6M147 68v6" stroke-width="1"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">AVIGNON</text>
+</svg>

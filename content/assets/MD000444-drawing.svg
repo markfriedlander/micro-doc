@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 46h110v14H30z"/>
+    <circle cx="85" cy="30" r="12"/>
+    <path d="M85 30v-8M85 30l5 3" stroke-width="1.5"/>
+    <path d="M85 42v4" stroke-width="1"/>
+    <path d="M40 60v54h90V60"/>
+    <path d="M60 114V72h50v42M85 72v42"/>
+    <path d="M80 92v6M90 92v6" stroke-width="2"/>
+    <circle cx="38" cy="53" r="0.9" fill="currentColor" stroke="none"/>
+    <circle cx="52" cy="53" r="0.9" fill="currentColor" stroke="none"/>
+    <circle cx="66" cy="53" r="0.9" fill="currentColor" stroke="none"/>
+    <circle cx="104" cy="53" r="0.9" fill="currentColor" stroke="none"/>
+    <circle cx="118" cy="53" r="0.9" fill="currentColor" stroke="none"/>
+    <circle cx="132" cy="53" r="0.9" fill="currentColor" stroke="none"/>
+    <path d="M20 114h160"/>
+    <circle cx="146" cy="90" r="3" stroke-width="1.2"/>
+    <path d="M146 93v12M146 105l-3 9M146 105l3 9" stroke-width="1.2"/>
+    <circle cx="158" cy="90" r="3" stroke-width="1.2"/>
+    <path d="M158 93v12M158 105l-3 9M158 105l3 9" stroke-width="1.2"/>
+    <circle cx="170" cy="91" r="3" stroke-width="1.2"/>
+    <path d="M170 94v11M170 105l-3 9M170 105l3 9" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BUT NO ONE</text>
+</svg>

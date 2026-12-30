@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 22h140M30 92h140" stroke-width="1"/>
+    <path d="M65 22v70M100 22v70M135 22v70" stroke-width="1" stroke-dasharray="2 3"/>
+    <circle cx="47.5" cy="78" r="6"/>
+    <circle cx="47.5" cy="62" r="6"/>
+    <circle cx="82.5" cy="78" r="6"/>
+    <circle cx="152.5" cy="78" r="6"/>
+    <circle cx="152.5" cy="62" r="6"/>
+    <circle cx="152.5" cy="46" r="6"/>
+    <circle cx="117.5" cy="78" r="2.2" fill="currentColor"/>
+    <path d="M58 106v10h10v-10" stroke-width="1.2"/>
+    <path d="M76 112h10M83 109l3 3-3 3" stroke-width="1"/>
+    <circle cx="100" cy="112" r="2.2" fill="currentColor"/>
+    <path d="M114 112h10M121 109l3 3-3 3" stroke-width="1"/>
+    <ellipse cx="139" cy="112" rx="4" ry="5.5"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOTHING, COUNTED</text>
+</svg>

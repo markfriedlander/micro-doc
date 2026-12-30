@@ -1,0 +1,258 @@
+{
+  "id": "MD000369",
+  "subject": {
+    "title": "The Tripitaka (Buddhism)",
+    "canon_ref": "canon.txt:1148 The Tripitaka (Buddhism)"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": {
+    "display": "c. 1st c. BCE",
+    "kind": "created",
+    "start": -100,
+    "end": null,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "Three baskets of scripture, carried for centuries by memory.",
+  "turn": "How do you keep a teacher’s words from being lost?",
+  "body": "The Tripitaka, “three baskets,” is the Pali canon of Theravada Buddhism: monastic rules, discourses attributed to the Buddha, and systematic doctrine. Britannica says it was passed down orally and first written down in Sri Lanka, probably in the 1st century BCE.",
+  "story": [
+    {
+      "label": "By heart",
+      "text": "Tradition says that within three months of [the Buddha’s](MD000231) death, 500 senior monks met in a cave at Rajagriha. Ananda, his most devoted disciple, recited the sermons from memory; Upali recited the monastic rules. Everyone present memorized them.\n\nHow much of this happened is uncertain, EBSCO’s summary notes. But for centuries the teachings lived in monks’ voices, not on pages."
+    },
+    {
+      "label": "Into stone",
+      "text": "Writing was a safeguard. Sri Lanka’s chronicle, the *Mahavamsa*, says monks wrote the canon down “in order that the true doctrine might endure.”\n\nIn Mandalay, King Mindon went further. By 1868 the whole canon was carved on 729 marble slabs, each in its own shrine; a scribe chiselled 10 to 12 lines a day. In 1871 some 2,400 monks recited it again, and approved it.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000369-b2.jpg",
+        "description": "One of the Kuthodaw marble slabs in its small white shrine, its face covered edge to edge with lines of carved script.",
+        "creator": "David Stanley",
+        "source_page": "https://commons.wikimedia.org/wiki/File:World%27s_Largest_Book_(42498368134).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/World%27s_Largest_Book_%2842498368134%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "David Stanley, CC BY 2.0, via Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "None: the original 768 × 1024 file, unscaled.",
+        "restrictions": "Attribution required (CC BY 2.0).",
+        "sha256": "a6f470478029e3f0c95acaa4e6f9f31d5c78540c4dbcd7e808ea20254ac694e9",
+        "width": 768,
+        "height": 1024,
+        "bytes": 186432
+      }
+    }
+  ],
+  "meaning": null,
+  "closing": "Which lasts longer: words carved in stone, or words thousands know by heart?",
+  "related": [
+    {
+      "id": "MD000231",
+      "why": "The teacher whose sermons, tradition says, Ananda recited from memory at the first council."
+    },
+    {
+      "id": "MD000230",
+      "why": "Another scripture carried by voices over generations, with its sound kept intact."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "south-asian-faiths",
+      "name": "Faiths Born in South Asia"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Tipitaka",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Tipitaka",
+      "accessed": "2026-12-19",
+      "supports": "Body: the Pali canon of Theravada Buddhism"
+    },
+    {
+      "title": "Tipitaka",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Tipitaka",
+      "accessed": "2026-12-19",
+      "supports": "Body: transmitted orally, first written down in Sri Lanka, probably in the 1st century BCE"
+    },
+    {
+      "title": "Tipitaka",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Tipitaka",
+      "accessed": "2026-12-19",
+      "supports": "Body: the three baskets, discipline, discourse and further doctrine"
+    },
+    {
+      "title": "Tipitaka",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Tipitaka",
+      "accessed": "2026-12-19",
+      "supports": "Body: monastic rules; discourses attributed to the Buddha; a schematization of doctrine"
+    },
+    {
+      "title": "Tipitaka",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Tipitaka",
+      "accessed": "2026-12-19",
+      "supports": "Body: the third basket systematizes doctrine"
+    },
+    {
+      "title": "Buddhist councils",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/religion-and-philosophy/buddhist-councils",
+      "accessed": "2026-12-19",
+      "supports": "Body: Tripitaka means three baskets"
+    },
+    {
+      "title": "Buddhist councils",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/religion-and-philosophy/buddhist-councils",
+      "accessed": "2026-12-19",
+      "supports": "By heart: tradition; within three months, senior monks gathered at a cave in Rajagriha"
+    },
+    {
+      "title": "Buddhist councils",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/religion-and-philosophy/buddhist-councils",
+      "accessed": "2026-12-19",
+      "supports": "By heart: 500 senior monks"
+    },
+    {
+      "title": "Buddhist councils",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/religion-and-philosophy/buddhist-councils",
+      "accessed": "2026-12-19",
+      "supports": "By heart: Ananda recited the sermons from memory, Upali the rules"
+    },
+    {
+      "title": "Buddhist councils",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/religion-and-philosophy/buddhist-councils",
+      "accessed": "2026-12-19",
+      "supports": "By heart: memorized by all the attending monks"
+    },
+    {
+      "title": "Buddhist councils",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/religion-and-philosophy/buddhist-councils",
+      "accessed": "2026-12-19",
+      "supports": "By heart: historicity uncertain"
+    },
+    {
+      "title": "Buddhist councils",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/religion-and-philosophy/buddhist-councils",
+      "accessed": "2026-12-19",
+      "supports": "By heart: recited orally for centuries"
+    },
+    {
+      "title": "The Mahavamsa, Chapter XXXIII: The Ten Kings (trans. Wilhelm Geiger, 1912)",
+      "publisher": "lakdiva.org",
+      "url": "https://lakdiva.org/mahavamsa/chap033.html",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: the Mahavamsa says the monks wrote the pitakas down so the doctrine might endure"
+    },
+    {
+      "title": "The Mahavamsa, Chapter XXXIII: The Ten Kings (trans. Wilhelm Geiger, 1912)",
+      "publisher": "lakdiva.org",
+      "url": "https://lakdiva.org/mahavamsa/chap033.html",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: in order that the true doctrine might endure"
+    },
+    {
+      "title": "Maha Lawkamarazein or Kuthodaw Inscription Shrines (Memory of the World nomination form)",
+      "publisher": "UNESCO Memory of the World",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: 729 slabs, each in its own shrine, King Mindon"
+    },
+    {
+      "title": "Maha Lawkamarazein or Kuthodaw Inscription Shrines (Memory of the World nomination form)",
+      "publisher": "UNESCO Memory of the World",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: completed by 1868"
+    },
+    {
+      "title": "Maha Lawkamarazein or Kuthodaw Inscription Shrines (Memory of the World nomination form)",
+      "publisher": "UNESCO Memory of the World",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: marble slabs"
+    },
+    {
+      "title": "Maha Lawkamarazein or Kuthodaw Inscription Shrines (Memory of the World nomination form)",
+      "publisher": "UNESCO Memory of the World",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: 10 to 12 lines a day per scribe"
+    },
+    {
+      "title": "Maha Lawkamarazein or Kuthodaw Inscription Shrines (Memory of the World nomination form)",
+      "publisher": "UNESCO Memory of the World",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: the inscriptions were made by King Mindon"
+    },
+    {
+      "title": "Maha Lawkamarazein or Kuthodaw Inscription Shrines (Memory of the World nomination form)",
+      "publisher": "UNESCO Memory of the World",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: the 1871 synod of some 2,400 monks recited and approved the canon"
+    },
+    {
+      "title": "Maha Lawkamarazein or Kuthodaw Inscription Shrines (Memory of the World nomination form)",
+      "publisher": "UNESCO Memory of the World",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Into stone: some 2,400 monks; approved the inscribed Tipitaka"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Tipitaka (Britannica)",
+      "url": "https://www.britannica.com/topic/Tipitaka"
+    },
+    {
+      "kind": "read",
+      "title": "The Kuthodaw inscriptions, the canon in 729 slabs (UNESCO nomination, PDF)",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000369.jpg",
+    "render": "original",
+    "description": "A long aisle between rows of small white shrines at the Kuthodaw Pagoda in Mandalay, each holding one marble slab of the canon.",
+    "creator": "Photo Dharma (Anandajoti Bhikkhu), 2010",
+    "source_page": "https://commons.wikimedia.org/wiki/File:007_Tipitaka_Chedis,_Kuthodaw_(8918505783).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/007_Tipitaka_Chedis%2C_Kuthodaw_%288918505783%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Photo Dharma from Sadao, Thailand, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 2304 × 3072 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "82cd9338b0c1eaa09172adf80a13f4e42c37366484d389d977e1f7d43423e8d9",
+    "width": 1500,
+    "height": 2000,
+    "bytes": 626801
+  },
+  "drawing": {
+    "file": "MD000369-drawing.svg",
+    "description": "Three woven baskets in a row, each holding a small stack of long, thin palm-leaf pages."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

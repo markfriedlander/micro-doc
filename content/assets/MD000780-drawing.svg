@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 92h111M138 92h50"/>
+<path d="M30 92V34h30v58M84 92V34h30v58M138 92V34h30v58"/>
+<circle cx="55" cy="64" r="1.600" fill="currentColor"/><circle cx="109" cy="64" r="1.600" fill="currentColor"/>
+<path d="M138 34l-15 8v60l15-10"/><circle cx="127" cy="72" r="1.400" fill="currentColor"/>
+<path d="M14 108C24 116 38 116 45 99C52 116 90 118 99 99C106 120 140 118 151 84" stroke-width="1.200" stroke-dasharray="0.100 4"/>
+<ellipse cx="151" cy="74" rx="4.200" ry="3.200" transform="rotate(-18 151 74)" fill="currentColor"/><path d="M155 73V52c1 5 7 5 6 12"/>
+</g>
+<text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE THIRD DOOR</text>
+</svg>

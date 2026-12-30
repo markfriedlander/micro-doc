@@ -1,0 +1,208 @@
+{
+  "id": "MD000105",
+  "subject": {
+    "title": "Forrest Gump (1994)",
+    "canon_ref": "canon.txt:541"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1994",
+    "kind": "released",
+    "start": 1994,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A fictional guest in the archive",
+  "turn": "So who was standing there before him?",
+  "body": "In *Forrest Gump*, Industrial Light & Magic put a fictional man into real newsreel footage, in the company of real presidents. The trick leans on pictures that look like history we already know. A documentary image can feel like proof even when someone has quietly changed who was there.",
+  "story": [
+    {
+      "label": "The third man",
+      "text": "November 19, 1968. President Lyndon Johnson presents the Medal of Honor to five men. The third to receive it is Sergeant Sammy Lee Davis.\n\nIn 1994 that footage turned up in *Forrest Gump*, with Forrest in his place. “They put Tom Hanks’ face over mine,” Davis says.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000105-b1.jpg",
+        "description": "The real ceremony, November 1968: President Johnson faces one of the five soldiers. Third from left, waiting, is Sergeant Sammy Davis.",
+        "creator": "White House Photograph Office",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_with_5_MOH_recipients_29-2620M.JPG",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lyndon_Johnson_with_5_MOH_recipients_29-2620M.JPG",
+        "license": "Public domain (work of the US federal government)",
+        "credit": "White House Photograph Office, 1968. Public domain, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Downscaled to a 2,000 px long edge with sips; no crop",
+        "restrictions": null,
+        "sha256": "af0dee0be89c7c82fb172ec018a427f46cdb5a2fe289a5f83be4348c3302365a",
+        "width": 2000,
+        "height": 1261,
+        "bytes": 544199
+      }
+    },
+    {
+      "label": "The river",
+      "text": "In 1967, Davis’s base in Vietnam was attacked at night. A blast threw him into a foxhole. He got up and fired the burning howitzer. Then, he remembers, a man across the river waved his hat: “Don’t shoot, I’m a GI!”\n\nHis citation says he couldn’t swim; he says he could, but knew not to try alone. Badly hurt, he took an air mattress across. Three wounded men came back."
+    }
+  ],
+  "meaning": "The film covered Davis’s face and gave him a nickname: the real Forrest Gump. He has used it to introduce himself to students, speaking at schools around the country.",
+  "closing": "When the old footage comes on, ask who used to be in it.",
+  "links": [
+    {
+      "kind": "read",
+      "title": "Sammy Lee Davis tells his own story (AARP)",
+      "url": "https://www.aarp.org/veterans/medal-of-honor-sammy-lee-davis/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Forrest Gump at the Archives (describes several scenes)",
+      "publisher": "US National Archives, The Unwritten Record",
+      "url": "https://unwritten-record.blogs.archives.gov/2014/06/25/forrest-gump-at-the-archives",
+      "accessed": "2026-12-27",
+      "supports": "The third man: five men received the medal; Davis was third and is replaced by Forrest"
+    },
+    {
+      "title": "Forrest Gump at the Archives (describes several scenes)",
+      "publisher": "US National Archives, The Unwritten Record",
+      "url": "https://unwritten-record.blogs.archives.gov/2014/06/25/forrest-gump-at-the-archives",
+      "accessed": "2026-12-27",
+      "supports": "The third man: the date"
+    },
+    {
+      "title": "Forrest Gump at the Archives (describes several scenes)",
+      "publisher": "US National Archives, The Unwritten Record",
+      "url": "https://unwritten-record.blogs.archives.gov/2014/06/25/forrest-gump-at-the-archives",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the nickname"
+    },
+    {
+      "title": "How a tracking algorithm helped insert Tom Hanks into news scenes with historical figures in ‘Forrest Gump’",
+      "publisher": "befores & afters",
+      "url": "https://beforesandafters.com/2024/07/05/how-a-tracking-algorithm-helped-insert-tom-hanks-into-news-scenes-with-historical-figures-in-forrest-gump/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: ILM put him into newsreel footage; released 1994"
+    },
+    {
+      "title": "How a tracking algorithm helped insert Tom Hanks into news scenes with historical figures in ‘Forrest Gump’",
+      "publisher": "befores & afters",
+      "url": "https://beforesandafters.com/2024/07/05/how-a-tracking-algorithm-helped-insert-tom-hanks-into-news-scenes-with-historical-figures-in-forrest-gump/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Industrial Light & Magic; 1994"
+    },
+    {
+      "title": "How a tracking algorithm helped insert Tom Hanks into news scenes with historical figures in ‘Forrest Gump’",
+      "publisher": "befores & afters",
+      "url": "https://beforesandafters.com/2024/07/05/how-a-tracking-algorithm-helped-insert-tom-hanks-into-news-scenes-with-historical-figures-in-forrest-gump/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: real presidents"
+    },
+    {
+      "title": "Sammy Lee Davis: How the Medal of Honor Changed My Life",
+      "publisher": "AARP",
+      "url": "https://www.aarp.org/veterans/medal-of-honor-sammy-lee-davis/",
+      "accessed": "2026-12-27",
+      "supports": "The third man: Davis on the footage"
+    },
+    {
+      "title": "Sammy Lee Davis: How the Medal of Honor Changed My Life",
+      "publisher": "AARP",
+      "url": "https://www.aarp.org/veterans/medal-of-honor-sammy-lee-davis/",
+      "accessed": "2026-12-27",
+      "supports": "The river: a night attack in Vietnam, 1967"
+    },
+    {
+      "title": "Sammy Lee Davis: How the Medal of Honor Changed My Life",
+      "publisher": "AARP",
+      "url": "https://www.aarp.org/veterans/medal-of-honor-sammy-lee-davis/",
+      "accessed": "2026-12-27",
+      "supports": "The river: the man on the far side"
+    },
+    {
+      "title": "Sammy Lee Davis: How the Medal of Honor Changed My Life",
+      "publisher": "AARP",
+      "url": "https://www.aarp.org/veterans/medal-of-honor-sammy-lee-davis/",
+      "accessed": "2026-12-27",
+      "supports": "The river: everyone came back"
+    },
+    {
+      "title": "Sammy L. Davis, Medal of Honor citation",
+      "publisher": "Congressional Medal of Honor Society",
+      "url": "https://www.cmohs.org/recipients/sammy-l-davis",
+      "accessed": "2026-12-27",
+      "supports": "The river: the blast"
+    },
+    {
+      "title": "Sammy L. Davis, Medal of Honor citation",
+      "publisher": "Congressional Medal of Honor Society",
+      "url": "https://www.cmohs.org/recipients/sammy-l-davis",
+      "accessed": "2026-12-27",
+      "supports": "The river: he went on firing the burning howitzer"
+    },
+    {
+      "title": "Sammy L. Davis, Medal of Honor citation",
+      "publisher": "Congressional Medal of Honor Society",
+      "url": "https://www.cmohs.org/recipients/sammy-l-davis",
+      "accessed": "2026-12-27",
+      "supports": "The river: he fired the burning howitzer"
+    },
+    {
+      "title": "Sammy L. Davis, Medal of Honor citation",
+      "publisher": "Congressional Medal of Honor Society",
+      "url": "https://www.cmohs.org/recipients/sammy-l-davis",
+      "accessed": "2026-12-27",
+      "supports": "The river: hurt; the citation says he could not swim; the air mattress"
+    },
+    {
+      "title": "A Man of Honor: Sammy Lee Davis",
+      "publisher": "Robert Irvine Magazine",
+      "url": "https://chefirvine.com/magazine/a-man-of-honor-sammy-lee-davis",
+      "accessed": "2026-12-27",
+      "supports": "The river: his own account of swimming"
+    },
+    {
+      "title": "Sammy L. Davis, Medal of Honor citation",
+      "publisher": "Congressional Medal of Honor Society",
+      "url": "https://www.cmohs.org/recipients/sammy-l-davis",
+      "accessed": "2026-12-27",
+      "supports": "The third man: Johnson presented it"
+    },
+    {
+      "title": "Sammy Davis (Witness to War)",
+      "publisher": "Witness to War",
+      "url": "https://www.witnesstowar.org/combat_stories/Vietnam/10692",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: he used it to introduce himself at schools"
+    },
+    {
+      "title": "Sammy Lee Davis: How the Medal of Honor Changed My Life",
+      "publisher": "AARP",
+      "url": "https://www.aarp.org/veterans/medal-of-honor-sammy-lee-davis/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: he speaks to schools"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://en.wikipedia.org/wiki/File:Forrest_Gump_poster.jpg",
+    "description": "Theatrical poster for Forrest Gump (1994)",
+    "creator": "Paramount Pictures (studio poster)",
+    "credit": "Forrest Gump (1994) poster, Paramount Pictures",
+    "accessed": "2026-12-27"
+  },
+  "drawing": {
+    "file": "MD000105-drawing.svg",
+    "description": "A strip of film with three frames; in the middle frame a solid figure shakes hands with a dashed figure who was not there."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

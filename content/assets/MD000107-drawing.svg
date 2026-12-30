@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 34V24H42M158 24H170V34M170 92V102H158M42 102H30V92" stroke-width="1"/>
+    <path d="M88 52 L88.4 50.9 L88.8 49.9 L89.2 49.2 L89.6 48.7 L90 48.5 L90.4 48.7 L90.8 49.2 L91.2 49.9 L91.6 50.9 L92 52 L92.4 53.1 L92.8 54.1 L93.2 54.8 L93.6 55.3 L94 55.5 L94.4 55.3 L94.8 54.8 L95.2 54.1 L95.6 53.1 L96 52 L96.4 50.9 L96.8 49.9 L97.2 49.2 L97.6 48.7 L98 48.5 L98.4 48.7 L98.8 49.2 L99.2 49.9 L99.6 50.9 L100 52 L100.4 53.1 L100.8 54.1 L101.2 54.8 L101.6 55.3 L102 55.5 L102.4 55.3 L102.8 54.8 L103.2 54.1 L103.6 53.1 L104 52 L104.4 50.9 L104.8 49.9 L105.2 49.2 L105.6 48.7 L106 48.5 L106.4 48.7 L106.8 49.2 L107.2 49.9 L107.6 50.9 L108 52 L108.4 53.1 L108.8 54.1 L109.2 54.8 L109.6 55.3 L110 55.5 L110.4 55.3 L110.8 54.8 L111.2 54.1 L111.6 53.1 L112 52" stroke-width="1.2"/>
+    <path d="M44 86C44 79 52 79 58 81C62 82 66 82 70 81C76 79 84 79 84 86C84 93 76 93 70 91C66 90 62 90 58 91C52 93 44 93 44 86Z"/>
+    <path d="M84 84.5H92V87.5H84" stroke-width="1.2"/><path d="M92 86h3" stroke-width="1"/>
+    <path d="M46 84.5H84M46 87.5H84" stroke-width="0.6"/>
+    <path d="M60 84v4M65 84v4M70 84v4M74 84v4M78 84v4" stroke-width="0.6"/>
+    <circle cx="52" cy="82.5" r="0.9" fill="currentColor" stroke="none"/><circle cx="52" cy="89.5" r="0.9" fill="currentColor" stroke="none"/>
+    <path d="M118 80h40v14h-40zM126 80v14M134 80v14M142 80v14M150 80v14" stroke-width="1"/>
+    <rect x="123" y="80" width="4" height="8" fill="currentColor" stroke="none"/>
+    <rect x="131" y="80" width="4" height="8" fill="currentColor" stroke="none"/>
+    <rect x="147" y="80" width="4" height="8" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">ROOM AROUND IT</text>
+</svg>

@@ -1,0 +1,249 @@
+{
+  "id": "MD000660",
+  "subject": {
+    "title": "War and Peace — Leo Tolstoy",
+    "canon_ref": "canon.txt:407 Tolstoy – War and Peace"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1869",
+    "kind": "published",
+    "start": 1869,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Tolstoy began with an old man in a carriage.",
+  "turn": "How far back do you go to explain one man?",
+  "body": "*War and Peace* opens in 1805. But Tolstoy started at the other end, with a novel about a rebel who comes home from Siberian exile in 1856. To understand the man, he went back to his youth, and from there to the wars with Napoleon. He never finished the homecoming.",
+  "story": [
+    {
+      "label": "The carriage",
+      "text": "An evening in Moscow, outside the best hotel. An old, white-bearded man sits in a carriage, talking about the city in the days of the French invasion. His wife pulls at his cloak. He goes on talking.\n\nHe is a Decembrist, one of the rebels of December 1825. Some were executed, others sent to Siberia. Pardoned in 1856, he has just come home. Tolstoy wrote three chapters, then stopped."
+    },
+    {
+      "label": "Backwards",
+      "text": "First he went back to 1825, the uprising. But what had made these men rebels? That took him to their youth, and to 1812, when Napoleon invaded Russia. And 1812 grew out of 1805, when Napoleon had beaten the Russians.\n\nSo he began there. The first chapters came out in a magazine in 1865, under the title *1805*. The novel was finished in 1869."
+    },
+    {
+      "label": "No beginning",
+      "text": "Deep in the book, after the battle of Borodino, Tolstoy stops the story to argue with historians. They cut time into pieces, he says, and start where they choose. But “there is and can be no beginning to any event, for one event always flows uninterruptedly from another.”\n\nIt is a theory of history. It could also describe what happened when he tried to write about one old man."
+    },
+    {
+      "label": "The dungeon",
+      "text": "In 1877 he returned to the Decembrists. He listened for four hours to two old survivors, and went to St. Petersburg to see the fortress dungeons where some were held.\n\nHe could see everything but those, he was told politely. Only three people in the empire could go in and come out again: the emperor, the commandant and the chief of the gendarmes. In 1879 he gave the book up."
+    }
+  ],
+  "closing": "Where would you have to begin, to explain yourself?",
+  "related": [
+    {
+      "id": "MD000620",
+      "why": "His next great novel, and a puzzle he set on purpose: what joins its two halves?"
+    },
+    {
+      "id": "MD000338",
+      "why": "It too begins by asking who started a war, and gets more than one answer."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "War and Peace: Introduction, by Richard Pevear (sample)",
+      "publisher": "Penguin (Vintage Classics)",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784878955/9781784878955-sample.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline; body; The carriage: a Decembrist back from Siberia in 1856, pardoned"
+    },
+    {
+      "title": "War and Peace, translated by Louise and Aylmer Maude",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+      "accessed": "2026-12-27",
+      "supports": "Body: opens in 1805"
+    },
+    {
+      "title": "The Decembrists, translated by Nathan Haskell Dole",
+      "publisher": "The Anarchist Library (text from Wikisource)",
+      "url": "https://theanarchistlibrary.org/library/leo-tolstoy-the-decembrists",
+      "accessed": "2026-12-27",
+      "supports": "The carriage: the hotel, the evening"
+    },
+    {
+      "title": "The Decembrists, translated by Nathan Haskell Dole",
+      "publisher": "The Anarchist Library (text from Wikisource)",
+      "url": "https://theanarchistlibrary.org/library/leo-tolstoy-the-decembrists",
+      "accessed": "2026-12-27",
+      "supports": "The carriage: talking of the French invasion"
+    },
+    {
+      "title": "The Decembrists, translated by Nathan Haskell Dole",
+      "publisher": "The Anarchist Library (text from Wikisource)",
+      "url": "https://theanarchistlibrary.org/library/leo-tolstoy-the-decembrists",
+      "accessed": "2026-12-27",
+      "supports": "The carriage: white beard"
+    },
+    {
+      "title": "The Decembrists, translated by Nathan Haskell Dole",
+      "publisher": "The Anarchist Library (text from Wikisource)",
+      "url": "https://theanarchistlibrary.org/library/leo-tolstoy-the-decembrists",
+      "accessed": "2026-12-27",
+      "supports": "The carriage: his wife pulls at his cloak"
+    },
+    {
+      "title": "War and Peace: Introduction, by Richard Pevear (sample)",
+      "publisher": "Penguin (Vintage Classics)",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784878955/9781784878955-sample.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The carriage: who the Decembrists were"
+    },
+    {
+      "title": "War and Peace, from Introduction to Tolstoy’s Writings, by Ernest J. Simmons (1968)",
+      "publisher": "Our Civilisation",
+      "url": "https://www.ourcivilisation.com/smartboard/shop/smmnsej/tolstoy/chap5.htm",
+      "accessed": "2026-12-27",
+      "supports": "The carriage: home in 1856; three chapters, then put aside"
+    },
+    {
+      "title": "War and Peace: Introduction, by Richard Pevear (sample)",
+      "publisher": "Penguin (Vintage Classics)",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784878955/9781784878955-sample.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Backwards: 1825, then youth, then 1812, then 1805"
+    },
+    {
+      "title": "War and Peace: Introduction, by Richard Pevear (sample)",
+      "publisher": "Penguin (Vintage Classics)",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784878955/9781784878955-sample.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Backwards: 1812 linked to 1805, where he began"
+    },
+    {
+      "title": "War and Peace: Original Version (introduction)",
+      "publisher": "LitRes",
+      "url": "https://litres.com/book/leo-tolstoy/war-and-peace-original-version-39769449/read/page-2",
+      "accessed": "2026-12-27",
+      "supports": "Backwards: Russia beaten in 1805 and 1807"
+    },
+    {
+      "title": "War and Peace, from Introduction to Tolstoy’s Writings, by Ernest J. Simmons (1968)",
+      "publisher": "Our Civilisation",
+      "url": "https://www.ourcivilisation.com/smartboard/shop/smmnsej/tolstoy/chap5.htm",
+      "accessed": "2026-12-27",
+      "supports": "Backwards: published in 1865 as 1805"
+    },
+    {
+      "title": "War and Peace, from Introduction to Tolstoy’s Writings, by Ernest J. Simmons (1968)",
+      "publisher": "Our Civilisation",
+      "url": "https://www.ourcivilisation.com/smartboard/shop/smmnsej/tolstoy/chap5.htm",
+      "accessed": "2026-12-27",
+      "supports": "Backwards: finished in 1869"
+    },
+    {
+      "title": "War and Peace, translated by Louise and Aylmer Maude",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+      "accessed": "2026-12-27",
+      "supports": "No beginning: it follows Borodino; the next chapter takes the French on to Moscow"
+    },
+    {
+      "title": "War and Peace, translated by Louise and Aylmer Maude",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+      "accessed": "2026-12-27",
+      "supports": "No beginning: the arbitrary cutting of time"
+    },
+    {
+      "title": "War and Peace, translated by Louise and Aylmer Maude",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+      "accessed": "2026-12-27",
+      "supports": "No beginning: the argument"
+    },
+    {
+      "title": "War and Peace, from Introduction to Tolstoy’s Writings, by Ernest J. Simmons (1968)",
+      "publisher": "Our Civilisation",
+      "url": "https://www.ourcivilisation.com/smartboard/shop/smmnsej/tolstoy/chap5.htm",
+      "accessed": "2026-12-27",
+      "supports": "The dungeon: 1877, back to the Decembrists"
+    },
+    {
+      "title": "Главы из романа, которого не было (Chapters from a novel that never was), by Alexander Kosterev",
+      "publisher": "День и ночь (journal), 2023",
+      "url": "https://www.zhurmir.ru/sites/zhurmir/files/pdf/din_2023_1_-_137.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The dungeon: four hours with two old Decembrists, from Tolstoy’s letter to his wife"
+    },
+    {
+      "title": "War and Peace, from Introduction to Tolstoy’s Writings, by Ernest J. Simmons (1968)",
+      "publisher": "Our Civilisation",
+      "url": "https://www.ourcivilisation.com/smartboard/shop/smmnsej/tolstoy/chap5.htm",
+      "accessed": "2026-12-27",
+      "supports": "The dungeon: the fortress in St. Petersburg"
+    },
+    {
+      "title": "War and Peace, from Introduction to Tolstoy’s Writings, by Ernest J. Simmons (1968)",
+      "publisher": "Our Civilisation",
+      "url": "https://www.ourcivilisation.com/smartboard/shop/smmnsej/tolstoy/chap5.htm",
+      "accessed": "2026-12-27",
+      "supports": "The dungeon: the polite refusal"
+    },
+    {
+      "title": "War and Peace, from Introduction to Tolstoy’s Writings, by Ernest J. Simmons (1968)",
+      "publisher": "Our Civilisation",
+      "url": "https://www.ourcivilisation.com/smartboard/shop/smmnsej/tolstoy/chap5.htm",
+      "accessed": "2026-12-27",
+      "supports": "Body; The dungeon: given up in 1879"
+    },
+    {
+      "title": "The Original War and Peace, by Eden Martin",
+      "publisher": "Eden Martin",
+      "url": "https://edenmartin.com/wp-content/uploads/2024/10/originalWarAndPeace.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Picture: Volkonsky, a Decembrist released from Siberia"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The old man in the carriage: the unfinished chapters of The Decembrists",
+      "url": "https://theanarchistlibrary.org/library/leo-tolstoy-the-decembrists"
+    },
+    {
+      "kind": "read",
+      "title": "War and Peace, the full text (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/2600"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000660.jpg",
+    "render": "original",
+    "description": "A real Decembrist home from Siberia: Sergei Volkonsky, white-bearded, photographed in Paris in 1861 by Sergei Levitsky.",
+    "creator": "Sergei Levitsky",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Levickij,_Sergej_L%27vovi%C4%8D_-_S._Volkonskij._Paris_(Zeno_Fotografie).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Levickij%2C_Sergej_L%27vovi%C4%8D_-_S._Volkonskij._Paris_%28Zeno_Fotografie%29.jpg",
+    "license": "Public domain",
+    "credit": "Sergei Levitsky, 1861; public domain, via Wikimedia Commons (Zeno Fotografie)",
+    "accessed": "2026-12-27",
+    "modifications": "none",
+    "restrictions": null,
+    "sha256": "833bc39697236204e35de61593c296650dd4eb1793482dcb3e6ab77ab1d61209",
+    "width": 776,
+    "height": 1195,
+    "bytes": 111057
+  },
+  "drawing": {
+    "file": "MD000660-drawing.svg",
+    "description": "An old man looks out of a carriage. A dotted path hops backwards from it, over one flag after another, and points further back still. Labelled FURTHER BACK."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

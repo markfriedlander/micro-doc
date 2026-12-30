@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="66" cy="56" r="30"/>
+    <path d="M50 42C54 36 60 33 66 33" stroke-width="0.8"/>
+    <path d="M36 74H42M90 74H96"/>
+    <path d="M42 74A30 30 0 0 0 90 74"/>
+    <path d="M36 74V96H96V74"/>
+    <path d="M40 92L46 86M52 94L58 88M66 94L72 88M80 94L86 88" stroke-width="0.7"/>
+    <path d="M54 16A40 40 0 0 1 78 16M75 12.5L78 16L73.6 17.4M57 12.5L54 16L58.4 17.4" stroke-width="0.9"/>
+    <path d="M106 85H120M116.5 81.5L120 85L116.5 88.5" stroke-width="0.9"/>
+    <path d="M130 74H136A30 30 0 0 0 184 74H190V96H130Z"/>
+    <path d="M134 92L140 86M146 94L152 88M160 94L166 88M174 94L180 88" stroke-width="0.7"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">BALL TO LENS</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="28" width="140" height="26"/>
+    <path d="M76.7 28v26M123.3 28v26"/>
+    <path d="M30 62v6M170 62v6M30 65H170" stroke-width="0.8" stroke-dasharray="2 3"/>
+    <rect x="30" y="76" width="140" height="26"/>
+    <path d="M158 76v26M162 76v26M166 76v26" stroke-width="1"/>
+    <path d="M30 88l12-12M30 100l24-24M40 102l26-26M52 102l26-26M64 102l26-26M76 102l26-26M88 102l26-26M100 102l26-26M112 102l26-26M124 102l26-26M136 102l22-22M148 102l10-10" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">GUESS / LOG</text>
+</svg>

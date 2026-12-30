@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 38h172" stroke-width="1"/>
+    <path d="M112 38l16-18 10 10 8-7 14 15" stroke-width="1"/>
+    <path d="M104 38c-10 6 26 8 18 15s-66 6-62 18 54 8 78 17c16 6 22 14 24 24"/>
+    <path d="M107 38c-2 5 32 7 27 16s-58 8-52 16 62 4 86 16c12 6 18 15 20 26"/>
+    <g>
+      <ellipse cx="46" cy="101" rx="12" ry="7.500" fill="currentColor"/>
+      <ellipse cx="65" cy="99" rx="6" ry="4" fill="currentColor"/>
+      <circle cx="77" cy="95" r="5.500" fill="currentColor"/>
+      <path d="M81 91l5-7 6-1M82 93l8-4 5 1"/>
+      <path d="M61 102l-6 7-8 4M65 103l-1 7-5 5M69 102l5 6 2 7M61 96l-5-8-8-2M66 95l1-9-4-6M70 96l6-6 1-8" stroke-width="1.200"/>
+    </g>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HERE TOO</text>
+</svg>

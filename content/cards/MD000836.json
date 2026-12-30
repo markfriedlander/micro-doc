@@ -1,0 +1,271 @@
+{
+  "id": "MD000836",
+  "subject": {
+    "title": "Election of Barack Obama (2008)",
+    "canon_ref": "canon.txt:1066"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "2008",
+    "kind": "event",
+    "start": 2008,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "On election night, both men looked back a century.",
+  "turn": "One chose a dinner. The other chose a voter.",
+  "body": "On November 4, 2008, Barack Obama became the first African American elected president, with 365 electoral votes to John McCain’s 173. Conceding in Phoenix, McCain reached back to a White House dinner of 1901. In Chicago, Obama told the century through one voter’s life.",
+  "story": [
+    {
+      "label": "The dinner",
+      "text": "“A century ago,” McCain tells his supporters, Theodore Roosevelt’s invitation to Booker T. Washington to dine at the White House “was taken as an outrage in many quarters.”\n\nIt was October 16, 1901. The *Memphis Scimitar* called it an outrage, says Roosevelt’s presidential library. He never invited another Black American to dine there. Now, says McCain, the country is “a world away” from the bigotry of that time."
+    },
+    {
+      "label": "The voter",
+      "text": "In Grant Park, Obama turns to Ann Nixon Cooper of Atlanta, “106 years old.” When she was born, he says, someone like her couldn’t vote, “because she was a woman and because of the color of her skin.”\n\nHe follows her century: the Dust Bowl, a bridge in Selma, a man on the Moon. In Atlanta, tipped off by the campaign, Cooper has stayed up to hear her name."
+    },
+    {
+      "label": "October 16",
+      "text": "Cooper registered to vote in 1941. But as a Black woman in a segregated, sexist society, says her Associated Press obituary, she didn’t vote for years, deferring to her husband, who “voted for the house.”\n\nIn 2008 she went early. From a wheelchair, she voted on a touch screen. It was October 16, says the AP: 107 years to the day after the dinner. Neither speech mentions the shared date."
+    }
+  ],
+  "meaning": "Both men were measuring a distance. McCain called the country a world away from 1901. Obama said, “we have come so far,” and then, “there is so much more to do.”",
+  "closing": "Whose life would you choose to measure a century by?",
+  "related": [
+    {
+      "id": "MD000594",
+      "why": "January 1, 1863: another crowd gathers to hear that something has changed, and asks how much."
+    },
+    {
+      "id": "MD000049",
+      "why": "The document that set up the presidency, and how it holds that office in check."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "John McCain’s concession speech, in full",
+      "url": "https://www.csmonitor.com/USA/Politics/The-Vote/2008/1104/text-of-senator-john-mccains-concession-speech"
+    },
+    {
+      "kind": "read",
+      "title": "Barack Obama’s speech in Grant Park, in full",
+      "url": "https://www.presidency.ucsb.edu/documents/address-chicago-accepting-election-the-44th-president-the-united-states"
+    },
+    {
+      "kind": "read",
+      "title": "Ann Nixon Cooper at home, after voting (CNN, 2008)",
+      "url": "https://edition.cnn.com/2008/POLITICS/10/20/centenarian.votes/index.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Address in Chicago Accepting Election as the 44th President of the United States (November 4, 2008)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/address-chicago-accepting-election-the-44th-president-the-united-states",
+      "accessed": "2026-12-29",
+      "supports": "Headline, The voter: Obama names Cooper"
+    },
+    {
+      "title": "Text of Senator John McCain's concession speech (November 4, 2008)",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://www.csmonitor.com/USA/Politics/The-Vote/2008/1104/text-of-senator-john-mccains-concession-speech",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body, The dinner: McCain reaches back to the dinner"
+    },
+    {
+      "title": "Barack Obama",
+      "publisher": "White House Historical Association",
+      "url": "https://whitehousehistory.org/bios/barack-obama",
+      "accessed": "2026-12-29",
+      "supports": "Body: first African American elected president"
+    },
+    {
+      "title": "2008 Electoral College Results",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/electoral-college/2008",
+      "accessed": "2026-12-29",
+      "supports": "Body: the electoral vote"
+    },
+    {
+      "title": "Obama Sails To Sweeping, Historic Victory (November 5, 2008)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2008/11/05/96596393/obama-sails-to-sweeping-historic-victory",
+      "accessed": "2026-12-29",
+      "supports": "Body: McCain concedes in Phoenix the same night"
+    },
+    {
+      "title": "Obama Sails To Sweeping, Historic Victory (November 5, 2008)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2008/11/05/96596393/obama-sails-to-sweeping-historic-victory",
+      "accessed": "2026-12-29",
+      "supports": "Body, The voter: Grant Park, Chicago"
+    },
+    {
+      "title": "Booker T. Washington Visits the White House",
+      "publisher": "White House Historical Association",
+      "url": "https://whitehousehistory.org/booker-t-washington-visits-the-white-house",
+      "accessed": "2026-12-29",
+      "supports": "The dinner, October 16: the date in 1901"
+    },
+    {
+      "title": "The Dinner with Booker T. Washington: Breaking Barriers and Revealing Limits",
+      "publisher": "Theodore Roosevelt Presidential Library",
+      "url": "https://www.trlibrary.com/tr/presidency/booker-t-washington",
+      "accessed": "2026-12-29",
+      "supports": "The dinner, October 16: the date in 1901"
+    },
+    {
+      "title": "The Dinner with Booker T. Washington: Breaking Barriers and Revealing Limits",
+      "publisher": "Theodore Roosevelt Presidential Library",
+      "url": "https://www.trlibrary.com/tr/presidency/booker-t-washington",
+      "accessed": "2026-12-29",
+      "supports": "The dinner: the Memphis paper"
+    },
+    {
+      "title": "The Dinner with Booker T. Washington: Breaking Barriers and Revealing Limits",
+      "publisher": "Theodore Roosevelt Presidential Library",
+      "url": "https://www.trlibrary.com/tr/presidency/booker-t-washington",
+      "accessed": "2026-12-29",
+      "supports": "The dinner: never again"
+    },
+    {
+      "title": "Text of Senator John McCain's concession speech (November 4, 2008)",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://www.csmonitor.com/USA/Politics/The-Vote/2008/1104/text-of-senator-john-mccains-concession-speech",
+      "accessed": "2026-12-29",
+      "supports": "The dinner, Meaning: a world away"
+    },
+    {
+      "title": "Address in Chicago Accepting Election as the 44th President of the United States (November 4, 2008)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/address-chicago-accepting-election-the-44th-president-the-united-states",
+      "accessed": "2026-12-29",
+      "supports": "The voter: two reasons"
+    },
+    {
+      "title": "Address in Chicago Accepting Election as the 44th President of the United States (November 4, 2008)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/address-chicago-accepting-election-the-44th-president-the-united-states",
+      "accessed": "2026-12-29",
+      "supports": "The voter: Dust Bowl"
+    },
+    {
+      "title": "Address in Chicago Accepting Election as the 44th President of the United States (November 4, 2008)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/address-chicago-accepting-election-the-44th-president-the-united-states",
+      "accessed": "2026-12-29",
+      "supports": "The voter: Selma"
+    },
+    {
+      "title": "Address in Chicago Accepting Election as the 44th President of the United States (November 4, 2008)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/address-chicago-accepting-election-the-44th-president-the-united-states",
+      "accessed": "2026-12-29",
+      "supports": "The voter: the Moon"
+    },
+    {
+      "title": "Victory spotlight shines on 106-year-old voter (Associated Press, November 6, 2008)",
+      "publisher": "The Boston Globe / Associated Press",
+      "url": "https://archive.boston.com/news/politics/2008/articles/2008/11/06/victory_spotlight_shines_on_106_year_old_voter/",
+      "accessed": "2026-12-29",
+      "supports": "The voter: tipped off"
+    },
+    {
+      "title": "Victory spotlight shines on 106-year-old voter (Associated Press, November 6, 2008)",
+      "publisher": "The Boston Globe / Associated Press",
+      "url": "https://archive.boston.com/news/politics/2008/articles/2008/11/06/victory_spotlight_shines_on_106_year_old_voter/",
+      "accessed": "2026-12-29",
+      "supports": "The voter: up late"
+    },
+    {
+      "title": "Victory spotlight shines on 106-year-old voter (Associated Press, November 6, 2008)",
+      "publisher": "The Boston Globe / Associated Press",
+      "url": "https://archive.boston.com/news/politics/2008/articles/2008/11/06/victory_spotlight_shines_on_106_year_old_voter/",
+      "accessed": "2026-12-29",
+      "supports": "October 16: registered in 1941"
+    },
+    {
+      "title": "Ann Nixon Cooper, Who Obama Lauded in Election Speech, Dies at 107 (Associated Press, December 22, 2009)",
+      "publisher": "Fox News / Associated Press",
+      "url": "https://www.foxnews.com/story/ann-nixon-cooper-who-obama-lauded-in-election-speech-dies-at-107",
+      "accessed": "2026-12-29",
+      "supports": "October 16: why she didn’t vote for years"
+    },
+    {
+      "title": "Victory spotlight shines on 106-year-old voter (Associated Press, November 6, 2008)",
+      "publisher": "The Boston Globe / Associated Press",
+      "url": "https://archive.boston.com/news/politics/2008/articles/2008/11/06/victory_spotlight_shines_on_106_year_old_voter/",
+      "accessed": "2026-12-29",
+      "supports": "October 16: her husband"
+    },
+    {
+      "title": "106-year-old voter shares hopes, secrets, by Robert Johnson (October 20, 2008)",
+      "publisher": "CNN",
+      "url": "https://edition.cnn.com/2008/POLITICS/10/20/centenarian.votes/index.html",
+      "accessed": "2026-12-29",
+      "supports": "October 16: the wheelchair"
+    },
+    {
+      "title": "106-year-old voter shares hopes, secrets, by Robert Johnson (October 20, 2008)",
+      "publisher": "CNN",
+      "url": "https://edition.cnn.com/2008/POLITICS/10/20/centenarian.votes/index.html",
+      "accessed": "2026-12-29",
+      "supports": "October 16: the touch screen"
+    },
+    {
+      "title": "Victory spotlight shines on 106-year-old voter (Associated Press, November 6, 2008)",
+      "publisher": "The Boston Globe / Associated Press",
+      "url": "https://archive.boston.com/news/politics/2008/articles/2008/11/06/victory_spotlight_shines_on_106_year_old_voter/",
+      "accessed": "2026-12-29",
+      "supports": "October 16: the date of her vote"
+    },
+    {
+      "title": "Address in Chicago Accepting Election as the 44th President of the United States (November 4, 2008)",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "url": "https://www.presidency.ucsb.edu/documents/address-chicago-accepting-election-the-44th-president-the-united-states",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: so far, and more to do"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000836.jpg",
+    "render": "original",
+    "description": "Election night in Grant Park, Chicago, November 4, 2008: a vast crowd under the park’s lamps, with lit towers behind. The photograph is black and white except for one flag left in color.",
+    "creator": "Pablo Manriquez",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Grant_Park_election_night_2008_(3084045317).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Grant_Park_election_night_2008_%283084045317%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Pablo Manriquez, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "None.",
+    "restrictions": "Attribution required if redistributed.",
+    "sha256": "9aa5e70598ebb69c2b2d005ec705faf774a1683cce3b372af3ccdc4f3a49810c",
+    "width": 1024,
+    "height": 686,
+    "bytes": 131927
+  },
+  "drawing": {
+    "file": "MD000836-drawing.svg",
+    "description": "A place setting on the left and a hand at a voting screen on the right, joined by a measuring line. Label: OCTOBER 16. Schematic: not the real screen."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

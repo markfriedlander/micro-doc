@@ -1,0 +1,291 @@
+{
+  "id": "MD000767",
+  "subject": {
+    "title": "Okavango Delta — Botswana",
+    "canon_ref": "canon.txt:927"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": null
+  },
+  "headline": "A river in the Kalahari never reaches the sea.",
+  "turn": "Nearly all its water turns to vapor. So where does the salt go?",
+  "body": "The Okavango gathers rain in Angola and spreads it over the Kalahari sands of Botswana. The flood arrives in the dry season, when animals are hunting for water. About 98 percent of it is lost to the air, yet the water left behind stays fresh. Termites and trees help.",
+  "story": [
+    {
+      "label": "Into the air",
+      "text": "The rain falls in Angola from October to March, but the slope is so slight that it usually takes until July to reach the delta’s far end. Along the way the sun and the plants take almost all of it.\n\nThe river carries dissolved salts too, and those can’t evaporate. A 2008 study says you might expect the whole place to turn salty. It hasn’t. The channels run fresh."
+    },
+    {
+      "label": "The mound",
+      "text": "Scattered through the water are about 150,000 islands. Some began as sandy ridges left by old channels. Others began as termite mounds.\n\nIn dry years termites build on the floodplain, raising mounds up to four meters high. When a flood drowns the colony, the mound slumps into a small island. Termites settle it again, and it grows. On its dry, rich soil, trees take root.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000767-b2.jpg",
+        "description": "The Okavango Delta from a small plane: low green islands, several with clumps of dark trees, among winding channels under a cloudy sky.",
+        "creator": "Justin Hall",
+        "source_page": "https://commons.wikimedia.org/wiki/File:A_View_of_the_Delta.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/A_View_of_the_Delta.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Justin Hall, CC BY 2.0, via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Downscaled from 3872 × 2592 to 2000 px on the long edge with sips. No crop.",
+        "restrictions": "Attribution required if redistributed.",
+        "sha256": "db4fa2659d058cf44de22c9796db15214c02b86e13028a8feb7d87dc09c77731",
+        "width": 2000,
+        "height": 1339,
+        "bytes": 643665
+      }
+    },
+    {
+      "label": "The ring of trees",
+      "text": "The trees crowd the island’s rim and drink. The researchers McCarthy and Ellery saw them as “transpirational pumps”: water comes in from the floodplain, goes out through the leaves, and leaves its salt in the ground beneath.\n\nBy one calculation, based on its chloride, the groundwater under the middle has been concentrated 500 to 1,000 times. Mostly salt-tolerant grasses grow there. In time the brine sinks deeper still."
+    }
+  ],
+  "meaning": "A review in *BioScience* warns that if the big trees were lost, to elephants for instance, the floodplains could turn saltier, with “potential catastrophic effects” on plants and fish. The salty hearts of the islands are part of what keeps the water around them fresh.",
+  "closing": "How much of a river’s freshness is the work of whatever drinks from it?",
+  "related": [
+    {
+      "id": "MD000665",
+      "why": "The country the river ends in, and the three kings who kept it out of Cecil Rhodes’s hands"
+    },
+    {
+      "id": "MD000680",
+      "why": "Another wetland that hides a river: a sheet of water sliding through grass, so slowly that people took it for a swamp"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the Okavango Delta keeps its balance, by two scientists who study it (The Conversation)",
+      "url": "https://theconversation.com/botswanas-okavango-delta-is-created-by-a-delicate-balance-but-for-how-much-longer-125323"
+    },
+    {
+      "kind": "read",
+      "title": "Okavango Delta (UNESCO World Heritage)",
+      "url": "https://whc.unesco.org/en/list/1432/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Botswana’s Okavango Delta is created by a delicate balance, but for how much longer?, by Michael Murray-Hudson and Olivier Dauteuil",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/botswanas-okavango-delta-is-created-by-a-delicate-balance-but-for-how-much-longer-125323",
+      "accessed": "2026-12-28",
+      "supports": "Cover: rivers from Angola form the Okavango"
+    },
+    {
+      "title": "Okavango Delta",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1432/",
+      "accessed": "2026-12-28",
+      "supports": "Headline and cover: no outlet to the sea, Kalahari sands"
+    },
+    {
+      "title": "Okavango Delta",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1432/",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the flood comes in the dry season"
+    },
+    {
+      "title": "Not Your Usual Flooding in Botswana",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/not-your-usual-flooding-in-botswana-78166/",
+      "accessed": "2026-12-28",
+      "supports": "Cover: when animals are hunting for water"
+    },
+    {
+      "title": "Botswana’s Okavango Delta is created by a delicate balance, but for how much longer?, by Michael Murray-Hudson and Olivier Dauteuil",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/botswanas-okavango-delta-is-created-by-a-delicate-balance-but-for-how-much-longer-125323",
+      "accessed": "2026-12-28",
+      "supports": "Turn, cover and Into the air: 98 percent lost"
+    },
+    {
+      "title": "Botswana’s Okavango Delta is created by a delicate balance, but for how much longer?, by Michael Murray-Hudson and Olivier Dauteuil",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/botswanas-okavango-delta-is-created-by-a-delicate-balance-but-for-how-much-longer-125323",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the water stays fresh"
+    },
+    {
+      "title": "Not Your Usual Flooding in Botswana",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/not-your-usual-flooding-in-botswana-78166/",
+      "accessed": "2026-12-28",
+      "supports": "Into the air: October to March, July"
+    },
+    {
+      "title": "Not Your Usual Flooding in Botswana",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/not-your-usual-flooding-in-botswana-78166/",
+      "accessed": "2026-12-28",
+      "supports": "Into the air: the slight slope"
+    },
+    {
+      "title": "Remote sensing for detection of landscape form and function of the Okavango Delta, Botswana, by Jenny McCarthy (doctoral thesis, 2002)",
+      "publisher": "KTH Royal Institute of Technology, DiVA portal",
+      "url": "https://www.diva-portal.org/smash/get/diva2:9101/FULLTEXT01.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Into the air: the river carries dissolved salts"
+    },
+    {
+      "title": "Growing islands and sinking solutes: processes maintaining the endorheic Okavango Delta as a freshwater system, by L. Ramberg and P. Wolski (abstract, Plant Ecology, 2008)",
+      "publisher": "Environmental Information Service Namibia",
+      "url": "https://the-eis.com/elibrary/search/14469",
+      "accessed": "2026-12-28",
+      "supports": "Into the air: expected to be saline, but fresh"
+    },
+    {
+      "title": "Growing islands and sinking solutes: processes maintaining the endorheic Okavango Delta as a freshwater system, by L. Ramberg and P. Wolski (abstract, Plant Ecology, 2008)",
+      "publisher": "Environmental Information Service Namibia",
+      "url": "https://the-eis.com/elibrary/search/14469",
+      "accessed": "2026-12-28",
+      "supports": "The mound: 150,000 islands"
+    },
+    {
+      "title": "Botswana’s Okavango Delta is created by a delicate balance, but for how much longer?, by Michael Murray-Hudson and Olivier Dauteuil",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/botswanas-okavango-delta-is-created-by-a-delicate-balance-but-for-how-much-longer-125323",
+      "accessed": "2026-12-28",
+      "supports": "The mound: ridges and termite mounds"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The mound: built in dry periods"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The mound: four meters"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The mound: drowned, eroded, recolonised"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The mound: it grows"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The mound: trees"
+    },
+    {
+      "title": "Botswana’s Okavango Delta is created by a delicate balance, but for how much longer?, by Michael Murray-Hudson and Olivier Dauteuil",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/botswanas-okavango-delta-is-created-by-a-delicate-balance-but-for-how-much-longer-125323",
+      "accessed": "2026-12-28",
+      "supports": "The ring of trees: trees at the edges"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The ring of trees: transpirational pumps"
+    },
+    {
+      "title": "Growing islands and sinking solutes: processes maintaining the endorheic Okavango Delta as a freshwater system, by L. Ramberg and P. Wolski (abstract, Plant Ecology, 2008)",
+      "publisher": "Environmental Information Service Namibia",
+      "url": "https://the-eis.com/elibrary/search/14469",
+      "accessed": "2026-12-28",
+      "supports": "The ring of trees: 500 to 1,000 times"
+    },
+    {
+      "title": "Growing islands and sinking solutes: processes maintaining the endorheic Okavango Delta as a freshwater system, by L. Ramberg and P. Wolski (abstract, Plant Ecology, 2008)",
+      "publisher": "Environmental Information Service Namibia",
+      "url": "https://the-eis.com/elibrary/search/14469",
+      "accessed": "2026-12-28",
+      "supports": "The ring of trees: salt-tolerant grasses in the middle"
+    },
+    {
+      "title": "Remote sensing for detection of landscape form and function of the Okavango Delta, Botswana, by Jenny McCarthy (doctoral thesis, 2002)",
+      "publisher": "KTH Royal Institute of Technology, DiVA portal",
+      "url": "https://www.diva-portal.org/smash/get/diva2:9101/FULLTEXT01.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The ring of trees: salt-tolerant middle, wooded rim"
+    },
+    {
+      "title": "Growing islands and sinking solutes: processes maintaining the endorheic Okavango Delta as a freshwater system, by L. Ramberg and P. Wolski (abstract, Plant Ecology, 2008)",
+      "publisher": "Environmental Information Service Namibia",
+      "url": "https://the-eis.com/elibrary/search/14469",
+      "accessed": "2026-12-28",
+      "supports": "The ring of trees: the brine sinks"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: elephants removing the trees"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: removing the trees"
+    },
+    {
+      "title": "Fish, Floods, and Ecosystem Engineers: Aquatic Conservation in the Okavango Delta, Botswana, by K. Mosepele and others (BioScience, January 2009)",
+      "publisher": "BioScience, hosted by the California State Water Resources Control Board",
+      "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/deltaflow/docs/exhibits/swrcb/swrcb_mosepele2009.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Cover and meaning: the islands help keep the water fresh"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000767.jpg",
+    "render": "original",
+    "description": "The Okavango Delta from the International Space Station, August 2025: one dark river entering from the right, then fanning out into dozens of fingers across pale desert.",
+    "creator": "NASA (International Space Station crew)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_Okavango_Delta_is_formed_by_the_Okavango_River_flowing_in_from_Angola_(iss073e0604445).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Okavango_Delta_is_formed_by_the_Okavango_River_flowing_in_from_Angola_%28iss073e0604445%29.jpg",
+    "license": "Public domain",
+    "credit": "NASA Johnson Space Center (iss073e0604445)",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 4928 × 2768 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "b6c89773df61c02bb43d7db4d70e99d2179c70ad8ea5fe6c5b53132b2508fcbf",
+    "width": 2000,
+    "height": 1123,
+    "bytes": 556260
+  },
+  "drawing": {
+    "file": "MD000767-drawing.svg",
+    "description": "An island cut through, as a diagram: a termite mound in the middle, trees at both edges. Arrows show water drawn in from each side and breathed out through the leaves, while dots of salt collect and sink beneath the center. Label: WHERE THE SALT GOES."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "format": 2,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
+}

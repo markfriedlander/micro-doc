@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 82V74Q34 67 41 67H47.500M71 67H79M103 67H134M158 67H159Q166 67 166 74V82"/>
+    <path d="M34 112V82Q34 74 26 74Q18 74 18 82V118H182V82Q182 74 174 74Q166 74 166 82V112"/>
+    <path d="M34 100H166M26 118V124M174 118V124"/>
+    <ellipse cx="59" cy="41" rx="8" ry="9.500"/>
+    <path d="M67 40L69.500 43"/>
+    <path d="M51 38Q47 54 51 60M52 35Q58 27 66 34"/>
+    <path d="M46 100V74Q46 60 59 60Q72 60 72 74V100"/>
+    <ellipse cx="91" cy="37" rx="8" ry="9.500"/>
+    <path d="M83 36L80.500 39"/>
+    <path d="M84 43Q82 56 87 58Q94 54 95 46"/>
+    <path d="M78 100V72Q78 57 91 57Q104 57 104 72V100"/>
+    <ellipse cx="146" cy="44" rx="8" ry="9.500"/>
+    <path d="M138 43L135.500 46"/>
+    <path d="M141 36Q152 30 155 42Q157 54 154 60"/>
+    <path d="M133 100V77Q133 63 146 63Q159 63 159 77V100"/>
+  </g>
+  <text x="101" y="141" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">ART</text>
+</svg>

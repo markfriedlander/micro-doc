@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="50" cy="66" rx="23" ry="23"/>
+    <ellipse cx="50" cy="66" rx="15" ry="15" stroke-width="1"/>
+    <path d="M17 44V54M20.500 44V54M24 44V54M17 54C17 59 24 59 24 54M20.500 58V90"/>
+    <path d="M80 90V44C85 48 85 62 80 68"/>
+    <path d="M129 34H175A3 3 0 0 1 178 37V83A3 3 0 0 1 175 86H129A3 3 0 0 1 126 83V37A3 3 0 0 1 129 34Z"/>
+    <path stroke-width="1.1" d="M134 45H139V50H134ZM134 57H139V62H134ZM134 69H139V74H134ZM145 47.500H168M145 71.500H154"/>
+    <path stroke-width="1.1" d="M145 59.500H150"/>
+    <path d="M176 104C170 98 166 90 163 84L156.500 66C155 61.500 160 59.500 162 64L168 78C171 76 174 77 175 80C178 78.500 181 80 182 83C185 82 188 84 188 88V104"/>
+    <path stroke-width="1" d="M20 110H180M20 107V113M180 107V113" />
+  </g>
+  <text x="101" y="129" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">OCTOBER 16</text>
+</svg>

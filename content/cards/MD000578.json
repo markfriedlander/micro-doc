@@ -1,0 +1,280 @@
+{
+  "id": "MD000578",
+  "subject": {
+    "title": "Historic Kraków — Poland",
+    "canon_ref": "canon.txt:911"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "Chartered 1257",
+    "kind": "founded",
+    "start": 1257,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Every hour in Kraków, a trumpet stops mid-tune.",
+  "turn": "The famous story is young. The old part is underfoot.",
+  "body": "From the taller tower of St Mary’s Church in Kraków, Poland’s former capital, a trumpeter plays the *hejnał*, then breaks off. Legend says an arrow cut a trumpeter short in 1241. The tale was probably born in the 20th century. The street plan below really is medieval.",
+  "story": [
+    {
+      "label": "The arrow",
+      "text": "A window opens in the taller tower. A firefighter plays the *hejnał*, five simple notes arranged into a call, to each of the four directions. It ends abruptly.\n\nThe legend: in 1241 a watchman saw Mongol horsemen, the Tatars, and played until the town woke. An arrow struck his throat mid-note. The call has stopped there ever since."
+    },
+    {
+      "label": "The guide",
+      "text": "A trumpeter was on the city’s payroll by 1392. The arrow seems to come much later. The region’s tourist office says a guide made it up on the spot in 1925, when an American, Eric P. Kelly, asked her why the tune broke off.\n\nThe *Irish Times* says the tale was already going around. Either way, Kelly’s 1928 children’s book, *The Trumpeter of Krakow*, spread it."
+    },
+    {
+      "label": "Underfoot",
+      "text": "The Mongol invasion was real and left the town largely devastated. In 1257 Duke Bolesław the Chaste refounded it. A great market square was staked out, with three streets leaving every side.\n\nLook for what doesn’t fit. Grodzka street follows an ancient trade route, at an angle. St Mary’s has been rebuilt, but a church stood there before the plan. Later alterations, UNESCO says, never changed the street network.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000578-b3.svg",
+        "description": "Schematic plan, not to scale: a square market place with streets leaving each side in a regular grid. Two things break the pattern, a wide street running off at an angle and a church set askew at one corner. Labelled 1257."
+      }
+    },
+    {
+      "label": "Special delivery",
+      "text": "In September 2019 an Italian traveller, Paola Giacomini, arrived in the square. She had set out on horseback fifteen months earlier from Karakorum, the old Mongol capital, sleeping in a tent.\n\nShe had fallen for the legend on an earlier visit. She was bringing Kraków an arrow, made by Mongolian craftsmen on a 13th-century pattern. It was given to the firefighters, for the trumpeters’ tower."
+    }
+  ],
+  "closing": "How old does a story have to be before it belongs to a place?",
+  "related": [
+    {
+      "id": "MD000152",
+      "why": "Another well-known story that turns out subtler up close."
+    },
+    {
+      "id": "MD000358",
+      "why": "The novelist behind Schindler’s List came to Kraków to interview survivors."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The story of the hejnał, legends and all (VisitMałopolska)",
+      "url": "https://visitmalopolska.pl/en/-/hejnal"
+    },
+    {
+      "kind": "read",
+      "title": "Kraków’s Main Market Square, street by street (Karnet Kraków)",
+      "url": "https://karnet.krakowculture.pl/en/55-krakow-rynek-glowny"
+    },
+    {
+      "kind": "read",
+      "title": "Historic Centre of Kraków (UNESCO)",
+      "url": "https://whc.unesco.org/en/list/29/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hejnał mariacki, the most famous Polish melody",
+      "publisher": "VisitMałopolska (Małopolska Region)",
+      "url": "https://visitmalopolska.pl/en/-/hejnal",
+      "accessed": "2026-12-21",
+      "supports": "The arrow: five notes, a straightforward melody"
+    },
+    {
+      "title": "Hejnał mariacki, the most famous Polish melody",
+      "publisher": "VisitMałopolska (Małopolska Region)",
+      "url": "https://visitmalopolska.pl/en/-/hejnal",
+      "accessed": "2026-12-21",
+      "supports": "Headline and The arrow: hourly, by firefighters"
+    },
+    {
+      "title": "Hejnał mariacki, the most famous Polish melody",
+      "publisher": "VisitMałopolska (Małopolska Region)",
+      "url": "https://visitmalopolska.pl/en/-/hejnal",
+      "accessed": "2026-12-21",
+      "supports": "Headline and body: the melody stops"
+    },
+    {
+      "title": "Hejnał mariacki, the most famous Polish melody",
+      "publisher": "VisitMałopolska (Małopolska Region)",
+      "url": "https://visitmalopolska.pl/en/-/hejnal",
+      "accessed": "2026-12-21",
+      "supports": "The guide: Kelly asks why it stopped, 1925"
+    },
+    {
+      "title": "Hejnał mariacki, the most famous Polish melody",
+      "publisher": "VisitMałopolska (Małopolska Region)",
+      "url": "https://visitmalopolska.pl/en/-/hejnal",
+      "accessed": "2026-12-21",
+      "supports": "The guide: the guide invents the story"
+    },
+    {
+      "title": "Hejnał mariacki, the most famous Polish melody",
+      "publisher": "VisitMałopolska (Małopolska Region)",
+      "url": "https://visitmalopolska.pl/en/-/hejnal",
+      "accessed": "2026-12-21",
+      "supports": "The guide: the tourist office’s case that the tale began there"
+    },
+    {
+      "title": "Centuries on, Krakow still blows its own trumpet",
+      "publisher": "The Irish Times (2006)",
+      "url": "https://www.irishtimes.com/news/centuries-on-krakow-still-blows-its-own-trumpet-1.1013697",
+      "accessed": "2026-12-21",
+      "supports": "Body and The arrow: the taller tower"
+    },
+    {
+      "title": "Centuries on, Krakow still blows its own trumpet",
+      "publisher": "The Irish Times (2006)",
+      "url": "https://www.irishtimes.com/news/centuries-on-krakow-still-blows-its-own-trumpet-1.1013697",
+      "accessed": "2026-12-21",
+      "supports": "The arrow: the legend"
+    },
+    {
+      "title": "Centuries on, Krakow still blows its own trumpet",
+      "publisher": "The Irish Times (2006)",
+      "url": "https://www.irishtimes.com/news/centuries-on-krakow-still-blows-its-own-trumpet-1.1013697",
+      "accessed": "2026-12-21",
+      "supports": "The arrow: struck mid-note"
+    },
+    {
+      "title": "Centuries on, Krakow still blows its own trumpet",
+      "publisher": "The Irish Times (2006)",
+      "url": "https://www.irishtimes.com/news/centuries-on-krakow-still-blows-its-own-trumpet-1.1013697",
+      "accessed": "2026-12-21",
+      "supports": "The guide: paid trumpeter in 1392"
+    },
+    {
+      "title": "Centuries on, Krakow still blows its own trumpet",
+      "publisher": "The Irish Times (2006)",
+      "url": "https://www.irishtimes.com/news/centuries-on-krakow-still-blows-its-own-trumpet-1.1013697",
+      "accessed": "2026-12-21",
+      "supports": "The guide: the tale already existed; Kelly’s book spread it"
+    },
+    {
+      "title": "Kraków’s buglers get new instruments for iconic hourly trumpet call",
+      "publisher": "Notes from Poland",
+      "url": "https://notesfrompoland.com/?p=91674",
+      "accessed": "2026-12-21",
+      "supports": "Body; The guide: the tale probably 20th-century"
+    },
+    {
+      "title": "Kraków / Cracow: a European metropolis of Magdeburg law",
+      "publisher": "magdeburg-law.com",
+      "url": "https://magdeburg-law.com/historic-city/krakow-cracow/",
+      "accessed": "2026-12-21",
+      "supports": "Underfoot: the Mongol invasion of 1241"
+    },
+    {
+      "title": "Kraków / Cracow: a European metropolis of Magdeburg law",
+      "publisher": "magdeburg-law.com",
+      "url": "https://magdeburg-law.com/historic-city/krakow-cracow/",
+      "accessed": "2026-12-21",
+      "supports": "Underfoot: refounded in a devastated town"
+    },
+    {
+      "title": "Kraków / Cracow: a European metropolis of Magdeburg law",
+      "publisher": "magdeburg-law.com",
+      "url": "https://magdeburg-law.com/historic-city/krakow-cracow/",
+      "accessed": "2026-12-21",
+      "supports": "Underfoot: 1257, Duke Bolesław the Chaste"
+    },
+    {
+      "title": "Main Market Square",
+      "publisher": "Karnet Kraków (Kraków city culture guide)",
+      "url": "https://karnet.krakowculture.pl/en/55-krakow-rynek-glowny",
+      "accessed": "2026-12-21",
+      "supports": "Underfoot: the square staked out in 1257"
+    },
+    {
+      "title": "Main Market Square",
+      "publisher": "Karnet Kraków (Kraków city culture guide)",
+      "url": "https://karnet.krakowculture.pl/en/55-krakow-rynek-glowny",
+      "accessed": "2026-12-21",
+      "supports": "Underfoot: three streets a side; Grodzka on an ancient trade route"
+    },
+    {
+      "title": "Main Market Square",
+      "publisher": "Karnet Kraków (Kraków city culture guide)",
+      "url": "https://karnet.krakowculture.pl/en/55-krakow-rynek-glowny",
+      "accessed": "2026-12-21",
+      "supports": "Underfoot: a church of St Mary’s before the plan"
+    },
+    {
+      "title": "Hejnał mariacki, the most famous Polish melody",
+      "publisher": "VisitMałopolska (Małopolska Region)",
+      "url": "https://visitmalopolska.pl/en/-/hejnal",
+      "accessed": "2026-12-21",
+      "supports": "Underfoot: St Mary’s rebuilt"
+    },
+    {
+      "title": "Historic Centre of Kraków",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/29/",
+      "accessed": "2026-12-21",
+      "supports": "Body: former capital of Poland"
+    },
+    {
+      "title": "Historic Centre of Kraków",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/29/",
+      "accessed": "2026-12-21",
+      "supports": "Body and Underfoot: the street network unchanged"
+    },
+    {
+      "title": "Do Krakowa dotarła mongolska strzała, przypominająca o XIII-wiecznej legendzie (in Polish)",
+      "publisher": "dzieje.pl, Polish history portal (2019)",
+      "url": "https://dzieje.pl/node/108302",
+      "accessed": "2026-12-21",
+      "supports": "Special delivery: fifteen months on horseback from Karakorum, in a tent"
+    },
+    {
+      "title": "Do Krakowa dotarła mongolska strzała, przypominająca o XIII-wiecznej legendzie (in Polish)",
+      "publisher": "dzieje.pl, Polish history portal (2019)",
+      "url": "https://dzieje.pl/node/108302",
+      "accessed": "2026-12-21",
+      "supports": "Special delivery: arrow made by Mongolian craftsmen on a 13th-century pattern"
+    },
+    {
+      "title": "Do Krakowa dotarła mongolska strzała, przypominająca o XIII-wiecznej legendzie (in Polish)",
+      "publisher": "dzieje.pl, Polish history portal (2019)",
+      "url": "https://dzieje.pl/node/108302",
+      "accessed": "2026-12-21",
+      "supports": "Special delivery: given to the firefighters, for the tower"
+    },
+    {
+      "title": "Do Krakowa dotarła mongolska strzała, przypominająca o XIII-wiecznej legendzie (in Polish)",
+      "publisher": "dzieje.pl, Polish history portal (2019)",
+      "url": "https://dzieje.pl/node/108302",
+      "accessed": "2026-12-21",
+      "supports": "Special delivery: enchanted on an earlier visit"
+    }
+  ],
+  "experience": [],
+  "drawing": {
+    "file": "MD000578-drawing.svg",
+    "description": "The taller tower of St Mary’s with a trumpet at its window. A line of notes flies out, then stops, and the rest of the stave is empty. Labelled MID-TUNE."
+  },
+  "image": {
+    "status": "obtained",
+    "file": "MD000578.jpg",
+    "render": "original",
+    "description": "St Mary’s Church on Kraków’s Main Market Square, seen from above: two brick towers of unequal height, the church standing at an angle to the square. The trumpet sounds from the taller tower.",
+    "creator": "Klearchos Kapoutsis",
+    "source_page": "https://www.flickr.com/photos/8383084@N06/3786125599",
+    "file_url": "https://live.staticflickr.com/2577/3786125599_0ff48e0332_b.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Klearchos Kapoutsis, CC BY 2.0, via Flickr",
+    "accessed": "2026-12-21",
+    "modifications": "None (largest size offered to us, used as downloaded).",
+    "restrictions": "Attribution required if redistributed.",
+    "sha256": "ddc8984ca5c1de8c5f1001d2b5228a9f1a8aec3e2fec334ef3b69fe43d8830c1",
+    "bytes": 150085,
+    "width": 1024,
+    "height": 677
+  },
+  "spoiler": false,
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "evidence_label": null
+}

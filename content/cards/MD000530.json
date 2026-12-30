@@ -1,0 +1,321 @@
+{
+  "id": "MD000530",
+  "subject": {
+    "title": "Belarus",
+    "canon_ref": "canon.txt:1316 Belarus"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "The Soviet Union’s end was typed up in a Belarusian forest.",
+  "turn": "The flag by the door that day can now get you arrested.",
+  "body": "On December 8, 1991, the leaders of Russia, Ukraine and Belarus signed a paper at Viskuli, a hunting lodge in the Belavezha forest, declaring that the USSR had ceased to exist. Belarus was already flying a white-red-white flag. In 1995 it voted most of its Soviet one back.",
+  "story": [
+    {
+      "label": "No typewriter",
+      "text": "Viskuli had no typewriter. Aides wrote the agreement out by hand, finishing at about four in the morning.\n\nSecurity men found a machine at the nature reserve’s office, the Belarusian site Zerkalo recounts, and the director’s secretary, Yevgenia Pateychuk, typed while Russia’s Yegor Gaidar dictated. It was signed at 2:17 that afternoon.\n\nBy 2013 the original was missing. The archives had only copies."
+    },
+    {
+      "label": "Two flags",
+      "text": "A photograph from that day shows Russia’s, Ukraine’s and a white, red-striped flag by the door. It had flown over a Belarusian republic that lasted a few months in 1918. Under Nazi occupation, Belarusians who collaborated, soldiers and police among them, used it too.\n\nIn 1995, under President Alexander Lukashenko, voters chose, three to one by the official count, the Soviet Belarusian design without hammer, sickle or star."
+    },
+    {
+      "label": "Wrong socks",
+      "text": "After the contested 2020 election, the flag became a protest sign against Lukashenko. State propaganda tied it to the wartime collaborators and played down 1918 and 1991. No law banned it, PEN Belarus reported in 2023. People were jailed anyway.\n\nIn March 2021, Radio Free Europe reports, Minsk police stopped a woman walking to a driving lesson. Held against her, among other things: red-striped white socks. The fine: about $900.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000530-b3.jpg",
+        "description": "A white flag with a red stripe flies from a mast on the roof of a school in Minsk, where it had been put up secretly, December 2020.",
+        "creator": "Homoatrox",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Belarusian_white-red-white_flag_secretly_installed_on_a_school_during_2020_Belarusian_protests.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Belarusian_white-red-white_flag_secretly_installed_on_a_school_during_2020_Belarusian_protests.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Homoatrox, CC BY-SA 3.0, via Wikimedia Commons",
+        "accessed": "2026-12-21",
+        "modifications": "downscaled to 1600 px with sips; no crop",
+        "restrictions": "attribution and share-alike required if redistributed",
+        "width": 1222,
+        "height": 1600,
+        "sha256": "c19a45f65f59c8a02f8caec932078b1501039640e148bda2886141ccdeba74b8",
+        "bytes": 494444
+      }
+    }
+  ],
+  "closing": "Why would a government be afraid of a pair of socks?",
+  "related": [
+    {
+      "id": "MD000017",
+      "why": "Two years earlier in Berlin: another Cold War ending that came in a rush"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "USSR's death blow was struck 30 years ago in a hunting lodge",
+      "publisher": "Associated Press, via KPRC",
+      "url": "https://www.click2houston.com/news/world/2021/12/08/ussrs-death-blow-was-struck-30-years-ago-in-a-hunting-lodge/",
+      "accessed": "2026-12-21",
+      "supports": "Body: three leaders, hunting lodge, December 8, 1991"
+    },
+    {
+      "title": "USSR's death blow was struck 30 years ago in a hunting lodge",
+      "publisher": "Associated Press, via KPRC",
+      "url": "https://www.click2houston.com/news/world/2021/12/08/ussrs-death-blow-was-struck-30-years-ago-in-a-hunting-lodge/",
+      "accessed": "2026-12-21",
+      "supports": "Body: Viskuli, the Belavezha forest"
+    },
+    {
+      "title": "USSR's death blow was struck 30 years ago in a hunting lodge",
+      "publisher": "Associated Press, via KPRC",
+      "url": "https://www.click2houston.com/news/world/2021/12/08/ussrs-death-blow-was-struck-30-years-ago-in-a-hunting-lodge/",
+      "accessed": "2026-12-21",
+      "supports": "Headline, Body: what the agreement declared"
+    },
+    {
+      "title": "USSR's death blow was struck 30 years ago in a hunting lodge",
+      "publisher": "Associated Press, via KPRC",
+      "url": "https://www.click2houston.com/news/world/2021/12/08/ussrs-death-blow-was-struck-30-years-ago-in-a-hunting-lodge/",
+      "accessed": "2026-12-21",
+      "supports": "Body: the leaders’ countries"
+    },
+    {
+      "title": "How the Belavezha agreement was prepared and signed (in Russian)",
+      "publisher": "Zerkalo",
+      "url": "https://news.zerkalo.io/cellar/5841.html",
+      "accessed": "2026-12-21",
+      "supports": "No typewriter: there was no typewriter at Viskuli (Russian)"
+    },
+    {
+      "title": "How the Belavezha agreement was prepared and signed (in Russian)",
+      "publisher": "Zerkalo",
+      "url": "https://news.zerkalo.io/cellar/5841.html",
+      "accessed": "2026-12-21",
+      "supports": "No typewriter: written by hand, finished about 4 a.m. (Russian)"
+    },
+    {
+      "title": "How the Belavezha agreement was prepared and signed (in Russian)",
+      "publisher": "Zerkalo",
+      "url": "https://news.zerkalo.io/cellar/5841.html",
+      "accessed": "2026-12-21",
+      "supports": "No typewriter: security services searched for a machine and found it at the reserve’s office (Russian)"
+    },
+    {
+      "title": "How the Belavezha agreement was prepared and signed (in Russian)",
+      "publisher": "Zerkalo",
+      "url": "https://news.zerkalo.io/cellar/5841.html",
+      "accessed": "2026-12-21",
+      "supports": "Headline; No typewriter: the director’s secretary typed it (Russian)"
+    },
+    {
+      "title": "How the Belavezha agreement was prepared and signed (in Russian)",
+      "publisher": "Zerkalo",
+      "url": "https://news.zerkalo.io/cellar/5841.html",
+      "accessed": "2026-12-21",
+      "supports": "No typewriter: Gaidar dictated (Russian)"
+    },
+    {
+      "title": "How the Belavezha agreement was prepared and signed (in Russian)",
+      "publisher": "Zerkalo",
+      "url": "https://news.zerkalo.io/cellar/5841.html",
+      "accessed": "2026-12-21",
+      "supports": "No typewriter: signed at 14:17 (Russian)"
+    },
+    {
+      "title": "Document Declaring U.S.S.R. Dead Missing From Archives",
+      "publisher": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/archive/document-declaring-ussr-dead-missing-from-archives",
+      "accessed": "2026-12-21",
+      "supports": "No typewriter: only copies remain"
+    },
+    {
+      "title": "Document Declaring U.S.S.R. Dead Missing From Archives",
+      "publisher": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/archive/document-declaring-ussr-dead-missing-from-archives",
+      "accessed": "2026-12-21",
+      "supports": "No typewriter: the original is missing (2013)"
+    },
+    {
+      "title": "RIAN archive 22982: Agreement on the setup of the CIS was signed in this building",
+      "publisher": "RIA Novosti archive, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:RIAN_archive_22982_Agreement_on_the_setup_of_the_CIS_was_signed_in_this_building.jpg",
+      "accessed": "2026-12-21",
+      "supports": "Two flags: the photograph of the lodge on the day (flags visible by the door)"
+    },
+    {
+      "title": "Flag of Belarus",
+      "publisher": "The Flag Institute",
+      "url": "https://www.flaginstitute.org/wp/flag-facts/flag-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Turn, Body, Two flags: white-red-white from 1991"
+    },
+    {
+      "title": "Flag of Belarus",
+      "publisher": "The Flag Institute",
+      "url": "https://www.flaginstitute.org/wp/flag-facts/flag-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Body, Two flags: 1995 referendum, three to one"
+    },
+    {
+      "title": "Flag of Belarus",
+      "publisher": "The Flag Institute",
+      "url": "https://www.flaginstitute.org/wp/flag-facts/flag-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Two flags: the Soviet design without hammer, sickle or star"
+    },
+    {
+      "title": "Flag of Belarus",
+      "publisher": "The Flag Institute",
+      "url": "https://www.flaginstitute.org/wp/flag-facts/flag-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Two flags: the flag under Nazi occupation"
+    },
+    {
+      "title": "The Flag Revolution. Understanding the political symbols of Belarus",
+      "publisher": "Baltic Worlds (Södertörn University)",
+      "url": "https://balticworlds.com/the-flag-revolution-understanding-the-political-symbols-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Two flags: used by collaborators under the occupation"
+    },
+    {
+      "title": "The Flag Revolution. Understanding the political symbols of Belarus",
+      "publisher": "Baltic Worlds (Södertörn University)",
+      "url": "https://balticworlds.com/the-flag-revolution-understanding-the-political-symbols-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Two flags: used by collaborating soldiers and police"
+    },
+    {
+      "title": "The Flag Revolution. Understanding the political symbols of Belarus",
+      "publisher": "Baltic Worlds (Södertörn University)",
+      "url": "https://balticworlds.com/the-flag-revolution-understanding-the-political-symbols-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Wrong socks: propaganda ties the flag’s users to the collaborators"
+    },
+    {
+      "title": "The Flag Revolution. Understanding the political symbols of Belarus",
+      "publisher": "Baltic Worlds (Södertörn University)",
+      "url": "https://balticworlds.com/the-flag-revolution-understanding-the-political-symbols-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Wrong socks: 1918 and 1991 played down"
+    },
+    {
+      "title": "Flag of Belarus",
+      "publisher": "The Flag Institute",
+      "url": "https://www.flaginstitute.org/wp/flag-facts/flag-of-belarus/",
+      "accessed": "2026-12-21",
+      "supports": "Wrong socks: flown by opponents"
+    },
+    {
+      "title": "Here’s why are protesters in Belarus are flying a white-and-red flag",
+      "publisher": "Meduza",
+      "url": "https://meduza.io/en/feature/2020/08/14/here-s-why-are-protesters-in-belarus-are-flying-a-white-and-red-flag",
+      "accessed": "2026-12-21",
+      "supports": "Two flags: the 1918 republic and its flag"
+    },
+    {
+      "title": "Here’s why are protesters in Belarus are flying a white-and-red flag",
+      "publisher": "Meduza",
+      "url": "https://meduza.io/en/feature/2020/08/14/here-s-why-are-protesters-in-belarus-are-flying-a-white-and-red-flag",
+      "accessed": "2026-12-21",
+      "supports": "Two flags: it lasted a few months"
+    },
+    {
+      "title": "Here’s why are protesters in Belarus are flying a white-and-red flag",
+      "publisher": "Meduza",
+      "url": "https://meduza.io/en/feature/2020/08/14/here-s-why-are-protesters-in-belarus-are-flying-a-white-and-red-flag",
+      "accessed": "2026-12-21",
+      "supports": "Body, Two flags: voters restored the Soviet-era design"
+    },
+    {
+      "title": "Here’s why are protesters in Belarus are flying a white-and-red flag",
+      "publisher": "Meduza",
+      "url": "https://meduza.io/en/feature/2020/08/14/here-s-why-are-protesters-in-belarus-are-flying-a-white-and-red-flag",
+      "accessed": "2026-12-21",
+      "supports": "Wrong socks: protest symbol after the 2020 election"
+    },
+    {
+      "title": "Persecution for symbols. Belarus, 2022",
+      "publisher": "PEN Belarus",
+      "url": "https://penbelarus.org/en/2023/06/27/persecution-for-symbols-belarus-2022.html",
+      "accessed": "2026-12-21",
+      "supports": "Wrong socks: not banned by law"
+    },
+    {
+      "title": "Persecution for symbols. Belarus, 2022",
+      "publisher": "PEN Belarus",
+      "url": "https://penbelarus.org/en/2023/06/27/persecution-for-symbols-belarus-2022.html",
+      "accessed": "2026-12-21",
+      "supports": "Turn, Wrong socks: arrests for the flag"
+    },
+    {
+      "title": "Persecution for symbols. Belarus, 2022",
+      "publisher": "PEN Belarus",
+      "url": "https://penbelarus.org/en/2023/06/27/persecution-for-symbols-belarus-2022.html",
+      "accessed": "2026-12-21",
+      "supports": "Turn, Wrong socks: jailed over a small flag"
+    },
+    {
+      "title": "When Wearing The Wrong Socks Or Dancing Is A Crime In Belarus",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/belarus-socks-dancing-prison/31376192.html",
+      "accessed": "2026-12-21",
+      "supports": "Wrong socks: stopped on the way to a driving lesson, March 2021"
+    },
+    {
+      "title": "When Wearing The Wrong Socks Or Dancing Is A Crime In Belarus",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/belarus-socks-dancing-prison/31376192.html",
+      "accessed": "2026-12-21",
+      "supports": "Wrong socks: the socks"
+    },
+    {
+      "title": "When Wearing The Wrong Socks Or Dancing Is A Crime In Belarus",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/belarus-socks-dancing-prison/31376192.html",
+      "accessed": "2026-12-21",
+      "supports": "Wrong socks: the fine"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The night at the hunting lodge, 30 years on (AP)",
+      "url": "https://www.click2houston.com/news/world/2021/12/08/ussrs-death-blow-was-struck-30-years-ago-in-a-hunting-lodge/"
+    },
+    {
+      "kind": "read",
+      "title": "When wearing the wrong socks is a crime (RFE/RL)",
+      "url": "https://www.rferl.org/a/belarus-socks-dancing-prison/31376192.html"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000530.jpg",
+    "render": "original",
+    "description": "The lodge at Viskuli in snow on December 8, 1991, the day the agreement was signed. By the door hang three flags, one of them white with a red stripe.",
+    "creator": "Yuriy Ivanov / RIA Novosti",
+    "source_page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_22982_Agreement_on_the_setup_of_the_CIS_was_signed_in_this_building.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/RIAN_archive_22982_Agreement_on_the_setup_of_the_CIS_was_signed_in_this_building.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "RIA Novosti archive, image #22982 / Yuriy Ivanov / CC-BY-SA 3.0",
+    "accessed": "2026-12-21",
+    "modifications": "none",
+    "restrictions": "attribution and share-alike required if redistributed",
+    "width": 657,
+    "height": 1024,
+    "sha256": "da969de9dfad55166e05a7f081a8b97d3eeb9730557663d8e41bcf0ffc44d067",
+    "bytes": 324539
+  },
+  "drawing": {
+    "file": "MD000530-drawing.svg",
+    "description": "A typewriter on a table among pine trees, with one short sheet of paper in its roller. Labelled VISKULI, 1991."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

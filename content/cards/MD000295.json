@@ -1,0 +1,164 @@
+{
+  "id": "MD000295",
+  "subject": {
+    "title": "Michael Collins and Columbia",
+    "canon_ref": "commissioned:apollo-11-constellation:2026-12-03"
+  },
+  "kind": "person",
+  "category": "History",
+  "date": {
+    "display": "1969",
+    "kind": "event",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Michael Collins flew alone around the Moon",
+  "turn": "He was flying the only capsule that could bring them home.",
+  "body": "Michael Collins stayed in Columbia while his two Apollo 11 crewmates went down to the Moon. The Moon cut off radio contact each time he passed behind it. Once the lander climbed back to orbit, the three would reunite in the capsule that would carry them home.",
+  "story": [
+    {
+      "label": "One stays",
+      "text": "[Neil Armstrong](MD000293) and [Buzz Aldrin](MD000294) go down to the Moon. Michael Collins stays in lunar orbit in Columbia, the command module. For more than twenty-one hours while the others are on the surface, he has the cabin to himself. Their reunion depends on the lander making it back up."
+    },
+    {
+      "label": "Behind the Moon",
+      "text": "On the far side of the Moon, Collins is out of radio contact. During one of these passes he misses Armstrong’s first words on the surface. The loss of signal is part of the orbit. The Moon itself stands between the little cabin and everyone who could answer a call."
+    },
+    {
+      "label": "The photograph",
+      "text": "As [Eagle](MD000292) approaches after liftoff from the Moon, Collins takes a picture. The lander is in front, with Earth beyond it. His two crewmates are aboard the approaching craft. The photographer, still in Columbia, is the only person whose place you have to imagine behind the lens."
+    },
+    {
+      "label": "Room for three",
+      "text": "Columbia carried the three men to the Moon and back. The Smithsonian now holds the capsule. Look at its conical shell and picture the change of company it held on that trip. For Collins it was a room for one until it could be a room for three again."
+    }
+  ],
+  "meaning": "Collins’s photograph makes his job easy to picture. The approaching lander is the whole point of his waiting: he was there so they could come back to him.",
+  "closing": "How does the photograph change when you imagine the person behind the lens?",
+  "related": [
+    {
+      "id": "MD000018",
+      "why": "The mission that joined these stories."
+    },
+    {
+      "id": "MD000292",
+      "why": "The craft that flew between lunar orbit and the surface."
+    },
+    {
+      "id": "MD000293",
+      "why": "The commander who made the first step."
+    },
+    {
+      "id": "MD000294",
+      "why": "The lunar module pilot and his work outside a spacecraft."
+    },
+    {
+      "id": "MD000296",
+      "why": "The three-stage rocket that sent Apollo toward the Moon."
+    },
+    {
+      "id": "MD000297",
+      "why": "The landing site and the traces left there."
+    },
+    {
+      "id": "MD000298",
+      "why": "The computer that guided Apollo through flight."
+    },
+    {
+      "id": "MD000299",
+      "why": "The rivalry that gave the Moon landing a deadline."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Michael Collins’s space photo",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/michael-collinss-space-photo",
+      "accessed": "2026-12-03",
+      "supports": "Cover and One stays: Collins remained in Columbia"
+    },
+    {
+      "title": "Michael Collins’s space photo",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/michael-collinss-space-photo",
+      "accessed": "2026-12-03",
+      "supports": "One stays: more than 21 hours alone"
+    },
+    {
+      "title": "Michael Collins’s space photo",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/michael-collinss-space-photo",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Behind the Moon: far-side communications and missed first words"
+    },
+    {
+      "title": "Michael Collins’s space photo",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/michael-collinss-space-photo",
+      "accessed": "2026-12-03",
+      "supports": "The photograph: Eagle approaching and Earth behind it"
+    },
+    {
+      "title": "Michael Collins’s space photo",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/michael-collinss-space-photo",
+      "accessed": "2026-12-03",
+      "supports": "The photograph and Meaning: Earth in frame"
+    },
+    {
+      "title": "Apollo 11 Command Module Columbia",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/command-module-apollo-11/nasm_A19700102000",
+      "accessed": "2026-12-03",
+      "supports": "Cover and Room for three: round trip in Columbia, July 1969"
+    },
+    {
+      "title": "Apollo 11 Command Module Columbia",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/command-module-apollo-11/nasm_A19700102000",
+      "accessed": "2026-12-03",
+      "supports": "Room for three: Smithsonian holds the capsule"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000295.jpg",
+    "render": "original",
+    "description": "The flown Apollo 11 command module Columbia, a conical capsule with its hatch open.",
+    "creator": "Eric Long",
+    "source_page": "https://airandspace.si.edu/collection-media/NASM-A19700102000-NASM2016-04272",
+    "file_url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19700102000-NASM2016-04272",
+    "license": "CC0 (Smithsonian)",
+    "credit": "Eric Long / Smithsonian National Air and Space Museum",
+    "accessed": "2026-12-03",
+    "modifications": "Downscaled from 3000×2000 to 2000 px long edge with sips, no crop.",
+    "restrictions": null,
+    "sha256": "818a37368c68cc68881ef4c5a29411a4f06539672ea49f46bc3cb06e54955c42",
+    "bytes": 553044,
+    "width": 2000,
+    "height": 1333
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000295-drawing.svg",
+    "description": "A conical capsule follows a dashed path behind the Moon, with Earth visible on the opposite side."
+  },
+  "constellations": [
+    {
+      "id": "apollo-11",
+      "name": "Apollo 11"
+    }
+  ],
+  "revision": 2
+}

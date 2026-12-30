@@ -1,0 +1,364 @@
+{
+  "id": "MD000822",
+  "subject": {
+    "title": "Digital Camera & Smartphone Imaging",
+    "canon_ref": "canon.txt:1241"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1975",
+    "kind": "built",
+    "start": 1975,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The first portable digital camera took 23 seconds a picture.",
+  "turn": "Did Kodak really bury it?",
+  "body": "Steven Sasson, a young Kodak engineer, built it in 1975 with a few technicians: movie-camera lens, light-sensing chip and cassette recorder, all in one portable machine. Legend says Kodak hid it to protect film. The record is stranger: Kodak patented it, kept it quiet, then led America’s digital-camera sales.",
+  "story": [
+    {
+      "label": "The toaster",
+      "text": "Sasson’s task was to see if a new chip, the CCD, had any practical use. “It wasn’t secret,” he told *The New York Times*. “It was just a project to keep me from getting into trouble doing something else, I guess.”\n\nIt was about the size of a toaster. It caught a black-and-white picture, 100 dots by 100, in 50 milliseconds, then spent 23 seconds writing it to tape."
+    },
+    {
+      "label": "Why on a TV?",
+      "text": "Through 1976 he showed it inside Kodak, photographing people in the room and playing them back on a television.\n\n“Why would anyone ever want to view his or her pictures on a TV?” they asked. And when would it be ready? In 15 to 20 years, he guessed. Management’s reaction, as he told it in 2008: “that’s cute — but don’t tell anyone about it.”"
+    },
+    {
+      "label": "The second camera",
+      "text": "Kodak patented the camera in 1978 and let Sasson go on working on digital photography. But he couldn’t show it to outsiders. Beyond the patent, he writes, nothing was made public until 2001.\n\nIn 1989 he and Robert Hills built a digital camera much like today’s professional ones. By his account, Kodak could have sold it but wouldn’t. “We were still afraid of cannibalizing film,” he said in 2023."
+    },
+    {
+      "label": "Number one",
+      "text": "Then Kodak did sell digital cameras: to photojournalists in 1991, to consumers in 1995. In 2004 and 2005 it led the American market. In 2006 its shipments fell 31 percent, and Canon and Sony passed it.\n\nWilly Shih, who ran its digital division, says film was so hard to make that only two rivals seriously challenged Kodak. Digital cameras used parts anyone could buy, and hundreds of companies moved in."
+    },
+    {
+      "label": "The phone",
+      "text": "In the 1990s Eric Fossum’s team at NASA’s Jet Propulsion Laboratory developed another kind of image sensor, smaller and needing less power. That suited phones, and phones made it the standard.\n\nThen came smartphones with cameras built in. They “essentially decimated” Kodak’s position in digital cameras, Shih writes. Kodak filed for bankruptcy in 2012."
+    }
+  ],
+  "closing": "“Why would anyone ever want to view his or her pictures on a TV?” What changed?",
+  "related": [
+    {
+      "id": "MD000552",
+      "why": "Photography’s first contest between the sharper picture and the more useful one."
+    },
+    {
+      "id": "MD000498",
+      "why": "Another way to stop waiting for the picture: film that developed in your hand."
+    },
+    {
+      "id": "MD000742",
+      "why": "Another chip of the 1970s that few people knew what to do with at first."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Sasson tells it himself: “We Had No Idea”",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843"
+    },
+    {
+      "kind": "read",
+      "title": "Kodak’s First Digital Moment, with photographs of the camera",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/"
+    },
+    {
+      "kind": "read",
+      "title": "A Kodak insider on why the usual story is wrong",
+      "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, The toaster: 50 milliseconds, 23 seconds, 100 by 100"
+    },
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "The toaster: the picture"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "Headline: 23 seconds, in his own account"
+    },
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: the first digital camera; a young engineer"
+    },
+    {
+      "title": "The First Digital Camera Was the Size of a Toaster",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/first-digital-camera-history",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: which “first” it was (self-contained and portable), in the words of its IEEE Milestone plaque"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "Body: a movie-camera lens, a spare part from the production line"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "Body: the cassette recorder"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "Body: the technicians"
+    },
+    {
+      "title": "The Real Lessons From Kodak’s Decline, by Willy Shih (2016)",
+      "publisher": "MIT Sloan Management Review",
+      "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Body: the legend, and an insider’s answer to it"
+    },
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "The toaster: his task"
+    },
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "The toaster: not secret"
+    },
+    {
+      "title": "The First Digital Camera Was the Size of a Toaster",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/first-digital-camera-history",
+      "accessed": "2026-12-29",
+      "supports": "The toaster: size"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "Why on a TV?: the 1976 demonstrations"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "Why on a TV?: photographing the room"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "Why on a TV?, Closing: the question"
+    },
+    {
+      "title": "Inventor of 1st digital camera: ‘It was the size of a toaster.’",
+      "publisher": "WTOP News",
+      "url": "https://wtop.com/tech/2023/10/inventor-of-1st-digital-camera-it-was-the-size-of-a-toaster-so-what-does-he-think-of-smartphones",
+      "accessed": "2026-12-29",
+      "supports": "Why on a TV?: his estimate"
+    },
+    {
+      "title": "At Kodak, some old things are new again, by Claudia H. Deutsch (4 May 2008)",
+      "publisher": "New York Times News Service, in The Bend Bulletin",
+      "url": "https://bendbulletin.com/2008/05/04/at-kodak-some-old-things-are-new-again",
+      "accessed": "2026-12-29",
+      "supports": "Why on a TV?: “that’s cute”, his account in 2008"
+    },
+    {
+      "title": "US4131919A, Electronic still camera (Lloyd and Sasson)",
+      "publisher": "Google Patents",
+      "url": "https://patents.google.com/patent/US4131919A/en",
+      "accessed": "2026-12-29",
+      "supports": "Body, The second camera: the patent was Kodak’s, granted 26 December 1978"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "The second camera: patent, 1978"
+    },
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "The second camera: he went on"
+    },
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "The second camera: no outsiders"
+    },
+    {
+      "title": "We Had No Idea, by Steve Sasson",
+      "publisher": "Kodak’s Plugged In blog, via the Internet Archive",
+      "url": "https://web.archive.org/web/2011/http://pluggedin.kodak.com/pluggedin/post/?id=687843",
+      "accessed": "2026-12-29",
+      "supports": "Body, The second camera: kept quiet until 2001"
+    },
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "The second camera: 1989, with Robert Hills"
+    },
+    {
+      "title": "Kodak’s First Digital Moment, by James Estrin (Lens, 12 August 2015)",
+      "publisher": "The New York Times, via the Internet Archive",
+      "url": "https://web.archive.org/web/20150813000000/http://lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/",
+      "accessed": "2026-12-29",
+      "supports": "The second camera: Kodak wouldn’t sell it"
+    },
+    {
+      "title": "Inventor of 1st digital camera: ‘It was the size of a toaster.’",
+      "publisher": "WTOP News",
+      "url": "https://wtop.com/tech/2023/10/inventor-of-1st-digital-camera-it-was-the-size-of-a-toaster-so-what-does-he-think-of-smartphones",
+      "accessed": "2026-12-29",
+      "supports": "The second camera: Sasson’s own explanation, 2023"
+    },
+    {
+      "title": "Photography history",
+      "publisher": "Kodak",
+      "url": "https://www.kodak.com/en/company/page/photography-history",
+      "accessed": "2026-12-29",
+      "supports": "Number one: 1991 and 1995"
+    },
+    {
+      "title": "Kodak tops U.S. digital-camera market (AP, 9 February 2006)",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/id/wbna11258928",
+      "accessed": "2026-12-29",
+      "supports": "Body, Number one: led the US market in 2004 and 2005"
+    },
+    {
+      "title": "Kodak tops U.S. digital-camera market (AP, 9 February 2006)",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/id/wbna11258928",
+      "accessed": "2026-12-29",
+      "supports": "Number one: the first of those years was 2004"
+    },
+    {
+      "title": "Canon, Nikon winners, Kodak loser in US 2006 cameras, by Martyn Williams (IDG News Service, 4 February 2007)",
+      "publisher": "Network World",
+      "url": "https://www.networkworld.com/article/825818/computers-canon-nikon-winners-kodak-loser-in-us-2006-cameras.html",
+      "accessed": "2026-12-29",
+      "supports": "Number one: Kodak’s fall in 2006"
+    },
+    {
+      "title": "The Real Lessons From Kodak’s Decline, by Willy Shih (2016)",
+      "publisher": "MIT Sloan Management Review",
+      "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/",
+      "accessed": "2026-12-29",
+      "supports": "Number one: Shih ran the digital division"
+    },
+    {
+      "title": "The Real Lessons From Kodak’s Decline, by Willy Shih (2016)",
+      "publisher": "MIT Sloan Management Review",
+      "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/",
+      "accessed": "2026-12-29",
+      "supports": "Number one: film’s two serious rivals"
+    },
+    {
+      "title": "The Real Lessons From Kodak’s Decline, by Willy Shih (2016)",
+      "publisher": "MIT Sloan Management Review",
+      "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/",
+      "accessed": "2026-12-29",
+      "supports": "Number one: parts anyone could buy"
+    },
+    {
+      "title": "The Real Lessons From Kodak’s Decline, by Willy Shih (2016)",
+      "publisher": "MIT Sloan Management Review",
+      "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/",
+      "accessed": "2026-12-29",
+      "supports": "Number one: hundreds of companies"
+    },
+    {
+      "title": "CMOS Sensors Enable Phone Cameras, HD Video",
+      "publisher": "NASA Spinoff 2017",
+      "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html",
+      "accessed": "2026-12-29",
+      "supports": "The phone: Fossum’s sensor"
+    },
+    {
+      "title": "CMOS Sensors Enable Phone Cameras, HD Video",
+      "publisher": "NASA Spinoff 2017",
+      "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html",
+      "accessed": "2026-12-29",
+      "supports": "The phone: small and efficient, for phones"
+    },
+    {
+      "title": "CMOS Sensors Enable Phone Cameras, HD Video",
+      "publisher": "NASA Spinoff 2017",
+      "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html",
+      "accessed": "2026-12-29",
+      "supports": "The phone: phones drove it; now the standard"
+    },
+    {
+      "title": "The Real Lessons From Kodak’s Decline, by Willy Shih (2016)",
+      "publisher": "MIT Sloan Management Review",
+      "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/",
+      "accessed": "2026-12-29",
+      "supports": "The phone: Kodak’s position decimated"
+    },
+    {
+      "title": "The Real Lessons From Kodak’s Decline, by Willy Shih (2016)",
+      "publisher": "MIT Sloan Management Review",
+      "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/",
+      "accessed": "2026-12-29",
+      "supports": "The phone: bankruptcy"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://patents.google.com/patent/US4131919A/en",
+    "description": "A page of drawings from Kodak’s 1978 patent. A box camera with a cassette showing through its side points at a cabin among hills. Below, a cassette player feeds the same scene to a television.",
+    "credit": "US Patent 4,131,919 (Lloyd and Sasson, Eastman Kodak), 1978; public domain"
+  },
+  "drawing": {
+    "file": "MD000822-drawing.svg",
+    "description": "A toaster with a camera lens and a cassette on its front. Up from the slot pops a coarse picture of a face made of a few square dots. Label: 23 SECONDS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 92h108M56 92v26M144 92v26"/>
+    <path d="M34 118h132" stroke-width="1"/>
+    <circle cx="112" cy="38" r="8"/>
+    <path d="M112 46q3 22 0 44M112 90h-18v28h-7"/>
+    <path d="M112 54q-14 0 -30 9"/>
+    <path d="M112 56q9 12 -2 24"/>
+    <circle cx="69" cy="52" r="8"/>
+    <path d="M74 59q14 10 12 31M86 90H68v28h-7"/>
+    <path d="M82 68q-2 12 -12 20"/>
+    <path d="M30 100l16 -4l4 15l-16 4z" stroke-width="1.2"/>
+    <path d="M35 103l8 -2M36 107l5 -1.2M42 110l4 -5M42 105.500l4.500 4" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="137" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SAME PERSON</text>
+</svg>

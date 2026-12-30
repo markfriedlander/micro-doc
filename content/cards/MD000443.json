@@ -1,0 +1,260 @@
+{
+  "id": "MD000443",
+  "subject": {
+    "title": "William Faulkner – As I Lay Dying",
+    "canon_ref": "canon.txt:428"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1930",
+    "kind": "published",
+    "start": 1930,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A family carries their mother forty miles to her grave.",
+  "turn": "What if no one tells the story except the people living it?",
+  "body": "In William Faulkner’s *As I Lay Dying* (1930), the poor Bundren family hauls Addie’s coffin to Jefferson, Mississippi, to bury her as she wished. No outside narrator tells it: the novel is 59 sections, each in the voice of one of 15 characters.",
+  "story": [
+    {
+      "label": "The night shift",
+      "text": "Autumn 1929. Faulkner, newly married, short of money, works nights at the University of Mississippi power plant. By his account he shovelled coal, then from midnight to four wrote on a wheelbarrow, a wall away from a humming dynamo.\n\nHe claimed six weeks; his biographer said more like eight. “Before I ever put pen to paper and set down the first word I knew what the last word would be.”"
+    },
+    {
+      "label": "Fifteen voices",
+      "text": "Faulkner takes himself out. There is no description from outside, only what the characters see of themselves and one another.\n\nMost of the family want something for themselves from the trip to town. Anse, the father, wants new teeth. Cash wants a gramophone; the little boy, Vardaman, a toy train. Delayed by flood and fire, the journey takes nine days."
+    },
+    {
+      "label": "A fish",
+      "text": "Each voice meets the death in its own way. Cash, who builds the coffin, lists thirteen reasons for beveling its edges.\n\nVardaman has caught and gutted a fish. One of his chapters, the book’s nineteenth, is a single sentence: “My mother is a fish.”"
+    }
+  ],
+  "meaning": "With no outside narrator, as Penguin Random House’s reading guide puts it, readers must rely on the characters themselves for time, place, plot and cause. The journey, and the family, are pieced together from fifteen partial views.",
+  "closing": "Why might five words say more about grief than a page of description?",
+  "related": [
+    {
+      "id": "MD000426",
+      "why": "Faulkner’s novel of the year before, also centred on one family and told through a chorus of its voices."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modernist-novel",
+      "name": "The Modernist Novel"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Under the spell of a generator’s thrum, by Jay Watson (The Conversation)",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712"
+    },
+    {
+      "kind": "read",
+      "title": "On As I Lay Dying, by E. L. Doctorow (New York Review of Books)",
+      "url": "https://www.nybooks.com/articles/2012/05/24/faulkner-as-i-lay-dying/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and body: burial in Jefferson, forty miles away, as Addie wished"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "Body: 59 monologues, 15 characters"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "Fifteen voices: no exposition or description outside the characters’ views"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "Fifteen voices: what each wants from town"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "Fifteen voices: delayed by flood and fire, nine days"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "A fish: Cash’s thirteen reasons for beveling the coffin"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "A fish: Vardaman’s section"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "The night shift: Faulkner knew the last word before the first"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: readers rely on the characters themselves"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "Related: The Sound and the Fury (1929), also centred on a single family"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-19",
+      "supports": "Related: a chorus of voices in these novels"
+    },
+    {
+      "title": "As I Lay Dying by William Faulkner: Reading Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner/readers-guide/",
+      "accessed": "2026-12-27",
+      "supports": "Fifteen voices: most of the family, not all, want something for themselves"
+    },
+    {
+      "title": "Under the spell of a generator’s thrum, a Faulkner masterpiece was born",
+      "publisher": "The Conversation, by Jay Watson",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712",
+      "accessed": "2026-12-19",
+      "supports": "The night shift: autumn 1929, newlywed"
+    },
+    {
+      "title": "Under the spell of a generator’s thrum, a Faulkner masterpiece was born",
+      "publisher": "The Conversation, by Jay Watson",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712",
+      "accessed": "2026-12-19",
+      "supports": "The night shift: he worked nights at the power plant"
+    },
+    {
+      "title": "Under the spell of a generator’s thrum, a Faulkner masterpiece was born",
+      "publisher": "The Conversation, by Jay Watson",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712",
+      "accessed": "2026-12-19",
+      "supports": "The night shift: the University of Mississippi power plant"
+    },
+    {
+      "title": "Under the spell of a generator’s thrum, a Faulkner masterpiece was born",
+      "publisher": "The Conversation, by Jay Watson",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712",
+      "accessed": "2026-12-19",
+      "supports": "The night shift: wheelbarrow as table, beyond a wall from the dynamo, between 12 and 4"
+    },
+    {
+      "title": "Under the spell of a generator’s thrum, a Faulkner masterpiece was born",
+      "publisher": "The Conversation, by Jay Watson",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712",
+      "accessed": "2026-12-19",
+      "supports": "The night shift: the dynamo’s hum"
+    },
+    {
+      "title": "Under the spell of a generator’s thrum, a Faulkner masterpiece was born",
+      "publisher": "The Conversation, by Jay Watson",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712",
+      "accessed": "2026-12-19",
+      "supports": "Body: the Bundrens, a working-class family burying Addie in Jefferson"
+    },
+    {
+      "title": "Under the spell of a generator’s thrum, a Faulkner masterpiece was born",
+      "publisher": "The Conversation, by Jay Watson",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712",
+      "accessed": "2026-12-19",
+      "supports": "Body: the plight of the poor"
+    },
+    {
+      "title": "Under the spell of a generator’s thrum, a Faulkner masterpiece was born",
+      "publisher": "The Conversation, by Jay Watson",
+      "url": "https://theconversation.com/under-the-spell-of-a-generators-thrum-a-faulkner-masterpiece-was-born-51712",
+      "accessed": "2026-12-27",
+      "supports": "The night shift: shovelling coal, in his own account"
+    },
+    {
+      "title": "On ‘As I Lay Dying’, by E. L. Doctorow",
+      "publisher": "The New York Review of Books, 24 May 2012",
+      "url": "https://www.nybooks.com/articles/2012/05/24/faulkner-as-i-lay-dying/",
+      "accessed": "2026-12-19",
+      "supports": "The night shift: six weeks, his claim; Blotner says more like eight"
+    },
+    {
+      "title": "On ‘As I Lay Dying’, by E. L. Doctorow",
+      "publisher": "The New York Review of Books, 24 May 2012",
+      "url": "https://www.nybooks.com/articles/2012/05/24/faulkner-as-i-lay-dying/",
+      "accessed": "2026-12-19",
+      "supports": "A fish: Vardaman catches and guts a fish"
+    },
+    {
+      "title": "7 Facts About William Faulkner’s As I Lay Dying, by Jake Rossen",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/literature/books/6-facts-about-william-faulkners-i-lay-dying",
+      "accessed": "2026-12-19",
+      "supports": "A fish: chapter 19 is a single sentence"
+    },
+    {
+      "title": "7 Facts About William Faulkner’s As I Lay Dying, by Jake Rossen",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/literature/books/6-facts-about-william-faulkners-i-lay-dying",
+      "accessed": "2026-12-19",
+      "supports": "The night shift: the wheelbarrow turned into a table"
+    },
+    {
+      "title": "As I Lay Dying, by William Faulkner (full text)",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-faulkner/as-i-lay-dying/text/single-page",
+      "accessed": "2026-12-27",
+      "supports": "A fish: Vardaman has other chapters besides the nineteenth (this line is from a later one)"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:As_I_Lay_Dying_(1930_1st_ed_jacket_cover).jpg",
+    "description": "Front of the first-edition dust jacket of As I Lay Dying (New York: Jonathan Cape and Harrison Smith, 1930).",
+    "credit": "As I Lay Dying, first-edition jacket, 1930. Public domain, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000443-drawing.svg",
+    "description": "A mule-drawn wagon carrying a long plank coffin along an empty road toward a distant town, with small separate speech marks rising above it. Labelled FIFTEEN VOICES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

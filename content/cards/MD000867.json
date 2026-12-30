@@ -1,0 +1,323 @@
+{
+  "id": "MD000867",
+  "subject": {
+    "title": "Komodo National Park — Indonesia",
+    "canon_ref": "canon.txt:934"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "On Komodo, an old story makes the dragon a twin.",
+  "turn": "Who knows the dragon best?",
+  "body": "Komodo National Park in Indonesia is home to the world’s largest lizard, and to people. For decades the dragon’s bite was blamed on filthy saliva. Newer research points to deep wounds and venom, though the venom is disputed. The islanders tell of the dragon as kin.",
+  "story": [
+    {
+      "label": "A dirty mouth",
+      "text": "In 1969 the American biologist Walter Auffenberg moved to Komodo and watched the dragons for a year. Large animals they injured, such as water buffalo, soon developed fatal infections. His 1981 book suggested that bacteria in the bite might help the dragons kill. He is often credited with the idea, though it began as a folk belief.\n\nTextbooks, wildlife documentaries and zoo signs passed it on."
+    },
+    {
+      "label": "The scan",
+      "text": "In 2009 Bryan Fry’s team rejected the bacteria idea. The skull was weak at crushing but withstood hard pulling. Jaw glands held proteins that stop blood clotting and lower blood pressure. Their answer: deep wounds, made worse by venom.\n\nIn 2002 others had injected mice with dragon saliva; many died. Fry disputes that study. In 2013 he and colleagues found no germs likely to kill quickly in 16 zoo dragons."
+    },
+    {
+      "label": "The doubter",
+      "text": "The biologist Kurt Schwenk wasn’t convinced. Anyone ripped open by a ten-foot lizard, he said in 2009, would be “somewhat still and quiet for a bit,” venom or not. In 2020 a co-author of Fry’s called venom in the dragon’s family, the monitor lizards, “still controversial.”\n\nAnd the infected buffalo? People brought them. Wounded ones hide in water holes fouled with their own dung, Fry says, and infection follows."
+    },
+    {
+      "label": "The twin",
+      "text": "Komodo’s people, the Ata Modo, call the dragon *sebae*, “the other half.” In one telling, a woman bore twins: a boy and a lizard. When hunting was allowed, people told researchers, they left the dragons part of the deer.\n\n“The dragons are my cousins,” a villager told a visiting writer. “If they take my goats, I understand they are hungry.”"
+    },
+    {
+      "label": "“If we move”",
+      "text": "In 2019 officials planned to close Komodo and move about 2,000 people, to curb poaching. “The graves of my father and ancestors are here,” said Dahlia, a resident. “If we move, who will take care of those graves?”\n\n“We know conservation better,” the villagers’ statement said. “We have done it long before the arrival of the national park.” On September 30 the closure was dropped; in October, the move."
+    }
+  ],
+  "closing": "What can you learn about a neighbor only by living beside it?",
+  "related": [
+    {
+      "id": "MD000642",
+      "why": "Another national park, and the people who knew it first."
+    },
+    {
+      "id": "MD000134",
+      "why": "The country around it, and the line where its animals change."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the Ata Modo live alongside dragons (BBC Wildlife)",
+      "url": "https://www.discoverwildlife.com/animal-facts/people/how-the-ata-modo-live-alongside-komodo-dragons"
+    },
+    {
+      "kind": "read",
+      "title": "The venom debate, as it broke (Carl Zimmer, 2009)",
+      "url": "https://carlzimmer.com/chemicals-in-dragons-glands-stir-venom-debate-372/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "image": {
+    "status": "obtained",
+    "file": "MD000867.jpg",
+    "render": "original",
+    "description": "A Komodo dragon standing on pale sand on Komodo Island, head raised, while a small zebra dove walks past in the foreground.",
+    "creator": "Jakub Hałun",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1332_2808.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Varanus_komodoensis%2C_Komodo_Island%2C_Indonesia%2C_20250822_1332_2808.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 4144 × 2767 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "a7cf0afc5651a8bfaec9a7101e2a1cfff96880071ad6ef7cea815e0d29069472",
+    "bytes": 1074494,
+    "width": 2000,
+    "height": 1335
+  },
+  "drawing": {
+    "file": "MD000867-drawing.svg",
+    "description": "A Komodo dragon with its forked tongue out faces a standing villager holding a stick forked at the end, the two forks almost meeting. Labelled THE OTHER HALF."
+  },
+  "sources": [
+    {
+      "title": "The Myth of the Komodo Dragon’s Dirty Mouth",
+      "publisher": "National Geographic (Ed Yong)",
+      "url": "https://www.nationalgeographic.com/science/article/the-myth-of-the-komodo-dragons-dirty-mouth",
+      "accessed": "2026-12-29",
+      "supports": "A dirty mouth: Auffenberg’s year on Komodo"
+    },
+    {
+      "title": "Komodo National Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/609/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the world’s largest lizard"
+    },
+    {
+      "title": "The Myth of the Komodo Dragon’s Dirty Mouth",
+      "publisher": "National Geographic (Ed Yong)",
+      "url": "https://www.nationalgeographic.com/science/article/the-myth-of-the-komodo-dragons-dirty-mouth",
+      "accessed": "2026-12-29",
+      "supports": "A dirty mouth: infections, and bacteria as venom"
+    },
+    {
+      "title": "Enter the Dragon: The Dynamic and Multifunctional Evolution of Anguimorpha Lizard Venoms",
+      "publisher": "Toxins (2017; by Fry’s own group), via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5577576/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "A dirty mouth: older than Auffenberg, though credited to him"
+    },
+    {
+      "title": "Enter the Dragon: The Dynamic and Multifunctional Evolution of Anguimorpha Lizard Venoms",
+      "publisher": "Toxins (2017; by Fry’s own group), via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5577576/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "A dirty mouth: what his 1981 book suggested, as Fry’s group reports it"
+    },
+    {
+      "title": "The Myth of the Komodo Dragon’s Dirty Mouth",
+      "publisher": "National Geographic (Ed Yong)",
+      "url": "https://www.nationalgeographic.com/science/article/the-myth-of-the-komodo-dragons-dirty-mouth",
+      "accessed": "2026-12-29",
+      "supports": "A dirty mouth: passed on by textbooks, films and zoos"
+    },
+    {
+      "title": "Chemicals in Dragon’s Glands Stir Venom Debate",
+      "publisher": "The New York Times, 2009, via Carl Zimmer’s site",
+      "url": "https://carlzimmer.com/chemicals-in-dragons-glands-stir-venom-debate-372/",
+      "accessed": "2026-12-29",
+      "supports": "Body: for decades, bacteria"
+    },
+    {
+      "title": "A central role for venom in predation by Varanus komodoensis",
+      "publisher": "PNAS (2009), abstract via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19451641&rettype=abstract&retmode=text",
+      "accessed": "2026-12-29",
+      "supports": "The scan: bacteria rejected; wounds made worse by venom"
+    },
+    {
+      "title": "A central role for venom in predation by Varanus komodoensis",
+      "publisher": "PNAS (2009), abstract via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19451641&rettype=abstract&retmode=text",
+      "accessed": "2026-12-29",
+      "supports": "The scan: poor at crushing, good at pulling"
+    },
+    {
+      "title": "Chemicals in Dragon’s Glands Stir Venom Debate",
+      "publisher": "The New York Times, 2009, via Carl Zimmer’s site",
+      "url": "https://carlzimmer.com/chemicals-in-dragons-glands-stir-venom-debate-372/",
+      "accessed": "2026-12-29",
+      "supports": "The scan: clotting and blood pressure"
+    },
+    {
+      "title": "The Myth of the Komodo Dragon’s Dirty Mouth",
+      "publisher": "National Geographic (Ed Yong)",
+      "url": "https://www.nationalgeographic.com/science/article/the-myth-of-the-komodo-dragons-dirty-mouth",
+      "accessed": "2026-12-29",
+      "supports": "The scan: the 2002 study and the mice"
+    },
+    {
+      "title": "The Myth of the Komodo Dragon’s Dirty Mouth",
+      "publisher": "National Geographic (Ed Yong)",
+      "url": "https://www.nationalgeographic.com/science/article/the-myth-of-the-komodo-dragons-dirty-mouth",
+      "accessed": "2026-12-29",
+      "supports": "The scan: Fry disputes it"
+    },
+    {
+      "title": "Anaerobic and aerobic bacteriology of the saliva and gingiva from 16 captive Komodo dragons",
+      "publisher": "Journal of Zoo and Wildlife Medicine (2013), abstract via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23805543&rettype=abstract&retmode=text",
+      "accessed": "2026-12-29",
+      "supports": "The scan: the study of 16 zoo dragons"
+    },
+    {
+      "title": "Anaerobic and aerobic bacteriology of the saliva and gingiva from 16 captive Komodo dragons",
+      "publisher": "Journal of Zoo and Wildlife Medicine (2013), abstract via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23805543&rettype=abstract&retmode=text",
+      "accessed": "2026-12-29",
+      "supports": "The scan: Fry is an author of that study too"
+    },
+    {
+      "title": "Chemicals in Dragon’s Glands Stir Venom Debate",
+      "publisher": "The New York Times, 2009, via Carl Zimmer’s site",
+      "url": "https://carlzimmer.com/chemicals-in-dragons-glands-stir-venom-debate-372/",
+      "accessed": "2026-12-29",
+      "supports": "The doubter: not convinced, venom or not"
+    },
+    {
+      "title": "Chemicals in Dragon’s Glands Stir Venom Debate",
+      "publisher": "The New York Times, 2009, via Carl Zimmer’s site",
+      "url": "https://carlzimmer.com/chemicals-in-dragons-glands-stir-venom-debate-372/",
+      "accessed": "2026-12-29",
+      "supports": "The doubter: Schwenk’s words"
+    },
+    {
+      "title": "Are monitor lizards venomous? (the Tale of Toxicofera, part 4) (May 27, 2020)",
+      "publisher": "University of Melbourne, Australian Venom Research Unit (Timothy Jackson)",
+      "url": "https://biomedicalsciences.unimelb.edu.au/departments/department-of-biochemistry-and-pharmacology/engage/avru/blog/are-monitor-lizards-venomous-the-tale-of-toxicofera%2C-part-4",
+      "accessed": "2026-12-29",
+      "supports": "The doubter and body: still disputed in 2020"
+    },
+    {
+      "title": "Enter the Dragon: The Dynamic and Multifunctional Evolution of Anguimorpha Lizard Venoms",
+      "publisher": "Toxins (2017; by Fry’s own group), via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5577576/fullTextXML",
+      "accessed": "2026-12-29",
+      "supports": "The doubter and body: the dispute; Jackson and Fry are among this paper’s authors"
+    },
+    {
+      "title": "Chemicals in Dragon’s Glands Stir Venom Debate",
+      "publisher": "The New York Times, 2009, via Carl Zimmer’s site",
+      "url": "https://carlzimmer.com/chemicals-in-dragons-glands-stir-venom-debate-372/",
+      "accessed": "2026-12-29",
+      "supports": "Body: opinions divided in 2009"
+    },
+    {
+      "title": "The Myth of the Komodo Dragon’s Dirty Mouth",
+      "publisher": "National Geographic (Ed Yong)",
+      "url": "https://www.nationalgeographic.com/science/article/the-myth-of-the-komodo-dragons-dirty-mouth",
+      "accessed": "2026-12-29",
+      "supports": "The doubter: the buffalo were brought by people"
+    },
+    {
+      "title": "The Myth of the Komodo Dragon’s Dirty Mouth",
+      "publisher": "National Geographic (Ed Yong)",
+      "url": "https://www.nationalgeographic.com/science/article/the-myth-of-the-komodo-dragons-dirty-mouth",
+      "accessed": "2026-12-29",
+      "supports": "The doubter: the water holes"
+    },
+    {
+      "title": "Puzzling Confluence of Conservation and Ecotourism in Komodo National Park, Indonesia (working paper)",
+      "publisher": "Kyoto University, Center for Southeast Asian Studies (Cypri Jehan Paju Dale and Gregorius Afioma)",
+      "url": "https://www-archive.cseas.kyoto-u.ac.jp/japan-asean/wp-content/uploads/2021/01/WP_10_cypri_20210128.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline and The twin: sebae, and the twin in the fable"
+    },
+    {
+      "title": "History, legend of Komodo Island",
+      "publisher": "The Jakarta Post",
+      "url": "https://www.thejakartapost.com/news/2019/05/06/history-legend-komodo-island",
+      "accessed": "2026-12-29",
+      "supports": "The twin: one telling of the story"
+    },
+    {
+      "title": "Puzzling Confluence of Conservation and Ecotourism in Komodo National Park, Indonesia (working paper)",
+      "publisher": "Kyoto University, Center for Southeast Asian Studies (Cypri Jehan Paju Dale and Gregorius Afioma)",
+      "url": "https://www-archive.cseas.kyoto-u.ac.jp/japan-asean/wp-content/uploads/2021/01/WP_10_cypri_20210128.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The twin: sharing the hunt"
+    },
+    {
+      "title": "The humongous, deadly and highly venomous Komodo dragon can kill a human, yet Indonesian villagers let them roam on school playing fields",
+      "publisher": "BBC Wildlife / Discover Wildlife (Rachel Lane)",
+      "url": "https://www.discoverwildlife.com/animal-facts/people/how-the-ata-modo-live-alongside-komodo-dragons",
+      "accessed": "2026-12-29",
+      "supports": "The twin: the villager’s words"
+    },
+    {
+      "title": "The humongous, deadly and highly venomous Komodo dragon can kill a human, yet Indonesian villagers let them roam on school playing fields",
+      "publisher": "BBC Wildlife / Discover Wildlife (Rachel Lane)",
+      "url": "https://www.discoverwildlife.com/animal-facts/people/how-the-ata-modo-live-alongside-komodo-dragons",
+      "accessed": "2026-12-29",
+      "supports": "Drawing: the forked stick"
+    },
+    {
+      "title": "Indonesia to close giant lizard island leaving guides, villagers in the lurch",
+      "publisher": "Reuters, via Euronews",
+      "url": "https://www.euronews.com/2019/08/27/indonesia-to-close-giant-lizard-island-leaving-guides-villagers-in-the-lurch",
+      "accessed": "2026-12-29",
+      "supports": "“If we move”: the plan and its numbers"
+    },
+    {
+      "title": "Indonesia to close giant lizard island leaving guides, villagers in the lurch",
+      "publisher": "Reuters, via Euronews",
+      "url": "https://www.euronews.com/2019/08/27/indonesia-to-close-giant-lizard-island-leaving-guides-villagers-in-the-lurch",
+      "accessed": "2026-12-29",
+      "supports": "“If we move”: the plan’s aims"
+    },
+    {
+      "title": "Indonesia to close giant lizard island leaving guides, villagers in the lurch",
+      "publisher": "Reuters, via Euronews",
+      "url": "https://www.euronews.com/2019/08/27/indonesia-to-close-giant-lizard-island-leaving-guides-villagers-in-the-lurch",
+      "accessed": "2026-12-29",
+      "supports": "“If we move”: Dahlia’s words"
+    },
+    {
+      "title": "Puzzling Confluence of Conservation and Ecotourism in Komodo National Park, Indonesia (working paper)",
+      "publisher": "Kyoto University, Center for Southeast Asian Studies (Cypri Jehan Paju Dale and Gregorius Afioma)",
+      "url": "https://www-archive.cseas.kyoto-u.ac.jp/japan-asean/wp-content/uploads/2021/01/WP_10_cypri_20210128.pdf",
+      "accessed": "2026-12-29",
+      "supports": "“If we move”: the villagers’ statement, August 2019"
+    },
+    {
+      "title": "Puzzling Confluence of Conservation and Ecotourism in Komodo National Park, Indonesia (working paper)",
+      "publisher": "Kyoto University, Center for Southeast Asian Studies (Cypri Jehan Paju Dale and Gregorius Afioma)",
+      "url": "https://www-archive.cseas.kyoto-u.ac.jp/japan-asean/wp-content/uploads/2021/01/WP_10_cypri_20210128.pdf",
+      "accessed": "2026-12-29",
+      "supports": "“If we move”: the move called off, October 2019"
+    },
+    {
+      "title": "Indonesia says scrapping plans to close Komodo island (October 1, 2019)",
+      "publisher": "Reuters, via The Jakarta Post",
+      "url": "https://www.thejakartapost.com/news/2019/10/01/indonesia-says-scrapping-plans-to-close-komodo-island.html",
+      "accessed": "2026-12-29",
+      "supports": "“If we move”: the closure called off on Monday, September 30, 2019"
+    }
+  ],
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

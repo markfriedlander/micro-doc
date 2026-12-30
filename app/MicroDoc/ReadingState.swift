@@ -18,6 +18,9 @@ struct ReadingState: Codable {
     /// Subjects whose first page you saw but whose story you didn't finish (deep cards).
     /// "Read" (above) means you reached the last page.
     var seen: [String: Date]? = nil
+    /// Cards you had read that were corrected since: unread again, and marked Updated
+    /// until you have seen them once.
+    var updated: Set<String>? = nil
     /// "What do you remember?": how many times each finished subject has come back,
     /// and when last. No score is kept, ever; only when to ask again.
     struct Recall: Codable { var step: Int; var last: Date }
@@ -25,6 +28,11 @@ struct ReadingState: Codable {
     /// Gaps before a finished subject returns: days, then weeks, then months
     /// (docs/research/MEMORY_BRIEF.md; even gaps work about as well as growing ones).
     static let recallGapsDays: [Double] = [3, 10, 30, 90, 270]
+    /// Seconds spent reading, by local day ("2026-12-07"). A plain record: no goals.
+    var readingSeconds: [String: Double]? = nil
+    /// The most a single pause between page turns can count for, so an app left open
+    /// on the nightstand adds a minute and a half, not an hour.
+    static let longestCountedPause: TimeInterval = 90
 
     /// A card counts as read once it has been on screen this long before you move on.
     static let readAfterSeconds: TimeInterval = 8
@@ -65,6 +73,7 @@ struct ReadingState: Codable {
 
     mutating func markRead(_ id: String, at date: Date = Date()) {
         seen?[id] = nil
+        updated?.remove(id)
         if var m = read[id] {
             m.lastRead = date; m.views += 1; read[id] = m
         } else {

@@ -1,0 +1,351 @@
+{
+  "id": "MD000280",
+  "subject": {
+    "title": "Pythagorean theorem",
+    "canon_ref": "canon.txt:158 2.\tPythagoras – Pythagorean Theorem"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": null,
+  "headline": "The Pythagorean theorem is older than Pythagoras.",
+  "body": "In a right triangle, the square on the longest side equals the squares on the other two together: for sides 3, 4 and 5, 9 + 16 = 25. Babylonians used the rule more than a thousand years before Pythagoras, who probably never proved it.",
+  "closing": "What does a proof add to a rule that already works?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "Body and Three squares: Euclid's statement of the theorem"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "Body and Three squares: 3, 4, 5 is the smallest whole-number case"
+    },
+    {
+      "title": "Easy Proof of Pythagoras",
+      "publisher": "Michael Fowler, University of Virginia (Galileo and Einstein)",
+      "url": "https://galileoandeinstein.phys.virginia.edu/more_stuff/Applets/Pythagoras/pythagoras.html",
+      "accessed": "2026-12-17",
+      "supports": "Three squares: the theorem is really about areas"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "Body and Clay: the Old Babylonians used the relation more than a millennium before Pythagoras"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "Body: Pythagoras probably did not prove it"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "A proof by counting: the Zhou bi, a Han-period work on astronomy and mathematics"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "A proof by counting: the diagram may be a third-century addition by Zhao Shuang"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "A proof by counting: four 3-by-4 rectangles around a 1-by-1 square make 7 by 7; the diagonals bound a tilted square"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "A proof by counting: 49 minus 4 times 6 is 25"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "A proof by counting: so the diagonal is 5"
+    },
+    {
+      "title": "Pythagoras' Theorem - dissections",
+      "publisher": "Bill Casselman, University of British Columbia",
+      "url": "https://personal.math.ubc.ca/~cass/Euclid/java/html/pythagorasdissection.html",
+      "accessed": "2026-12-17",
+      "supports": "A proof by counting: rearranged in a square of side a + b, four copies of any right triangle give the general proof"
+    },
+    {
+      "title": "Easy Proof of Pythagoras",
+      "publisher": "Michael Fowler, University of Virginia (Galileo and Einstein)",
+      "url": "https://galileoandeinstein.phys.virginia.edu/more_stuff/Applets/Pythagoras/pythagoras.html",
+      "accessed": "2026-12-17",
+      "supports": "A proof by counting: the rearrangement works for any right triangle"
+    },
+    {
+      "title": "YBC 7289",
+      "publisher": "Bill Casselman, University of British Columbia",
+      "url": "https://personal.math.ubc.ca/~cass/Euclid/ybc/ybc.html",
+      "accessed": "2026-12-17",
+      "supports": "Clay: YBC 7289, Yale Babylonian Collection, dated about 1800-1600 B.C."
+    },
+    {
+      "title": "Pythagoras's theorem in Babylonian mathematics",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "Clay: the Old Babylonian period in Mesopotamia"
+    },
+    {
+      "title": "Pythagoras's theorem in Babylonian mathematics",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "Clay: the tablet shows a square with its diagonals"
+    },
+    {
+      "title": "Analysis of YBC 7289",
+      "publisher": "Bill Casselman, University of British Columbia",
+      "url": "https://personal.math.ubc.ca/~cass/Euclid/ybc/analysis.html",
+      "accessed": "2026-12-17",
+      "supports": "Clay: the tablet's value, 1.41421296 (a close approximation to the square root of 2)"
+    },
+    {
+      "title": "Analysis of YBC 7289",
+      "publisher": "Bill Casselman, University of British Columbia",
+      "url": "https://personal.math.ubc.ca/~cass/Euclid/ybc/analysis.html",
+      "accessed": "2026-12-17",
+      "supports": "Clay: the modern value, rounded, is 1.41421356 (the page calls it the true 9-figure approximation)"
+    },
+    {
+      "title": "Analysis of YBC 7289",
+      "publisher": "Bill Casselman, University of British Columbia",
+      "url": "https://personal.math.ubc.ca/~cass/Euclid/ybc/analysis.html",
+      "accessed": "2026-12-17",
+      "supports": "Clay: the ratio of diagonal to side is the square root of 2"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "Clay: the Stanford Encyclopedia says the Babylonians knew the rule and generated triples but never stated the theorem in general form or proved it"
+    },
+    {
+      "title": "Pythagoras (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "The oxen: Pythagoras born about 570 BC, died about 490 BC"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "The oxen: no early source connects Pythagoras with the theorem"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "The oxen: almost a thousand years later, Proclus"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "The oxen: Proclus's report of the attribution and the sacrifice of an ox"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "The oxen: the story relied on two lines of verse of unknown context"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "The oxen: the entry's author is Carl Huffman"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "The oxen: not a jot of evidence for a proof by Pythagoras"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "Euclid's proof: according to Proclus, the proof in the Elements is Euclid's own"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "Euclid's proof: a line through the right-angle vertex A (AL) divides the big square"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "Euclid's proof: each part equals one of the small squares"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "Euclid's proof: the other part equals the other square"
+    },
+    {
+      "title": "Pythagoras",
+      "publisher": "Stanford Encyclopedia of Philosophy (Carl Huffman)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "accessed": "2026-12-17",
+      "supports": "Euclid's proof: Proclus credits Pythagoras with knowing the truth of the theorem, Euclid with the proof"
+    },
+    {
+      "title": "Euclid’s Elements, Book I, Proposition 47",
+      "publisher": "David E. Joyce, Clark University",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html",
+      "accessed": "2026-12-17",
+      "supports": "Euclid's proof: named centuries after Pythagoras and after Euclid"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000280.jpg",
+    "render": "original",
+    "description": "YBC 7289, an Old Babylonian clay tablet in the Yale Babylonian Collection: a square with both diagonals, with numbers written along the side and across a diagonal.",
+    "creator": "Photograph by A. Urcia, Yale Peabody Museum of Natural History",
+    "source_page": "https://commons.wikimedia.org/wiki/File:YBC-7289-OBV-REV.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/YBC-7289-OBV-REV.jpg",
+    "license": "CC0 1.0 (public domain dedication)",
+    "credit": "Yale Peabody Museum of Natural History (YPM BC 021354), photo A. Urcia; CC0, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Cropped with sips to the obverse (a 1340 × 1240 px region of the 1920 × 2665 file, which shows both faces and a scale card); no scaling.",
+    "restrictions": null,
+    "sha256": "94acabf5926b0f2134e6518f5d33537071e22adb1f75c1b3b2557b61c272475a",
+    "width": 1340,
+    "height": 1240,
+    "bytes": 418805
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000280-drawing.svg",
+    "description": "A 3-4-5 right triangle with a tiled square on each side: 9 tiles, 16 tiles and 25 tiles. Labelled THREE SQUARES."
+  },
+  "format": 2,
+  "turn": "So how did it come to carry his name?",
+  "story": [
+    {
+      "label": "Three squares",
+      "text": "Take a right triangle with sides 3, 4 and 5. Build a square on each side and count the unit tiles: 9 on the shortest side, 16 on the next, 25 on the longest. And 9 + 16 = 25.\n\nThe theorem is really about those areas. Euclid’s wording: the square on the side opposite the right angle equals the sum of the squares on the other two."
+    },
+    {
+      "label": "A proof by counting",
+      "text": "Why must it work? A diagram in China’s *Zhou bi*, a Han-era book of astronomy and mathematics, shows one way, though it may be a third-century CE addition.\n\nSet four 3-by-4 rectangles around a 1-by-1 square: a 7-by-7 square. Their diagonals outline a tilted square inside: 49 minus four triangles of 6, or 25. So each diagonal is 5. Rearranged, the trick works for any right triangle.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000280-b2.svg",
+        "description": "The hypotenuse diagram: a 7-by-7 square made of four 3-by-4 rectangles around a small shaded 1-by-1 square, with the rectangles’ diagonals outlining a tilted square of area 25. Labelled 49 - 24 = 25."
+      }
+    },
+    {
+      "label": "Clay",
+      "text": "Mesopotamia, roughly 1800 to 1600 BCE. A clay tablet now at Yale, YBC 7289, shows a square with its diagonals. Across a diagonal is an approximation to the square root of 2, the ratio of diagonal to side: 1.41421296. Rounded, the modern value is 1.41421356.\n\nThe Babylonians used the rule, the Stanford Encyclopedia says, though they never stated it as a general theorem or proved it.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000280-b3.jpg",
+        "render": "original",
+        "description": "The front of YBC 7289 with its numbers marked: 30 on the side, 1 24 51 10 (an approximation to the square root of 2, in base 60) across the diagonal, and 42 25 35, the diagonal’s length, below it.",
+        "creator": "Photograph by A. Urcia, Yale Peabody Museum of Natural History; number labels added by Theodor Langhorne Franklin",
+        "source_page": "https://commons.wikimedia.org/wiki/File:YBC-7289-OBV-labeled.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/YBC-7289-OBV-labeled.jpg",
+        "license": "CC0 1.0 (public domain dedication)",
+        "credit": "Yale Peabody Museum (YPM BC 021354), photo A. Urcia; labels T. L. Franklin; CC0, via Wikimedia Commons",
+        "accessed": "2026-12-17",
+        "modifications": "None; used at the file’s full 1920 × 1287 px.",
+        "restrictions": null,
+        "sha256": "7f5267fd8fea82e61b8d2051cbb920592e3658d5820ca286434938227a37d64f",
+        "bytes": 938532,
+        "width": 1920,
+        "height": 1287
+      }
+    },
+    {
+      "label": "The oxen",
+      "text": "Pythagoras lived about 570 to 490 BCE. None of the early sources, Plato and Aristotle included, connect him with the theorem. Almost a thousand years later, Proclus reports people “referring this theorem back to Pythagoras” and saying he sacrificed an ox on its discovery.\n\nThe story rests on two lines of verse of unknown context. Carl Huffman finds “not a jot of evidence” that Pythagoras proved it."
+    },
+    {
+      "label": "Euclid’s proof",
+      "text": "Euclid proves it in the *Elements*, Book I, Proposition 47, by a proof that Proclus says was Euclid’s own. A line from the right angle splits the big square in two, and each part turns out to equal one of the small squares.\n\nProclus credits Pythagoras only with knowing the theorem was true. The name came centuries later, even centuries after Euclid."
+    }
+  ],
+  "meaning": "The theorem has three owners: the Babylonians who used the rule, Euclid whose proof we still read, and Pythagoras, whose name it carries on the strength of a late story. Knowing that a rule works and proving why turned out to be different achievements.",
+  "related": [
+    {
+      "id": "MD000177",
+      "why": "Where Euclid’s proof lives: Proposition 47 of Book I of the Elements."
+    },
+    {
+      "id": "MD000058",
+      "why": "Einstein’s light clock: the light’s slanted path is the long side of a right triangle."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Euclid’s proof, with notes on its history (David Joyce, Clark University)",
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI47.html"
+    },
+    {
+      "kind": "read",
+      "title": "YBC 7289, the tablet and what its numbers mean (Bill Casselman)",
+      "url": "https://personal.math.ubc.ca/~cass/Euclid/ybc/ybc.html"
+    },
+    {
+      "kind": "read",
+      "title": "Pythagoras and the theorem: what the evidence says (Stanford Encyclopedia)",
+      "url": "https://plato.stanford.edu/entries/pythagoras/"
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "MD000856",
+  "subject": {
+    "title": "Cloud Computing",
+    "canon_ref": "canon.txt:1244"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1996",
+    "kind": "era",
+    "start": 1996,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "One wrong command took part of the cloud down.",
+  "turn": "So where was it?",
+  "body": "Cloud computing means drawing on a shared pool of computers over a network, as much as you need, when you need it. On February 28, 2017, someone at Amazon entered one command incorrectly. For about four hours, websites, apps and even light bulbs faltered.",
+  "story": [
+    {
+      "label": "The drawing",
+      "text": "Late 1996, near Houston. George Favaloro of Compaq and Sean O’Sullivan, who runs a startup, need a slogan for selling computing over the internet. In engineers’ drawings, the network is a cloud.\n\n“Cloud Computing: The Cloud has no Borders,” O’Sullivan jots in his planner on October 29. Which man said it first is uncertain. *Technology Review* found no earlier record. Compaq’s PR team cut it from a press release."
+    },
+    {
+      "label": "The rental",
+      "text": "In March 2006 Amazon opened S3, “storage for the Internet.” Instead of buying machines, a developer could keep any amount of data on Amazon’s. That August Google’s chief, Eric Schmidt, said “cloud computing” at a conference. The next year the phrase began to spread.\n\nThe U.S. standards institute later wrote a definition. The customer, it says, “generally has no control or knowledge over the exact location” of the machines."
+    },
+    {
+      "label": "The command",
+      "text": "February 28, 2017, 9:37 a.m. Pacific. S3’s billing system is slow, and someone means to take a few servers offline. One entry is wrong. Too many go, including those that track where everything is stored. That system hasn’t been fully restarted in years.\n\nS3 recovers at 1:54 p.m. For two hours Amazon can’t update its green status lights: that needs S3. A banner carries the news."
+    },
+    {
+      "label": "The ground",
+      "text": "The cloud did have borders. Amazon calls that part of it US-EAST-1: northern Virginia. One monitoring firm traced the trouble to around Ashburn, in Loudoun County.\n\nThe county says it has the world’s highest concentration of data centers: 245 buildings, finished or going up, as of September 2026. They need power. Data centers of all kinds used about 4.4 percent of U.S. electricity in 2023."
+    }
+  ],
+  "closing": "What do you keep in the cloud, and do you know where it is?",
+  "related": [
+    {
+      "id": "MD000656",
+      "why": "Another network that grew by giving something up: the web let its links break."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Who coined “cloud computing”? (MIT Technology Review)",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/"
+    },
+    {
+      "kind": "read",
+      "title": "Amazon’s own account of the outage",
+      "url": "https://aws.amazon.com/message/41926/"
+    },
+    {
+      "kind": "read",
+      "title": "How Loudoun County filled with data centers",
+      "url": "https://www.loudoun.gov/6408/Data-Centers-The-Loudoun-Story"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The drawing: Houston, late 1996"
+    },
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The drawing: the two men"
+    },
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The drawing: the network as a cloud"
+    },
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The drawing, The ground: the planner"
+    },
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The drawing: which man said it"
+    },
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The drawing: no earlier record found"
+    },
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The drawing: struck from the press release"
+    },
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The rental: Schmidt, 2006"
+    },
+    {
+      "title": "Who Coined ‘Cloud Computing’?, by Antonio Regalado (October 31, 2011)",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/",
+      "accessed": "2026-12-29",
+      "supports": "The rental: the phrase spreads"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body, The command: one wrong input"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "The command: 9:37, and what it was for"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "The command: the slow billing system"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "The command: status lights that couldn’t be updated, 9:37 to 11:37"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "The command: why, and the banner"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "The command: the index"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "The command: a full restart"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "Body, The command: over at 1:54"
+    },
+    {
+      "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/message/41926/",
+      "accessed": "2026-12-29",
+      "supports": "The ground: northern Virginia"
+    },
+    {
+      "title": "The NIST Definition of Cloud Computing (Special Publication 800-145, September 2011)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body, The rental: a shared pool, on demand"
+    },
+    {
+      "title": "The NIST Definition of Cloud Computing (Special Publication 800-145, September 2011)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: as much as you need"
+    },
+    {
+      "title": "The NIST Definition of Cloud Computing (Special Publication 800-145, September 2011)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The rental: not knowing where"
+    },
+    {
+      "title": "Amazon Web Services Launches (March 14, 2006)",
+      "publisher": "Amazon",
+      "url": "https://press.aboutamazon.com/2006/3/amazon-web-services-launches",
+      "accessed": "2026-12-29",
+      "supports": "The rental: S3 opens"
+    },
+    {
+      "title": "Amazon Web Services Launches (March 14, 2006)",
+      "publisher": "Amazon",
+      "url": "https://press.aboutamazon.com/2006/3/amazon-web-services-launches",
+      "accessed": "2026-12-29",
+      "supports": "The rental: what a developer could do"
+    },
+    {
+      "title": "Amazon AWS S3 outage is breaking things for a lot of websites and apps (February 28, 2017)",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2017/02/28/amazon-aws-s3-outage-is-breaking-things-for-a-lot-of-websites-and-apps/",
+      "accessed": "2026-12-29",
+      "supports": "Body, The command: what faltered"
+    },
+    {
+      "title": "Amazon AWS S3 outage is breaking things for a lot of websites and apps (February 28, 2017)",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2017/02/28/amazon-aws-s3-outage-is-breaking-things-for-a-lot-of-websites-and-apps/",
+      "accessed": "2026-12-29",
+      "supports": "Body, The command: light bulbs"
+    },
+    {
+      "title": "Amazon AWS S3 outage is breaking things for a lot of websites and apps (February 28, 2017)",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2017/02/28/amazon-aws-s3-outage-is-breaking-things-for-a-lot-of-websites-and-apps/",
+      "accessed": "2026-12-29",
+      "supports": "The command: the lights still green"
+    },
+    {
+      "title": "Amazon AWS S3 outage is breaking things for a lot of websites and apps (February 28, 2017)",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2017/02/28/amazon-aws-s3-outage-is-breaking-things-for-a-lot-of-websites-and-apps/",
+      "accessed": "2026-12-29",
+      "supports": "The ground: traced to Ashburn"
+    },
+    {
+      "title": "Data Centers: The Loudoun Story",
+      "publisher": "Loudoun County, Virginia",
+      "url": "https://www.loudoun.gov/6408/Data-Centers-The-Loudoun-Story",
+      "accessed": "2026-12-29",
+      "supports": "The ground: the highest concentration"
+    },
+    {
+      "title": "Data Centers: Data Center Dashboard (as of September 1, 2026)",
+      "publisher": "Loudoun County, Virginia",
+      "url": "https://www.loudoun.gov/6439/Data-Centers-Data-Center-Dashboard",
+      "accessed": "2026-12-29",
+      "supports": "The ground: 245 buildings"
+    },
+    {
+      "title": "Berkeley Lab Report Evaluates Increase in Electricity Demand from Data Centers (January 15, 2025)",
+      "publisher": "Lawrence Berkeley National Laboratory",
+      "url": "https://newscenter.lbl.gov/2025/01/15/berkeley-lab-report-evaluates-increase-in-electricity-demand-from-data-centers/",
+      "accessed": "2026-12-29",
+      "supports": "The ground: electricity"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000856.jpg",
+    "render": "original",
+    "description": "Loudoun County, Virginia, near Ashburn, from an airplane window in November 2025. Huge flat-roofed data centers stand among roads, electrical substations and other commercial buildings, with houses beyond and real clouds above.",
+    "creator": "Theodore Christopher",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Data_centers_in_Ashburn.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Data_centers_in_Ashburn.jpg",
+    "license": "CC0 1.0",
+    "credit": "Theodore Christopher, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled to 2000 px with sips; no crop.",
+    "restrictions": null,
+    "sha256": "69da9927c8090c85502164793170462a1e43083316f62bb86edd87b468bb022c",
+    "width": 2000,
+    "height": 1276,
+    "bytes": 760006
+  },
+  "drawing": {
+    "file": "MD000856-drawing.svg",
+    "description": "A cloud, drawn the way engineers draw a network, lifted like a lid from a long flat building full of machines, with a power line running in. Label: THE CLOUD, LIFTED. Schematic: not a real building."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

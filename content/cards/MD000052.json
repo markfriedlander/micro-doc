@@ -1,0 +1,414 @@
+{
+  "id": "MD000052",
+  "subject": {
+    "title": "Machiavelli – The Prince",
+    "canon_ref": "canon.txt:112"
+  },
+  "kind": "idea",
+  "category": "Society",
+  "date": {
+    "display": "1532",
+    "kind": "published",
+    "start": 1532,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Tortured by the Medici, he writes them a book on power.",
+  "turn": "Must a ruler be good to rule well?",
+  "body": "In *The Prince*, written in 1513 and published in 1532, Niccolò Machiavelli broke with the old advice that rulers do well by doing good. A prince, he argues, must learn how to do wrong, use it as necessity demands, and always seem good.",
+  "story": [
+    {
+      "label": "Out of office",
+      "text": "Florence, 1513. The Medici have overthrown the republic Niccolò Machiavelli served for fourteen years. He has been dismissed, wrongly suspected of conspiracy, jailed and tortured.\n\nOn his family farm he writes to a friend. Each evening he takes off his muddy clothes, puts on “garments regal and courtly,” and talks with the ancients. From those talks comes “a little work On Principalities.”"
+    },
+    {
+      "label": "How men live",
+      "text": "Old advice books for rulers taught, roughly, that rulers did well when they did good.\n\nMachiavelli breaks with it. He will follow “the real truth of the matter,” not republics no one has ever seen, because “how one lives is so far distant from how one ought to live.” So a prince must learn “how to do wrong, and to make use of it or not according to necessity.”"
+    },
+    {
+      "label": "Feared or loved",
+      "text": "Is it better to be loved or feared? Ideally both. But if one must go, “it is much safer to be feared than loved.” Men break love's bond when it suits them; fear holds.\n\nThere is a limit. A feared prince must not be hated, so he keeps off his subjects' property and women, “because men more quickly forget the death of their father than the loss of their patrimony.”"
+    },
+    {
+      "label": "Cesena",
+      "text": "His example is Cesare Borgia. Finding the Romagna lawless, Borgia gave “a swift and cruel man,” Ramiro d'Orco, full power. Peace came fast, and, Machiavelli says, some hatred.\n\nIn Machiavelli's telling, Borgia then wanted the cruelty seen as his minister's. He had Ramiro executed and left on the piazza at Cesena “with the block and a bloody knife at his side.” It left the people “at once satisfied and dismayed.”"
+    },
+    {
+      "label": "Fox and lion",
+      "text": "Chapter 18, which a translator's note says gave more offence than any other, adds the art of seeming. A prince must be a fox to spot snares and a lion to frighten wolves.\n\nHe need not have every virtue, “but it is very necessary to appear to have them.” Always practising them is harmful. Seem merciful and upright, and be so, but be ready to “change to the opposite.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000052-b5.svg",
+        "description": "A fox's head and a lion's head side by side, a dotted line between them: the two beasts Machiavelli's prince must combine. Label: FOX + LION."
+      }
+    },
+    {
+      "label": "Teacher of evil?",
+      "text": "Readers have fought over it since the sixteenth century, when he was denounced as an apostle of the Devil. Leo Strauss called him a “teacher of evil.” Quentin Skinner reads him more mildly: do good if you can, but be prepared to do evil if you must.\n\nRousseau thought the book's real lesson was for the people: the truth about how princes behave."
+    },
+    {
+      "label": "Why it lasts",
+      "text": "The book reached print in 1532, five years after his death. Lorenzo de' Medici the Younger, to whom it was finally dedicated, almost certainly didn't read it when it reached him in 1516.\n\nOthers did. Britannica notes that his belief that politics has its own rules so shocked readers that his name became an adjective: Machiavellian, a byword for cunning, duplicity and bad faith."
+    }
+  ],
+  "meaning": "Readers have taken him as a teacher of evil, as a realist about necessity, or as exposing how princes behave. Either way, he refused the comfortable assumption that being good and ruling well come to the same thing.",
+  "closing": "Is he teaching princes how to rule, or teaching the ruled how princes work?",
+  "related": [
+    {
+      "id": "MD0004",
+      "why": "Plato’s ideal city is ruled by those who have seen the Good; Machiavelli turns from imagined republics to how rulers actually behave"
+    },
+    {
+      "id": "MD000049",
+      "why": "John Pocock traced Machiavelli’s republican thought into the ideas that guided the framers of the American constitution"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "italian-renaissance",
+      "name": "The Italian Renaissance"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read The Prince (W. K. Marriott translation) at Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1232"
+    },
+    {
+      "kind": "read",
+      "title": "Stanford Encyclopedia of Philosophy: Niccolò Machiavelli",
+      "url": "https://plato.stanford.edu/entries/machiavelli/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Cover and How men live: the old view that rulers did well when they did good"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Cover: written end of 1513, published 1532"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cover and How men live: a prince must know how to do wrong and use it according to necessity"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cover and Fox and lion: necessary to appear to have the good qualities"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Headline and Out of office: the Medici dissolved the republic's government (1512)"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Headline and Out of office: dismissed, wrongly suspected, imprisoned and tortured in early 1513"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Headline: written for presentation to Giuliano de' Medici"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Out of office: served the republic from 1498, fourteen years"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Out of office: retirement to his family farm"
+    },
+    {
+      "title": "Machiavelli on Communing with Greatness",
+      "publisher": "Harper’s Magazine",
+      "url": "https://harpers.org/2008/05/machiavelli-on-communing-with-greatness/",
+      "accessed": "2026-12-17",
+      "supports": "Out of office: the letter to Francesco Vettori, 10 December 1513"
+    },
+    {
+      "title": "Letter from Machiavelli to Francesco Vettori",
+      "publisher": "University of Washington (course reading)",
+      "url": "https://courses.washington.edu/hsteu401/Letter%20%20to%20Vettori.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Out of office: muddy clothes off, garments regal and courtly on"
+    },
+    {
+      "title": "Letter from Machiavelli to Francesco Vettori",
+      "publisher": "University of Washington (course reading)",
+      "url": "https://courses.washington.edu/hsteu401/Letter%20%20to%20Vettori.pdf",
+      "accessed": "2026-12-17",
+      "supports": "Out of office: from the conversations, 'a little work On Principalities'"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "How men live: advice books for rulers (mirror-of-princes) as a genre"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "How men live: the real truth of the matter rather than the imagination of it"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "How men live: republics never known or seen"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "How men live: how one lives vs how one ought to live"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Feared or loved: ideally both; safer to be feared"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Feared or loved: love's bond is broken; fear holds by dread of punishment"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Feared or loved: abstain from property and women"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Feared or loved: men forget a father's death sooner than lost patrimony"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cesena: Borgia's handling of the Romagna held up as worthy of imitation"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cesena: the Romagna full of robbery and violence"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cesena: 'a swift and cruel man' given full power"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cesena: peace restored quickly"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cesena: the severity caused hatred"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cesena: to show the cruelty was the minister's"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cesena: executed and left on the piazza at Cesena"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Cesena: satisfied and dismayed"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Fox and lion: the next chapter (XVIII) said to have given the greatest offence (Burd, quoted in the translator's note)"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Fox and lion: fox for snares, lion for wolves"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Fox and lion: always observing the virtues is injurious; appearing is useful"
+    },
+    {
+      "title": "The Prince, by Nicolo Machiavelli, translated by W. K. Marriott",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+      "accessed": "2026-12-17",
+      "supports": "Fox and lion: appear merciful and upright, and be so, but able to change to the opposite"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Teacher of evil?: denounced as an apostle of the Devil in the sixteenth century"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Teacher of evil?: Strauss's 'teacher of evil'"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Teacher of evil?: Skinner's milder reading"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Teacher of evil?: Rousseau's reading"
+    },
+    {
+      "title": "The Prince | Summary, Themes, & Facts",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/topic/The-Prince",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: published 1532, five years after his death"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: Lorenzo the Younger, the dedicatee, almost certainly did not read it when it reached him in 1516"
+    },
+    {
+      "title": "The Prince | Summary, Themes, & Facts",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/topic/The-Prince",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: politics has its own rules; 'Machiavellian' as a synonym"
+    },
+    {
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "accessed": "2026-12-17",
+      "supports": "Related: Pocock on Machiavelli's influence on the American framers"
+    },
+    {
+      "title": "The Prince, Chapter 17 — full text in translation",
+      "publisher": "Machiavelli: The Prince",
+      "url": "https://machiavelli-theprince.org/en/read/17/",
+      "supports": "Chapter 17 prefers both and makes fear conditional",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "The Prince, Chapter 17 — full text in translation",
+      "publisher": "Machiavelli: The Prince",
+      "url": "https://machiavelli-theprince.org/en/read/17/",
+      "supports": "Machiavelli warns against becoming hated",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000052.jpg",
+    "render": "original",
+    "description": "Portrait of Niccolò Machiavelli in profile by Cristofano dell'Altissimo, 1552–68, painted after his death. Uffizi Gallery, Florence (Serie Gioviana, inv. 195).",
+    "creator": "Cristofano dell'Altissimo (painting); photograph by Fabrizio Garrisi, 2024",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_Machiavelli,_di_Cristofano_dell%27Altissimo,_1552-68_-FG.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Niccol%C3%B2_Machiavelli%2C_di_Cristofano_dell%27Altissimo%2C_1552-68_-FG.jpg",
+    "license": "CC0 1.0 (photograph); the painting is public domain",
+    "credit": "Cristofano dell'Altissimo, Uffizi; photo Fabrizio Garrisi via Wikimedia Commons (CC0)",
+    "accessed": "2026-12-17",
+    "modifications": "None; original 1535 × 2088 file kept as downloaded.",
+    "restrictions": null,
+    "sha256": "36c8989e76f334d3e20e2a6868167423ce154ee6ff0ebcb04406f6775572a1bf",
+    "width": 1535,
+    "height": 2088,
+    "bytes": 1711134
+  },
+  "drawing": {
+    "file": "MD000052-drawing.svg",
+    "description": "A balance, tipped: a heart in the raised pan, a sword weighing down the other: safer to be feared than loved. Label: POWER. (Redrawn from the earlier card's balance diagram in the house 200 × 150 frame.)"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 5
+}

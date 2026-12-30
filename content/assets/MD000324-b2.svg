@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 72h168" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+    <path d="M14 72l3-4 3 8 3-7 3 6 3-5 3 4 3-3 3 3"/>
+    <path d="M46 72l3-34 3 66 3-58 3 52 3-60 3 56 3-50 3 46 3-52 3 54 3-40 3 20"/>
+    <path d="M90 72l3-4 3 8 3-7 3 6 3-5 3 4 3-3 3 3"/>
+    <path d="M122 72l3-38 3 70 3-62 3 56 3-64 3 60 3-54 3 50 3-56 3 58 3-44 3 22"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">QUIET, LOUD</text>
+</svg>

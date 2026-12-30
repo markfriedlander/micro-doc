@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="42" r="7"/>
+    <path d="M92.5 41 L107.5 41" stroke-width="2.4"/>
+    <path d="M100 51 L100 84"/>
+    <path d="M100 58 L74 50"/>
+    <path d="M100 58 L126 50"/>
+    <path d="M100 84 L82 110"/>
+    <path d="M100 84 L118 110"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="0.8" stroke-dasharray="1.5 4" stroke-linecap="round">
+    <circle cx="100" cy="72" r="52"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOTHING TOUCHES</text>
+</svg>

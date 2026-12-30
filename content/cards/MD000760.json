@@ -1,0 +1,332 @@
+{
+  "id": "MD000760",
+  "subject": {
+    "title": "William Golding – Lord of the Flies",
+    "canon_ref": "canon.txt:456"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1954",
+    "kind": "published",
+    "start": 1954,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "William Golding was tired of happy islands.",
+  "turn": "How would boys really behave with nobody in charge?",
+  "body": "Golding was a schoolmaster, and he read his children adventure stories like *The Coral Island*. His first novel, *Lord of the Flies* (1954), turns them inside out. English schoolboys survive a plane crash on an empty island. They elect a leader and try to keep order. It doesn’t hold.",
+  "story": [
+    {
+      "label": "Paper islands",
+      "text": "A winter evening in 1951. The children are in bed. Golding sits on one side of the fireplace, his wife Ann on the other.\n\nHe was tired of these islands, he recalled, “with their paper-cutout goodies and baddies.” What if he wrote about boys on an island, and let them behave the way they really would?\n\n“That’s a first class idea,” she said. “You write it.”"
+    },
+    {
+      "label": "Organ stops",
+      "text": "At Figsbury Rings, an ancient earthwork near Salisbury, he let his pupils form two groups: one to attack it, one to defend it.\n\nIn a teaching experiment he gave boys more liberty, he said, “and more, and more — I drew further away. My eyes came out like organ stops as I watched what was happening.”\n\nHe didn’t say quite what. But he hinted that someone might have been killed.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000760-b2.svg",
+        "description": "Two rings of an ancient earthwork seen from above, with an opening on one side. A cluster of small dots waits inside; another cluster comes at the opening from outside. Off in the corner stands one figure, the teacher. A schematic drawing, not a plan of the site. Label: FIGSBURY RINGS."
+      }
+    },
+    {
+      "label": "Germany",
+      "text": "He had watched men, too. In the Navy he was at the sinking of the *Bismarck*, and off France on D-Day. What disturbed him was the violence of people he called ordinary.\n\nHis book was meant to say, he wrote: “you think that the war is over and an evil thing destroyed. You are safe because you are naturally kind and decent.” He knew it could happen “in any country.”"
+    },
+    {
+      "label": "Six boys",
+      "text": "In 1965 six Tongan schoolboys took a boat and spent 15 months wrecked on empty ‘Ata: Sione, Stephen, Kolo, David, Luke and Mano.\n\nRutger Bregman tells it as the hopeful answer to Golding: a roster, time-outs, a fire that never went out. Mano says lighting it took three months, and they mostly kept the peace, but weren’t happy.\n\nThat doesn’t settle human nature, one philosopher cautions. Neither does a novel."
+    }
+  ],
+  "closing": "What would the children you went to school with have done?",
+  "related": [
+    {
+      "id": "MD000368",
+      "why": "Hobbes asks the same question about grown-ups."
+    },
+    {
+      "id": "MD000623",
+      "why": "The book American students carried before this one, one critic says."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The six boys of ‘Ata, by Rutger Bregman (The Guardian; gives away the novel’s ending)",
+      "url": "https://www.theguardian.com/books/2020/may/09/the-real-lord-of-the-flies-what-happened-when-six-boys-were-shipwrecked-for-15-months"
+    },
+    {
+      "kind": "read",
+      "title": "How his old school remembers him (Bishop Wordsworth’s School)",
+      "url": "https://www.bishopwordsworths.org.uk/beyond-bishops/famous-wordsworthians/william-golding"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "International Women’s Day 2020: Ann Golding",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/international-womens-day-2020-ann-golding",
+      "accessed": "2026-12-28",
+      "supports": "Headline, Paper islands: tired of these islands"
+    },
+    {
+      "title": "William Golding: Biographical",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/literature/1983/golding/biographical",
+      "accessed": "2026-12-28",
+      "supports": "Body, date: published in 1954, his first novel"
+    },
+    {
+      "title": "Lord of the Flies (plot spoilers)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Lord-of-the-Flies-novel-by-Golding",
+      "accessed": "2026-12-28",
+      "supports": "Body: English schoolboys, a crash, an uninhabited island"
+    },
+    {
+      "title": "Lord of the Flies (plot spoilers)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Lord-of-the-Flies-novel-by-Golding",
+      "accessed": "2026-12-28",
+      "supports": "Body: they elect a leader and try to keep order"
+    },
+    {
+      "title": "Lord of the Flies (plot spoilers)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Lord-of-the-Flies-novel-by-Golding",
+      "accessed": "2026-12-28",
+      "supports": "Body: it doesn’t hold"
+    },
+    {
+      "title": "Lord of the Flies and The Coral Island",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/lord-flies-coral-island",
+      "accessed": "2026-12-28",
+      "supports": "Body: written against The Coral Island"
+    },
+    {
+      "title": "Lord of the Flies and The Coral Island",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/lord-flies-coral-island",
+      "accessed": "2026-12-28",
+      "supports": "Body: stories read to his children"
+    },
+    {
+      "title": "The Stranger Within (Peter Green on John Carey’s biography)",
+      "publisher": "The New Republic",
+      "url": "https://newrepublic.com/article/77425/the-stranger-within",
+      "accessed": "2026-12-28",
+      "supports": "Paper islands: a winter evening in 1951"
+    },
+    {
+      "title": "William Golding: Biographical",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/literature/1983/golding/biographical",
+      "accessed": "2026-12-28",
+      "supports": "Body, Paper islands: taught in Salisbury"
+    },
+    {
+      "title": "International Women’s Day 2020: Ann Golding",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/international-womens-day-2020-ann-golding",
+      "accessed": "2026-12-28",
+      "supports": "Paper islands: by the fireplace, the children in bed"
+    },
+    {
+      "title": "International Women’s Day 2020: Ann Golding",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/international-womens-day-2020-ann-golding",
+      "accessed": "2026-12-28",
+      "supports": "Turn, Paper islands: the idea"
+    },
+    {
+      "title": "International Women’s Day 2020: Ann Golding",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/international-womens-day-2020-ann-golding",
+      "accessed": "2026-12-28",
+      "supports": "Paper islands: Ann’s answer"
+    },
+    {
+      "title": "William Golding",
+      "publisher": "Bishop Wordsworth’s School, Salisbury",
+      "url": "https://www.bishopwordsworths.org.uk/beyond-bishops/famous-wordsworthians/william-golding",
+      "accessed": "2026-12-28",
+      "supports": "Organ stops: Figsbury Rings, two groups"
+    },
+    {
+      "title": "John Carey, William Golding: The Man Who Wrote Lord of the Flies (2010 edition, pages 126–127, Google Books extract)",
+      "publisher": "Simon and Schuster",
+      "url": "https://www.google.com/books/feeds/volumes?q=%22probably+Neolithic,+to+the+north-east%22+inauthor:Carey",
+      "accessed": "2026-12-28",
+      "supports": "Organ stops: Figsbury Rings, an earthwork near Salisbury"
+    },
+    {
+      "title": "John Carey, William Golding: The Man Who Wrote Lord of the Flies (2010 edition, pages 126–127, Google Books extract)",
+      "publisher": "Simon and Schuster",
+      "url": "https://www.google.com/books/feeds/volumes?q=%22to+see+what+would+happen+if+they+were%22+inauthor:Carey",
+      "accessed": "2026-12-28",
+      "supports": "Organ stops: more liberty, as an experiment in his teaching"
+    },
+    {
+      "title": "John Carey, William Golding: The Man Who Wrote Lord of the Flies (2010 edition, pages 126–127, Google Books extract)",
+      "publisher": "Simon and Schuster",
+      "url": "https://www.google.com/books/feeds/volumes?q=%22gave+them+more+liberty%22+inauthor:Carey",
+      "accessed": "2026-12-28",
+      "supports": "Organ stops: Golding’s words, quoted by his biographer; he doesn’t say quite what happened"
+    },
+    {
+      "title": "John Carey, William Golding: The Man Who Wrote Lord of the Flies (2010 edition, pages 126–127, Google Books extract)",
+      "publisher": "Simon and Schuster",
+      "url": "https://www.google.com/books/feeds/volumes?q=%22hints+that+there+was+eventually+a+danger%22+inauthor:Carey",
+      "accessed": "2026-12-28",
+      "supports": "Organ stops: he hinted at a danger of someone being killed"
+    },
+    {
+      "title": "William Golding: Biographical",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/literature/1983/golding/biographical",
+      "accessed": "2026-12-28",
+      "supports": "Germany: the Royal Navy, the Bismarck"
+    },
+    {
+      "title": "William Golding: Biographical",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/literature/1983/golding/biographical",
+      "accessed": "2026-12-28",
+      "supports": "Germany: D-Day"
+    },
+    {
+      "title": "World War II (plot spoilers)",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/resources/world-war-2/",
+      "accessed": "2026-12-28",
+      "supports": "Germany: ordinary men"
+    },
+    {
+      "title": "World War II (plot spoilers)",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/resources/world-war-2/",
+      "accessed": "2026-12-28",
+      "supports": "Germany: what the book was meant to say"
+    },
+    {
+      "title": "World War II (plot spoilers)",
+      "publisher": "William Golding Ltd (official site)",
+      "url": "https://william-golding.co.uk/resources/world-war-2/",
+      "accessed": "2026-12-28",
+      "supports": "Germany: it could happen in any country"
+    },
+    {
+      "title": "The real Lord of the Flies: what happened when six boys were shipwrecked for 15 months, by Rutger Bregman (plot spoilers)",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2020/may/09/the-real-lord-of-the-flies-what-happened-when-six-boys-were-shipwrecked-for-15-months",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: June 1965, six named boys"
+    },
+    {
+      "title": "The real Lord of the Flies: what happened when six boys were shipwrecked for 15 months, by Rutger Bregman (plot spoilers)",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2020/may/09/the-real-lord-of-the-flies-what-happened-when-six-boys-were-shipwrecked-for-15-months",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: rescued after 15 months"
+    },
+    {
+      "title": "The real Lord of the Flies: what happened when six boys were shipwrecked for 15 months, by Rutger Bregman (plot spoilers)",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2020/may/09/the-real-lord-of-the-flies-what-happened-when-six-boys-were-shipwrecked-for-15-months",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: in twos, to a roster"
+    },
+    {
+      "title": "The real Lord of the Flies: what happened when six boys were shipwrecked for 15 months, by Rutger Bregman (plot spoilers)",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2020/may/09/the-real-lord-of-the-flies-what-happened-when-six-boys-were-shipwrecked-for-15-months",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: a time-out after quarrels"
+    },
+    {
+      "title": "The real Lord of the Flies: what happened when six boys were shipwrecked for 15 months, by Rutger Bregman (plot spoilers)",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2020/may/09/the-real-lord-of-the-flies-what-happened-when-six-boys-were-shipwrecked-for-15-months",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: the fire, by Bregman’s account"
+    },
+    {
+      "title": "The real Lord of the Flies: what happened when six boys were shipwrecked for 15 months, by Rutger Bregman (plot spoilers)",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2020/may/09/the-real-lord-of-the-flies-what-happened-when-six-boys-were-shipwrecked-for-15-months",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: Bregman tells it as the hopeful answer to Golding"
+    },
+    {
+      "title": "I Spent 15 Months Shipwrecked on an Uninhabited Island (Mano Totau’s own account)",
+      "publisher": "VICE",
+      "url": "https://www.vice.com/en/article/shipwrecked-on-uninhabited-desert-island",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: three months to make fire"
+    },
+    {
+      "title": "The ‘real Lord of the Flies’: a survivor’s story of shipwreck and salvation (interview with Mano Totau)",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/world/2020/may/13/the-real-lord-of-the-flies-mano-totau-survivor-story-shipwreck-tonga-boys-ata-island-peter-warner",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: they mostly kept the peace"
+    },
+    {
+      "title": "The ‘real Lord of the Flies’: a survivor’s story of shipwreck and salvation (interview with Mano Totau)",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/world/2020/may/13/the-real-lord-of-the-flies-mano-totau-survivor-story-shipwreck-tonga-boys-ata-island-peter-warner",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: they weren’t happy"
+    },
+    {
+      "title": "Lord of the Flies was fiction. In the real world things turned out differently",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/books/lord-of-the-flies-was-fiction-in-the-real-world-things-turned-out-differently-1.4257353",
+      "accessed": "2026-12-28",
+      "supports": "Six boys: a philosopher’s caution"
+    },
+    {
+      "title": "The Stranger Within (Peter Green on John Carey’s biography)",
+      "publisher": "The New Republic",
+      "url": "https://newrepublic.com/article/77425/the-stranger-within",
+      "accessed": "2026-12-28",
+      "supports": "Related, The Catcher in the Rye"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://en.wikipedia.org/wiki/File:LordOfTheFliesBookCover.jpg",
+    "description": "A Faber and Faber cover of Lord of the Flies, as shown on Wikipedia.",
+    "creator": null,
+    "source_page": "https://en.wikipedia.org/wiki/File:LordOfTheFliesBookCover.jpg",
+    "file_url": null,
+    "credit": "Faber and Faber; cover shown on Wikipedia",
+    "accessed": "2026-12-28",
+    "modifications": null,
+    "restrictions": "In copyright; linked, not kept.",
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000760-drawing.svg",
+    "description": "A storybook island with a palm tree and a smiling sun, printed on a sheet of paper with a dotted line around it. A pair of scissors has begun to cut it out. Label: PAPER ISLAND."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

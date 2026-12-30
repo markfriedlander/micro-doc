@@ -1,0 +1,391 @@
+{
+  "id": "MD000857",
+  "subject": {
+    "title": "The Quran",
+    "canon_ref": "canon.txt:122"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": {
+    "display": "c. 610–650",
+    "kind": "era",
+    "start": 610,
+    "end": 650,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Before it was a book, the Qur’an was recited.",
+  "turn": "How do you gather a book out of people’s memories?",
+  "body": "To Muslims the Qur’an is the word of God, brought to the Prophet Muhammad by the angel Gabriel between 610 and 632. Its name means “recitation.” When he died, it lived in people’s memories and on palm stalks and stones, not yet in one book.",
+  "story": [
+    {
+      "label": "The mountain",
+      "text": "Soon after, many who knew the Qur’an by heart were killed in battle at Yamama. Umar feared that parts would be lost with them. He urged Abu Bakr, the first caliph, to have it all collected.\n\nThey chose Zayd ibn Thabit, a young man who had been the Prophet’s scribe. Shifting a mountain, Zayd said, would have been no heavier a task. His account is in al-Bukhari’s collection of hadith."
+    },
+    {
+      "label": "The search",
+      "text": "Zayd gathered it from palm stalks, thin white stones and “the men who knew it by heart.” He did too, but didn’t rely on that. Al-Layth ibn Sa‘d, an eighth-century scholar, said Zayd wrote no verse without two witnesses: to most Muslim scholars, two people who wrote it down from the Prophet. For one passage, Zayd says, he found only one.\n\nThe sheets came to Hafsa, the Prophet’s widow."
+    },
+    {
+      "label": "The copies",
+      "text": "Around 650, says another account in al-Bukhari, soldiers from Syria and Iraq were reciting in different ways. Uthman, the third caliph, borrowed Hafsa’s sheets. Zayd and three others made copies, and one went to every province. Uthman ordered all other written versions burned.\n\nMuslims believe the Qur’an they read today is that same text."
+    },
+    {
+      "label": "The spelling",
+      "text": "In 2019 Marijn van Putten checked “grace,” in phrases like “the grace of God,” in 14 early manuscripts, many incomplete. It could be spelled two ways. Of 23 places, only two show any disagreement. He concludes they were copied by eye from one written original, probably from about Uthman’s time.\n\nAn erased text in Sanaa, Yemen, follows a different version. The standard text’s date is debated; some say nearer 700."
+    }
+  ],
+  "meaning": "By checking memory against writing. Two leaves now in Birmingham, England, are on parchment that an Oxford test dated to 568–645, with 95 percent probability: the skin, not the ink. And in Muslim communities worldwide, people still know the whole Qur’an by heart.",
+  "closing": "What do you know by heart that you’d trust over a written copy?",
+  "related": [
+    {
+      "id": "MD000437",
+      "why": "The Prophet himself, and the night the recitation began."
+    },
+    {
+      "id": "MD000333",
+      "why": "How Muslim scholars weighed reports like Zayd’s."
+    },
+    {
+      "id": "MD000147",
+      "why": "The same years, told through a calendar."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Zayd’s own account, in al-Bukhari",
+      "url": "https://sunnah.com/bukhari:4986"
+    },
+    {
+      "kind": "read",
+      "title": "The Birmingham Qur’an",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is"
+    },
+    {
+      "kind": "read",
+      "title": "The first compilation, by Muslim scholars (Yaqeen Institute)",
+      "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Sahih al-Bukhari 4986: Virtues of the Qur’an, narrated by Zayd ibn Thabit",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4986",
+      "accessed": "2026-12-29",
+      "supports": "The mountain: the battle"
+    },
+    {
+      "title": "Sahih al-Bukhari 4986: Virtues of the Qur’an, narrated by Zayd ibn Thabit",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4986",
+      "accessed": "2026-12-29",
+      "supports": "The mountain: Umar’s fear"
+    },
+    {
+      "title": "Sahih al-Bukhari 4986: Virtues of the Qur’an, narrated by Zayd ibn Thabit",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4986",
+      "accessed": "2026-12-29",
+      "supports": "The mountain: Zayd is chosen"
+    },
+    {
+      "title": "Sahih al-Bukhari 4986: Virtues of the Qur’an, narrated by Zayd ibn Thabit",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4986",
+      "accessed": "2026-12-29",
+      "supports": "The mountain: Zayd had been the Prophet’s scribe"
+    },
+    {
+      "title": "Sahih al-Bukhari 4986: Virtues of the Qur’an, narrated by Zayd ibn Thabit",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4986",
+      "accessed": "2026-12-29",
+      "supports": "The mountain: heavier than a mountain"
+    },
+    {
+      "title": "Sahih al-Bukhari 4986: Virtues of the Qur’an, narrated by Zayd ibn Thabit",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4986",
+      "accessed": "2026-12-29",
+      "supports": "Body, The search: stalks, stones, memory"
+    },
+    {
+      "title": "Sahih al-Bukhari 4986: Virtues of the Qur’an, narrated by Zayd ibn Thabit",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4986",
+      "accessed": "2026-12-29",
+      "supports": "The search: where the sheets went"
+    },
+    {
+      "title": "Sahih al-Bukhari 4986: Virtues of the Qur’an, narrated by Zayd ibn Thabit",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4986",
+      "accessed": "2026-12-29",
+      "supports": "The search: one passage, one witness"
+    },
+    {
+      "title": "Sahih al-Bukhari 4987: Virtues of the Qur’an, narrated by Anas ibn Malik",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4987",
+      "accessed": "2026-12-29",
+      "supports": "The copies: soldiers reciting differently"
+    },
+    {
+      "title": "Sahih al-Bukhari 4987: Virtues of the Qur’an, narrated by Anas ibn Malik",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4987",
+      "accessed": "2026-12-29",
+      "supports": "The copies: Zayd and three others"
+    },
+    {
+      "title": "Sahih al-Bukhari 4987: Virtues of the Qur’an, narrated by Anas ibn Malik",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4987",
+      "accessed": "2026-12-29",
+      "supports": "The copies: one to every province"
+    },
+    {
+      "title": "Sahih al-Bukhari 4987: Virtues of the Qur’an, narrated by Anas ibn Malik",
+      "publisher": "Sunnah.com (Sahih al-Bukhari, translated by M. Muhsin Khan)",
+      "url": "https://sunnah.com/bukhari:4987",
+      "accessed": "2026-12-29",
+      "supports": "The copies: the rest burned"
+    },
+    {
+      "title": "The First Codex: Abu Bakr’s Compilation of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: not yet one book in 632"
+    },
+    {
+      "title": "The First Codex: Abu Bakr’s Compilation of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "The search: not from memory alone"
+    },
+    {
+      "title": "The First Codex: Abu Bakr’s Compilation of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "The search: two witnesses, as al-Layth ibn Sa‘d told it"
+    },
+    {
+      "title": "The First Codex: Abu Bakr’s Compilation of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "The search: no verse without two"
+    },
+    {
+      "title": "The First Codex: Abu Bakr’s Compilation of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "The search: what the witnesses had to show"
+    },
+    {
+      "title": "The First Codex: Abu Bakr’s Compilation of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "The search: most scholars agree"
+    },
+    {
+      "title": "The First Codex: Abu Bakr’s Compilation of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "The search: Hafsa"
+    },
+    {
+      "title": "The Origins of the Variant Readings of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-origins-of-the-variant-readings-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: the erased text"
+    },
+    {
+      "title": "The Origins of the Variant Readings of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-origins-of-the-variant-readings-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: people who know it all by heart"
+    },
+    {
+      "title": "The Origins of the Variant Readings of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-origins-of-the-variant-readings-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the whole Qur’an, in Arabic"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: 23 places, 14 manuscripts"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: disagreement in only two places"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: many are incomplete (only some of the 14 keep this place)"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: one written original"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: by eye, not ear"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: its age"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: the Sanaa text differs"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: a later date"
+    },
+    {
+      "title": "“The Grace of God” as evidence for a written Uthmanic archetype, by Marijn van Putten (2019)",
+      "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/product/23C45AC7BC649A5228E0DA6F6BA15C06/core-reader",
+      "accessed": "2026-12-29",
+      "supports": "The spelling: scholars disagree"
+    },
+    {
+      "title": "What is the Birmingham Qur’an?",
+      "publisher": "University of Birmingham, Cadbury Research Library",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is",
+      "accessed": "2026-12-29",
+      "supports": "Body: 610 to 632"
+    },
+    {
+      "title": "What is the Birmingham Qur’an?",
+      "publisher": "University of Birmingham, Cadbury Research Library",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is",
+      "accessed": "2026-12-29",
+      "supports": "The copies: about 650"
+    },
+    {
+      "title": "What is the Birmingham Qur’an?",
+      "publisher": "University of Birmingham, Cadbury Research Library",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the parchment’s date"
+    },
+    {
+      "title": "What is the Birmingham Qur’an?",
+      "publisher": "University of Birmingham, Cadbury Research Library",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: tested at Oxford"
+    },
+    {
+      "title": "Birmingham Qur’an manuscript dated among the oldest in the world (July 22, 2015)",
+      "publisher": "University of Birmingham",
+      "url": "https://www.birmingham.ac.uk/news-archive/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world",
+      "accessed": "2026-12-29",
+      "supports": "The copies: what Muslims believe"
+    },
+    {
+      "title": "Birmingham Qur’an manuscript dated among the oldest in the world (July 22, 2015)",
+      "publisher": "University of Birmingham",
+      "url": "https://www.birmingham.ac.uk/news-archive/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: two leaves"
+    },
+    {
+      "title": "The Origins of the Variant Readings of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-origins-of-the-variant-readings-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "Body: the word of God"
+    },
+    {
+      "title": "The Origins of the Variant Readings of the Qur’an",
+      "publisher": "Yaqeen Institute for Islamic Research",
+      "url": "https://yaqeeninstitute.org/read/paper/the-origins-of-the-variant-readings-of-the-quran",
+      "accessed": "2026-12-29",
+      "supports": "Body: brought by Gabriel"
+    },
+    {
+      "title": "An Introduction to the Qur’an",
+      "publisher": "Asian Art Museum, San Francisco",
+      "url": "https://education.asianart.org/resources/an-introduction-to-the-quran/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: the name"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000857.jpg",
+    "render": "original",
+    "description": "One large parchment leaf from an early Qur’an, with twelve widely spaced lines of brown ink in an early form of the Arabic script called kufic. The text is from chapter 21, “The Prophets.” Writing from the other side shows faintly through. The Met dates it to the late 8th or early 9th century.",
+    "creator": "Unknown scribe, late 8th–early 9th century",
+    "source_page": "https://www.metmuseum.org/art/collection/search/454661",
+    "file_url": "https://images.metmuseum.org/CRDImages/is/original/DP234018.jpg",
+    "license": "CC0 (The Met Open Access, marked Public Domain)",
+    "credit": "Folio from the “Tashkent Qur’an,” The Metropolitan Museum of Art, New York (2004.87), Purchase, Lila Acheson Wallace Gift, 2004",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled to 2000 px with sips; no crop.",
+    "restrictions": null,
+    "sha256": "0183a7c36a6b7b004243e6b4d6b68be7b750ca26b191dba27b3eb223a0fb4d27",
+    "width": 2000,
+    "height": 1601,
+    "bytes": 678689
+  },
+  "drawing": {
+    "file": "MD000857-drawing.svg",
+    "description": "A palm stalk, a flat stone and a sheet of parchment, each with rows of plain marks standing for writing. Label: STALK, STONE, SHEET. Schematic: the marks are not real letters."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,432 @@
+{
+  "id": "MD000049",
+  "subject": {
+    "title": "The U.S. Constitution",
+    "canon_ref": "canon.txt:125"
+  },
+  "kind": "idea",
+  "category": "Society",
+  "date": {
+    "display": "1787",
+    "kind": "created",
+    "start": 1787,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Four pages of parchment set three powers against each other.",
+  "turn": "How do you build a government that can rein itself in?",
+  "body": "The U.S. Constitution, signed in 1787, splits federal power among Congress, the president and the courts, and gives each ways to check the others. Its bet, in Federalist No. 51: “Ambition must be made to counteract ambition.” A Bill of Rights followed in 1791.",
+  "story": [
+    {
+      "label": "A weak league",
+      "text": "Since 1781 the states had been bound by the Articles of Confederation, a “league of friendship.” Its Congress could not tax, and had little power to settle quarrels between states.\n\nMay 25, 1787, Philadelphia. Fresh dirt covers the street outside the State House to muffle passing carriages. Guards keep the curious away. Inside, delegates called to revise the Articles meet in secret."
+    },
+    {
+      "label": "Ambition vs. ambition",
+      "text": "The plan that opened the debate had three branches, legislative, executive and judicial, “each branch structured to check the other.” Federalist No. 51, signed “Publius,” gave the logic.\n\n“If men were angels, no government would be necessary.” They aren't. So first enable the government to control the governed, then “oblige it to control itself.” How? “Ambition must be made to counteract ambition.”"
+    },
+    {
+      "label": "I forbid",
+      "text": "The veto shows the gears. A bill passed by Congress goes to the president. If he objects, he returns it with his reasons, and two-thirds of each house can still make it law.\n\n“Veto” is Latin for “I forbid.” Washington used it twice; Franklin Roosevelt, 635 times. By the Senate's count, presidents have issued about 2,600 vetoes; Congress has overridden 112.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000049-b3.svg",
+        "description": "Two chambers, each a box of tally marks, send a bill to the president's box; it comes back with his objection to be voted on again. Label: I FORBID."
+      }
+    },
+    {
+      "label": "The bargain",
+      "text": "Not everyone was protected. One clause gave House seats for “three fifths of all other Persons”: the enslaved. Another barred Congress, until 1808, from banning the importation of enslaved people into states that wanted them.\n\nThe abolitionist minister Samuel Hopkins asked how states that fought for liberty could agree on no constitution “unless it indulge and authorize them to enslave their fellow men.” He thought it fit for the flames."
+    },
+    {
+      "label": "Where are the rights?",
+      "text": "Others said checks were not enough. George Mason, a delegate, said in August he “would sooner chop off his right hand than put it to the Constitution as it now stands.” Among his worries: no bill of rights. Patrick Henry mocked its “ridiculous ideal checks and contrivances.”\n\nThey won the point. Madison steered amendments through the first Congress, and by December 15, 1791, ten were ratified: the Bill of Rights."
+    },
+    {
+      "label": "Why it lasts",
+      "text": "It is short: 4,543 words, about half an hour to read. And it changes, slowly. The longest stretch without an amendment ran 61 years, from 1804 to 1865.\n\nIt ended with the Thirteenth Amendment, which abolished slavery in the United States. The four parchment pages are on permanent display at the National Archives."
+    }
+  ],
+  "meaning": "Its answer to the danger of power is not virtuous rulers but friction: power divided, each part armed against the others. What the friction left unsettled, explicit guarantees of individual rights and freedom for the enslaved, came later by amendment.",
+  "closing": "Why build a government that expects its own officials to fight each other?",
+  "related": [
+    {
+      "id": "MD000052",
+      "why": "John Pocock traced Machiavelli’s republican thought into the ideas that guided the framers"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "National Archives: A More Perfect Union, the story of the convention",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union"
+    },
+    {
+      "kind": "read",
+      "title": "Read Federalist No. 51 (Library of Congress)",
+      "url": "https://guides.loc.gov/federalist-papers/text-51-60"
+    },
+    {
+      "kind": "read",
+      "title": "Read the Constitution (National Archives transcription)",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "A weak league: Articles in force since 1781, a 'league of friendship'"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "A weak league: it could not tax"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "A weak league: little power to settle quarrels between states"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "A weak league: dirt on the street to muffle carriages, May 25, 1787"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "A weak league: guards kept the curious away"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "A weak league: sessions held in secret"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "A weak league: delegates called to revise the Articles"
+    },
+    {
+      "title": "The Constitution of the United States: A Transcription",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "accessed": "2026-12-17",
+      "supports": "Cover: Congress, the president and the courts (Articles I-III)"
+    },
+    {
+      "title": "The Constitution of the United States: A Transcription",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "accessed": "2026-12-17",
+      "supports": "Cover: executive power in a president"
+    },
+    {
+      "title": "The Constitution of the United States: A Transcription",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "accessed": "2026-12-17",
+      "supports": "Cover: judicial power in the courts"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Cover: signed September 17, 1787"
+    },
+    {
+      "title": "Federalist Nos. 51-60",
+      "publisher": "Library of Congress Research Guides",
+      "url": "https://guides.loc.gov/federalist-papers/text-51-60",
+      "accessed": "2026-12-17",
+      "supports": "Cover: the structure furnishes checks and balances between the departments"
+    },
+    {
+      "title": "Constitution Q&A",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-q-and-a",
+      "accessed": "2026-12-17",
+      "supports": "Image: Jacob Shallus engrossed the Constitution"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Ambition vs. ambition: three branches each structured to check the other"
+    },
+    {
+      "title": "Federalist Nos. 51-60",
+      "publisher": "Library of Congress Research Guides",
+      "url": "https://guides.loc.gov/federalist-papers/text-51-60",
+      "accessed": "2026-12-17",
+      "supports": "Ambition vs. ambition: Federalist No. 51 (authorship left unnamed in the card; the Library of Congress lists Hamilton or Madison)"
+    },
+    {
+      "title": "Full Text of The Federalist Papers",
+      "publisher": "Library of Congress Research Guides",
+      "url": "https://guides.loc.gov/federalist-papers/full-text",
+      "accessed": "2026-12-17",
+      "supports": "Ambition vs. ambition: published as Publius"
+    },
+    {
+      "title": "The Federalist No. 51",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+      "accessed": "2026-12-17",
+      "supports": "Ambition vs. ambition: if men were angels"
+    },
+    {
+      "title": "The Federalist No. 51",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+      "accessed": "2026-12-17",
+      "supports": "Ambition vs. ambition: enable the government, then oblige it to control itself"
+    },
+    {
+      "title": "The Federalist No. 51",
+      "publisher": "The Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+      "accessed": "2026-12-17",
+      "supports": "Cover and Ambition vs. ambition: ambition to counteract ambition"
+    },
+    {
+      "title": "The Constitution of the United States: A Transcription",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "supports": "Article I, Section 7 provides for approval or return with objections",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "The Constitution of the United States: A Transcription",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "accessed": "2026-12-17",
+      "supports": "I forbid: two-thirds of each house can override"
+    },
+    {
+      "title": "The Executive Branch",
+      "publisher": "The White House",
+      "url": "https://trumpwhitehouse.archives.gov/about-the-white-house/the-executive-branch/",
+      "supports": "Both chambers must reach two-thirds to override the president's veto",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Constitution Q&A",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-q-and-a",
+      "accessed": "2026-12-17",
+      "supports": "I forbid: 'veto' means 'I forbid'"
+    },
+    {
+      "title": "Vetoes, 1789 to Present",
+      "publisher": "United States Senate",
+      "url": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm",
+      "accessed": "2026-12-17",
+      "supports": "I forbid: Washington vetoed 2 bills"
+    },
+    {
+      "title": "Vetoes, 1789 to Present",
+      "publisher": "United States Senate",
+      "url": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm",
+      "accessed": "2026-12-17",
+      "supports": "I forbid: Franklin Roosevelt vetoed 635 bills"
+    },
+    {
+      "title": "Vetoes, 1789 to Present",
+      "publisher": "United States Senate",
+      "url": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm",
+      "accessed": "2026-12-17",
+      "supports": "I forbid: 2,600 vetoes in all (1,066 pocket), 112 overridden; table has no as-of date, read December 2026"
+    },
+    {
+      "title": "The Constitution of the United States: A Transcription",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bargain: three fifths of all other Persons"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "The bargain: three-fifths of the 'other people' (the enslaved)"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "The bargain: a deal on continuing slave importation for 20 years"
+    },
+    {
+      "title": "The Constitution: Full Text (Transcript)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "accessed": "2026-12-17",
+      "supports": "The bargain: Congress barred from prohibiting the importation before 1808"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "The bargain: Samuel Hopkins, abolitionist minister"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "The bargain: Hopkins's question"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "The bargain: fit for the flames"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-27",
+      "supports": "Where are the rights?: Mason said it in August (August 31)"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Where are the rights?: Mason would sooner chop off his right hand"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Where are the rights?: Mason's concern about a bill of rights"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Where are the rights?: Henry's ridiculous ideal checks"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Where are the rights?: the anti-Federalists held the upper hand on this"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Where are the rights?: Madison steered amendments through the first Congress"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Cover and Where are the rights?: ten amendments ratified by December 15, 1791"
+    },
+    {
+      "title": "Constitution Q&A",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-q-and-a",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: 4,543 words, about half an hour to read"
+    },
+    {
+      "title": "Constitution Q&A",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution-q-and-a",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: the longest gap without an amendment, 61 years, 1804-1865"
+    },
+    {
+      "title": "13th Amendment to the U.S. Constitution: Abolition of Slavery (1865)",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: the Thirteenth Amendment abolished slavery"
+    },
+    {
+      "title": "The Constitution of the United States",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/constitution",
+      "accessed": "2026-12-17",
+      "supports": "Headline and Why it lasts: four pages on permanent display"
+    },
+    {
+      "title": "A More Perfect Union: The Creation of the U.S. Constitution",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/founding-docs/more-perfect-union",
+      "accessed": "2026-12-17",
+      "supports": "Headline: the Constitution as a parchment"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000049.jpg",
+    "render": "original",
+    "description": "Page 1 of the signed Constitution of the United States, 17 September 1787, opening “We the People”, from the National Archives scan.",
+    "creator": "Constitutional Convention (engrossed by Jacob Shallus); scan by the U.S. National Archives and Records Administration",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg",
+    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/1920px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg",
+    "license": "Public domain (1787 document; NARA scan)",
+    "credit": "U.S. National Archives and Records Administration, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Downloaded Wikimedia's 1920 px rendering of the 7258 × 8785 scan (the 59 MB original was not needed), then downscaled to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "e8bda4c7c19e9141ed5b6671981fbdcf4fa707d7fbcae7ad112a2a6bfd99902e",
+    "width": 1652,
+    "height": 2000,
+    "bytes": 1252065
+  },
+  "drawing": {
+    "file": "MD000049-drawing.svg",
+    "description": "Three circles in a triangle, each pair joined by arrows running both ways: three branches, each checking the others. Label: CHECKS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 5
+}

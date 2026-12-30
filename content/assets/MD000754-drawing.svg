@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 26v88M84 114h32M90 118h20"/>
+    <path d="M44 34h112"/>
+    <circle cx="100" cy="24" r="3" fill="currentColor"/>
+    <path d="M44 34L22 82M44 34L66 82M156 34l-22 48M156 34l22 48" stroke-width="1"/>
+    <path d="M18 82h52q-4 10-26 10T18 82zM130 82h52q-4 10-26 10T130 82z"/>
+    <path d="M33 65h22v17H33zM145 65h22v17h-22z"/>
+    <path d="M45 69h6v6h-6zM157 69h6v6h-6z"/>
+    <path d="M37 70h5M37 74h4M149 70h5M149 74h4" stroke-width="1"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO BOXES</text>
+</svg>

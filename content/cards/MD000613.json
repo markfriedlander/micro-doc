@@ -1,0 +1,271 @@
+{
+  "id": "MD000613",
+  "subject": {
+    "title": "ER (TV series)",
+    "canon_ref": "canon.txt:27"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1994",
+    "kind": "premiered",
+    "start": 1994,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Too technical, too chaotic, too fast to film.",
+  "turn": "On the shelf for nineteen years. What if those faults were the show?",
+  "body": "Michael Crichton wrote *ER* as a film script in 1974, from his time as a medical student in a hospital emergency room. Studios kept turning it down. NBC finally aired it in 1994, reworked by producer John Wells but still fast and full of jargon. It ran for 15 seasons.",
+  "story": [
+    {
+      "label": "Slow on purpose",
+      "text": "Crichton thought television had slowed down to save money. If people talked slowly, and a shot lingered on someone parking a car, an hour needed fewer script pages, and that was cheaper.\n\nHe wanted *ER* to run at the speed of real life or faster. TV scenes often ended on a meaningful look. His would cut away before it came."
+    },
+    {
+      "label": "The basement",
+      "text": "The pilot was shot in a closed Los Angeles hospital with an old emergency room in its basement: low ceilings and, Wells says, no room in the hallways for a camera dolly.\n\nSo director Rod Holcomb chose a Steadicam, a stabilized camera worn on the operator’s body, and shot it “like a documentary.” Cinematographer Thomas Del Ruth recalled single takes of nine minutes. The cramped building helped make the style.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000613-b2.svg",
+        "description": "A schematic floor plan: a corridor with small rooms on both sides, and one unbroken dotted line, the path of a moving camera, threading in and out of them. Labelled ONE TAKE."
+      }
+    },
+    {
+      "label": "The note",
+      "text": "NBC executives worried viewers would get lost. Don Ohlmeyer, the West Coast president, walked out of the screening, colleagues recall. He later said he loved the pilot, but there was “too much of all that medical mumbo jumbo.”\n\nWells and Crichton kept answering: “Trust the audience.” Turn the sound off, Wells argued, and you could follow a scene by how people react. The pilot drew 23.8 million viewers."
+    }
+  ],
+  "meaning": "Wells remembers the complaints about the pilot: the language, the speed, too many characters and storylines. “And all of that,” he said, “would become kind of the hallmark of what we were doing.”",
+  "closing": "Start with: the pilot, “24 Hours.” Try one trauma scene with the sound off.",
+  "related": [
+    {
+      "id": "MD000178",
+      "why": "NBC’s earlier hospital drama, set in Boston: the reason ER had to move its own story to Chicago."
+    },
+    {
+      "id": "MD000457",
+      "why": "An NBC drama from the decade before that also wanted its picture restless and its scenes crowded."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The note: the network’s worry; Wells and Crichton’s answer; sound off"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The note and closing: turning the sound off"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The note: following a scene by reactions"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The note: Ohlmeyer on the pilot"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The note: Ohlmeyer walked out, Warren Littlefield recalls"
+    },
+    {
+      "title": "How ER beat a bad early prognosis to become one of TV’s biggest hits",
+      "publisher": "Entertainment Weekly, via Yahoo",
+      "url": "https://www.yahoo.com/entertainment/em-er-em-beat-bad-140048323.html",
+      "accessed": "2026-12-27",
+      "supports": "The note: Ohlmeyer’s job"
+    },
+    {
+      "title": "How ER beat a bad early prognosis to become one of TV’s biggest hits",
+      "publisher": "Entertainment Weekly, via Yahoo",
+      "url": "https://www.yahoo.com/entertainment/em-er-em-beat-bad-140048323.html",
+      "accessed": "2026-12-27",
+      "supports": "The note: Ohlmeyer walked out, Kevin Reilly recalls"
+    },
+    {
+      "title": "How ER beat a bad early prognosis to become one of TV’s biggest hits",
+      "publisher": "Entertainment Weekly, via Yahoo",
+      "url": "https://www.yahoo.com/entertainment/em-er-em-beat-bad-140048323.html",
+      "accessed": "2026-12-27",
+      "supports": "The note: the pilot’s audience"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the complaints became the hallmark"
+    },
+    {
+      "title": "ER",
+      "publisher": "Michael Crichton (official site)",
+      "url": "https://michaelcrichton.com/?p=14533",
+      "accessed": "2026-12-27",
+      "supports": "Headline, turn and body: written in 1974; rejected as too technical, chaotic and fast; nineteen years"
+    },
+    {
+      "title": "ER",
+      "publisher": "Michael Crichton (official site)",
+      "url": "https://michaelcrichton.com/?p=14533",
+      "accessed": "2026-12-27",
+      "supports": "Body: studios kept turning it down"
+    },
+    {
+      "title": "ER",
+      "publisher": "Michael Crichton (official site)",
+      "url": "https://michaelcrichton.com/?p=14533",
+      "accessed": "2026-12-27",
+      "supports": "Body: from his time as a medical student"
+    },
+    {
+      "title": "ER",
+      "publisher": "Michael Crichton (official site)",
+      "url": "https://michaelcrichton.com/?p=14533",
+      "accessed": "2026-12-27",
+      "supports": "Body: 15 seasons"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "Body: Wells reworked the script; related: characters brought forward"
+    },
+    {
+      "title": "ER",
+      "publisher": "Michael Crichton (official site)",
+      "url": "https://michaelcrichton.com/?p=14533",
+      "accessed": "2026-12-27",
+      "supports": "Slow on purpose: why TV was slow"
+    },
+    {
+      "title": "ER",
+      "publisher": "Michael Crichton (official site)",
+      "url": "https://michaelcrichton.com/?p=14533",
+      "accessed": "2026-12-27",
+      "supports": "Slow on purpose: real speed or faster"
+    },
+    {
+      "title": "ER",
+      "publisher": "Michael Crichton (official site)",
+      "url": "https://michaelcrichton.com/?p=14533",
+      "accessed": "2026-12-27",
+      "supports": "Slow on purpose: no meaningful look"
+    },
+    {
+      "title": "‘ER’ Was Prestige TV Before the Term Even Existed",
+      "publisher": "The Ringer",
+      "url": "https://www.theringer.com/2019/09/19/tv/er-how-it-was-made-20th-anniversary",
+      "accessed": "2026-12-27",
+      "supports": "The basement: where the pilot was shot"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The basement: a closed hospital’s basement E.R., low ceilings"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The basement: no room for a dolly; Steadicam; like a documentary"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The basement: the circumstances helped the style"
+    },
+    {
+      "title": "ER at 30: The Oral History of Making the Pilot",
+      "publisher": "Television Academy",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+      "accessed": "2026-12-27",
+      "supports": "The basement: nine-minute takes, in and out of rooms (also the drawing)"
+    },
+    {
+      "title": "Garrett Brown, Steadicam Camera Stabilizer",
+      "publisher": "National Inventors Hall of Fame",
+      "url": "https://invent.org/inductees/garrett-w-brown",
+      "accessed": "2026-12-27",
+      "supports": "The basement: what a Steadicam is"
+    },
+    {
+      "title": "‘ER’ Was Prestige TV Before the Term Even Existed",
+      "publisher": "The Ringer",
+      "url": "https://www.theringer.com/2019/09/19/tv/er-how-it-was-made-20th-anniversary",
+      "accessed": "2026-12-27",
+      "supports": "Related (St. Elsewhere): the move from Boston to Chicago"
+    }
+  ],
+  "experience": [
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=zdY_LS__eq0",
+      "label": "Watch the very first scene"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "ER at 30: the oral history of making the pilot (Television Academy; discusses the pilot’s plot)",
+      "url": "https://www.televisionacademy.com/features/news/online-originals/er-oral-history"
+    },
+    {
+      "kind": "read",
+      "title": "Crichton on ER, in his own words (official site)",
+      "url": "https://michaelcrichton.com/?p=14533"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000613.jpg",
+    "render": "original",
+    "description": "The emergency entrance on the ER set at Warner Bros. in Burbank, California, in 2007: a red EMERGENCY sign over double doors, and AMBULANCE ONLY painted on the ground.",
+    "creator": "Alan Light",
+    "source_page": "https://commons.wikimedia.org/wiki/File:E.R.set.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/E.R.set.JPG",
+    "license": "CC BY 2.0",
+    "credit": "Alan Light, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 2048 × 1536 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required if redistributed.",
+    "sha256": "c8d3a4211e6d00fc9ee272d99adc0affbca9ecd022ee684d8f5f91d7d190ec29",
+    "bytes": 626621,
+    "width": 2000,
+    "height": 1500
+  },
+  "drawing": {
+    "file": "MD000613-drawing.svg",
+    "description": "A film script lying on a flat line that runs on, then breaks into a fast heartbeat. Labelled 19 YEARS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

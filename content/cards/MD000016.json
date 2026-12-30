@@ -1,0 +1,202 @@
+{
+  "id": "MD000016",
+  "subject": {
+    "title": "Gutenberg’s printing press",
+    "canon_ref": "canon.txt:992 Gutenberg Invents Printing Press (1440s)"
+  },
+  "kind": "moment",
+  "category": "Technology",
+  "date": {
+    "display": "c. 1450",
+    "kind": "era",
+    "start": 1430,
+    "end": 1455,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Letters that could move again",
+  "turn": "He once sent word: take it apart, so no one can see what it is.",
+  "body": "Johannes Gutenberg’s printing system brought together movable metal type, printing ink and a press that pressed paper evenly against the inked type. A printer could reuse the same arrangement for many copies. Afterwards the individual letters could be rearranged for a different page, making books easier to multiply.",
+  "story": [
+    {
+      "label": "The errand",
+      "text": "Strasbourg, Christmas 1438. Gutenberg has been teaching his partners a new technique, in secret. Now one of them, Andreas Dritzehn, is dead.\n\nGutenberg’s servant takes a message to the dead man’s brother. There are four pieces lying in a press. Take them out and separate them, “so that no one will be able to see what it is.”\n\nThe brother looks. The pieces are gone."
+    },
+    {
+      "label": "What was it?",
+      "text": "We know this because the brothers sued. None of the witnesses explained the thing.\n\nTheodore De Vinne, writing in 1876, guessed a mould for casting letters. Joined, any mechanic would know it; apart, “its purpose would be a riddle.” A Library of Congress account sees metal type, in a printing press. The Gutenberg Society says we can’t be sure: in Strasbourg he was probably still experimenting."
+    }
+  ],
+  "closing": "Picture a page being taken apart, letter by letter.",
+  "related": [
+    {
+      "id": "MD000237",
+      "why": "How words spread: the press and the founding documents"
+    },
+    {
+      "id": "MD000151",
+      "why": "From clay accounts to printed books"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Strasbourg witnesses, in De Vinne’s The Invention of Printing (1876)",
+      "url": "https://www.gutenberg.org/ebooks/51034"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Man Behind the Bible: Johannes Gutenberg’s Life of Adventure and Art",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/",
+      "accessed": "2026-12-27",
+      "supports": "The errand; What was it?: the order to dismantle and hide, and the reading of the objects as type"
+    },
+    {
+      "title": "The Man Behind the Bible: Johannes Gutenberg’s Life of Adventure and Art",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/",
+      "accessed": "2026-12-27",
+      "supports": "The errand: teaching the partners new techniques"
+    },
+    {
+      "title": "The Man Behind the Bible: Johannes Gutenberg’s Life of Adventure and Art",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/",
+      "accessed": "2026-12-27",
+      "supports": "The errand: secrecy"
+    },
+    {
+      "title": "The Man Behind the Bible: Johannes Gutenberg’s Life of Adventure and Art",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/",
+      "accessed": "2026-12-27",
+      "supports": "The errand: Dritzehn’s death at Christmas 1438"
+    },
+    {
+      "title": "The Invention of Printing (1876), by Theodore Low De Vinne",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51034.txt.utf-8",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The errand: the message"
+    },
+    {
+      "title": "The Invention of Printing (1876), by Theodore Low De Vinne",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51034.txt.utf-8",
+      "accessed": "2026-12-27",
+      "supports": "The errand: carried by Gutenberg’s servant"
+    },
+    {
+      "title": "The Invention of Printing (1876), by Theodore Low De Vinne",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51034.txt.utf-8",
+      "accessed": "2026-12-27",
+      "supports": "The errand: the brother looks, the pieces are gone"
+    },
+    {
+      "title": "The Invention of Printing (1876), by Theodore Low De Vinne",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51034.txt.utf-8",
+      "accessed": "2026-12-27",
+      "supports": "What was it?: no witness explained it"
+    },
+    {
+      "title": "The Invention of Printing (1876), by Theodore Low De Vinne",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51034.txt.utf-8",
+      "accessed": "2026-12-27",
+      "supports": "What was it?: De Vinne’s guess, a type-mould"
+    },
+    {
+      "title": "The Invention of Printing (1876), by Theodore Low De Vinne",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51034.txt.utf-8",
+      "accessed": "2026-12-27",
+      "supports": "What was it?: a riddle in pieces"
+    },
+    {
+      "title": "Gutenberg in Strasbourg",
+      "publisher": "Gutenberg-Gesellschaft (International Gutenberg Society in Mainz)",
+      "url": "https://www.gutenberg-gesellschaft.de/en/johannes-gutenberg/gutenberg-in-strasbourg/",
+      "accessed": "2026-12-27",
+      "supports": "What was it?: the brothers sued, and the testimony survives"
+    },
+    {
+      "title": "Gutenberg in Strasbourg",
+      "publisher": "Gutenberg-Gesellschaft (International Gutenberg Society in Mainz)",
+      "url": "https://www.gutenberg-gesellschaft.de/en/johannes-gutenberg/gutenberg-in-strasbourg/",
+      "accessed": "2026-12-27",
+      "supports": "What was it?: it can’t be settled"
+    },
+    {
+      "title": "Gutenberg in Strasbourg",
+      "publisher": "Gutenberg-Gesellschaft (International Gutenberg Society in Mainz)",
+      "url": "https://www.gutenberg-gesellschaft.de/en/johannes-gutenberg/gutenberg-in-strasbourg/",
+      "accessed": "2026-12-27",
+      "supports": "What was it?: probably still experimenting"
+    },
+    {
+      "title": "Gutenberg’s invention",
+      "publisher": "Gutenberg-Gesellschaft (International Gutenberg Society in Mainz)",
+      "url": "https://www.gutenberg-gesellschaft.de/en/johannes-gutenberg/gutenbergs-invention/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover and closing: letters taken apart and set again"
+    },
+    {
+      "title": "How did the printing press work?",
+      "publisher": "gutenberg-mainz.de (independent site)",
+      "url": "https://www.gutenberg-mainz.de/en/gutenberg-printing/printing-press/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: separate type, ink and a press work together"
+    },
+    {
+      "title": "The Gutenberg Bible",
+      "publisher": "Harry Ransom Center, The University of Texas at Austin",
+      "url": "https://www.hrc.utexas.edu/gutenberg-bible/",
+      "accessed": "2026-12-27",
+      "supports": "Date: work possibly from the 1430s (Bible in the mid-1450s)"
+    },
+    {
+      "title": "The Gutenberg Bible",
+      "publisher": "Harry Ransom Center, The University of Texas at Austin",
+      "url": "https://www.hrc.utexas.edu/gutenberg-bible/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: many copies, books easier to multiply"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000016.jpg",
+    "render": "original",
+    "description": "Gutenberg Bible, Lenox copy at the New York Public Library",
+    "creator": "NYC Wanderer (Kevin Eng)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg",
+    "license": "CC BY-SA 2.0",
+    "credit": "NYC Wanderer (Kevin Eng) — Gutenberg Bible, Lenox copy at the New York Public Library",
+    "sha256": "f34e00303ddd93281d6b500c18a0be5e83156150c2aaf6dcbfeda1eb16c8fb2f",
+    "accessed": "2026-11-30",
+    "modifications": "Not recorded by writer (batch-0001); compare file with file_url if needed",
+    "restrictions": "Attribution required if redistributed; share-alike",
+    "bytes": 423286,
+    "width": 1920,
+    "height": 1200
+  },
+  "drawing": {
+    "file": "MD000016-drawing.svg",
+    "description": "A line of metal type in a composing stick with three sorts lifted out of their dashed gaps, floating free to be set again."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

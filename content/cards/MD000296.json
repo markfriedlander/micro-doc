@@ -1,0 +1,174 @@
+{
+  "id": "MD000296",
+  "subject": {
+    "title": "Saturn V",
+    "canon_ref": "commissioned:apollo-11-constellation:2026-12-03"
+  },
+  "kind": "work",
+  "category": "Technology",
+  "date": {
+    "display": "1967",
+    "kind": "event",
+    "start": 1967,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The Saturn V grew smaller as it climbed",
+  "turn": "Its last engine lit twice.",
+  "body": "The Saturn V sent Apollo crews toward the Moon in three stages. The first two did their work and fell away. The third carried the spacecraft into Earth orbit, shut down, then lit its single engine again to send Apollo on toward the Moon.",
+  "story": [
+    {
+      "label": "All stacked",
+      "text": "Before the first flight, on November 9, 1967, the Saturn V for Apollo 4 stands 363 feet tall. Five engines at the bottom have to lift the entire stack. Once they have done that job, their stage falls away. Everything above it goes on without it."
+    },
+    {
+      "label": "Almost in orbit",
+      "text": "The second stage takes over with five engines of its own. It carries the spacecraft almost into orbit, then separates too. Both of these stages fall into the ocean. If you could follow the rocket from the ground to space, you would see it drop a stage twice."
+    },
+    {
+      "label": "An engine twice",
+      "text": "The top stage has one engine. Its first burn gets the spacecraft into Earth orbit. Then the engine shuts down with fuel left in the tanks. The stage stays attached and fires a second time for the trip toward the Moon. For [Apollo 11](MD000018), the pause in orbit was part of the way there. It carried Apollo along, so the spacecraft was still attached for the second burn."
+    }
+  ],
+  "meaning": "One way to read the Saturn V’s shape is as a schedule. Each section carries the engines for a particular part of the flight. The last engine has two appointments.",
+  "closing": "Why did the last stage have to stay attached after its first burn?",
+  "related": [
+    {
+      "id": "MD000018",
+      "why": "The mission that joined these stories."
+    },
+    {
+      "id": "MD000292",
+      "why": "The craft that flew between lunar orbit and the surface."
+    },
+    {
+      "id": "MD000293",
+      "why": "The commander who made the first step."
+    },
+    {
+      "id": "MD000294",
+      "why": "The lunar module pilot and his work outside a spacecraft."
+    },
+    {
+      "id": "MD000295",
+      "why": "The pilot and capsule that stayed in lunar orbit."
+    },
+    {
+      "id": "MD000297",
+      "why": "The landing site and the traces left there."
+    },
+    {
+      "id": "MD000298",
+      "why": "The computer that guided Apollo through flight."
+    },
+    {
+      "id": "MD000299",
+      "why": "The rivalry that gave the Moon landing a deadline."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Looking Closer at the Saturn V",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/looking-closer-saturn-v",
+      "accessed": "2026-12-03",
+      "supports": "Cover and All stacked: three stages and first-stage engine count"
+    },
+    {
+      "title": "Looking Closer at the Saturn V",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/looking-closer-saturn-v",
+      "accessed": "2026-12-03",
+      "supports": "All stacked: first stage engines"
+    },
+    {
+      "title": "What Was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+      "accessed": "2026-12-03",
+      "supports": "All stacked: liftoff demand"
+    },
+    {
+      "title": "Apollo 4 was First-Ever Launch from NASA’s Kennedy Space Center",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/apollo-4-was-first-ever-launch-from-nasas-kennedy-space-center/",
+      "accessed": "2026-12-03",
+      "supports": "All stacked and date: first Saturn V test, Apollo 4, and height"
+    },
+    {
+      "title": "Looking Closer at the Saturn V",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/looking-closer-saturn-v",
+      "accessed": "2026-12-03",
+      "supports": "Almost in orbit: second stage engine count"
+    },
+    {
+      "title": "What Was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+      "accessed": "2026-12-03",
+      "supports": "Almost in orbit: second-stage contribution"
+    },
+    {
+      "title": "What Was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+      "accessed": "2026-12-03",
+      "supports": "Almost in orbit: discards fell into the ocean"
+    },
+    {
+      "title": "Looking Closer at the Saturn V",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/looking-closer-saturn-v",
+      "accessed": "2026-12-03",
+      "supports": "An engine twice: one engine and first burn into orbit"
+    },
+    {
+      "title": "Looking Closer at the Saturn V",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/looking-closer-saturn-v",
+      "accessed": "2026-12-03",
+      "supports": "An engine twice: coast with fuel, followed by restart"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000296.jpg",
+    "render": "original",
+    "description": "The first Saturn V standing on the pad the evening before its Apollo 4 test flight.",
+    "creator": "NASA",
+    "source_page": "https://www.nasa.gov/history/apollo-4-was-first-ever-launch-from-nasas-kennedy-space-center/",
+    "file_url": "https://www.nasa.gov/wp-content/uploads/2017/11/2-ap4-s67-50531b.jpg",
+    "license": "Public domain (NASA photograph)",
+    "credit": "NASA",
+    "accessed": "2026-12-03",
+    "modifications": "Unmodified source file (1721×1810).",
+    "restrictions": null,
+    "sha256": "6641d5220883be14508b825def6a50f4dfa2f11eca351703ab8b08764f0a0c88",
+    "bytes": 1712914,
+    "width": 1721,
+    "height": 1810
+  },
+  "producer": {
+    "vendor": "openai",
+    "agent": "codex-cli",
+    "model": "GPT-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000296-drawing.svg",
+    "description": "An exploded Saturn V with three stacked stages, followed by a short orbital arc at the top."
+  },
+  "constellations": [
+    {
+      "id": "apollo-11",
+      "name": "Apollo 11"
+    }
+  ],
+  "revision": 3
+}

@@ -1,0 +1,286 @@
+{
+  "id": "MD000770",
+  "subject": {
+    "title": "Wilhelm Röntgen – X-Rays",
+    "canon_ref": "canon.txt:199"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1895",
+    "kind": "discovered",
+    "start": 1895,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "X-rays got their name because nobody knew what they were.",
+  "turn": "So Röntgen put a book in the way. And a hand.",
+  "body": "In November 1895 the physicist Wilhelm Röntgen saw a coated sheet light up in his lab, though no light he knew of could have reached it. Asked what he thought, he said: “I did not think; I investigated.” Within two months he had pictured the bones in his wife’s hand.",
+  "story": [
+    {
+      "label": "The glow",
+      "text": "Würzburg, 8 November 1895. Röntgen is passing electricity through a glass tube with almost no gas left in it. The tube is wrapped in black cardboard.\n\nYet nearby, paper coated with a barium compound is glowing. The shield, he later told *McClure’s Magazine*, would stop any light known, “even that of the electric arc.” So something else was coming from the tube."
+    },
+    {
+      "label": "In the way",
+      "text": "He ate and slept in the lab for weeks, putting things between the tube and the screen. A book of a thousand pages: it still glowed. Two packs of cards: the same. A thin sheet of lead stopped nearly everything.\n\nAnd a hand. “The shadow shows the bones darkly,” he wrote, the flesh only a faint outline. On a photographic plate he caught his wife Anna Bertha’s, ring and all."
+    },
+    {
+      "label": "X",
+      "text": "X is the mathematician’s sign for an unknown. A reporter pressed him.\n\n“Is it light?” “No.” “Is it electricity?” “Not in any known form.” “What is it?” “I don’t know.”\n\nDoctors didn’t wait. Within weeks they were using the rays, which he refused to patent, to find broken bones and bullets. Later, Max von Laue and his pupils showed they’re of the same nature as light, but higher in frequency."
+    },
+    {
+      "label": "Two coins",
+      "text": "In Philadelphia, the news reminded physicist Arthur Goodspeed of something. In February 1890 he’d shown a photographer friend some tubes of the same kind. Two coins lay on a photographic plate nearby. Developed, it showed two discs neither man could explain.\n\nIt may well have been the world’s first X-ray picture. They set it aside. In 1896 Goodspeed wrote that they wished “to claim no credit for the interesting accident.”"
+    }
+  ],
+  "closing": "What have you noticed lately that you couldn’t explain?",
+  "related": [
+    {
+      "id": "MD000648",
+      "why": "Another invisible ray, found with a thermometer in the dark."
+    },
+    {
+      "id": "MD000696",
+      "why": "The theory of light as waves of electricity and magnetism."
+    },
+    {
+      "id": "MD000227",
+      "why": "A later way to see inside the body, using magnets."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "“The New Marvel in Photography”: a reporter visits Röntgen’s lab, 1896",
+      "url": "https://www.gutenberg.org/cache/epub/14663/pg14663-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "Röntgen’s own paper, in English",
+      "url": "https://web.lemoyne.edu/GIUNTA/Roentgen.html"
+    },
+    {
+      "kind": "read",
+      "title": "Goodspeed’s accidental X-ray, and the plates found in a closet",
+      "url": "https://penntoday.upenn.edu/news/x-ray-plates-1896-give-snapshot-penns-place-history"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The New Marvel in Photography, by H.J.W. Dam (McClure’s Magazine, April 1896)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14663/pg14663-images.html",
+      "accessed": "2026-12-28",
+      "supports": "Body, The glow: the date"
+    },
+    {
+      "title": "The New Marvel in Photography, by H.J.W. Dam (McClure’s Magazine, April 1896)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14663/pg14663-images.html",
+      "accessed": "2026-12-28",
+      "supports": "Body, The glow: no known light could reach the sheet"
+    },
+    {
+      "title": "The New Marvel in Photography, by H.J.W. Dam (McClure’s Magazine, April 1896)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14663/pg14663-images.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: I did not think; I investigated"
+    },
+    {
+      "title": "The New Marvel in Photography, by H.J.W. Dam (McClure’s Magazine, April 1896)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14663/pg14663-images.html",
+      "accessed": "2026-12-28",
+      "supports": "X: the reporter’s questions"
+    },
+    {
+      "title": "The New Marvel in Photography, by H.J.W. Dam (McClure’s Magazine, April 1896)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14663/pg14663-images.html",
+      "accessed": "2026-12-28",
+      "supports": "The glow, Two coins: Röntgen’s tube was a Crookes tube, shielded in black cardboard"
+    },
+    {
+      "title": "Wilhelm Conrad Röntgen: Biographical",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/",
+      "accessed": "2026-12-28",
+      "supports": "The glow: gas at very low pressure; year"
+    },
+    {
+      "title": "Wilhelm Conrad Röntgen: Biographical",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/",
+      "accessed": "2026-12-28",
+      "supports": "The glow: evening of 8 November, the coated paper"
+    },
+    {
+      "title": "Perspectives: A helping hand from the media",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/perspectives/?print=1",
+      "accessed": "2026-12-28",
+      "supports": "The glow: Würzburg"
+    },
+    {
+      "title": "Speed read: An illuminating accident",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/",
+      "accessed": "2026-12-28",
+      "supports": "In the way: weeks in the lab"
+    },
+    {
+      "title": "On a New Kind of Rays, by W.C. Röntgen (translated by Arthur Stanton, Nature, 1896)",
+      "publisher": "Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/GIUNTA/Roentgen.html",
+      "accessed": "2026-12-28",
+      "supports": "In the way: the book and the cards"
+    },
+    {
+      "title": "On a New Kind of Rays, by W.C. Röntgen (translated by Arthur Stanton, Nature, 1896)",
+      "publisher": "Le Moyne College (Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/GIUNTA/Roentgen.html",
+      "accessed": "2026-12-28",
+      "supports": "In the way: lead"
+    },
+    {
+      "title": "On a New Kind of Rays, by W.C. Röntgen (translated by Arthur Stanton, Nature, 1896)",
+      "publisher": "Nature, 23 January 1896 (scan, Internet Archive)",
+      "url": "https://archive.org/stream/sim_nature-uk_1896-01-23_53_1369/sim_nature-uk_1896-01-23_53_1369_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "In the way: the hand"
+    },
+    {
+      "title": "Wilhelm Conrad Röntgen: Biographical",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/",
+      "accessed": "2026-12-28",
+      "supports": "Body, In the way: his wife’s hand on a plate"
+    },
+    {
+      "title": "Perspectives: A helping hand from the media",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/perspectives/?print=1",
+      "accessed": "2026-12-28",
+      "supports": "Body: within two months, the photographs were in the post on New Year’s Day 1896"
+    },
+    {
+      "title": "Speed read: An illuminating accident",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/",
+      "accessed": "2026-12-28",
+      "supports": "In the way: Anna Bertha"
+    },
+    {
+      "title": "Speed read: An illuminating accident",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/",
+      "accessed": "2026-12-28",
+      "supports": "Headline, X: why the name"
+    },
+    {
+      "title": "Speed read: An illuminating accident",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/",
+      "accessed": "2026-12-28",
+      "supports": "X: doctors within weeks"
+    },
+    {
+      "title": "Speed read: An illuminating accident",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/",
+      "accessed": "2026-12-28",
+      "supports": "X: no patent"
+    },
+    {
+      "title": "Wilhelm Conrad Röntgen: Biographical",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/",
+      "accessed": "2026-12-28",
+      "supports": "X: von Laue"
+    },
+    {
+      "title": "X-ray plates from 1896 give a snapshot of Penn’s place in history",
+      "publisher": "Penn Today, University of Pennsylvania",
+      "url": "https://penntoday.upenn.edu/news/x-ray-plates-1896-give-snapshot-penns-place-history",
+      "accessed": "2026-12-28",
+      "supports": "Two coins: he remembered"
+    },
+    {
+      "title": "X-ray plates from 1896 give a snapshot of Penn’s place in history",
+      "publisher": "Penn Today, University of Pennsylvania",
+      "url": "https://penntoday.upenn.edu/news/x-ray-plates-1896-give-snapshot-penns-place-history",
+      "accessed": "2026-12-28",
+      "supports": "Two coins: the tubes and the coins"
+    },
+    {
+      "title": "X-ray plates from 1896 give a snapshot of Penn’s place in history",
+      "publisher": "Penn Today, University of Pennsylvania",
+      "url": "https://penntoday.upenn.edu/news/x-ray-plates-1896-give-snapshot-penns-place-history",
+      "accessed": "2026-12-28",
+      "supports": "Two coins: discs nobody could explain"
+    },
+    {
+      "title": "X-ray plates from 1896 give a snapshot of Penn’s place in history",
+      "publisher": "Penn Today, University of Pennsylvania",
+      "url": "https://penntoday.upenn.edu/news/x-ray-plates-1896-give-snapshot-penns-place-history",
+      "accessed": "2026-12-28",
+      "supports": "Two coins: may well have been the first; accident"
+    },
+    {
+      "title": "X-ray plates from 1896 give a snapshot of Penn’s place in history",
+      "publisher": "Penn Today, University of Pennsylvania",
+      "url": "https://penntoday.upenn.edu/news/x-ray-plates-1896-give-snapshot-penns-place-history",
+      "accessed": "2026-12-28",
+      "supports": "Two coins: date, and claiming no credit"
+    },
+    {
+      "title": "A Penn physicist accidentally created X-rays over 130 years ago",
+      "publisher": "WHYY",
+      "url": "https://whyy.org/articles/upenn-physicist-x-rays-pennsylvania-donation/",
+      "accessed": "2026-12-28",
+      "supports": "Two coins: Goodspeed showed Jennings Crookes tubes"
+    },
+    {
+      "title": "A Penn physicist accidentally created X-rays over 130 years ago",
+      "publisher": "WHYY",
+      "url": "https://whyy.org/articles/upenn-physicist-x-rays-pennsylvania-donation/",
+      "accessed": "2026-12-28",
+      "supports": "Two coins: neither could explain it; set aside"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000770.jpg",
+    "render": "original",
+    "description": "“Hand mit Ringen,” hand with rings: Röntgen’s X-ray print of his wife Anna Bertha’s left hand, December 1895. Brown finger bones on a pale ground, with a large dark blot where a ring sits. The mount carries the stamp of Würzburg University’s physics institute.",
+    "creator": "Wilhelm Conrad Röntgen",
+    "source_page": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+    "license": "Public domain",
+    "credit": "Wilhelm Conrad Röntgen, 1895; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 3391 × 4876 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "ea27ec27f1836af5fa92fdc0700a451caaf9626a904424a231b787568f098618",
+    "width": 1391,
+    "height": 2000,
+    "bytes": 861647
+  },
+  "drawing": {
+    "file": "MD000770-drawing.svg",
+    "description": "A closed box sends out dotted rays. Two pass straight through a thick book and light up a screen beyond it; a third stops at a small solid block of lead. Label: X. Schematic."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

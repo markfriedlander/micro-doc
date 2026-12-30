@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 20H70V58M70 100V112H18V20"/>
+    <path d="M26 30H50M26 38H58M26 46H46" stroke-width="1"/>
+    <path d="M26 65H149M26 73H157" stroke-width="0.800"/>
+    <path d="M26 81H165" stroke-width="1.200"/>
+    <path d="M26 90H74C84 83 92 83 101 90S118 97 127 90 137 85 142 90H173" stroke-width="2.200"/>
+    <path d="M74 90C84 97 92 97 101 90S118 83 127 90 137 95 142 90" stroke-width="0.800"/>
+    <path d="M70 58H142C150 58 152 52 162 52C177 52 187 61 187 77C187 94 177 105 162 105C152 105 150 100 142 100H70"/>
+    <path d="M142 58V100"/>
+    <path d="M88 58V79M106 58V79M124 58V79" stroke-width="1"/>
+    <circle cx="149" cy="65" r="2" fill="currentColor"/><circle cx="157" cy="73" r="2" fill="currentColor"/><circle cx="165" cy="81" r="2" fill="currentColor"/><circle cx="173" cy="90" r="2" fill="currentColor"/>
+    <path d="M151 54V46M147.500 43h7v3h-7zM162 52V46M158.500 43h7v3h-7zM173 54.500V46M169.500 43h7v3h-7zM184 65V46M180.500 43h7v3h-7z" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE BIG E</text>
+</svg>

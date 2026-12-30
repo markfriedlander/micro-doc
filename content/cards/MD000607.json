@@ -1,0 +1,344 @@
+{
+  "id": "MD000607",
+  "subject": {
+    "title": "Church of the Holy Sepulchre",
+    "canon_ref": "canon.txt:913"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "c. 336",
+    "kind": "built",
+    "start": 336,
+    "end": null,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A ladder has stood above the church door since the 1700s.",
+  "turn": "Six churches share the building. How do they keep the peace?",
+  "body": "In Jerusalem’s Old City, the Church of the Holy Sepulchre stands where most Christians believe Jesus was crucified, buried and raised. Six churches share it under Ottoman decrees, the Status Quo. In the common areas, nothing changes without consent. The ladder has become its emblem.",
+  "story": [
+    {
+      "label": "The spot",
+      "text": "Constantine, Rome’s first Christian emperor, had a temple here torn down to reach what was believed to be Jesus’ tomb. His church was dedicated about 336. It has been burned, demolished and rebuilt since.\n\nIs it the true place? That is debated. Britannica says it could be, and that no rival site has any real evidence behind it. Belief is reason enough for each church to want a foothold."
+    },
+    {
+      "label": "The freeze",
+      "text": "In the early 1850s France pressed the Ottoman sultan on behalf of the Catholics, and Russia on behalf of the Orthodox. He froze everything as it had stood in 1757: who holds what, and who prays when.\n\nThe freeze still holds. When the rest of the city moves its clocks for daylight saving time, the church does not."
+    },
+    {
+      "label": "The ladder",
+      "text": "It is a short wooden ladder on a ledge, under a window. An engraving shows it there in 1728. Why it is there, nobody now knows.\n\nA Franciscan friar says it is the Armenians’; others find even that unclear. In 1997 someone hid it. It was found and put back.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000607-b3.jpg",
+        "description": "Detail of the cover photograph: onlookers crowd the ledge above the church doors, and behind them a ladder leans up to the right-hand window.",
+        "creator": "Luigi Fiorillo, 1880s",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fiorillo,_L._Church_of_the_Holy_Sepulchre_(Jerusalem)_1880s.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Fiorillo%2C_L._Church_of_the_Holy_Sepulchre_%28Jerusalem%29_1880s.jpg",
+        "license": "Public domain",
+        "credit": "Luigi Fiorillo, 1880s. Library of Congress, Prints and Photographs Division (cph.3c11694), via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "cropped from the full-size original (1100 x 900 px); no enlargement or retouching",
+        "restrictions": null,
+        "sha256": "133e99765065744d434c2c7eaf17dbba2a93e5bc4c4b10c979ea09b82fee8026",
+        "width": 1100,
+        "height": 900,
+        "bytes": 232364
+      }
+    },
+    {
+      "label": "The key",
+      "text": "The key is in Muslim hands. Britannica says it has been since the Ayyubid period (1187–1229), to prevent conflict among the clergy.\n\nTwo Palestinian families share the task. A Joudeh keeps the key; a Nuseibeh opens the door. They differ over history too. The Joudehs say they have held the key since 1187. Wajee Nuseibeh says another family joined his in 1612."
+    },
+    {
+      "label": "The tomb",
+      "text": "In 1947 the British braced the shrine around the tomb with iron girders. Disputes among the churches, and lack of money, long delayed repairs.\n\nIn 2015 Israeli authorities briefly closed it over safety. In March 2016 the Greek Orthodox, Armenians and Franciscans signed an agreement to restore it. That October the tomb was opened, for the first time in centuries. By the next spring the girders were gone."
+    }
+  ],
+  "meaning": "A Franciscan friar compares the Status Quo to a cease-fire. It doesn’t settle who is right; it lets people who disagree go on praying in one building. So the ladder can be read two ways: as a sign of division, or of a promise kept.",
+  "closing": "Why might it be easier to agree to change nothing than to agree on who is right?",
+  "related": [
+    {
+      "id": "MD000312",
+      "why": "The death that this church remembers, and what historians can say about it."
+    },
+    {
+      "id": "MD000551",
+      "why": "Another long argument among Christians, this one over the words of a creed."
+    },
+    {
+      "id": "MD000125",
+      "why": "Another ancient church to look up in, this time at the light."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Responsibility for the Safety of the Fabric [of the Basilica]: British Construction in the Church of the Holy Sepulchre and the Status Quo Policy, 1927–1948",
+      "publisher": "Nexus Magazine, University of Haifa",
+      "url": "https://nexus.haifa.ac.il/?p=557",
+      "accessed": "2026-12-27",
+      "supports": "Body: what most Christians believe about the site"
+    },
+    {
+      "title": "The Responsibility for the Safety of the Fabric [of the Basilica]: British Construction in the Church of the Holy Sepulchre and the Status Quo Policy, 1927–1948",
+      "publisher": "Nexus Magazine, University of Haifa",
+      "url": "https://nexus.haifa.ac.il/?p=557",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the ladder has been there since about 1728"
+    },
+    {
+      "title": "The Responsibility for the Safety of the Fabric [of the Basilica]: British Construction in the Church of the Holy Sepulchre and the Status Quo Policy, 1927–1948",
+      "publisher": "Nexus Magazine, University of Haifa",
+      "url": "https://nexus.haifa.ac.il/?p=557",
+      "accessed": "2026-12-27",
+      "supports": "Turn and body: six churches"
+    },
+    {
+      "title": "The Responsibility for the Safety of the Fabric [of the Basilica]: British Construction in the Church of the Holy Sepulchre and the Status Quo Policy, 1927–1948",
+      "publisher": "Nexus Magazine, University of Haifa",
+      "url": "https://nexus.haifa.ac.il/?p=557",
+      "accessed": "2026-12-27",
+      "supports": "The freeze: France and Russia press the sultan"
+    },
+    {
+      "title": "The Responsibility for the Safety of the Fabric [of the Basilica]: British Construction in the Church of the Holy Sepulchre and the Status Quo Policy, 1927–1948",
+      "publisher": "Nexus Magazine, University of Haifa",
+      "url": "https://nexus.haifa.ac.il/?p=557",
+      "accessed": "2026-12-27",
+      "supports": "The freeze: frozen as in 1757, by decrees of 1852 and 1853"
+    },
+    {
+      "title": "The Responsibility for the Safety of the Fabric [of the Basilica]: British Construction in the Church of the Holy Sepulchre and the Status Quo Policy, 1927–1948",
+      "publisher": "Nexus Magazine, University of Haifa",
+      "url": "https://nexus.haifa.ac.il/?p=557",
+      "accessed": "2026-12-27",
+      "supports": "Body and meaning: the ladder as emblem and as sign of division"
+    },
+    {
+      "title": "Exclusive: Christ’s Burial Place Exposed for First Time in Centuries",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/jesus-tomb-opened-church-holy-sepulchre",
+      "accessed": "2026-12-27",
+      "supports": "Body: common areas need consent"
+    },
+    {
+      "title": "Church of the Holy Sepulchre",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Holy-Sepulchre",
+      "accessed": "2026-12-27",
+      "supports": "Body: in the Old City; The spot"
+    },
+    {
+      "title": "Church of the Holy Sepulchre",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Holy-Sepulchre",
+      "accessed": "2026-12-27",
+      "supports": "The spot: dedicated about 336, burned, destroyed, restored"
+    },
+    {
+      "title": "Church of the Holy Sepulchre",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Holy-Sepulchre",
+      "accessed": "2026-12-27",
+      "supports": "The spot: the location is debated"
+    },
+    {
+      "title": "Church of the Holy Sepulchre",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Holy-Sepulchre",
+      "accessed": "2026-12-27",
+      "supports": "The spot: it could be the place; no rival has real evidence"
+    },
+    {
+      "title": "The Responsibility for the Safety of the Fabric [of the Basilica]: British Construction in the Church of the Holy Sepulchre and the Status Quo Policy, 1927–1948",
+      "publisher": "Nexus Magazine, University of Haifa",
+      "url": "https://nexus.haifa.ac.il/?p=557",
+      "accessed": "2026-12-27",
+      "supports": "The spot: the belief makes each church want a foothold"
+    },
+    {
+      "title": "Object of Intrigue: the Ladder at the Center of a Centuries-Old Religious Tussle",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/object-of-intrigue-the-ladder-at-the-center-of-a-centuriesold-religious-tussle",
+      "accessed": "2026-12-27",
+      "supports": "The freeze: possession and worship both fixed"
+    },
+    {
+      "title": "Church of the Holy Sepulchre",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Holy-Sepulchre",
+      "accessed": "2026-12-27",
+      "supports": "The key: with a Muslim family since the Ayyubid period, to prevent conflict"
+    },
+    {
+      "title": "Exclusive: Tomb of Christ at Risk of ‘Catastrophic’ Collapse",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/jesus-christ-tomb-jerusalem-restored-collapse-tunnels",
+      "accessed": "2026-12-27",
+      "supports": "The spot: Constantine had a Roman temple torn down"
+    },
+    {
+      "title": "Exclusive: Tomb of Christ at Risk of ‘Catastrophic’ Collapse",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/jesus-christ-tomb-jerusalem-restored-collapse-tunnels",
+      "accessed": "2026-12-27",
+      "supports": "The tomb: disputes and lack of money delayed repair"
+    },
+    {
+      "title": "Exclusive: Tomb of Christ at Risk of ‘Catastrophic’ Collapse",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/jesus-christ-tomb-jerusalem-restored-collapse-tunnels",
+      "accessed": "2026-12-27",
+      "supports": "The tomb: closed in 2015; agreement of March 2016"
+    },
+    {
+      "title": "Exclusive: Tomb of Christ at Risk of ‘Catastrophic’ Collapse",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/jesus-christ-tomb-jerusalem-restored-collapse-tunnels",
+      "accessed": "2026-12-27",
+      "supports": "The tomb: who signed in March 2016"
+    },
+    {
+      "title": "Exclusive: Tomb of Christ at Risk of ‘Catastrophic’ Collapse",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/jesus-christ-tomb-jerusalem-restored-collapse-tunnels",
+      "accessed": "2026-12-27",
+      "supports": "The tomb: opened for the first time in centuries"
+    },
+    {
+      "title": "Tomb of Jesus restored to its former glory at Jerusalem’s Church of the Holy Sepulchre",
+      "publisher": "CBS News / Associated Press",
+      "url": "https://www.cbsnews.com/news/tomb-of-jesus-jerusalem-renovation-completed",
+      "accessed": "2026-12-27",
+      "supports": "The tomb: the British girders of 1947, now gone"
+    },
+    {
+      "title": "Tomb of Jesus restored to its former glory at Jerusalem’s Church of the Holy Sepulchre",
+      "publisher": "CBS News / Associated Press",
+      "url": "https://www.cbsnews.com/news/tomb-of-jesus-jerusalem-renovation-completed",
+      "accessed": "2026-12-27",
+      "supports": "The tomb: opened in October 2016"
+    },
+    {
+      "title": "What is the ‘Status Quo’ that governs some of Jerusalem’s holiest sites?",
+      "publisher": "EWTN News",
+      "url": "https://ewtnnews.com/world/what-is-the-status-quo-that-governs-some-of-jerusalems-holiest-sites",
+      "accessed": "2026-12-27",
+      "supports": "The freeze: no daylight saving time inside"
+    },
+    {
+      "title": "What is the ‘Status Quo’ that governs some of Jerusalem’s holiest sites?",
+      "publisher": "EWTN News",
+      "url": "https://ewtnnews.com/world/what-is-the-status-quo-that-governs-some-of-jerusalems-holiest-sites",
+      "accessed": "2026-12-27",
+      "supports": "The ladder: a friar says it is the Armenians’; why it is there is lost"
+    },
+    {
+      "title": "What is the ‘Status Quo’ that governs some of Jerusalem’s holiest sites?",
+      "publisher": "EWTN News",
+      "url": "https://ewtnnews.com/world/what-is-the-status-quo-that-governs-some-of-jerusalems-holiest-sites",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: like a cease-fire"
+    },
+    {
+      "title": "The “immovable” ladder of the Holy Sepulchre: Why has nobody moved it since 1757?",
+      "publisher": "Aleteia",
+      "url": "https://aleteia.org/2019/08/09/the-immovable-ladder-of-the-holy-sepulchre-why-has-nobody-moved-it-since-1757/",
+      "accessed": "2026-12-27",
+      "supports": "The ladder: not clear who owns it"
+    },
+    {
+      "title": "The “immovable” ladder of the Holy Sepulchre: Why has nobody moved it since 1757?",
+      "publisher": "Aleteia",
+      "url": "https://aleteia.org/2019/08/09/the-immovable-ladder-of-the-holy-sepulchre-why-has-nobody-moved-it-since-1757/",
+      "accessed": "2026-12-27",
+      "supports": "The ladder: hidden in 1997, found and returned"
+    },
+    {
+      "title": "The curious case of the ladder at the Church of the Holy Sepulchre",
+      "publisher": "Prospect (Matthew Teller)",
+      "url": "https://prospectmagazine.co.uk/culture/38564/the-curious-case-of-the-ladder-at-the-church-of-the-holy-sepulchre",
+      "accessed": "2026-12-27",
+      "supports": "The ladder: wooden and short, below a window"
+    },
+    {
+      "title": "The curious case of the ladder at the Church of the Holy Sepulchre",
+      "publisher": "Prospect (Matthew Teller)",
+      "url": "https://prospectmagazine.co.uk/culture/38564/the-curious-case-of-the-ladder-at-the-church-of-the-holy-sepulchre",
+      "accessed": "2026-12-27",
+      "supports": "The ladder: in an engraving of 1728"
+    },
+    {
+      "title": "And How Muslims Hold the Key to Christ",
+      "publisher": "Inter Press Service",
+      "url": "https://www.ipsnews.net/?p=111340",
+      "accessed": "2026-12-27",
+      "supports": "The key: Joudeh keeps the key, Nuseibeh opens the door"
+    },
+    {
+      "title": "And How Muslims Hold the Key to Christ",
+      "publisher": "Inter Press Service",
+      "url": "https://www.ipsnews.net/?p=111340",
+      "accessed": "2026-12-27",
+      "supports": "The key: the Joudeh account"
+    },
+    {
+      "title": "And How Muslims Hold the Key to Christ",
+      "publisher": "Inter Press Service",
+      "url": "https://www.ipsnews.net/?p=111340",
+      "accessed": "2026-12-27",
+      "supports": "The key: the Nuseibeh account"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Matthew Teller on the ladder and what it means",
+      "url": "https://prospectmagazine.co.uk/culture/38564/the-curious-case-of-the-ladder-at-the-church-of-the-holy-sepulchre"
+    },
+    {
+      "kind": "read",
+      "title": "Inside the opening of the tomb",
+      "url": "https://www.nationalgeographic.com/culture/article/jesus-tomb-opened-church-holy-sepulchre"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000607.jpg",
+    "render": "original",
+    "description": "The south front of the Church of the Holy Sepulchre during a religious ceremony in the 1880s: a crowd fills the courtyard, the ledges and the roofs. A ladder stands beneath the upper right window.",
+    "creator": "Luigi Fiorillo, 1880s",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fiorillo,_L._Church_of_the_Holy_Sepulchre_(Jerusalem)_1880s.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Fiorillo%2C_L._Church_of_the_Holy_Sepulchre_%28Jerusalem%29_1880s.jpg",
+    "license": "Public domain",
+    "credit": "Luigi Fiorillo, 1880s. Library of Congress, Prints and Photographs Division (cph.3c11694), via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "downscaled to 2000 px with sips; no crop",
+    "restrictions": null,
+    "sha256": "fd380319afd3c1d69269c391a577d8e562fe74aa59940728a6bb1e286d10bf1f",
+    "bytes": 877655,
+    "width": 1674,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000607-drawing.svg",
+    "description": "The church front, simplified: two arched doorways, one of them walled up, two arched windows above, and a small ladder on the ledge under the right-hand window."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

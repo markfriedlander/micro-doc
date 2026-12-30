@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 21h56v6h-56z"/>
+    <path d="M102 24h34" stroke-width="1" stroke-dasharray="1 5"/>
+    <path d="M152 19v10"/>
+    <path d="M36 38h23v6h-23zM69 38h23v6h-23z"/>
+    <path d="M102 41h34" stroke-width="1" stroke-dasharray="1 5"/>
+    <circle cx="152" cy="41" r="5"/>
+    <path d="M36 55h56v6h-56z"/>
+    <path d="M102 58h34" stroke-width="1" stroke-dasharray="1 5"/>
+    <path d="M152 53v10"/>
+    <path d="M36 72h56v6h-56z"/>
+    <path d="M102 75h34" stroke-width="1" stroke-dasharray="1 5"/>
+    <path d="M152 70v10"/>
+    <path d="M36 89h23v6h-23zM69 89h23v6h-23z"/>
+    <path d="M102 92h34" stroke-width="1" stroke-dasharray="1 5"/>
+    <circle cx="152" cy="92" r="5"/>
+    <path d="M36 106h23v6h-23zM69 106h23v6h-23z"/>
+    <path d="M102 109h34" stroke-width="1" stroke-dasharray="1 5"/>
+    <circle cx="152" cy="109" r="5"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THIRTEEN</text>
+</svg>

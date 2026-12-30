@@ -7,27 +7,195 @@
   "kind": "idea",
   "category": "Philosophy",
   "date": null,
+  "format": 2,
   "headline": "A fear that belongs to now",
+  "turn": "How did Epicurus spend his own last day?",
   "body": "In the *Letter to Menoeceus*, Epicurus argues that death cannot be an experience we have, because experience ends with life. He hopes this thought will loosen the longing to live forever. The letter turns our attention back to the time when we can actually feel what life is like.",
+  "story": [
+    {
+      "label": "A feast",
+      "text": "Opponents spread slanders. Timocrates, a former pupil, said he vomited twice a day from overindulgence. The letter protests: by pleasure he means not “drinking-bouts” or a rich table, but freedom from pain in the body and trouble in the soul.\n\nPlain bread and water contented him, his own letters say. “Send me a little pot of cheese,” he adds, so that he can “fare sumptuously” when he likes."
+    },
+    {
+      "label": "The last day",
+      "text": "He died in Athens around 270 BCE, after two weeks ill with a stone. A letter said to be from that day survives; Cicero, a critic, translated it. It is “a happy day,” Epicurus writes, and also his last. The pains could not be greater. Against them he sets the joy of remembering his philosophy.\n\nThen he turns to the living. Please, he asks, look after the children of Metrodorus."
+    }
+  ],
+  "meaning": "Cicero saw a snag. If death is nothing to us, why did Epicurus’s will provide for his birthday to be kept every year? Our own guess, not an ancient answer: the day honoured him, but its pleasure was for friends who could still enjoy it.",
   "closing": "What would you do with an evening freed from that worry?",
+  "related": [
+    {
+      "id": "MD000022",
+      "why": "Rival Hellenistic schools on how to stop fearing death and fortune"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The whole letter, about a ten-minute read",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html"
+    },
+    {
+      "kind": "read",
+      "title": "Cicero argues with a dying man’s letter",
+      "url": "https://monadnock.net/cicero/finibus2-30.html"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
     {
-      "title": "Letter to Menoeceus",
+      "title": "Letter to Menoeceus, translated by Robert Drew Hicks",
       "publisher": "The Internet Classics Archive, MIT",
       "url": "https://classics.mit.edu/Epicurus/menoec.html",
-      "supports": "Epicurus argues that death is the end of awareness.",
-      "quote": "good and evil imply awareness, and death is the privation of all awareness",
-      "accessed": "2026-11-30"
+      "accessed": "2026-12-29",
+      "supports": "Body: death is the end of awareness"
+    },
+    {
+      "title": "Letter to Menoeceus, translated by Robert Drew Hicks",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: loosening the wish to live forever"
+    },
+    {
+      "title": "Letter to Menoeceus, translated by Robert Drew Hicks",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline: the fear is felt now"
+    },
+    {
+      "title": "Letter to Menoeceus, translated by Robert Drew Hicks",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: the time we can feel"
+    },
+    {
+      "title": "Diogenes Laertius, Lives and Opinions of Eminent Philosophers, Book X, translated by C. D. Yonge",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/diogenes-laertius/the-lives-and-opinions-of-eminent-philosophers/c-d-yonge/text/book-10",
+      "accessed": "2026-12-29",
+      "supports": "A feast: Timocrates, a former pupil"
     },
     {
       "title": "Epicurus",
       "publisher": "Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/epicurus/",
-      "supports": "The living person and their death do not coexist.",
-      "quote": "while we exist, our death is not, and when our death occurs, we do not exist",
-      "accessed": "2026-11-30"
+      "accessed": "2026-12-29",
+      "supports": "A feast: slanders by opponents"
+    },
+    {
+      "title": "Letter to Menoeceus, translated by Robert Drew Hicks",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html",
+      "accessed": "2026-12-29",
+      "supports": "A feast: misrepresented"
+    },
+    {
+      "title": "Letter to Menoeceus, translated by Robert Drew Hicks",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html",
+      "accessed": "2026-12-29",
+      "supports": "A feast: what pleasure means"
+    },
+    {
+      "title": "Letter to Menoeceus, translated by Robert Drew Hicks",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html",
+      "accessed": "2026-12-29",
+      "supports": "A feast: not the rich table"
+    },
+    {
+      "title": "Diogenes Laertius, Lives of the Eminent Philosophers, Book X, translated by Robert Drew Hicks",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+      "accessed": "2026-12-29",
+      "supports": "A feast: bread, water and cheese"
+    },
+    {
+      "title": "Epicurus",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epicurus/",
+      "accessed": "2026-12-29",
+      "supports": "The last day: Athens, 270 BCE"
+    },
+    {
+      "title": "Diogenes Laertius, Lives and Opinions of Eminent Philosophers, Book X, translated by C. D. Yonge",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/diogenes-laertius/the-lives-and-opinions-of-eminent-philosophers/c-d-yonge/text/book-10",
+      "accessed": "2026-12-29",
+      "supports": "The last day: the illness"
+    },
+    {
+      "title": "Epicurus",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epicurus/",
+      "accessed": "2026-12-29",
+      "supports": "The last day: Cicero a critic"
+    },
+    {
+      "title": "Cicero, De Finibus, Book II, chapter 31",
+      "publisher": "Monadnock Valley Press",
+      "url": "https://monadnock.net/cicero/finibus2-31.html",
+      "accessed": "2026-12-29",
+      "supports": "The last day: Cicero translated the letter"
+    },
+    {
+      "title": "Cicero, De Finibus, Book II, chapter 30",
+      "publisher": "Monadnock Valley Press",
+      "url": "https://monadnock.net/cicero/finibus2-30.html",
+      "accessed": "2026-12-29",
+      "supports": "The last day: a happy day, and the pains"
+    },
+    {
+      "title": "Cicero, De Finibus, Book II, chapter 30",
+      "publisher": "Monadnock Valley Press",
+      "url": "https://monadnock.net/cicero/finibus2-30.html",
+      "accessed": "2026-12-29",
+      "supports": "The last day: the joy he sets against them"
+    },
+    {
+      "title": "Cicero, De Finibus, Book II, chapter 30",
+      "publisher": "Monadnock Valley Press",
+      "url": "https://monadnock.net/cicero/finibus2-30.html",
+      "accessed": "2026-12-29",
+      "supports": "The last day: the children"
+    },
+    {
+      "title": "Diogenes Laertius, Lives and Opinions of Eminent Philosophers, Book X, translated by C. D. Yonge",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/diogenes-laertius/the-lives-and-opinions-of-eminent-philosophers/c-d-yonge/text/book-10",
+      "accessed": "2026-12-29",
+      "supports": "The last day: the same letter, to another friend, in Diogenes"
+    },
+    {
+      "title": "Cicero, De Finibus, Book II, chapter 31",
+      "publisher": "Monadnock Valley Press",
+      "url": "https://monadnock.net/cicero/finibus2-31.html",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Cicero’s snag"
+    },
+    {
+      "title": "Cicero, De Finibus, Book II, chapter 31",
+      "publisher": "Monadnock Valley Press",
+      "url": "https://monadnock.net/cicero/finibus2-31.html",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the will’s gatherings honoured him, as Cicero notes"
+    },
+    {
+      "title": "Diogenes Laertius, Lives and Opinions of Eminent Philosophers, Book X, translated by C. D. Yonge",
+      "publisher": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/diogenes-laertius/the-lives-and-opinions-of-eminent-philosophers/c-d-yonge/text/book-10",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the will, and the friends’ gatherings"
     }
   ],
   "experience": [],
@@ -44,27 +212,20 @@
     "accessed": "2026-11-30",
     "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
     "restrictions": null,
-    "notes": null,
     "sha256": "5c203b17cdbc6e99af7056dd3c36bda67ca5ea6d7b3be794c8dd0297293e4095",
     "bytes": 326114,
     "width": 1500,
     "height": 2000
   },
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli",
-    "model": "GPT-6"
-  },
-  "status": "approved",
   "drawing": {
     "file": "MD000228-drawing.svg",
     "description": "A sun above the lived portion of a timeline."
   },
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-12-01",
-    "review": "content/reviews/MD000228.json",
-    "revision_notes": null
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
   },
-  "revision": 2
+  "status": "approved",
+  "revision": 4
 }

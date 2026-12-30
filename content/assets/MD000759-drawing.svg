@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 126C38 112 48 107 58 105V98M74 98V105C84 107 94 112 96 126"/>
+    <path d="M50 80C49 66 57 60 66 60C75 60 83 66 82 80C82 92 75 100 66 100C57 100 50 92 50 80Z"/>
+    <path d="M55 77C57 79.500 60 79.500 62 77M70 77C72 79.500 75 79.500 77 77"/>
+    <path d="M54 71L62 73M78 71L70 73" stroke-width="1.2"/>
+    <path d="M61 90C64 88 68 88 71 90"/>
+    <circle cx="88" cy="60" r="2.200"/>
+    <circle cx="95" cy="52" r="3.400"/>
+    <path d="M112 72C100 74 95 62 103 56C96 46 104 34 115 37C117 24 134 18 143 26C154 18 170 25 169 37C181 38 184 53 174 58C179 69 168 78 158 73C150 82 134 82 128 75C122 79 115 77 112 72Z"/>
+    <path d="M129 47L140 71L151 47"/>
+    <path d="M133 55.500L144.500 61M147 55.500L135.500 61" stroke-width="1"/>
+    <path d="M127 47C125 35 132 30 140 30C148 30 155 35 153 47C150 50 148 46 145 48C142 51 139 46 136 48C133 51 130 47 127 47Z"/>
+    <circle cx="140" cy="50" r="24" stroke-width="1.2"/>
+    <path d="M123 33L157 67" stroke-width="1.2"/>
+    <path d="M151 84C149 87.500 149 90 151 90C153 90 153 87.500 151 84Z" fill="currentColor" stroke-width="0.8"/>
+    <path d="M143 95C141.500 98 141.500 100 143 100C144.500 100 144.500 98 143 95Z" fill="currentColor" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOT THINKING OF IT</text>
+</svg>

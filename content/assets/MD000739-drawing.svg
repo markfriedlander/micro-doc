@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 122H180" stroke-width="1.2"/>
+    <circle cx="70" cy="106" r="16"/><circle cx="134" cy="106" r="16"/>
+    <circle cx="70" cy="106" r="2"/><circle cx="134" cy="106" r="2"/>
+    <path d="M70 106L82 88H112L122 84M82 88L92 108H110L118 86M134 106L120 76L112 73"/>
+    <path d="M72 84H92"/>
+    <circle cx="102" cy="99" r="6" stroke-width="1.2"/>
+    <circle cx="102" cy="40" r="7"/><path d="M94 38Q102 28 110 37H114" />
+    <path d="M100 47Q88 58 86 84M103 47Q106 64 98 85M102 53L114 66L116 73M84 84L104 86L100 104H108"/>
+    <path d="M62 58H86V74H62ZM62 58L74 67L86 58"/>
+    <path d="M98 49L82 58" stroke-width="1"/>
+    <path d="M30 100H44M24 108H42M32 116H46" stroke-width="1"/>
+    <path d="M140 26H156M148 22V32M145 32H151M160 40H176M168 36V46M165 46H171M168 16H184M176 12V22M173 22H179" stroke-width="1.3"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOT MARKED URGENT</text>
+</svg>

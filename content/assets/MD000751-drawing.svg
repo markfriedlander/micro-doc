@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 112h74v18M10 118h74" />
+    <g transform="translate(40 88) rotate(-28)">
+      <path d="M-24 0c0-10 8-15 16-13 5 1 6 4 10 4 4 0 5-3 9-3 6 0 9 5 9 12s-3 12-9 12c-4 0-5-3-9-3-4 0-5 3-10 4-8 2-16-3-16-13z"/>
+      <circle cx="5" cy="0" r="4"/>
+      <path d="M-14-5v10"/>
+      <path d="M20-3h30M20 3h30M50-4.500v9"/>
+    </g>
+    <path d="M27.500 95L84 65Q124 46 159 57M28.500 97L85 67Q125 50 160 59.500M29.500 99L86 69Q126 54 161 62" stroke-width="0.900"/>
+    <path d="M96 62h62M184 62h8" stroke-width="1"/>
+    <path d="M160 57h26l-4 8h-18zM167 57v-6h10v6M172 51v-7h4v7"/>
+    <path d="M176 41c3-3 7-1 9-5" stroke-width="1"/>
+    <path d="M98 84q4-3 8 0t8 0M126 76q4-3 8 0t8 0M118 102q4-3 8 0t8 0M152 92q4-3 8 0t8 0M100 122q4-3 8 0t8 0M150 114q4-3 8 0t8 0" stroke-width="1"/>
+  </g>
+  <text x="132" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SODADE</text>
+</svg>

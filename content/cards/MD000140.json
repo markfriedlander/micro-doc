@@ -1,0 +1,171 @@
+{
+  "id": "MD000140",
+  "format": 2,
+  "subject": {
+    "title": "Historic Cairo",
+    "canon_ref": "canon.txt:938"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "founded 969",
+    "kind": "founded",
+    "start": 969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A city stacked in layers",
+  "turn": "Why would a sultan build his mosque where a prison stood?",
+  "body": "Cairo was founded in 969 as the Fatimid capital, and its Fatimid plan is still the old city’s nucleus. Bab Zuwayla, the southern gate, was built in 1092. Three centuries later Sultan al-Mu’ayyad set two minarets of his new mosque on its towers, one age standing on another.",
+  "story": [
+    {
+      "label": "The prisoner",
+      "text": "The prison stood near the gate, and al-Mu’ayyad had been held in it. The historian al-Maqrizi, who died in 1442, tells of a terrible night of bugs and fleas there, and a vow: if the captive came to rule Egypt, he would make the place a mosque.\n\nThree years into his reign, down it came. His builders used the old gate too: minarets on top, a library inside one tower."
+    }
+  ],
+  "closing": "What would you build on the spot where you were once locked up?",
+  "related": [
+    {
+      "id": "MD000044",
+      "why": "Egypt's other great layer: medieval Cairo beside Giza"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Egypt’s antiquities ministry on the mosque and its prison",
+      "url": "https://egymonuments.gov.eg/monuments/al-muayyad-sheikh-mosque/"
+    },
+    {
+      "kind": "read",
+      "title": "Nairy Hampikian on the sultan’s buildings (scholarly PDF)",
+      "url": "https://www.ifao.egnet.net/anisl/46/11"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Historic Cairo",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/89/",
+      "accessed": "2026-12-28",
+      "supports": "Body: founded in 969 as the Fatimid capital"
+    },
+    {
+      "title": "Historic Cairo",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/89/",
+      "accessed": "2026-12-28",
+      "supports": "Body: the Fatimid plan is the nucleus; Bab Zuwayla is the southern gate"
+    },
+    {
+      "title": "Historic Cairo",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/89/",
+      "accessed": "2026-12-28",
+      "supports": "Headline: layers"
+    },
+    {
+      "title": "Bab Zuwayla - Discover Egypt's Monuments",
+      "publisher": "Egypt Ministry of Tourism and Antiquities",
+      "url": "https://egymonuments.gov.eg/monuments/bab-zuwayla",
+      "accessed": "2026-12-28",
+      "supports": "Body: Bab Zuwayla built in 1092"
+    },
+    {
+      "title": "Bab Zuwayla - Discover Egypt's Monuments",
+      "publisher": "Egypt Ministry of Tourism and Antiquities",
+      "url": "https://egymonuments.gov.eg/monuments/bab-zuwayla",
+      "accessed": "2026-12-28",
+      "supports": "Body: the minarets on the gate’s towers, 300 years later"
+    },
+    {
+      "title": "Mu’ayyad Šayḫ and the Landscape of Power (Annales islamologiques 46)",
+      "publisher": "Nairy Hampikian, Institut français d’archéologie orientale",
+      "url": "https://www.ifao.egnet.net/anisl/46/11",
+      "accessed": "2026-12-28",
+      "supports": "The prisoner: al-Maqrizi’s dates, the captive and the place"
+    },
+    {
+      "title": "Mu’ayyad Šayḫ and the Landscape of Power (Annales islamologiques 46)",
+      "publisher": "Nairy Hampikian, Institut français d’archéologie orientale",
+      "url": "https://www.ifao.egnet.net/anisl/46/11",
+      "accessed": "2026-12-28",
+      "supports": "The prisoner: near the gate"
+    },
+    {
+      "title": "Al-Mawāʿiẓ wa-l-iʿtibār (al-Khiṭaṭ), vol. 4, p. 142: the mosque of al-Mu’ayyad (in Arabic)",
+      "publisher": "al-Maqrizi (al-Maktaba al-Shamela)",
+      "url": "https://shamela.ws/book/11566/1473",
+      "accessed": "2026-12-28",
+      "supports": "The prisoner: the night of bugs and fleas, and the vow (in English: he suffered badly one night from bugs and fleas, and vowed to God that if the rule of Egypt came to him he would make this spot a mosque)"
+    },
+    {
+      "title": "Mu’ayyad Šayḫ and the Landscape of Power (Annales islamologiques 46)",
+      "publisher": "Nairy Hampikian, Institut français d’archéologie orientale",
+      "url": "https://www.ifao.egnet.net/anisl/46/11",
+      "accessed": "2026-12-28",
+      "supports": "The prisoner: al-Maqrizi, who died in 1442"
+    },
+    {
+      "title": "Mosque of Sultan al-Mu’ayyad Shaykh - Discover Egypt's Monuments",
+      "publisher": "Egypt Ministry of Tourism and Antiquities",
+      "url": "https://egymonuments.gov.eg/monuments/al-muayyad-sheikh-mosque/",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The prisoner: the same vow, in the ministry’s words"
+    },
+    {
+      "title": "Mu’ayyad Šayḫ and the Landscape of Power (Annales islamologiques 46)",
+      "publisher": "Nairy Hampikian, Institut français d’archéologie orientale",
+      "url": "https://www.ifao.egnet.net/anisl/46/11",
+      "accessed": "2026-12-28",
+      "supports": "The prisoner: three years after he became sultan"
+    },
+    {
+      "title": "Mu’ayyad Šayḫ and the Landscape of Power (Annales islamologiques 46)",
+      "publisher": "Nairy Hampikian, Institut français d’archéologie orientale",
+      "url": "https://www.ifao.egnet.net/anisl/46/11",
+      "accessed": "2026-12-28",
+      "supports": "The prisoner: the minarets on the gate"
+    },
+    {
+      "title": "Mu’ayyad Šayḫ and the Landscape of Power (Annales islamologiques 46)",
+      "publisher": "Nairy Hampikian, Institut français d’archéologie orientale",
+      "url": "https://www.ifao.egnet.net/anisl/46/11",
+      "accessed": "2026-12-28",
+      "supports": "The prisoner: a library in the tower"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000140.jpg",
+    "render": "original",
+    "description": "Bab Zuwayla, the Fatimid southern gate of Cairo (1092), with the two minarets of the Mosque of al-Mu'ayyad Shaykh (1415–21) rising from its towers; photographed 2012",
+    "creator": "JMCC1",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bab_Zuwayla_Cairo_12_0864.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Bab_Zuwayla_Cairo_12_0864.jpg/1920px-Bab_Zuwayla_Cairo_12_0864.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Photo: JMCC1, CC BY-SA 3.0, via Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Wikimedia's standard 1920 × 2400 px rendition of the 2479 × 3099 px original (original rate-limited, HTTP 429), downscaled to 2000 px long edge with sips; no crop",
+    "restrictions": "Attribution required if redistributed; share-alike",
+    "sha256": "c1a72108d847ac098b7529d4e02f58db118e72a9a33baf438e52dde71c395bbf",
+    "bytes": 749897,
+    "width": 1600,
+    "height": 2000
+  },
+  "drawing": {
+    "file": "MD000140-drawing.svg",
+    "description": "Two round crenellated gate towers with an arch between them, each crowned by a slender minaret drawn in a lighter line, a later layer on an older base"
+  },
+  "revision": 3,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
+}

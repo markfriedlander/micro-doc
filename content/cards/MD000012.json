@@ -1,0 +1,145 @@
+{
+  "id": "MD000012",
+  "subject": {
+    "title": "Sydney Opera House",
+    "canon_ref": "canon.txt:829 Sydney Opera House — Australia"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "1973",
+    "kind": "built",
+    "start": 1973,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "One sphere, many sails",
+  "turn": "Legend says it came to him while he was peeling an orange.",
+  "body": "The different shells of Jørn Utzon’s Sydney Opera House could all be shaped from the surface of one sphere. The shared curvature let builders cast sections for different ribs in a common mould. A single rule gave that restless roofline its family resemblance.",
+  "story": [
+    {
+      "label": "Making space",
+      "text": "Late 1961. Three years after Utzon traced his curves with a bent ruler, nobody knew how to build them. Arup’s engineers had apparently suggested a sphere, writes the firm’s Peter Debney. Utzon said no.\n\nThe orange, says the Opera House, is a myth. By his own account, he was stacking model shells one evening to make space when they began to look alike. Could one sphere make them all?"
+    }
+  ],
+  "closing": "Imagine the white shells fitted back onto a ball.",
+  "related": [
+    {
+      "id": "MD000042",
+      "why": "Geometry solving a roof: one sphere in Sydney, two shells in Florence"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Utzon departs the House: how its architect came to leave (Sydney Opera House)",
+      "url": "https://www.sydneyoperahouse.com/our-story/utzon-departs-the-house"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The spherical solution",
+      "publisher": "Sydney Opera House",
+      "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "accessed": "2026-12-27",
+      "supports": "Headline and cover: the shells share one spherical geometry"
+    },
+    {
+      "title": "The spherical solution",
+      "publisher": "Sydney Opera House",
+      "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "accessed": "2026-12-27",
+      "supports": "Making space: three years without a buildable answer, late 1961"
+    },
+    {
+      "title": "The spherical solution",
+      "publisher": "Sydney Opera House",
+      "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Making space: the orange is a popular myth"
+    },
+    {
+      "title": "The spherical solution",
+      "publisher": "Sydney Opera House",
+      "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "accessed": "2026-12-27",
+      "supports": "Making space: one evening, by his own account"
+    },
+    {
+      "title": "The spherical solution",
+      "publisher": "Sydney Opera House",
+      "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "accessed": "2026-12-27",
+      "supports": "Making space: stacking the model shells"
+    },
+    {
+      "title": "The spherical solution",
+      "publisher": "Sydney Opera House",
+      "url": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "accessed": "2026-12-27",
+      "supports": "Making space: could one sphere make them all"
+    },
+    {
+      "title": "Sydney Opera House",
+      "publisher": "National Museum of Australia",
+      "url": "https://www.nma.gov.au/defining-moments/resources/sydney-opera-house",
+      "accessed": "2026-12-27",
+      "supports": "Cover: different ribs cast in sections from a common mould"
+    },
+    {
+      "title": "Sydney Opera House",
+      "publisher": "National Museum of Australia",
+      "url": "https://www.nma.gov.au/defining-moments/resources/sydney-opera-house",
+      "accessed": "2026-12-27",
+      "supports": "Cover: one sphere for every shell"
+    },
+    {
+      "title": "Sydney Opera House",
+      "publisher": "National Museum of Australia",
+      "url": "https://www.nma.gov.au/defining-moments/resources/sydney-opera-house",
+      "accessed": "2026-12-27",
+      "supports": "Date: opened in 1973"
+    },
+    {
+      "title": "Sydney Opera House 50 years on, by Peter Debney (Arup / Oasys Software)",
+      "publisher": "The Institution of Structural Engineers",
+      "url": "https://www.istructe.org/resources/case-study/sydney-opera-house-50-years-on/",
+      "accessed": "2026-12-27",
+      "supports": "Making space: Arup’s engineers had apparently suggested a sphere, and Utzon rejected it"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000012.jpg",
+    "render": "original",
+    "description": "The Sydney Opera House roof shells seen from the harbour",
+    "creator": "-jkb-",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASydney_Opera_House_from_the_harbour.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sydney_Opera_House_from_the_harbour.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "-jkb- — The Sydney Opera House roof shells seen from the harbour",
+    "sha256": "5bef690d6761aa576db7e9ccc9eeb4fd106895c36e6cfa4436e79e57bbaf6b0b",
+    "accessed": "2026-11-30",
+    "modifications": "Not recorded by writer (batch-0001); compare file with file_url if needed",
+    "restrictions": "Attribution required if redistributed; share-alike",
+    "bytes": 560069,
+    "width": 2000,
+    "height": 1500
+  },
+  "drawing": {
+    "file": "MD000012-drawing.svg",
+    "description": "Three sail-shaped shells nested inside one dashed circle, then standing in a row on a platform: every curve cut from the same sphere."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

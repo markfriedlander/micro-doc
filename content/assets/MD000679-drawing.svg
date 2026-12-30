@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 62C32 57 52 54 68 44C80 36 88 24 98 21C106 19 110 28 116 37C124 48 140 52 156 55C168 57 180 58 190 62"/>
+    <path d="M98.500 20.500V13M94 15H103" stroke-width="1.2"/><circle cx="98.500" cy="11" r="1.300" fill="currentColor"/>
+    <path d="M36 76H142" stroke-width="0.8" stroke-dasharray="1 4"/>
+    <path d="M44 76V72.1"/><circle cx="44" cy="67.0" r="5.0"/>
+    <path d="M60 76V72.5"/><circle cx="60" cy="68.0" r="4.5"/>
+    <path d="M76 76V72.9"/><circle cx="76" cy="69.0" r="4.0"/>
+    <path d="M92 76V73.5"/><circle cx="92" cy="70.2" r="3.2"/>
+    <path d="M107 76V73.9"/><circle cx="107" cy="71.2" r="2.7"/>
+    <path d="M121 76v-5M121 73.5l-2.2 -2.0M121 73.5l2.2 -2.0" stroke-width="1"/>
+    <path d="M134 76v-4M134 74.0l-1.8 -1.6M134 74.0l1.8 -1.6" stroke-width="1"/>
+    <path d="M24 97H143" stroke-width="0.8" stroke-dasharray="1 4"/>
+    <path d="M32 97V92.2"/><circle cx="32" cy="86.1" r="6.1"/>
+    <path d="M51 97V92.7"/><circle cx="51" cy="87.1" r="5.6"/>
+    <path d="M70 97V93.2"/><circle cx="70" cy="88.4" r="4.9"/>
+    <path d="M88 97V93.8"/><circle cx="88" cy="89.6" r="4.1"/>
+    <path d="M105 97V94.3"/><circle cx="105" cy="90.9" r="3.4"/>
+    <path d="M121 97V94.9"/><circle cx="121" cy="92.2" r="2.7"/>
+    <path d="M135 97v-5M135 94.5l-2.2 -2.0M135 94.5l2.2 -2.0" stroke-width="1"/>
+    <path d="M14 119H142" stroke-width="0.8" stroke-dasharray="1 4"/>
+    <path d="M22 119V114.0"/><circle cx="22" cy="107.5" r="6.5"/>
+    <path d="M43 119V114.2"/><circle cx="43" cy="108.1" r="6.1"/>
+    <path d="M63 119V114.8"/><circle cx="63" cy="109.4" r="5.4"/>
+    <path d="M83 119V115.4"/><circle cx="83" cy="110.7" r="4.7"/>
+    <path d="M102 119V115.9"/><circle cx="102" cy="112.0" r="4.0"/>
+    <path d="M119 119V116.5"/><circle cx="119" cy="113.2" r="3.2"/>
+    <path d="M134 119v-6.5M134 115.8l-2.9 -2.6M134 115.8l2.9 -2.6" stroke-width="1"/>
+    <circle cx="164" cy="87" r="4.200"/>
+    <path d="M166 92C172 96 175 102 175 109"/>
+    <path d="M175 109L161 108V119H156M175 109L180 119H166"/>
+    <path d="M168 97L160 104L152 109"/>
+    <path d="M150 119v-9M150 114l-3.500-3.500M150 114l3.500-3.500" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ROW BY ROW</text>
+</svg>

@@ -1,0 +1,358 @@
+{
+  "id": "MD000569",
+  "subject": {
+    "title": "The Popol Vuh (Mayan epic)",
+    "canon_ref": "canon.txt:152"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "c. 1554–58",
+    "kind": "created",
+    "start": 1554,
+    "end": 1558,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "The gods made people who could see everything.",
+  "turn": "Then they clouded their eyes.",
+  "body": "In the *Popol Vuh*, a sacred book of the K’iche’ Maya of Guatemala, gods make the first four humans from maize. Their sight is perfect, which troubles the gods. They blur it, “like breath upon the face of a mirror.” The K’iche’ called their book an instrument of sight.",
+  "story": [
+    {
+      "label": "Mud and wood",
+      "text": "The gods want someone who can speak their names. The animals can’t. A person made of mud speaks without sense and dissolves in water.\n\nPeople carved from wood walk, talk and have children, but they have no hearts or minds, and forget their makers. So everything they own turns on them: dogs, pots, grinding stones. “We shall grind you like maize,” the stones say."
+    },
+    {
+      "label": "People of maize",
+      "text": "After the adventures of the Hero Twins, the gods try again. The grandmother goddess Xmucane grinds yellow and white maize nine times, and it becomes flesh.\n\nFour men look up and see everything, past forests, seas and mountains, without taking a step. They give thanks: “We have learned that which is far and near.” The gods are troubled. “It is a mistake that they have become like gods.”"
+    },
+    {
+      "label": "Undone a little",
+      "text": "This time the gods don’t destroy what they’ve made. “We will merely undo them a little now,” they decide. If people don’t multiply, they ask, when will there be planting? When will it dawn?\n\nSo the four men’s eyes are blurred, and only what is near stays clear. Their knowledge is lost. Then, as if in their sleep, the four men receive their wives."
+    },
+    {
+      "label": "The instrument",
+      "text": "Generations on, the book tells of K’iche’ lords who knew if war, hunger or death was coming. “There was an instrument of sight,” it says. “There was a book. Popol Vuh was their name for it.”\n\nThe K’iche’ word is *ilb’al*. Today, translator Allen Christenson notes, it can mean a diviner’s crystal or a pair of spectacles. One reading: a book gives back some of what those eyes lost."
+    },
+    {
+      "label": "A book in hiding",
+      "text": "That older book is lost. Probably in the 1550s, after the Spanish conquest, unnamed K’iche’ writers set its stories down in Latin letters, because, they said, the old book could no longer be seen.\n\nTheir manuscript is lost too. But in the early 1700s a Dominican priest, Francisco Ximénez, copied it, K’iche’ on the left, Spanish on the right. His copy, now in Chicago, is possibly the earliest surviving."
+    }
+  ],
+  "closing": "What helps you see farther than your eyes can reach?",
+  "related": [
+    {
+      "id": "MD0004",
+      "why": "Another story about how little ordinary eyes take in, and what it costs to see more."
+    },
+    {
+      "id": "MD000365",
+      "why": "The Maya city whose collapse may have sent some of the K’iche’ rulers’ ancestors toward Guatemala."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Allen Christenson’s translation, with notes (free PDF, Mesoweb)",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "The Newberry Library’s guide to the manuscript",
+      "url": "https://www.newberry.org/collection/research-guide/popol-vuh"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Popol Vuh",
+      "publisher": "University of North Carolina Libraries, Maya exhibit",
+      "url": "https://exhibits.lib.unc.edu/exhibits/show/maya/sacred-texts/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "Body: sacred Maya text"
+    },
+    {
+      "title": "Popol Vuh",
+      "publisher": "University of North Carolina Libraries, Maya exhibit",
+      "url": "https://exhibits.lib.unc.edu/exhibits/show/maya/sacred-texts/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "Body: what the book is"
+    },
+    {
+      "title": "The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America (1908)",
+      "publisher": "Lewis Spence, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/56550/pg56550.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body: the K’iche’ of Guatemala; importance"
+    },
+    {
+      "title": "The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America (1908)",
+      "publisher": "Lewis Spence, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/56550/pg56550.txt",
+      "accessed": "2026-12-21",
+      "supports": "Body and People of maize: four men of maize"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Headline: perfect sight"
+    },
+    {
+      "title": "The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America (1908)",
+      "publisher": "Lewis Spence, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/56550/pg56550.txt",
+      "accessed": "2026-12-21",
+      "supports": "Turn: the clouding, in Spence’s retelling"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Turn, body, Undone a little: breath upon a mirror"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Mud and wood: the animals"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Mud and wood: gods want to be named (commentary)"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Mud and wood: the mud person"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Mud and wood: the wooden people"
+    },
+    {
+      "title": "The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America (1908)",
+      "publisher": "Lewis Spence, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/56550/pg56550.txt",
+      "accessed": "2026-12-21",
+      "supports": "Mud and wood: possessions turn on them"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Mud and wood: the grinding stones’ speech"
+    },
+    {
+      "title": "The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America (1908)",
+      "publisher": "Lewis Spence, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/56550/pg56550.txt",
+      "accessed": "2026-12-21",
+      "supports": "People of maize: after the Hero Twins (second book), gods confer again"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "People of maize: Xmucane grinds the maize nine times"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "People of maize: grandmother goddess"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "People of maize: seeing past everything"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "People of maize: thanks"
+    },
+    {
+      "title": "The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America (1908)",
+      "publisher": "Lewis Spence, via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/56550/pg56550.txt",
+      "accessed": "2026-12-21",
+      "supports": "People of maize: the gods troubled"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Undone a little: the gods’ decision"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Undone a little: planting and dawn"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Undone a little: the wives, as if in sleep"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Body and The instrument: the lords and the book"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The instrument: the lords who knew"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The instrument: ilb’al today"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding and date: 1554–58"
+    },
+    {
+      "title": "Popol Vuh (research guide)",
+      "publisher": "Newberry Library",
+      "url": "https://www.newberry.org/collection/research-guide/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: written by a K’iche’ speaker in Latin letters"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: the older book no longer seen"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: anonymous authors"
+    },
+    {
+      "title": "Popol Vuh",
+      "publisher": "University of North Carolina Libraries, Maya exhibit",
+      "url": "https://exhibits.lib.unc.edu/exhibits/show/maya/sacred-texts/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: no hieroglyphic copy survives"
+    },
+    {
+      "title": "Popol Vuh",
+      "publisher": "University of North Carolina Libraries, Maya exhibit",
+      "url": "https://exhibits.lib.unc.edu/exhibits/show/maya/sacred-texts/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: the 16th-century manuscript in Latin letters"
+    },
+    {
+      "title": "Popol Vuh",
+      "publisher": "University of North Carolina Libraries, Maya exhibit",
+      "url": "https://exhibits.lib.unc.edu/exhibits/show/maya/sacred-texts/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: that manuscript lost"
+    },
+    {
+      "title": "Popol Vuh (research guide)",
+      "publisher": "Newberry Library",
+      "url": "https://www.newberry.org/collection/research-guide/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: Ximénez, early 1700s"
+    },
+    {
+      "title": "Popol Vuh (research guide)",
+      "publisher": "Newberry Library",
+      "url": "https://www.newberry.org/collection/research-guide/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: two columns"
+    },
+    {
+      "title": "Popol Vuh (research guide)",
+      "publisher": "Newberry Library",
+      "url": "https://www.newberry.org/collection/research-guide/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: possibly the earliest surviving"
+    },
+    {
+      "title": "Popol Vuh (research guide)",
+      "publisher": "Newberry Library",
+      "url": "https://www.newberry.org/collection/research-guide/popol-vuh",
+      "accessed": "2026-12-21",
+      "supports": "A book in hiding: in Chicago"
+    },
+    {
+      "title": "Popol Vuh: Sacred Book of the Quiché Maya People",
+      "publisher": "Translation and commentary by Allen J. Christenson, Mesoweb Publications",
+      "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Related (Chichen Itza)"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000569.jpg",
+    "render": "original",
+    "description": "The opening page of Francisco Ximénez’s manuscript of the Popol Vuh, handwritten in two columns: K’iche’ on the left, Spanish on the right.",
+    "creator": "Francisco Ximénez",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Empiezan_las_historias(preamble).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Empiezan_las_historias%28preamble%29.jpg",
+    "license": "Public domain",
+    "credit": "Francisco Ximénez, early 1700s; Newberry Library, Ayer MS 1515, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "None by us; the Commons file (800 × 1154) was cropped, straightened and turned to grey by its uploader.",
+    "restrictions": null,
+    "sha256": "069bb0d369ce641064a28b11e95067125b384f92c2269f8661a16e5ab57f471b",
+    "bytes": 297160,
+    "width": 800,
+    "height": 1154
+  },
+  "drawing": {
+    "file": "MD000569-drawing.svg",
+    "description": "An ear of maize with two eyes looks into a round mirror. Low hills nearby show clearly; the mountains beyond them fade into dots. Labelled BREATH ON A MIRROR."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "format": 2,
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

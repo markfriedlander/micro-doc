@@ -1,0 +1,344 @@
+{
+  "id": "MD000883",
+  "subject": {
+    "title": "Montgomery Bus Boycott (1955)",
+    "canon_ref": "canon.txt:1035"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1955–56",
+    "kind": "event",
+    "start": 1955,
+    "end": 1956,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "It was meant to last one day. It lasted 381.",
+  "turn": "Some of what kept it going came from Nowhere.",
+  "body": "In December 1955, after Rosa Parks’s arrest, the Black citizens of Montgomery, Alabama, stopped riding its segregated buses. The boycott made a young minister, Martin Luther King Jr., known to the nation. Behind him were cooks and maids who walked, sold pies and testified in court.",
+  "story": [
+    {
+      "label": "Monday",
+      "text": "Jo Ann Robinson’s leaflets asked for one day off the buses: Monday, December 5. Hearing rumors that Black riders would be bullied, the city sent two motorcycle policemen behind each bus to protect them. By Robinson’s account, the few still waiting took fright at the police and caught a cab instead.\n\nNinety percent stayed off. That night thousands were asked whether to stop there. “No! No!”"
+    },
+    {
+      "label": "A small request",
+      "text": "Their first demands were modest: courteous drivers, Black drivers on mostly Black routes, and first come, first served, with Black riders still filling the bus from the back and whites from the front.\n\nThe city refused. So one day became a year, and a year needs wheels. Organizers built a carpool of about 300 cars, all wanting gasoline and repairs."
+    },
+    {
+      "label": "The club",
+      "text": "Georgia Gilmore, a cook, got women cooking. They sold cakes and pies at beauty shops, laundries and cabstands, to Black and white customers alike, and the money helped keep the cars running. A name could cost a woman her job, so they were the Club from Nowhere.\n\nA rival club formed across town. At meetings, Gilmore recalled, each tried to bring more, “so that we would get the most claps.”"
+    },
+    {
+      "label": "The witness",
+      "text": "In March 1956 King was tried for leading an illegal boycott. Thirty-one witnesses described the buses. Gilmore told of being ordered off to use the back door, then left behind as the bus drove away.\n\nWhen the bus company counted its money, she pointed out, it couldn’t tell Black riders’ from white riders’. King was convicted. Gilmore lost her job; with King’s help, she began serving meals at home."
+    },
+    {
+      "label": "November 13",
+      "text": "The city went after the carpool next. King was in court over it on November 13, 1956, when a reporter brought news: the Supreme Court had ruled against bus segregation. Four women had brought that case. One, Claudette Colvin, had been arrested at 15, nine months before Parks.\n\nThe local judge halted the carpool that same day. People stayed off the buses five more weeks, until the order arrived."
+    }
+  ],
+  "meaning": "Mary Fair Burks of the Women’s Political Council credited “the nameless cooks and maids who walked endless miles for a year.” For Gilmore, the point was “letting the bus company know that we were all human.”",
+  "closing": "Who is keeping something you value going, without a name on it?",
+  "related": [
+    {
+      "id": "MD000258",
+      "why": "What Sam Cooke sang after a motel turned him away in 1963."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Georgia Gilmore, the cook who funded the movement (NPR)",
+      "url": "https://www.npr.org/sections/thesalt/2018/01/15/577675950/meet-the-fearless-cook-who-secretly-fed-and-funded-the-civil-rights-movement"
+    },
+    {
+      "kind": "read",
+      "title": "Jo Ann Robinson’s own account of the first days (PDF)",
+      "url": "https://nationalhumanitiescenter.org/pds/maai3/protest/text5/robinsonbusboycott.pdf"
+    },
+    {
+      "kind": "see",
+      "title": "A nearly empty Montgomery bus, 1956 (National Archives)",
+      "url": "https://catalog.archives.gov/id/7452358"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "image": {
+    "status": "obtained",
+    "file": "MD000883.jpg",
+    "render": "original",
+    "description": "A court exhibit in white lines on black: the seats of a Montgomery bus seen from above, with “Rosa Parks” written beside one of them. It was filed in Browder v. Gayle, the case that ended segregation on the buses.",
+    "creator": "Unknown (exhibit in Browder v. Gayle, U.S. District Court, 1956)",
+    "source_page": "https://catalog.archives.gov/id/596069",
+    "file_url": "https://catalog.archives.gov/medialz/atlanta/rg-021/279193/279205/04767_2000_001_A.jpg",
+    "license": "Public domain (National Archives: use unrestricted)",
+    "credit": "National Archives, Records of District Courts of the United States, National Archives Identifier 596069",
+    "accessed": "2026-12-29",
+    "modifications": "none",
+    "restrictions": null,
+    "sha256": "9cc691a020b03085bfec8960ea4957670d9562e7947c99203c555a280b5042a5",
+    "bytes": 193651,
+    "width": 1033,
+    "height": 1200
+  },
+  "drawing": {
+    "file": "MD000883-drawing.svg",
+    "description": "A 1950s station wagon whose wheels are lattice-topped pies, steam rising above it. Labelled FROM NOWHERE."
+  },
+  "sources": [
+    {
+      "title": "Browder v. Gayle, 352 U.S. 903",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+      "accessed": "2026-12-29",
+      "supports": "Headline: 381 days"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "Headline and Monday: called as a one-day protest, December 5"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "Body: Parks’s arrest; King’s rise"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "Monday: Robinson’s leaflets"
+    },
+    {
+      "title": "The Montgomery Bus Boycott and the Women Who Started It: The Memoir of Jo Ann Gibson Robinson, ch. 2 (PDF)",
+      "publisher": "National Humanities Center",
+      "url": "https://nationalhumanitiescenter.org/pds/maai3/protest/text5/robinsonbusboycott.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Monday: two motorcycle policemen per bus, to protect riders"
+    },
+    {
+      "title": "The Montgomery Bus Boycott and the Women Who Started It: The Memoir of Jo Ann Gibson Robinson, ch. 2 (PDF)",
+      "publisher": "National Humanities Center",
+      "url": "https://nationalhumanitiescenter.org/pds/maai3/protest/text5/robinsonbusboycott.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Monday: police expected bullying"
+    },
+    {
+      "title": "The Montgomery Bus Boycott and the Women Who Started It: The Memoir of Jo Ann Gibson Robinson, ch. 2 (PDF)",
+      "publisher": "National Humanities Center",
+      "url": "https://nationalhumanitiescenter.org/pds/maai3/protest/text5/robinsonbusboycott.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Monday: the few riders took fright and took a cab"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "Monday: 90 percent"
+    },
+    {
+      "title": "The Montgomery Bus Boycott and the Women Who Started It: The Memoir of Jo Ann Gibson Robinson, ch. 2 (PDF)",
+      "publisher": "National Humanities Center",
+      "url": "https://nationalhumanitiescenter.org/pds/maai3/protest/text5/robinsonbusboycott.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Monday: the crowd’s answer"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "A small request: the demands"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "A small request: refused"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "A small request: about 300 cars"
+    },
+    {
+      "title": "Georgia Gilmore",
+      "publisher": "Encyclopedia of Alabama",
+      "url": "https://encyclopediaofalabama.org/article/georgia-gilmore/",
+      "accessed": "2026-12-29",
+      "supports": "A small request / The club: gasoline and repairs"
+    },
+    {
+      "title": "Georgia Gilmore",
+      "publisher": "Encyclopedia of Alabama",
+      "url": "https://encyclopediaofalabama.org/article/georgia-gilmore/",
+      "accessed": "2026-12-29",
+      "supports": "The club: where they sold, and to whom"
+    },
+    {
+      "title": "Georgia Gilmore",
+      "publisher": "Encyclopedia of Alabama",
+      "url": "https://encyclopediaofalabama.org/article/georgia-gilmore/",
+      "accessed": "2026-12-29",
+      "supports": "The club: the group, its name and its purpose"
+    },
+    {
+      "title": "Meet the Fearless Cook Who Secretly Fed — and Funded — the Civil Rights Movement",
+      "publisher": "NPR, 2018",
+      "url": "https://www.npr.org/sections/thesalt/2018/01/15/577675950/meet-the-fearless-cook-who-secretly-fed-and-funded-the-civil-rights-movement",
+      "accessed": "2026-12-29",
+      "supports": "The club: a safe way to help"
+    },
+    {
+      "title": "Nourishing the Movement: Georgia Gilmore’s Club from Nowhere during the Montgomery Bus Boycott (Sylvia Marshall, MA thesis, PDF)",
+      "publisher": "University of North Carolina at Charlotte, 2022",
+      "url": "https://ninercommons.charlotte.edu/record/1945/files/Marshall_uncc_0694N_13112.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The club: what the name was for"
+    },
+    {
+      "title": "Interview with Georgia Teresa Gilmore, 1986, for Eyes on the Prize (transcript)",
+      "publisher": "American Archive of Public Broadcasting / Washington University in St. Louis",
+      "url": "https://s3.amazonaws.com/americanarchive.org/transcripts/cpb-aacip-151-gm81j9838j/cpb-aacip-151-gm81j9838j-transcript.json",
+      "accessed": "2026-12-29",
+      "supports": "The club: two sides of town"
+    },
+    {
+      "title": "Interview with Georgia Teresa Gilmore, 1986, for Eyes on the Prize (transcript)",
+      "publisher": "American Archive of Public Broadcasting / Washington University in St. Louis",
+      "url": "https://s3.amazonaws.com/americanarchive.org/transcripts/cpb-aacip-151-gm81j9838j/cpb-aacip-151-gm81j9838j-transcript.json",
+      "accessed": "2026-12-29",
+      "supports": "The club: the claps"
+    },
+    {
+      "title": "State of Alabama v. M. L. King, Jr., Nos. 7399 and 9593",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/state-alabama-v-m-l-king-jr-nos-7399-and-9593",
+      "accessed": "2026-12-29",
+      "supports": "The witness: March 1956, 31 witnesses"
+    },
+    {
+      "title": "State of Alabama v. M. L. King, Jr., Nos. 7399 and 9593",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/state-alabama-v-m-l-king-jr-nos-7399-and-9593",
+      "accessed": "2026-12-29",
+      "supports": "The witness: the charge"
+    },
+    {
+      "title": "State of Alabama v. M. L. King, Jr., Nos. 7399 and 9593",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/state-alabama-v-m-l-king-jr-nos-7399-and-9593",
+      "accessed": "2026-12-29",
+      "supports": "The witness: convicted"
+    },
+    {
+      "title": "Nourishing the Movement: Georgia Gilmore’s Club from Nowhere during the Montgomery Bus Boycott (Sylvia Marshall, MA thesis, PDF)",
+      "publisher": "University of North Carolina at Charlotte, 2022",
+      "url": "https://ninercommons.charlotte.edu/record/1945/files/Marshall_uncc_0694N_13112.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The witness: left at the stop"
+    },
+    {
+      "title": "Meet the Fearless Cook Who Secretly Fed — and Funded — the Civil Rights Movement",
+      "publisher": "NPR, 2018",
+      "url": "https://www.npr.org/sections/thesalt/2018/01/15/577675950/meet-the-fearless-cook-who-secretly-fed-and-funded-the-civil-rights-movement",
+      "accessed": "2026-12-29",
+      "supports": "The witness: her point about the money, told in our words because printed versions differ"
+    },
+    {
+      "title": "Georgia Gilmore",
+      "publisher": "Encyclopedia of Alabama",
+      "url": "https://encyclopediaofalabama.org/article/georgia-gilmore/",
+      "accessed": "2026-12-29",
+      "supports": "The witness: job lost; King’s help"
+    },
+    {
+      "title": "Georgia Gilmore",
+      "publisher": "Encyclopedia of Alabama",
+      "url": "https://encyclopediaofalabama.org/article/georgia-gilmore/",
+      "accessed": "2026-12-29",
+      "supports": "The witness: meals at home"
+    },
+    {
+      "title": "Browder v. Gayle, 352 U.S. 903",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+      "accessed": "2026-12-29",
+      "supports": "November 13: the news in court"
+    },
+    {
+      "title": "Browder v. Gayle, 352 U.S. 903",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+      "accessed": "2026-12-29",
+      "supports": "November 13: four women’s case"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "November 13: Colvin, 15"
+    },
+    {
+      "title": "The Montgomery Bus Boycott",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/montgomery-bus-boycott.htm",
+      "accessed": "2026-12-29",
+      "supports": "November 13: nine months before Parks"
+    },
+    {
+      "title": "Supreme Court affirms Browder; MIA car pool enjoined",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/supreme-court-affirms-browder-mia-car-pool-enjoined",
+      "accessed": "2026-12-29",
+      "supports": "November 13: carpool halted the same day"
+    },
+    {
+      "title": "Browder v. Gayle, 352 U.S. 903",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+      "accessed": "2026-12-29",
+      "supports": "November 13: the order arrives; the end, December 20"
+    },
+    {
+      "title": "Montgomery Bus Boycott",
+      "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford",
+      "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Burks"
+    },
+    {
+      "title": "Interview with Georgia Teresa Gilmore, 1986, for Eyes on the Prize (transcript)",
+      "publisher": "American Archive of Public Broadcasting / Washington University in St. Louis",
+      "url": "https://s3.amazonaws.com/americanarchive.org/transcripts/cpb-aacip-151-gm81j9838j/cpb-aacip-151-gm81j9838j-transcript.json",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Gilmore"
+    }
+  ],
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

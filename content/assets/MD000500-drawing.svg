@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62 96c4-10 10-14 16-22 4-6 8-10 14-12h16c8 4 12 10 18 18 4 6 8 10 12 16"/>
+    <path d="M92 62V48h16v14"/>
+    <path d="M90 48l10-8 10 8"/>
+    <path d="M100 40V14"/>
+    <path d="M97 18l3-4 3 4" stroke-width="1"/>
+    <path d="M74 86h52M80 86v-6h8v6M112 86v-6h8v6" stroke-width="1"/>
+    <path d="M14 96q8-4 16 0t16 0 16 0M138 96q8-4 16 0t16 0 16 0"/>
+    <path d="M14 106q8-4 16 0t16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0" stroke-width="1"/>
+    <path d="M138 90h48" stroke-width="1.2"/>
+    <path d="M146 90v24M162 90v24M178 90v24" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">HIGH TIDE</text>
+</svg>

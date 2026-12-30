@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 40 L158 40 L158 48 L42 48 Z"/>
+    <path d="M92 48 L96 89 M108 48 L104 89"/>
+    <circle cx="100" cy="92" r="27"/>
+    <path d="M88 67.8 L88 116.2 M112 67.8 L112 116.2"/>
+    <circle cx="100" cy="92" r="4.5"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="0.8" stroke-linecap="round">
+    <path d="M30 119.5 L170 119.5"/>
+  </g>
+  <text x="100" y="139" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WHEEL AND AXLE</text>
+</svg>

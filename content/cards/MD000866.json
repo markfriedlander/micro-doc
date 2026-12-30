@@ -1,0 +1,333 @@
+{
+  "id": "MD000866",
+  "subject": {
+    "title": "Colombia",
+    "canon_ref": "canon.txt:1337"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In Colombia, the Andes split into three.",
+  "turn": "What does that do to birds, and to people?",
+  "body": "Soon after entering Colombia, the Andes branch into three, with deep, warm valleys between. For travelers a century ago, that meant mules, riverboats and weeks. Some birds were cut off enough, one naturalist wrote, for new kinds to arise. Colombia has nearly 2,000 bird species, more than anywhere else.",
+  "story": [
+    {
+      "label": "Mrs. Kerr",
+      "text": "In 1908 the American Museum of Natural History bought 194 Colombian bird skins from a Mrs. Elizabeth Kerr. She worked mostly alone, with a rifle and a tent. Some nights, she wrote, she spent up a tree among monkeys.\n\nLater the museum sent her to the Atrato Valley. In 1917 her birds were still its only ones from there, apart from two men’s finds at two sites.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000866-b1.jpg",
+        "description": "A sooty ant tanager, dark grey with a red crest and throat, on a branch in Colombia. Kerr collected this species near Honda in 1907.",
+        "creator": "Christoph Moning",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Habia_gutturalis_267546048.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Habia_gutturalis_267546048.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Photo: Christoph Moning, CC BY 4.0, via iNaturalist and Wikimedia Commons",
+        "accessed": "2026-12-29",
+        "modifications": "Downscaled from 2048 × 1282 to 1600 px on the long edge with sips. No crop.",
+        "restrictions": "attribution required if redistributed",
+        "sha256": "cae0b1f5a927d457549a9afffecf378a21d007b3129633c09e2b54755ab607ec",
+        "bytes": 313158,
+        "width": 1600,
+        "height": 1001
+      }
+    },
+    {
+      "label": "Next door",
+      "text": "The museum’s Frank Chapman sent teams across Colombia from 1910 to 1915. Off the rivers and a few railways, they moved by pack animal and porter. People in one district, he wrote, often couldn’t describe the next.\n\nIn 1919, Barranquilla to Bogotá took 15 to 20 days by boat and train, says the magazine *Semana*. In 1921 a Colombian-German airline, now Avianca, began regular seaplane flights. It took a day."
+    },
+    {
+      "label": "A warm sea",
+      "text": "Of 230 mid-mountain species, Chapman counted 121 on all three ranges, 62 on just one. At a gap in Panama, he wrote, some could no more cross hot lowland “than they could an intervening sea.”\n\nBut a 2014 study of lowland rainforest birds suggested most of their species arose after the Andes’ major uplift. What mattered most: how long a lineage had been there, and how well it could move."
+    },
+    {
+      "label": "A new island",
+      "text": "In 1911 Chapman’s collectors worked San Antonio, a cloud-forest ridge near Cali. By 1959 its forest cover had fallen from 95 to 50 percent, and 33 forest species were gone. For three decades the forest held steady. Fifteen more vanished anyway.\n\nThe main cause, researchers found, was lost connections to other forests. Later the forest spread again. Seventeen species came back."
+    },
+    {
+      "label": "Going back",
+      "text": "Gustavo Kattan, who studied San Antonio for years, dreamed of repeating the old expeditions across Colombia. Colombian scientists are now doing it.\n\nPreparing for one in 2020, Juliana Soto read “The Mrs. Kerr Collection” in Chapman’s book, and her heart sped up. She and a team of Colombian women went back to the forests west of Honda. They recorded 89 species. Kerr had collected 26 of them in 1907."
+    }
+  ],
+  "closing": "When does being cut off make something new, and when does it end it?",
+  "related": [
+    {
+      "id": "MD000134",
+      "why": "Another line in nature, found by a bird collector: this one runs through the sea itself."
+    },
+    {
+      "id": "MD000713",
+      "why": "Real islands, and what living apart does to the animals on them."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Following in the footsteps of Elizabeth Kerr, by Juliana Soto",
+      "url": "https://news.illinois.edu/following-in-the-footsteps-of-early-20th-century-naturalist-elizabeth-kerr/"
+    },
+    {
+      "kind": "read",
+      "title": "Elizabeth Kerr’s story, in Spanish (Mongabay)",
+      "url": "https://es.mongabay.com/2023/04/elizabeth-kerr-primera-ornitologa-en-colombia/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "image": {
+    "status": "obtained",
+    "file": "MD000866.jpg",
+    "render": "original",
+    "description": "Tall, thin Quindío wax palms rising above a green valley between mountain slopes, under broken cloud: the Cocora Valley, Colombia.",
+    "creator": "Estebanhphoto",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Paisaje_Valle_del_Cocora.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Paisaje_Valle_del_Cocora.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Photo: Estebanhphoto, CC BY 4.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 6000 × 4000 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "a507f078c1a3bdc5736310ed00381d0a4fa88b51ab67b6b88c4799645399bd59",
+    "bytes": 657030,
+    "width": 2000,
+    "height": 1333
+  },
+  "drawing": {
+    "file": "MD000866-drawing.svg",
+    "description": "Schematic, not a map: three mountain ranges standing in a sea of small waves, with a bird perched on the middle summit. Labelled THREE RANGES."
+  },
+  "sources": [
+    {
+      "title": "Following in the footsteps of early 20th century naturalist Elizabeth Kerr",
+      "publisher": "University of Illinois News Bureau (Juliana Soto)",
+      "url": "https://news.illinois.edu/following-in-the-footsteps-of-early-20th-century-naturalist-elizabeth-kerr/",
+      "accessed": "2026-12-29",
+      "supports": "Mrs. Kerr and Going back: worked mostly alone; the tanager near Honda in 1907 (picture)"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/download/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Headline and body: the Andes branch into three just inside Colombia"
+    },
+    {
+      "title": "Colombia",
+      "publisher": "National Audubon Society",
+      "url": "https://www.audubon.org/conservation/americas/colombia",
+      "accessed": "2026-12-29",
+      "supports": "Body: nearly 2,000 species, more than any other country"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/download/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Mrs. Kerr: the 194 skins"
+    },
+    {
+      "title": "Elizabeth Kerr: la fascinante y poco conocida historia de la científica que recolectó más de 500 aves en Colombia",
+      "publisher": "Mongabay Latam",
+      "url": "https://es.mongabay.com/2023/04/elizabeth-kerr-primera-ornitologa-en-colombia/",
+      "accessed": "2026-12-29",
+      "supports": "Mrs. Kerr: bought by the museum in 1908"
+    },
+    {
+      "title": "Elizabeth Kerr: la fascinante y poco conocida historia de la científica que recolectó más de 500 aves en Colombia",
+      "publisher": "Mongabay Latam",
+      "url": "https://es.mongabay.com/2023/04/elizabeth-kerr-primera-ornitologa-en-colombia/",
+      "accessed": "2026-12-29",
+      "supports": "Mrs. Kerr: alone, with a rifle and a tent"
+    },
+    {
+      "title": "Elizabeth Kerr: la fascinante y poco conocida historia de la científica que recolectó más de 500 aves en Colombia",
+      "publisher": "Mongabay Latam",
+      "url": "https://es.mongabay.com/2023/04/elizabeth-kerr-primera-ornitologa-en-colombia/",
+      "accessed": "2026-12-29",
+      "supports": "Mrs. Kerr: nights in a tree, from her Collier’s article"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/download/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Mrs. Kerr: sent to the Atrato; nearly the museum’s only birds from there"
+    },
+    {
+      "title": "Reexpedición Colombia: Entender el pasado para empoderar acciones que fortalezcan el conocimiento y conservación de las aves",
+      "publisher": "Biota Colombiana (Instituto Humboldt), via Redalyc",
+      "url": "https://www.redalyc.org/journal/491/49170176015/49170176015.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Next door: Chapman’s expeditions, 1910–1915"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/download/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Next door and body: pack animals and porters"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/download/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Next door: people of one district couldn’t describe the next"
+    },
+    {
+      "title": "Hace 91 años",
+      "publisher": "Semana",
+      "url": "https://www.semana.com/especiales/articulo/hace-91-anos/61012-3",
+      "accessed": "2026-12-29",
+      "supports": "Next door and body: 15–20 days in 1919"
+    },
+    {
+      "title": "Hace 91 años",
+      "publisher": "Semana",
+      "url": "https://www.semana.com/especiales/articulo/hace-91-anos/61012-3",
+      "accessed": "2026-12-29",
+      "supports": "Next door: a day by seaplane from 1921"
+    },
+    {
+      "title": "Veranillo",
+      "publisher": "El Espectador (Adolfo Meisel Roca)",
+      "url": "https://www.elespectador.com/opinion/columnistas/adolfo-meisel-roca/veranillo-column-338276/",
+      "accessed": "2026-12-29",
+      "supports": "Next door: Colombian and German founders"
+    },
+    {
+      "title": "Scadta: cuando en Barranquilla se dio origen a la aviación comercial",
+      "publisher": "El Heraldo",
+      "url": "https://www.elheraldo.co/entretenimiento/2019/03/19/scadta-cuando-en-barranquilla-se-dio-origen-a-la-aviacion-comercial-609380/",
+      "accessed": "2026-12-29",
+      "supports": "Next door: SCADTA is now Avianca"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/stream/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Body: cut off enough for new kinds to arise"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/stream/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "A warm sea: 121 of 230 species on all three ranges"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/stream/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "A warm sea: 62 on just one range (31, 9 and 22)"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/download/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "A warm sea: the lowland as a sea, said of the gap in Panama"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/download/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "A warm sea: the gap is in Panama"
+    },
+    {
+      "title": "The drivers of tropical speciation",
+      "publisher": "Nature 515 (2014), abstract via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25209666&rettype=abstract&retmode=text",
+      "accessed": "2026-12-29",
+      "supports": "A warm sea: what mattered most"
+    },
+    {
+      "title": "The drivers of tropical speciation",
+      "publisher": "Nature 515 (2014), abstract via PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25209666&rettype=abstract&retmode=text",
+      "accessed": "2026-12-29",
+      "supports": "A warm sea: most species arose after the main uplift"
+    },
+    {
+      "title": "Reexpedición Colombia: Entender el pasado para empoderar acciones que fortalezcan el conocimiento y conservación de las aves",
+      "publisher": "Biota Colombiana (Instituto Humboldt), via Redalyc",
+      "url": "https://www.redalyc.org/journal/491/49170176015/49170176015.pdf",
+      "accessed": "2026-12-29",
+      "supports": "A new island: Chapman’s collectors at San Antonio in 1911"
+    },
+    {
+      "title": "The Distribution of Bird-Life in Colombia",
+      "publisher": "American Museum of Natural History, 1917 (Frank M. Chapman), via Internet Archive",
+      "url": "https://archive.org/download/distributionbir00chapgoog/distributionbir00chapgoog_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "A new island: near Cali"
+    },
+    {
+      "title": "Bird extirpations and community dynamics in an Andean cloud forest over 100 years of land-use change",
+      "publisher": "Palacio, Kattan and Pimm, Conservation Biology (2020), abstract at Scholars@Duke",
+      "url": "https://scholars.duke.edu/publication/1416719",
+      "accessed": "2026-12-29",
+      "supports": "A new island: forest cover and species lost"
+    },
+    {
+      "title": "Bird extirpations and community dynamics in an Andean cloud forest over 100 years of land-use change",
+      "publisher": "Palacio, Kattan and Pimm, Conservation Biology (2020), abstract at Scholars@Duke",
+      "url": "https://scholars.duke.edu/publication/1416719",
+      "accessed": "2026-12-29",
+      "supports": "A new island: the return, and the main cause"
+    },
+    {
+      "title": "Reexpedición Colombia: Entender el pasado para empoderar acciones que fortalezcan el conocimiento y conservación de las aves",
+      "publisher": "Biota Colombiana (Instituto Humboldt), via Redalyc",
+      "url": "https://www.redalyc.org/journal/491/49170176015/49170176015.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Going back: Kattan’s dream"
+    },
+    {
+      "title": "Following in the footsteps of early 20th century naturalist Elizabeth Kerr",
+      "publisher": "University of Illinois News Bureau (Juliana Soto)",
+      "url": "https://news.illinois.edu/following-in-the-footsteps-of-early-20th-century-naturalist-elizabeth-kerr/",
+      "accessed": "2026-12-29",
+      "supports": "Going back: Soto finds the name"
+    },
+    {
+      "title": "Following in the footsteps of early 20th century naturalist Elizabeth Kerr",
+      "publisher": "University of Illinois News Bureau (Juliana Soto)",
+      "url": "https://news.illinois.edu/following-in-the-footsteps-of-early-20th-century-naturalist-elizabeth-kerr/",
+      "accessed": "2026-12-29",
+      "supports": "Going back: the all-women team"
+    },
+    {
+      "title": "Following in the footsteps of early 20th century naturalist Elizabeth Kerr",
+      "publisher": "University of Illinois News Bureau (Juliana Soto)",
+      "url": "https://news.illinois.edu/following-in-the-footsteps-of-early-20th-century-naturalist-elizabeth-kerr/",
+      "accessed": "2026-12-29",
+      "supports": "Going back: 89 species, 26 of them Kerr’s"
+    },
+    {
+      "title": "Elizabeth Kerr: la fascinante y poco conocida historia de la científica que recolectó más de 500 aves en Colombia",
+      "publisher": "Mongabay Latam",
+      "url": "https://es.mongabay.com/2023/04/elizabeth-kerr-primera-ornitologa-en-colombia/",
+      "accessed": "2026-12-29",
+      "supports": "Going back: the year 2020"
+    }
+  ],
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

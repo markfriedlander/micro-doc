@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="50" y="62" width="64" height="34" rx="3"/>
+    <path d="M60 62v-8h44v8"/>
+    <circle cx="68" cy="80" r="9"/><circle cx="68" cy="80" r="3" fill="currentColor"/>
+    <circle cx="96" cy="80" r="9"/><circle cx="96" cy="80" r="3" fill="currentColor"/>
+    <path d="M10 104h180" stroke-width="1"/>
+    <path d="M126 70c6 4 6 14 0 18M136 64c10 8 10 24 0 32M146 58c14 12 14 34 0 46"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STREET LEVEL</text>
+</svg>

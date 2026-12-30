@@ -1,0 +1,348 @@
+{
+  "id": "MD000803",
+  "subject": {
+    "title": "Marie Curie – Radioactivity",
+    "canon_ref": "canon.txt:203"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1898",
+    "kind": "discovered",
+    "start": 1898,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "An ore gave off stronger rays than the uranium in it.",
+  "turn": "So Marie Curie made the same mineral herself.",
+  "body": "In 1898 Marie Curie found two uranium minerals giving off far stronger rays than uranium itself. She made a copy of one from pure ingredients. The copy was weak. Something unknown, she reasoned, was hiding in the real stone. With her husband Pierre, she traced it to polonium and radium.",
+  "story": [
+    {
+      "label": "Only the amount",
+      "text": "Henri Becquerel had found that uranium gives off rays. In a damp Paris storeroom, Marie Curie measured them. The rays let air carry a faint electric current, and an instrument Pierre and his brother had invented could read it.\n\nWet or dry, pure or in a compound, in light or heat: only the amount of uranium mattered. The rays, she proposed, were a property of its atoms."
+    },
+    {
+      "label": "Two chalcolites",
+      "text": "Then no mineral should beat pure uranium. Yet chalcolite, a crystal of copper, uranium and phosphate, read 52 on her scale. Uranium read 24. She made sure it wasn’t an error.\n\nThen the test: she grew chalcolite from pure ingredients. It read 9, in line with its uranium. Same recipe, less than a fifth of the rays. The stone held something the recipe didn’t.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000803-b2.jpg",
+        "description": "Torbernite, the green copper-uranium phosphate mineral that Curie called chalcolite. This specimen is from the Margabal Mine in Aveyron, France.",
+        "creator": "James St. John",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Torbernite_(Margabal_Mine,_Aveyron_Department,_France)_1.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Torbernite_%28Margabal_Mine%2C_Aveyron_Department%2C_France%29_1.jpg",
+        "license": "CC BY 2.0",
+        "credit": "James St. John, CC BY 2.0, via Wikimedia Commons",
+        "accessed": "2026-12-29",
+        "modifications": "Downscaled from 1984 × 2186 to 1600 px on the long edge with sips; no crop.",
+        "restrictions": "attribution required if redistributed",
+        "sha256": "9fc1089df0ec5398f21e7594c4a8cc466a2cac4c0f46a5bdeebc5eb2f965d55a",
+        "width": 1452,
+        "height": 1600,
+        "bytes": 877477
+      }
+    },
+    {
+      "label": "Following a number",
+      "text": "Pierre left his crystals to join her. They took the other ore, pitchblende, apart with acids, measuring after each step to see where the activity went.\n\nBy July they had a substance about four hundred times as active as uranium. Its spectrum showed no new line to confirm an element. They proposed a name anyway: polonium, for her native Poland."
+    },
+    {
+      "label": "Weighing it",
+      "text": "In December, with Gustave Bémont, they announced radium. They had hoped, she said in 1911, for several percent. They got tenths of a gram per ton.\n\nIn a leaky shed she stirred boiling masses with an iron rod nearly her size. At night, she wrote, the tubes glowed “like faint, fairy lights.” In 1907, with 0.4 gram of very pure salt, she measured radium’s atomic weight: 226.45."
+    }
+  ],
+  "closing": "How do you look for something nobody has ever seen?",
+  "related": [
+    {
+      "id": "MD000770",
+      "why": "The unknown rays that came first, and that everyone else was busy studying."
+    },
+    {
+      "id": "MD000685",
+      "why": "What came of the energy inside the atom."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Her 1898 paper with its table of readings, annotated",
+      "url": "https://web.lemoyne.edu/giunta/EA/CURIEann.HTML"
+    },
+    {
+      "kind": "read",
+      "title": "Her Nobel lecture, 1911: the chalcolite test in her own words",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/"
+    },
+    {
+      "kind": "read",
+      "title": "Marie Curie and the science of radioactivity: an online exhibit",
+      "url": "https://history.aip.org/exhibits/curie/resbr1.htm"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Elements and Atoms, chapter 18: Marie Curie’s 1898 paper, annotated by Carmen Giunta",
+      "publisher": "Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/EA/CURIEann.HTML",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body, Two chalcolites: the readings compared"
+    },
+    {
+      "title": "“Rays emitted by compounds of uranium and of thorium,” by Marie Sklodowska Curie (1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curie98.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body: two minerals far more active than uranium"
+    },
+    {
+      "title": "“Rays emitted by compounds of uranium and of thorium,” by Marie Sklodowska Curie (1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curie98.html",
+      "accessed": "2026-12-29",
+      "supports": "Body, Two chalcolites: something unknown in the minerals"
+    },
+    {
+      "title": "“Rays emitted by compounds of uranium and of thorium,” by Marie Sklodowska Curie (1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curie98.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Body, Two chalcolites: the copy"
+    },
+    {
+      "title": "“Rays emitted by compounds of uranium and of thorium,” by Marie Sklodowska Curie (1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curie98.html",
+      "accessed": "2026-12-29",
+      "supports": "Two chalcolites: uranium read 24 (units of 10⁻¹² ampere)"
+    },
+    {
+      "title": "“Rays emitted by compounds of uranium and of thorium,” by Marie Sklodowska Curie (1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curie98.html",
+      "accessed": "2026-12-29",
+      "supports": "Two chalcolites: the copy read 9"
+    },
+    {
+      "title": "“Rays emitted by compounds of uranium and of thorium,” by Marie Sklodowska Curie (1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curie98.html",
+      "accessed": "2026-12-29",
+      "supports": "Two chalcolites: the natural mineral read 52"
+    },
+    {
+      "title": "Marie Curie: Research Breakthroughs (X-rays and Uranium Rays)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/resbr1.htm",
+      "accessed": "2026-12-29",
+      "supports": "Only the amount: Becquerel’s discovery"
+    },
+    {
+      "title": "Marie Curie: Research Breakthroughs (X-rays and Uranium Rays)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/resbr1.htm",
+      "accessed": "2026-12-29",
+      "supports": "Only the amount: the storeroom"
+    },
+    {
+      "title": "Marie Curie: Research Breakthroughs (X-rays and Uranium Rays)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/resbr1.htm",
+      "accessed": "2026-12-29",
+      "supports": "Only the amount: the instrument"
+    },
+    {
+      "title": "Marie Curie: Research Breakthroughs (X-rays and Uranium Rays)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/resbr1.htm",
+      "accessed": "2026-12-29",
+      "supports": "Only the amount: the current in air"
+    },
+    {
+      "title": "Marie Curie: Research Breakthroughs (X-rays and Uranium Rays)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/resbr1.htm",
+      "accessed": "2026-12-29",
+      "supports": "Only the amount: wet or dry, pure or compound, light or heat"
+    },
+    {
+      "title": "Marie Curie in Her Own Words: Discovering Radium (from her book Pierre Curie)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_07.html",
+      "accessed": "2026-12-29",
+      "supports": "Only the amount: only the quantity of uranium counts"
+    },
+    {
+      "title": "Marie Curie: Research Breakthroughs (X-rays and Uranium Rays)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/resbr1.htm",
+      "accessed": "2026-12-29",
+      "supports": "Only the amount: a property of the atoms, as a hypothesis"
+    },
+    {
+      "title": "Marie Curie: Nobel Lecture, December 11, 1911",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "accessed": "2026-12-29",
+      "supports": "Two chalcolites: no mineral should beat uranium"
+    },
+    {
+      "title": "Marie Curie in Her Own Words: Discovering Radium (from her book Pierre Curie)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_07.html",
+      "accessed": "2026-12-29",
+      "supports": "Two chalcolites: she ruled out error"
+    },
+    {
+      "title": "Marie Curie: Nobel Lecture, December 11, 1911",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "accessed": "2026-12-29",
+      "supports": "Two chalcolites: the copy matched its uranium"
+    },
+    {
+      "title": "Elements and Atoms, chapter 18: Marie Curie’s 1898 paper, annotated by Carmen Giunta",
+      "publisher": "Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/EA/CURIEann.HTML",
+      "accessed": "2026-12-29",
+      "supports": "Two chalcolites, picture: chalcolite is torbernite"
+    },
+    {
+      "title": "Marie Curie in Her Own Words: Discovering Radium (from her book Pierre Curie)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_07.html",
+      "accessed": "2026-12-29",
+      "supports": "Following a number: Pierre joins"
+    },
+    {
+      "title": "Marie Curie: Nobel Lecture, December 11, 1911",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "accessed": "2026-12-29",
+      "supports": "Following a number: the method"
+    },
+    {
+      "title": "“On a New Radioactive Substance Contained in Pitchblende,” by Pierre and Marie Curie (July 1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curiespo.html",
+      "accessed": "2026-12-29",
+      "supports": "Following a number: acids"
+    },
+    {
+      "title": "“On a New Radioactive Substance Contained in Pitchblende,” by Pierre and Marie Curie (July 1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curiespo.html",
+      "accessed": "2026-12-29",
+      "supports": "Following a number: four hundred times"
+    },
+    {
+      "title": "“On a New Radioactive Substance Contained in Pitchblende,” by Pierre and Marie Curie (July 1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curiespo.html",
+      "accessed": "2026-12-29",
+      "supports": "Following a number: no new line"
+    },
+    {
+      "title": "“On a New Radioactive Substance Contained in Pitchblende,” by Pierre and Marie Curie (July 1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curiespo.html",
+      "accessed": "2026-12-29",
+      "supports": "Following a number: the name"
+    },
+    {
+      "title": "Marie Curie: The Discovery of Polonium and Radium",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/resbr2.htm",
+      "accessed": "2026-12-29",
+      "supports": "Following a number: July 1898"
+    },
+    {
+      "title": "Marie Curie: The Discovery of Polonium and Radium",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/resbr2.htm",
+      "accessed": "2026-12-29",
+      "supports": "Body, Weighing it: radium, December 1898"
+    },
+    {
+      "title": "“On a new, strongly radioactive substance, contained in pitchblende,” by Pierre Curie, Marie Curie and Gustave Bémont (December 1898), translated",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/giunta/curiesra.html",
+      "accessed": "2026-12-29",
+      "supports": "Weighing it: Bémont signed the radium paper with them"
+    },
+    {
+      "title": "Marie Curie: Nobel Lecture, December 11, 1911",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "accessed": "2026-12-29",
+      "supports": "Weighing it: the hope, as she told it in 1911"
+    },
+    {
+      "title": "Marie Curie: Nobel Lecture, December 11, 1911",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "accessed": "2026-12-29",
+      "supports": "Weighing it: how little there was"
+    },
+    {
+      "title": "Marie Curie in Her Own Words: The Struggle to Isolate Radium (from her Autobiographical Notes)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_08.html",
+      "accessed": "2026-12-29",
+      "supports": "Weighing it: the shed"
+    },
+    {
+      "title": "Marie Curie in Her Own Words: The Struggle to Isolate Radium (from her Autobiographical Notes)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_08.html",
+      "accessed": "2026-12-29",
+      "supports": "Weighing it: the iron rod"
+    },
+    {
+      "title": "Marie Curie in Her Own Words: The Struggle to Isolate Radium (from her Autobiographical Notes)",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_08.html",
+      "accessed": "2026-12-29",
+      "supports": "Weighing it: the glow"
+    },
+    {
+      "title": "Marie Curie: Nobel Lecture, December 11, 1911",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+      "accessed": "2026-12-29",
+      "supports": "Weighing it: the atomic weight"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000803.jpg",
+    "render": "original",
+    "description": "Marie Curie in profile at a laboratory bench, around 1900, in a loose pale smock, one hand on what looks like a stopwatch beside her measuring instruments.",
+    "creator": "Unknown photographer",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_in_her_laboratory.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Marie_Curie_in_her_laboratory.jpg",
+    "license": "Public domain",
+    "credit": "Unknown photographer, c. 1900; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 2040 × 1423 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "4a6512f323405ba9688a72bf18e06bc5f6f454449becfe120d76fc3a6446efd8",
+    "width": 2000,
+    "height": 1395,
+    "bytes": 755629
+  },
+  "drawing": {
+    "file": "MD000803-drawing.svg",
+    "description": "Two identical clusters of crystals, each under a dial. Over the left one the needle swings far to the right; over the right one it barely moves. Label: SAME RECIPE. Schematic."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

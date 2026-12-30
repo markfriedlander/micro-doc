@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 46v62a16 16 0 0 0 16 16h22a16 16 0 0 0 16-16V8"/>
+    <path d="M78 46v62a4 4 0 0 0 4 4h22a4 4 0 0 0 4-4V8"/>
+    <path d="M66 46h12"/>
+    <path d="M66 70h12M108 34h12"/>
+    <path d="M60 70h-6M54 46v24M51 46h6M51 70h6" stroke-width="1"/>
+    <path d="M126 34h8M126 70h8M130 34v36" stroke-width="1"/>
+    <path d="M78 70h52" stroke-width="0.8" stroke-dasharray="1.5 2.5"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="70" cy="52" r="0.9"/><circle cx="74" cy="57" r="0.9"/><circle cx="70" cy="62" r="0.9"/><circle cx="74" cy="66" r="0.9"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.2">HALF THE SPACE, TWICE THE SPRING</text>
+</svg>

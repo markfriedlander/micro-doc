@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="78" cy="66" r="18.5"/>
+    <circle cx="140" cy="60" r="17.5"/>
+    <circle cx="28" cy="30" r="3.8"/>
+    <circle cx="24" cy="72" r="3.8"/>
+    <circle cx="40" cy="110" r="3.8"/>
+    <circle cx="86" cy="18" r="3.8"/>
+    <circle cx="104" cy="112" r="6.5"/>
+    <circle cx="160" cy="108" r="5.7"/>
+    <path stroke-width="1.1" d="M32.7 33.4L60.9 53.7M60.9 53.7l-4.5 -0.4M60.9 53.7l-1.8 -4.1"/>
+    <path stroke-width="1.1" d="M29.8 71.4L57.1 68.3M57.1 68.3l-3.6 2.7M57.1 68.3l-4.1 -1.9"/>
+    <path stroke-width="1.1" d="M43.8 105.6L64.3 81.9M64.3 81.9l-0.8 4.4M64.3 81.9l-4.3 1.4"/>
+    <path stroke-width="1.1" d="M85.0 23.8L81.5 45.3M81.5 45.3l-1.7 -4.2M81.5 45.3l2.9 -3.4"/>
+    <path stroke-width="1.1" d="M98.7 67.0L120.4 64.9M120.4 64.9l-3.6 2.7M120.4 64.9l-4.1 -1.9"/>
+    <path stroke-width="1.1" d="M112.7 114.4L152.0 111.6M152.0 111.6l-3.7 2.6M152.0 111.6l-4.0 -2.0"/>
+    <path stroke-width="1.1" d="M99.8 104.6L88.3 84.3M88.3 84.3l3.9 2.2M88.3 84.3l-0.1 4.5"/>
+    <path stroke-width="1.1" d="M120.3 58.9L98.6 61.0M98.6 61.0l3.6 -2.7M98.6 61.0l4.1 1.9"/>
+    <path stroke-width="1.1" d="M152.1 105.6L112.8 108.4M112.8 108.4l3.7 -2.6M112.8 108.4l4.0 2.0"/>
+  </g>
+  <text x="100" y="143" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">EACH ARROW IS A LINK</text>
+</svg>

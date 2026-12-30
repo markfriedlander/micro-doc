@@ -12,8 +12,6 @@ app/MicroDoc/Library/
 packs/
 
 # Local tooling config and secrets: never commit
-tools/.antenna_config.json
-tools/.device
 .codex-logs/
 .env
 *.p12

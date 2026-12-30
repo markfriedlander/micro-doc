@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 120H146M146 120L188 128"/>
+    <path d="M146 22V120"/>
+    <path d="M12 22H146L188 14" stroke-width="1.1"/>
+    <path d="M22 120V52H46V120M26 57H42V84H26Z" stroke-width="1"/>
+    <circle cx="66" cy="66" r="5.5"/>
+    <path d="M58 120L63 97L60 78Q66 73 72 78L70 97L77 120"/>
+    <path d="M71 82L80 90L87 86"/>
+    <path d="M84 79L95 82L92 93L81 90Z"/>
+    <circle cx="108" cy="64" r="5.5"/>
+    <path d="M101 120L105 96L102 76Q108 71 114 76L112 96L120 120"/>
+    <path d="M113 80L122 88L131 82"/>
+    <path d="M102 80L96 91L102 98"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M146 49C153 48 158 53 158 60C158 65 156 68 153 70V74C163 76 168 81 168 90V108L166 124"/>
+    <path d="M155 88V108" stroke-width="1"/>
+  </g>
+  <path d="M146 49C153 48 158 53 158 60L156 64C152 66 149 67 146 67Z" fill="currentColor"/>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">JUST MISSED HIM</text>
+</svg>

@@ -1,0 +1,260 @@
+{
+  "id": "MD000155",
+  "subject": {
+    "title": "Quantum Mechanics (Schrödinger, Heisenberg, Dirac)",
+    "canon_ref": "canon.txt:236"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": null,
+  "headline": "Two ways into the atom",
+  "body": "Werner Heisenberg worked out quantum mechanics in the form that became known as matrix mechanics. Erwin Schrödinger approached it through waves. He argued that the two were mathematically equivalent; a full proof came later. Physicists could start with very different-looking mathematics and still arrive at the same results.",
+  "closing": "Two forms of mathematics can describe the same world.",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Uncertainty Principle",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+      "accessed": "2026-12-28",
+      "supports": "Body: Heisenberg’s 1925 formalism"
+    },
+    {
+      "title": "The Uncertainty Principle",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+      "accessed": "2026-12-28",
+      "supports": "Body: it became matrix mechanics"
+    },
+    {
+      "title": "The Uncertainty Principle",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+      "accessed": "2026-12-28",
+      "supports": "Body: Schrödinger’s theory used waves"
+    },
+    {
+      "title": "The Nobel Prizes in Physics 1901-2000",
+      "publisher": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/prizes/themes/the-nobel-prize-in-physics-1901-2000/",
+      "accessed": "2026-12-28",
+      "supports": "Body and closing: a different mathematical approach, equivalent results"
+    },
+    {
+      "title": "The Uncertainty Principle, note 2",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/notes.html",
+      "accessed": "2026-12-28",
+      "supports": "Body and Repelled: Schrödinger’s argument was incomplete; a full proof came later"
+    },
+    {
+      "title": "The Uncertainty Principle",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+      "accessed": "2026-12-28",
+      "supports": "Turn: equivalent, but the approaches differed greatly"
+    },
+    {
+      "title": "Quantenspringerei: Schrödinger vs. Bohr (Helge Kragh, 2011)",
+      "publisher": "RePoSS, Centre for Science Studies, Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-014.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Repelled: said in the 1926 paper on the equivalence (Kragh says “proved”; see the Stanford note)"
+    },
+    {
+      "title": "Quantenspringerei: Schrödinger vs. Bohr (Helge Kragh, 2011)",
+      "publisher": "RePoSS, Centre for Science Studies, Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-014.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Repelled: deterred by its methods and the lack of visualizability"
+    },
+    {
+      "title": "The Uncertainty Principle",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+      "accessed": "2026-12-28",
+      "supports": "Repelled: Heisenberg to Pauli, 8 June 1926"
+    },
+    {
+      "title": "The Uncertainty Principle",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+      "accessed": "2026-12-28",
+      "supports": "Repelled: jumps that can’t be pictured"
+    },
+    {
+      "title": "The Uncertainty Principle",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+      "accessed": "2026-12-28",
+      "supports": "Repelled: Schrödinger’s atom changes continuously, as a wave"
+    },
+    {
+      "title": "Quantenspringerei: Schrödinger vs. Bohr (Helge Kragh, 2011)",
+      "publisher": "RePoSS, Centre for Science Studies, Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-014.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bedside: the visit was in October 1926"
+    },
+    {
+      "title": "Quantenspringerei: Schrödinger vs. Bohr (Helge Kragh, 2011)",
+      "publisher": "RePoSS, Centre for Science Studies, Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-014.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bedside: Bohr defended the jumps"
+    },
+    {
+      "title": "Physics and Beyond, chapter 6: Fresh Fields (1926–1927)",
+      "publisher": "Werner Heisenberg, 1971 (scan at The Information Philosopher)",
+      "url": "https://informationphilosopher.com/solutions/scientists/heisenberg/Bohr-Schrodinger.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bedside: from early morning until late at night, in Bohr’s house"
+    },
+    {
+      "title": "Physics and Beyond, chapter 6: Fresh Fields (1926–1927)",
+      "publisher": "Werner Heisenberg, 1971 (scan at The Information Philosopher)",
+      "url": "https://informationphilosopher.com/solutions/scientists/heisenberg/Bohr-Schrodinger.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bedside: “damned quantum jumping”"
+    },
+    {
+      "title": "Physics and Beyond, chapter 6: Fresh Fields (1926–1927)",
+      "publisher": "Werner Heisenberg, 1971 (scan at The Information Philosopher)",
+      "url": "https://informationphilosopher.com/solutions/scientists/heisenberg/Bohr-Schrodinger.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bedside: Schrödinger falls ill"
+    },
+    {
+      "title": "Physics and Beyond, chapter 6: Fresh Fields (1926–1927)",
+      "publisher": "Werner Heisenberg, 1971 (scan at The Information Philosopher)",
+      "url": "https://informationphilosopher.com/solutions/scientists/heisenberg/Bohr-Schrodinger.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bedside: Mrs. Bohr brings tea and cake"
+    },
+    {
+      "title": "Physics and Beyond, chapter 6: Fresh Fields (1926–1927)",
+      "publisher": "Werner Heisenberg, 1971 (scan at The Information Philosopher)",
+      "url": "https://informationphilosopher.com/solutions/scientists/heisenberg/Bohr-Schrodinger.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The bedside: tea and cake, and Bohr on the edge of the bed"
+    },
+    {
+      "title": "(Never) Mind your p’s and q’s: Von Neumann versus Jordan on the Foundations of Quantum Theory (Anthony Duncan and Michel Janssen, 2012)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/1204.6511",
+      "accessed": "2026-12-28",
+      "supports": "Dirac: at Bohr’s institute in 1926"
+    },
+    {
+      "title": "Simply Dirac: Quantum Wizard (Helge Kragh)",
+      "publisher": "Simply Charly (Pressbooks)",
+      "url": "https://web.archive.org/web/2023/https://pressbooks.pub/simplydirac/chapter/quantum-wizard/",
+      "accessed": "2026-12-28",
+      "supports": "Dirac: that autumn a general, unified formalism was missing, and he set out to supply it"
+    },
+    {
+      "title": "Simply Dirac: Quantum Wizard (Helge Kragh)",
+      "publisher": "Simply Charly (Pressbooks)",
+      "url": "https://web.archive.org/web/2023/https://pressbooks.pub/simplydirac/chapter/quantum-wizard/",
+      "accessed": "2026-12-28",
+      "supports": "Dirac: completed in December; Jordan arrived at it independently"
+    },
+    {
+      "title": "(Never) Mind your p’s and q’s: Von Neumann versus Jordan on the Foundations of Quantum Theory (Anthony Duncan and Michel Janssen, 2012)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/1204.6511",
+      "accessed": "2026-12-28",
+      "supports": "Dirac: his approach, like Jordan’s, unified wave and matrix mechanics"
+    },
+    {
+      "title": "Simply Dirac: Quantum Wizard (Helge Kragh)",
+      "publisher": "Simply Charly (Pressbooks)",
+      "url": "https://web.archive.org/web/2023/https://pressbooks.pub/simplydirac/chapter/quantum-wizard/",
+      "accessed": "2026-12-28",
+      "supports": "Dirac: present in Brussels in 1927"
+    },
+    {
+      "title": "Simply Dirac: Quantum Wizard (Helge Kragh)",
+      "publisher": "Simply Charly (Pressbooks)",
+      "url": "https://web.archive.org/web/2023/https://pressbooks.pub/simplydirac/chapter/quantum-wizard/",
+      "accessed": "2026-12-28",
+      "supports": "Dirac: “the correct equations”"
+    },
+    {
+      "title": "Quantenspringerei: Schrödinger vs. Bohr (Helge Kragh, 2011)",
+      "publisher": "RePoSS, Centre for Science Studies, Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-014.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: neither unequivocally for Bohr nor for Schrödinger"
+    },
+    {
+      "title": "Quantenspringerei: Schrödinger vs. Bohr (Helge Kragh, 2011)",
+      "publisher": "RePoSS, Centre for Science Studies, Aarhus University",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-014.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: jumps observed since the 1980s, but not abrupt in Bohr’s first sense"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000155.svg",
+    "render": "template",
+    "description": "A small grid of dots in square brackets, a matrix, beside a wave, with an equals sign below them. Labelled TWO ROUTES.",
+    "creator": "MicroDoc (original)",
+    "license": "Original work",
+    "credit": null,
+    "source_page": null,
+    "file_url": null,
+    "accessed": "2026-11-30",
+    "modifications": "None",
+    "restrictions": null,
+    "sha256": "f1490445926dc4f525177e922e27d343bf3ce2bc4f7e283224dfc6a3214f8305",
+    "bytes": 541,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    }
+  ],
+  "revision": 3,
+  "format": 2,
+  "turn": "Their mathematics agreed. They did not.",
+  "story": [
+    {
+      "label": "Repelled",
+      "text": "In the 1926 paper where Schrödinger argues that the two theories are equivalent, he also says how Heisenberg’s, so hard to picture, made him feel: deterred, “if not to say repelled.”\n\nThat June, Heisenberg writes to Wolfgang Pauli that the more he thinks about the physical part of Schrödinger’s theory, “the more disgusting I find it.”\n\nHeisenberg’s atom changes in sudden jumps he won’t picture. Schrödinger’s flows, like a wave."
+    },
+    {
+      "label": "The bedside",
+      "text": "October 1926. Schrödinger is in Copenhagen, staying with Niels Bohr, who defends the jumps. As Heisenberg later told it, they argue from early morning until late at night. If “this damned quantum jumping” stays, says Schrödinger, he’s sorry he got involved.\n\nThen he falls ill. Mrs. Bohr brings tea and cake. Bohr sits on the edge of the bed, still talking: “But you must surely admit that…”"
+    },
+    {
+      "label": "Dirac",
+      "text": "Paul Dirac is at Bohr’s institute that autumn too. In December he finishes a paper that brings waves and matrices into one general theory. Pascual Jordan, in Göttingen, gets there independently.\n\nWhat it all means interests Dirac less. In Brussels in 1927 he hears Bohr and Einstein debate it, and doesn’t join in. “I was more interested,” he explained, “in getting the correct equations.”"
+    }
+  ],
+  "meaning": "So does an atom jump? The historian Helge Kragh’s answer favors neither man outright. Since the 1980s quantum jumps have been observed, but they follow the equations of quantum mechanics, and are not abrupt in the way Bohr first suggested.",
+  "links": [
+    {
+      "kind": "read",
+      "title": "Quantenspringerei: Schrödinger vs. Bohr, a talk by Helge Kragh (Aarhus University)",
+      "url": "https://css.au.dk/fileadmin/reposs/reposs-014.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Paul Dirac, quantum wizard (Helge Kragh, Simply Dirac)",
+      "url": "https://pressbooks.pub/simplydirac/chapter/quantum-wizard/"
+    }
+  ]
+}

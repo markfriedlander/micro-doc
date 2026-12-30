@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 108h172"/>
+    <circle cx="34" cy="66" r="5"/><path d="M34 71v20M34 91l-6 17M34 91l6 17M34 77l-8 9M34 77l8 9"/>
+    <circle cx="54" cy="66" r="5"/><path d="M54 71v20M54 91l-6 17M54 91l6 17M54 77l-8 9M54 77l8 9"/>
+    <circle cx="74" cy="66" r="5"/><path d="M74 71v20M74 91l-6 17M74 91l6 17M74 77l-8 9M74 77l8 9"/>
+    <circle cx="94" cy="66" r="5"/><path d="M94 71v20M94 91l-6 17M94 91l6 17M94 77l-8 9M94 77l8 9"/>
+    <circle cx="118" cy="82" r="4.5"/><path d="M118 86.500l-8 21.500h16zM115 94l-8 5M121 94l8 5"/>
+    <path d="M138 108V91a7 7 0 0 1 14 0v17M162 108V91a7 7 0 0 1 14 0v17M142 95h6M166 95h6"/>
+    <path d="M28 50v-6h148v6"/>
+  </g>
+  <text x="102" y="35" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SEVEN</text>
+</svg>

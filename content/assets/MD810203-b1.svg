@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="48" r="7"/>
+    <circle cx="100" cy="96" r="7"/>
+    <path d="M20 72h160" stroke-width="0.8" stroke-dasharray="1 4"/>
+    <circle cx="56" cy="48" r="2.2" fill="currentColor"/>
+    <circle cx="76" cy="48" r="2.2" fill="currentColor"/>
+    <circle cx="140" cy="48" r="2.2" fill="currentColor"/>
+    <circle cx="122" cy="96" r="2.2" fill="currentColor"/>
+    <circle cx="134" cy="96" r="2.2" fill="currentColor"/>
+    <circle cx="146" cy="96" r="2.2" fill="currentColor"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">JAN 7 · JAN 8</text>
+</svg>

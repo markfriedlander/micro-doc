@@ -1,0 +1,329 @@
+{
+  "id": "MD000837",
+  "subject": {
+    "title": "Ernest Rutherford – Atomic Nucleus",
+    "canon_ref": "canon.txt:205"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1911",
+    "kind": "discovered",
+    "start": 1911,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "About one particle in eight thousand turned back.",
+  "turn": "What inside an atom could turn a fast particle back?",
+  "body": "In Ernest Rutherford’s Manchester laboratory in 1909, Hans Geiger and a student, Ernest Marsden, aimed alpha particles at metal. About 1 in 8,000 came back. In 1911 Rutherford gave a reason: most of an atom’s mass sits in a tiny charged center, the part we now call the nucleus.",
+  "story": [
+    {
+      "label": "Flashes",
+      "text": "Alpha particles fly out of radioactive atoms. When one hits a zinc sulfide screen, it makes a speck of light. Somebody has to sit at a microscope and count the specks.\n\nHans Geiger was “a demon” at it, Rutherford told a fellow physicist in 1908. He could count, at intervals, for a whole night. Rutherford himself “damned vigorously and retired after two minutes.”"
+    },
+    {
+      "label": "A hunch",
+      "text": "Geiger had a student to train: Ernest Marsden, 19. Rutherford remembered saying: let him see if any alpha particles are scattered through a large angle. He didn’t believe any would be, he admitted later. They were so massive and so fast.\n\nSome did. Off platinum, Geiger and Marsden reported in a paper of May 1909, about 1 in 8,000 was turned back."
+    },
+    {
+      "label": "The shell",
+      "text": "In 1925, lecturing in Nelson, New Zealand, Rutherford called it as surprising as if a gunner fired a shell “at a single sheet of paper” and it bounded back.\n\nBy a Cambridge lecture of 1936 it was “a 15-inch shell at a piece of tissue paper,” and “it came back and hit you.” There he remembered Geiger bringing him the news. Marsden remembered bringing it himself."
+    },
+    {
+      "label": "The center",
+      "text": "The answer came in the winter of 1910–11. In J. J. Thomson’s atom, positive charge was spread evenly through the whole sphere. Rutherford gathered the charge at the middle.\n\nIn his sums it acts as a point, tiny beside the atom. Nearly every particle misses it by a wide margin. A rare one comes close enough to be flung back, in a single encounter.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000837-b4.svg",
+        "description": "A dashed circle, the atom, with a dot at its center. Four particles pass straight through, one bends away, and one aimed almost at the dot turns back. Label: MOST MISS. Schematic and far out of scale: at this size a real nucleus would be too small to see."
+      }
+    },
+    {
+      "label": "100,000 flashes",
+      "text": "His 1911 paper was careful. It didn’t use the word “nucleus,” and it said the main results held whether the central charge was positive or negative.\n\nThen Geiger and Marsden went back to the microscope to test it. By 1913 they had counted more than 100,000 flashes. The numbers, they wrote, were “strong evidence” of a strong charge at the atom’s center."
+    }
+  ],
+  "closing": "What would you do with one odd result in eight thousand?",
+  "related": [
+    {
+      "id": "MD000153",
+      "why": "A century earlier, atoms were first given weights, and pupils were shown them as wooden balls."
+    },
+    {
+      "id": "MD000155",
+      "why": "What happened to the atom next, once physicists asked how its electrons behave."
+    },
+    {
+      "id": "MD000685",
+      "why": "What followed when someone thought of splitting the center itself."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-physics",
+      "name": "Modern Physics"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Rutherford’s Nuclear World: the Manchester years (American Institute of Physics)",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html"
+    },
+    {
+      "kind": "read",
+      "title": "Rutherford’s 1911 paper",
+      "url": "https://www.chemteam.info/Chem-History/Rutherford-1911/Rutherford-1911.html"
+    },
+    {
+      "kind": "see",
+      "title": "Geiger and Rutherford in the laboratory (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Geiger-Rutherford.jpg"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Body, The center: a very small central body; the explanation of 1911"
+    },
+    {
+      "title": "On a Diffuse Reflection of the α-Particles, by H. Geiger and E. Marsden (1909)",
+      "publisher": "Proceedings of the Royal Society, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/GM-1909.html",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Body, A hunch, Closing: about 1 in 8,000"
+    },
+    {
+      "title": "On a Diffuse Reflection of the α-Particles, by H. Geiger and E. Marsden (1909)",
+      "publisher": "Proceedings of the Royal Society, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/GM-1909.html",
+      "accessed": "2026-12-29",
+      "supports": "A hunch: off platinum"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: the explanation came in print almost two years after the 1909 paper"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "Flashes: the screen"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "Flashes: counting by microscope"
+    },
+    {
+      "title": "Rutherford: Being the Life and Letters, by A. S. Eve (1939)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.80800/2015.80800.Rutherford_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "Flashes: Geiger the demon; Rutherford's two minutes"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "Flashes: written in July 1908 to a fellow physicist"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "Body, A hunch: Marsden, 19"
+    },
+    {
+      "title": "Forty Years of Physics, by Lord Rutherford, in Background to Modern Science (1938)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/backgroundtomode032734mbp/backgroundtomode032734mbp_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "A hunch: Rutherford's suggestion"
+    },
+    {
+      "title": "Forty Years of Physics, by Lord Rutherford, in Background to Modern Science (1938)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/backgroundtomode032734mbp/backgroundtomode032734mbp_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "A hunch: he expected nothing"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "A hunch: the paper of May 1909"
+    },
+    {
+      "title": "Rutherford: Being the Life and Letters, by A. S. Eve (1939)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.80800/2015.80800.Rutherford_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The shell: Nelson, New Zealand"
+    },
+    {
+      "title": "Rutherford: Being the Life and Letters, by A. S. Eve (1939)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.80800/2015.80800.Rutherford_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The shell: the 1925 version"
+    },
+    {
+      "title": "Review of Background to Modern Science (January 7, 1939)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/143008a0",
+      "accessed": "2026-12-29",
+      "supports": "The shell: Cambridge, 1936"
+    },
+    {
+      "title": "Forty Years of Physics, by Lord Rutherford, in Background to Modern Science (1938)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/backgroundtomode032734mbp/backgroundtomode032734mbp_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The shell: the later version"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "The shell: the wording of the later version"
+    },
+    {
+      "title": "Forty Years of Physics, by Lord Rutherford, in Background to Modern Science (1938)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/backgroundtomode032734mbp/backgroundtomode032734mbp_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The shell: Geiger brings the news"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "The shell: Marsden's memory"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "The center: winter 1910–11"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "The center: Thomson's atom"
+    },
+    {
+      "title": "The Scattering of α and β Particles by Matter and the Structure of the Atom, by E. Rutherford (1911)",
+      "publisher": "Philosophical Magazine, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Rutherford-1911/Rutherford-1911.html",
+      "accessed": "2026-12-29",
+      "supports": "The center: a point"
+    },
+    {
+      "title": "The Scattering of α and β Particles by Matter and the Structure of the Atom, by E. Rutherford (1911)",
+      "publisher": "Philosophical Magazine, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Rutherford-1911/Rutherford-1911.html",
+      "accessed": "2026-12-29",
+      "supports": "The center: one encounter, rarely"
+    },
+    {
+      "title": "Alpha Particles and the Atom: Rutherford at Manchester, 1907–1919",
+      "publisher": "American Institute of Physics, Center for History of Physics",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+      "accessed": "2026-12-29",
+      "supports": "100,000 flashes: not yet a nucleus"
+    },
+    {
+      "title": "The Scattering of α and β Particles by Matter and the Structure of the Atom, by E. Rutherford (1911)",
+      "publisher": "Philosophical Magazine, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Rutherford-1911/Rutherford-1911.html",
+      "accessed": "2026-12-29",
+      "supports": "100,000 flashes: the sign left open"
+    },
+    {
+      "title": "Forty Years of Physics, by Lord Rutherford, in Background to Modern Science (1938)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/backgroundtomode032734mbp/backgroundtomode032734mbp_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "A hunch: massive and fast"
+    },
+    {
+      "title": "The Scattering of α and β Particles by Matter and the Structure of the Atom, by E. Rutherford (1911)",
+      "publisher": "Philosophical Magazine, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Rutherford-1911/Rutherford-1911.html",
+      "accessed": "2026-12-29",
+      "supports": "The center: most miss"
+    },
+    {
+      "title": "Rutherford: Being the Life and Letters, by A. S. Eve (1939)",
+      "publisher": "Cambridge University Press, via the Internet Archive",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.80800/2015.80800.Rutherford_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The shell: 1925"
+    },
+    {
+      "title": "The Laws of Deflexion of α Particles through Large Angles, by H. Geiger and E. Marsden (1913)",
+      "publisher": "Philosophical Magazine, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/GeigerMarsden-1913/GeigerMarsden-1913.html",
+      "accessed": "2026-12-29",
+      "supports": "100,000 flashes: the count"
+    },
+    {
+      "title": "The Laws of Deflexion of α Particles through Large Angles, by H. Geiger and E. Marsden (1913)",
+      "publisher": "Philosophical Magazine, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/GeigerMarsden-1913/GeigerMarsden-1913.html",
+      "accessed": "2026-12-29",
+      "supports": "100,000 flashes: the verdict"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000837.jpg",
+    "render": "original",
+    "description": "A press portrait of Ernest Rutherford as a younger man, with a moustache, high collar and patterned tie. “Prof. Ernest Rutherford” is written along the top of the glass negative.",
+    "creator": "Bain News Service",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Prof._Ernest_Rutherford,_portrait_LCCN2014683386.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Prof._Ernest_Rutherford%2C_portrait_LCCN2014683386.jpg",
+    "license": "Public domain; no known copyright restrictions (Library of Congress, George Grantham Bain Collection)",
+    "credit": "Bain News Service, Library of Congress, LC-DIG-ggbain-03392",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 4210 × 5829 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "0778ce9bc10fb355445dbe0d04d0250794b04e393406af23d47baffe19a9182e",
+    "width": 1444,
+    "height": 2000,
+    "bytes": 284582
+  },
+  "drawing": {
+    "file": "MD000837-drawing.svg",
+    "description": "An artillery shell flies back from a hanging sheet of tissue paper it has just struck, its path in dots. Label: IT CAME BACK. It draws Rutherford’s comparison, not the experiment."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

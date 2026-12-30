@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="46" y="28" width="13" height="88" stroke-width="1"/>
+    <rect x="61" y="28" width="13" height="88" stroke-width="1"/>
+    <rect x="76" y="28" width="13" height="88" stroke-width="1"/>
+    <rect x="91" y="28" width="13" height="88" stroke-width="1"/>
+    <rect x="106" y="28" width="13" height="88" stroke-width="1"/>
+    <rect x="121" y="28" width="13" height="88" stroke-width="1"/>
+    <rect x="136" y="28" width="13" height="88" stroke-width="1"/>
+    <rect x="40" y="34" width="120" height="13" stroke-width="1"/>
+    <rect x="40" y="50" width="120" height="13" stroke-width="1"/>
+    <rect x="40" y="66" width="120" height="13" stroke-width="1"/>
+    <rect x="40" y="82" width="120" height="13" stroke-width="1"/>
+    <rect x="40" y="98" width="120" height="13" stroke-width="1"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO LAYERS</text>
+</svg>

@@ -1,0 +1,257 @@
+{
+  "id": "MD000795",
+  "subject": {
+    "title": "Born to Run — Bruce Springsteen (1975)",
+    "canon_ref": "canon.txt:586"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1975",
+    "kind": "released",
+    "start": 1975,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Springsteen threw his finished album into a hotel pool.",
+  "turn": "What do you do when all you can hear is what’s wrong?",
+  "body": "*Born to Run*, released in August 1975, was Bruce Springsteen’s third album. The first two hadn’t sold, and this one felt to him like a last chance. He worked on it until he could hear only its faults. Then someone handed him the finished record to approve.",
+  "story": [
+    {
+      "label": "No and again",
+      "text": "The engineer Jimmy Iovine remembers Springsteen in the studio as a man of two words: “no and again.” The bassist’s wife came to watch once. She heard the same eight bars for about four hours, and never asked to come back.\n\nThe saxophone solo on *Jungleland* took 16 hours, by one account. The band finished at eight one morning and drove straight to that night’s show."
+    },
+    {
+      "label": "The stereo shop",
+      "text": "On tour, Iovine brought him the mastered record. As Springsteen tells it, they asked at a stereo shop whether they could play it there, then stood in the middle of the store listening to the whole thing.\n\n“I could only hear what was wrong with it,” he said. Into the pool it went. By his co-producer Jon Landau’s account, he wanted to scrap it, or record everything again."
+    },
+    {
+      "label": "Let it ride",
+      "text": "That same day, Landau says, Columbia was on the phone asking for the album.\n\nSpringsteen’s biographer Peter Ames Carlin tells what came next. The manager, Mike Appel, pretended to agree and began talking over other plans. Landau rushed down to argue. A couple of hours later, riding back to New York, Springsteen shrugged: “Then again, let’s just let it ride.”"
+    }
+  ],
+  "meaning": "Thirty years on, he was asked what had scared him. Letting go, he said: having to admit “this is the best I can do right now.” He had recently played the album for the first time in about twenty years. “I said, ‘Wow.’”",
+  "closing": "How do you know when something you’ve made is finished?",
+  "related": [
+    {
+      "id": "MD000359",
+      "why": "Dylan’s record was finished too, and he did go back: half of it was recorded again."
+    },
+    {
+      "id": "MD000796",
+      "why": "Nine years later, the opposite trouble: far too many songs, and no album he was sure of."
+    },
+    {
+      "id": "MD000814",
+      "why": "The title song, with a story of its own."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Springsteen on making Born to Run, the 2005 interview (Rolling Stone)",
+      "url": "https://www.rollingstone.com/feature/bruce-springsteen-born-to-run-album-making-50232/"
+    },
+    {
+      "kind": "read",
+      "title": "Peter Ames Carlin on the album that saved Springsteen (NPR)",
+      "url": "https://www.npr.org/2025/08/07/nx-s1-5489677/bruce-springsteen-born-to-run-peter-ames-carlin"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Bruce Springsteen on Making ‘Born to Run’: ‘We Went to Extremes’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/bruce-springsteen-born-to-run-album-making-50232/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: he hated the mastered album and threw it into a pool (put to him by the interviewer; he answers)"
+    },
+    {
+      "title": "Springsteen's label was about to drop him. Then came 'Born to Run'",
+      "publisher": "NPR, Fresh Air",
+      "url": "https://www.npr.org/2025/08/07/nx-s1-5489677/bruce-springsteen-born-to-run-peter-ames-carlin",
+      "accessed": "2026-12-29",
+      "supports": "Headline: the hotel swimming pool"
+    },
+    {
+      "title": "Born to Run",
+      "publisher": "Bruce Springsteen (official site)",
+      "url": "https://brucespringsteen.net/albums/born-to-run/",
+      "accessed": "2026-12-29",
+      "supports": "Body: released August 1975; the third album; the first two under-sold"
+    },
+    {
+      "title": "Born to Run",
+      "publisher": "Bruce Springsteen (official site)",
+      "url": "https://brucespringsteen.net/albums/born-to-run/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the release date"
+    },
+    {
+      "title": "50 years since ‘Born to Run’: How Springsteen created the album that made him a star",
+      "publisher": "NPR, All Things Considered",
+      "url": "https://www.npr.org/2025/10/02/nx-s1-5534430/50-years-since-born-to-run-how-springsteen-created-the-album-that-made-him-a-star",
+      "accessed": "2026-12-29",
+      "supports": "Body: a last chance"
+    },
+    {
+      "title": "Bruce Springsteen on Making ‘Born to Run’: ‘We Went to Extremes’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/bruce-springsteen-born-to-run-album-making-50232/",
+      "accessed": "2026-12-29",
+      "supports": "Body, turn; The stereo shop: he could hear only the faults"
+    },
+    {
+      "title": "Born to Boss",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/born-to-boss-1.1172199",
+      "accessed": "2026-12-29",
+      "supports": "Body; The stereo shop: he had to approve it; the pool; scrap it or re-record"
+    },
+    {
+      "title": "Born to Boss",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/born-to-boss-1.1172199",
+      "accessed": "2026-12-29",
+      "supports": "Body: he still had to sign off on the album, on tour"
+    },
+    {
+      "title": "50 years since ‘Born to Run’: How Springsteen created the album that made him a star",
+      "publisher": "NPR, All Things Considered",
+      "url": "https://www.npr.org/2025/10/02/nx-s1-5534430/50-years-since-born-to-run-how-springsteen-created-the-album-that-made-him-a-star",
+      "accessed": "2026-12-29",
+      "supports": "No and again: Iovine’s two words"
+    },
+    {
+      "title": "50 years since ‘Born to Run’: How Springsteen created the album that made him a star",
+      "publisher": "NPR, All Things Considered",
+      "url": "https://www.npr.org/2025/10/02/nx-s1-5534430/50-years-since-born-to-run-how-springsteen-created-the-album-that-made-him-a-star",
+      "accessed": "2026-12-29",
+      "supports": "No and again: Garry Tallent, bassist, on his wife’s visit"
+    },
+    {
+      "title": "Born to Run at 40: A short history of the album that turned Bruce Springsteen into America's biggest rock star",
+      "publisher": "The Week",
+      "url": "https://theweek.com/articles/569558/born-run-40-short-history-album-that-turned-bruce-springsteen-into-americas-biggest-rock-star",
+      "accessed": "2026-12-29",
+      "supports": "No and again: the Jungleland solo, 16 hours"
+    },
+    {
+      "title": "Born to Boss",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/born-to-boss-1.1172199",
+      "accessed": "2026-12-29",
+      "supports": "No and again: finished at 8am, drove to a gig that night"
+    },
+    {
+      "title": "Springsteen's label was about to drop him. Then came 'Born to Run'",
+      "publisher": "NPR, Fresh Air",
+      "url": "https://www.npr.org/2025/08/07/nx-s1-5489677/bruce-springsteen-born-to-run-peter-ames-carlin",
+      "accessed": "2026-12-29",
+      "supports": "The stereo shop: Iovine brought the mastered version"
+    },
+    {
+      "title": "Bruce Springsteen on Making ‘Born to Run’: ‘We Went to Extremes’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/bruce-springsteen-born-to-run-album-making-50232/",
+      "accessed": "2026-12-29",
+      "supports": "The stereo shop: asking to use a stereo"
+    },
+    {
+      "title": "Bruce Springsteen on Making ‘Born to Run’: ‘We Went to Extremes’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/bruce-springsteen-born-to-run-album-making-50232/",
+      "accessed": "2026-12-29",
+      "supports": "The stereo shop: listening in the store"
+    },
+    {
+      "title": "Born to Boss",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/born-to-boss-1.1172199",
+      "accessed": "2026-12-29",
+      "supports": "Let it ride: Columbia on the phone the same day; Landau is speaking"
+    },
+    {
+      "title": "Born to Boss",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/born-to-boss-1.1172199",
+      "accessed": "2026-12-29",
+      "supports": "The stereo shop: Landau was co-producer"
+    },
+    {
+      "title": "Born to Run at 40: A short history of the album that turned Bruce Springsteen into America's biggest rock star",
+      "publisher": "The Week",
+      "url": "https://theweek.com/articles/569558/born-run-40-short-history-album-that-turned-bruce-springsteen-into-americas-biggest-rock-star",
+      "accessed": "2026-12-29",
+      "supports": "Let it ride: Appel pretended to agree"
+    },
+    {
+      "title": "Born to Run at 40: A short history of the album that turned Bruce Springsteen into America's biggest rock star",
+      "publisher": "The Week",
+      "url": "https://theweek.com/articles/569558/born-run-40-short-history-album-that-turned-bruce-springsteen-into-americas-biggest-rock-star",
+      "accessed": "2026-12-29",
+      "supports": "Let it ride: Landau, and the shrug"
+    },
+    {
+      "title": "Bruce Springsteen on Making ‘Born to Run’: ‘We Went to Extremes’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/bruce-springsteen-born-to-run-album-making-50232/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: not wanting to let it go"
+    },
+    {
+      "title": "Bruce Springsteen on Making ‘Born to Run’: ‘We Went to Extremes’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/bruce-springsteen-born-to-run-album-making-50232/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: what he was afraid of"
+    },
+    {
+      "title": "Bruce Springsteen on Making ‘Born to Run’: ‘We Went to Extremes’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/bruce-springsteen-born-to-run-album-making-50232/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: hearing it again"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/born-to-run/310730204?uo=4",
+      "label": "Listen on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://music.apple.com/us/album/born-to-run/310730204?uo=4",
+    "description": "The album’s Apple Music page, with its cover: Springsteen leaning on a shoulder at the picture’s edge.",
+    "creator": null,
+    "source_page": "https://music.apple.com/us/album/born-to-run/310730204?uo=4",
+    "file_url": null,
+    "credit": "Columbia Records; photograph by Eric Meola",
+    "accessed": "2026-12-29",
+    "modifications": null,
+    "restrictions": "In copyright; linked, not kept.",
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000795-drawing.svg",
+    "description": "A swimming pool seen from the side, cut away, with a ladder. A record is sinking below the surface, and rings spread out from where it went in."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

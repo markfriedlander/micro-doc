@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 48H52V92H20Z"/>
+    <path d="M24 44H56V88" stroke-width="1"/>
+    <path d="M28 40H60V84" stroke-width="1"/>
+    <path d="M32 36H64V80" stroke-width="1"/>
+    <path d="M25 56H47M25 62H45M25 68H47M25 74H43M25 80H46" stroke-width="1"/>
+    <path d="M70 66H82M78 62l4 4-4 4" stroke-width="1.2"/>
+    <path d="M90 52H112V82H90Z"/>
+    <path d="M95 60H107M95 66H105M95 72H107" stroke-width="1"/>
+    <path d="M118 66H130M126 62l4 4-4 4" stroke-width="1.2"/>
+    <path d="M150 74a10 10 0 1 0 14 10a8 8 0 1 0 -6 -16z"/>
+    <circle cx="154" cy="80" r="3"/>
+    <path d="M158 70L180 36M176 34l8 4M181 42" />
+    <path d="M160 72L182 38" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">COHEN, CALE, BUCKLEY</text>
+</svg>

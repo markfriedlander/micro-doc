@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <circle cx="100" cy="14" r="4.5"/>
+    <path d="M100 18.5 L100 29.5"/>
+    <circle cx="100" cy="34" r="4.5"/>
+    <path d="M100 38.5 L100 49.5"/>
+    <circle cx="100" cy="54" r="4.5"/>
+    <path d="M100 58.5 L100 69.5"/>
+    <circle cx="100" cy="74" r="4.5"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+    <path d="M97 78 L40 112"/>
+    <path d="M98 78.5 L58 112"/>
+    <path d="M98.5 78.5 L76 112"/>
+    <path d="M99.5 79 L93 112"/>
+    <path d="M100.5 79 L108 112"/>
+    <path d="M101.5 78.5 L125 112"/>
+    <path d="M102 78.5 L142 112"/>
+    <path d="M103 78 L160 112"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="40" cy="113" r="1.8"/><circle cx="58" cy="113" r="1.8"/><circle cx="76" cy="113" r="1.8"/><circle cx="93" cy="113" r="1.8"/>
+    <circle cx="108" cy="113" r="1.8"/><circle cx="125" cy="113" r="1.8"/><circle cx="142" cy="113" r="1.8"/><circle cx="160" cy="113" r="1.8"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE STRAND</text>
+</svg>

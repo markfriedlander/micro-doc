@@ -1,0 +1,396 @@
+{
+  "id": "MD000022",
+  "subject": {
+    "title": "Meditations",
+    "canon_ref": "canon.txt:106 Marcus Aurelius – Meditations"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "c. 170–180 CE",
+    "kind": "created",
+    "start": 170,
+    "end": 180,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A Roman emperor at war writes notes to himself.",
+  "turn": "What could an emperor still need to command?",
+  "body": "Marcus Aurelius ruled Rome from 161 to 180, much of it on campaign. His notebook, the *Meditations*, keeps returning to one Stoic exercise: what pains you is not the thing itself but your judgment about it, and that judgment is in your power.",
+  "story": [
+    {
+      "label": "On the Danube",
+      "text": "The early 170s CE. The emperor Marcus Aurelius is far from Rome, leading campaigns against Germanic tribes along the Danube. His reign is troubled by rebellions and by plague.\n\nThis is probably where he writes. Two books of his notebook end with a note of place: “Among the Quadi at the Granua.” “This in Carnuntum.”"
+    },
+    {
+      "label": "To himself",
+      "text": "Whether he meant it for other eyes is uncertain. Its Greek title, *ta eis heauton*, means “to himself”, though the title may have been added later. Most scholars now agree he wrote for his own moral improvement.\n\nSo it reads like training: short commands to reach for in a hard moment. “Erase impressions!” “Do nothing at random!” When he mentions events in his life, no one else could tell which."
+    },
+    {
+      "label": "The judgment",
+      "text": "Its central exercise comes from Epictetus, the Stoic teacher whose works Marcus borrowed from his own teacher, Rusticus. What upsets people, Epictetus taught, is not things but their judgments about things.\n\nMarcus turns it on himself: “If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgement about it.” And that judgment, he adds, he can wipe out now."
+    },
+    {
+      "label": "The purple robe",
+      "text": "How do you change a judgment? Describe the thing plainly. Dinner is the dead body of a fish, a bird, a pig. Falernian wine is a little grape juice.\n\nAnd the purple robe is “some sheep's wool dyed with the blood of a shell-fish.” An emperor wrote that. Elsewhere he warns himself: “Take care that thou art not made into a Caesar, that thou art not dyed with this dye.”",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000022-b4.svg",
+        "description": "A long robe with a striped hem, an equals sign, then a tuft of wool plus a spiral shell: Marcus's plain description of a purple robe. Label: WOOL + SHELLFISH."
+      }
+    },
+    {
+      "label": "Mornings",
+      "text": "Book Five opens with an imagined unwilling morning, bed warm and tempting: “But this is more pleasant.” The answer he gives himself: “I am rising to the work of a human being.”\n\nBook Two opens with a drill: “I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial.” They are his kin, he reasons, and none can fix anything ugly on him. “We are made for co-operation.”"
+    },
+    {
+      "label": "The objection",
+      "text": "Some readers find the notebook bleak. Britannica's entry suggests modern readers may be struck by “their mixture of priggishness and hysteria”: a man forever setting himself unattainable goals, forever dwelling on the world's triviality. He even says that stripping things bare teaches contempt for them.\n\nYet the same man notices bread cracking open as it bakes, and ripe figs gaping, and finds them fitting: part of an ordered whole."
+    },
+    {
+      "label": "Why it lasts",
+      "text": "A notebook written for its author's own improvement still reached us. Its title is first recorded around 900. The first printed edition, Greek with a Latin translation, came out in Zurich in 1558, from a manuscript since lost.\n\nToday Marcus is among the most quotable of philosophers. The Stanford Encyclopedia credits his vivid images, and sentences that lift easily out of a text with no clear structure.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000022-b7.jpg",
+        "description": "Title page of the first printed edition of the Meditations, edited and translated into Latin by Wilhelm Xylander, Zurich: Gesner, 1558 (Bayerische Staatsbibliothek copy).",
+        "creator": "Wilhelm Xylander (editor); printed by Andreas Gesner, Zurich",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius._De_seipso,_seu_vita_sua_(Xylander,_1558).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Marcus_Aurelius._De_seipso%2C_seu_vita_sua_%28Xylander%2C_1558%29.jpg",
+        "license": "Public domain (published 1558)",
+        "credit": "Bayerische Staatsbibliothek, via Wikimedia Commons (public domain)",
+        "accessed": "2026-12-17",
+        "modifications": "Downscaled from 3374 × 5592 to 2000 px on the long edge with sips; no crop.",
+        "restrictions": null,
+        "sha256": "4cd14fa0fa8e4866203db78e306528432a60a0ed00549d6d99c9590ce3b88815",
+        "width": 1206,
+        "height": 2000,
+        "bytes": 342182
+      }
+    }
+  ],
+  "meaning": "Read whole, the notebook is less a system than a practice: a man with vast power over others rehearsing, again and again, the power of judgment: what he made of what happened to him.",
+  "closing": "Why would an emperor need reminding of what was in his power?",
+  "related": [
+    {
+      "id": "MD000061",
+      "why": "Epictetus, whose works Marcus borrowed from his teacher Rusticus, and whose teaching on judgments runs through the notebook"
+    },
+    {
+      "id": "MD000228",
+      "why": "Epicurus, a rival school's founder, whom Marcus still quotes with approval"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "stoicism",
+      "name": "Stoicism and Its Heirs"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read the Meditations in George Long's translation",
+      "url": "https://classics.mit.edu/Antoninus/meditations.html"
+    },
+    {
+      "kind": "read",
+      "title": "Internet Encyclopedia of Philosophy: Marcus Aurelius",
+      "url": "https://iep.utm.edu/marcus/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "Cover and To himself: Marcus wrote for his own moral improvement, reminding himself of Stoic doctrines"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "Cover: ruled Rome from 161 until his death in 180"
+    },
+    {
+      "title": "Marcus Aurelius (121–180 C.E.)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/marcus/",
+      "accessed": "2026-12-17",
+      "supports": "Cover: much of his reign was spent on campaign"
+    },
+    {
+      "title": "Marcus Aurelius (121–180 C.E.)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/marcus/",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The judgment: the analysis of one's judgments is central to the exercises"
+    },
+    {
+      "title": "The Meditations, Book Eight (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.8.eight.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The judgment: Meditations 8.47, pain comes from one's own judgment, which one can wipe out now"
+    },
+    {
+      "title": "Meditations | work by Marcus Aurelius",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/topic/Meditations-by-Marcus-Aurelius",
+      "accessed": "2026-12-17",
+      "supports": "On the Danube: probably written in the early 170s, on campaign against Germanic tribes along the Danube"
+    },
+    {
+      "title": "Marcus Aurelius (121–180 C.E.)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/marcus/",
+      "accessed": "2026-12-17",
+      "supports": "On the Danube: probably written on campaign, c. 171-175"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "On the Danube: the reign was troubled by rebellions and plague"
+    },
+    {
+      "title": "The Meditations, Book One (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.1.one.html",
+      "accessed": "2026-12-17",
+      "supports": "On the Danube: Book One ends with a note of place"
+    },
+    {
+      "title": "The Meditations, Book Two (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+      "accessed": "2026-12-17",
+      "supports": "On the Danube: Book Two ends with a note of place"
+    },
+    {
+      "title": "Meditations | work by Marcus Aurelius",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/topic/Meditations-by-Marcus-Aurelius",
+      "accessed": "2026-12-17",
+      "supports": "To himself: whether he meant it for other eyes is uncertain (so 'probably never meant for us')"
+    },
+    {
+      "title": "Marcus Aurelius (121–180 C.E.)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/marcus/",
+      "accessed": "2026-12-17",
+      "supports": "To himself: the Greek title ta eis heauton, 'to himself', may be a later addition, first recorded c. 900; Why it lasts: title first recorded around 900"
+    },
+    {
+      "title": "Marcus Aurelius (121–180 C.E.)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/marcus/",
+      "accessed": "2026-12-17",
+      "supports": "To himself: the title means 'to himself'"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "To himself: slogans such as 'Erase impressions!' and 'Do nothing at random!'"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "To himself: he mentions events so that no one else could identify them"
+    },
+    {
+      "title": "Marcus Aurelius (121–180 C.E.)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/marcus/",
+      "accessed": "2026-12-17",
+      "supports": "The judgment: Marcus borrowed Epictetus' works from Rusticus"
+    },
+    {
+      "title": "Marcus Aurelius (121–180 C.E.)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/marcus/",
+      "accessed": "2026-12-17",
+      "supports": "The judgment: Epictetus' teaching that what upsets people is their judgments about things"
+    },
+    {
+      "title": "The Meditations, Book Six (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.6.six.html",
+      "accessed": "2026-12-17",
+      "supports": "The purple robe: the dead body of a fish, bird or pig; Falernian wine is a little grape juice"
+    },
+    {
+      "title": "The Meditations, Book Six (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.6.six.html",
+      "accessed": "2026-12-17",
+      "supports": "The purple robe: the purple robe described as wool dyed with shellfish blood"
+    },
+    {
+      "title": "The Meditations, Book Six (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.6.six.html",
+      "accessed": "2026-12-17",
+      "supports": "The purple robe: warning himself not to be made into a Caesar, dyed with this dye"
+    },
+    {
+      "title": "The Meditations, Book Five (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.5.five.html",
+      "accessed": "2026-12-17",
+      "supports": "Mornings: wanting to stay in bed and keep warm; 'But this is more pleasant'"
+    },
+    {
+      "title": "The Meditations, Book Five (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.5.five.html",
+      "accessed": "2026-12-17",
+      "supports": "Mornings: some mornings he rose unwillingly"
+    },
+    {
+      "title": "The Meditations, Book Five (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.5.five.html",
+      "accessed": "2026-12-17",
+      "supports": "Mornings: 'I am rising to the work of a human being'"
+    },
+    {
+      "title": "The Meditations, Book Two (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+      "accessed": "2026-12-17",
+      "supports": "Mornings: Book Two opens with the morning drill"
+    },
+    {
+      "title": "The Meditations, Book Two (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+      "accessed": "2026-12-17",
+      "supports": "Mornings: they are his kin and cannot injure him"
+    },
+    {
+      "title": "The Meditations, Book Two (George Long translation)",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+      "accessed": "2026-12-17",
+      "supports": "Mornings: 'We are made for co-operation'"
+    },
+    {
+      "title": "Meditations | work by Marcus Aurelius",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/topic/Meditations-by-Marcus-Aurelius",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Britannica on modern readers and 'priggishness and hysteria'"
+    },
+    {
+      "title": "Meditations | work by Marcus Aurelius",
+      "publisher": "Encyclopaedia Britannica (Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2024/https://www.britannica.com/topic/Meditations-by-Marcus-Aurelius",
+      "accessed": "2026-12-17",
+      "supports": "The objection: forever setting unattainable goals, dwelling on triviality"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: the stripping technique leads one to despise the thing"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: cracks in baking bread are somehow fitting"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: ripe figs gape open; such things are well-ordered"
+    },
+    {
+      "title": "File:Marcus Aurelius. De seipso, seu vita sua (Xylander, 1558).jpg",
+      "publisher": "Wikimedia Commons (Bayerische Staatsbibliothek scan)",
+      "url": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius._De_seipso,_seu_vita_sua_(Xylander,_1558).jpg",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: first printed edition, Greek and Latin, first published"
+    },
+    {
+      "title": "File:Marcus Aurelius. De seipso, seu vita sua (Xylander, 1558).jpg",
+      "publisher": "Wikimedia Commons (Bayerische Staatsbibliothek scan)",
+      "url": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius._De_seipso,_seu_vita_sua_(Xylander,_1558).jpg",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: printed at Zurich (Tiguri) in 1558"
+    },
+    {
+      "title": "Marcus Aurelius (121–180 C.E.)",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/marcus/",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: the first printed edition (1558) was based on a manuscript now lost"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "Why it lasts: among the most quotable of philosophers, for vivid imagery and extractable sentences"
+    },
+    {
+      "title": "Marcus Aurelius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "accessed": "2026-12-17",
+      "supports": "Related: Marcus approvingly quotes Epicurus"
+    },
+    {
+      "title": "Meditations",
+      "publisher": "Open Philosophy Library",
+      "url": "https://openphilosophylibrary.com/books/meditations/",
+      "accessed": "2026-11-30",
+      "supports": "date: approximate dates of composition"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000022.jpg",
+    "render": "original",
+    "description": "Head of Marcus Aurelius from the bronze replica of his 2nd-century equestrian statue on the Capitoline Hill (Piazza del Campidoglio), Rome. The ancient original is indoors in the Capitoline Museums.",
+    "creator": "Photograph by Wilfredo Rodríguez (Wilfredor), 2024",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ancient_statue_of_emperor_Marcus_Aurelius.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Ancient_statue_of_emperor_Marcus_Aurelius.jpg",
+    "license": "CC0 1.0 (public domain dedication)",
+    "credit": "Wilfredor, via Wikimedia Commons (CC0)",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 5120 × 5504 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "0d3a2a7df00ecddcf5d0df8b7658d4faadc3b21ddadc257d856eae70d3f92d9b",
+    "width": 1860,
+    "height": 2000,
+    "bytes": 699802
+  },
+  "drawing": {
+    "file": "MD000022-drawing.svg",
+    "description": "One impression, a circle, runs along a line that forks toward two different boxes: the same event, two possible judgments. Label: JUDGMENT. (Carried over from the earlier card's diagram, line weight raised to the house 1.5.)"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 4
+}

@@ -1,0 +1,353 @@
+{
+  "id": "MD000757",
+  "subject": {
+    "title": "Personal Computer (Altair 8800, Apple II, IBM PC)",
+    "canon_ref": "canon.txt:1235"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1975–81",
+    "kind": "era",
+    "start": 1975,
+    "end": 1981,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The Altair had no screen and no keyboard. Thousands sold.",
+  "turn": "What would anyone do with a computer at home?",
+  "body": "The Altair 8800, a kit from 1975, was a box of switches and lights. The Apple II came next, in a finished case; then the IBM PC, for home and office. Much of the answer to “What’s it for?” came from people who hadn’t designed the machine.",
+  "story": [
+    {
+      "label": "The radio",
+      "text": "April 16, 1975. Steve Dompier sets up his Altair at the Homebrew Computer Club. He enters a program by flipping switches. Someone trips over the power cord, and he starts again.\n\nHe has noticed that the machine makes a radio buzz, and has learned to control it. Now, from the radio on its lid, comes the Beatles’ “The Fool on the Hill,” then “Daisy Bell.” The room stands and applauds.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000757-b1.jpg",
+        "description": "An Altair 8800 on a table with its red lights glowing and a portable radio standing on top. A man leans in to hold the radio while others watch. Photographed on 5 November 2005, the day Dompier’s performance was re-enacted for the club’s thirtieth anniversary.",
+        "creator": "Marcin Wichary",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Altair_8800_playing_some_music_(2282599137).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Altair_8800_playing_some_music_%282282599137%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Marcin Wichary (CC BY 2.0), via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Downscaled from 1600 × 1200 to 1400 px on the long edge with sips. No crop.",
+        "restrictions": "attribution required if redistributed",
+        "sha256": "c6962207c226f39ff6944c4f7f87a9570c05ba3d0fdaf19812f874e5723c5f90",
+        "width": 1400,
+        "height": 1050,
+        "bytes": 283712
+      }
+    },
+    {
+      "label": "The spreadsheet",
+      "text": "VisiCalc, from 1979, runs on the Apple II: change one number and everything recalculates. Dan Bricklin, who thought of it at business school, shows it at a computer store. The store’s finance man starts shaking. “I do this all day, takes me a week.”\n\nBricklin’s mother, a school principal, uses a spreadsheet to keep track of students. A couple of years later she tells him it can do calculations."
+    },
+    {
+      "label": "The manual",
+      "text": "IBM’s team has a year, so it uses ready-made parts and an operating system from Microsoft. Then it publishes its circuit designs and code, so others can add to it.\n\nWithin a year of the 1981 launch there are over 750 software packages. Some firms copy the computer itself. In 1983, the *Christian Science Monitor* reports, brands claiming compatibility roughly match IBM’s retail sales of $1,000–$10,000 machines."
+    }
+  ],
+  "meaning": "In the Homebrew club’s first newsletter, Fred Moore guessed that home computers would be used in unconventional ways, “most of which no one has thought of yet.”",
+  "closing": "What do you do with yours that its makers never thought of?",
+  "related": [
+    {
+      "id": "MD000742",
+      "why": "The microprocessor: a computer on a chip, first sold for a calculator."
+    },
+    {
+      "id": "MD000698",
+      "why": "ENIAC, when a computer filled a room."
+    },
+    {
+      "id": "MD000529",
+      "why": "The iMac, and a handle for people afraid to touch a computer."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Altair’s First Recital, by Michael Swaine",
+      "url": "https://medium.com/pragmatic-programmers/the-altairs-first-recital-311d81218dd3"
+    },
+    {
+      "kind": "watch",
+      "title": "The Altair plays “Fool on the Hill” again, 2005 (DigiBarn)",
+      "url": "https://www.digibarn.com/collections/movies/digibarn-tv/erik-klein-altair-8800-playing/index.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Altair’s First Recital, by Michael Swaine (from Fire in the Valley)",
+      "publisher": "The Pragmatic Programmers",
+      "url": "https://medium.com/pragmatic-programmers/the-altairs-first-recital-311d81218dd3",
+      "accessed": "2026-12-28",
+      "supports": "The radio: starting again"
+    },
+    {
+      "title": "The Altair’s First Recital, by Michael Swaine (from Fire in the Valley)",
+      "publisher": "The Pragmatic Programmers",
+      "url": "https://medium.com/pragmatic-programmers/the-altairs-first-recital-311d81218dd3",
+      "accessed": "2026-12-28",
+      "supports": "The radio: entering the program by switches"
+    },
+    {
+      "title": "The Altair’s First Recital, by Michael Swaine (from Fire in the Valley)",
+      "publisher": "The Pragmatic Programmers",
+      "url": "https://medium.com/pragmatic-programmers/the-altairs-first-recital-311d81218dd3",
+      "accessed": "2026-12-28",
+      "supports": "The radio: noticing and controlling the buzz"
+    },
+    {
+      "title": "The Altair’s First Recital, by Michael Swaine (from Fire in the Valley)",
+      "publisher": "The Pragmatic Programmers",
+      "url": "https://medium.com/pragmatic-programmers/the-altairs-first-recital-311d81218dd3",
+      "accessed": "2026-12-28",
+      "supports": "The radio: the radio on the lid"
+    },
+    {
+      "title": "The Altair’s First Recital, by Michael Swaine (from Fire in the Valley)",
+      "publisher": "The Pragmatic Programmers",
+      "url": "https://medium.com/pragmatic-programmers/the-altairs-first-recital-311d81218dd3",
+      "accessed": "2026-12-28",
+      "supports": "The radio: “Daisy Bell” second, before the applause"
+    },
+    {
+      "title": "The Altair’s First Recital, by Michael Swaine (from Fire in the Valley)",
+      "publisher": "The Pragmatic Programmers",
+      "url": "https://medium.com/pragmatic-programmers/the-altairs-first-recital-311d81218dd3",
+      "accessed": "2026-12-28",
+      "supports": "The radio: the ovation"
+    },
+    {
+      "title": "Sheet music for “Fool on the Hill” (played on Altair, 1975)",
+      "publisher": "DigiBarn Computer Museum",
+      "url": "https://www.digibarn.com/collections/weirdstuff/altair-sheetmusic/index.html",
+      "accessed": "2026-12-28",
+      "supports": "The radio: the date and the club"
+    },
+    {
+      "title": "Sheet music for “Fool on the Hill” (played on Altair, 1975)",
+      "publisher": "DigiBarn Computer Museum",
+      "url": "https://www.digibarn.com/collections/weirdstuff/altair-sheetmusic/index.html",
+      "accessed": "2026-12-28",
+      "supports": "The radio: the Beatles song, through interference"
+    },
+    {
+      "title": "The Kit That Launched the Tech Revolution, by Forrest M. Mims III",
+      "publisher": "Make:",
+      "url": "https://makezine.com/article/technology/the-kit-that-launched-the-tech-revolution/",
+      "accessed": "2026-12-28",
+      "supports": "Headline, body: thousands sold; no keyboard or screen"
+    },
+    {
+      "title": "The Homebrew Computer Club",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/personal-computers/17/312",
+      "accessed": "2026-12-28",
+      "supports": "Body: a kit, 1975"
+    },
+    {
+      "title": "The Apple II",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/personal-computers/17/300",
+      "accessed": "2026-12-28",
+      "supports": "Body: the Apple II, finished"
+    },
+    {
+      "title": "The Apple II",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/personal-computers/17/300",
+      "accessed": "2026-12-28",
+      "supports": "Body: the Apple II’s case"
+    },
+    {
+      "title": "The IBM PC",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/personal-computer",
+      "accessed": "2026-12-28",
+      "supports": "Body: the IBM PC, for home and office"
+    },
+    {
+      "title": "Software: Putting PCs to Work",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/personal-computers/17/305",
+      "accessed": "2026-12-28",
+      "supports": "Turn: what to do with one"
+    },
+    {
+      "title": "How the Electronic Spreadsheet Revolutionized Business",
+      "publisher": "NPR, Planet Money",
+      "url": "https://www.npr.org/transcripts/389585340",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: everything recalculates"
+    },
+    {
+      "title": "How the Electronic Spreadsheet Revolutionized Business",
+      "publisher": "NPR, Planet Money",
+      "url": "https://www.npr.org/transcripts/389585340",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: a business student"
+    },
+    {
+      "title": "Software: Putting PCs to Work",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/personal-computers/17/305",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: VisiCalc, 1979, Apple II"
+    },
+    {
+      "title": "Oral history: Dan Bricklin and Bob Frankston (2004)",
+      "publisher": "Charles Babbage Institute, University of Minnesota",
+      "url": "https://conservancy.umn.edu/server/api/core/bitstreams/2ddf0603-bff4-47fa-aa10-ee3bfcf9a10c/content",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: shown at a store, to its financial person"
+    },
+    {
+      "title": "Oral history: Dan Bricklin and Bob Frankston (2004)",
+      "publisher": "Charles Babbage Institute, University of Minnesota",
+      "url": "https://conservancy.umn.edu/server/api/core/bitstreams/2ddf0603-bff4-47fa-aa10-ee3bfcf9a10c/content",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: the store’s finances"
+    },
+    {
+      "title": "Oral history: Dan Bricklin and Bob Frankston (2004)",
+      "publisher": "Charles Babbage Institute, University of Minnesota",
+      "url": "https://conservancy.umn.edu/server/api/core/bitstreams/2ddf0603-bff4-47fa-aa10-ee3bfcf9a10c/content",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: shaking"
+    },
+    {
+      "title": "Oral history: Dan Bricklin and Bob Frankston (2004)",
+      "publisher": "Charles Babbage Institute, University of Minnesota",
+      "url": "https://conservancy.umn.edu/server/api/core/bitstreams/2ddf0603-bff4-47fa-aa10-ee3bfcf9a10c/content",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: a week’s work"
+    },
+    {
+      "title": "How the Electronic Spreadsheet Revolutionized Business",
+      "publisher": "NPR, Planet Money",
+      "url": "https://www.npr.org/transcripts/389585340",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: his mother"
+    },
+    {
+      "title": "How the Electronic Spreadsheet Revolutionized Business",
+      "publisher": "NPR, Planet Money",
+      "url": "https://www.npr.org/transcripts/389585340",
+      "accessed": "2026-12-28",
+      "supports": "The spreadsheet: her discovery"
+    },
+    {
+      "title": "The IBM PC",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/personal-computer",
+      "accessed": "2026-12-28",
+      "supports": "The manual: a year"
+    },
+    {
+      "title": "The IBM PC",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/personal-computer",
+      "accessed": "2026-12-28",
+      "supports": "The manual: ready-made parts"
+    },
+    {
+      "title": "The IBM PC",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/personal-computer",
+      "accessed": "2026-12-28",
+      "supports": "The manual: Microsoft"
+    },
+    {
+      "title": "The IBM PC",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/personal-computer",
+      "accessed": "2026-12-28",
+      "supports": "The manual: published designs and code"
+    },
+    {
+      "title": "The IBM PC",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/personal-computer",
+      "accessed": "2026-12-28",
+      "supports": "The manual: 750 packages in a year"
+    },
+    {
+      "title": "The IBM PC",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/personal-computer",
+      "accessed": "2026-12-28",
+      "supports": "The manual: launched August 1981"
+    },
+    {
+      "title": "The IBM PC",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/personal-computer",
+      "accessed": "2026-12-28",
+      "supports": "The manual: copies"
+    },
+    {
+      "title": "Why the IBM PC spawned a mob of look-alikes",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://csmonitor.com/1984/0209/020908.html",
+      "accessed": "2026-12-28",
+      "supports": "The manual: the price range the comparison covers"
+    },
+    {
+      "title": "Why the IBM PC spawned a mob of look-alikes",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://csmonitor.com/1984/0209/020908.html",
+      "accessed": "2026-12-28",
+      "supports": "The manual: IBM’s retail sales, 1983"
+    },
+    {
+      "title": "Why the IBM PC spawned a mob of look-alikes",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://csmonitor.com/1984/0209/020908.html",
+      "accessed": "2026-12-28",
+      "supports": "The manual: compatible brands’ retail sales, 1983"
+    },
+    {
+      "title": "The Homebrew Computer Club",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/personal-computers/17/312",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: Fred Moore"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000757.jpg",
+    "render": "original",
+    "description": "The front of an Altair 8800: a blue metal box with a dark panel, rows of small red lights, and beneath them a line of metal toggle switches. No screen, no keyboard.",
+    "creator": "Michael Dunn",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Living_Computers_-_Altair_8800_(39802981903).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Living_Computers_-_Altair_8800_%2839802981903%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Michael Dunn (CC BY 2.0), via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 3950 × 1669 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "8509f1ff74c89d4c054c919a05429b5d368651167e55f61b343e209b30b0cadd",
+    "bytes": 282668,
+    "width": 2000,
+    "height": 845
+  },
+  "drawing": {
+    "file": "MD000757-drawing.svg",
+    "description": "An Altair, drawn as a box of lights and switches, with a portable radio standing on its lid and three music notes floating out. Labelled RUN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": null
+}

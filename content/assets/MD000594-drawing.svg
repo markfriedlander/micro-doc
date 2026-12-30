@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 120h176"/>
+    <path d="M90 120c4-10 4-22 2-34C84 74 66 68 44 66M112 120c-4-10-4-24-1-34C120 74 138 68 160 65M92 86c-3-14-14-24-28-30M111 86c2-16 10-26 24-33M101 84c-1-14 0-24 1-34" stroke-width="1.8"/>
+    <path d="M22 66c-8-2-10-12-2-15-4-9 6-16 13-12 1-11 14-15 21-8 4-10 19-11 24-3 6-9 21-9 26-1 6-8 21-7 25 2 8-7 21-3 22 7 8-3 17 4 14 12 9 2 9 14 0 17"/>
+    <path d="M36 66v11M47 67v15M58 70v9M72 76v11M128 76v10M142 70v14M153 67v10M164 65v13" stroke-width="0.9" stroke-dasharray="2 1.600"/>
+    <path d="M32 120v-9h32v9" stroke-width="1.2"/>
+    <circle cx="46" cy="89.500" r="3" fill="currentColor" stroke="none"/>
+    <path d="M46 93v10M46 103l-3 8M46 103l3 8M46 96l8-3M46 96l5 1 4-2"/>
+    <path d="M54 87h7v9h-7zM56 90h3M56 92.500h3" stroke-width="1"/>
+    <circle cx="140" cy="97" r="3" fill="currentColor" stroke="none"/>
+    <path d="M140 100.500v10M140 110.500l-3 9M140 110.500l3 9M140 103l6 4M147 104v16M140 103l-5 5"/>
+    <path d="M147 95c7-4 12 2 19-2s10 0 14-2M148 99c7-3 12 2 18-1s9 0 12-1" stroke-width="1"/>
+    <circle cx="120" cy="110" r="2.400"/><circle cx="128" cy="112" r="2.400"/><circle cx="156" cy="111" r="2.400"/><circle cx="165" cy="110" r="2.400"/><circle cx="174" cy="112" r="2.400"/>
+    <path d="M117 120c0-7 6-7 6 0M125 120c0-6 6-6 6 0M153 120c0-7 6-7 6 0M162 120c0-8 6-8 6 0M171 120c0-6 6-6 6 0" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">JANUARY 1, 1863</text>
+</svg>

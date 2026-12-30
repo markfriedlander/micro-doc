@@ -1,0 +1,247 @@
+{
+  "id": "MD000675",
+  "subject": {
+    "title": "Native Son — Richard Wright",
+    "canon_ref": "canon.txt:446 Richard Wright – Native Son"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1940",
+    "kind": "published",
+    "start": 1940,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Richard Wright swore no one would weep over his next book.",
+  "turn": "Then a book club asked him to soften it.",
+  "body": "*Native Son* (1940) is the story of Bigger Thomas, a young Black man in Chicago’s slums. Wright wanted readers to face it “without the consolation of tears.” Close to 215,000 copies sold within three weeks. But it was not quite the book he had written.",
+  "story": [
+    {
+      "label": "The vow",
+      "text": "In 1938 Wright published a book of stories, *Uncle Tom’s Children*. Its reviews showed him a naive mistake, he said: “even bankers’ daughters could read and weep over and feel good about” it.\n\nThe next one would be “hard and deep.” He worried that white readers would see Bigger as proof of their prejudices. But to hold back for that, he wrote, would be “acting out of fear.”"
+    },
+    {
+      "label": "The catch",
+      "text": "August 1939. The novel is in proofs, due out next month, when word comes: the Book-of-the-Month Club likes it. He would be the first Black writer it had promoted. But it wants changes, mostly cuts.\n\nSexual frankness was toned down, above all signs that a white woman might want Bigger. A movie-theater scene was replaced. No record says how Wright felt, writes scholar Hazel Rowley. He made the changes."
+    },
+    {
+      "label": "Put back",
+      "text": "The cuts looked small. Rowley argues that they made *Native Son* “a less provocative, less disturbing novel for white readers”, and pushed Bigger toward the very stereotype Wright had feared they would see.\n\nWright died in 1960. In 1991 the Library of America printed the text from the proofs the club had first been sent. After fifty-one years, readers could open the book he had meant."
+    }
+  ],
+  "closing": "Start with: a copy marked “the restored text.” Who is a softer book for?",
+  "related": [
+    {
+      "id": "MD000190",
+      "why": "Another novel that asks what people see when they look at a Black man."
+    },
+    {
+      "id": "MD000622",
+      "why": "Another hard American novel of the time, by a writer who wouldn’t soothe his readers."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Richard Wright: Early Works (Library of America)",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/470220/richard-wright-early-works-loa-55-by-richard-wright/9780940450660/",
+      "accessed": "2026-12-27",
+      "supports": "Body, date: Bigger Thomas, Chicago’s South Side, 1940"
+    },
+    {
+      "title": "Richard Wright: Early Works (Library of America)",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/470220/richard-wright-early-works-loa-55-by-richard-wright/9780940450660/",
+      "accessed": "2026-12-27",
+      "supports": "Turn, body, The catch, Put back: changes forced by book club editors, restored in this 1991 edition"
+    },
+    {
+      "title": "Native Son, with an introduction, “How ‘Bigger’ Was Born,” by the author",
+      "publisher": "Harper & Brothers, 1940 (Internet Archive text)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.499539/2015.499539.native-son_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The vow: a book bankers’ daughters could weep over"
+    },
+    {
+      "title": "Native Son, with an introduction, “How ‘Bigger’ Was Born,” by the author",
+      "publisher": "Harper & Brothers, 1940 (Internet Archive text)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.499539/2015.499539.native-son_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body, The vow: no one would weep; without the consolation of tears"
+    },
+    {
+      "title": "Native Son, with an introduction, “How ‘Bigger’ Was Born,” by the author",
+      "publisher": "Harper & Brothers, 1940 (Internet Archive text)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.499539/2015.499539.native-son_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The vow: the book of stories was Uncle Tom’s Children"
+    },
+    {
+      "title": "Native Son, with an introduction, “How ‘Bigger’ Was Born,” by the author",
+      "publisher": "Harper & Brothers, 1940 (Internet Archive text)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.499539/2015.499539.native-son_djvu.txt",
+      "accessed": "2026-12-27",
+      "supports": "The vow: acting out of fear"
+    },
+    {
+      "title": "Richard Wright: Early Works (Library of America)",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/470220/richard-wright-early-works-loa-55-by-richard-wright/9780940450660/",
+      "accessed": "2026-12-27",
+      "supports": "The vow: the stories appeared in 1938"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 626 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page100.html",
+      "accessed": "2026-12-27",
+      "supports": "The vow: his worry about white readers"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 627 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page101.html",
+      "accessed": "2026-12-27",
+      "supports": "The catch: set in galleys, due the next month"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 627 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page101.html",
+      "accessed": "2026-12-27",
+      "supports": "The catch: selection depended on changes, mostly cuts"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 627 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page101.html",
+      "accessed": "2026-12-27",
+      "supports": "The catch: the first Black writer the club would promote"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 627 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page101.html",
+      "accessed": "2026-12-27",
+      "supports": "The catch: no record of his feelings"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 629 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page103.html",
+      "accessed": "2026-12-27",
+      "supports": "The catch: sexual frankness, and a scene in a movie theater"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 629 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page103.html",
+      "accessed": "2026-12-27",
+      "supports": "The catch: the movie theater scene"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 629 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page104.html",
+      "accessed": "2026-12-27",
+      "supports": "The catch: signs that the white woman wanted Bigger were cut, and mattered more"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 629 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page104.html",
+      "accessed": "2026-12-27",
+      "supports": "The catch: what the judges would not stand behind"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 628 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page102.html",
+      "accessed": "2026-12-27",
+      "supports": "Body: 215,000 copies in three weeks"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 628 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page102.html",
+      "accessed": "2026-12-27",
+      "supports": "Put back: 1991, the galley text"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 631 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page105.html",
+      "accessed": "2026-12-27",
+      "supports": "Put back: Rowley’s judgment of the cuts"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 631 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page105.html",
+      "accessed": "2026-12-27",
+      "supports": "Put back: less disturbing for white readers"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 631 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page105.html",
+      "accessed": "2026-12-27",
+      "supports": "Put back: pushed toward a stereotype"
+    },
+    {
+      "title": "Hazel Rowley on Richard Wright and the Book-of-the-Month Club, vol. 66 no. 4 (1999), page 626 (gives away the plot)",
+      "publisher": "Partisan Review (Boston University)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page100.html",
+      "accessed": "2026-12-27",
+      "supports": "Put back: he died in 1960"
+    },
+    {
+      "title": "Native Son",
+      "publisher": "HarperCollins",
+      "url": "https://www.harpercollins.com/products/native-son-richard-wright",
+      "accessed": "2026-12-27",
+      "supports": "Closing: the restored text"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "What the book club changed, by Hazel Rowley (Partisan Review; gives away the plot)",
+      "url": "https://www.bu.edu/partisanreview/books/PR1999V66N4/HTML/files/assets/basic-html/page101.html"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000675.jpg",
+    "render": "original",
+    "description": "Richard Wright, seated in front of crowded bookshelves, photographed by Gordon Parks in May 1943.",
+    "creator": "Gordon Parks",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Wright_(escritor).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Richard_Wright_%28escritor%29.jpg",
+    "license": "Public domain (U.S. Office of War Information)",
+    "credit": "Gordon Parks, Office of War Information / Library of Congress, fsa.8d19397",
+    "accessed": "2026-12-27",
+    "modifications": "none",
+    "restrictions": null,
+    "sha256": "a5425318a02eb143c2b2a4acf95dbe9e97fb9934b6972a37dc03adabceffb060",
+    "width": 782,
+    "height": 1024,
+    "bytes": 347185
+  },
+  "drawing": {
+    "file": "MD000675-drawing.svg",
+    "description": "A page of print with a strip cut out of its middle. The strip, still carrying its lines of text, lies to one side, and a pair of scissors to the other. Labelled ON ONE CONDITION."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

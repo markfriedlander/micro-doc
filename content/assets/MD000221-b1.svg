@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 48q30 -8 60 -2c34 6 62 -2 72 -26"/>
+    <path d="M14 78q30 -8 60 0c34 8 62 8 72 30"/>
+    <path d="M78 36v54M146 28v72" stroke-dasharray="3 5"/>
+    <path d="M160 48q5 -4 10 0t10 0M160 66q5 -4 10 0t10 0M160 84q5 -4 10 0t10 0"/>
+    <path d="M36 65h18l-4 5h-10zM45 65v-12l7 9h-7"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">WHERE IS THE SEA?</text>
+</svg>

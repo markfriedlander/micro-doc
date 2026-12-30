@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="72" cy="36" r="8"/>
+    <path d="M72 44v32M72 76l-8 34h-8M72 76l8 34h8M72 52l-13 16 4 12M72 52l15 9 12-7"/>
+    <circle cx="132" cy="36" r="8"/>
+    <path d="M132 44v32M132 76l-8 34h-8M132 76l8 34h8M132 52l-11 14 6 12M132 52l12 14-3 14"/>
+    <path d="M84 36h36" stroke-dasharray="1 5"/>
+    <path d="M60 36c-12 4-20 18-22 36-1 14 2 26 9 35" stroke-dasharray="3 4"/>
+    <path d="M42.500 102l4.500 5 1.500-6.500"/>
+    <path d="M30 114h140"/>
+    <path d="M51 118l-3 5M56 118v6M61 118l3 5"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">PRESENCE</text>
+</svg>

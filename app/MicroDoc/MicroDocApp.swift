@@ -4,7 +4,7 @@
 //  MASTER LEGO INDEX (single gapless sequence across files)
 //  ───────────────────────────────────────────────────────
 //  MicroDocApp.swift
-//    1  App Entry (Scene, Antenna Start)
+//    1  App Entry (Scene)
 //  Library.swift
 //    2  Card Model (Decoded Library Format)
 //    3  Library Loader (Seed Pack, Installed Packs, Images)
@@ -35,14 +35,38 @@
 //   20  Paginator (Reflowing Pages)
 //  RecallView.swift
 //   21  What Do You Remember (Returning Subjects)
-//  Antenna/LocalAPIServer.swift   (DEBUG only)
-//   11  The Antenna (Class, Token, Address)
-//   12  HTTP Plumbing (Parse, Respond)
-//   13  Routes (Dispatch, Handlers, Screenshot)
+//  LinksView.swift
+//   22  Sources & Links (Read, Watch, Listen, See)
+//  Shared/Palette.swift           (app and widget)
+//   23  Palette (Paper / Dark, Shared with the Widget)
+//  Shared/WidgetShelf.swift       (app and widget)
+//   24  Widget Shelf (Shared Folder, Picture List, Card Link)
+//  WidgetPublisher.swift
+//   25  Widget Publisher (Which Pictures, Small Copies)
+//  MicroDocWidget/PictureWidget.swift
+//   26  Picture Widget (Settings, Timeline, View)
+//  Checking.swift
+//   27  Quote Check (Open the Page, Look for the Words)
+//   28  Corrections (Read the Answer, Prove, Apply)
+//   29  Packs in the Making (Stages, Record, Second Prompt)
+//  CommissionView.swift
+//   30  A Pack's Own Page (Wait, Look Up, Second Opinion, Ready)
+//  DirectLine.swift
+//   31  Your AIs (Keychain, Sign-In, Claude Key)
+//   32  The Direct Ask (A Long Question That Survives a Locked Phone)
+//   33  Asking From the App (Ask, Wait, Take the Answer)
+//  YourAIsView.swift
+//   34  Your AIs Page (Sign In, Key, Change, Remove)
+//   35  Line Drawings (SVG Text to PNG)
+//   36  A Pack Written Directly (Last Choices, Reading the Cards, Building the Pack)
+//   37  Browse by Drawing (Strip, Wall)
+//  RatingAsk.swift
+//   38  Rating Request (When to Ask)
+//  (11 to 13 are not in this copy.)
 
 import SwiftUI
 
-// ==== LEGO START: 1 App Entry (Scene, Antenna Start) ====
+// ==== LEGO START: 1 App Entry (Scene) ====
 
 @main
 struct MicroDocApp: App {
@@ -53,15 +77,9 @@ struct MicroDocApp: App {
             ReaderView()
                 .environment(model)
                 .onAppear {
-                    #if DEBUG
-                    // The antenna lives at app level, not on a view (Thomas's lesson):
-                    // it must keep working whatever screen is showing.
-                    LocalAPIServer.shared.model = model
-                    LocalAPIServer.shared.start()
-                    #endif
                 }
         }
     }
 }
 
-// ==== LEGO END: 1 App Entry (Scene, Antenna Start) ====
+// ==== LEGO END: 1 App Entry (Scene) ====

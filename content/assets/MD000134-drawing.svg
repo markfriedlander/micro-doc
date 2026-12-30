@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 70H186" stroke-width="1"/>
+    <path d="M30 70Q52 50 78 70"/>
+    <path d="M112 70Q134 52 160 70"/>
+    <path d="M16 80C40 78 66 78 80 82C86 92 90 106 95 106C100 106 103 92 110 82C124 78 156 78 186 80" stroke-width="1"/>
+    <path d="M95 24V112" stroke-width="1" stroke-dasharray="3 3"/>
+    <g transform="translate(52 62) scale(1.35) translate(-52 -62)">
+    <path d="M46 59.5Q47 54 52 54Q55 54 57 51.5L59 52.5L57.5 55Q56 60 50 60Z" stroke-width="1.2"/>
+    <path d="M46 59.5L41 61" stroke-width="1.2"/>
+    <circle cx="56.3" cy="53.4" r="0.6" fill="currentColor" stroke="none"/>
+    </g>
+    <g transform="translate(134 64) scale(1.35) translate(-134 -64)">
+    <path d="M128 61.5Q129 55 135 55Q139 55 140.5 57L141 60Q140 62 137 62Z" stroke-width="1.2"/>
+    <path d="M128 61.5L123 64" stroke-width="1.2"/>
+    <path d="M136 55L133 49M137.5 55L136 48.5M139 55.5L139.5 49.5" stroke-width="1"/>
+    <circle cx="138" cy="57.5" r="0.6" fill="currentColor" stroke="none"/>
+    </g>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">WALLACE LINE</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 100H186" stroke-width="1"/>
+    <path d="M30 100V48M42 100V48M54 100V48M24 60H60M24 82H60M24 82L60 60"/>
+    <path d="M146 100V48M158 100V48M170 100V48M140 60H176M140 82H176M140 60L176 82"/>
+    <path d="M80 80H120C119 91 112 97 106 97H94C88 97 81 91 80 80Z"/>
+    <path d="M93 97V100H107V97"/>
+  </g>
+  <text x="100" y="125" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BETWEEN THE LINES</text>
+</svg>

@@ -1,0 +1,294 @@
+{
+  "id": "MD000543",
+  "subject": {
+    "title": "Sgt. Pepper’s Lonely Hearts Club Band — The Beatles (1967)",
+    "canon_ref": "canon.txt:589"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1967",
+    "kind": "released",
+    "start": 1967,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "For one album, the Beatles tried being another band.",
+  "turn": "If the songs don’t tell that band’s story, what was it for?",
+  "body": "Fed up with being the Beatles, Paul McCartney proposed an album by an invented band. *Sgt. Pepper’s Lonely Hearts Club Band* (1967) opens with that band’s theme and brings it back near the end. Every other song, John Lennon said, “could have been on any other album.”",
+  "story": [
+    {
+      "label": "Alter egos",
+      "text": "November 1966. The Beatles have quit touring, tired of the screaming. On an overnight flight home from Kenya, McCartney has a thought: “Let’s not be ourselves.”\n\nAn invented band would have no image to live up to. When Lennon or he came to the microphone, it wouldn’t be John or Paul singing. It would be “a freeing element,” he said. They could “lose our identities in this.”"
+    },
+    {
+      "label": "Red noses",
+      "text": "The last song, “A Day in the Life,” had 24 empty bars. Forty classical players came to fill them, in evening dress and costume pieces. George Martin remembered the orchestra’s leader looking up through paper glasses, in a bright red false nose.\n\nA well-schooled orchestra, Martin said, ideally plays “like one man, following the leader.” He told them this was exactly what they must not do.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000543-b2.svg",
+        "description": "A schematic, not a real score: nine lines start low and climb across 24 marked bars, each by its own path, to its own high note. Labelled 24 BARS."
+      }
+    }
+  ],
+  "meaning": "Lennon said the idea worked “’cause we said it worked.” Perhaps that was enough. As a story, Sgt. Pepper’s band hardly exists. As a costume, it was McCartney’s way to let four very famous people walk into a studio as somebody else.",
+  "closing": "Start with “A Day in the Life”: forty players climb, told not to follow their neighbours.",
+  "related": [
+    {
+      "id": "MD000342",
+      "why": "The song these sessions began with. It went out as a single instead, and George Martin later regretted it."
+    },
+    {
+      "id": "MD000394",
+      "why": "The album before this one, when Lennon wanted to sound like the Dalai Lama singing from a hilltop."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Inside the Making of Sgt. Pepper, by Mikal Gilmore (Rolling Stone)",
+      "url": "https://www.rollingstone.com/music/music-features/inside-the-making-of-sgt-pepper-125417/"
+    },
+    {
+      "kind": "read",
+      "title": "The story of A Day in the Life (MusicRadar)",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Inside the Making of ‘Sgt. Pepper’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/inside-the-making-of-sgt-pepper-125417/",
+      "accessed": "2026-12-21",
+      "supports": "Body, Alter egos: fed up with being the Beatles"
+    },
+    {
+      "title": "Inside the Making of ‘Sgt. Pepper’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/inside-the-making-of-sgt-pepper-125417/",
+      "accessed": "2026-12-21",
+      "supports": "Alter egos: they had quit touring"
+    },
+    {
+      "title": "Inside the Making of ‘Sgt. Pepper’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/inside-the-making-of-sgt-pepper-125417/",
+      "accessed": "2026-12-21",
+      "supports": "Headline, body: an invented band making a record"
+    },
+    {
+      "title": "Inside the Making of ‘Sgt. Pepper’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/inside-the-making-of-sgt-pepper-125417/",
+      "accessed": "2026-12-21",
+      "supports": "Alter egos: “Let’s not be ourselves”"
+    },
+    {
+      "title": "Inside the Making of ‘Sgt. Pepper’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/inside-the-making-of-sgt-pepper-125417/",
+      "accessed": "2026-12-21",
+      "supports": "Body: the theme opens the album"
+    },
+    {
+      "title": "Inside the Making of ‘Sgt. Pepper’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/inside-the-making-of-sgt-pepper-125417/",
+      "accessed": "2026-12-21",
+      "supports": "Related (Strawberry Fields Forever): the sessions began with it"
+    },
+    {
+      "title": "Inside the Making of ‘Sgt. Pepper’",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/inside-the-making-of-sgt-pepper-125417/",
+      "accessed": "2026-12-21",
+      "supports": "Related (Strawberry Fields Forever): regretted as a single"
+    },
+    {
+      "title": "Sgt Pepper’s Lonely Hearts Club Band, page 2 (quoting McCartney in Many Years From Now and Lennon in All We Are Saying)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/albums/sgt-peppers-lonely-hearts-club-band/2/",
+      "accessed": "2026-12-21",
+      "supports": "Alter egos: the flight from Kenya, November 1966, overnight"
+    },
+    {
+      "title": "Sgt Pepper’s Lonely Hearts Club Band, page 2 (quoting McCartney in Many Years From Now and Lennon in All We Are Saying)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/albums/sgt-peppers-lonely-hearts-club-band/2/",
+      "accessed": "2026-12-21",
+      "supports": "Alter egos: tired of the screaming"
+    },
+    {
+      "title": "Sgt Pepper’s Lonely Hearts Club Band, page 2 (quoting McCartney in Many Years From Now and Lennon in All We Are Saying)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/albums/sgt-peppers-lonely-hearts-club-band/2/",
+      "accessed": "2026-12-21",
+      "supports": "Alter egos: no image to live up to"
+    },
+    {
+      "title": "Sgt Pepper’s Lonely Hearts Club Band, page 2 (quoting McCartney in Many Years From Now and Lennon in All We Are Saying)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/albums/sgt-peppers-lonely-hearts-club-band/2/",
+      "accessed": "2026-12-21",
+      "supports": "Alter egos: not John or Paul; a freeing element"
+    },
+    {
+      "title": "Sgt Pepper’s Lonely Hearts Club Band, page 2 (quoting McCartney in Many Years From Now and Lennon in All We Are Saying)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/albums/sgt-peppers-lonely-hearts-club-band/2/",
+      "accessed": "2026-12-21",
+      "supports": "Alter egos: lose our identities"
+    },
+    {
+      "title": "Sgt Pepper’s Lonely Hearts Club Band, page 2 (quoting McCartney in Many Years From Now and Lennon in All We Are Saying)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/albums/sgt-peppers-lonely-hearts-club-band/2/",
+      "accessed": "2026-12-21",
+      "supports": "Body, turn, meaning: only the opening and the reprise; every other song could be elsewhere"
+    },
+    {
+      "title": "Sgt Pepper’s Lonely Hearts Club Band, page 2 (quoting McCartney in Many Years From Now and Lennon in All We Are Saying)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/albums/sgt-peppers-lonely-hearts-club-band/2/",
+      "accessed": "2026-12-21",
+      "supports": "Turn, meaning: Lennon on the concept"
+    },
+    {
+      "title": "Sgt. Pepper’s Lonely Hearts Club Band",
+      "publisher": "The Beatles (official site)",
+      "url": "https://www.thebeatles.com/sgt-peppers-lonely-hearts-club-band",
+      "accessed": "2026-12-21",
+      "supports": "Body, Red noses: the theme returns near the end, before the last song"
+    },
+    {
+      "title": "Sgt. Pepper’s Lonely Hearts Club Band",
+      "publisher": "The Beatles (official site)",
+      "url": "https://www.thebeatles.com/sgt-peppers-lonely-hearts-club-band",
+      "accessed": "2026-12-21",
+      "supports": "Body: 1967"
+    },
+    {
+      "title": "The story of the greatest thing The Beatles ever recorded (A Day in the Life)",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded",
+      "accessed": "2026-12-21",
+      "supports": "Red noses: 24 empty bars"
+    },
+    {
+      "title": "The story of the greatest thing The Beatles ever recorded (A Day in the Life)",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded",
+      "accessed": "2026-12-21",
+      "supports": "Red noses, closing: forty players"
+    },
+    {
+      "title": "The story of the greatest thing The Beatles ever recorded (A Day in the Life)",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded",
+      "accessed": "2026-12-21",
+      "supports": "Red noses: costume pieces with evening dress"
+    },
+    {
+      "title": "The story of the greatest thing The Beatles ever recorded (A Day in the Life)",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded",
+      "accessed": "2026-12-21",
+      "supports": "Red noses: the orchestra’s leader in false nose and paper glasses"
+    },
+    {
+      "title": "The story of the greatest thing The Beatles ever recorded (A Day in the Life)",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded",
+      "accessed": "2026-12-21",
+      "supports": "Closing, picture: from lowest note upward"
+    },
+    {
+      "title": "The story of the greatest thing The Beatles ever recorded (A Day in the Life)",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/artists/george-martin-came-up-to-me-that-morning-and-said-oh-ive-got-a-poser-for-you-i-know-its-never-been-done-before-can-you-do-it-the-story-of-the-greatest-thing-the-beatles-ever-recorded",
+      "accessed": "2026-12-21",
+      "supports": "Picture: up to each instrument’s high note"
+    },
+    {
+      "title": "A Day In The Life, page 3",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/a-day-in-the-life/3/",
+      "accessed": "2026-12-21",
+      "supports": "Red noses: evening dress"
+    },
+    {
+      "title": "A Day In The Life, page 2 (quoting George Martin)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/a-day-in-the-life/2/",
+      "accessed": "2026-12-21",
+      "supports": "Closing, picture: each player finds their own way up"
+    },
+    {
+      "title": "A Day In The Life, page 2 (quoting George Martin)",
+      "publisher": "The Beatles Bible",
+      "url": "https://www.beatlesbible.com/songs/a-day-in-the-life/2/",
+      "accessed": "2026-12-21",
+      "supports": "Closing: not together"
+    },
+    {
+      "title": "Beatles’ ‘A Day in the Life’: 10 Things You Didn’t Know",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/beatles-a-day-in-the-life-10-things-you-didnt-know-191427/",
+      "accessed": "2026-12-21",
+      "supports": "Red noses: like one man; what they must not do"
+    },
+    {
+      "title": "Beatles’ ‘A Day in the Life’: 10 Things You Didn’t Know",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feature/beatles-a-day-in-the-life-10-things-you-didnt-know-191427/",
+      "accessed": "2026-12-21",
+      "supports": "Red noses: classical players"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/sgt-peppers-lonely-hearts-club-band/1441164604",
+      "label": "Play on Apple Music"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "link": "https://collections.vam.ac.uk/item/O88532/",
+    "description": "The album’s sleeve in the V&A’s collection: the four Beatles in the middle of a crowd of life-sized cut-outs, a set made by Peter Blake and Jann Haworth and photographed by Michael Cooper.",
+    "creator": null,
+    "source_page": "https://collections.vam.ac.uk/item/O88532/",
+    "file_url": null,
+    "credit": "Sleeve design: Peter Blake and Jann Haworth; photograph: Michael Cooper; collection of the Victoria and Albert Museum",
+    "accessed": "2026-12-21",
+    "modifications": null,
+    "restrictions": "In copyright; linked, not kept.",
+    "sha256": null,
+    "width": null,
+    "height": null,
+    "bytes": null
+  },
+  "drawing": {
+    "file": "MD000543-drawing.svg",
+    "description": "Four empty bandsmen’s tunics with braided fronts, hanging side by side on a rail, waiting to be put on. Labelled SOMEBODY ELSE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

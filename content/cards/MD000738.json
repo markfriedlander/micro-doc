@@ -1,0 +1,266 @@
+{
+  "id": "MD000738",
+  "subject": {
+    "title": "Amazon Rainforest (shared sites) — South America",
+    "canon_ref": "canon.txt:924"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": null,
+  "format": 2,
+  "headline": "In the southern Amazon, rain comes before the rain winds.",
+  "turn": "Which came first, the rain or the forest?",
+  "body": "In most of the tropics, shifting winds help set when the rainy season starts. In the southern Amazon it starts two or three months before they arrive. Satellite data show what sets it off: water breathed out by the trees. The world’s largest rainforest helps make its own rain.",
+  "story": [
+    {
+      "label": "Heavy water",
+      "text": "The old rule was simple: climate makes the forest, and the forest has no say. In the 1970s the Brazilian scientist Enéas Salati upset that rule with rainwater, collected from the Atlantic to the Peruvian border.\n\nWater with a heavier kind of oxygen falls first, so rain should grow lighter as clouds move inland. Across the Amazon it barely did. Something was putting fallen rain back into the sky."
+    },
+    {
+      "label": "Breathing out",
+      "text": "It was the forest. Roots draw water up, and leaves let it go as vapor. A large tree can release 1,000 liters in a day.\n\nSalati found that the Amazon makes about half its own rain, using the same moisture five or six times as the air moves west. Other studies put the forest’s share anywhere from a quarter to three quarters."
+    },
+    {
+      "label": "The early rain",
+      "text": "Could the trees also start the rainy season? The climate scientist Rong Fu suspected so: satellites saw them turn greener at the end of the dry months. That was not proof.\n\nVapor from leaves holds more heavy hydrogen than vapor from the sea, and a NASA satellite could tell them apart. In 2017 Fu’s team reported that the clouds building before the rains come from the forest’s own water."
+    },
+    {
+      "label": "Rivers in the air",
+      "text": "By one estimate, the forest sends up 20 billion tons of water a day. The Amazon River pours 17 billion into the Atlantic.\n\nSome of that vapor meets the wall of the Andes and turns south. These streams are known as flying rivers. They help bring rain to central and southern Brazil, and even to Argentina."
+    },
+    {
+      "label": "The loop",
+      "text": "By 2017 the southern rains were starting almost a month later than in the 1970s. Clearing may be part of the reason.\n\nSome 17 percent of the forest is gone. A 2026 study warns of widespread change at 22 to 28 percent, if the world also warms by 1.5 to 1.9 °C. A Yale-led team sees no single breaking point, and much forest that could recover."
+    }
+  ],
+  "meaning": "Whichever came first, each now depends on the other. Rong Fu puts it as a circle: the fate of the southern forest depends on the length of the dry season, but the length of the dry season also depends on the forest.",
+  "closing": "If a forest makes its own rain, where does the forest end?",
+  "related": [
+    {
+      "id": "MD000680",
+      "why": "Another wet place that looked still, until someone saw that it was moving."
+    },
+    {
+      "id": "MD000679",
+      "why": "Rio cut its forest, and its springs ran dry: the same lesson on one mountain."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How the Amazon starts its own rainy season (NASA)",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/"
+    },
+    {
+      "kind": "read",
+      "title": "Enéas Salati, the father of flying rivers (Pesquisa FAPESP)",
+      "url": "https://revistapesquisa.fapesp.br/en/the-father-of-flying-rivers/"
+    },
+    {
+      "kind": "read",
+      "title": "The river of vapor, and its numbers (TED Ideas)",
+      "url": "https://ideas.ted.com/this-airborne-river-may-be-the-largest-river-on-earth/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "Headline and body: what usually times the rainy season, and that here it comes two or three months earlier"
+    },
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "Body: the usual timing in the tropics"
+    },
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "Body and The early rain: the forest triggers its rainy season"
+    },
+    {
+      "title": "Afternoon Clouds over the Amazon Rainforest",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/images/39936/afternoon-clouds-over-the-amazon-rainforest",
+      "accessed": "2026-12-28",
+      "supports": "Body: the world’s largest rainforest; cover picture"
+    },
+    {
+      "title": "Amazon Tipping Point, by Thomas Lovejoy and Carlos Nobre",
+      "publisher": "Wilson Center, Brazil Institute",
+      "url": "https://wilsoncenter.org/node/68681",
+      "accessed": "2026-12-28",
+      "supports": "Heavy water: the old rule, and Salati in the 1970s"
+    },
+    {
+      "title": "Amazon Tipping Point, by Thomas Lovejoy and Carlos Nobre",
+      "publisher": "Wilson Center, Brazil Institute",
+      "url": "https://wilsoncenter.org/node/68681",
+      "accessed": "2026-12-28",
+      "supports": "Heavy water and Breathing out: samples from the Atlantic to Peru; half its rain; five to six times"
+    },
+    {
+      "title": "Fundamentals of Isotope Geochemistry (Isotope Tracers in Catchment Hydrology, chapter 2)",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://wwwrcamnl.wr.usgs.gov/isoig/isopubs/itchch2.html",
+      "accessed": "2026-12-28",
+      "supports": "Heavy water: heavier water falls first, so rain grows lighter inland"
+    },
+    {
+      "title": "Fundamentals of Isotope Geochemistry (Isotope Tracers in Catchment Hydrology, chapter 2)",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://wwwrcamnl.wr.usgs.gov/isoig/isopubs/itchch2.html",
+      "accessed": "2026-12-28",
+      "supports": "Heavy water: rain grows lighter inland"
+    },
+    {
+      "title": "Recycling of water in the Amazon Basin: An isotopic study, by Enéas Salati and others, 1979 (abstract)",
+      "publisher": "Water Resources Research, via Crossref",
+      "url": "https://api.crossref.org/works/10.1029/wr015i005p01250",
+      "accessed": "2026-12-28",
+      "supports": "Heavy water: across the Amazon the rain barely grew lighter, because fallen rain went back up"
+    },
+    {
+      "title": "This airborne river may be the largest river on Earth",
+      "publisher": "TED Ideas",
+      "url": "https://ideas.ted.com/this-airborne-river-may-be-the-largest-river-on-earth/",
+      "accessed": "2026-12-28",
+      "supports": "Breathing out: a large tree’s 1,000 liters"
+    },
+    {
+      "title": "The father of flying rivers",
+      "publisher": "Pesquisa FAPESP",
+      "url": "https://revistapesquisa.fapesp.br/en/the-father-of-flying-rivers/",
+      "accessed": "2026-12-28",
+      "supports": "Breathing out: the range of estimates"
+    },
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "The early rain: Fu’s suspicion, and the greener forest"
+    },
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "The early rain: heavy hydrogen marks water from plants"
+    },
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "The early rain: the first clouds are from the forest"
+    },
+    {
+      "title": "Rain dance",
+      "publisher": "Pesquisa FAPESP",
+      "url": "https://revistapesquisa.fapesp.br/en/rain-dance/",
+      "accessed": "2026-12-28",
+      "supports": "Rivers in the air: 20 billion tons up, 17 billion out"
+    },
+    {
+      "title": "The father of flying rivers",
+      "publisher": "Pesquisa FAPESP",
+      "url": "https://revistapesquisa.fapesp.br/en/the-father-of-flying-rivers/",
+      "accessed": "2026-12-28",
+      "supports": "Rivers in the air: the Andes and the turn south"
+    },
+    {
+      "title": "The father of flying rivers",
+      "publisher": "Pesquisa FAPESP",
+      "url": "https://revistapesquisa.fapesp.br/en/the-father-of-flying-rivers/",
+      "accessed": "2026-12-28",
+      "supports": "Rivers in the air: rain for Brazil and Argentina"
+    },
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "The loop: the rains start later"
+    },
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "The loop: clearing may be part of the reason"
+    },
+    {
+      "title": "Deforestation and warming could push Amazon to tipping point by 2040s: Study",
+      "publisher": "Mongabay",
+      "url": "https://news.mongabay.com/2026/05/deforestation-and-warming-could-push-amazon-to-tipping-point-by-2040s-study/",
+      "accessed": "2026-12-28",
+      "supports": "The loop: the 2026 study’s threshold"
+    },
+    {
+      "title": "Deforestation and warming could push Amazon to tipping point by 2040s: Study",
+      "publisher": "Mongabay",
+      "url": "https://news.mongabay.com/2026/05/deforestation-and-warming-could-push-amazon-to-tipping-point-by-2040s-study/",
+      "accessed": "2026-12-28",
+      "supports": "The loop: how much is already gone"
+    },
+    {
+      "title": "There is wide variation in the Amazon’s response to degradation and climate change",
+      "publisher": "Yale School of the Environment",
+      "url": "https://environment.yale.edu/news/article/there-wide-variation-amazons-response-degradation-and-climate-change",
+      "accessed": "2026-12-28",
+      "supports": "The loop: no single breaking point"
+    },
+    {
+      "title": "There is wide variation in the Amazon’s response to degradation and climate change",
+      "publisher": "Yale School of the Environment",
+      "url": "https://environment.yale.edu/news/article/there-wide-variation-amazons-response-degradation-and-climate-change",
+      "accessed": "2026-12-28",
+      "supports": "The loop: it could recover"
+    },
+    {
+      "title": "New study shows the Amazon makes its own rainy season",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/new-study-shows-the-amazon-makes-its-own-rainy-season/",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: Rong Fu’s circle"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000738.jpg",
+    "render": "original",
+    "description": "The Amazon meets the Atlantic, seen from a NASA satellite on the dry-season afternoon of August 19, 2009. Small clouds, probably from water the plants gave off that day, cover the forest but leave the rivers clear.",
+    "creator": "Jeff Schmaltz, MODIS Rapid Response, NASA GSFC",
+    "source_page": "https://earthobservatory.nasa.gov/images/39936/afternoon-clouds-over-the-amazon-rainforest",
+    "file_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/39000/39936/Brazil_AMO_2009231_lrg.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "Jeff Schmaltz, MODIS Rapid Response, NASA GSFC",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 5600 × 7200 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "6df1d22b8808d6be620f522b1d0bb6e9f0bfaff11647a74fef57d43dc2292eaf",
+    "width": 1555,
+    "height": 2000,
+    "bytes": 1782537
+  },
+  "drawing": {
+    "file": "MD000738-drawing.svg",
+    "description": "The forest in section, from the sea on the right to the mountains on the left. Rain falls from a cloud, trees send it up again, and the next cloud carries it farther inland, three times over. A schematic, not to scale. Labelled AGAIN."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,289 @@
+{
+  "id": "MD000541",
+  "subject": {
+    "title": "Aldous Huxley – Brave New World",
+    "canon_ref": "canon.txt:437 Aldous Huxley – Brave New World"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1932",
+    "kind": "published",
+    "start": 1932,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Aldous Huxley once taught George Orwell at Eton.",
+  "turn": "Which holds people tighter: fear, or pleasure?",
+  "body": "Each went on to imagine a tyranny. In Huxley’s *Brave New World*, published in 1932, people are bred, trained and drugged to like the lives they are given. When Orwell’s *1984* appeared, his old teacher wrote to him. The softer nightmare, he believed, was the one to expect.",
+  "story": [
+    {
+      "label": "Roses and books",
+      "text": "Eight-month-old babies are set down on a nursery floor, before bowls of roses and bright picture books. They crawl toward them, squealing with pleasure. Then come sirens, alarm bells and a mild electric shock.\n\nAfter two hundred such lessons they will hate books and flowers all their lives. Why flowers? “A love of nature,” the Director explains, “keeps no factories busy.”"
+    },
+    {
+      "label": "Half a gramme",
+      "text": "If boredom or gloom still gets through, there is soma, a drug: half a gramme for a half-holiday, two grammes “for a trip to the gorgeous East.” You come back “without so much as a headache or a mythology.”\n\nThe Director has already told his students the aim of all conditioning: “making people like their unescapable social destiny.”"
+    },
+    {
+      "label": "Orwell’s doubt",
+      "text": "Orwell didn’t find it convincing. In January 1946, reviewing another novel, he noted that Huxley’s world has “no power-hunger, no sadism, no hardness of any kind.”\n\nSo why would its rulers bother to stay in charge? Everyone is happy in an empty way, he wrote, and life is so pointless that it is hard to believe such a society could last."
+    },
+    {
+      "label": "The letter",
+      "text": "October 1949, California. Huxley has read *1984*, sent at Orwell’s request, and calls it “profoundly important.” But he doubts that “the boot-on-the-face can go on indefinitely.”\n\nRulers, he predicts, will find infant conditioning and drugged hypnosis more efficient than “clubs and prisons.” People can be led into “loving their servitude.” Orwell’s nightmare, he feels, is destined to turn into something closer to his own."
+    },
+    {
+      "label": "The right to be unhappy",
+      "text": "The novel gives one man an answer. Raised outside this society, he stands before one of its Controllers, who offers comfort. “But I don’t want comfort. I want God, I want poetry, I want real danger, I want freedom…”\n\nThen you are claiming the right to be unhappy, says the Controller: to grow old, to go hungry, to live in fear. A long silence. “I claim them all.”"
+    }
+  ],
+  "closing": "What would you refuse to trade for a life without pain?",
+  "related": [
+    {
+      "id": "MD000509",
+      "why": "The novel Huxley was writing to Orwell about."
+    },
+    {
+      "id": "MD000525",
+      "why": "Orwell’s earlier tale of how a tyranny takes hold, set on a farm."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Aldous Huxley to George Orwell: My Hellish Vision of the Future is Better Than Yours (1949), with the full letter",
+      "publisher": "Open Culture",
+      "url": "https://www.openculture.com/2015/03/huxley-to-orwell-my-hellish-vision-of-the-future-is-better-than-yours.html",
+      "accessed": "2026-12-21",
+      "supports": "The letter: date, place, and how the book reached him"
+    },
+    {
+      "title": "Aldous Huxley to George Orwell: My Hellish Vision of the Future is Better Than Yours (1949), with the full letter",
+      "publisher": "Open Culture",
+      "url": "https://www.openculture.com/2015/03/huxley-to-orwell-my-hellish-vision-of-the-future-is-better-than-yours.html",
+      "accessed": "2026-12-21",
+      "supports": "The letter: praise"
+    },
+    {
+      "title": "Aldous Huxley to George Orwell: My Hellish Vision of the Future is Better Than Yours (1949), with the full letter",
+      "publisher": "Open Culture",
+      "url": "https://www.openculture.com/2015/03/huxley-to-orwell-my-hellish-vision-of-the-future-is-better-than-yours.html",
+      "accessed": "2026-12-21",
+      "supports": "The letter: his doubt"
+    },
+    {
+      "title": "Aldous Huxley to George Orwell: My Hellish Vision of the Future is Better Than Yours (1949), with the full letter",
+      "publisher": "Open Culture",
+      "url": "https://www.openculture.com/2015/03/huxley-to-orwell-my-hellish-vision-of-the-future-is-better-than-yours.html",
+      "accessed": "2026-12-21",
+      "supports": "The letter: conditioning, drugs and hypnosis over prisons"
+    },
+    {
+      "title": "Aldous Huxley to George Orwell: My Hellish Vision of the Future is Better Than Yours (1949), with the full letter",
+      "publisher": "Open Culture",
+      "url": "https://www.openculture.com/2015/03/huxley-to-orwell-my-hellish-vision-of-the-future-is-better-than-yours.html",
+      "accessed": "2026-12-21",
+      "supports": "The letter: loving their servitude"
+    },
+    {
+      "title": "Aldous Huxley to George Orwell: My Hellish Vision of the Future is Better Than Yours (1949), with the full letter",
+      "publisher": "Open Culture",
+      "url": "https://www.openculture.com/2015/03/huxley-to-orwell-my-hellish-vision-of-the-future-is-better-than-yours.html",
+      "accessed": "2026-12-21",
+      "supports": "Body and The letter: which nightmare he expected"
+    },
+    {
+      "title": "Aldous Huxley",
+      "publisher": "Eton College Collections",
+      "url": "https://findoes.etoncollege.com/aldous-huxley/",
+      "accessed": "2026-12-21",
+      "supports": "Headline: Huxley taught French at Eton; Orwell (Eric Blair) was a pupil"
+    },
+    {
+      "title": "Aldous Huxley",
+      "publisher": "Eton College Collections",
+      "url": "https://findoes.etoncollege.com/aldous-huxley/",
+      "accessed": "2026-12-21",
+      "supports": "Body: published in 1932"
+    },
+    {
+      "title": "Brave New World, with an introduction by Margaret Atwood (publisher’s sample)",
+      "publisher": "Penguin / Vintage Classics",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780099518471/9780099518471-sample.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Body: bred, trained and drugged rather than brutalised"
+    },
+    {
+      "title": "Brave New World, with an introduction by Margaret Atwood (publisher’s sample)",
+      "publisher": "Penguin / Vintage Classics",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780099518471/9780099518471-sample.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Body and Half a gramme: soma"
+    },
+    {
+      "title": "Brave New World, Chapter 2",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-two/",
+      "accessed": "2026-12-21",
+      "supports": "Roses and books: the babies"
+    },
+    {
+      "title": "Brave New World, Chapter 2",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-two/",
+      "accessed": "2026-12-21",
+      "supports": "Roses and books: two hundred repetitions"
+    },
+    {
+      "title": "Brave New World, Chapter 2",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-two/",
+      "accessed": "2026-12-21",
+      "supports": "Roses and books: hatred for life"
+    },
+    {
+      "title": "Brave New World, Chapter 2",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-two/",
+      "accessed": "2026-12-21",
+      "supports": "Roses and books: the shock"
+    },
+    {
+      "title": "Brave New World, Chapter 2",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-two/",
+      "accessed": "2026-12-21",
+      "supports": "Roses and books: siren and bells"
+    },
+    {
+      "title": "Brave New World, Chapter 2",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-two/",
+      "accessed": "2026-12-21",
+      "supports": "Roses and books: why flowers"
+    },
+    {
+      "title": "Brave New World, Chapter 3",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-three/",
+      "accessed": "2026-12-21",
+      "supports": "Half a gramme: the doses"
+    },
+    {
+      "title": "Brave New World, Chapter 3",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-three/",
+      "accessed": "2026-12-21",
+      "supports": "Half a gramme: no hangover"
+    },
+    {
+      "title": "Brave New World, Chapter 1",
+      "publisher": "BCcampus Open Textbooks (Huxley’s text)",
+      "url": "https://opentextbc.ca/englishliterature/chapter/brave-new-world-chapter-one/",
+      "accessed": "2026-12-21",
+      "supports": "Half a gramme: the aim of conditioning"
+    },
+    {
+      "title": "Freedom and Happiness (Review of ‘We’ by Yevgeny Zamyatin)",
+      "publisher": "The Orwell Foundation",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/freedom-and-happiness-review-of-we-by-yevgeny-zamyatin/",
+      "accessed": "2026-12-21",
+      "supports": "Orwell’s doubt: no cruelty in Huxley’s world"
+    },
+    {
+      "title": "Freedom and Happiness (Review of ‘We’ by Yevgeny Zamyatin)",
+      "publisher": "The Orwell Foundation",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/freedom-and-happiness-review-of-we-by-yevgeny-zamyatin/",
+      "accessed": "2026-12-21",
+      "supports": "Orwell’s doubt: too pointless to last"
+    },
+    {
+      "title": "Freedom and Happiness (Review of ‘We’ by Yevgeny Zamyatin)",
+      "publisher": "The Orwell Foundation",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/freedom-and-happiness-review-of-we-by-yevgeny-zamyatin/",
+      "accessed": "2026-12-21",
+      "supports": "Orwell’s doubt: the date"
+    },
+    {
+      "title": "Brave New World, Chapter 17",
+      "publisher": "huxley.net (Huxley’s text)",
+      "url": "https://www.huxley.net/bnw/seventeen.html",
+      "accessed": "2026-12-21",
+      "supports": "The right to be unhappy: what the Savage wants"
+    },
+    {
+      "title": "Brave New World, Chapter 17",
+      "publisher": "huxley.net (Huxley’s text)",
+      "url": "https://www.huxley.net/bnw/seventeen.html",
+      "accessed": "2026-12-21",
+      "supports": "The right to be unhappy: the Controller’s answer"
+    },
+    {
+      "title": "Brave New World, Chapter 17",
+      "publisher": "huxley.net (Huxley’s text)",
+      "url": "https://www.huxley.net/bnw/seventeen.html",
+      "accessed": "2026-12-21",
+      "supports": "The right to be unhappy: age, hunger, fear"
+    },
+    {
+      "title": "Brave New World, Chapter 17",
+      "publisher": "huxley.net (Huxley’s text)",
+      "url": "https://www.huxley.net/bnw/seventeen.html",
+      "accessed": "2026-12-21",
+      "supports": "The right to be unhappy: fear"
+    },
+    {
+      "title": "Brave New World, Chapter 17",
+      "publisher": "huxley.net (Huxley’s text)",
+      "url": "https://www.huxley.net/bnw/seventeen.html",
+      "accessed": "2026-12-21",
+      "supports": "The right to be unhappy: his reply"
+    },
+    {
+      "title": "Brave New World at 75, by Caitrin Nicol",
+      "publisher": "The New Atlantis",
+      "url": "https://www.thenewatlantis.com/docLib/TNA16-Nicol.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The right to be unhappy: raised outside the World State"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Huxley’s letter to Orwell, in full (Open Culture)",
+      "url": "https://www.openculture.com/2015/03/huxley-to-orwell-my-hellish-vision-of-the-future-is-better-than-yours.html"
+    },
+    {
+      "kind": "read",
+      "title": "Orwell on Huxley, in his 1946 review of We (The Orwell Foundation)",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/freedom-and-happiness-review-of-we-by-yevgeny-zamyatin/"
+    },
+    {
+      "kind": "see",
+      "title": "Aldous Huxley in 1917, photographed by Lady Ottoline Morrell",
+      "url": "https://commons.wikimedia.org/wiki/File:Huxley_1917.jpg"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The dust jacket of the first British edition of Brave New World (Chatto & Windus, London, 1932), designed by Leslie Holland.",
+    "credit": "Leslie Holland for Chatto & Windus, 1932; shown on Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/File:BraveNewWorld_FirstEdition.jpg"
+  },
+  "drawing": {
+    "file": "MD000541-drawing.svg",
+    "description": "A birdcage with its door wide open, and a bird sitting comfortably on the perch inside. Labelled WHY LEAVE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

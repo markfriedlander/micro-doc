@@ -1,0 +1,290 @@
+{
+  "id": "MD000030",
+  "format": 2,
+  "subject": {
+    "title": "Monty Python’s Flying Circus",
+    "canon_ref": "canon.txt:47"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1969",
+    "kind": "premiered",
+    "start": 1969,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A sketch without an exit",
+  "turn": "If a sketch has no punchline, what can cutting it spoil?",
+  "body": "In *Monty Python’s Flying Circus*, a sketch could end without supplying a punchline. Terry Gilliam’s animations backed the sketches, and each half-hour ran as a stream of consciousness. When a scene can give way to another oddity at any moment, the transitions start to feel like part of the joke.",
+  "story": [
+    {
+      "label": "The bucket",
+      "text": "1975. The American network ABC airs three episodes as one late-night special, with about a quarter cut, for commercials and for taste. A second special is coming.\n\nIn one of its sketches, an upper-class family sorts words into “woody” and “tinny.” Father’s words turn racy, and mother empties a bucket of water over him. ABC cuts that. One moment he is dressed and dry; the next, soaked, unexplained."
+    },
+    {
+      "label": "The jury box",
+      "text": "The Pythons sue. On December 19, in a New York courtroom, the judge, lawyers, witnesses and spectators pile into the jury box to watch an episode twice, whole and cut. The judge grins. The court reporter, new to Python, laughs hardest.\n\nAn ABC vice-president argues that nobody who hadn’t seen the original would miss anything. Terry Gilliam says the pieces are interwoven, and the form has been destroyed."
+    },
+    {
+      "label": "The ruling",
+      "text": "Judge Lasker agreed that the work had been harmed, but let the second special run a week later. The Pythons appealed.\n\nIn June 1976 the appeals court, having watched both versions itself, sided with them. At times, it found, the cuts had “omitted the climax of the skits.” What ABC had shown was “a mere caricature of their talents.”"
+    }
+  ],
+  "meaning": "A show that mostly did without punchlines still had a shape, and it could be broken. As Hendrik Hertzberg wrote of the case in *The New Yorker*, a non sequitur needs something to not follow from.",
+  "closing": "Notice how often the show catches you waiting for an ending.",
+  "related": [
+    {
+      "id": "MD000179",
+      "why": "British TV comedy breaking the frame: no punchlines, glances at the lens"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Naughty Bits: Hendrik Hertzberg at the trial (The New Yorker, 1976)",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits"
+    },
+    {
+      "kind": "read",
+      "title": "The appeals court’s opinion, with the bucket in note 12",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Monty Python: the 10 funniest sketches",
+      "publisher": "BFI",
+      "url": "https://www.bfi.org.uk/lists/monty-python-10-funniest-sketches",
+      "accessed": "2026-12-27",
+      "supports": "Cover: sketches often had no punchline; Gilliam's animations backed them"
+    },
+    {
+      "title": "The Pythons",
+      "publisher": "Monty Python",
+      "url": "https://www.montypython.com/python_The_Pythons/14",
+      "accessed": "2026-12-27",
+      "supports": "Cover: each half-hour a stream of consciousness"
+    },
+    {
+      "title": "The Pythons",
+      "publisher": "Monty Python",
+      "url": "https://www.montypython.com/python_The_Pythons/14",
+      "accessed": "2026-12-27",
+      "supports": "Date: BBC premiere in 1969"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: two specials of three programs each"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: first special, October 1975"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: about a quarter cut"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: cut for commercials and for taste"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: material called offensive"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: woody and tinny words"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: the water"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: soaked without explanation"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: the sketch comes from the second special, the one the judges compared"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The bucket: a late-night slot"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: the hearing, December 19, New York"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: everyone watches"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: whole and cut versions"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: the judge grins"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: the court reporter"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: ABC's argument"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: Bob Shanks was one of ABC’s vice-presidents"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: interwoven"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The jury box: the form destroyed"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The ruling: Lasker found harm"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "The ruling: he let the broadcast go ahead"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The ruling: second special, December 26"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The ruling: decided June 1976"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The ruling: the panel watched both versions"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The ruling: the climax omitted"
+    },
+    {
+      "title": "Gilliam v. American Broadcasting Companies, 538 F.2d 14 (2d Cir. 1976)",
+      "publisher": "U.S. Court of Appeals, via Harvard Law School",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/integrity/Links/Cases/gilliam.html",
+      "accessed": "2026-12-27",
+      "supports": "The ruling: a caricature"
+    },
+    {
+      "title": "Naughty Bits, by Hendrik Hertzberg",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1976/03/29/naughty-bits",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: a non sequitur needs something to not follow from"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.itv.com/news/2019-10-05/newly-unearthed-material-celebrates-50-years-of-monty-python",
+    "description": "The Monty Python team on set in a restored archive photograph",
+    "creator": "Python (Monty) Pictures Limited / PA",
+    "credit": "Python (Monty) Pictures Limited / PA, via ITV News.",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000030-drawing.svg",
+    "description": "Three comic panels: a figure, the figure starting to speak, then a fish where the punchline should be."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 5
+}

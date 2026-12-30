@@ -1,0 +1,268 @@
+{
+  "id": "MD000485",
+  "subject": {
+    "title": "Glorious Revolution (1688)",
+    "canon_ref": "canon.txt:1001"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1688–89",
+    "kind": "event",
+    "start": 1688,
+    "end": 1689,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "December 1688: England’s king fled to France.",
+  "turn": "Did he give up the throne, or was he pushed off it?",
+  "body": "In 1688 William of Orange invaded England, and support for King James II fell away. When James fled, a Convention treated his flight as an abdication, called the throne vacant, and offered it to William and Mary with a Declaration of Rights attached.",
+  "story": [
+    {
+      "label": "A son",
+      "text": "June 1688. James II, a Catholic king in a deeply Protestant country, has a son. Until now his heir was Mary, his Protestant daughter, wife of the Dutch prince William of Orange.\n\nSeven men, the so-called Immortal Seven, write to William and invite him to invade: to preserve Protestantism, to look into the baby’s true parentage, and to call a “free” Parliament."
+    },
+    {
+      "label": "Light guard",
+      "text": "William lands at Brixham, on Tor Bay, on 5 November and advances slowly on London. Support drains from James. His best general, John Churchill, goes over to William, and so does his daughter Anne.\n\nJames tries to flee and is caught by Kent fishermen. He is brought back, then kept, the National Archives notes, under a purposefully light guard. On 23 December he gets away to France."
+    },
+    {
+      "label": "Abdicated",
+      "text": "William does not claim the crown by conquest. He summons a Convention of Lords and MPs. It meets on 22 January 1689 and, after some debate, treats James’s flight as an abdication.\n\nThe Bill of Rights will say James, “haveing Abdicated the Government,” left the throne “thereby Vacant.” “Is this accurate?” the National Archives asks students."
+    },
+    {
+      "label": "The terms",
+      "text": "On 13 February 1689 the Declaration of Rights is presented to William and Mary, and they accept the throne. Made law as the Bill of Rights, it lists James’s wrongs and draws lines.\n\nSuspending laws without Parliament’s consent: illegal. A standing army in peacetime without its consent: against law. Catholics are barred from the throne. Britannica calls the result a shift from absolute to constitutional monarchy."
+    }
+  ],
+  "meaning": "One reading: in England, a single word let a revolution pass as a vacancy filled, with the crown’s limits written down. It was not bloodless everywhere: in Ireland, James fought on until the Battle of the Boyne in 1690.",
+  "closing": "Why would Parliament rather say “abdicated” than “deposed”?",
+  "related": [
+    {
+      "id": "MD000220",
+      "why": "Nearly five centuries earlier, English barons also tried to bind a king with a written list of terms."
+    },
+    {
+      "id": "MD000236",
+      "why": "Locke’s case that legitimate government rests on the consent of the governed, a natural next read after a crown offered on conditions."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Bill of Rights 1689, full original text (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/introduction"
+    },
+    {
+      "kind": "read",
+      "title": "Glorious Revolution: documents and questions (The National Archives, PDF)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf"
+    },
+    {
+      "kind": "see",
+      "title": "The ‘abdication’ medal, made in 1788: James II throwing the Great Seal into the Thames (Royal Museums Greenwich)",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-38759"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Invasion and desertion",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/invasiondesertion/",
+      "accessed": "2026-12-19",
+      "supports": "Light guard: landing at Brixham on 5 November 1688 and the march on London; A son: the invitation of seven peers and its aims"
+    },
+    {
+      "title": "Invasion and desertion",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/invasiondesertion/",
+      "accessed": "2026-12-19",
+      "supports": "A son: the invitation of seven (the so-called Immortal Seven) and its three aims"
+    },
+    {
+      "title": "Invasion and desertion",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/invasiondesertion/",
+      "accessed": "2026-12-19",
+      "supports": "Light guard: James tried to flee, was discovered and returned to London"
+    },
+    {
+      "title": "Invasion and desertion",
+      "publisher": "UK Parliament (Living Heritage)",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/invasiondesertion/",
+      "accessed": "2026-12-19",
+      "supports": "Abdicated: William did not claim the throne by conquest but summoned a Convention of Lords and MPs"
+    },
+    {
+      "title": "Glorious Revolution",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Glorious-Revolution",
+      "accessed": "2026-12-19",
+      "supports": "Light guard: landing at Brixham on Tor Bay; slow advance; Anne and Churchill desert"
+    },
+    {
+      "title": "Glorious Revolution",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Glorious-Revolution",
+      "accessed": "2026-12-19",
+      "supports": "Body and Abdicated: the Convention treated James’s flight as an abdication and offered the crown with a Declaration of Rights"
+    },
+    {
+      "title": "Glorious Revolution",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Glorious-Revolution",
+      "accessed": "2026-12-19",
+      "supports": "A son: Mary was heir until the son’s birth; William was her husband"
+    },
+    {
+      "title": "Glorious Revolution",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Glorious-Revolution",
+      "accessed": "2026-12-19",
+      "supports": "The terms: shift from absolute to constitutional monarchy"
+    },
+    {
+      "title": "Glorious Revolution",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Glorious-Revolution",
+      "accessed": "2026-12-19",
+      "supports": "The terms: the Bill of Rights, based on the Declaration, barred Catholics from the throne"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "A son: Catholic king, deeply Protestant country"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "A son: a son born in June 1688; Mary the Protestant daughter"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Light guard: caught by Kent fishermen, kept under purposefully light guard, fled on 23 December"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Abdicated: the Convention Parliament met on 22 January 1689"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Abdicated: the National Archives’ question about the word"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The terms: William and Mary accepted the throne on 13 February 1689 after the Declaration of Rights was presented"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: not bloodless in Ireland and Scotland"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: James fought on in Ireland until the Boyne, 1 July 1690"
+    },
+    {
+      "title": "Glorious Revolution: How did these events change the British Monarchy? (lesson resource)",
+      "publisher": "The National Archives (UK)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/glorious-revolution.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: the Battle of the Boyne, 1 July 1690"
+    },
+    {
+      "title": "Bill of Rights [1688]",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "url": "https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/introduction",
+      "accessed": "2026-12-19",
+      "supports": "Abdicated: the Bill of Rights records James as having abdicated and the throne vacant; The terms: presented 13 February"
+    },
+    {
+      "title": "Bill of Rights [1688]",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "url": "https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/introduction",
+      "accessed": "2026-12-19",
+      "supports": "The terms: suspending laws without Parliament’s consent illegal"
+    },
+    {
+      "title": "Bill of Rights [1688]",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "url": "https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/introduction",
+      "accessed": "2026-12-19",
+      "supports": "The terms: standing army in peacetime without consent against law"
+    },
+    {
+      "title": "Medal commemorating the abdication of King James II, 1688",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-38759",
+      "accessed": "2026-12-19",
+      "supports": "See link: the medal shows James throwing the Great Seal into the Thames, with the legend ABDICATION"
+    },
+    {
+      "title": "Medal commemorating the abdication of King James II, 1688",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-38759",
+      "accessed": "2026-12-21",
+      "supports": "See link: the medal was made in 1788, a century after the event"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000485.jpg",
+    "render": "original",
+    "description": "J. M. W. Turner’s painting of William of Orange’s fleet arriving at Torbay in 1688, exhibited in 1832: a crowded barge under a flag bearing a coat of arms rides a rough grey sea among warships.",
+    "creator": "J. M. W. Turner",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_-_The_Prince_of_Orange,_William_III,_Embarked_from_Holland,_and_Landed_at_Torbay,_November_4th,_1688,_after_a_Stormy_Passage_-_N00369_-_National_Gallery.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Prince_of_Orange%2C_William_III%2C_Embarked_from_Holland%2C_and_Landed_at_Torbay%2C_November_4th%2C_1688%2C_after_a_Stormy_Passage_-_N00369_-_National_Gallery.jpg",
+    "license": "Public domain",
+    "credit": "J. M. W. Turner, The Prince of Orange, William III, Embarked from Holland, and Landed at Torbay, November 4th, 1688, after a Stormy Passage, exhibited 1832. Tate (N00369). Public domain, via Wikimedia Commons.",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 3543 × 2667 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "e536f7f26b93e1af5c1a6ecdb4e390c49abd84acb7614482c9f6d7c8138446ca",
+    "width": 2000,
+    "height": 1505,
+    "bytes": 565183
+  },
+  "drawing": {
+    "file": "MD000485-drawing.svg",
+    "description": "After the commemorative medal: within a medal’s double rim, two figures in a small boat on wavy water, one tossing a round seal in a dotted arc toward the river."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

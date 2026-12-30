@@ -1,0 +1,309 @@
+{
+  "id": "MD000665",
+  "subject": {
+    "title": "Botswana",
+    "canon_ref": "canon.txt:1323"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": null
+  },
+  "headline": "Three kings sailed to Britain to keep their land.",
+  "turn": "Cecil Rhodes wanted the road through. He missed what lay beneath.",
+  "body": "Botswana was once a British protectorate that Cecil Rhodes meant to bring under his own company. In 1895 three of its rulers, Khama, Sebele and Bathoen, went to Britain, put their case to the public, and won. In 1966 the protectorate they fought to stay in became an independent country.",
+  "story": [
+    {
+      "label": "Over his head",
+      "text": "September 1895. In tailcoats and top hats the kings met the colonial secretary, Joseph Chamberlain. Told that the handover to Rhodes’s company was already decided, they took their case around Britain.\n\nAt Halifax the hall was packed and hundreds couldn’t get in. The three saw their first snow, and agreed that the weather was Britain’s worst part. They even hired a London agency to clip their mentions in the newspapers.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000665-b1.jpg",
+        "description": "Three men in dark suits in a London photographer’s studio in 1895: Sebele, seated left, Bathoen, standing with a cane, and Khama, seated right.",
+        "creator": "Russell & Sons, Baker Street",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dikgosis_on_the_3_dikgosi_monument.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Dikgosis_on_the_3_dikgosi_monument.jpg",
+        "license": "Public domain",
+        "credit": "Russell & Sons, The Illustrated London News, 1895, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "None (already cropped on Commons from the magazine page).",
+        "restrictions": null,
+        "sha256": "29b9aa028d41a46768ef5be2a2040b122eb703f5b7017898371d72e209ae57f8",
+        "width": 861,
+        "height": 716,
+        "bytes": 225519
+      }
+    },
+    {
+      "label": "The strip",
+      "text": "The government gave way, in part. Each king kept a country under the Queen. Rhodes’s company would get a railway strip in the east and the land beyond the kings’ borders. Being beaten by the three, he wrote, was “utterly humiliating.”\n\nThat December the Jameson Raid, his grab for the Transvaal’s goldfields, ended in fiasco. Rhodes had to resign as Cape premier, and gave up his hopes of the protectorate."
+    },
+    {
+      "label": "Rabbit holes",
+      "text": "Rhodes had thought the country itself of little value. At independence it was among the world’s poorest. Its first president, Seretse Khama, was King Khama’s grandson.\n\nLess than seven months later, at Orapa, a 23-year-old geologist noticed he was walking up a hill full of rabbit holes. He knelt and found red garnets and black ilmenite: signs of kimberlite, the rock that carries diamonds."
+    }
+  ],
+  "meaning": "The geologist worked for De Beers, the company Rhodes once chaired. But now there was a Botswana to bargain with. Its diamond partnership with De Beers came to pay more than three-quarters of its profits to the government.",
+  "closing": "How do you beat a man who has a country named after him?",
+  "related": [
+    {
+      "id": "MD000647",
+      "why": "The wider carve-up of Africa that the three kings were up against."
+    },
+    {
+      "id": "MD000433",
+      "why": "Across the border, in the land Rhodes’s company did take."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "King Khama, Emperor Joe, and the Great White Queen: an excerpt",
+      "url": "https://press.uchicago.edu/Misc/Chicago/647455.html"
+    },
+    {
+      "kind": "read",
+      "title": "The geologist remembers the day at Orapa (Mmegi)",
+      "url": "https://www.mmegi.bw/ampArticle/208881"
+    }
+  ],
+  "sources": [
+    {
+      "title": "King Khama, Emperor Joe, and the Great White Queen, an excerpt",
+      "publisher": "University of Chicago Press, by Neil Parsons",
+      "url": "https://press.uchicago.edu/Misc/Chicago/647455.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline, Over his head: three kings of the Protectorate arrive in September 1895"
+    },
+    {
+      "title": "King Khama, Emperor Joe, and the Great White Queen, an excerpt",
+      "publisher": "University of Chicago Press, by Neil Parsons",
+      "url": "https://press.uchicago.edu/Misc/Chicago/647455.html",
+      "accessed": "2026-12-27",
+      "supports": "Headline: they came by sea"
+    },
+    {
+      "title": "King Khama, Emperor Joe, and the Great White Queen, an excerpt",
+      "publisher": "University of Chicago Press, by Neil Parsons",
+      "url": "https://press.uchicago.edu/Misc/Chicago/647455.html",
+      "accessed": "2026-12-27",
+      "supports": "Over his head: the press cuttings"
+    },
+    {
+      "title": "Botswana - British Protectorate (adapted from Neil Parsons, A Brief History of Botswana)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/botswana/history-8.htm",
+      "accessed": "2026-12-27",
+      "supports": "Body: Rhodes’s plan"
+    },
+    {
+      "title": "Botswana - British Protectorate (adapted from Neil Parsons, A Brief History of Botswana)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/botswana/history-8.htm",
+      "accessed": "2026-12-27",
+      "supports": "Body: the three go to Britain"
+    },
+    {
+      "title": "Botswana - British Protectorate (adapted from Neil Parsons, A Brief History of Botswana)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/botswana/history-8.htm",
+      "accessed": "2026-12-27",
+      "supports": "Over his head: told it was decided, they went to the public"
+    },
+    {
+      "title": "Botswana - British Protectorate (adapted from Neil Parsons, A Brief History of Botswana)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/botswana/history-8.htm",
+      "accessed": "2026-12-27",
+      "supports": "Body, The strip: public support made the government give way"
+    },
+    {
+      "title": "The Establishment Of The Protectorate (Part 27): 2nd Audience With Chamberlain",
+      "publisher": "Mmegi, by Jeff Ramsay",
+      "url": "https://www.mmegi.bw/ampArticle/184683",
+      "accessed": "2026-12-27",
+      "supports": "The strip: each king kept a country of his own"
+    },
+    {
+      "title": "The Establishment Of The Protectorate (Part 27): 2nd Audience With Chamberlain",
+      "publisher": "Mmegi, by Jeff Ramsay",
+      "url": "https://www.mmegi.bw/ampArticle/184683",
+      "accessed": "2026-12-27",
+      "supports": "The strip: the eastern land for the railway"
+    },
+    {
+      "title": "The Establishment Of The Protectorate (Part 27): 2nd Audience With Chamberlain",
+      "publisher": "Mmegi, by Jeff Ramsay",
+      "url": "https://www.mmegi.bw/ampArticle/184683",
+      "accessed": "2026-12-27",
+      "supports": "The strip: the land beyond the kings’ borders"
+    },
+    {
+      "title": "The Establishment Of The Protectorate (Part 24): ‘The Dikgosi Meet Chamberlain’",
+      "publisher": "Mmegi, by Jeff Ramsay",
+      "url": "https://www.mmegi.bw/back-4d-future/the-establishment-of-the-protectorate-part-24-the-dikgosi-meet-chamberlain/news",
+      "accessed": "2026-12-27",
+      "supports": "Over his head: the meeting with Chamberlain"
+    },
+    {
+      "title": "The Establishment Of The Protectorate (Part 24): ‘The Dikgosi Meet Chamberlain’",
+      "publisher": "Mmegi, by Jeff Ramsay",
+      "url": "https://www.mmegi.bw/back-4d-future/the-establishment-of-the-protectorate-part-24-the-dikgosi-meet-chamberlain/news",
+      "accessed": "2026-12-27",
+      "supports": "Over his head: tailcoats and top hats"
+    },
+    {
+      "title": "Bechuanaland chiefs",
+      "publisher": "Calderdale Council, Local History",
+      "url": "https://new.calderdale.gov.uk/leisure/local-history/glimpse-past/people/bechuanaland-chiefs",
+      "accessed": "2026-12-27",
+      "supports": "Over his head: Halifax"
+    },
+    {
+      "title": "Bechuanaland chiefs",
+      "publisher": "Calderdale Council, Local History",
+      "url": "https://new.calderdale.gov.uk/leisure/local-history/glimpse-past/people/bechuanaland-chiefs",
+      "accessed": "2026-12-27",
+      "supports": "Over his head: snow and weather"
+    },
+    {
+      "title": "On Display (review of Neil Parsons, King Khama, Emperor Joe and the Great White Queen)",
+      "publisher": "London Review of Books, by Dan Jacobson",
+      "url": "https://www.lrb.co.uk/v20/n16/dan-jacobson/on-display",
+      "accessed": "2026-12-27",
+      "supports": "The strip: Rhodes humiliated"
+    },
+    {
+      "title": "On Display (review of Neil Parsons, King Khama, Emperor Joe and the Great White Queen)",
+      "publisher": "London Review of Books, by Dan Jacobson",
+      "url": "https://www.lrb.co.uk/v20/n16/dan-jacobson/on-display",
+      "accessed": "2026-12-27",
+      "supports": "The strip: the raid"
+    },
+    {
+      "title": "On Display (review of Neil Parsons, King Khama, Emperor Joe and the Great White Queen)",
+      "publisher": "London Review of Books, by Dan Jacobson",
+      "url": "https://www.lrb.co.uk/v20/n16/dan-jacobson/on-display",
+      "accessed": "2026-12-27",
+      "supports": "The strip: fiasco and resignation"
+    },
+    {
+      "title": "On Display (review of Neil Parsons, King Khama, Emperor Joe and the Great White Queen)",
+      "publisher": "London Review of Books, by Dan Jacobson",
+      "url": "https://www.lrb.co.uk/v20/n16/dan-jacobson/on-display",
+      "accessed": "2026-12-27",
+      "supports": "Turn, Rabbit holes: the road, and a country he thought valueless"
+    },
+    {
+      "title": "On Display (review of Neil Parsons, King Khama, Emperor Joe and the Great White Queen)",
+      "publisher": "London Review of Books, by Dan Jacobson",
+      "url": "https://www.lrb.co.uk/v20/n16/dan-jacobson/on-display",
+      "accessed": "2026-12-27",
+      "supports": "Turn: the wealth underneath"
+    },
+    {
+      "title": "On Display (review of Neil Parsons, King Khama, Emperor Joe and the Great White Queen)",
+      "publisher": "London Review of Books, by Dan Jacobson",
+      "url": "https://www.lrb.co.uk/v20/n16/dan-jacobson/on-display",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: Rhodes chaired De Beers"
+    },
+    {
+      "title": "Botswana gains independence from Britain",
+      "publisher": "South African History Online",
+      "url": "https://sahistory.org.za/dated-event/botswana-gains-independence-britain",
+      "accessed": "2026-12-27",
+      "supports": "Body: independence in 1966"
+    },
+    {
+      "title": "Botswana - British Protectorate (adapted from Neil Parsons, A Brief History of Botswana)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/botswana/history-8.htm",
+      "accessed": "2026-12-27",
+      "supports": "Rabbit holes: first president"
+    },
+    {
+      "title": "Explaining Botswana’s Success: The Importance of Culture (Stephen R. Lewis Jr.)",
+      "publisher": "Carleton College",
+      "url": "https://www.carleton.edu/president/lewis/speeches-writings/botswana-success/",
+      "accessed": "2026-12-27",
+      "supports": "Rabbit holes: among the poorest"
+    },
+    {
+      "title": "Explaining Botswana’s Success: The Importance of Culture (Stephen R. Lewis Jr.)",
+      "publisher": "Carleton College",
+      "url": "https://www.carleton.edu/president/lewis/speeches-writings/botswana-success/",
+      "accessed": "2026-12-27",
+      "supports": "Rabbit holes: Khama’s grandson"
+    },
+    {
+      "title": "Explaining Botswana’s Success: The Importance of Culture (Stephen R. Lewis Jr.)",
+      "publisher": "Carleton College",
+      "url": "https://www.carleton.edu/president/lewis/speeches-writings/botswana-success/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the profits"
+    },
+    {
+      "title": "Geologist reminisces Botswana’s diamond discovery story",
+      "publisher": "Mmegi",
+      "url": "https://www.mmegi.bw/ampArticle/208881",
+      "accessed": "2026-12-27",
+      "supports": "Rabbit holes: the hill, 21 April 1967"
+    },
+    {
+      "title": "Geologist reminisces Botswana’s diamond discovery story",
+      "publisher": "Mmegi",
+      "url": "https://www.mmegi.bw/ampArticle/208881",
+      "accessed": "2026-12-27",
+      "supports": "Rabbit holes: garnets, ilmenite, kimberlite"
+    },
+    {
+      "title": "Geologist reminisces Botswana’s diamond discovery story",
+      "publisher": "Mmegi",
+      "url": "https://www.mmegi.bw/ampArticle/208881",
+      "accessed": "2026-12-27",
+      "supports": "Rabbit holes, Meaning: a 23-year-old at De Beers"
+    },
+    {
+      "title": "Botswana - British Protectorate (adapted from Neil Parsons, A Brief History of Botswana)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/botswana/history-8.htm",
+      "accessed": "2026-12-27",
+      "supports": "Related: Rhodes’s company took Zimbabwe"
+    },
+    {
+      "title": "The three Bechuanaland Kings who resisted colonisation",
+      "publisher": "BBC, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/the-three-bechuanaland-kings-who-resisted-colonisation/HgFJO8CB_QTqcw",
+      "accessed": "2026-12-27",
+      "supports": "Closing: a country named after Rhodes"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Three_Dikgosi_monument_in_Gaborone.jpg",
+    "description": "The Three Dikgosi Monument in Gaborone: bronze statues of Khama III, Sebele I and Bathoen I, each on a plinth bearing his name, against a blue sky.",
+    "credit": "Lkabs, CC0, via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000665-drawing.svg",
+    "description": "Three top hats set down in a row on bare ground; below the surface, unseen, a cut diamond."
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "experience": [],
+  "format": 2,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  }
+}

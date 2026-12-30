@@ -1,0 +1,253 @@
+{
+  "id": "MD000042",
+  "subject": {
+    "title": "Florence Cathedral (Brunelleschi’s Dome) — Italy",
+    "canon_ref": "canon.txt:825"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "1420–1436",
+    "kind": "built",
+    "start": 1420,
+    "end": 1436,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Brunelleschi had to share his dome with a rival",
+  "turn": "Could he have built it alone?",
+  "body": "Filippo Brunelleschi raised Florence Cathedral’s dome without the timber support such vaults usually needed. Under the terracotta tiles are two shells, one inside the other, with a stairway climbing between them. At first he refused to say how he would do it. The job came with a partner.",
+  "story": [
+    {
+      "label": "The partner",
+      "text": "In 1420 the overseers accept Brunelleschi’s design and put him in charge. Then they appoint a co-superintendent: Lorenzo Ghiberti, the goldsmith who beat him to the commission for the Baptistery doors. Both draw 36 florins a year.\n\nBrunelleschi had at first refused to say how he would manage without elaborate scaffolding, for fear a competitor would steal the idea. Now a competitor works beside him."
+    },
+    {
+      "label": "The sickbed",
+      "text": "Giorgio Vasari tells what came next. One morning Brunelleschi stays in bed with his head bound up, groaning and calling for warm cloths. The masons ask Ghiberti what to do. He would do nothing, he says, without Filippo.\n\nWork nearly stops. The wardens come to the bedside. “He will do naught without thee,” they say. “But I could do well without him,” he answers."
+    },
+    {
+      "label": "The credit",
+      "text": "Vasari sets this in 1426, and the tale may owe something to hero worship. The records had already named Brunelleschi sole “inventor and director of the cupola” in 1423. Around 1426 his pay rises to a hundred florins, full time. Ghiberti, part-time, stays at 36.\n\nGhiberti’s autobiography tells it differently. He and Filippo, he writes, “were competitors for 18 years at the same salary; thus we executed the said dome.”"
+    }
+  ],
+  "meaning": "What did Brunelleschi know? Researchers who modelled later domes with spiralling herringbone brick found them stable at every stage of building, without scaffolding. They argue that the same principles apply to his.",
+  "closing": "How much of a dome belongs to the man who shared the job?",
+  "related": [
+    {
+      "id": "MD000125",
+      "why": "Another great dome, with a ring of forty windows at its base"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "italian-renaissance",
+      "name": "The Italian Renaissance"
+    },
+    {
+      "id": "sacred-architecture",
+      "name": "Sacred Architecture"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "National Geographic: how Brunelleschi raised the dome",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo"
+    },
+    {
+      "kind": "read",
+      "title": "Vasari’s Life of Brunelleschi, in English (vol. 2)",
+      "url": "https://www.gutenberg.org/cache/epub/25759/pg25759-images.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "Headline, The partner: superintendent, then a co-superintendent"
+    },
+    {
+      "title": "Brunelleschi Dome | Opera Duomo, Florence (Wayback copy)",
+      "publisher": "Opera del Duomo",
+      "url": "https://web.archive.org/web/2023/https://duomo.firenze.it/en/40/dome",
+      "accessed": "2026-12-27",
+      "supports": "Cover: built without timber support"
+    },
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "Cover: timber scaffolding and templates were what a dome was thought to need"
+    },
+    {
+      "title": "Brunelleschi Dome | Opera Duomo, Florence (Wayback copy)",
+      "publisher": "Opera del Duomo",
+      "url": "https://web.archive.org/web/2023/https://duomo.firenze.it/en/40/dome",
+      "accessed": "2026-12-27",
+      "supports": "Cover: stairway between the two shells"
+    },
+    {
+      "title": "Brunelleschi Dome | Opera Duomo, Florence (Wayback copy)",
+      "publisher": "Opera del Duomo",
+      "url": "https://web.archive.org/web/2023/https://duomo.firenze.it/en/40/dome",
+      "accessed": "2026-12-27",
+      "supports": "Cover: terracotta tiles outside"
+    },
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "Cover, The partner: refused to explain, fearing theft"
+    },
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "The partner: 1420, Brunelleschi put in charge"
+    },
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "The partner: rivals since the Baptistery doors, which Ghiberti won"
+    },
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "The partner: same wage"
+    },
+    {
+      "title": "Giorgio Vasari, Lives of the Most Eminent Painters, Sculptors and Architects, vol. 2, translated by Gaston de Vere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/25759/pg25759-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The sickbed: head bound up, warm cloths, groaning"
+    },
+    {
+      "title": "Giorgio Vasari, Lives of the Most Eminent Painters, Sculptors and Architects, vol. 2, translated by Gaston de Vere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/25759/pg25759-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The sickbed: Ghiberti would do nothing without him"
+    },
+    {
+      "title": "Giorgio Vasari, Lives of the Most Eminent Painters, Sculptors and Architects, vol. 2, translated by Gaston de Vere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/25759/pg25759-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The sickbed: work nearly stops"
+    },
+    {
+      "title": "Giorgio Vasari, Lives of the Most Eminent Painters, Sculptors and Architects, vol. 2, translated by Gaston de Vere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/25759/pg25759-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The sickbed: the wardens’ words and the retort"
+    },
+    {
+      "title": "Giorgio Vasari, Lives of the Most Eminent Painters, Sculptors and Architects, vol. 2, translated by Gaston de Vere",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/25759/pg25759-images.html",
+      "accessed": "2026-12-27",
+      "supports": "The credit: Vasari’s date for it"
+    },
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "The credit: hero worship, but the records name him sole director"
+    },
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "The credit: 1423, the year whose end the records are from"
+    },
+    {
+      "title": "Brunelleschi’s Dome (Il Duomo)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "accessed": "2026-12-27",
+      "supports": "The credit: the salaries part"
+    },
+    {
+      "title": "Florence is dominated by the silhouette of its cathedral dome (Wayback copy)",
+      "publisher": "Italian Art Society",
+      "url": "https://web.archive.org/web/2023/https://www.italianartsociety.org/2017/06/florence-is-dominated-by-the-silhouette-of-its-cathedral-dome/",
+      "accessed": "2026-12-27",
+      "supports": "The credit: around 1426, full-time pay for one, part-time for the other"
+    },
+    {
+      "title": "Florence is dominated by the silhouette of its cathedral dome (Wayback copy)",
+      "publisher": "Italian Art Society",
+      "url": "https://web.archive.org/web/2023/https://www.italianartsociety.org/2017/06/florence-is-dominated-by-the-silhouette-of-its-cathedral-dome/",
+      "accessed": "2026-12-27",
+      "supports": "The credit, closing: Ghiberti’s autobiography"
+    },
+    {
+      "title": "How Renaissance Architects Designed Italy’s Imposing Domes (Wayback copy)",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://web.archive.org/web/2023/https://www.smithsonianmag.com/smart-news/how-renaissance-duomos-were-built-180974965/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: modelled domes stable at each stage without scaffolding"
+    },
+    {
+      "title": "How Renaissance Architects Designed Italy’s Imposing Domes (Wayback copy)",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://web.archive.org/web/2023/https://www.smithsonianmag.com/smart-news/how-renaissance-duomos-were-built-180974965/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the modelled domes’ spiralling herringbone brick"
+    },
+    {
+      "title": "How Renaissance Architects Designed Italy’s Imposing Domes (Wayback copy)",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://web.archive.org/web/2023/https://www.smithsonianmag.com/smart-news/how-renaissance-duomos-were-built-180974965/",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: the same principles argued for Brunelleschi’s dome"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "render": "original",
+    "description": "Brunelleschi’s dome on Florence Cathedral",
+    "creator": "Thomas Roessler",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrunelleschi%27s_Dome%2C_Florence_Cathedral.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Brunelleschi%27s_Dome%2C_Florence_Cathedral.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Thomas Roessler via Wikimedia Commons. CC BY-SA 3.0.",
+    "accessed": "2026-11-30",
+    "modifications": "Original 1282x1920, unmodified; replaces an earlier resampled file",
+    "restrictions": "Attribution and share-alike apply to redistribution under the licence.",
+    "file": "MD000042.jpg",
+    "sha256": "c05ef9036637a263830a3e4a3ff857e1f3f40e083b1f5c1603439de1907c11e8",
+    "bytes": 1100037,
+    "width": 1282,
+    "height": 1920
+  },
+  "drawing": {
+    "file": "MD000042-drawing.svg",
+    "description": "A cross-section of a pointed double-shell dome with a stairway climbing in the gap between the shells and a tiny climber on it."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

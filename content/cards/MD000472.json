@@ -1,0 +1,294 @@
+{
+  "id": "MD000472",
+  "subject": {
+    "title": "Eyeglasses (13th c. Italy)",
+    "canon_ref": "canon.txt:1210"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "late 1200s",
+    "kind": "created",
+    "start": 1285,
+    "end": 1300,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A friar met the inventor of eyeglasses but never named him.",
+  "turn": "History lost the inventor, and remembered the man who shared.",
+  "body": "Eyeglasses were probably invented near Pisa in the late 1200s: convex lenses for eyes that could no longer read up close. Around 1305 a preacher in Florence said he had met the man who first made them. He gave no name, and it will almost certainly never be known.",
+  "story": [
+    {
+      "label": "The sermon",
+      "text": "Florence, 1305 or 1306. In the church of Santa Maria Novella the Dominican Giordano da Pisa is preaching, and listeners write his words down.\n\nIt is not yet twenty years, he says, since the art of making glasses was discovered, “one of the best and most necessary arts the world has.” Then: “I saw he who first found it.”\n\nHe never says who."
+    },
+    {
+      "label": "The one who shared",
+      "text": "A chronicle of Giordano’s convent in Pisa, Santa Caterina, names someone else. Brother Alessandro della Spina, “a good and modest man,” could copy anything he saw.\n\nAnother man had invented eyeglasses first, it says, but would not divulge the secret. Alessandro made them himself, and “happily and willingly taught everyone how to make glasses.”"
+    },
+    {
+      "label": "A made-up inventor",
+      "text": "In 1684 the historian Leopoldo Del Migliore, wanting the credit for Florence, named a Florentine, Salvino degli Armati, and quoted the epitaph from his supposed tomb: “inventor of glasses.” No surviving document links Salvino to glasses.\n\nProbably in 1841 a tomb reappeared, pieced together on a sarcophagus dated 1272. In 1920 Isidoro Del Lungo pointed out that the epitaph’s word “inventor” was not used in Italian in the 1300s."
+    }
+  ],
+  "closing": "Who deserves the credit: the one who invents, or the one who shares?",
+  "related": [
+    {
+      "id": "MD000169",
+      "why": "Three centuries on, a Dutch spectacle-maker’s gadget became the telescope: another invention whose secret could not be kept."
+    },
+    {
+      "id": "MD000016",
+      "why": "Spectacles and printed books spread together; one historian thinks the timing may be no coincidence."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Florence and the history of glasses: between fake news and technological progress (Il Colle di Galileo, 2024)",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788"
+    },
+    {
+      "kind": "read",
+      "title": "Early printed book contains rare evidence of medieval spectacles (Harry Ransom Center)",
+      "url": "https://sites.utexas.edu/ransomcentermagazine/2012/04/17/medieval-spectacles/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Early printed book contains rare evidence of medieval spectacles",
+      "publisher": "Harry Ransom Center, University of Texas at Austin",
+      "url": "https://sites.utexas.edu/ransomcentermagazine/2012/04/17/medieval-spectacles/",
+      "accessed": "2026-12-19",
+      "supports": "Body: probably invented at the end of the 13th century by a craftsman near Pisa"
+    },
+    {
+      "title": "Early printed book contains rare evidence of medieval spectacles",
+      "publisher": "Harry Ransom Center, University of Texas at Austin",
+      "url": "https://sites.utexas.edu/ransomcentermagazine/2012/04/17/medieval-spectacles/",
+      "accessed": "2026-12-19",
+      "supports": "Body: the inventor will almost certainly never be known"
+    },
+    {
+      "title": "The Invention of Spectacles (Science and Its Times, by Glyn Parry)",
+      "publisher": "Gale, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/invention-spectacles",
+      "accessed": "2026-12-19",
+      "supports": "Body: the first spectacles had convex lenses, effective for presbyopia"
+    },
+    {
+      "title": "The Invention of Spectacles (Science and Its Times, by Glyn Parry)",
+      "publisher": "Gale, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/invention-spectacles",
+      "accessed": "2026-12-19",
+      "supports": "Body and The sermon: a sermon in Florence in 1305 or 1306; he had met the unnamed inventor"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "The sermon: in Santa Maria Novella; transcribed by listeners"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "The sermon: the words of the sermon (translation in the paper)"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "The sermon: 'I saw he who first found it'; the name is not known"
+    },
+    {
+      "title": "The Ophthalmologist's Time Machine, Chapter 36",
+      "publisher": "The Ophthalmologist (Texere Publishing)",
+      "url": "https://theophthalmologist.com/issues/2026/articles/january/the-ophthalmologists-time-machine-chapter-36/",
+      "accessed": "2026-12-19",
+      "supports": "The one who shared: Giordano belonged to St Catherine's in Pisa"
+    },
+    {
+      "title": "The Ophthalmologist's Time Machine, Chapter 36",
+      "publisher": "The Ophthalmologist (Texere Publishing)",
+      "url": "https://theophthalmologist.com/issues/2026/articles/january/the-ophthalmologists-time-machine-chapter-36/",
+      "accessed": "2026-12-19",
+      "supports": "The one who shared: Alessandro della Spina, a contemporary at the same monastery"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "The one who shared: the chronicle of the Pisa convent names Alessandro della Spina"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "The one who shared: 'a good and modest man' who could copy anything he saw"
+    },
+    {
+      "title": "The Ophthalmologist's Time Machine, Chapter 36",
+      "publisher": "The Ophthalmologist (Texere Publishing)",
+      "url": "https://theophthalmologist.com/issues/2026/articles/january/the-ophthalmologists-time-machine-chapter-36/",
+      "accessed": "2026-12-19",
+      "supports": "The one who shared: someone else invented them first and would not share; Alessandro made them himself and shared"
+    },
+    {
+      "title": "Early printed book contains rare evidence of medieval spectacles",
+      "publisher": "Harry Ransom Center, University of Texas at Austin",
+      "url": "https://sites.utexas.edu/ransomcentermagazine/2012/04/17/medieval-spectacles/",
+      "accessed": "2026-12-19",
+      "supports": "The one who shared: Alessandro, a friend of Giordano, shared the secret"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "The one who shared: he taught everyone"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: Del Migliore (1684) named Salvino degli Armati to give Florence primacy"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: the year 1684"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: the epitaph's words"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: no surviving document shows Salvino dealing with glasses"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: the tomb reappeared, probably in 1841, on a sarcophagus dated 1272"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: assembled on a sarcophagus dated 1272"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: Isidoro del Lungo, 1920, exposed the imposture"
+    },
+    {
+      "title": "The Ophthalmologist's Time Machine, Chapter 36",
+      "publisher": "The Ophthalmologist (Texere Publishing)",
+      "url": "https://theophthalmologist.com/issues/2026/articles/january/the-ophthalmologists-time-machine-chapter-36/",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: the epitaph's word 'inventor' was not used in 14th-century Italian (the page sets '14th' with a superscript, hence the elision)"
+    },
+    {
+      "title": "Early printed book contains rare evidence of medieval spectacles",
+      "publisher": "Harry Ransom Center, University of Texas at Austin",
+      "url": "https://sites.utexas.edu/ransomcentermagazine/2012/04/17/medieval-spectacles/",
+      "accessed": "2026-12-19",
+      "supports": "Cover picture: the 1352 fresco in the chapter house at Treviso, Hugh of St. Cher with spectacles, the first depiction"
+    },
+    {
+      "title": "The Ophthalmologist's Time Machine, Chapter 36",
+      "publisher": "The Ophthalmologist (Texere Publishing)",
+      "url": "https://theophthalmologist.com/issues/2026/articles/january/the-ophthalmologists-time-machine-chapter-36/",
+      "accessed": "2026-12-19",
+      "supports": "Cover picture: Hugh died in 1263, so the spectacles are anachronistic"
+    },
+    {
+      "title": "Early printed book contains rare evidence of medieval spectacles",
+      "publisher": "Harry Ransom Center, University of Texas at Austin",
+      "url": "https://sites.utexas.edu/ransomcentermagazine/2012/04/17/medieval-spectacles/",
+      "accessed": "2026-12-19",
+      "supports": "Drawing: early rivet spectacles, two convex discs with handles joined by a rivet"
+    },
+    {
+      "title": "The Invention of Spectacles (Science and Its Times, by Glyn Parry)",
+      "publisher": "Gale, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/invention-spectacles",
+      "accessed": "2026-12-19",
+      "supports": "Related (printing press): spectacles and printing, possibly no coincidence"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: Del Lungo's analysis of the Italian epitaph; the word 'inventor' did not exist in the early 14th century"
+    },
+    {
+      "title": "Florence and the history of glasses: between fake news and technological progress",
+      "publisher": "Il Colle di Galileo (Firenze University Press), Elisabetta Baldanzi and Alessandro Farini, CNR Istituto Nazionale di Ottica, 2024",
+      "url": "https://oajournals.fupress.net/index.php/cdg/article/download/15667/14181/36788",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: the tomb was said to have been in Santa Maria Maggiore until a restoration erased it"
+    },
+    {
+      "title": "The Invention of Spectacles (Science and Its Times, by Glyn Parry)",
+      "publisher": "Gale, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/invention-spectacles",
+      "accessed": "2026-12-19",
+      "supports": "A made-up inventor: cities' historians invented evidence to claim the invention"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000472.jpg",
+    "render": "original",
+    "description": "Tommaso da Modena’s 1352 fresco of Cardinal Hugh of Saint-Cher writing at his desk with round rivet spectacles on his nose, in the chapter house of San Nicolò, Treviso: the earliest known painting of spectacles, though Hugh died in 1263, before they existed.",
+    "creator": "Tommaso da Modena (fresco, 1352); photograph uploaded to Wikimedia Commons (cropped version)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tommaso_da_modena,_ritratti_di_domenicani_(Ugo_di_Provenza)_1352_150cm,_treviso,_ex_convento_di_san_niccol%C3%B2,_sala_del_capitolo_(cropped).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Tommaso_da_modena%2C_ritratti_di_domenicani_%28Ugo_di_Provenza%29_1352_150cm%2C_treviso%2C_ex_convento_di_san_niccol%C3%B2%2C_sala_del_capitolo_%28cropped%29.jpg",
+    "license": "Public domain (PD-old-100: a fresco of 1352; faithful reproduction of a two-dimensional work)",
+    "credit": "Tommaso da Modena, Hugh of Saint-Cher (1352), public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None: the Commons cropped file at its own size, 1274 × 1092 (the largest offered for this crop).",
+    "restrictions": null,
+    "sha256": "0a5e1396bc3aef0a1baeb01592c64e1c10b6e24d6887fa078324c219a1677e35",
+    "width": 1274,
+    "height": 1092,
+    "bytes": 333812
+  },
+  "drawing": {
+    "file": "MD000472-drawing.svg",
+    "description": "Early rivet spectacles: two round lenses on short handles joined by a single rivet, with the label ‘inventor: unknown’."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

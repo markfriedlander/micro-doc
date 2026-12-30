@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 20H62V64H26Z"/>
+    <path d="M26 29H62M26 38H62M26 47H62M26 56H62" stroke-width="1"/>
+    <path d="M62 22L174 112M62 62L126 112" stroke-width="1"/>
+    <path d="M20 112H180"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="84" cy="52" r="1"/><circle cx="96" cy="66" r="0.8"/><circle cx="108" cy="62" r="1.1"/>
+    <circle cx="102" cy="78" r="0.8"/><circle cx="120" cy="80" r="1"/><circle cx="114" cy="92" r="0.8"/>
+    <circle cx="132" cy="88" r="0.9"/><circle cx="90" cy="58" r="0.7"/><circle cx="126" cy="98" r="0.7"/>
+    <circle cx="140" cy="94" r="0.8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SILVER DUST</text>
+</svg>

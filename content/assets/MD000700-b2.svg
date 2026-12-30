@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 98L16 42M16 98L72 98M16 42L72 42M72 98L72 42"/>
+    <path d="M31.4 82.6L31.4 57.4M31.4 82.6L56.6 82.6M31.4 57.4L56.6 57.4M56.6 82.6L56.6 57.4"/>
+    <path d="M16 98L31.4 82.6M16 42L31.4 57.4M72 98L56.6 82.6M72 42L56.6 57.4" stroke-width="1"/>
+    <path d="M98 108L123 87M98 108L98 46M98 108L160 108M123 87L123 25M123 87L185 87M98 46L123 25M98 46L160 46M123 25L185 25M160 108L185 87M160 108L160 46M185 87L185 25M160 46L185 25"/>
+    <path d="M124.1 83.1L134.1 74.7M124.1 83.1L124.1 58.3M124.1 83.1L148.9 83.1M134.1 74.7L134.1 49.9M134.1 74.7L158.9 74.7M124.1 58.3L134.1 49.9M124.1 58.3L148.9 58.3M134.1 49.9L158.9 49.9M148.9 83.1L158.9 74.7M148.9 83.1L148.9 58.3M158.9 74.7L158.9 49.9M148.9 58.3L158.9 49.9" stroke-width="1.8"/>
+    <path d="M98 108L124.1 83.1M123 87L134.1 74.7M98 46L124.1 58.3M123 25L134.1 49.9M160 108L148.9 83.1M185 87L158.9 74.7M160 46L148.9 58.3M185 25L158.9 49.9" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SEEN HEAD-ON</text>
+</svg>

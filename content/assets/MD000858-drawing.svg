@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 122H192" stroke-width="0.800"/>
+    <ellipse cx="23" cy="52" rx="6" ry="7.500" transform="rotate(-18 23 52)"/>
+    <path d="M26 60C22 68 24 82 28 92 M24 68C14 74 16 86 17 97 M25 68C33 76 32 88 35 98 M28 92L20 107L22 122M28 92L36 106L41 122"/>
+    <ellipse cx="69" cy="47" rx="6" ry="7.500" transform="rotate(22 69 47)"/>
+    <path d="M66 55C70 66 62 78 63 90 M66 64C58 74 57 84 54 94 M66 64C74 72 70 84 73 95 M63 90L58 106L51 121M63 90L69 105L70 122"/>
+    <ellipse cx="105" cy="64" rx="6" ry="7.500" transform="rotate(50 105 64)"/>
+    <path d="M99 68C90 72 98 84 101 94 M95 73C86 82 86 92 84 103 M96 73C98 84 92 94 94 105 M101 94L95 108L98 122M101 94L112 107L108 122"/>
+    <ellipse cx="134" cy="45" rx="6" ry="7.500" transform="rotate(-8 134 45)"/>
+    <path d="M137 53C133 64 139 78 136 90 M136 63C126 70 129 82 125 93 M136 63C146 71 143 83 148 92 M136 90L131 106L132 122M136 90L140 106L149 120"/>
+    <ellipse cx="172" cy="53" rx="6" ry="7.500" transform="rotate(-30 172 53)"/>
+    <path d="M176 61C182 70 172 82 171 93 M178 70C184 80 181 91 184 101 M177 70C168 77 166 87 161 95 M171 93L175 108L170 122M171 93L163 106L159 122"/>
+  </g>
+  <text x="101" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.500" letter-spacing="2">ONE EACH</text>
+</svg>

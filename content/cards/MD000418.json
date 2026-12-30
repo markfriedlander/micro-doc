@@ -1,0 +1,385 @@
+{
+  "id": "MD000418",
+  "subject": {
+    "title": "Johannes Kepler – Laws of Planetary Motion",
+    "canon_ref": "canon.txt:170 Johannes Kepler – Laws of Planetary Motion"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1609–19",
+    "kind": "published",
+    "start": 1609,
+    "end": 1619,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Kepler’s circle for Mars missed by eight minutes.",
+  "turn": "He could have shrugged off the error. He gave up the circle instead.",
+  "body": "Johannes Kepler spent years fitting Tycho Brahe’s observations of Mars to circles, the shape astronomers had long required of the heavens. His corrected circle still missed by eight minutes of arc, too much for data that good. So he let the circle go, and found the ellipse.",
+  "story": [
+    {
+      "label": "Tycho’s Mars",
+      "text": "1600. Banished from Graz, Johannes Kepler moves his family to Prague to work for Tycho Brahe, credited with the most accurate observations of his time. Tycho, wary, shows him only part of the data and sets him the orbit of Mars.\n\nNASA notes the irony: of the planets Tycho had observed in depth, Mars has the most elliptical orbit. In 1601 Tycho died; his observations passed to Kepler."
+    },
+    {
+      "label": "Eight minutes",
+      "text": "Kepler’s best circular model matched Tycho’s observations of Mars at opposition within two minutes of arc. But Mars’s latitudes showed its distances from the Sun were wrong. Corrected, the circle missed by up to eight: about a quarter of the full Moon’s width.\n\nTycho’s observations, Kepler judged, were too reliable for that. “These eight minutes alone,” he wrote, “will have led the way to the reformation of all of astronomy.”"
+    },
+    {
+      "label": "War with Mars",
+      "text": "Kepler called it his war with Mars; nearly a thousand folio sheets of his arithmetic survive. He tried egg-shaped orbits.\n\nOn the way he found a rule for speed: a line from Sun to planet sweeps out equal areas in equal times, so a planet moves faster near the Sun, slower far from it. That led him to the ellipse, the Sun at one focus. *Astronomia Nova* appeared in 1609.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000418-b3.svg",
+        "description": "An ellipse with the Sun at one focus. Two shaded wedges of equal area reach from the Sun to the orbit: a short, wide one where the planet passes close to the Sun, and a long, thin one at the far end. The ellipse is drawn far more elongated than any planet’s orbit."
+      }
+    },
+    {
+      "label": "A third law",
+      "text": "From the first, Kepler had sought a rule linking distance to a planet’s year. On 8 March 1618 the idea came, failed a calculation, and returned on 15 May. “At first I believed I was dreaming.”\n\nThe squares of the periods are proportional to the cubes of the orbits’ semi-major axes: Mercury orbits in 88 days, Saturn in 10,759. It went into *The Harmony of the World* (1619)."
+    }
+  ],
+  "meaning": "Kepler shared his era’s faith that circles were the heavens’ perfect shape. He trusted Tycho’s numbers more. One way to read it: the step that mattered was letting a small, honest error outrank a beautiful idea.",
+  "closing": "Why would a man who believed in perfect circles trust eight minutes over them?",
+  "related": [
+    {
+      "id": "MD000152",
+      "why": "Copernicus set the planets circling the Sun; Kepler, NASA says, was the one who correctly defined their orbits."
+    },
+    {
+      "id": "MD000057",
+      "why": "Newton built on Kepler’s laws to explain why the planets move as they do around the Sun."
+    },
+    {
+      "id": "MD810203",
+      "why": "Published a year after *Astronomia Nova*: Galileo’s report of what his telescope showed in the sky."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "Cover, Tycho’s Mars: Tycho’s lifetime of observations passed to Kepler at his death"
+    },
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "Cover: Kepler struggled for many years to fit Mars to a circle"
+    },
+    {
+      "title": "Kepler’s Planetary Laws",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Keplers_laws/",
+      "accessed": "2026-12-19",
+      "supports": "Cover: perfect circles long required of the heavens, including by Copernicus"
+    },
+    {
+      "title": "Johannes Kepler",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Cover, Eight minutes: his best model within traditional, circular astronomy"
+    },
+    {
+      "title": "Johannes Kepler",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Cover, Eight minutes: the model works with circular orbits"
+    },
+    {
+      "title": "Johannes Kepler",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Cover, Eight minutes: a difference of eight minutes, too much because Tycho’s observations are reliable"
+    },
+    {
+      "title": "Kepler’s Discovery",
+      "publisher": "Pisgah Astronomical Research Institute (PARI)",
+      "url": "https://keplersdiscovery.com/aVicariousHypothesis.html",
+      "accessed": "2026-12-21",
+      "supports": "Eight minutes: the best circular model held within two minutes of arc, in longitude"
+    },
+    {
+      "title": "Kepler’s Discovery",
+      "publisher": "Pisgah Astronomical Research Institute (PARI)",
+      "url": "https://keplersdiscovery.com/aVicariousHypothesis.html",
+      "accessed": "2026-12-21",
+      "supports": "Eight minutes: its distances from Mars to the Sun were wrong, by observations made where Mars stood farthest above and below the Earth’s plane"
+    },
+    {
+      "title": "Kepler’s Discovery",
+      "publisher": "Pisgah Astronomical Research Institute (PARI)",
+      "url": "https://keplersdiscovery.com/aVicariousHypothesis.html",
+      "accessed": "2026-12-21",
+      "supports": "Headline, cover, Eight minutes: corrected to fit the distances, the circle missed by up to eight minutes"
+    },
+    {
+      "title": "Johannes Kepler (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Cover, War with Mars: the ellipse, published 1609 (third law 1619)"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/orbits-and-keplers-laws/",
+      "accessed": "2026-12-19",
+      "supports": "Tycho’s Mars: banished from Graz in 1600"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/orbits-and-keplers-laws/",
+      "accessed": "2026-12-19",
+      "supports": "Tycho’s Mars: moved his family to Brahe’s home in Prague"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/orbits-and-keplers-laws/",
+      "accessed": "2026-12-19",
+      "supports": "Tycho’s Mars: Tycho credited with the most accurate observations of his time"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/orbits-and-keplers-laws/",
+      "accessed": "2026-12-19",
+      "supports": "Tycho’s Mars: Tycho mistrusted Kepler and showed him only part of the data"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/orbits-and-keplers-laws/",
+      "accessed": "2026-12-19",
+      "supports": "Tycho’s Mars: set the task of the orbit of Mars"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/orbits-and-keplers-laws/",
+      "accessed": "2026-12-19",
+      "supports": "Tycho’s Mars: the irony; Mars the most elliptical of the planets with extensive data"
+    },
+    {
+      "title": "Johannes Kepler (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Tycho’s Mars: Tycho died in 1601"
+    },
+    {
+      "title": "Johannes Kepler",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Eight minutes: within two minutes of arc against Tycho’s observations"
+    },
+    {
+      "title": "Johannes Kepler",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Eight minutes: checked against Tycho’s observations of Mars at opposition"
+    },
+    {
+      "title": "Johannes Kepler",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Eight minutes: Mars’s latitudes showed the first model was wrong"
+    },
+    {
+      "title": "Using Angles to Describe Positions and Apparent Sizes of Objects",
+      "publisher": "Las Cumbres Observatory",
+      "url": "https://lco.global/spacebook/using-angles-describe-positions-and-apparent-sizes-objects",
+      "accessed": "2026-12-19",
+      "supports": "Eight minutes: the full Moon spans about 31 arcminutes, so eight is about a quarter"
+    },
+    {
+      "title": "Johannes Kepler",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Eight minutes: Kepler’s sentence"
+    },
+    {
+      "title": "Johannes Kepler (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+      "accessed": "2026-12-19",
+      "supports": "War with Mars: nearly a thousand folio sheets; ‘my war with Mars’"
+    },
+    {
+      "title": "Kepler’s Planetary Laws",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Keplers_laws/",
+      "accessed": "2026-12-19",
+      "supports": "War with Mars: egg-shaped (ovoid) curves"
+    },
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "War with Mars: equal areas in equal times"
+    },
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "War with Mars: faster near the Sun, slower far away"
+    },
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "War with Mars: the second law led to the first, an ellipse with the Sun at one focus"
+    },
+    {
+      "title": "Johannes Kepler (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+      "accessed": "2026-12-19",
+      "supports": "War with Mars: Astronomia Nova, 1609 (title and place)"
+    },
+    {
+      "title": "Johannes Kepler (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+      "accessed": "2026-12-19",
+      "supports": "A third law: from the first he sought a rule linking orbit sizes and periods"
+    },
+    {
+      "title": "Johannes Kepler (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+      "accessed": "2026-12-19",
+      "supports": "A third law: conceived 8 March 1618, rejected, returned 15 May; ‘dreaming’"
+    },
+    {
+      "title": "Johannes Kepler (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+      "accessed": "2026-12-19",
+      "supports": "A third law: ‘at first I believed I was dreaming’"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/orbits-and-keplers-laws/",
+      "accessed": "2026-12-19",
+      "supports": "A third law: squares of periods proportional to cubes of the orbits"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/resource/orbits-and-keplers-laws/",
+      "accessed": "2026-12-19",
+      "supports": "A third law: Mercury 88 days, Saturn 10,759 days"
+    },
+    {
+      "title": "Johannes Kepler (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+      "accessed": "2026-12-19",
+      "supports": "A third law: in The Harmony of the World (1619)"
+    },
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: Kepler’s belief that the circle was the perfect shape"
+    },
+    {
+      "title": "Johannes Kepler",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: the first explicit consideration of observational error"
+    },
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "Related (Copernicus): Kepler correctly defined the orbits"
+    },
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "Related (Newton): Newton built on Kepler’s laws to explain why the planets move as they do"
+    },
+    {
+      "title": "Planetary Motion: The History of an Idea That Launched the Scientific Revolution",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php",
+      "accessed": "2026-12-19",
+      "supports": "Related (Sidereus Nuncius): Galileo’s telescope, 1610"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Planetary Motion: The History of an Idea (NASA Earth Observatory)",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory/page2.php"
+    },
+    {
+      "kind": "read",
+      "title": "Johannes Kepler, a biography (MacTutor, St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000418.jpg",
+    "render": "original",
+    "description": "Page 4 of Kepler’s Astronomia Nova (1609), headed De motibus stellae Martis: a diagram of the motion of Mars between 1580 and 1596, drawn as a looping path, above Kepler’s Latin text.",
+    "creator": "Johannes Kepler (book, 1609); digitised by the Bibliothèque nationale de France",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Illustrations_de_Astronomia_nova._Suivi_de_Physica_coelestis_tradita_commentariis_de_motibus_stellae_martis,_ex_observationibus_g._v._Tychonis_Brah%C3%A9_-_(Non_identifi%C3%A9)_;_Johannes_Kepler,_aut._de_texte_-_btv1b2600017k_(1_of_3).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Illustrations_de_Astronomia_nova._Suivi_de_Physica_coelestis_tradita_commentariis_de_motibus_stellae_martis%2C_ex_observationibus_g._v._Tychonis_Brah%C3%A9_-_%28Non_identifi%C3%A9%29_%3B_Johannes_Kepler%2C_aut._de_texte_-_btv1b2600017k_%281_of_3%29.jpg",
+    "license": "Public domain",
+    "credit": "Johannes Kepler, Astronomia Nova (1609), p. 4; Bibliothèque nationale de France, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "None; kept at the original 1024 × 1536 px, the size offered.",
+    "restrictions": null,
+    "sha256": "076e0d217b98b96bd5a7e102021c2935327119c9b231b9bf144c293602850c6b",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 372352
+  },
+  "drawing": {
+    "file": "MD000418-drawing.svg",
+    "description": "An orbit drawn as an ellipse, with the Sun as a solid dot at one focus and a planet on the curve; a dashed circle, the old ideal, nearly matches it but not quite, and a tiny bracket marks the gap between them. The shapes are exaggerated. The label reads EIGHT MINUTES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

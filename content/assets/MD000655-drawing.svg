@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 118H92C104 118 108 108 118 102C130 95 150 94 184 94" />
+<path d="M18 124C24 121 28 127 34 124C40 121 44 127 50 124C56 121 60 127 66 124C72 121 76 127 82 124" stroke-width="1"/>
+<path d="M44 18L62 26L54 48L36 38Z"/><path d="M44 18L54 48M36 38L62 26" stroke-width="1"/>
+<path d="M54 48C52 54 58 56 56 62C54 66 60 68 58 73" stroke-width="1"/>
+<path d="M50 32C82 44 112 64 134 80" stroke-width="1"/>
+<circle cx="146" cy="68" r="4.500"/><path d="M146 72.500V86M146 86L142 94M146 86L150 94M146 76L139 80L134 80"/>
+<path d="M146 76L153 74L151.500 69"/><rect x="150" y="65.500" width="3.500" height="5" rx="1" fill="currentColor"/>
+<rect x="128" y="80" width="10" height="14" rx="1"/>
+<circle cx="80" cy="82" r="1.8" fill="currentColor"/><circle cx="90" cy="80" r="1.8" fill="currentColor"/><circle cx="100" cy="78" r="1.8" fill="currentColor"/>
+<text x="112" y="139" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2" text-anchor="middle">THREE DOTS</text>
+</svg>

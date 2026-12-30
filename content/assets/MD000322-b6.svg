@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 20H184M16 20v94M184 20v94" stroke-width="1"/>
+    <rect x="46" y="62" width="96" height="22" rx="2"/>
+    <path d="M54 56h8M70 56h8M86 56h8M102 56h8M118 56h8M130 56h8M54 90h8M70 90h8M86 90h8M102 90h8M118 90h8M130 90h8" stroke-width="1"/>
+    <circle cx="170" cy="34" r="8"/>
+    <path d="M160 46h6M174 46h6" stroke-width="1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">A FAR WALL</text>
+</svg>

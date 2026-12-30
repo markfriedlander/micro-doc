@@ -1,5 +1,5 @@
 //  AppModel.swift — single source of truth for what's on screen. Every human
-//  action goes through here, so the antenna can do exactly what a thumb can.
+//  action goes through here, so a test can do exactly what a thumb can.
 
 import SwiftUI
 import Observation
@@ -21,7 +21,7 @@ enum PictureMode: String, CaseIterable { case photos, drawings }
 @Observable
 final class AppModel {
     /// Cards in reading order (varied mix; see ReadingOrder).
-    private(set) var cards: [Card] { didSet { cardIDs = Set(cards.map(\.id)); deck = cards.map(DeckItem.subject) } }
+    private(set) var cards: [Card] { didSet { cardIDs = Set(cards.map(\.id)); deck = cards.map(DeckItem.subject); buildRelatives() } }
     /// What the vertical pager shows: the reading order, with returning subjects
     /// slipped in now and then. `page` indexes this.
     private(set) var deck: [DeckItem] = []
@@ -43,19 +43,27 @@ final class AppModel {
         didSet { UserDefaults.standard.set(pictureMode.rawValue, forKey: "pictureMode") }
     }
     var drawingCount: Int { cards.filter { $0.drawing != nil }.count }
-    /// Testing override for text size (antenna); nil = follow the system setting.
+    /// Testing override for text size; nil = follow the system setting.
     var dynamicTypeOverride: DynamicTypeSize?
     var browserURL: URL?
+    /// Image pages ("See") open without Reader, which would strip the picture.
+    var browserAllowsReader = true
+    /// The links page for this card (Sources, when there's more than one place to go).
+    var linksCardID: String?
     var enlargedImageCardID: String?
     /// When the full-screen picture is a story page's own picture: which beat.
     var enlargedBeat: Int?
     /// Which page of each subject is showing (the current subject only; leaving a
-    /// subject returns it to its cover). Set by the sideways pager and the antenna.
+    /// subject returns it to its cover). Set by the sideways pager, or by a test.
     var subPages: [String: Int] = [:]
     /// Pages per subject at the current size and text size (from the Paginator).
     var pageCounts: [String: Int] = [:]
     /// Instrument: points of footer pushed off a page, keyed "ID#page" (should stay empty).
     var pageOverflow: [String: Int] = [:]
+    /// Pages that didn't fit as laid out and fell back to scrolling (the safety net).
+    var pageScrolls: Set<String> = []
+    /// Instrument: drawn heights of a page's parts, keyed "ID#page" ("header", "middle", "footer").
+    var drawnParts: [String: [String: Double]] = [:]
     /// Sources open in Safari's Reader view when a page supports it.
     var sourcesInReader: Bool = UserDefaults.standard.object(forKey: "sourcesInReader") as? Bool ?? true {
         didSet { UserDefaults.standard.set(sourcesInReader, forKey: "sourcesInReader") }
@@ -72,17 +80,45 @@ final class AppModel {
     /// While the owner is testing, read marks are recorded but do not change the order.
     static let orderPrefersUnread = false
 
-    // Instruments (read by the antenna; never shown to the reader).
+    // Instruments (for testing; never shown to the reader).
     var effectiveColorScheme: ColorScheme = .light
 
     private var pageShownAt = Date()
+    /// Reading time: the last moment you turned a page (nil while the app is in the background).
+    private var lastActivity: Date? = Date()
+
+
+    /// What the rating request goes by, right now (RatingAsk.swift).
+    func ratingFacts(inFront: Bool) -> RatingAsk.Facts {
+        var store = RatingAsk.isStoreBuild, finished = reading.read.values.map(\.firstRead)
+        let item = currentItem, pages = item.flatMap { pageCounts[$0.card.id] } ?? 1
+        return RatingAsk.Facts(
+            storeBuild: store, appInFront: inFront,
+            onLastPage: item != nil && item?.isRecall == false && pages > 1 && currentSubPage == pages - 1,
+            somethingOpen: browse != nil || browserURL != nil || linksCardID != nil || enlargedImageCardID != nil
+                || openMaking != nil || pendingImport != nil || importMessage != nil,
+            packBusy: !asking.isEmpty || making.contains { $0.stage == .lookingUp },
+            voiceOver: UIAccessibility.isVoiceOverRunning,
+            finished: finished,
+            askedVersion: RatingAsk.askedVersion, version: RatingAsk.version)
+    }
 
     // Import flow
+    var making: [PackInTheMaking] = Making.all()
+    /// The pack whose page is open over the reader.
+    var openMaking: String?
+    private var arrivedMaking: String?
+    let pageReader = PageReader()
+    /// Questions out with an AI, by pack (DirectLine.swift).
+    var asking: [String: Asking] = [:]
+    /// Corrected cards waiting for you to leave the old one on screen.
+    var held: [String: Card] = [:]
     var pendingImport: ImportPreview?
     var importMessage: String?
 
     init() {
         PackStore.sweepOrphans()
+        PackStore.pruneSuperseded()
         Library.installSeedIfNeeded()
         let library = PackStore.loadCards()
         var state = ReadingState.load()
@@ -92,9 +128,12 @@ final class AppModel {
                                      unreadFirst: Self.orderPrefersUnread ? Set(state.read.keys) : nil)
         cardIDs = Set(cards.map(\.id))
         deck = cards.map(DeckItem.subject)
+        buildRelatives()
         if let last = reading.lastCardID, let i = cards.firstIndex(where: { $0.id == last }) {
             page = i
         }
+        bringBackUpdated()
+        listenForAnswers()
     }
 
     var currentItem: DeckItem? { deck.indices.contains(page) ? deck[page] : nil }
@@ -103,20 +142,20 @@ final class AppModel {
     var readCount: Int { cards.filter { reading.read[$0.id] != nil }.count }
     var enlargedCard: Card? { cards.first { $0.id == enlargedImageCardID } }
 
-    // MARK: Actions (thumb and antenna alike)
+    // MARK: Actions (thumb and test alike)
 
-    func next() { if page < deck.count { withAnimation { page += 1 } } }
-    func previous() { if page > 0 { withAnimation { page -= 1 } } }
+    func next() { if page < deck.count { Motion.animate { page += 1 } } }
+    func previous() { if page > 0 { Motion.animate { page -= 1 } } }
     /// Sideways within the current subject: right goes deeper, left comes back out.
     func right() {
         guard let c = currentCard else { return }
         let n = subPages[c.id] ?? 0
-        if n + 1 < (pageCounts[c.id] ?? 1) { withAnimation { setSubPage(c.id, n + 1) } }
+        if n + 1 < (pageCounts[c.id] ?? 1) { Motion.animate { setSubPage(c.id, n + 1) } }
     }
     func left() {
         guard let c = currentCard else { return }
         let n = subPages[c.id] ?? 0
-        if n > 0 { withAnimation { setSubPage(c.id, n - 1) } }
+        if n > 0 { Motion.animate { setSubPage(c.id, n - 1) } }
     }
     var currentSubPage: Int { currentCard.map { subPages[$0.id] ?? 0 } ?? 0 }
     var currentPageCount: Int { currentCard.map { pageCounts[$0.id] ?? 1 } ?? 1 }
@@ -125,12 +164,122 @@ final class AppModel {
     func setSubPage(_ id: String, _ n: Int) {
         guard subPages[id] ?? 0 != n else { return }
         subPages[id] = n
+        noteActivity()
         let count = pageCounts[id] ?? 1
         if count > 1, n == count - 1, reading.read[id] == nil {
             reading.markRead(id); reading.save()
         }
     }
     func closeImage() { enlargedImageCardID = nil; enlargedBeat = nil }
+    /// From the end page: back to the first subject (same order; nothing is reset).
+    func startOver() { _ = go(to: deck.first?.card.id ?? "", animated: false) }
+    /// Back in the foreground: start counting from now (time away never counts).
+    func resumeActivity() { lastActivity = Date() }
+
+    // MARK: Constellations & More like this
+
+    /// Every subject's relatives (see Relatives, the one definition).
+    private(set) var relatives: [String: Set<String>] = [:]
+    /// Constellation id -> (name, member ids), merged across every installed pack.
+    private(set) var constellationIndex: [String: (name: String, members: [String])] = [:]
+    /// Subjects already pulled forward this session (so the line says it's done).
+    var pulledFor: Set<String> = []
+
+    private func buildRelatives() {
+        let r = Relatives(cards)
+        relatives = r.relatives
+        constellationIndex = r.constellations
+    }
+
+    /// The constellation to name on a subject's closing page: of those it belongs to,
+    /// the one with the most unread members still ahead (so the order a card lists them
+    /// in never matters). Nil when none has anything ahead.
+    func featuredConstellation(for c: Card) -> String? {
+        let ahead = Set(unreadRelativesAhead(of: c))
+        let ranked = (c.constellations ?? []).compactMap { k -> (String, Int)? in
+            guard let e = constellationIndex[k.id] else { return nil }
+            let n = e.members.filter(ahead.contains).count
+            return n > 0 ? (k.id, n) : nil
+        }
+        return ranked.max { a, b in a.1 != b.1 ? a.1 < b.1 : a.0 > b.0 }?.0
+    }
+
+    func constellationName(for c: Card) -> String? {
+        featuredConstellation(for: c).flatMap { constellationIndex[$0]?.name }
+    }
+
+    /// Unread relatives anywhere in your stream (what "More like this" can bring up
+    /// next): those ahead first, in stream order, then any you've passed. Whether the
+    /// line appears never depends on where a subject happens to sit in the stream
+    /// (owner, 2026-12-10: it vanished on a subject dealt late).
+    func unreadRelativesAhead(of c: Card) -> [String] {
+        let mine = relatives[c.id] ?? []
+        func pick(_ r: some Sequence<Int>) -> [String] {
+            r.compactMap { i -> String? in
+                guard case .subject(let x) = deck[i], x.id != c.id, mine.contains(x.id), reading.read[x.id] == nil else { return nil }
+                return x.id
+            }
+        }
+        let here = min(page, deck.count)
+        return pick((here + 1)..<max(here + 1, deck.count)) + pick(0..<here)
+    }
+
+    /// "More like this": bring up to three unread relatives to just after this subject.
+    /// Explicit and occasional: nothing is reordered unless you ask.
+    @discardableResult
+    func moreLikeThis(_ c: Card, count: Int = 3) -> Int {
+        // Members of the named constellation first (so the line's name matches what
+        // comes), then other relatives, each group in stream order.
+        let members = Set(featuredConstellation(for: c).flatMap { constellationIndex[$0]?.members } ?? [])
+        let ahead = unreadRelativesAhead(of: c)
+        let ids = Array((ahead.filter(members.contains) + ahead.filter { !members.contains($0) }).prefix(count))
+        guard !ids.isEmpty else { return 0 }
+        let pick = Set(ids)
+        var rest: [DeckItem] = [], moved: [DeckItem] = []
+        var removedBefore = 0
+        for (i, item) in deck.enumerated() {
+            if i != page, case .subject(let x) = item, pick.contains(x.id) {
+                moved.append(item); if i < page { removedBefore += 1 }
+            } else { rest.append(item) }
+        }
+        moved.sort { a, b in ids.firstIndex(of: a.card.id)! < ids.firstIndex(of: b.card.id)! }
+        // Subjects pulled from behind shift this one up; keep it on screen.
+        let here = page - removedBefore
+        rest.insert(contentsOf: moved, at: min(here + 1, rest.count))
+        deck = rest
+        page = here
+        pulledFor.insert(c.id)
+        noteActivity()
+        return moved.count
+    }
+
+    // MARK: Reading time
+
+    /// Called on every page turn (either direction) and when the app comes and goes.
+    /// Adds the time since the last turn, capped, to today's total.
+    func noteActivity(now: Date = Date(), ending: Bool = false) {
+        if let last = lastActivity {
+            let gap = min(max(0, now.timeIntervalSince(last)), ReadingState.longestCountedPause)
+            var all = reading.readingSeconds ?? [:]
+            all[Self.dayKey(now), default: 0] += gap
+            reading.readingSeconds = all
+        }
+        lastActivity = ending ? nil : now
+    }
+
+    static func dayKey(_ d: Date) -> String {
+        let f = DateFormatter(); f.calendar = Calendar.current; f.dateFormat = "yyyy-MM-dd"; return f.string(from: d)
+    }
+
+    /// (this week, since you began), in seconds. "This week" is the calendar week.
+    var readingTime: (week: Double, total: Double) {
+        let all = reading.readingSeconds ?? [:]
+        let cal = Calendar.current
+        let start = cal.dateInterval(of: .weekOfYear, for: Date())?.start ?? Date()
+        let f = DateFormatter(); f.calendar = cal; f.dateFormat = "yyyy-MM-dd"
+        let week = all.filter { (f.date(from: $0.key) ?? .distantPast) >= cal.startOfDay(for: start) }.values.reduce(0, +)
+        return (week, all.values.reduce(0, +))
+    }
 
     // MARK: What do you remember?
 
@@ -164,9 +313,27 @@ final class AppModel {
         subjectsSinceRecall = 0
     }
 
+    /// Swap in new versions of cards, in place, so nothing moves.
+    func replace(_ new: [String: Card], except kept: Int?) {
+        var d = deck
+        for i in d.indices where i != kept {
+            guard let c = new[d[i].card.id] else { continue }
+            d[i] = d[i].isRecall ? .recall(c) : .subject(c)
+        }
+        cards = cards.map { new[$0.id] ?? $0 }      // this deals the deck afresh...
+        deck = d                                    // ...so put back the one you're in
+    }
+    /// Slip subjects in after this one, one every few (and out of any later place).
+    func dealAhead(_ some: [Card], every gap: Int) {
+        let ids = Set(some.map(\.id)), start = min(page + 2, deck.count)
+        deck = deck[..<start] + deck[start...].filter { $0.isRecall || !ids.contains($0.card.id) }
+        for (i, c) in some.enumerated() { deck.insert(.subject(c), at: min(page + 2 + i * gap, deck.count)) }
+    }
+
     /// Lifting the veil: no score, just the next, longer gap.
     func revealRecall(_ c: Card) {
         guard !revealedRecalls.contains(c.id) else { return }
+        noteActivity()
         revealedRecalls.insert(c.id)
         var all = reading.recall ?? [:]
         all[c.id] = .init(step: (all[c.id]?.step ?? 0) + 1, last: Date())
@@ -175,17 +342,47 @@ final class AppModel {
     }
     func go(to id: String, animated: Bool = true) -> Bool {
         guard let i = deck.firstIndex(where: { !$0.isRecall && $0.card.id == id }) else { return false }
-        if animated { withAnimation { page = i } } else { page = i }
+        if animated { Motion.animate { page = i } } else { page = i }
         return true
     }
+    /// The Sources button: straight to the one link, or the links page when there are several.
+    /// A card from an added pack always gets the page: it says who wrote and checked it.
+    @discardableResult
     func openSource(_ card: Card? = nil) -> Bool {
-        guard let url = (card ?? currentCard)?.sourceURL else { return false }
-        browserURL = url
+        guard let c = card ?? currentCard else { return false }
+        let links = c.readerLinks
+        if links.count == 1, PackStore.addedPack[c.id] == nil { open(links[0]); return true }
+        if links.isEmpty { return false }
+        linksCardID = c.id
         return true
+    }
+
+    /// Read and See open in the in-app browser; Watch and Listen go to YouTube or Apple Music.
+    func open(_ l: Card.Link) {
+        guard let url = URL(string: l.url) else { return }
+        noteActivity()
+        switch l.kind {
+        case "watch", "listen": UIApplication.shared.open(url)
+        default:
+            browserAllowsReader = l.kind != "see"
+            browserURL = url
+        }
     }
     func closeBrowser() { browserURL = nil }
+    /// A link chosen on the Sources sheet, opened once the sheet has closed.
+    var pendingLink: Card.Link?
+    func openPendingLink() {
+        guard let l = pendingLink else { return }
+        pendingLink = nil
+        open(l)
+    }
 
     // MARK: Packs
+
+    /// Something opened the app: a tap on the widget (a card), or a pack file.
+    func receive(_ url: URL) {
+        if let id = WidgetShelf.cardID(in: url) { jump(to: id) } else { beginImport(url) }
+    }
 
     func beginImport(_ url: URL) {
         browse = nil
@@ -201,6 +398,7 @@ final class AppModel {
         do {
             try PackStore.commit(p, applyRevisions: applyRevisions)
             reloadLibrary()
+            if !p.alreadyInstalled, packArrived(p) { return }   // its own page takes over
             importMessage = p.alreadyInstalled ? "“\(p.manifest.title)” is already in your library."
                 : "Added \(p.newCards.count) new \(p.newCards.count == 1 ? "card" : "cards") from “\(p.manifest.title)”."
         } catch {
@@ -223,12 +421,139 @@ final class AppModel {
 
     // MARK: Commission
 
-    func commissionPrompt(topic: String, count: Int) -> String {
+    func commissionPrompt(topic: String, count: Int, packID: UUID = UUID()) -> String {
         let t = topic.trimmingCharacters(in: .whitespacesAndNewlines)
         let f = DateFormatter(); f.dateFormat = "yyyy-MM-dd"
         return CommissionPrompt.build(topic: t, count: count, cards: cards,
                                       idStart: CommissionPrompt.reserveBlock(avoiding: Set(cards.map(\.id))),
-                                      packID: UUID(), today: f.string(from: Date()))
+                                      packID: packID, today: f.string(from: Date()))
+    }
+
+    // MARK: Packs in the making
+
+    /// Copy the prompt and remember the pack, so it waits in My Canon until its file comes back.
+    func startMaking(topic: String, count: Int) -> String {
+        let id = UUID(), t = topic.trimmingCharacters(in: .whitespacesAndNewlines)
+        let prompt = commissionPrompt(topic: t, count: count, packID: id)
+        updateMaking(PackInTheMaking(packID: id.uuidString.lowercased(), topic: t, count: count, prompt: prompt,
+                                     started: Date(), stage: .beingWritten, quotes: nil))
+        return prompt
+    }
+
+    func updateMaking(_ m: PackInTheMaking) {
+        if let i = making.firstIndex(where: { $0.packID == m.packID }) { making[i] = m } else { making.append(m) }
+        Making.save(making)
+    }
+    /// Off the waiting list. A pack that is already in the library stays there.
+    func takeOffList(_ m: PackInTheMaking) {
+        guard installedPack(m.packID) != nil else { return forgetWriting(m.packID) }
+        var m = m; m.stage = .secondOpinion; m.shelved = true; updateMaking(m)
+    }
+    /// Who wrote and checked a pack you asked for; nil for the library's own.
+    func standing(_ pack: InstalledPack) -> String? {
+        let m = making.first { $0.packID == pack.packID.lowercased() }, record = PackRecord.load(pack.packID)
+        guard pack.packID != Library.seedPackID else { return nil }
+        guard m != nil || record != nil else { return "Added from a file. MicroDoc has no record of who wrote or checked it." }
+        var names: [String] = []
+        for c in record?.checks ?? [] { if let n = c.checkedBy, !names.contains(n) { names.append(n) } }
+        let checked = names.isEmpty ? "Not checked by a second AI." : "Checked by \(names.formatted(.list(type: .and)))."
+        return [m?.writtenBy.map { "Written by \($0)." }, checked].compactMap { $0 }.joined(separator: " ")
+    }
+    /// The same for one card, at the foot of its Sources page (owner, 2026-12-29: there, not on the card).
+    func standing(ofCard id: String) -> String? { PackStore.addedPack[id].flatMap { standing($0) } }
+    /// The pack's own page again, to have it checked.
+    func reopen(_ pack: InstalledPack) -> PackInTheMaking? {
+        let id = pack.packID.lowercased()
+        var m = making.first { $0.packID == id } ?? PackInTheMaking(packID: id, topic: pack.title, count: pack.cardIDs.count, prompt: nil, started: .now, stage: .secondOpinion,
+                                                                    quotes: PackRecord.load(pack.packID)?.quotes)
+        if m.stage == .ready { m.stage = .secondOpinion }
+        if m.stage == .secondOpinion { m.shelved = true; m.trouble = nil }
+        updateMaking(m)
+        return m
+    }
+
+    func forgetMaking(_ packID: String) {
+        making.removeAll { $0.packID == packID }
+        Making.save(making)
+    }
+
+    /// The same request, to be answered directly: the pack waits here while the AI writes.
+    func startWriting(topic: String, count: Int) -> String {
+        _ = startMaking(topic: topic, count: count)
+        var m = making[making.count - 1]
+        m.firstID = CommissionPrompt.reserveBlock(avoiding: Set(cards.map(\.id)))
+        updateMaking(m)
+        return m.packID
+    }
+
+    /// A pack was added. If you asked for it here, or its cards quote their sources, its
+    /// page opens and the quotations are looked up.
+    private func packArrived(_ p: ImportPreview) -> Bool {
+        let id = p.manifest.pack_id.lowercased()
+        let asked = making.first { $0.packID == id }
+        let quotes = Making.installed(p.manifest.pack_id)?.cards.contains { c in
+            (c["sources"] as? [[String: Any]] ?? []).contains { $0["quote"] != nil } } ?? false
+        guard asked != nil || quotes else { return false }
+        updateMaking(PackInTheMaking(packID: id, topic: p.manifest.title, count: p.cards.count, prompt: nil,
+                                     started: asked?.started ?? Date(), stage: .lookingUp, quotes: nil,
+                                     writtenBy: Self.writer(p.manifest.producer) ?? asked?.writtenBy))
+        arrivedMaking = id
+        return true
+    }
+    /// Once the import sheet has closed, the new pack's page takes its place.
+    func openArrived() {
+        guard let id = arrivedMaking else { return }
+        arrivedMaking = nil; openMaking = id
+    }
+
+    /// The writer's name, if the pack gives one (older prompts put a note there instead).
+    private static func writer(_ producer: String?) -> String? {
+        guard let s = producer?.trimmingCharacters(in: .whitespaces), !s.isEmpty, s.count <= 40,
+              s.range(of: "(?i)microdoc|micro doc|<|test", options: .regularExpression) == nil else { return nil }
+        return s
+    }
+
+    /// Open the sources and look for every quotation, then wait for a second opinion.
+    func lookUpQuotes(_ packID: String, progress: @escaping @Sendable (Int, Int) -> Void) async {
+        guard var m = making.first(where: { $0.packID == packID }), let have = installedPack(packID) else { return }
+        let check = await QuoteCheck.run(have.cards, reader: pageReader, progress: progress)
+        guard !Task.isCancelled else { return }
+        m.quotes = check; m.stage = .secondOpinion
+        updateMaking(m)
+        var record = PackRecord.load(have.pack.packID) ?? PackRecord(packID: have.pack.packID, title: have.pack.title)
+        record.quotes = check
+        try? record.save()
+    }
+
+    func installedPack(_ packID: String) -> (pack: InstalledPack, cards: [[String: Any]], raw: Data)? {
+        // Pack ids are written in either case; the page remembers them in lower case.
+        PackStore.installed().last { $0.packID.lowercased() == packID }.flatMap { Making.installed($0.packID) }
+    }
+
+    /// The second AI's reply: find the list in it, put in what holds up, keep the record.
+    func takeAnswer(_ reply: String, for packID: String, arrived: (CheckAnswer) -> Void = { _ in },
+                    progress: @Sendable (Int, Int) -> Void = { _, _ in }) async throws -> PackRecord.Check {
+        guard let answer = CheckAnswer.find(in: reply) else {
+            throw reply.contains("# Find the mistakes in these cards") ? AnswerError.ownPrompt : AnswerError.noList
+        }
+        guard let have = installedPack(packID) else { throw PackError.missing("cards.json") }
+        if let other = answer.pack_id, UUID(uuidString: other) != nil, other.lowercased() != packID { throw AnswerError.otherPack }
+        arrived(answer)
+        let check = try await Making.apply(answer, to: have.pack.packID, library: cards, reader: pageReader, progress: progress)
+        land(Set(check.results.filter { $0.outcome.isApplied }.map(\.correction.card)))
+        if var m = making.first(where: { $0.packID == packID }) { m.stage = .ready; m.trouble = nil; updateMaking(m) }
+        return check
+    }
+
+    enum AnswerError: LocalizedError {
+        case noList, otherPack, ownPrompt
+        var errorDescription: String? {
+            switch self {
+            case .noList: return "I couldn't find the list in what you pasted. Copy the AI's whole answer and try again."
+            case .ownPrompt: return "That\u{2019}s still the text MicroDoc copied. Paste it into the other AI first, then copy its answer."
+            case .otherPack: return "That answer is about a different pack."
+            }
+        }
     }
 
     // MARK: Browsing
@@ -241,7 +566,7 @@ final class AppModel {
     /// Jump from a browse list to a card, remembering where you were.
     /// The page changes only after the browse sheet has fully closed (see ReaderView
     /// onDismiss): changing a paging TabView's selection mid-dismissal makes it snap
-    /// back to a stale page (reproduced via antenna, 2026-11-30).
+    /// back to a stale page (reproduced 2026-11-30).
     var pendingJumpID: String?
     func jump(to id: String) {
         if let here = currentCard?.id, here != id { returnStack.append(here) }
@@ -290,6 +615,9 @@ final class AppModel {
         reading.save()
     }
 
+    /// Set out fresh pictures for the widget: subjects you haven't read.
+    func publishWidgetPictures() { WidgetPublisher.publish(cards: cards) { self.reading.read[$0] != nil } }
+
     /// Mark any set of cards read or unread (card, category, era, pack — or everything).
     func setRead(_ ids: [String], _ isRead: Bool) {
         for id in ids { isRead ? reading.markRead(id) : reading.markUnread(id) }
@@ -297,7 +625,7 @@ final class AppModel {
     }
 
     func cards(inPack packKey: String) -> [Card] {
-        guard let pack = PackStore.installed().first(where: { $0.id == packKey }) else { return [] }
+        guard let pack = PackStore.installed(packKey) else { return [] }
         let ids = Set(pack.cardIDs)
         return cards.filter { ids.contains($0.id) }.sorted { $0.headline < $1.headline }
     }
@@ -311,17 +639,20 @@ final class AppModel {
         if let id, let i = deck.firstIndex(where: { !$0.isRecall && $0.card.id == id }) { page = i } else { page = 0 }
     }
 
-    /// Records the subject being left: a one-page subject on screen long enough is
-    /// read; a longer one is seen (it becomes read when you reach its last page).
+    /// Records the subject being left: a one-card subject on screen long enough is
+    /// read; a deep one is seen (it becomes read when you reach its last page).
     func commitDwell(force: Bool = false) {
-        guard let card = currentCard else { return }
+        noteActivity(ending: true)
+        guard let card = currentCard else { reading.save(); return }
         recordDwell(card, force: force)
         reading.save()
     }
 
     private func recordDwell(_ card: Card, force: Bool = false) {
         let dwell = Date().timeIntervalSince(pageShownAt)
-        if (pageCounts[card.id] ?? 1) <= 1 {
+        if !card.isDeep {
+            // A one-card subject (cover + its closing thought) is read after a few
+            // seconds on the cover, or by reaching the closing.
             if force || dwell >= ReadingState.readAfterSeconds { reading.markRead(card.id) }
             else if dwell >= ReadingState.seenAfterSeconds { reading.markSeen(card.id) }
         } else if force || dwell >= ReadingState.seenAfterSeconds {
@@ -333,7 +664,11 @@ final class AppModel {
         guard old != page else { return }
         if deck.indices.contains(old), case .subject(let c) = deck[old] {
             recordDwell(c)
+            // Seen once is enough for "Updated".
+            if Date().timeIntervalSince(pageShownAt) >= ReadingState.seenAfterSeconds { reading.updated?.remove(c.id) }
+            letGo(c.id)
         }
+        noteActivity()
         // Swipe back to the subject you just left and you're on the page you left;
         // a subject you come back to later opens on its cover. (Runs only after a swipe
         // has settled, so it never disturbs one in progress.)
@@ -358,14 +693,15 @@ enum ReadingOrder {
              + deal(cards.filter { read.contains($0.id) }, seed: seed &+ 1))
     }
 
-    /// Members of a constellation are dealt well apart (about a sitting's worth of
-    /// subjects), so each one comes back to mind when the next appears.
+    /// Related subjects (Relatives: linked either way, or in the same constellation)
+    /// are dealt well apart, about a sitting's worth of subjects, so each one comes
+    /// back to mind when the next appears. Best effort: a large constellation can't
+    /// always be spread this far.
     static let constellationGap = 15
     static func spreadConstellations(_ order: [Card]) -> [Card] {
+        let rel = Relatives(order).relatives
         var out = order
-        func linked(_ a: Card, _ b: Card) -> Bool {
-            (a.related ?? []).contains { $0.id == b.id } || (b.related ?? []).contains { $0.id == a.id }
-        }
+        func linked(_ a: Card, _ b: Card) -> Bool { rel[a.id]?.contains(b.id) == true }
         func clashes(_ c: Card, at k: Int, ignoring skip: Int) -> Bool {
             let lo = max(0, k - constellationGap), hi = min(out.count - 1, k + constellationGap)
             guard lo <= hi else { return false }
@@ -386,8 +722,11 @@ enum ReadingOrder {
 
     private static func deal(_ cards: [Card], seed: UInt64) -> [Card] {
         var rng = SplitMix64(seed: seed)
+        // Shuffle each category in a fixed (sorted) order: a Dictionary's own order changes
+        // from launch to launch, which made the whole order reshuffle on every launch
+        // (found by the accessibility audit, 2026-12-17).
         var groups = Dictionary(grouping: cards.sorted { $0.id < $1.id }, by: \.category)
-            .mapValues { $0.shuffled(using: &rng) }
+        for k in groups.keys.sorted() { groups[k] = groups[k]!.shuffled(using: &rng) }
         var out: [Card] = []
         var last: String?
         while !groups.isEmpty {
@@ -403,6 +742,37 @@ enum ReadingOrder {
             last = chosen
         }
         return out
+    }
+}
+
+/// What "related" means, defined once and used everywhere (More like this, the
+/// constellation named under it, and the spacing of the reading order): two subjects
+/// are related if either card names the other, or if they share a constellation.
+/// Links to subjects you don't have are ignored, and so is a card naming itself.
+struct Relatives {
+    let relatives: [String: Set<String>]
+    /// Constellation id -> (name, member ids; the hub first), across every installed pack.
+    let constellations: [String: (name: String, members: [String])]
+
+    init(_ cards: [Card]) {
+        let ids = Set(cards.map(\.id))
+        var rel: [String: Set<String>] = [:]
+        var cons: [String: (name: String, members: [String])] = [:]
+        for c in cards {
+            for r in c.related ?? [] where ids.contains(r.id) && r.id != c.id {
+                rel[c.id, default: []].insert(r.id); rel[r.id, default: []].insert(c.id)
+            }
+            for k in c.constellations ?? [] {
+                var e = cons[k.id] ?? (k.name, [])
+                if k.hub == true { e.members.insert(c.id, at: 0) } else { e.members.append(c.id) }
+                cons[k.id] = e
+            }
+        }
+        for (_, e) in cons {
+            for a in e.members { for b in e.members where a != b { rel[a, default: []].insert(b) } }
+        }
+        relatives = rel
+        constellations = cons
     }
 }
 

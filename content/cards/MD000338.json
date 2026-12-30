@@ -1,0 +1,202 @@
+{
+  "id": "MD000338",
+  "format": 2,
+  "subject": {
+    "title": "Herodotus – Histories",
+    "canon_ref": "canon.txt:370"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "before 425 BCE",
+    "kind": "published",
+    "start": -430,
+    "end": -425,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "headline": "Herodotus wrote down a detail he did not believe.",
+  "turn": "Why would a historian record what he didn’t believe?",
+  "body": "Herodotus’s *Histories*, probably known in Athens before 425 BCE, tell of the wars between Greece and Persia, and far more. He recorded what people told him, even what he doubted, like sailors who said the sun had been on their right. That detail suggests they told the truth.",
+  "story": [
+    {
+      "label": "The rule",
+      "text": "The *Histories* open on a quarrel. Learned Persians, Herodotus reports, say Phoenicians started it by carrying off Io, a king’s daughter. The Phoenicians say she went willingly. He declines to choose.\n\nLater he states his rule: “I however am bound to report that which is reported, though I am not bound altogether to believe it.” It holds, he adds, for every narrative in the history."
+    },
+    {
+      "label": "Sun on the right",
+      "text": "Another report. The pharaoh Necho, Herodotus hears, sent Phoenician ships to sail around Libya, his name for Africa, and come home through the Pillars of Heracles. Each autumn they went ashore, sowed grain and waited for the harvest. In the third year they reached Egypt again.\n\nThey said, he writes, “a thing which I cannot believe”: sailing round Libya, “they had the sun on their right hand.”"
+    },
+    {
+      "label": "The clue",
+      "text": "Herodotus accepted the voyage itself: it showed, he says, that Libya is surrounded by sea. What he couldn’t believe was the sun.\n\nTo Britannica, the sun is the evidence. Necho’s navigators “apparently accomplished the feat,” for after a certain point, they reported, it lay to their right, to the north, as they sailed around southern Africa. Herodotus had kept the clue he doubted.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000338-b3.svg",
+        "description": "Schematic, not a map: a rough outline of Africa with a dashed route running clockwise around it, and a small sun drawn north of the ship’s path along the southern coast."
+      }
+    }
+  ],
+  "meaning": null,
+  "closing": "What would we have lost if Herodotus had written down only what he believed?",
+  "related": [],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Herodotus | Biography, Histories, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Herodotus-Greek-historian",
+      "accessed": "2026-12-19",
+      "supports": "Body: he recorded what people told him, even what he doubted"
+    },
+    {
+      "title": "Herodotus | Biography, Histories, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Herodotus-Greek-historian",
+      "accessed": "2026-12-19",
+      "supports": "Body: probably known in Athens before 425 BCE"
+    },
+    {
+      "title": "Herodotus | Biography, Histories, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Herodotus-Greek-historian",
+      "accessed": "2026-12-19",
+      "supports": "Body: probably known in Athens before 425 BCE (continued)"
+    },
+    {
+      "title": "Herodotus | Biography, Histories, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Herodotus-Greek-historian",
+      "accessed": "2026-12-19",
+      "supports": "Body: the subject is the wars between Greece and Persia"
+    },
+    {
+      "title": "Necho II | Pharaoh of Egypt",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Necho-II",
+      "accessed": "2026-12-19",
+      "supports": "Sun on the right: Herodotus reports Necho's expedition around Africa (Libya = Africa)"
+    },
+    {
+      "title": "Necho II | Pharaoh of Egypt",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Necho-II",
+      "accessed": "2026-12-19",
+      "supports": "Body, turn and The clue: the sun on the right suggests the voyage happened"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-19",
+      "supports": "The rule: the Persian account of who began the quarrel"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-19",
+      "supports": "The rule: Io, the king's daughter, carried off"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-19",
+      "supports": "The rule: the Phoenician version, that she went willingly"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-19",
+      "supports": "The rule: he declines to choose"
+    },
+    {
+      "title": "The History of Herodotus — Volume 2 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2456/pg2456.txt",
+      "accessed": "2026-12-19",
+      "supports": "The rule: bound to report, not bound to believe, for every narrative"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-19",
+      "supports": "Sun on the right: Necos sent Phoenicians to sail round and return through the Pillars of Heracles"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-19",
+      "supports": "Sun on the right: they sowed and waited for the harvest"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-19",
+      "supports": "Sun on the right: home in the third year"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-19",
+      "supports": "Sun on the right: the report he could not believe"
+    },
+    {
+      "title": "The History of Herodotus — Volume 1 (tr. G. C. Macaulay)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+      "accessed": "2026-12-21",
+      "supports": "The clue: he accepted the voyage, as showing that Libya is surrounded by sea"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read the Histories (Macaulay translation, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/2707"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000338.jpg",
+    "render": "original",
+    "description": "Marble portrait bust of Herodotus, inscribed with his name in Greek; Roman, 2nd century CE, in the Metropolitan Museum of Art.",
+    "creator": "Unknown Roman sculptor; photograph by the Metropolitan Museum of Art",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Marble_bust_of_Herodotos_MET_DT11742.jpg",
+    "license": "CC0 1.0 (Metropolitan Museum of Art Open Access)",
+    "credit": "The Metropolitan Museum of Art (91.8), CC0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 2972 × 3722 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "5984e9e7312eae7d7fdf3a3f6b41e28c40e1db279aea368839f53b5d68872c53",
+    "width": 1597,
+    "height": 2000,
+    "bytes": 473533
+  },
+  "drawing": {
+    "file": "MD000338-drawing.svg",
+    "description": "A ship seen from above, heading left (west), with a sun above it on its right-hand side."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

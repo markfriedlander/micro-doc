@@ -1,0 +1,239 @@
+{
+  "id": "MD000147",
+  "subject": {
+    "title": "Rise of Islam (7th c. CE)",
+    "canon_ref": "canon.txt:987"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "622",
+    "kind": "event",
+    "start": 622,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A journey becomes year one",
+  "turn": "Year one was chosen years after it was over.",
+  "body": "In 622, Muhammad and his followers left Mecca for Medina, where Islam’s early community could grow. The journey is called the hijra, or emigration. The Islamic calendar takes that year as its starting point, giving the move from one city to another a place in the way time is counted.",
+  "story": [
+    {
+      "label": "Which Sha’ban?",
+      "text": "The scholar al-Biruni, writing in the year 1000, passes on a story. The caliph Umar is handed a cheque payable in the month of Sha’ban. “Which Sha’ban is meant?” he asks. This one, or the next?\n\nHe consults Muhammad’s Companions. Use the Greeks’ era? The Persians’? They can’t agree. In a second report, Umar chooses the journey; its date seemed surest. Al-Biruni says year seventeen; others, sixteen or eighteen."
+    },
+    {
+      "label": "Sixty-five sheep",
+      "text": "A few years on, in Egypt, an Arab emir takes 65 sheep to feed his men and leaves a receipt. A Christian deacon writes the Greek part; Ibn Hadid writes the Arabic, dated “in the year twenty-two.”\n\nTwenty-two of what, it doesn’t say. The Austrian National Library, which keeps it, calls it the oldest dated papyrus with Arabic text surviving anywhere: 25 April 643.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000147-b2.jpg",
+        "render": "original",
+        "description": "A brown sheet of papyrus, split down the middle. Greek handwriting slopes across the top; the Arabic, in darker ink, begins beneath it at the right and runs across the middle. The bottom of the sheet is blank. This is the receipt for 65 sheep, 25 April 643.",
+        "creator": "Written by the notary and deacon Jean (Greek) and Ibn Hadid (Arabic)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:PERF_558,_recto.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/PERF_558%2C_recto.jpg",
+        "license": "Public domain (per Wikimedia Commons file page)",
+        "credit": "Papyrus PERF 558, recto, 643 CE. Österreichische Nationalbibliothek, Vienna. Via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Bottom strip with the library’s shelf label cropped off (4412 × 3048 to 4412 × 2820 px), then downscaled to 2000 px wide.",
+        "restrictions": null,
+        "sha256": "276f8c8e6b8f4e2129a32ed52a4b921f365e7c3ce6a3bee0385f3df3504faa1e",
+        "width": 2000,
+        "height": 1278,
+        "bytes": 672490
+      }
+    }
+  ],
+  "closing": "Think about what a calendar chooses as its beginning.",
+  "related": [
+    {
+      "id": "MD000404",
+      "why": "The sheet under that receipt: how Egypt made a page from a plant."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Birth of Islam",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/essays/the-birth-of-islam",
+      "accessed": "2026-12-28",
+      "supports": "Body: forced out of Mecca, they went to Medina"
+    },
+    {
+      "title": "The Birth of Islam",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/essays/the-birth-of-islam",
+      "accessed": "2026-12-28",
+      "supports": "Headline and body: 622, the hijra or emigration, begins the calendar"
+    },
+    {
+      "title": "The Birth of Islam",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/essays/the-birth-of-islam",
+      "accessed": "2026-12-28",
+      "supports": "Body: the community grew in Medina"
+    },
+    {
+      "title": "Al Biruni's 'Chronology of the Ancient Nations'",
+      "publisher": "University College London",
+      "url": "https://www.ucl.ac.uk/arts-humanities/hebrew-jewish/research/research-projects/research-project-archive/al-biruni-chronology-ancient-nations",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: al-Biruni wrote in the year 1000"
+    },
+    {
+      "title": "The Chronology of Ancient Nations (al-Biruni, translated by C. Edward Sachau, 1879)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: the cheque and Umar's question"
+    },
+    {
+      "title": "The Chronology of Ancient Nations (al-Biruni, translated by C. Edward Sachau, 1879)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: he consulted the Companions"
+    },
+    {
+      "title": "The Chronology of Ancient Nations (al-Biruni, translated by C. Edward Sachau, 1879)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: the Greek era proposed"
+    },
+    {
+      "title": "The Chronology of Ancient Nations (al-Biruni, translated by C. Edward Sachau, 1879)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: the Persian era proposed"
+    },
+    {
+      "title": "The Chronology of Ancient Nations (al-Biruni, translated by C. Edward Sachau, 1879)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: the first report ends undecided"
+    },
+    {
+      "title": "The Chronology of Ancient Nations (al-Biruni, translated by C. Edward Sachau, 1879)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: the second report, from another narrator"
+    },
+    {
+      "title": "The Chronology of Ancient Nations (al-Biruni, translated by C. Edward Sachau, 1879)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: the flight seemed the surest date"
+    },
+    {
+      "title": "The Chronology of Ancient Nations (al-Biruni, translated by C. Edward Sachau, 1879)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/chronologyofanci00biru/chronologyofanci00biru_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Turn; Which Sha’ban?: adopted in year 17, by al-Biruni's account"
+    },
+    {
+      "title": "Why Is the Age of Islam Based on the Beginning of Hijrah?",
+      "publisher": "Islam Q&A",
+      "url": "https://islamqa.info/en/answers/176819",
+      "accessed": "2026-12-28",
+      "supports": "Turn; Which Sha’ban?: other accounts give year 16 or 18"
+    },
+    {
+      "title": "Sahih al-Bukhari 3934",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:3934",
+      "accessed": "2026-12-28",
+      "supports": "Which Sha’ban?: the count starts from the move to Medina, in a report in al-Bukhari's collection"
+    },
+    {
+      "title": "Crescent moon over the Nile: how Byzantine Egypt became Arab",
+      "publisher": "Austrian National Library, Papyrus Museum",
+      "url": "https://onb.ac.at/en/museums/papyrus-museum/programme/previous-special-exhibitions/crescent-moon-over-the-nile",
+      "accessed": "2026-12-28",
+      "supports": "Sixty-five sheep: the receipt, its date and its rank"
+    },
+    {
+      "title": "PERF No. 558 - One Of The Earliest Bilingual Papyrus From 22 AH / 643 CE",
+      "publisher": "Islamic Awareness",
+      "url": "https://islamic-awareness.org/history/islam/papyri/perf558",
+      "accessed": "2026-12-28",
+      "supports": "Sixty-five sheep: a deacon wrote the Greek"
+    },
+    {
+      "title": "PERF No. 558 - One Of The Earliest Bilingual Papyrus From 22 AH / 643 CE",
+      "publisher": "Islamic Awareness",
+      "url": "https://islamic-awareness.org/history/islam/papyri/perf558",
+      "accessed": "2026-12-28",
+      "supports": "Sixty-five sheep: the scribe was Christian"
+    },
+    {
+      "title": "PERF No. 558 - One Of The Earliest Bilingual Papyrus From 22 AH / 643 CE",
+      "publisher": "Islamic Awareness",
+      "url": "https://islamic-awareness.org/history/islam/papyri/perf558",
+      "accessed": "2026-12-28",
+      "supports": "Sixty-five sheep: the Arabic date gives a year and no era, signed Ibn Hadid"
+    },
+    {
+      "title": "PERF No. 558 - One Of The Earliest Bilingual Papyrus From 22 AH / 643 CE",
+      "publisher": "Islamic Awareness",
+      "url": "https://islamic-awareness.org/history/islam/papyri/perf558",
+      "accessed": "2026-12-28",
+      "supports": "Sixty-five sheep: the Arabic scribe"
+    },
+    {
+      "title": "PERF No. 558 - One Of The Earliest Bilingual Papyrus From 22 AH / 643 CE",
+      "publisher": "Islamic Awareness",
+      "url": "https://islamic-awareness.org/history/islam/papyri/perf558",
+      "accessed": "2026-12-28",
+      "supports": "Sixty-five sheep: food for his men, in Egypt"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Met: The Birth of Islam",
+      "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+    },
+    {
+      "kind": "read",
+      "title": "Austrian National Library: how Byzantine Egypt became Arab",
+      "url": "https://onb.ac.at/en/museums/papyrus-museum/programme/previous-special-exhibitions/crescent-moon-over-the-nile"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.khalilicollections.org/collections/hajj-and-the-arts-of-pilgrimage/scroll-with-views-of-mecca-and-medina-mss-1270/",
+    "description": "The Prophet’s mosque at Medina, a detail from a pilgrimage scroll made in China and dated 1845 (Khalili Collections, MSS 1270)",
+    "creator": "Historical manuscript maker unidentified / Khalili Collections reproduction",
+    "credit": "Khalili Collections, MSS 1270",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000147-drawing.svg",
+    "description": "A dotted journey arcing from one small town to another with a palm; below, a timeline of years. Year one opens at a heavy tick, and a dot just inside it marks the arrival."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

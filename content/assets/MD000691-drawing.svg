@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 30H70V38H79V46H88V54H97V62H106V70H115V78H124V86H133V94H142V102H151V110"/>
+    <path d="M22 14H66L146 86V108" stroke-width="1.2"/>
+    <path d="M30 14V30M42 14V30M54 14V30M66 14V30M83 30V46M101 46V62M119 62V78M137 78V94" stroke-width="1"/>
+    <path d="M36 30V46M56 30V50" stroke-width="1"/>
+    <path d="M33 46H39V56H33ZM53 50H59V60H53Z" fill="currentColor"/>
+    <circle cx="62" cy="98" r="14"/>
+    <circle cx="62" cy="98" r="9" stroke-width="1"/>
+    <path d="M31 86H47V96H31ZM77 86H93V96H77Z"/>
+    <path d="M50 74H61V82H50ZM64 74H75V82H64Z"/>
+    <path d="M24 74L42 70M33 72V86M34 96V111M84 71L102 75M93 73V111"/>
+    <path d="M14 112C20 108 26 108 32 112S44 116 50 112S62 108 68 112S80 116 86 112S98 108 104 112S116 116 122 112S134 108 140 112S152 116 158 112S170 108 176 112S184 114 188 112"/>
+    <path d="M26 120C32 117 38 117 44 120S56 123 62 120M92 120C98 117 104 117 110 120S122 123 128 120M150 120C156 117 162 117 168 120" stroke-width="1"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WATER IN THE HALL</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="72" cy="78" r="40"/>
+    <circle cx="72" cy="78" r="12"/>
+    <circle cx="72" cy="78" r="1.500" fill="currentColor" stroke="none"/>
+    <path d="M72 45A33 33 0 0 0 39 78M72 111A33 33 0 0 0 105 78M72 52A26 26 0 0 0 46 78M72 104A26 26 0 0 0 98 78M72 59A19 19 0 0 0 53 78M72 97A19 19 0 0 0 91 78" stroke-width="1"/>
+    <circle cx="128" cy="112" r="4"/>
+    <path d="M126 108.500L108 74L97 66"/>
+    <path d="M99.500 62.500L94.500 69.500"/>
+    <path d="M104 50V35"/><ellipse cx="100.6" cy="50.6" rx="3.7" ry="2.7" transform="rotate(-20 100.6 50.6)" fill="currentColor" stroke="none"/><path d="M124 42V27"/><ellipse cx="120.6" cy="42.6" rx="3.7" ry="2.7" transform="rotate(-20 120.6 42.6)" fill="currentColor" stroke="none"/><path d="M145 46V31"/><ellipse cx="141.6" cy="46.6" rx="3.7" ry="2.7" transform="rotate(-20 141.6 46.6)" fill="currentColor" stroke="none"/><path d="M167 34V19"/><ellipse cx="163.6" cy="34.6" rx="3.7" ry="2.7" transform="rotate(-20 163.6 34.6)" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FOUR NOTES</text>
+</svg>

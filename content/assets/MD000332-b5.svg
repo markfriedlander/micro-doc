@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 105 L80 105 L55 61.7 Z"/>
+    <path d="M115 105 L178 105 L135 52 Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+    <path d="M55 101 L55 109"/>
+    <path d="M39.5 81 L46 85.5"/>
+    <path d="M70.5 81 L64 85.5"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BOTH TRIANGLES</text>
+</svg>

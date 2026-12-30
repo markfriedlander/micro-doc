@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 18V106" stroke-width="1" stroke-dasharray="4 3"/>
+    <circle cx="40" cy="66" r="2.2" fill="currentColor" stroke="none"/>
+    <path d="M40 61C35 58 36 52 39 47C39.5 51 42 51 42 54C43.5 53 43.5 51.5 43.5 50.5C45.5 54 45 59 40 61Z" stroke-width="1"/>
+    <path d="M48.5 57.5A12 12 0 0 1 48.5 74.5" stroke-width="1.4"/>
+    <path d="M58.4 47.6A26 26 0 0 1 58.4 84.4" stroke-width="1.2"/>
+    <path d="M68.3 37.7A40 40 0 0 1 68.3 94.3" stroke-width="1"/>
+    <path d="M78.2 27.8A54 54 0 0 1 78.2 104.2" stroke-width="0.9"/>
+    <circle cx="140" cy="66" r="2.2" fill="currentColor" stroke="none"/>
+    <circle cx="140" cy="66" r="7" stroke-width="1.2"/>
+    <circle cx="140" cy="66" r="15" stroke-width="0.9" stroke-dasharray="2 2.5"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">ACROSS A BORDER</text>
+</svg>

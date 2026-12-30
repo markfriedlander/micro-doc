@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 52.3H84M116 52.3H190" stroke-width="1"/>
+    <path d="M84 52.3H116M86 52.3V39.3H114V52.3M90 39.3L100 32.3L110 39.3M91.500 52.3V39.3M97 52.3V39.3M103 52.3V39.3M108.500 52.3V39.3" stroke-width="1.2"/>
+    <path d="M37.0 124.0L88.3 52.3M163.0 124.0L111.7 52.3M37 124.0H163" stroke-width="1.8"/>
+    <path d="M45.0 124.0L89.8 52.3M67.0 124.0L93.9 52.3M89.0 124.0L98.0 52.3M111.0 124.0L102.0 52.3M133.0 124.0L106.1 52.3M155.0 124.0L110.2 52.3" stroke-width="0.8"/>
+    <path d="M47.5 109.3H152.5M55.0 98.9H145.0M60.6 91.0H139.4M65.0 84.9H135.0M68.5 80.0H131.5M71.4 76.0H128.6M73.8 72.7H126.2M75.8 69.8H124.2M77.5 67.4H122.5M79.0 65.3H121.0M80.3 63.5H119.7M81.5 61.9H118.5M83.4 59.2H116.6M85.7 56.0H114.3M88.3 52.3H111.7" stroke-width="0.8"/>
+  </g>
+  <g fill="currentColor" stroke="none"><ellipse cx="67.6" cy="87.8" rx="4.7" ry="2.7"/><ellipse cx="82.6" cy="82.3" rx="4.2" ry="2.4"/><ellipse cx="94.8" cy="77.9" rx="3.8" ry="2.2"/><ellipse cx="105.2" cy="77.9" rx="3.8" ry="2.2"/><ellipse cx="119.4" cy="87.8" rx="4.7" ry="2.7"/></g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">MINOR CHORD</text>
+</svg>

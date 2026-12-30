@@ -1,0 +1,265 @@
+{
+  "id": "MD000863",
+  "format": 2,
+  "subject": {
+    "title": "The Doors — The Doors (1967)",
+    "canon_ref": "canon.txt:611"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1967",
+    "kind": "released",
+    "start": 1967,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "For forty years, the Doors’ first album played too slow.",
+  "turn": "When they could fix it, which one was the real record?",
+  "body": "*The Doors* came out in January 1967. Decades later its engineer, Bruce Botnick, said that it had never played at its correct speed. The music slows a little as each side goes on. By the end of *Light My Fire*, the band is flat by just over a quarter tone.",
+  "story": [
+    {
+      "label": "Two takes",
+      "text": "Hollywood, 1966. The Doors have played these songs “three sets a night for a year at least,” says the guitarist, Robby Krieger. The producer, Paul Rothchild, wants an “aural documentary.”\n\nThe last and longest, *The End*, fails at first: Jim Morrison is too high on LSD and alcohol. The next afternoon they play it twice. The record joins the front of one take to the back of the other."
+    },
+    {
+      "label": "The drift",
+      "text": "In 2003 a music professor, Michael Hicks, told Botnick that the album’s *Light My Fire* sat lower than the band played it live. Botnick blamed the mixing in New York: a machine had run at the wrong speed.\n\nThe album sagged, until its pitch fell between the keys of a piano. The single was right by luck: it had been sped up slightly, to sound brighter on the radio."
+    },
+    {
+      "label": "Put back",
+      "text": "In 2006, for the album’s 40th anniversary, Botnick corrected the speed. In 2007 he corrected it again, for a new vinyl edition.\n\nThen, with the discs about to be cut, he, the label’s founder Jac Holzman and the engineer Bernie Grundman thought it best to go back to the “slightly off-speed masters.” The new discs, he explained, would “contain the exact music on the original discs.”"
+    }
+  ],
+  "meaning": "One speed is what the band played. The other is what came out on the album. “Arguably,” wrote the critic Sal Cinquemani, “the ‘real’ version is the one people have been listening to for the past 40 years.”",
+  "closing": "If you’ve always loved the slow one, is the right speed wrong?",
+  "related": [
+    {
+      "id": "MD627405",
+      "why": "The club where they were the house band, until The End got them fired."
+    },
+    {
+      "id": "MD631606",
+      "why": "Side one of this one was at the wrong speed too, by about 1.25 percent."
+    },
+    {
+      "id": "MD000342",
+      "why": "Another 1967 record made of two takes, joined by changing their speeds."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Recording The End, by the people in the room (Mix)",
+      "url": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-the-doors-the-end"
+    },
+    {
+      "kind": "read",
+      "title": "Botnick on restoring the records (PDF)",
+      "url": "https://web.archive.org/web/20251217010111if_/https://www.goodwinshighend.com/__static/831ed42b4eafc5b9ad520aca50a50ad3/thedoorsvinylrestoration.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Review: The Doors, The Doors",
+      "publisher": "Slant Magazine",
+      "url": "https://www.slantmagazine.com/music/the-doors-the-doors/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, cover: the album ran slow for decades"
+    },
+    {
+      "title": "The Doors: Vinyl Restoration (Bruce Botnick, July 2007)",
+      "publisher": "Bruce Botnick; archived from Goodwin’s High End",
+      "url": "https://web.archive.org/web/20251217010111if_/https://www.goodwinshighend.com/__static/831ed42b4eafc5b9ad520aca50a50ad3/thedoorsvinylrestoration.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline, cover: never at its correct speed"
+    },
+    {
+      "title": "The Doors: Vinyl Restoration (Bruce Botnick, July 2007)",
+      "publisher": "Bruce Botnick; archived from Goodwin’s High End",
+      "url": "https://web.archive.org/web/20251217010111if_/https://www.goodwinshighend.com/__static/831ed42b4eafc5b9ad520aca50a50ad3/thedoorsvinylrestoration.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Cover, The drift: the slow slide; a quarter tone (halfway between two piano keys)"
+    },
+    {
+      "title": "The Day The Doors’ Fire Was Lit",
+      "publisher": "Cuepoint",
+      "url": "https://medium.com/cuepoint/the-day-the-doors-fire-was-lit-7b7b0164e65f",
+      "accessed": "2026-12-29",
+      "supports": "Cover: the release date"
+    },
+    {
+      "title": "The Day The Doors’ Fire Was Lit",
+      "publisher": "Cuepoint",
+      "url": "https://medium.com/cuepoint/the-day-the-doors-fire-was-lit-7b7b0164e65f",
+      "accessed": "2026-12-29",
+      "supports": "Two takes: they knew the songs"
+    },
+    {
+      "title": "Classic Tracks: The Doors’ “The End”",
+      "publisher": "Mix",
+      "url": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-the-doors-the-end",
+      "accessed": "2026-12-29",
+      "supports": "Two takes: Rothchild’s aim"
+    },
+    {
+      "title": "Review: The Doors, “The Doors: 50th Anniversary Edition”",
+      "publisher": "The Second Disc",
+      "url": "https://theseconddisc.com/?p=57522",
+      "accessed": "2026-12-29",
+      "supports": "Two takes: 1966"
+    },
+    {
+      "title": "Classic Tracks: The Doors’ “The End”",
+      "publisher": "Mix",
+      "url": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-the-doors-the-end",
+      "accessed": "2026-12-29",
+      "supports": "Two takes: Sunset Sound, Hollywood; the first try at The End"
+    },
+    {
+      "title": "Classic Tracks: The Doors’ “The End”",
+      "publisher": "Mix",
+      "url": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-the-doors-the-end",
+      "accessed": "2026-12-29",
+      "supports": "Two takes: the next afternoon, twice"
+    },
+    {
+      "title": "Classic Tracks: The Doors’ “The End”",
+      "publisher": "Mix",
+      "url": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-the-doors-the-end",
+      "accessed": "2026-12-29",
+      "supports": "Two takes: the join"
+    },
+    {
+      "title": "Review: The Doors, “The Doors: 50th Anniversary Edition”",
+      "publisher": "The Second Disc",
+      "url": "https://theseconddisc.com/?p=57522",
+      "accessed": "2026-12-29",
+      "supports": "Two takes: The End is last and longest"
+    },
+    {
+      "title": "Bruce Botnick’s 2006 liner notes, as copied out by a fan (second-hand)",
+      "publisher": "Fistful of Leone forum",
+      "url": "https://fistful-of-leone.com/forums/index.php?topic=4634.0&wap2=",
+      "accessed": "2026-12-29",
+      "supports": "The drift: Hicks writes to him in 2003"
+    },
+    {
+      "title": "Bruce Botnick’s 2006 liner notes, as copied out by a fan (second-hand)",
+      "publisher": "Fistful of Leone forum",
+      "url": "https://fistful-of-leone.com/forums/index.php?topic=4634.0&wap2=",
+      "accessed": "2026-12-29",
+      "supports": "The drift: lower on the album than live"
+    },
+    {
+      "title": "Bruce Botnick’s 2006 liner notes, as copied out by a fan (second-hand)",
+      "publisher": "Fistful of Leone forum",
+      "url": "https://fistful-of-leone.com/forums/index.php?topic=4634.0&wap2=",
+      "accessed": "2026-12-29",
+      "supports": "The drift: why the 1967 single was right"
+    },
+    {
+      "title": "‘Let It Happen’: Legendary Bruce Botnick on Engineering ‘The Doors’",
+      "publisher": "Vinyl Me, Please; archived",
+      "url": "https://web.archive.org/web/2020id_/https://magazine.vinylmeplease.com/magazine/bruce-botnick-the-doors-interview/",
+      "accessed": "2026-12-29",
+      "supports": "The drift, meaning: the single was right and the album slow, in his own words"
+    },
+    {
+      "title": "Studio Dates & Info: 1965–1972",
+      "publisher": "Mild Equator",
+      "url": "https://mildequator.com/recordinghistory/studioinfo.html",
+      "accessed": "2026-12-29",
+      "supports": "The drift: mixed in New York; the two machines"
+    },
+    {
+      "title": "Studio Dates & Info: 1965–1972",
+      "publisher": "Mild Equator",
+      "url": "https://mildequator.com/recordinghistory/studioinfo.html",
+      "accessed": "2026-12-29",
+      "supports": "Cover, The drift: slower and slower"
+    },
+    {
+      "title": "The Doors: Vinyl Restoration (Bruce Botnick, July 2007)",
+      "publisher": "Bruce Botnick; archived from Goodwin’s High End",
+      "url": "https://web.archive.org/web/20251217010111if_/https://www.goodwinshighend.com/__static/831ed42b4eafc5b9ad520aca50a50ad3/thedoorsvinylrestoration.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Cover: side two slows the same way"
+    },
+    {
+      "title": "Review: The Doors, “The Doors: 50th Anniversary Edition”",
+      "publisher": "The Second Disc",
+      "url": "https://theseconddisc.com/?p=57522",
+      "accessed": "2026-12-29",
+      "supports": "Put back: the 40th anniversary correction, in 2006"
+    },
+    {
+      "title": "Studio Dates & Info: 1965–1972",
+      "publisher": "Mild Equator",
+      "url": "https://mildequator.com/recordinghistory/studioinfo.html",
+      "accessed": "2026-12-29",
+      "supports": "Put back: for the 40th anniversary (this page says 2007; the edition was out in 2006)"
+    },
+    {
+      "title": "The Doors: Vinyl Restoration (Bruce Botnick, July 2007)",
+      "publisher": "Bruce Botnick; archived from Goodwin’s High End",
+      "url": "https://web.archive.org/web/20251217010111if_/https://www.goodwinshighend.com/__static/831ed42b4eafc5b9ad520aca50a50ad3/thedoorsvinylrestoration.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Put back: the vinyl, corrected, then not"
+    },
+    {
+      "title": "The Doors: Vinyl Restoration (Bruce Botnick, July 2007)",
+      "publisher": "Bruce Botnick; archived from Goodwin’s High End",
+      "url": "https://web.archive.org/web/20251217010111if_/https://www.goodwinshighend.com/__static/831ed42b4eafc5b9ad520aca50a50ad3/thedoorsvinylrestoration.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Put back: why"
+    },
+    {
+      "title": "Review: The Doors, The Doors",
+      "publisher": "Slant Magazine",
+      "url": "https://www.slantmagazine.com/music/the-doors-the-doors/",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the critic"
+    },
+    {
+      "title": "Miles Davis: Kind of Blue (Corrected Speed Reissue from Analogue Productions)",
+      "publisher": "Tape Op",
+      "url": "https://tapeop.com/blog/2025/12/12/miles-davis-kind-of-blue-corrected-speed-reissue-from-analogue-productions",
+      "accessed": "2026-12-29",
+      "supports": "Related: Kind of Blue"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/the-doors/1622368510",
+      "label": "Listen to The Doors"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://en.wikipedia.org/wiki/File:TheDoorsTheDoorsalbumcover.jpg",
+    "description": "The album cover: Jim Morrison’s face, large and half in shadow, with the three other Doors small beside it.",
+    "credit": "Elektra Records, 1967; shown at Wikipedia"
+  },
+  "drawing": {
+    "file": "MD000863-drawing.svg",
+    "description": "Two waves, one above the other, with thin lines joining their crests. The upper wave is even. The lower one starts in step and then stretches, falling further and further behind. Schematic, and much exaggerated. The label reads SIDE ONE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

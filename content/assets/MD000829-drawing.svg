@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 112C34 108 52 92 66 68C78 46 98 34 118 38C132 41 139 51 135 59C132 65 124 65 122 59C114 62 108 72 110 84C112 98 124 109 142 112H190"/>
+    <path d="M24 111C48 104 64 86 76 68M42 111C62 102 76 88 86 70M62 111C78 103 88 92 95 77M84 111C92 106 98 99 101 91" stroke-width="0.9"/>
+    <g transform="translate(82 45) rotate(-27)"><path d="M-12 0V-15H12V0ZM-15 -14L0 -26L15 -14"/><path d="M-3 0V-9H3V0M7 -11H10V-7H7Z" stroke-width="1.1"/><circle cx="1.500" cy="-4.500" r=".7" fill="currentColor" stroke="none"/></g>
+    <path d="M150 119L145 126M164 119L161 126M178 119L177 126" stroke-width="1"/>
+    <circle cx="168" cy="93.500" r="2.600" fill="currentColor" stroke="none"/><path d="M168 97V105M168 105L165.500 112M168 105L170.500 112M168 99L163.500 101" stroke-width="1.300"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NEVER FILMED</text>
+</svg>

@@ -1,0 +1,361 @@
+{
+  "id": "MD000334",
+  "subject": {
+    "title": "Invention of the Wheel",
+    "canon_ref": "canon.txt:1196"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "Wheeled transport, 4th millennium BCE",
+    "kind": "era",
+    "start": -4000,
+    "end": -3001,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "A plank in a Slovenian marsh turned out to be a wheel.",
+  "turn": "Why did something so simple take so long to invent?",
+  "body": "The Ljubljana Marshes wheel, 5,100 to 5,350 years old, is the oldest wooden wheel yet found. Wheeled vehicles seem to arrive late, around the fourth millennium BCE. The breakthrough, says the anthropologist David Anthony, was the wheel-and-axle: joining a turning disc to a load.",
+  "story": [
+    {
+      "label": "The plank",
+      "text": "2002, the Ljubljana Marshes, near Vrhnika. A team led by Anton Velušček has already found two prehistoric boats in a drainage ditch when Janez Dirjec comes upon an odd piece of wood. It looked like a plank. It was a wheel, and an oak axle lay buried nearby.\n\nRadiocarbon dating put the wheel at 5,100 to 5,350 years old: the oldest yet found."
+    },
+    {
+      "label": "Late, not early",
+      "text": "Wheels seem like caveman technology. Yet by the time wheeled transport appears, Live Science notes, people were already casting metal alloys and building canals and sailboats.\n\nWhy so late? Not because no one could picture a cylinder rolling on its edge. The hard part was connecting a stable platform to that rolling cylinder."
+    },
+    {
+      "label": "The hard part",
+      "text": "“The stroke of brilliance was the wheel-and-axle concept,” says the anthropologist David Anthony. “But then making it was also difficult.”\n\nIn the design Anthony describes, axle ends and wheel holes had to be nearly perfectly smooth and round, snug but free to turn. A thick axle dragged; a thin one was too weak to bear a load. The answer was narrow wagons with short axles."
+    },
+    {
+      "label": "All or nothing",
+      "text": "So the wheel could not be built up in stages, Anthony says. It worked whole or not at all.\n\nIn Anthony’s reconstruction, its maker needed wide slabs from thick trees, a reason to haul heavy loads, and metal tools for the fine fitting. Cast copper chisels and gouges became common in the Near East only after about 4000 BCE. The carpentry, Anthony thinks, “probably delayed the invention.”"
+    },
+    {
+      "label": "Everywhere at once",
+      "text": "Then, in Anthony’s account, the technology spread rapidly across much of Europe and the Middle East between about 3400 and 3000 BCE. Where they began, no one can say for sure.\n\nA wagon drawn on a pot from Bronocice, Poland, is probably a little older than the Ljubljana wheel; wheel tracks at Flintbek, Germany, are as old. Mesopotamia’s evidence is later, but Anthony calls ruling it out “premature.”"
+    },
+    {
+      "label": "Two answers",
+      "text": "The Ljubljana wheel has a square hole, so wheel and axle turned together.\n\nThe preserved early wheels of the steppes have round hubs instead, turning freely on a fixed axle. Anthony notes that this drags less and makes the vehicle easier to steer. The evidence suggests both kinds were used at the same time. The hard joint had more than one answer.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000334-b6.svg",
+        "description": "Two wheels side by side, seen face on. Left: a square hole gripping a square axle, with arrows showing wheel and axle turning together. Right: a round hub around a round axle that a bracket holds still from above, with the arrow around the wheel alone. Labelled TWO ANSWERS."
+      }
+    },
+    {
+      "label": "Wheels on toys",
+      "text": "In the Americas before Columbus, wheels appear on toy animals at several sites. Yet there is no evidence that people used wheels there for transport.\n\nAnthony points to the lack of suitable large draft animals for pulling heavy loads. The historian Richard Bulliet disagrees: people elsewhere hauled wheeled loads by hand. Either way, a wheel on a toy did not make a cart."
+    }
+  ],
+  "meaning": "On Anthony’s account, the wheel was not a simple idea waiting to be noticed. It was a hard joint between a part that moves and a part that carries, and it needed the right wood, the right tools and a reason to haul.",
+  "closing": "What else looks simple only because someone already solved the hard part?",
+  "related": [
+    {
+      "id": "MD000317",
+      "why": "Laozi’s thirty spokes and empty hub: the wheel turned into a lesson about emptiness."
+    },
+    {
+      "id": "MD000151",
+      "why": "Another invention of the same era: in Mesopotamia, writing grew out of keeping accounts on clay."
+    },
+    {
+      "id": "MD000232",
+      "why": "Canals and irrigation, works people were already building before wheels appeared."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why it took so long to invent the wheel (Live Science)",
+      "url": "https://www.livescience.com/18808-invention-wheel.html"
+    },
+    {
+      "kind": "read",
+      "title": "Four scholars argue over the wheel’s origins (AramcoWorld)",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel"
+    },
+    {
+      "kind": "see",
+      "title": "The Ljubljana Marshes wheel and axle (photo by Petar Milošević, CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ljubljana_Marshes_Wheel_with_axle_(oldest_wooden_wheel_yet_discovered).jpg"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "Turn, Cover, Late not early: the hard part was connecting a platform to the cylinder"
+    },
+    {
+      "title": "World's oldest wheel found in Slovenia",
+      "publisher": "Slovenia.si (Government Communication Office of the Republic of Slovenia)",
+      "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
+      "accessed": "2026-12-17",
+      "supports": "Headline, Cover, The plank: found in 2002; 5,100 to 5,350 years old; oldest ever found"
+    },
+    {
+      "title": "A remarkable wheel was found buried in the Ljubljana Marshes",
+      "publisher": "RTV Slovenija (MMC)",
+      "url": "https://rtvslo.si/news-in-english/slovenia-revealed/a-remarkable-wheel-was-found-buried-in-the-ljubljana-marshes/330614",
+      "accessed": "2026-12-17",
+      "supports": "The plank: the team under Anton Velušček near Vrhnika"
+    },
+    {
+      "title": "A remarkable wheel was found buried in the Ljubljana Marshes",
+      "publisher": "RTV Slovenija (MMC)",
+      "url": "https://rtvslo.si/news-in-english/slovenia-revealed/a-remarkable-wheel-was-found-buried-in-the-ljubljana-marshes/330614",
+      "accessed": "2026-12-17",
+      "supports": "The plank: two boats in a drainage ditch; Janez Dirjec finds an odd piece of wood"
+    },
+    {
+      "title": "A remarkable wheel was found buried in the Ljubljana Marshes",
+      "publisher": "RTV Slovenija (MMC)",
+      "url": "https://rtvslo.si/news-in-english/slovenia-revealed/a-remarkable-wheel-was-found-buried-in-the-ljubljana-marshes/330614",
+      "accessed": "2026-12-17",
+      "supports": "The plank: looked like a plank, was a wheel; axle buried nearby"
+    },
+    {
+      "title": "World's oldest wheel found in Slovenia",
+      "publisher": "Slovenia.si (Government Communication Office of the Republic of Slovenia)",
+      "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
+      "accessed": "2026-12-17",
+      "supports": "The plank: radiocarbon dating; at least a century older than Swiss and south German wheels"
+    },
+    {
+      "title": "World's oldest wheel found in Slovenia",
+      "publisher": "Slovenia.si (Government Communication Office of the Republic of Slovenia)",
+      "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
+      "accessed": "2026-12-17",
+      "supports": "The plank: oak axle, 120 cm"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "Late, not early: wheels seen as caveman technology"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "Late, not early: by then people cast metal alloys, built canals and sailboats"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover and The hard part: Anthony on the wheel-and-axle concept"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "The hard part: making it was also difficult"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "The hard part: axle ends and holes smooth and round; snug but free"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "The hard part: snug, but free to rotate"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "The hard part: thick axle, friction; narrow axle, too weak"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "The hard part: narrow wagons with short axles"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "All or nothing: could not be developed in phases"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "All or nothing: wide slabs, metal tools, need for hauling"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "All or nothing: a need to haul heavy loads"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "All or nothing: carpentry probably delayed it until 3500 BC or so; copper chisels after about 4000 BC"
+    },
+    {
+      "title": "Why It Took So Long to Invent the Wheel (Natalie Wolchover)",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/18808-invention-wheel.html",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere at once: experts cannot say for sure where it originated"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere at once: Anthony, rapid spread 3400 to 3000 BCE"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere at once: Flintbek wheel tracks as old as the Ljubljana wheel"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere at once: the Bronocice wagon, probably a little older"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Everywhere at once: Mesopotamia later, but premature to rule it out"
+    },
+    {
+      "title": "World's oldest wheel found in Slovenia",
+      "publisher": "Slovenia.si (Government Communication Office of the Republic of Slovenia)",
+      "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: square hole, wheel and axle rotated together"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: steppe wheels have circular hubs that revolve freely"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: fixed axle has less drag"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: freely revolving wheels make the vehicle easier to steer"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Two answers: both kinds used simultaneously"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Wheels on toys: no evidence of wheeled transport in the pre-Columbian Americas, though wheels appear on toy animals"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Wheels on toys: Anthony, no suitable large draft animals"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Wheels on toys: Bulliet disagrees; manpower hauled wheeled loads elsewhere"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Wheels on toys: Bulliet taught history of technology at Columbia"
+    },
+    {
+      "title": "Why Reinvent the Wheel? (Graham Chandler)",
+      "publisher": "AramcoWorld",
+      "url": "https://www.aramcoworld.com/Articles/July-2017/Why-Reinvent-the-Wheel",
+      "accessed": "2026-12-17",
+      "supports": "Image: Baden-culture ceramic wagon models had openings for axles"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000334.jpg",
+    "render": "original",
+    "description": "A Copper Age ceramic cup in the shape of a four-wheeled wagon, from Szigetszentmárton, Hungary, dated 3500–3000 BCE on its Wikimedia Commons file page, which files it under the Baden culture. Hungarian National Museum, 1972.19.1, photographed on loan at the Field Museum, Chicago.",
+    "creator": "Photograph by CryolophosaurusEllioti (Wikimedia Commons user); maker of the object unknown",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ceramic_wagon_model_-_Hungarian_National_Museum_1972.19.1.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ceramic_wagon_model_-_Hungarian_National_Museum_1972.19.1.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Photo: CryolophosaurusEllioti, CC BY 4.0, via Wikimedia Commons. Object: Hungarian National Museum, 1972.19.1",
+    "accessed": "2026-12-17",
+    "modifications": "Downscaled from 4032 × 3024 to 2000 px wide with sips; no crop.",
+    "restrictions": "Attribution required (CC BY 4.0).",
+    "sha256": "b3a61ffd4ebc84d210fa680b56f49216bec0035e3d40559d87b92107f037deba",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 527987
+  },
+  "drawing": {
+    "file": "MD000334-drawing.svg",
+    "description": "A solid wheel made of planks, seen from the side, with an axle at its hub carrying a flat platform on two struts above: the joint between the turning part and the load. Labelled WHEEL AND AXLE."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

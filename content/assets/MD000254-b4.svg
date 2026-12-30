@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 30L40 38L30 58L44 64L50 54L50 112H100L100 54L106 64L120 58L110 38L92 30Q75 42 58 30Z"/>
+    <circle cx="150" cy="58" r="14"/>
+    <circle cx="150" cy="58" r="3"/>
+    <circle cx="150" cy="96" r="14"/>
+    <circle cx="150" cy="96" r="3"/>
+    <path d="M136 58L136 96M164 58L164 96" stroke-width="1"/>
+    <path d="M150 44l0 4M150 68l0 4M150 82l0 4M150 106l0 4" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ARE WE FINISHED YET?</text>
+</svg>

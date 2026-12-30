@@ -1,0 +1,205 @@
+{
+  "id": "MD000614",
+  "subject": {
+    "title": "Coronation Street",
+    "canon_ref": "canon.txt:52 Coronation Street"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "Since 1960",
+    "kind": "premiered",
+    "start": 1960,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A boy sat under his grandmother’s table, listening.",
+  "turn": "What could he learn from women talking in a kitchen?",
+  "body": "Tony Warren was 24 when *Coronation Street*, his serial about a working-class street in the north of England, first went out, live, on 9 December 1960. He had trained his ear on the women in his grandmother’s kitchen. Guinness World Records lists it as the longest-running TV soap.",
+  "story": [
+    {
+      "label": "The kitchen",
+      "text": "Swinton, near Manchester, in the 1940s. In his grandmother’s kitchen there were no men, the Guardian says, so his mother, aunties and grandmother could speak freely. Tony took in how they talked.\n\nHe was gay, at a time when sex between men was a crime in England. “The outsider sees more, hears more, has to remember more to survive,” he said. “All that is terrific training for a writer.”"
+    },
+    {
+      "label": "The filing cabinet",
+      "text": "By 1960 he was writing for Granada Television in Manchester, on other people’s ideas. As he told it, he climbed onto a filing cabinet in the producer Harry Elton’s office and wouldn’t come down until he was allowed to write about something he knew.\n\nTwenty-four hours later, by his account, episode one was on Elton’s desk."
+    },
+    {
+      "label": "The women",
+      "text": "The day after it began, the Daily Mirror called it “doomed from the outset.” By March 1961 it topped the ratings.\n\nThe characters who struck hardest early on were women: Ena Sharples in her hairnet, the pub’s snobbish Annie Walker, the divorced Elsie Tanner. One Elsie line came from Warren’s aunt, who looked at herself in a powder compact and said: “Eeh Lily, you’re about ready for the knacker’s yard.”"
+    }
+  ],
+  "meaning": null,
+  "closing": "What did you overhear as a child that you could still write down, word for word?",
+  "related": [
+    {
+      "id": "MD000238",
+      "why": "Another working-class home put on television: a Brooklyn bus driver, his wife and a bare kitchen"
+    },
+    {
+      "id": "MD000457",
+      "why": "A police drama that also ran a crowd of stories at once, some carried from week to week"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Coronation Street: Tony Warren",
+      "publisher": "Life of Wylie (interview by Ian Wylie, written for the Weatherfield Gazette)",
+      "url": "https://lifeofwylie.com/2010/12/09/coronation-street-tony-warren/",
+      "accessed": "2026-12-27",
+      "supports": "Headline: listening under the table as a child"
+    },
+    {
+      "title": "Coronation Street: Tony Warren",
+      "publisher": "Life of Wylie (interview by Ian Wylie, written for the Weatherfield Gazette)",
+      "url": "https://lifeofwylie.com/2010/12/09/coronation-street-tony-warren/",
+      "accessed": "2026-12-27",
+      "supports": "Body: his age, 24, when it was broadcast"
+    },
+    {
+      "title": "Coronation Street: Tony Warren",
+      "publisher": "Life of Wylie (interview by Ian Wylie, written for the Weatherfield Gazette)",
+      "url": "https://lifeofwylie.com/2010/12/09/coronation-street-tony-warren/",
+      "accessed": "2026-12-27",
+      "supports": "Body: working-class serial, broadcast live on 9 December 1960"
+    },
+    {
+      "title": "Tony Warren obituary",
+      "publisher": "The Guardian (via inkl)",
+      "url": "https://www.inkl.com/news/tony-warren-obituary-creator-of-coronation-street",
+      "accessed": "2026-12-27",
+      "supports": "Body: a street in the north of England, working-class characters"
+    },
+    {
+      "title": "Longest running TV soap opera",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/longest-running-tv-soap-opera",
+      "accessed": "2026-12-27",
+      "supports": "Body: longest-running TV soap"
+    },
+    {
+      "title": "Tony Warren: Coronation Street wouldn't be the same if I was straight",
+      "publisher": "The Guardian (via inkl)",
+      "url": "https://www.inkl.com/news/tony-warren-coronation-street-wouldn-t-be-the-same-if-i-was-straight",
+      "accessed": "2026-12-27",
+      "supports": "Body and The kitchen: Swinton in the 40s; listening to his mother, aunties and grandmother in a kitchen free of men"
+    },
+    {
+      "title": "Tony Warren: Coronation Street wouldn't be the same if I was straight",
+      "publisher": "The Guardian (via inkl)",
+      "url": "https://www.inkl.com/news/tony-warren-coronation-street-wouldn-t-be-the-same-if-i-was-straight",
+      "accessed": "2026-12-27",
+      "supports": "The kitchen: women could speak freely there"
+    },
+    {
+      "title": "50 years on from the Sexual Offences Act 1967",
+      "publisher": "Kingsley Napley",
+      "url": "https://www.kingsleynapley.co.uk/our-insights/articles/50-years-on-from-the-sexual-offences-act-1967/",
+      "accessed": "2026-12-27",
+      "supports": "The kitchen: sex between men was a crime in England until the 1967 Act"
+    },
+    {
+      "title": "Tony Warren: Coronation Street wouldn't be the same if I was straight",
+      "publisher": "The Guardian (via inkl)",
+      "url": "https://www.inkl.com/news/tony-warren-coronation-street-wouldn-t-be-the-same-if-i-was-straight",
+      "accessed": "2026-12-27",
+      "supports": "The kitchen: the outsider quote"
+    },
+    {
+      "title": "Coronation Street: An Evening with Tony Warren",
+      "publisher": "Cathode Ray Tube (Frank Collins)",
+      "url": "https://medium.com/cathode-ray-tube/coronation-street-an-evening-with-tony-warren-e8839bb391b3",
+      "accessed": "2026-12-27",
+      "supports": "The filing cabinet: the sit-in in Elton's office"
+    },
+    {
+      "title": "Coronation Street: An Evening with Tony Warren",
+      "publisher": "Cathode Ray Tube (Frank Collins)",
+      "url": "https://medium.com/cathode-ray-tube/coronation-street-an-evening-with-tony-warren-e8839bb391b3",
+      "accessed": "2026-12-27",
+      "supports": "The filing cabinet: adapting Biggles, then episode one within a day, as Warren told it"
+    },
+    {
+      "title": "Coronation Street: An Evening with Tony Warren",
+      "publisher": "Cathode Ray Tube (Frank Collins)",
+      "url": "https://medium.com/cathode-ray-tube/coronation-street-an-evening-with-tony-warren-e8839bb391b3",
+      "accessed": "2026-12-27",
+      "supports": "The filing cabinet: 24 hours later"
+    },
+    {
+      "title": "A history of Granada Studios",
+      "publisher": "National Science and Media Museum",
+      "url": "https://blog.scienceandmediamuseum.org.uk/granada-studios-history/",
+      "accessed": "2026-12-27",
+      "supports": "The women: the Daily Mirror's verdict the day after"
+    },
+    {
+      "title": "Brown ale, 'moody foreigners' and no ginger cat: rewatching the first Coronation Street episode",
+      "publisher": "The Telegraph (via Yahoo)",
+      "url": "https://www.yahoo.com/lifestyle/brown-ale-moody-foreigners-no-101222522.html",
+      "accessed": "2026-12-27",
+      "supports": "The women: top of the ratings by March 1961"
+    },
+    {
+      "title": "Tony Warren obituary",
+      "publisher": "The Guardian (via inkl)",
+      "url": "https://www.inkl.com/news/tony-warren-obituary-creator-of-coronation-street",
+      "accessed": "2026-12-27",
+      "supports": "The women: the early characters who made the biggest impact"
+    },
+    {
+      "title": "Main Street UK: Coronation Street at 50",
+      "publisher": "Damien Love",
+      "url": "https://damienlove.com/writing/main-street-uk-coronation-street-at-50/",
+      "accessed": "2026-12-27",
+      "supports": "The women: the line from Warren’s aunt, in his own words"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "An Evening with Tony Warren (Cathode Ray Tube)",
+      "url": "https://medium.com/cathode-ray-tube/coronation-street-an-evening-with-tony-warren-e8839bb391b3"
+    },
+    {
+      "kind": "read",
+      "title": "Rewatching the first episode (The Telegraph, via Yahoo)",
+      "url": "https://www.yahoo.com/lifestyle/brown-ale-moody-foreigners-no-101222522.html"
+    }
+  ],
+  "experience": [],
+  "drawing": {
+    "file": "MD000614-drawing.svg",
+    "description": "Three women talking over teacups at a kitchen table; under the cloth, a small boy sits with his knees drawn up, listening."
+  },
+  "image": {
+    "status": "obtained",
+    "file": "MD000614.jpg",
+    "render": "original",
+    "description": "The corner shop on the outdoor Coronation Street set at Granada’s studios in Manchester, in March 2010, looking up at the red-brick wall and shop sign.",
+    "creator": "jayneandd (Flickr)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Coronation_Street_Corner_Shop.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Coronation_Street_Corner_Shop.jpg",
+    "license": "CC BY 2.0",
+    "credit": "jayneandd, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 3008 × 2000 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "15745c69df14617caec70061443a2e2d8a7bbcb3a17698927ae86441d4150db5",
+    "width": 2000,
+    "height": 1329,
+    "bytes": 593826
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

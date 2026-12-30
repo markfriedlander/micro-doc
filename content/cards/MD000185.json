@@ -1,0 +1,163 @@
+{
+  "id": "MD000185",
+  "subject": {
+    "title": "Aristotle – Poetics",
+    "canon_ref": "canon.txt:373"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": null,
+  "headline": "What makes a whole",
+  "body": "In the *Poetics*, Aristotle puts plot at the heart of tragedy. A whole action has a beginning, a middle and an end, with the events belonging together. That small distinction changes how you watch a play: a string of things can happen without ever feeling like a single story.",
+  "closing": "Which scene could you take away without changing the whole?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Aristotle’s Aesthetics",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle-aesthetics/",
+      "accessed": "2026-12-28",
+      "supports": "The statue: Mitys of Argos, and how events in a plot should follow"
+    },
+    {
+      "title": "Poetics, translated by S. H. Butcher",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Aristotle/poetics.1.1.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: plot at the heart of tragedy"
+    },
+    {
+      "title": "Aristotle on tragedy",
+      "publisher": "Internet Shakespeare Editions, University of Victoria",
+      "url": "https://internetshakespeare.uvic.ca/doc/Poetics_M/complete/index.html%3Fe=Lr.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: beginning, middle and end"
+    },
+    {
+      "title": "Aristotle on tragedy",
+      "publisher": "Internet Shakespeare Editions, University of Victoria",
+      "url": "https://internetshakespeare.uvic.ca/doc/Poetics_M/complete/index.html%3Fe=Lr.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: the events of a whole belong together"
+    },
+    {
+      "title": "Poetics, translated by S. H. Butcher",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Aristotle/poetics.1.1.html",
+      "accessed": "2026-12-28",
+      "supports": "The statue: it fell on the murderer of Mitys in Argos as he looked on (here, at a festival)"
+    },
+    {
+      "title": "Aristotle’s Aesthetics",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle-aesthetics/",
+      "accessed": "2026-12-28",
+      "supports": "The statue: he was looking on (here, at the statue itself)"
+    },
+    {
+      "title": "Poetics, translated by S. H. Butcher",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Aristotle/poetics.1.1.html",
+      "accessed": "2026-12-28",
+      "supports": "The statue: chance with an air of design"
+    },
+    {
+      "title": "On the Art of Poetry, translated by Ingram Bywater",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/6763/pg6763.txt",
+      "accessed": "2026-12-28",
+      "supports": "The statue: Aristotle counts it among matters of chance"
+    },
+    {
+      "title": "On the Art of Poetry, translated by Ingram Bywater",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/6763/pg6763.txt",
+      "accessed": "2026-12-28",
+      "supports": "The statue: surprise and consequence together make the greater wonder"
+    },
+    {
+      "title": "De Sera Numinis Vindicta (On the Delay of the Divine Justice)",
+      "publisher": "Perseus Digital Library",
+      "url": "https://cts.perseids.org/read/greekLit/tlg0007/tlg107/perseus-eng2/7-8",
+      "accessed": "2026-12-28",
+      "supports": "The statue: Plutarch tells the same story, with the statue in the marketplace"
+    },
+    {
+      "title": "Poetics, translated by S. H. Butcher",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Aristotle/poetics.1.1.html",
+      "accessed": "2026-12-28",
+      "supports": "Closing: the test of taking a part away"
+    },
+    {
+      "title": "Poetics, translated by S. H. Butcher",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Aristotle/poetics.1.1.html",
+      "accessed": "2026-12-28",
+      "supports": "Related link: Oedipus as a model of recognition"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000185.jpg",
+    "render": "original",
+    "description": "Manuscript page of Abū Bishr Mattā’s Arabic translation of Aristotle’s Poetics, BnF Arabe 2346.",
+    "creator": "Aristotle; Arabic translation by Abū Bishr Mattā ibn Yūnus",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Poetique_Aristote_Arabe_2346.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Poetique_Aristote_Arabe_2346.jpg",
+    "license": "Public domain (Wikimedia Commons)",
+    "credit": "Bibliothèque nationale de France, Arabe 2346, via Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "None. Original file retained.",
+    "restrictions": null,
+    "sha256": "639887ced1171cee0025cd9c95f9787745b1246562c2f25a461b8ed263c2b101",
+    "bytes": 414074,
+    "width": 1017,
+    "height": 1566
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000185-drawing.svg",
+    "description": "Three connected circles held together by an arc."
+  },
+  "revision": 4,
+  "related": [
+    {
+      "id": "MD000244",
+      "why": "Aristotle’s own example of the best kind of recognition scene"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "format": 2,
+  "turn": "What can a falling statue teach a playwright?",
+  "story": [
+    {
+      "label": "The statue",
+      "text": "In Argos, Aristotle writes, a killer was looking on when a statue toppled onto him and killed him. It was the statue of Mitys, the man he had murdered.\n\nThat was chance, but chance with “an air of design.” Aristotle wants a plot to give us that kind of wonder: events that take us by surprise, yet seem to happen because of one another, not just one after another."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Poetics, in S. H. Butcher’s translation (MIT Classics)",
+      "url": "https://classics.mit.edu/Aristotle/poetics.1.1.html"
+    },
+    {
+      "kind": "read",
+      "title": "Aristotle’s Aesthetics (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/aristotle-aesthetics/"
+    }
+  ]
+}

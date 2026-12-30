@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M57 74A43 43 0 1 1 143 74"/>
+    <path d="M64.500 74A35.500 35.500 0 0 1 135.500 74M70 74A30 30 0 0 1 130 74" stroke-width="0.8"/>
+    <circle cx="100" cy="69" r="4"/>
+    <path d="M95 57a13 13 0 0 1 10 0l4-10a24 24 0 0 0-18 0z"/>
+    <path d="M88 67a13 13 0 0 0-1 7M88 67l-10-3a24 24 0 0 0-2 10M112 67a13 13 0 0 1 1 7M112 67l10-3a24 24 0 0 1 2 10"/>
+    <path d="M48 74h104v54h-104z"/>
+    <path d="M66 88h68v24h-68z" stroke-width="0.8"/>
+    <path d="M141 56c10-6 18-2 19 6s-7 10-8 4 9-9 17-3 6 20 12 22"/>
+  </g>
+  <text x="98.800" y="102.500" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.500">FRAGILE</text>
+</svg>

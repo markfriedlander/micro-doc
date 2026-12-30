@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="34" cy="32" r="10"/>
+    <circle cx="34" cy="32" r="1.5"/>
+    <path d="M24 32l-8 72M44 32l8 72M20 70h28M34 22v-6"/>
+    <path d="M10 104h96M58 104V90l8-7 8 7v14M74 104V90l8-7 8 7v14M90 104V90l8-7 8 7"/>
+    <path d="M63 104v-7h5v7M79 104v-7h5v7M95 104v-7h5v7" stroke-width="1"/>
+    <path d="M114 30l58 6-8 84-58-6z"/>
+    <path d="M122 46l40 4M121 56l40 4M120 66l26 3M119 76l40 4M118 86l40 4M117 96l22 2" stroke-width="1"/>
+    <path d="M116 70l34 3" stroke-width="1"/>
+    <path d="M178 64l-30 44-3 6 5-4 30-44z"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PAUL MOREL</text>
+</svg>

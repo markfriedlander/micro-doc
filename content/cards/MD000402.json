@@ -1,0 +1,294 @@
+{
+  "id": "MD000402",
+  "subject": {
+    "title": "David Hume — A Treatise of Human Nature",
+    "canon_ref": "canon.txt:1113 David Hume — A Treatise of Human Nature"
+  },
+  "kind": "idea",
+  "category": "Philosophy",
+  "date": {
+    "display": "1739–40",
+    "kind": "published",
+    "start": 1739,
+    "end": 1740,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A billiard ball strikes another, and the second moves.",
+  "turn": "Hume looked for the cause in it, and found only a habit in us.",
+  "body": "David Hume’s *A Treatise of Human Nature* (1739–40) asks what we really know when we say one thing causes another. His answer: we only ever see one event follow another, again and again. The sense that it must follow, he argues, comes from custom, a habit of the mind.",
+  "story": [
+    {
+      "label": "Dead-born",
+      "text": "Hume began the *Treatise* in France at 23. Books 1 and 2 came out anonymously in January 1739.\n\n“It fell dead-born from the press,” he later wrote, “without reaching such distinction, as even to excite a murmur among the zealots.” The Stanford Encyclopedia calls that an exaggeration: the book did provoke some hostile reaction. But it did far less well than he had hoped."
+    },
+    {
+      "label": "His own reviewer",
+      "text": "In March 1740 an anonymous pamphlet appeared: an *Abstract* of the *Treatise*, meant to promote and explain it. It is now generally agreed that Hume wrote it himself.\n\nIt sets out what its title calls the book’s chief argument, and it rests that argument on one scene: “Here is a billiard-ball lying on the table, and another ball moving towards it with rapidity.”"
+    },
+    {
+      "label": "Nothing farther",
+      "text": "Watch closely, the *Abstract* says. The balls touch. The first moves before the second. Try it again, and the same thing happens every time. Contiguity, priority, constant conjunction: beyond these, “I can find nothing farther.”\n\nA man like Adam, created with full understanding but no experience, could never infer that the second ball would move. Reason sees nothing in the cause that gives away the effect.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000402-b3.svg",
+        "description": "Two billiard balls just touching, motion lines behind the first and ahead of the second, and above the point of contact a small empty dashed circle, where a visible cause might be."
+      }
+    },
+    {
+      "label": "Custom",
+      "text": "Why, then, expect the second ball to move? “We are determined by custom alone to suppose the future conformable to the past,” Hume writes. “’Tis not, therefore, reason, which is the guide of life, but custom.”\n\nEven the idea of necessary connection, he argues, comes from the mind’s habit of passing from cause to effect. Scholars still debate how far he meant to deny real connections in the world."
+    },
+    {
+      "label": "Woken",
+      "text": "Hume later recast the first part of the *Treatise* as his *Enquiry concerning Human Understanding*. In 1783, in his *Prolegomena*, Immanuel Kant wrote that “the remembrance of David Hume” had “first interrupted my dogmatic slumber.”\n\nKant could read Hume only in German translation. Which text woke him is disputed: perhaps the *Enquiry*, perhaps passages of the *Treatise* quoted by one of Hume’s critics."
+    }
+  ],
+  "closing": "When you expect the sun to rise tomorrow, is that reason talking, or habit?",
+  "related": [
+    {
+      "id": "MD000186",
+      "why": "The *Abstract* likens Hume’s first principle, that ideas come from impressions, to Locke’s case that no ideas are innate."
+    },
+    {
+      "id": "MD000062",
+      "why": "The *Abstract* rejects Descartes’ view that thought is the essence of the mind."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "David Hume",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume/",
+      "accessed": "2026-12-19",
+      "supports": "Dead-born and body: begun at 23 in La Flèche; Books 1 and 2 anonymous in 1739, Book 3 and the Abstract in 1740"
+    },
+    {
+      "title": "David Hume",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume/",
+      "accessed": "2026-12-19",
+      "supports": "Dead-born: began writing the Treatise in France at 23"
+    },
+    {
+      "title": "My Own Life (1776)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/mol/",
+      "accessed": "2026-12-19",
+      "supports": "Dead-born: 'It fell dead-born from the press'"
+    },
+    {
+      "title": "David Hume",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume/",
+      "accessed": "2026-12-19",
+      "supports": "Dead-born: an exaggeration; it did provoke hostility but did far less than he hoped"
+    },
+    {
+      "title": "Abstract: Editorial Notes",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/notes",
+      "accessed": "2026-12-19",
+      "supports": "His own reviewer and Dead-born: Abstract published anonymously in March 1740, generally agreed to be by Hume; Books 1 and 2 published January 1739"
+    },
+    {
+      "title": "Abstract: Editorial Notes",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/notes",
+      "accessed": "2026-12-19",
+      "supports": "Dead-born: Books 1 and 2 published in January 1739"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "His own reviewer: the billiard-ball scene"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Nothing farther: the balls touch; the cause comes first"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Nothing farther: the same happens every time; constant conjunction"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Nothing farther: 'I can find nothing farther'"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Nothing farther: Adam, without experience, could not infer the second ball's motion"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Custom: determined by custom alone; custom, not reason, the guide of life"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "His own reviewer: the title names the book's chief argument"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "His own reviewer: the argument rests on the case of two balls"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Nothing farther: reason sees nothing in the cause that yields the effect"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Custom: necessary connection means the habit of passing from cause to usual effect"
+    },
+    {
+      "title": "David Hume",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume/",
+      "accessed": "2026-12-19",
+      "supports": "Woken: Beattie was among the Treatise's critics"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Custom: reason is not the guide of life, but custom"
+    },
+    {
+      "title": "David Hume",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume/",
+      "accessed": "2026-12-19",
+      "supports": "Custom and body: necessary connection traced to an internal feeling of expectation"
+    },
+    {
+      "title": "David Hume",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume/",
+      "accessed": "2026-12-19",
+      "supports": "Custom: scholars debate whether Hume denies objective necessary connection"
+    },
+    {
+      "title": "My Own Life (1776)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/mol/",
+      "accessed": "2026-12-19",
+      "supports": "Woken: Hume recast the first part as the Enquiry concerning Human Understanding"
+    },
+    {
+      "title": "Kant and Hume on Causality",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/",
+      "accessed": "2026-12-19",
+      "supports": "Woken: Kant's 'dogmatic slumber', in the Prolegomena (1783)"
+    },
+    {
+      "title": "Kant and Hume on Causality",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/",
+      "accessed": "2026-12-19",
+      "supports": "Woken: the Prolegomena dates from 1783"
+    },
+    {
+      "title": "Kant and Hume on Causality",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/",
+      "accessed": "2026-12-19",
+      "supports": "Woken: Kant read Hume only in German translation; which reading he meant is disputed"
+    },
+    {
+      "title": "Kant and Hume on Causality",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/",
+      "accessed": "2026-12-19",
+      "supports": "Woken: the second alternative, the Treatise quoted by Beattie"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Related: Hume's first proposition likened to Locke's case against innate ideas"
+    },
+    {
+      "title": "An Abstract of a Book lately Published; entituled, A Treatise of Human Nature (1740)",
+      "publisher": "Hume Texts Online",
+      "url": "https://davidhume.org/texts/a/",
+      "accessed": "2026-12-19",
+      "supports": "Related: the Abstract finds the Cartesian view of the mind unintelligible"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Abstract (1740): Hume’s own short version, billiard balls and all (Hume Texts Online)",
+      "url": "https://davidhume.org/texts/a/"
+    },
+    {
+      "kind": "read",
+      "title": "David Hume (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/hume/"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000402.jpg",
+    "render": "original",
+    "description": "Allan Ramsay’s 1754 portrait of David Hume: a broad, calm face under a soft red cap, a brown coat over an embroidered waistcoat, in a painted oval.",
+    "creator": "Allan Ramsay",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Painting_of_David_Hume.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Painting_of_David_Hume.jpg",
+    "license": "Public domain",
+    "credit": "Allan Ramsay, David Hume, 1754. National Galleries of Scotland, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 1920 × 2353 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "6e67066a289f74779152b39a9af64d18666f4738497bbe02b25b1fef9216141d",
+    "width": 1632,
+    "height": 2000,
+    "bytes": 545444
+  },
+  "drawing": {
+    "file": "MD000402-drawing.svg",
+    "description": "Two billiard balls on a line, the first rolling toward the second, with a small dashed loop above them standing for the mind’s expectation."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

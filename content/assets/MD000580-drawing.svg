@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="38" r="12"/><path d="M81 106V76c0-25 38-25 38 0v30"/><path d="M89 106V82M111 106V82"/>
+    <path d="M95 72h10l-1.500 12c-1 4-6 4-7 0zM95 72c-3-1-4-3-3.500-6M105 72c3-1 4-3 3.500-6M95 74l-5 1.500 1 2.500 4.500-1M105 74l5 1.500-1 2.500-4.500-1" stroke-width="1.200"/><path d="M98 76v.01M102 76v.01"/>
+    <path d="M40 81h18v4H40zM58 80.500h6l9 2.500-9 2.500h-6z"/><path d="M160 81h-18v4h18zM142 80.500h-6l-9 2.500 9 2.500h6z"/>
+    <g fill="currentColor" stroke="none"><circle cx="66" cy="73" r="1.6"/><circle cx="60" cy="70" r="1.6"/><circle cx="71" cy="69" r="1.6"/><circle cx="65" cy="65" r="1.6"/><circle cx="134" cy="73" r="1.6"/><circle cx="140" cy="70" r="1.6"/><circle cx="129" cy="69" r="1.6"/><circle cx="135" cy="65" r="1.6"/></g>
+  </g>
+  <text x="101" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE TEST</text>
+</svg>

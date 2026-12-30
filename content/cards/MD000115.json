@@ -1,0 +1,260 @@
+{
+  "id": "MD000115",
+  "subject": {
+    "title": "All Along the Watchtower — The Jimi Hendrix Experience",
+    "canon_ref": "canon.txt:710"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1968",
+    "kind": "released",
+    "start": 1968,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The cover the writer adopted",
+  "turn": "Why would Bob Dylan play his own song someone else’s way?",
+  "body": "Bob Dylan released *All Along the Watchtower* in 1967 as a sparse acoustic song. A month later Jimi Hendrix was taping a storm of a version, his highest-charting US single. Then influence ran backward: Dylan began playing it Hendrix’s way, and has performed it over 2,300 times.",
+  "story": [
+    {
+      "label": "The session",
+      "text": "January 21, 1968, Olympic Studios, London, as engineer Eddie Kramer tells it. Hendrix strums acoustic guitar. Dave Mason of Traffic struggles with the twelve-string part. Brian Jones of the Rolling Stones staggers in, drunk, and clangs at the piano for two takes.\n\nAt some point Hendrix says he’ll play the bass; bassist Noel Redding leaves for the pub. About 27 takes. (Mason remembered 10 or 11 for the intro.)"
+    },
+    {
+      "label": "A tribute",
+      "text": "Dylan didn’t play the song in concert until January 3, 1974. Hendrix had been dead for three years. “Ever since he died I’ve been doing it that way,” Dylan said in the booklet to *Biograph*, his 1985 box set. Singing it always felt like a tribute.\n\nIn 1995 John Dolen of Florida’s *Sun-Sentinel* asked how he’d felt when he first heard Hendrix’s version. “It overwhelmed me, really.”"
+    }
+  ],
+  "closing": "Which one is the cover now?",
+  "related": [
+    {
+      "id": "MD000306",
+      "why": "Another outsider’s sound that Dylan kept"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Inside the session, with the engineer (Sound on Sound)",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
+    },
+    {
+      "kind": "read",
+      "title": "Dylan’s late-night call to the Sun-Sentinel, 1995",
+      "url": "https://expectingrain.com/dok/int/lauderdale.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Classic Tracks: Jimi Hendrix Experience ‘All Along The Watchtower’",
+      "publisher": "Sound on Sound",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower",
+      "accessed": "2026-12-27",
+      "supports": "The session: the acoustic guitars"
+    },
+    {
+      "title": "Classic Tracks: Jimi Hendrix Experience ‘All Along The Watchtower’",
+      "publisher": "Sound on Sound",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower",
+      "accessed": "2026-12-27",
+      "supports": "The session: Mason struggles; Brian Jones arrives"
+    },
+    {
+      "title": "Classic Tracks: Jimi Hendrix Experience ‘All Along The Watchtower’",
+      "publisher": "Sound on Sound",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower",
+      "accessed": "2026-12-27",
+      "supports": "The session: the piano"
+    },
+    {
+      "title": "Classic Tracks: Jimi Hendrix Experience ‘All Along The Watchtower’",
+      "publisher": "Sound on Sound",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower",
+      "accessed": "2026-12-27",
+      "supports": "The session: two takes"
+    },
+    {
+      "title": "Classic Tracks: Jimi Hendrix Experience ‘All Along The Watchtower’",
+      "publisher": "Sound on Sound",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower",
+      "accessed": "2026-12-27",
+      "supports": "The session: about 27 takes"
+    },
+    {
+      "title": "Dave Mason recalls recording “All Along the Watchtower” with Jimi Hendrix",
+      "publisher": "Guitar Player",
+      "url": "https://guitarplayer.com/players/dave-mason-on-jimi-hendrix-all-along-the-watchtower",
+      "accessed": "2026-12-27",
+      "supports": "The session: Mason’s own count"
+    },
+    {
+      "title": "Classic Tracks: Jimi Hendrix Experience ‘All Along The Watchtower’",
+      "publisher": "Sound on Sound",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower",
+      "accessed": "2026-12-27",
+      "supports": "The session: Hendrix on bass; Redding goes to the pub"
+    },
+    {
+      "title": "Classic Tracks: Jimi Hendrix Experience ‘All Along The Watchtower’",
+      "publisher": "Sound on Sound",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower",
+      "accessed": "2026-12-27",
+      "supports": "Headline; cover: Dylan took up the arrangement"
+    },
+    {
+      "title": "How Jimi Hendrix turned Bob Dylan’s All Along The Watchtower into one of rock’s greatest songs",
+      "publisher": "Louder",
+      "url": "https://www.loudersound.com/features/jimi-hendrix-all-along-the-watchtower-story-behind-the-song",
+      "accessed": "2026-12-27",
+      "supports": "The session: Brian Jones was drunk"
+    },
+    {
+      "title": "How Jimi Hendrix turned Bob Dylan’s All Along The Watchtower into one of rock’s greatest songs",
+      "publisher": "Louder",
+      "url": "https://www.loudersound.com/features/jimi-hendrix-all-along-the-watchtower-story-behind-the-song",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a month after Dylan’s release; Olympic Studios, London"
+    },
+    {
+      "title": "The Day Jimi Hendrix Claimed ‘All Along the Watchtower’",
+      "publisher": "Ultimate Classic Rock",
+      "url": "https://ultimateclassicrock.com/45-years-ago-jimi-hendrix-records-all-along-the-watchtower/",
+      "accessed": "2026-12-27",
+      "supports": "The session: the date"
+    },
+    {
+      "title": "The Long, Enduring History of ‘All Along the Watchtower’",
+      "publisher": "Ultimate Classic Rock",
+      "url": "https://ultimateclassicrock.com/all-along-the-watchtower-song-history/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: released in 1967"
+    },
+    {
+      "title": "The Long, Enduring History of ‘All Along the Watchtower’",
+      "publisher": "Ultimate Classic Rock",
+      "url": "https://ultimateclassicrock.com/all-along-the-watchtower-song-history/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Hendrix’s highest-charting US single"
+    },
+    {
+      "title": "The Long, Enduring History of ‘All Along the Watchtower’",
+      "publisher": "Ultimate Classic Rock",
+      "url": "https://ultimateclassicrock.com/all-along-the-watchtower-song-history/",
+      "accessed": "2026-12-27",
+      "supports": "Turn; A tribute: Dylan in the Biograph booklet"
+    },
+    {
+      "title": "How Jimi Hendrix’s Cover of “All Along the Watchtower” Overwhelmed Bob Dylan",
+      "publisher": "American Songwriter",
+      "url": "https://americansongwriter.com/how-jimi-hendrixs-cover-of-all-along-the-watchtower-overwhelmed-bob-dylan/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a sparse original"
+    },
+    {
+      "title": "How Jimi Hendrix’s Cover of “All Along the Watchtower” Overwhelmed Bob Dylan",
+      "publisher": "American Songwriter",
+      "url": "https://americansongwriter.com/how-jimi-hendrixs-cover-of-all-along-the-watchtower-overwhelmed-bob-dylan/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Dylan’s song was acoustic"
+    },
+    {
+      "title": "How Jimi Hendrix’s Cover of “All Along the Watchtower” Overwhelmed Bob Dylan",
+      "publisher": "American Songwriter",
+      "url": "https://americansongwriter.com/how-jimi-hendrixs-cover-of-all-along-the-watchtower-overwhelmed-bob-dylan/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a storm of a version, which Dylan’s live take follows"
+    },
+    {
+      "title": "All Along the Watchtower",
+      "publisher": "The Official Bob Dylan Site",
+      "url": "https://www.bobdylan.com/songs/all-along-watchtower/",
+      "accessed": "2026-12-27",
+      "supports": "A tribute: first played in concert"
+    },
+    {
+      "title": "All Along the Watchtower",
+      "publisher": "The Official Bob Dylan Site",
+      "url": "https://www.bobdylan.com/songs/all-along-watchtower/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: over 2,300 performances"
+    },
+    {
+      "title": "Biograph (1985)",
+      "publisher": "The Official Bob Dylan Site",
+      "url": "https://www.bobdylan.com/albums/biograph/",
+      "accessed": "2026-12-27",
+      "supports": "A tribute: Biograph, 1985"
+    },
+    {
+      "title": "Biography",
+      "publisher": "The Official Jimi Hendrix Site",
+      "url": "https://www.jimihendrix.com/biography/",
+      "accessed": "2026-12-27",
+      "supports": "A tribute: Hendrix died in September 1970"
+    },
+    {
+      "title": "Ft. Lauderdale Sun-Sentinel Interview with Bob Dylan 9/28/95",
+      "publisher": "Sun-Sentinel, John Dolen (transcript, Expecting Rain)",
+      "url": "https://expectingrain.com/dok/int/lauderdale.html",
+      "accessed": "2026-12-27",
+      "supports": "A tribute: the 1995 interview, by John Dolen"
+    },
+    {
+      "title": "Ft. Lauderdale Sun-Sentinel Interview with Bob Dylan 9/28/95",
+      "publisher": "Sun-Sentinel, John Dolen (transcript, Expecting Rain)",
+      "url": "https://expectingrain.com/dok/int/lauderdale.html",
+      "accessed": "2026-12-27",
+      "supports": "A tribute: the question"
+    },
+    {
+      "title": "Ft. Lauderdale Sun-Sentinel Interview with Bob Dylan 9/28/95",
+      "publisher": "Sun-Sentinel, John Dolen (transcript, Expecting Rain)",
+      "url": "https://expectingrain.com/dok/int/lauderdale.html",
+      "accessed": "2026-12-27",
+      "supports": "A tribute: Dylan’s answer"
+    }
+  ],
+  "experience": [
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/all-along-the-watchtower/357652252?i=357653191&uo=4",
+      "label": "Listen: Hendrix, on Electric Ladyland"
+    },
+    {
+      "type": "apple_music",
+      "url": "https://music.apple.com/us/album/all-along-the-watchtower/181457097?i=181457445&uo=4",
+      "label": "Listen: Dylan’s original, on John Wesley Harding"
+    }
+  ],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://music.apple.com/us/album/all-along-the-watchtower/357652252?i=357653191",
+    "description": "Album artwork for Electric Ladyland (1968), the Jimi Hendrix Experience album that includes All Along the Watchtower",
+    "creator": "Electric Ladyland album artwork as published by Apple Music (artwork credit not stated on the page)",
+    "credit": "Electric Ladyland album artwork, via Apple Music",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000115-drawing.svg",
+    "description": "A crenellated watchtower on a plain under two lightning strokes and wind lines"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

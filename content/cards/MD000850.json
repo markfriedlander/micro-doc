@@ -1,0 +1,278 @@
+{
+  "id": "MD000850",
+  "subject": {
+    "title": "China",
+    "canon_ref": "canon.txt:1336"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "One line splits China. Nearly everyone lives on one side.",
+  "turn": "A geographer saw the split in 1935. Why has it barely changed?",
+  "body": "In 1935 the geographer Hu Huanyong described a straight line across China, from the northeast to the southwest. By his figures, 96 percent of the people lived southeast of it. An estimate from the 2020 census still puts about 93.5 percent there, on well under half of the land.",
+  "story": [
+    {
+      "label": "By hand",
+      "text": "China in the early 1930s has no real census. Hu Huanyong spends months, with some students’ help, searching gazettes and magazines for each county’s population. Then he marks the people on a map by hand, in dots, each standing for thousands.\n\nWhen the dots are down, the crowding doesn’t simply thin out toward the northwest. In one band it drops, says his student Ding Jinhong, like a waterfall."
+    },
+    {
+      "label": "Only a sentence",
+      "text": "In his paper Hu proposed a straight line from Aihui, in the far northeast, to Tengchong in the southwest. Southeast of it he counted 36 percent of the land and 96 percent of the people.\n\nHe didn’t draw it on his map. The line was only words. His China still included Mongolia, whose independence it recognized in 1946, so the shares of land have changed since."
+    },
+    {
+      "label": "The lost decade",
+      "text": "In the Cultural Revolution Hu was locked up. The books and papers he’d gathered over decades were lost. Released in 1978, he didn’t complain, Ding recalled; he asked at once about his interrupted population institute. The lost years, Hu wrote, could never be made good.\n\nIn 1989, with a new census to work from, he and Wu Li finally mapped the line. The split had held."
+    },
+    {
+      "label": "The other side",
+      "text": "The northwest isn’t empty: about 92 million people in 2020 and, as of 2010, nearly all China’s Uyghurs and Tibetans. Geographers say nature keeps the split: a warm, wet southeast, a mostly cold, dry northwest. Ding adds food and jobs.\n\nIn 2014 Premier Li Keqiang asked how to break the pattern, so people farther west could share modern life at home. Some fear newcomers will outnumber locals, writes Frank Jacobs."
+    }
+  ],
+  "closing": "Which side of the line does your picture of China come from?",
+  "related": [
+    {
+      "id": "MD000126",
+      "why": "The other line people picture across China, which turns out to be many walls."
+    },
+    {
+      "id": "MD000268",
+      "why": "Another map that made a pattern plain, and then met the people who lived in it."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Hu Line, on Strange Maps (Big Think; it says Hu drew the line in 1935, but he didn’t)",
+      "url": "https://bigthink.com/strange-maps/hu-line"
+    },
+    {
+      "kind": "read",
+      "title": "Answering the Premier’s question (Journal of Geographical Sciences, abstract)",
+      "url": "https://link.springer.com/article/10.1007/s11442-016-1346-4"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "image": {
+    "status": "obtained",
+    "file": "MD000850.jpg",
+    "render": "original",
+    "description": "China and its neighbours at night, from satellite data of 2012: a dense web of city lights across the east, and wide darkness with scattered lights to the west and north. Parts of India, Taiwan and other countries are also in view.",
+    "creator": "NASA Earth Observatory",
+    "source_page": "https://commons.wikimedia.org/wiki/File:China_at_night_by_VIIRS.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/China_at_night_by_VIIRS.jpg",
+    "license": "Public domain",
+    "credit": "NASA Earth Observatory",
+    "accessed": "2026-12-29",
+    "modifications": "None: the file as published on Commons, 1610 × 1158.",
+    "restrictions": null,
+    "sha256": "7ace667168f4b43f6b42c2785301102fd4b10e76f83c6f199ce24baff688e00f",
+    "width": 1610,
+    "height": 1158,
+    "bytes": 1596632
+  },
+  "drawing": {
+    "file": "MD000850-drawing.svg",
+    "description": "Schematic, not a map: a straight diagonal line with 150 dots crowded on its lower right side and nine scattered on its upper left. Labelled ONE STRAIGHT LINE."
+  },
+  "sources": [
+    {
+      "title": "The distribution of Chinese minority populations and its change based on the study of the Hu Huanyong line",
+      "publisher": "International Journal of Anthropology and Ethnology (Springer)",
+      "url": "https://link.springer.com/article/10.1186/s41257-017-0004-9",
+      "accessed": "2026-12-29",
+      "supports": "Body: the southeast is well under half the land"
+    },
+    {
+      "title": "China’s most important border is imaginary: the Hu Line",
+      "publisher": "Big Think (Frank Jacobs)",
+      "url": "https://bigthink.com/strange-maps/hu-line",
+      "accessed": "2026-12-29",
+      "supports": "Headline: nearly everyone lives on one side; the line as an idea about China"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "Body and Only a sentence: Hu’s 1935 wording, the line and the shares"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "Body and Only a sentence: 96 percent"
+    },
+    {
+      "title": "基于“七普”的“胡焕庸线”两侧人口集疏新态势及影响因素 (Population on both sides of the Hu Line in the seventh census)",
+      "publisher": "Acta Geographica Sinica",
+      "url": "https://www.geog.com.cn/article/2022/0375-5444/0375-5444-77-12-3023.shtml",
+      "accessed": "2026-12-29",
+      "supports": "Body: 93.5 percent in the 2020 census"
+    },
+    {
+      "title": "基于“七普”的“胡焕庸线”两侧人口集疏新态势及影响因素 (Population on both sides of the Hu Line in the seventh census)",
+      "publisher": "Acta Geographica Sinica",
+      "url": "https://www.geog.com.cn/article/2022/0375-5444/0375-5444-77-12-3023.shtml",
+      "accessed": "2026-12-29",
+      "supports": "Body: an estimate, because the line cuts across the districts people are counted in"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "By hand: no census"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "By hand: months of searching gazettes and magazines with students"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "By hand: dots placed by hand, each for thousands of people"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "By hand: Ding Jinhong on the sudden drop, like a waterfall"
+    },
+    {
+      "title": "基于“七普”的“胡焕庸线”两侧人口集疏新态势及影响因素 (Population on both sides of the Hu Line in the seventh census)",
+      "publisher": "Acta Geographica Sinica",
+      "url": "https://www.geog.com.cn/article/2022/0375-5444/0375-5444-77-12-3023.shtml",
+      "accessed": "2026-12-29",
+      "supports": "Only a sentence: the line was in the 1935 text, not on the map"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "Only a sentence: a second account that the line was not drawn on the map (Big Think, cited here for other points, says it was)"
+    },
+    {
+      "title": "China’s most important border is imaginary: the Hu Line",
+      "publisher": "Big Think (Frank Jacobs)",
+      "url": "https://bigthink.com/strange-maps/hu-line",
+      "accessed": "2026-12-29",
+      "supports": "Only a sentence: Mongolia"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "The lost decade: locked up in the Cultural Revolution"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "The lost decade: out in 1978, no complaint, straight back to the institute"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "The lost decade: his collection gone, the years beyond compensation"
+    },
+    {
+      "title": "基于“七普”的“胡焕庸线”两侧人口集疏新态势及影响因素 (Population on both sides of the Hu Line in the seventh census)",
+      "publisher": "Acta Geographica Sinica",
+      "url": "https://www.geog.com.cn/article/2022/0375-5444/0375-5444-77-12-3023.shtml",
+      "accessed": "2026-12-29",
+      "supports": "The lost decade: the line first drawn on a map in 1989"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "The lost decade: the 1980s census data showed the line steady"
+    },
+    {
+      "title": "基于“七普”的“胡焕庸线”两侧人口集疏新态势及影响因素 (Population on both sides of the Hu Line in the seventh census)",
+      "publisher": "Acta Geographica Sinica",
+      "url": "https://www.geog.com.cn/article/2022/0375-5444/0375-5444-77-12-3023.shtml",
+      "accessed": "2026-12-29",
+      "supports": "The other side: 92 million people in 2020"
+    },
+    {
+      "title": "The distribution of Chinese minority populations and its change based on the study of the Hu Huanyong line",
+      "publisher": "International Journal of Anthropology and Ethnology (Springer)",
+      "url": "https://link.springer.com/article/10.1186/s41257-017-0004-9",
+      "accessed": "2026-12-29",
+      "supports": "The other side: nearly all Uyghurs and Tibetans (2010 census)"
+    },
+    {
+      "title": "The distribution of Chinese minority populations and its change based on the study of the Hu Huanyong line",
+      "publisher": "International Journal of Anthropology and Ethnology (Springer)",
+      "url": "https://link.springer.com/article/10.1186/s41257-017-0004-9",
+      "accessed": "2026-12-29",
+      "supports": "The other side: food and employment, from Ding Jinhong’s study"
+    },
+    {
+      "title": "The distribution of Chinese minority populations and its change based on the study of the Hu Huanyong line",
+      "publisher": "International Journal of Anthropology and Ethnology (Springer)",
+      "url": "https://link.springer.com/article/10.1186/s41257-017-0004-9",
+      "accessed": "2026-12-29",
+      "supports": "The other side: warm and wet, cold and dry"
+    },
+    {
+      "title": "Population distribution and urbanization on both sides of the Hu Huanyong Line: Answering the Premier’s question",
+      "publisher": "Journal of Geographical Sciences (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s11442-016-1346-4",
+      "accessed": "2026-12-29",
+      "supports": "The other side: geographers on climate and physical geography"
+    },
+    {
+      "title": "他画了一根线，开创了一门学科：“胡焕庸线”80周年 (He drew one line and founded a discipline: 80 years of the Hu Huanyong Line)",
+      "publisher": "Wenhui Scholar, via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1294954",
+      "accessed": "2026-12-29",
+      "supports": "The other side: Li Keqiang’s question"
+    },
+    {
+      "title": "Population distribution and urbanization on both sides of the Hu Huanyong Line: Answering the Premier’s question",
+      "publisher": "Journal of Geographical Sciences (Springer)",
+      "url": "https://link.springer.com/article/10.1007/s11442-016-1346-4",
+      "accessed": "2026-12-29",
+      "supports": "The other side: the question was asked in 2014"
+    },
+    {
+      "title": "China’s most important border is imaginary: the Hu Line",
+      "publisher": "Big Think (Frank Jacobs)",
+      "url": "https://bigthink.com/strange-maps/hu-line",
+      "accessed": "2026-12-29",
+      "supports": "The other side: the fear of being outnumbered"
+    }
+  ],
+  "experience": [],
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 114h180"/>
+    <path d="M92 104h-10v-17q1 -6 8 -7l24 -4l14 -20q2 -3 6 -3h34q5 0 7 4l9 20v27h-5"/>
+    <path d="M116 104h46"/>
+    <circle cx="104" cy="104" r="10"/><circle cx="104" cy="104" r="3.500" stroke-width="1"/>
+    <circle cx="173" cy="104" r="10"/><circle cx="173" cy="104" r="3.500" stroke-width="1"/>
+    <path d="M121 76l11 -16h16v16zM154 76v-16h13l7 16z" stroke-width="1.2"/>
+    <path d="M144 53v-7h16v7" stroke-width="1.2"/>
+    <path d="M82 90h6M151 82v18" stroke-width="1"/>
+    <circle cx="57" cy="42" r="7"/>
+    <path d="M56 49q-6 12 -4 30M58 54l17 9l15 14M55 55l-13 12l4 12" />
+    <path d="M52 79l11 16l-3 19h7M52 79l-7 18l-7 17h7"/>
+    <path d="M86 70l-2 -6M92 70l1 -7M97 73l5 -5" stroke-width="1"/>
+    <path d="M18 122h18M50 122h18M82 122h18M114 122h18M146 122h18" stroke-width="2.200"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NO DIALOGUE WRITTEN</text>
+</svg>

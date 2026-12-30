@@ -1,0 +1,242 @@
+{
+  "id": "MD000233",
+  "subject": {
+    "title": "Compass (China)",
+    "canon_ref": "canon.txt:1208"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": null,
+  "format": 2,
+  "headline": "A needle a little off south",
+  "turn": "Textbooks show an older compass, a spoon. Nobody has ever found one.",
+  "body": "In 11th-century China, Shen Kuo described a needle whose point had been rubbed with lodestone. Hung on a thread of silk, it settled toward the south, but he noticed it leaned a little east of that direction. The needle and the meridian could disagree.",
+  "story": [
+    {
+      "label": "The spoon",
+      "text": "A first-century book, the *Lunheng*, mentions a “south-directing spoon”: thrown on the ground, it comes to rest pointing south. In 1928 Zhang Yinlin read that as a magnet. Others disagree; the historian Sun Ji saw a south-pointing chariot.\n\nIn the 1940s Wang Zhenduo turned the magnetic reading into an object, a spoon on a bronze plate. It went into Chinese textbooks and onto a stamp. No ancient one is known.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000233-b1.svg",
+        "description": "A round-bottomed spoon rests on a square plate marked with a circle, its handle rising to one side. Label: 1940s RECONSTRUCTION."
+      }
+    },
+    {
+      "label": "The gift",
+      "text": "In 1952, as Sun Ji told it, the scientist Qian Linzhao was asked for a spoon to take to the Soviet Union as a gift. He found the best lodestone, a natural magnet, and a jade carver shaped it beautifully.\n\nIt would not point south. The stone’s pull was too weak to beat the friction. Qian had to magnetize it with an electromagnet."
+    },
+    {
+      "label": "The lean",
+      "text": "In a 2019 paper, Huang Xing of the Chinese Academy of Sciences reported cutting spoons from strongly magnetic lodestone. They did point south. To him, that makes an ancient spoon possible, though none has been found.\n\nBut a carver, he notes, lines a lodestone pointer up with a south already known. It can’t reveal the gap. For Huang, noticing that small lean is the sign of a magnetized needle."
+    }
+  ],
+  "closing": "Why might a small misfit be better evidence than a perfect fit?",
+  "related": [
+    {
+      "id": "MD000067",
+      "why": "Finding the way: a magnetised needle, or winds, currents and stars"
+    },
+    {
+      "id": "MD000455",
+      "why": "Another early Chinese invention whose first written traces scholars weigh line by line"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Can a lodestone spoon point south? Huang Xing’s experiments (PDF)",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Shen Kuo’s life and many curiosities (Dictionary of Scientific Biography, PDF)",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Shen_Kua.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Taking the World’s Measure: Chinese Maps between Observation and Text",
+      "publisher": "University of Chicago Press",
+      "url": "https://press.uchicago.edu/books/HOC/HOC_V2_B2/HOC_VOLUME2_Book2_chapter5.pdf",
+      "supports": "Body, headline: Shen describes magnetizing a needle and its inclination east of due south.",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Taking the World’s Measure: Chinese Maps between Observation and Text",
+      "publisher": "University of Chicago Press",
+      "url": "https://press.uchicago.edu/books/HOC/HOC_V2_B2/HOC_VOLUME2_Book2_chapter5.pdf",
+      "supports": "Body: hung on a thread of silk, it settles toward the south",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Shen Kua",
+      "publisher": "MacTutor History of Mathematics Archive, University of St Andrews (Dictionary of Scientific Biography)",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Shen_Kua.pdf",
+      "supports": "Body: 11th century; Shen lived 1031–1095, and the book was written in his retirement",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Shen Kua",
+      "publisher": "MacTutor History of Mathematics Archive, University of St Andrews (Dictionary of Scientific Biography)",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Shen_Kua.pdf",
+      "supports": "Body: the needle and the meridian could disagree",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The spoon: the first-century text",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "The South Pointing Spoon",
+      "publisher": "Hakai Magazine",
+      "url": "https://hakaimagazine.com/?p=29817",
+      "supports": "The spoon: which book, and when",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The spoon: Zhang Yinlin’s reading, 1928",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The spoon: the texts do not settle it",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The spoon: other readings, Sun Ji’s among them",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "The South Pointing Spoon",
+      "publisher": "Hakai Magazine",
+      "url": "https://hakaimagazine.com/?p=29817",
+      "supports": "The gift: lodestone is a natural magnet",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The spoon: Wang Zhenduo’s reconstruction, on a bronze plate",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "扬之水：以“常识”打底的专深之研究 (Yang Zhishui on the historian Sun Ji, quoting his lecture on the sinan; in Chinese)",
+      "publisher": "Aisixiang (爱思想)",
+      "url": "https://www.aisixiang.com/data/85747.html",
+      "supports": "The spoon: a magnetic spoon on a bronze plate",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "扬之水：以“常识”打底的专深之研究 (Yang Zhishui on the historian Sun Ji, quoting his lecture on the sinan; in Chinese)",
+      "publisher": "Aisixiang (爱思想)",
+      "url": "https://www.aisixiang.com/data/85747.html",
+      "supports": "The turn; The spoon: into textbooks and onto a stamp",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The turn; The spoon; The lean: none has been found",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "扬之水：以“常识”打底的专深之研究 (Yang Zhishui on the historian Sun Ji, quoting his lecture on the sinan; in Chinese)",
+      "publisher": "Aisixiang (爱思想)",
+      "url": "https://www.aisixiang.com/data/85747.html",
+      "supports": "The gift: 1952, Qian Linzhao, asked for a spoon as a gift for a visit to the Soviet Union",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "扬之水：以“常识”打底的专深之研究 (Yang Zhishui on the historian Sun Ji, quoting his lecture on the sinan; in Chinese)",
+      "publisher": "Aisixiang (爱思想)",
+      "url": "https://www.aisixiang.com/data/85747.html",
+      "supports": "The gift: too weak to overcome friction; magnetized with an electromagnet",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "扬之水：以“常识”打底的专深之研究 (Yang Zhishui on the historian Sun Ji, quoting his lecture on the sinan; in Chinese)",
+      "publisher": "Aisixiang (爱思想)",
+      "url": "https://www.aisixiang.com/data/85747.html",
+      "supports": "The gift: this is Sun Ji’s account, from a lecture",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The lean: Huang’s own spoons pointed south",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The lean: stronger lodestone, at another mine",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The lean: Huang’s view that an ancient spoon was possible",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The lean: a lodestone pointer is lined up with a south found by other means",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The lean; closing: the lean marks the magnetized compass",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Experimental Research on the South-Pointing Loadstone Spoon (Sinan), by Huang Xing",
+      "publisher": "Chinese Annals of History of Science and Technology 3 (1), 2019",
+      "url": "https://files.sciengine.com/pdfs/2096-4226/B25B6A42F7CC41259AF1ABA9C0F8228D.pdf",
+      "supports": "The lean; closing: the lean marks the magnetized compass (rest of the sentence, on the next page)",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-7501",
+    "description": "Face of a Chinese geomantic compass, showing the central dry needle and its concentric rings.",
+    "creator": "Huang Rui Ji (a maker’s name, or one shared by several makers), 19th century; National Maritime Museum (collection image)",
+    "credit": "National Maritime Museum, Greenwich, London, Admiralty Compass Observatory",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000233-drawing.svg",
+    "description": "A compass needle sits at a small angle from a dashed meridian."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 5
+}

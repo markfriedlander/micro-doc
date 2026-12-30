@@ -1,0 +1,330 @@
+{
+  "id": "MD000740",
+  "subject": {
+    "title": "Dmitri Mendeleev – Periodic Table",
+    "canon_ref": "canon.txt:197"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1869",
+    "kind": "published",
+    "start": 1869,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Mendeleev left spaces for elements nobody had seen.",
+  "turn": "The man who found one measured it wrong. The table had it right.",
+  "body": "In 1869 Dmitri Mendeleev set out the known elements by atomic weight and found that their properties repeat. Where the pattern called for something unknown, he left a space, and later described what would fill it. By 1886 three had turned up: gallium, scandium and germanium.",
+  "story": [
+    {
+      "label": "The gaps",
+      "text": "St Petersburg. Mendeleev is writing a textbook, and needs an order for more than sixty elements. He lines them up by atomic weight, so that similar ones fall together. Here and there he puts a question mark.\n\nLothar Meyer had left a blank in 1864. Mendeleev described what belonged in his. One, below aluminum, would have an atomic weight near 68 and a density of 5.9."
+    },
+    {
+      "label": "The metal",
+      "text": "August 1875. In zinc ore from the Pyrenees, Paul-Émile Lecoq de Boisbaudran detects a new element, gallium. He hasn’t heard of Mendeleev’s description.\n\nThe next May he measures its density on a speck of 64 milligrams: 4.7. It seems reasonable. But Mendeleev’s figure is 5.9. So he purifies some more and tries again: 5.9. The first piece, he thinks, may have held air or water."
+    },
+    {
+      "label": "Cannot be 128",
+      "text": "The same confidence could mislead. By weight, tellurium, 128, should follow iodine, 127. By behavior it belongs with sulfur, one family earlier, so Mendeleev put it before iodine. Then its weight, he wrote, “cannot be 128.”\n\nIn 1889 his lecture, read out for him to chemists in London, said a later measurement had settled it: near 125. It hadn’t. The figure today is 127.6."
+    },
+    {
+      "label": "The real order",
+      "text": "In 1913 Henry Moseley’s work with X-rays gave the elements’ numbers a meaning. What sets the order isn’t weight. It’s the charge in the atom’s nucleus: its count of protons.\n\nTellurium has 52, iodine 53. Mendeleev had put them in the right places. He had the wrong idea of why."
+    }
+  ],
+  "closing": "When a fact doesn’t fit your table, which one do you check first?",
+  "related": [
+    {
+      "id": "MD000153",
+      "why": "Where the weights began: Dalton gives each element’s atoms a mass of their own."
+    },
+    {
+      "id": "MD000565",
+      "why": "An earlier list of the elements, and a discoverer who never accepted what he had found."
+    },
+    {
+      "id": "MD000549",
+      "why": "Another great act of sorting: Linnaeus and the two-word name."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The 1869 table, with notes on what he got right and wrong (Le Moyne College)",
+      "url": "https://web.lemoyne.edu/~giunta/ea/mendeleevann.html"
+    },
+    {
+      "kind": "read",
+      "title": "Lecoq tells how he found gallium (ChemTeam)",
+      "url": "https://www.chemteam.info/Chem-History/Disc-of-Gallium.html"
+    },
+    {
+      "kind": "read",
+      "title": "Meyer and Mendeleev, the rivals (Science History Institute)",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/julius-lothar-meyer-and-dmitri-ivanovich-mendeleev/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Julius Lothar Meyer and Dmitri Ivanovich Mendeleev",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/julius-lothar-meyer-and-dmitri-ivanovich-mendeleev/",
+      "accessed": "2026-12-28",
+      "supports": "The gaps: textbook; more than 60 elements"
+    },
+    {
+      "title": "Julius Lothar Meyer and Dmitri Ivanovich Mendeleev",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/julius-lothar-meyer-and-dmitri-ivanovich-mendeleev/",
+      "accessed": "2026-12-28",
+      "supports": "The gaps: St Petersburg"
+    },
+    {
+      "title": "Julius Lothar Meyer and Dmitri Ivanovich Mendeleev",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/julius-lothar-meyer-and-dmitri-ivanovich-mendeleev/",
+      "accessed": "2026-12-28",
+      "supports": "The gaps: Meyer’s blank, 1864"
+    },
+    {
+      "title": "On the Relationship of the Properties of the Elements to their Atomic Weights (1869), translated by Carmen Giunta",
+      "publisher": "Le Moyne College, Classic Chemistry",
+      "url": "https://web.lemoyne.edu/~giunta/mendeleev.html",
+      "accessed": "2026-12-28",
+      "supports": "Body, The gaps: ordered by weight, similar elements together"
+    },
+    {
+      "title": "On the Relationship of the Properties of the Elements to their Atomic Weights (1869), translated by Carmen Giunta",
+      "publisher": "Le Moyne College, Classic Chemistry",
+      "url": "https://web.lemoyne.edu/~giunta/mendeleev.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: properties repeat"
+    },
+    {
+      "title": "On the Relationship of the Properties of the Elements to their Atomic Weights (1869), translated by Carmen Giunta",
+      "publisher": "Le Moyne College, Classic Chemistry",
+      "url": "https://web.lemoyne.edu/~giunta/mendeleev.html",
+      "accessed": "2026-12-28",
+      "supports": "Headline, Body: he expected unknown elements"
+    },
+    {
+      "title": "Mendeleev’s 1869 table, translated and annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/~giunta/ea/mendeleevann.html",
+      "accessed": "2026-12-28",
+      "supports": "The gaps: later, detailed descriptions"
+    },
+    {
+      "title": "Gallium",
+      "publisher": "Los Alamos National Laboratory",
+      "url": "https://www.lanl.gov/science-engineering/periodic-table/element/gallium",
+      "accessed": "2026-12-28",
+      "supports": "The gaps: the space below aluminium"
+    },
+    {
+      "title": "Paul-Émile (François) Lecoq de Boisbaudran (1838–1912), the Important French Chemist",
+      "publisher": "Revista CENIC (Redalyc)",
+      "url": "https://www.redalyc.org/journal/1816/181676110008/html/",
+      "accessed": "2026-12-28",
+      "supports": "The gaps, The metal: weight 68, density 5.9"
+    },
+    {
+      "title": "The Periodic Law of the Chemical Elements (Faraday Lecture, 1889), annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/giunta/ea/MENDELann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "Body: gallium, scandium and germanium"
+    },
+    {
+      "title": "Mendeleev’s 1869 table, translated and annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/~giunta/ea/mendeleevann.html",
+      "accessed": "2026-12-28",
+      "supports": "Body: germanium in 1886"
+    },
+    {
+      "title": "About a New Metal, Gallium, by P. E. Lecoq de Boisbaudran (1877), in translation",
+      "publisher": "ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Disc-of-Gallium.html",
+      "accessed": "2026-12-28",
+      "supports": "The metal: August 1875"
+    },
+    {
+      "title": "Paul-Émile (François) Lecoq de Boisbaudran (1838–1912), the Important French Chemist",
+      "publisher": "Revista CENIC (Redalyc)",
+      "url": "https://www.redalyc.org/journal/1816/181676110008/html/",
+      "accessed": "2026-12-28",
+      "supports": "The metal: zinc ore from the Pyrenees"
+    },
+    {
+      "title": "About a New Metal, Gallium, by P. E. Lecoq de Boisbaudran (1877), in translation",
+      "publisher": "ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Disc-of-Gallium.html",
+      "accessed": "2026-12-28",
+      "supports": "The metal: he didn’t know of the prediction"
+    },
+    {
+      "title": "Paul-Émile (François) Lecoq de Boisbaudran (1838–1912), the Important French Chemist",
+      "publisher": "Revista CENIC (Redalyc)",
+      "url": "https://www.redalyc.org/journal/1816/181676110008/html/",
+      "accessed": "2026-12-28",
+      "supports": "Turn, The metal: 4.7 in May 1876, on 64 milligrams"
+    },
+    {
+      "title": "Paul-Émile (François) Lecoq de Boisbaudran (1838–1912), the Important French Chemist",
+      "publisher": "Revista CENIC (Redalyc)",
+      "url": "https://www.redalyc.org/journal/1816/181676110008/html/",
+      "accessed": "2026-12-28",
+      "supports": "The metal: 4.7 seemed reasonable"
+    },
+    {
+      "title": "Paul-Émile (François) Lecoq de Boisbaudran (1838–1912), the Important French Chemist",
+      "publisher": "Revista CENIC (Redalyc)",
+      "url": "https://www.redalyc.org/journal/1816/181676110008/html/",
+      "accessed": "2026-12-28",
+      "supports": "The metal: Mendeleev’s figure, and the new measurement"
+    },
+    {
+      "title": "Paul-Émile (François) Lecoq de Boisbaudran (1838–1912), the Important French Chemist",
+      "publisher": "Revista CENIC (Redalyc)",
+      "url": "https://www.redalyc.org/journal/1816/181676110008/html/",
+      "accessed": "2026-12-28",
+      "supports": "The metal: air or water in the first piece"
+    },
+    {
+      "title": "About a New Metal, Gallium, by P. E. Lecoq de Boisbaudran (1877), in translation",
+      "publisher": "ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Disc-of-Gallium.html",
+      "accessed": "2026-12-28",
+      "supports": "Turn, The metal: the new result, mean 5.935"
+    },
+    {
+      "title": "The Periodic Law of the Chemical Elements (Faraday Lecture, 1889), annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/giunta/ea/MENDELann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "Cannot be 128: his words, as the 1889 lecture gives them"
+    },
+    {
+      "title": "The Periodic Law of the Chemical Elements (Faraday Lecture, 1889), annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/giunta/ea/MENDELann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "Cannot be 128: tellurium’s properties put it before iodine"
+    },
+    {
+      "title": "Mendeleev’s 1869 table, translated and annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/~giunta/ea/mendeleevann.html",
+      "accessed": "2026-12-28",
+      "supports": "Cannot be 128: tellurium belongs with sulfur"
+    },
+    {
+      "title": "The Periodic Law of the Chemical Elements (Faraday Lecture, 1889), annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/giunta/ea/MENDELann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "Cannot be 128: the claim in the 1889 lecture (Brauner’s measurement, 1883)"
+    },
+    {
+      "title": "Mendeleev - the man and his legacy...",
+      "publisher": "Royal Society of Chemistry, Education in Chemistry",
+      "url": "https://edu.rsc.org/feature/mendeleev-the-man-and-his-legacy-/2020190.article",
+      "accessed": "2026-12-28",
+      "supports": "Cannot be 128: the lecture was read for him, in London"
+    },
+    {
+      "title": "The Periodic Law of the Chemical Elements (Faraday Lecture, 1889), annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/giunta/ea/MENDELann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "Cannot be 128: it was wrong"
+    },
+    {
+      "title": "Tellurium",
+      "publisher": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/52/tellurium",
+      "accessed": "2026-12-28",
+      "supports": "Cannot be 128, The real order: tellurium, 52 and 127.60"
+    },
+    {
+      "title": "Iodine",
+      "publisher": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/53/iodine",
+      "accessed": "2026-12-28",
+      "supports": "The real order: iodine, 53"
+    },
+    {
+      "title": "Mendeleev’s 1869 table, translated and annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/~giunta/ea/mendeleevann.html",
+      "accessed": "2026-12-28",
+      "supports": "The real order: Moseley, 1913"
+    },
+    {
+      "title": "The High-Frequency Spectra of the Elements, by H. G. J. Moseley (1913)",
+      "publisher": "Philosophical Magazine, via ChemTeam",
+      "url": "https://www.chemteam.info/Chem-History/Moseley-article.html",
+      "accessed": "2026-12-28",
+      "supports": "The real order: X-rays, and the charge in the nucleus"
+    },
+    {
+      "title": "Mendeleev’s 1869 table, translated and annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/~giunta/ea/mendeleevann.html",
+      "accessed": "2026-12-28",
+      "supports": "The real order: charge in the nucleus"
+    },
+    {
+      "title": "The Periodic Law of the Chemical Elements (Faraday Lecture, 1889), annotated by Carmen Giunta",
+      "publisher": "Le Moyne College, Elements and Atoms",
+      "url": "https://web.lemoyne.edu/giunta/ea/MENDELann.HTML",
+      "accessed": "2026-12-28",
+      "supports": "The real order: right place, incomplete reason"
+    },
+    {
+      "title": "Tellurium",
+      "publisher": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/element/52/tellurium",
+      "accessed": "2026-12-28",
+      "supports": "The real order: a count of protons"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000740.png",
+    "render": "original",
+    "description": "Mendeleev’s table of 1869, a facsimile in Russian: columns of element symbols and atomic weights, with question marks at 45, 68, 70 and 180, and tellurium marked “128?” just above iodine at 127.",
+    "creator": "Dmitri Mendeleev",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_1869_periodic_table.png",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mendeleev%27s_1869_periodic_table.png",
+    "license": "Public domain",
+    "credit": "Dmitri Mendeleev, 1869; facsimile via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "None; original file, 1067 × 1312.",
+    "restrictions": null,
+    "sha256": "a00d6180c4634e63936728f2efe3e35ecb6568a7c2a42ab3137dd76ebd166669",
+    "width": 1067,
+    "height": 1312,
+    "bytes": 91236
+  },
+  "drawing": {
+    "file": "MD000740-drawing.svg",
+    "description": "A grid in which each column holds one shape that grows from row to row, like families of elements repeating as weight rises. One square is empty but for a dashed outline: the pattern says a triangle belongs there. Label: ? = 68. Schematic, not Mendeleev’s own layout."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": null
+}

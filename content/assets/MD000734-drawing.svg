@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 62h176M12 67h176"/>
+    <path d="M20 62q24-34 48 0M76 62q24-34 48 0M132 62q24-34 48 0"/>
+    <path d="M32 62V49M44 62V45M56 62V49M88 62V49M100 62V45M112 62V49M144 62V49M156 62V45M168 62V49" stroke-width="1"/>
+    <path d="M69 67v41M75 67v41M125 67v41M131 67v41"/>
+    <path d="M12 102q7-4 14 0t14 0 14 0M12 112q7-4 14 0t14 0 14 0M146 102q7-4 14 0t14 0 14 0M146 112q7-4 14 0t14 0 14 0M88 118q6-4 12 0t12 0"/>
+    <path d="M88 67c-4 6 4 12 0 20.500"/>
+    <path d="M82 86l6-6h30v18H88l-6-6z"/>
+    <circle cx="88" cy="89" r="1.500"/>
+  </g>
+  <text x="104" y="91.500" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1">KWAI</text>
+</svg>

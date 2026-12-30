@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 104h140"/>
+    <ellipse cx="100" cy="98" rx="46" ry="7"/>
+    <path d="M72 92c-6-3-7-12 1-15 2-9 9-13 15-10 4-7 13-6 14 1 14 2 24 9 26 18 1 5-3 7-8 7H80"/>
+    <circle cx="94" cy="68" r="2" fill="currentColor"/>
+    <path d="M73 80c6 3 14 3 20-1" stroke-width="1.2"/>
+    <path d="M90 93c-1-6 2-9 6-10M112 93c-5-7 2-14 10-10" stroke-width="1.2"/>
+    <path d="M108 74h1M115 79h1M103 80h1" stroke-width="2"/>
+    <path d="M40 98V66M36 54v8c0 5 8 5 8 0v-8M40 54v10"/>
+    <path d="M160 98V54c6 5 7 16 0 24"/>
+    <path d="M82 40a18 18 0 0 1 36 0M70 40h60M100 14v-6M80 20l-4-5M120 20l4-5M72 31l-6-2M128 31l6-2" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">FIRST THING</text>
+</svg>

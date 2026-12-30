@@ -1,0 +1,343 @@
+{
+  "id": "MD000311",
+  "subject": {
+    "title": "Stonehenge — United Kingdom",
+    "canon_ref": "canon.txt:878 Stonehenge — United Kingdom"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "c. 2500 BCE",
+    "kind": "built",
+    "start": -2500,
+    "end": null,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "Stonehenge was built to face the midwinter sunset.",
+  "turn": "Stones came from Wales and Scotland; some pigs may have too.",
+  "body": "Around 2500 BC, Stonehenge’s builders set its great stones on the line of the solstices. Walk in along the Avenue and the midwinter sunset lies ahead. The Altar Stone came from north-east Scotland, and isotopes suggest some pigs eaten at nearby midwinter feasts may have too.",
+  "story": [
+    {
+      "label": "One line",
+      "text": "Stand in the middle of the circle on Midsummer’s Day and the sun rises just left of the Heel Stone, a huge unshaped boulder outside the entrance. A partner stone may once have framed it.\n\nNow turn around. At midwinter the sun sets on the same line, between the uprights of the tallest trilithon: two standing stones capped by a lintel. Half of it has since fallen."
+    },
+    {
+      "label": "A natural hint",
+      "text": "Why build here? Digging across the Avenue, the banked path that leads up to the stones, archaeologists found it follows natural ridges and gullies left by the Ice Age, called periglacial stripes.\n\nThose stripes happen to line up with the solstice. English Heritage suggests Neolithic people may have noticed, and chose the spot because the ground already pointed at the sun."
+    },
+    {
+      "label": "Before the stones",
+      "text": "Stonehenge began without its famous stones. Around 3000 BC its builders dug a circular ditch with banks, and set 56 pits just inside, now called the Aubrey Holes.\n\nBetween about 3000 and 2800 BC, people buried the cremated remains of their dead in the ditch, the bank and those pits. From the start, it was a place for the dead."
+    },
+    {
+      "label": "The stones arrive",
+      "text": "Around 2500 BC the big stones arrived. The sarsens, about 25 tons each on average, most likely came from West Woods on the Marlborough Downs, 20 miles away. The smaller bluestones, 2 to 5 tons each, came from the Preseli Hills in Wales, about 225 kilometres off.\n\nA laser survey found that the most carefully shaped stones are the ones that frame the solstice line."
+    },
+    {
+      "label": "The Altar Stone",
+      "text": "At the centre lies the Altar Stone, a six-tonne sandstone block set across the solstice axis. The midwinter sun would have dropped down over it.\n\nIn 2024 a study in *Nature* matched mineral grains inside it to the rocks of north-east Scotland, at least 750 kilometres away. Hauling it overland past mountains would have been so hard that the authors suggest it came by sea.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000311-b5.svg",
+        "description": "A rough outline of Great Britain with dotted routes converging on Stonehenge: from north-east Scotland (the Altar Stone) and from west Wales (the bluestones). Labelled TO MIDWINTER."
+      }
+    },
+    {
+      "label": "The midwinter feast",
+      "text": "Two miles away, at Durrington Walls, the builders probably lived. More than 38,000 animal bones have been found there, 90 percent of them pig.\n\nMany died at about nine months old. Born in spring, they were killed at midwinter. Isotopes in their teeth suggest some were raised in west Wales, some in northern England, some perhaps in north-east Scotland, then likely herded here. Exact origins are uncertain."
+    },
+    {
+      "label": "Why midwinter",
+      "text": "We have few clues to what people did inside the circle, which was kept clean of everyday rubbish.\n\nEnglish Heritage offers a reading. Midwinter was a dangerous time: food dwindling, ground frozen, the setting sun seeming to stand still. The sun might have seemed to be dying. So people may have gathered to honour it, and to see it turn north again."
+    }
+  ],
+  "meaning": "It is tempting to see Stonehenge as a calendar. The evidence points to something more social: a monument aimed at the year’s darkest sunset, with stones, and probably people and animals, drawn to it from across Britain. What they did there, we still don’t know.",
+  "closing": "What might have drawn people to Stonehenge in midwinter?",
+  "related": [
+    {
+      "id": "MD000044",
+      "why": "The pyramids of Giza, raised in the same centuries, with their own builders’ town and feasts nearby"
+    },
+    {
+      "id": "MD000123",
+      "why": "The moai of Rapa Nui, another people who moved giant stones from quarry to ceremonial site"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "English Heritage on the solstices and the midwinter feasts",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/"
+    },
+    {
+      "kind": "read",
+      "title": "How the stones were moved and raised (still gives the Altar Stone’s older, Welsh origin)",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/"
+    },
+    {
+      "kind": "read",
+      "title": "The Altar Stone came from Scotland, not Wales (UCL)",
+      "url": "https://www.ucl.ac.uk/news/2024/aug/stonehenge-altar-stone-came-scotland-not-wales"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and One line: the sarsens were placed to line up with the sun; midsummer sunrise beside the Heel Stone"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "One line: sunrise just left of the Heel Stone; a possible partner stone"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "One line: a stone hole that may have held a partner stone framing sunrise"
+    },
+    {
+      "title": "Description of Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/?lang=en",
+      "accessed": "2026-12-09",
+      "supports": "One line: the Heel Stone is a huge unshaped sarsen boulder outside the entrance"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "One line and The Altar Stone: midwinter sunset between the tallest trilithon’s uprights, dropping over the Altar Stone"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "One line: half of the trilithon has fallen; The Altar Stone: placed across the solstice axis"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Why midwinter: walking up the Avenue, the midwinter sunset alignment lies ahead; midwinter may have been the main focus"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "A natural hint: the Avenue follows natural periglacial stripes"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "A natural hint: people may have noticed the stripes aligned with the solstice and chosen the site"
+    },
+    {
+      "title": "Description of Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/?lang=en",
+      "accessed": "2026-12-09",
+      "supports": "Before the stones: circular ditch and banks about 3000 BC"
+    },
+    {
+      "title": "Description of Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/?lang=en",
+      "accessed": "2026-12-09",
+      "supports": "Before the stones: the 56 Aubrey Holes"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "Before the stones: cremation burials 3000–2800 BC in the ditch, bank and Aubrey Holes"
+    },
+    {
+      "title": "Description of Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/?lang=en",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The stones arrive: the central stones brought about 2500 BC"
+    },
+    {
+      "title": "Building Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The stones arrive: sarsens from West Woods on the Marlborough Downs, 20 miles away"
+    },
+    {
+      "title": "Building Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The stones arrive: Marlborough Downs, 20 miles (32 km) away"
+    },
+    {
+      "title": "Building Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The stones arrive: average sarsen weight"
+    },
+    {
+      "title": "Building Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The stones arrive: bluestones from the Preseli Hills, 2 to 5 tons"
+    },
+    {
+      "title": "Building Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The stones arrive: bluestone weights"
+    },
+    {
+      "title": "A Scottish provenance for the Altar Stone of Stonehenge",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-024-07652-1",
+      "accessed": "2026-12-09",
+      "supports": "The stones arrive: bluestones brought about 225 km from the Preseli Hills"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The stones arrive: the laser survey found the solstice-framing stones most carefully shaped"
+    },
+    {
+      "title": "A Scottish provenance for the Altar Stone of Stonehenge",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-024-07652-1",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The Altar Stone: a six-tonne block from north-east Scotland, at least 750 km away, likely moved by sea"
+    },
+    {
+      "title": "A Scottish provenance for the Altar Stone of Stonehenge",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-024-07652-1",
+      "accessed": "2026-12-09",
+      "supports": "The Altar Stone: matched to the Old Red Sandstone of the Orcadian Basin, north-east Scotland"
+    },
+    {
+      "title": "A Scottish provenance for the Altar Stone of Stonehenge",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-024-07652-1",
+      "accessed": "2026-12-09",
+      "supports": "The Altar Stone: overland transport so hard the authors suggest sea transport"
+    },
+    {
+      "title": "Food and Feasting at Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/food-and-feasting-at-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The midwinter feast: Durrington Walls, about 2 miles away, where the builders probably lived"
+    },
+    {
+      "title": "Food and Feasting at Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/food-and-feasting-at-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The midwinter feast: 90 percent pig"
+    },
+    {
+      "title": "Food and Feasting at Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/food-and-feasting-at-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The midwinter feast: pigs killed at about nine months, so at midwinter"
+    },
+    {
+      "title": "Food and Feasting at Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/food-and-feasting-at-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The midwinter feast: isotopes suggest some pigs reared in west Wales, northern England and north-east Scotland"
+    },
+    {
+      "title": "Food and Feasting at Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/food-and-feasting-at-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "The midwinter feast: animals probably herded to the area"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "Why midwinter: few clues; the circle kept clean of everyday debris"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "Why midwinter: winter danger and the sun seeming to stand still and die"
+    },
+    {
+      "title": "Understanding Stonehenge",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "Meaning: much more than a calendar"
+    },
+    {
+      "title": "Astronomical Research at Stonehenge",
+      "publisher": "Historic England",
+      "url": "https://historicengland.org.uk/whats-new/research/back-issues/astronomical-research-at-stonehenge/",
+      "accessed": "2026-12-09",
+      "supports": "Cover: the architecture was designed for views of the solstice suns on the horizon"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000311.jpg",
+    "render": "original",
+    "description": "The standing stones at Stonehenge.",
+    "creator": "Guenter Wieschendahl",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Stonehenge-England.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Stonehenge-England.jpg",
+    "license": "Public domain (released by photographer)",
+    "credit": "Guenter Wieschendahl, public domain, via Wikimedia Commons",
+    "accessed": "2026-12-09",
+    "modifications": "Original file. No crop.",
+    "restrictions": null,
+    "sha256": "e0199a13ff86e6bd6b04100e4c9cf01f9c68d85213905113fa60c641c447ef31",
+    "bytes": 2162688,
+    "width": 2272,
+    "height": 1712
+  },
+  "drawing": {
+    "file": "MD000311-drawing.svg",
+    "description": "Overhead ring of stones crossed by a line with a sun at each end."
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

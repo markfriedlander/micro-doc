@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 96h16l10-18h36l12 18h10v14H12z"/>
+    <path d="M42 82h14v14M60 82h10l5 14"/>
+    <path d="M75 96l14-10v18l-14 6" stroke-width="1"/>
+    <circle cx="32" cy="112" r="7"/>
+    <circle cx="84" cy="112" r="7"/>
+    <path d="M104 72l8-4M106 82h9M104 92l8 4" stroke-width="1"/>
+    <path d="M162 100h28M166 100v12M186 100v12"/>
+    <circle cx="170" cy="62" r="6"/>
+    <path d="M170 68l2 30h-16v14"/>
+    <path d="M170 76l-12 8"/>
+    <path d="M131 112c0-6 4-10 9-10s9 4 9 10z" stroke-width="1"/>
+    <path d="M136 102v-7M140 102v-10M144 102v-7" stroke-width="1"/>
+    <circle cx="136" cy="94" r="1.6" fill="currentColor" stroke="none"/>
+    <circle cx="140" cy="91" r="1.6" fill="currentColor" stroke="none"/>
+    <circle cx="144" cy="94" r="1.6" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SLAM</text>
+</svg>

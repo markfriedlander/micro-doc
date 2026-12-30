@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 18L58 20L60 22L61.7 24L63.1 26L64.2 28L64.8 30L65 32L64.7 34L64 36L62.8 38L61.3 40L59.5 42L57.5 44L55.5 46L53.5 48L51.6 50L49.9 52L48.6 54L47.6 56L47.1 58L47 60L47.4 62L48.3 64L49.5 66L51.1 68L53 70L55 72L57 74L59 76L60.9 78L62.5 80L63.7 82L64.6 84L65 86L64.9 88L64.4 90L63.4 92L62.1 94L60.4 96L58.5 98L56.5 100L54.5 102L52.5 104L50.7 106"/>
+    <path d="M65.8 30C84.8 30 94.8 34 112 34M50.9 52C69.9 52 79.9 56 112 56M58 74C77 74 87 78 112 78M61.4 96C80.4 96 90.4 100 112 100" stroke-width="1"/>
+    <path d="M112 18V106M130 18V106"/>
+    <path d="M112 18L130 40M130 18L112 40M112 40L130 62M130 40L112 62M112 62L130 84M130 62L112 84M112 84L130 106M130 84L112 106" stroke-width="0.8"/>
+    <path d="M148 80V83A12 3.5 0 0 0 172 83V80M148 76V79A12 3.5 0 0 0 172 79V76" stroke-width="1"/>
+    <ellipse cx="160" cy="76" rx="12" ry="3.5" stroke-width="1"/>
+    <path d="M178 76.5h3M178 86.5h3M179.5 76.5V86.5" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="126" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">THINNER THAN TWO PENNIES</text>
+</svg>

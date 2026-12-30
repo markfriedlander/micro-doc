@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="58" cy="62" r="5"/>
+    <path d="M44 96V86Q44 74 58 74Q72 74 72 86V96"/>
+    <path d="M78 58q4 5 0 10M84 54q7 9 0 18M90 50q10 13 0 26"/>
+    <circle cx="140" cy="80" r="2.8" fill="currentColor" stroke="none"/><path d="M134.500 96V90Q140 83.500 145.500 90V96"/>
+    <circle cx="159" cy="80" r="2.8" fill="currentColor" stroke="none"/><path d="M153.500 96V90Q159 83.500 164.500 90V96"/>
+    <path d="M124 74q-3 4 0 8M118 71q-5 7 0 14" stroke-width="1.2"/>
+    <path d="M30 96H176" stroke-width="1"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">ANSWERING VOICES</text>
+</svg>

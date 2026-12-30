@@ -1,0 +1,309 @@
+{
+  "id": "MD000536",
+  "subject": {
+    "title": "Telegraph (Samuel Morse)",
+    "canon_ref": "canon.txt:1216 Telegraph (Samuel Morse)"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "c. 1835–44",
+    "kind": "built",
+    "start": 1835,
+    "end": 1844,
+    "approximate": true,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Morse built his first telegraph from a picture frame.",
+  "turn": "It could write. It couldn’t write far.",
+  "body": "Samuel Morse was a portrait painter. In the 1830s he fixed an old canvas frame to a table and hung a pencil in it, worked by an electromagnet, so that signals in a wire became marks on paper. In 1844 a line carried his message from Washington to Baltimore.",
+  "story": [
+    {
+      "label": "On the ship",
+      "text": "1832. Morse is sailing home from Europe on the *Sully* when a fellow passenger, Charles Jackson, gets him talking about electromagnets.\n\nMorse knows little of the science. But he becomes convinced that opening and closing a circuit could send a message along a wire, to be recorded on paper in code. He makes sketches before the ship lands."
+    },
+    {
+      "label": "The frame",
+      "text": "He built it from what he had. The wheels of an old wooden clock pulled a strip of paper along. Above it, from the top of the canvas frame, swung a wooden pendulum with a pencil at its tip.\n\nAn electromagnet on a shelf faced the pendulum. When current came, the pencil moved, and the straight line broke into peaks and valleys. Those were the message."
+    },
+    {
+      "label": "Forty feet",
+      "text": "Then came forty feet of wire. Morse recalled that his one-cup battery couldn’t work the machine. Leonard Gale, a professor at the same university, recalled it running perfectly, but without the force to go farther.\n\nGale knew Joseph Henry’s published work. Together they swapped one cell for twenty and wound a hundred or more extra turns around the magnet. The message went two hundred feet, a thousand, then ten miles."
+    },
+    {
+      "label": "The relay",
+      "text": "For greater distances, Morse planned a chain of circuits. A tired current need not do the writing. It need only work a switch.\n\nThat switch opens and closes a second circuit, with its own fresh battery; the second can work a third, and so on. Smithsonian Magazine credits such relays to Joseph Henry. Morse’s son, editing his letters, argued that his father got there first, on his own.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000536-b4.svg",
+        "description": "A simplified circuit diagram. On the left, a key, a battery and an electromagnet in one loop. A dotted line shows the magnet pulling a switch in a second loop, which has its own battery and magnet. Labelled RELAY."
+      }
+    },
+    {
+      "label": "The line",
+      "text": "Congress paid $30,000 for a test line. On May 24, 1844, at the Capitol, Morse tapped out words chosen by Annie Ellsworth: “What hath God wrought.” Moments later Alfred Vail sent them back from Baltimore.\n\nDays afterward the wire brought news from the Democratic convention there: James K. Polk was the nominee. A crowd outside the Capitol cheered."
+    }
+  ],
+  "meaning": "Morse’s name is on it, but the telegraph passed through many hands: Jackson’s talk, Henry’s magnets, Gale’s battery, and the familiar key, which Smithsonian Magazine credits to Vail. The invention was something of a relay too.",
+  "closing": "What changes when news can outrun the person carrying it?",
+  "related": [
+    {
+      "id": "MD0002",
+      "why": "A century later, Claude Shannon asks how much a message really tells you, whatever carries it."
+    },
+    {
+      "id": "MD000387",
+      "why": "A much older code for sending words: how pictures became letters."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "Headline, body, The frame: the instrument made from a canvas frame, with clock wheels"
+    },
+    {
+      "title": "First Telegraph Messages from the Capitol",
+      "publisher": "United States Senate (archived copy, webharvest.gov)",
+      "url": "https://webharvest.gov/congress117th/20221216194012/https://www.senate.gov/about/historic-buildings-spaces/capitol/first-telegraph-messages.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body: portrait artist"
+    },
+    {
+      "title": "How Samuel Morse Got His Big Idea",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/how-samuel-morse-got-his-big-idea/",
+      "accessed": "2026-12-21",
+      "supports": "Headline: the canvas-stretcher prototype (the magazine dates it 1837; Morse dated it earlier)"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "Date: Morse says it was finished before 1836"
+    },
+    {
+      "title": "How Samuel Morse Got His Big Idea",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/how-samuel-morse-got-his-big-idea/",
+      "accessed": "2026-12-21",
+      "supports": "Body: the receiver recorded changes in a circuit"
+    },
+    {
+      "title": "How Samuel Morse Got His Big Idea",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/how-samuel-morse-got-his-big-idea/",
+      "accessed": "2026-12-21",
+      "supports": "On the ship: 1832, Jackson and the electromagnet"
+    },
+    {
+      "title": "How Samuel Morse Got His Big Idea",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/how-samuel-morse-got-his-big-idea/",
+      "accessed": "2026-12-21",
+      "supports": "On the ship: the idea"
+    },
+    {
+      "title": "How the Telegraph Went From Semaphore to Communication Game Changer",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-telegraph-went-from-semaphore-to-communication-game-changer-1403433/",
+      "accessed": "2026-12-21",
+      "supports": "On the ship: the Sully; he knew little of the science"
+    },
+    {
+      "title": "How the Telegraph Went From Semaphore to Communication Game Changer",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-telegraph-went-from-semaphore-to-communication-game-changer-1403433/",
+      "accessed": "2026-12-21",
+      "supports": "On the ship: sketches made aboard"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "The frame: the pendulum hung from the frame"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "The frame: pencil and electromagnet"
+    },
+    {
+      "title": "How the Telegraph Went From Semaphore to Communication Game Changer",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-telegraph-went-from-semaphore-to-communication-game-changer-1403433/",
+      "accessed": "2026-12-21",
+      "supports": "The frame: hills and valleys on the paper"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "Forty feet, turn: Morse’s account, too weak at forty feet"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "Forty feet, turn: Gale’s account, working at forty feet but no farther"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "Forty feet: Gale’s post"
+    },
+    {
+      "title": "How the Telegraph Went From Semaphore to Communication Game Changer",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-telegraph-went-from-semaphore-to-communication-game-changer-1403433/",
+      "accessed": "2026-12-21",
+      "supports": "Forty feet: Morse taught there too"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "Forty feet: Henry’s published work"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "Forty feet: twenty cups, more turns, ten miles"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "Forty feet: a thousand feet, then ten miles"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "The relay: circuits in a chain, each with its own battery"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "The relay: a feeble current renewed"
+    },
+    {
+      "title": "Samuel F. B. Morse, His Letters and Journals, vol. 2 (1914), ed. Edward Lind Morse",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/11018/pg11018.txt",
+      "accessed": "2026-12-21",
+      "supports": "The relay: the son’s case that Morse came first, independently"
+    },
+    {
+      "title": "How the Telegraph Went From Semaphore to Communication Game Changer",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-telegraph-went-from-semaphore-to-communication-game-changer-1403433/",
+      "accessed": "2026-12-21",
+      "supports": "The relay: Smithsonian Magazine credits Henry"
+    },
+    {
+      "title": "First Telegraph Messages from the Capitol",
+      "publisher": "United States Senate (archived copy, webharvest.gov)",
+      "url": "https://webharvest.gov/congress117th/20221216194012/https://www.senate.gov/about/historic-buildings-spaces/capitol/first-telegraph-messages.htm",
+      "accessed": "2026-12-21",
+      "supports": "The line: $30,000 from Congress for a test line"
+    },
+    {
+      "title": "First Telegraph Messages from the Capitol",
+      "publisher": "United States Senate (archived copy, webharvest.gov)",
+      "url": "https://webharvest.gov/congress117th/20221216194012/https://www.senate.gov/about/historic-buildings-spaces/capitol/first-telegraph-messages.htm",
+      "accessed": "2026-12-21",
+      "supports": "Body, The line: the first message, 24 May 1844"
+    },
+    {
+      "title": "First Telegraph Messages from the Capitol",
+      "publisher": "United States Senate (archived copy, webharvest.gov)",
+      "url": "https://webharvest.gov/congress117th/20221216194012/https://www.senate.gov/about/historic-buildings-spaces/capitol/first-telegraph-messages.htm",
+      "accessed": "2026-12-21",
+      "supports": "The line: news of Polk’s nomination, and the crowd"
+    },
+    {
+      "title": "First Telegraph Messages from the Capitol",
+      "publisher": "United States Senate (archived copy, webharvest.gov)",
+      "url": "https://webharvest.gov/congress117th/20221216194012/https://www.senate.gov/about/historic-buildings-spaces/capitol/first-telegraph-messages.htm",
+      "accessed": "2026-12-21",
+      "supports": "The line: the crowd outside the Capitol"
+    },
+    {
+      "title": "How the Telegraph Went From Semaphore to Communication Game Changer",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-the-telegraph-went-from-semaphore-to-communication-game-changer-1403433/",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Vail and the telegraph key"
+    },
+    {
+      "title": "How Samuel Morse Got His Big Idea",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/how-samuel-morse-got-his-big-idea/",
+      "accessed": "2026-12-21",
+      "supports": "Meaning: Henry’s electromagnets"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Samuel Morse got his big idea (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/legacy_blog/how-samuel-morse-got-his-big-idea/"
+    },
+    {
+      "kind": "read",
+      "title": "The first messages from the Capitol (U.S. Senate, archived)",
+      "url": "https://webharvest.gov/congress117th/20221216194012/https://www.senate.gov/about/historic-buildings-spaces/capitol/first-telegraph-messages.htm"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000536.jpg",
+    "render": "original",
+    "description": "An old engraving of Morse’s apparatus of September 1837: a canvas frame fixed upright on a table, a pendulum hanging inside it over rollers that carry the paper, a weight on a pulley to drive the clockwork, wires running to a battery jar, and the sending device drawn below.",
+    "creator": "Unnamed engraver; after Samuel Morse’s apparatus of 1837",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Der_Apparat_im_September_1837.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Der_Apparat_im_September_1837.jpg",
+    "license": "Public domain (Public Domain Mark on Wikimedia Commons)",
+    "credit": "Morse’s 1837 apparatus, from Famous Americans; public domain, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "None; original file, 541 × 653 (the only size offered).",
+    "restrictions": null,
+    "sha256": "9f7ebf942c19f4046a471737c854d2b2a00fcee10d98c402ca857fd753b1f50b",
+    "bytes": 74247,
+    "width": 541,
+    "height": 653
+  },
+  "drawing": {
+    "file": "MD000536-drawing.svg",
+    "description": "A canvas frame standing on a table. A pendulum hangs inside it beside a small wired electromagnet, and its pencil tip leaves a line of peaks on the paper below. Labelled IT WRITES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

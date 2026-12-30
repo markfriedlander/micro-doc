@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45.9 67.5L71.0 74.5"/><circle cx="45.9" cy="67.5" r="1.6" fill="currentColor"/>
+    <path d="M25.8 86.8L51.0 80.6"/><circle cx="25.8" cy="86.8" r="1.6" fill="currentColor"/>
+    <path d="M24.6 85.4L42.1 66.1"/><circle cx="24.6" cy="85.4" r="1.6" fill="currentColor"/>
+    <path d="M54.7 63.5L73.9 46.0"/><circle cx="54.7" cy="63.5" r="1.6" fill="currentColor"/>
+    <path d="M54.0 101.3L74.2 85.1"/><circle cx="54.0" cy="101.3" r="1.6" fill="currentColor"/>
+    <path d="M37.9 91.4L55.9 110.1"/><circle cx="37.9" cy="91.4" r="1.6" fill="currentColor"/>
+    <path d="M66.2 79.8L83.2 99.5"/><circle cx="66.2" cy="79.8" r="1.6" fill="currentColor"/>
+    <path d="M23.7 102.9L47.9 93.3"/><circle cx="23.7" cy="102.9" r="1.6" fill="currentColor"/>
+    <path d="M31.5 65.9L56.0 57.1"/><circle cx="31.5" cy="65.9" r="1.6" fill="currentColor"/>
+    <path d="M85.3 69.0L111.0 72.8"/><circle cx="85.3" cy="69.0" r="1.6" fill="currentColor"/>
+    <path d="M71.1 78.6L97.0 80.9"/><circle cx="71.1" cy="78.6" r="1.6" fill="currentColor"/>
+    <path d="M25.0 63.0L47.5 49.9"/><circle cx="25.0" cy="63.0" r="1.6" fill="currentColor"/>
+    <path d="M74.4 81.4L99.0 72.8"/><circle cx="74.4" cy="81.4" r="1.6" fill="currentColor"/>
+    <path d="M66.8 82.7L91.2 73.5"/><circle cx="66.8" cy="82.7" r="1.6" fill="currentColor"/>
+    <path d="M83.6 94.9L106.8 83.4"/><circle cx="83.6" cy="94.9" r="1.6" fill="currentColor"/>
+    <path d="M66.0 86.3L86.2 102.5"/><circle cx="66.0" cy="86.3" r="1.6" fill="currentColor"/>
+    <path d="M78.4 74.4L95.2 94.2"/><circle cx="78.4" cy="74.4" r="1.6" fill="currentColor"/>
+    <path d="M29.4 80.9L52.7 92.5"/><circle cx="29.4" cy="80.9" r="1.6" fill="currentColor"/>
+    <path d="M32.2 84.4L49.7 65.3"/><circle cx="32.2" cy="84.4" r="1.6" fill="currentColor"/>
+    <path d="M73.5 98.2L99.2 101.6"/><circle cx="73.5" cy="98.2" r="1.6" fill="currentColor"/>
+    <path d="M90.0 75.7L114.4 84.6"/><circle cx="90.0" cy="75.7" r="1.6" fill="currentColor"/>
+    <path d="M67.5 89.0L93.5 86.9"/><circle cx="67.5" cy="89.0" r="1.6" fill="currentColor"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 118v-14c-10-2-16-10-16-22 0-18 12-32 28-32 14 0 22 10 22 24 0 6-2 10 0 14l6 8-6 2v8c0 4-4 6-8 6h-6v6"/>
+    <path d="M18 118h170"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">PINS AND MINDS</text>
+</svg>

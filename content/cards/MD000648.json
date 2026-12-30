@@ -1,0 +1,327 @@
+{
+  "id": "MD000648",
+  "subject": {
+    "title": "William Herschel – Discovery of Uranus & Infrared Radiation",
+    "canon_ref": "canon.txt:186 William Herschel – Discovery of Uranus & Infrared Radiation"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1781 and 1800",
+    "kind": "discovered",
+    "start": 1781,
+    "end": 1800,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The warmest spot in the spectrum was in the dark.",
+  "turn": "Both finds began while William Herschel was busy with something else.",
+  "body": "In 1781 William Herschel, a musician with a homemade telescope, noticed a star that looked too big. It was a planet: Uranus. In 1800 he set a thermometer just past the red end of a sunlit spectrum, where nothing could be seen. It rose. We call what warmed it infrared.",
+  "story": [
+    {
+      "label": "Too big",
+      "text": "Bath, 13 March 1781. In his garden, Herschel is studying small stars in Gemini. One looks too large.\n\nSo he changes the magnification: 227, then 460, then 932. The stars near it don’t grow in proportion. This one does. It can’t be a star. He reports a comet.\n\nIts nearly circular orbit says otherwise. It is a planet, twice as far out as Saturn, the first new one since antiquity."
+    },
+    {
+      "label": "Seen before",
+      "text": "Others had already seen it. By 1690 John Flamsteed, the first Astronomer Royal, had it in his catalogue as a star, 34 Tauri. He met it again in 1712 and 1715. James Bradley recorded it three times around 1750.\n\nBetween sightings it had moved. No one realized it was the same thing. Herschel had a better telescope. He also stopped at a star that looked too large, and tested it."
+    },
+    {
+      "label": "Dark glasses",
+      "text": "Later, studying the Sun through colored glasses, he finds that some feel hot though they pass little light. Others are bright but barely warm.\n\nColors were supposed to warm alike. It helps, he writes, “to doubt of things that are commonly taken for granted.” He splits sunlight with a prism and warms a thermometer in each color. In ten minutes violet adds 2 degrees, green 3¼, red about 7."
+    },
+    {
+      "label": "Past the red",
+      "text": "The heat seemed to be still climbing where the color stopped. So he rules lines on white paper, ends the red at the first, and puts a thermometer half an inch beyond.\n\nIn ten minutes it rises 6½ degrees. Further tests put the peak out there too, past the red. A thermometer, he wrote later, is an instrument “we may call blind.” Here that helped."
+    },
+    {
+      "label": "One thing or two",
+      "text": "In the spring of 1800 he thought heat and light might be one family of rays, of which the eye admits only some. He even wrote of “invisible light.”\n\nBy November, after many more tests, he had argued himself out of it. Heat and light, he concluded, must be “of a different nature.”\n\nHis first idea was closer to ours. Infrared is a kind of light our eyes can’t see."
+    }
+  ],
+  "meaning": "Both times, the thing was already there. What Herschel added was one more check: a stronger eyepiece, another half inch.",
+  "closing": "What might be sitting just past the edge of where you usually look?",
+  "related": [
+    {
+      "id": "MD810203",
+      "why": "Another telescope, another thing that would not behave like a star"
+    },
+    {
+      "id": "MD000609",
+      "why": "Turn the pages after Herschel’s heat paper of May 1800 and the same journal announces Volta’s battery"
+    },
+    {
+      "id": "MD000486",
+      "why": "What light is, argued more than a century before Herschel met the kind no one can see"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The discovery of Uranus",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/discovery-uranus",
+      "accessed": "2026-12-27",
+      "supports": "Body and Too big: the garden, the date, the homemade telescope"
+    },
+    {
+      "title": "Experiments on the Refrangibility of the Invisible Rays of the Sun (William Herschel, read 24 April 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107057/",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body and Past the red: the peak lies in the invisible part"
+    },
+    {
+      "title": "Scientist of the Day: William Herschel (infrared)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/william-herschel-4/",
+      "accessed": "2026-12-27",
+      "supports": "Body: he had discovered infrared"
+    },
+    {
+      "title": "A brief history of infrared astronomy",
+      "publisher": "European Space Agency",
+      "url": "https://sci.esa.int/herschel/59550-a-brief-history-of-infrared-astronomy",
+      "accessed": "2026-12-27",
+      "supports": "Body: what we now call it"
+    },
+    {
+      "title": "William Herschel's first papers published by the Royal Society",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Herschel_William_papers/",
+      "accessed": "2026-12-27",
+      "supports": "Too big: small stars in Gemini, one larger"
+    },
+    {
+      "title": "William Herschel's first papers published by the Royal Society",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Herschel_William_papers/",
+      "accessed": "2026-12-27",
+      "supports": "Turn: he was at work on something else"
+    },
+    {
+      "title": "William Herschel's first papers published by the Royal Society",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Herschel_William_papers/",
+      "accessed": "2026-12-27",
+      "supports": "Too big: magnifications and the test"
+    },
+    {
+      "title": "William Herschel's first papers published by the Royal Society",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Herschel_William_papers/",
+      "accessed": "2026-12-27",
+      "supports": "Too big: the stars did not grow in proportion"
+    },
+    {
+      "title": "The discovery of Uranus",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/discovery-uranus",
+      "accessed": "2026-12-27",
+      "supports": "Too big: the orbit showed a planet"
+    },
+    {
+      "title": "The discovery of Uranus",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/discovery-uranus",
+      "accessed": "2026-12-27",
+      "supports": "Too big: twice Saturn's distance, first since antiquity"
+    },
+    {
+      "title": "The discovery of Uranus",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/discovery-uranus",
+      "accessed": "2026-12-27",
+      "supports": "Seen before: Flamsteed's 34 Tauri"
+    },
+    {
+      "title": "The discovery of Uranus",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/discovery-uranus",
+      "accessed": "2026-12-27",
+      "supports": "Seen before: later sightings"
+    },
+    {
+      "title": "The discovery of Uranus",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/discovery-uranus",
+      "accessed": "2026-12-27",
+      "supports": "Seen before: no one realized"
+    },
+    {
+      "title": "The discovery of Uranus",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/discovery-uranus",
+      "accessed": "2026-12-27",
+      "supports": "Seen before: the better telescope"
+    },
+    {
+      "title": "Investigation of the Powers of the Prismatic Colours to Heat and Illuminate Objects (William Herschel, read 27 March 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107056/",
+      "accessed": "2026-12-27",
+      "supports": "Turn and Dark glasses: the heat question came out of work on viewing the Sun"
+    },
+    {
+      "title": "Investigation of the Powers of the Prismatic Colours to Heat and Illuminate Objects (William Herschel, read 27 March 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107056/",
+      "accessed": "2026-12-27",
+      "supports": "Dark glasses: heat without light, light without heat"
+    },
+    {
+      "title": "A brief history of infrared astronomy",
+      "publisher": "European Space Agency",
+      "url": "https://sci.esa.int/herschel/59550-a-brief-history-of-infrared-astronomy",
+      "accessed": "2026-12-27",
+      "supports": "Dark glasses: what was then supposed"
+    },
+    {
+      "title": "Investigation of the Powers of the Prismatic Colours to Heat and Illuminate Objects (William Herschel, read 27 March 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107056/",
+      "accessed": "2026-12-27",
+      "supports": "Dark glasses: the value of doubt"
+    },
+    {
+      "title": "Investigation of the Powers of the Prismatic Colours to Heat and Illuminate Objects (William Herschel, read 27 March 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107056/",
+      "accessed": "2026-12-27",
+      "supports": "Dark glasses: violet"
+    },
+    {
+      "title": "Investigation of the Powers of the Prismatic Colours to Heat and Illuminate Objects (William Herschel, read 27 March 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107056/",
+      "accessed": "2026-12-27",
+      "supports": "Dark glasses: green"
+    },
+    {
+      "title": "Investigation of the Powers of the Prismatic Colours to Heat and Illuminate Objects (William Herschel, read 27 March 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107056/",
+      "accessed": "2026-12-27",
+      "supports": "Dark glasses: red"
+    },
+    {
+      "title": "Investigation of the Powers of the Prismatic Colours to Heat and Illuminate Objects (William Herschel, read 27 March 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107056/",
+      "accessed": "2026-12-27",
+      "supports": "Past the red: heat still climbing where the color stopped"
+    },
+    {
+      "title": "Investigation of the Powers of the Prismatic Colours to Heat and Illuminate Objects (William Herschel, read 27 March 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107056/",
+      "accessed": "2026-12-27",
+      "supports": "One thing or two: invisible light"
+    },
+    {
+      "title": "Herschel's Experiment",
+      "publisher": "Cool Cosmos, Caltech/IPAC",
+      "url": "https://coolcosmos.ipac.caltech.edu/page/herschel_experiment",
+      "accessed": "2026-12-27",
+      "supports": "One thing or two: how we see it now"
+    },
+    {
+      "title": "Experiments on the Refrangibility of the Invisible Rays of the Sun (William Herschel, read 24 April 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107057/",
+      "accessed": "2026-12-27",
+      "supports": "Past the red: the ruled lines"
+    },
+    {
+      "title": "Experiments on the Refrangibility of the Invisible Rays of the Sun (William Herschel, read 24 April 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107057/",
+      "accessed": "2026-12-27",
+      "supports": "Past the red: 6½ degrees, ½ inch into the dark (the page sets the numbers as fractions)"
+    },
+    {
+      "title": "Experiments on the Solar, and on the Terrestrial Rays that Occasion Heat, Part II (William Herschel, read 6 November 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107062/",
+      "accessed": "2026-12-27",
+      "supports": "Past the red: a blind instrument"
+    },
+    {
+      "title": "Experiments on the Refrangibility of the Invisible Rays of the Sun (William Herschel, read 24 April 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107057/",
+      "accessed": "2026-12-27",
+      "supports": "One thing or two: one cause, not two"
+    },
+    {
+      "title": "Experiments on the Refrangibility of the Invisible Rays of the Sun (William Herschel, read 24 April 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107057/",
+      "accessed": "2026-12-27",
+      "supports": "One thing or two: the eye lets some in"
+    },
+    {
+      "title": "Experiments on the Solar, and on the Terrestrial Rays that Occasion Heat, Part II (William Herschel, read 6 November 1800)",
+      "publisher": "Philosophical Transactions of the Royal Society (text at the Philosophical Transactions Archive)",
+      "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107062/",
+      "accessed": "2026-12-27",
+      "supports": "One thing or two: November, a different nature"
+    },
+    {
+      "title": "Scientist of the Day: William Herschel (infrared)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/william-herschel-4/",
+      "accessed": "2026-12-27",
+      "supports": "Related: Volta in the same journal"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How Uranus was discovered, after being missed for a century (Royal Museums Greenwich)",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/discovery-uranus"
+    },
+    {
+      "kind": "read",
+      "title": "Herschel’s heat experiments, with his own diagrams (Linda Hall Library)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/william-herschel-4/"
+    }
+  ],
+  "experience": [],
+  "drawing": {
+    "file": "MD000648-drawing.svg",
+    "description": "A band of six colors with thermometers above it, reading higher toward the red end. The highest stands past the band, over a dotted line. Schematic."
+  },
+  "image": {
+    "status": "obtained",
+    "file": "MD000648.jpg",
+    "render": "original",
+    "description": "Herschel’s own diagram, 1800: a prism at a window throws the colors onto a table. Three thermometers lie on a ruled board just beyond the red.",
+    "creator": "James Basire (engraver), for William Herschel",
+    "source_page": "https://www.biodiversitylibrary.org/item/172896",
+    "file_url": "https://web.physics.ucsb.edu/~lecturedemonstrations/Linked%20files/Phil%20Trans%201800%20pp%20284-292.pdf",
+    "license": "Public domain (published 1800)",
+    "credit": "Philosophical Transactions, vol. 90 (1800), Plate XI; Smithsonian Libraries, via the Biodiversity Heritage Library",
+    "accessed": "2026-12-27",
+    "modifications": "page image taken from the library’s PDF without recompression; no crop",
+    "restrictions": null,
+    "sha256": "3e1412ff9471479c8212b97780f7db506ae9493dcb03a5cf2f66f56ed0f2b3bc",
+    "width": 1357,
+    "height": 1792,
+    "bytes": 106814
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

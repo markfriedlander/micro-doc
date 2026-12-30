@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 18h34v40H22z"/><path d="M26 22h26v32H26z"/>
+    <path d="M39 28l9 8v13H30V36zM36 49v-7h6v7"/>
+    <path d="M76 38h22M98 32v12"/>
+    <path d="M14 76h172" stroke-dasharray="1 5"/>
+    <path d="M22 92h34v40H22zM39 101l10 9v15h-7v-8h-6v8h-7V110z" fill="currentColor" fill-rule="evenodd" stroke-width="1"/>
+    <path d="M66 112h12M74 108l4 4-4 4"/>
+    <path d="M88 92h28v40H88zM122 92h28v40h-28zM156 92h28v40h-28z"/>
+    <path d="M102 103l8 7v13H94v-13zM99.500 123v-7h5v7M136 103l8 7v13h-16v-13zM133.500 123v-7h5v7M170 103l8 7v13h-16v-13zM167.500 123v-7h5v7"/>
+  </g>
+  <text x="148" y="41" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE / MANY</text>
+</svg>

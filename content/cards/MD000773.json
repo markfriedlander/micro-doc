@@ -1,0 +1,234 @@
+{
+  "id": "MD000773",
+  "subject": {
+    "title": "The Americans (2013 TV series)",
+    "canon_ref": "canon.txt:38"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "2013",
+    "kind": "premiered",
+    "start": 2013,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "At the CIA he told 20 lies a day. He got used to it.",
+  "turn": "What does a lie like that do to the children?",
+  "body": "Joe Weisberg trained at the CIA in the early 1990s. Later he created *The Americans*: two KGB officers in the 1980s, living near Washington as an ordinary American couple. The KGB arranged their marriage. Their two children have no idea.",
+  "story": [
+    {
+      "label": "The big lie",
+      "text": "The lying was hard for about two weeks, Weisberg says. Then it got easy. He lied to his friends and to most of his family.\n\nHe took an interest in the agency’s families. Children might tell a friend, so they couldn’t be told. One day, he says, you have to pick an age and a time, “and they find out that they’ve been lied to for most of their lives.”"
+    },
+    {
+      "label": "The knock",
+      "text": "Cambridge, Massachusetts, 27 June 2010. Tim Foley is twenty today, and the family has opened champagne. There’s a knock at the door. It’s the FBI.\n\nThe parents are driven away in handcuffs, in separate cars. As Tim and his brother Alex, sixteen, tell it, they’re sure there’s been a mistake. There hasn’t. Mom and Dad are Russian agents, and their names belonged to two Canadians who died as children."
+    },
+    {
+      "label": "Season one",
+      "text": "The FBI rounded up ten agents that month, and the news inspired the series. Alex tried to watch it, but at first found it too difficult. He and Tim joked that they should sue.\n\nHe had spent a long time wrestling with whether he hated his parents. In the end, the *Guardian* reports, he decided they were the same people who had raised him lovingly, whatever they hid."
+    }
+  ],
+  "closing": "If a parent’s name was false, what else has to be?",
+  "related": [
+    {
+      "id": "MD000028",
+      "why": "Another family living with a parent’s line of work."
+    },
+    {
+      "id": "MD000017",
+      "why": "The end of the Cold War that the couple in the series is fighting."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "peak-tv",
+      "name": "Peak TV"
+    },
+    {
+      "id": "cold-war",
+      "name": "The Cold War"
+    }
+  ],
+  "links": [
+    {
+      "kind": "watch",
+      "title": "The first season’s trailer (Amblin Entertainment)",
+      "url": "https://www.youtube.com/watch?v=7bWt5H2bdlA"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "The big lie: Weisberg trained as a case officer in the early 1990s; family at the heart of the plot"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "Turn; The big lie: colleagues’ children"
+    },
+    {
+      "title": "‘Americans’ creator draws on CIA past",
+      "publisher": "The New York Times News Service (Laura M. Holson), in The Bulletin",
+      "url": "https://bendbulletin.com/?p=947863",
+      "accessed": "2026-12-28",
+      "supports": "Headline; The big lie: twenty lies a day, hard for two weeks"
+    },
+    {
+      "title": "‘Americans’ creator draws on CIA past",
+      "publisher": "The New York Times News Service (Laura M. Holson), in The Bulletin",
+      "url": "https://bendbulletin.com/?p=947863",
+      "accessed": "2026-12-28",
+      "supports": "The big lie: whom he lied to"
+    },
+    {
+      "title": "The Real CIA Officer Behind ‘The Americans’",
+      "publisher": "TIME (Olivia B. Waxman; Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2016/https://entertainment.time.com/2013/01/30/qa-the-cia-officer-behind-the-new-spy-drama-the-americans/",
+      "accessed": "2026-12-28",
+      "supports": "The big lie: why the children couldn’t be told"
+    },
+    {
+      "title": "The Real CIA Officer Behind ‘The Americans’",
+      "publisher": "TIME (Olivia B. Waxman; Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2016/https://entertainment.time.com/2013/01/30/qa-the-cia-officer-behind-the-new-spy-drama-the-americans/",
+      "accessed": "2026-12-28",
+      "supports": "The big lie: his interest in the families"
+    },
+    {
+      "title": "In the TV spy show ‘The Americans,’ the CIA has to approve the scripts",
+      "publisher": "The World from PRX",
+      "url": "https://theworld.org/stories/2014/02/27/tv-spy-show-cia-approves-scripts",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the KGB arranged the marriage"
+    },
+    {
+      "title": "The Americans",
+      "publisher": "The Peabody Awards",
+      "url": "https://peabodyawards.com/?p=10460",
+      "accessed": "2026-12-28",
+      "supports": "Cover: near Washington; the children don’t know"
+    },
+    {
+      "title": "The Real CIA Officer Behind ‘The Americans’",
+      "publisher": "TIME (Olivia B. Waxman; Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2016/https://entertainment.time.com/2013/01/30/qa-the-cia-officer-behind-the-new-spy-drama-the-americans/",
+      "accessed": "2026-12-28",
+      "supports": "Cover: the couple and the setting"
+    },
+    {
+      "title": "The Real CIA Officer Behind ‘The Americans’",
+      "publisher": "TIME (Olivia B. Waxman; Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2016/https://entertainment.time.com/2013/01/30/qa-the-cia-officer-behind-the-new-spy-drama-the-americans/",
+      "accessed": "2026-12-28",
+      "supports": "Date: the premiere, in January 2013"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "The knock: the date and the birthday"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "The knock: the champagne"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "The knock: handcuffs, separate cars"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "The knock: Alex’s age"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "The knock: sure of a mistake"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "The knock: the stolen names"
+    },
+    {
+      "title": "The Real CIA Officer Behind ‘The Americans’",
+      "publisher": "TIME (Olivia B. Waxman; Wayback Machine copy)",
+      "url": "https://web.archive.org/web/2016/https://entertainment.time.com/2013/01/30/qa-the-cia-officer-behind-the-new-spy-drama-the-americans/",
+      "accessed": "2026-12-28",
+      "supports": "Season one: ten agents, and the inspiration"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "Season one: partly based on the family"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "Season one: Alex and the show"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "Season one: wrestling with it"
+    },
+    {
+      "title": "The day we discovered our parents were Russian spies",
+      "publisher": "The Guardian (Shaun Walker)",
+      "url": "https://www.theguardian.com/world/2016/may/07/discovered-our-parents-were-russian-spies-tim-alex-foley",
+      "accessed": "2026-12-28",
+      "supports": "Season one: where he came out"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:The_americans_2013_title_logo.svg",
+    "description": "The title logo of The Americans, as it appears in the opening of the series.",
+    "creator": "DreamWorks Television / FX Productions",
+    "credit": "DreamWorks Television / FX Productions, via Wikimedia Commons",
+    "accessed": "2026-12-28"
+  },
+  "drawing": {
+    "file": "MD000773-drawing.svg",
+    "description": "A framed family portrait of four. The two children are drawn in solid line; the two parents behind them are only dotted outlines. Label: MOM AND DAD."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

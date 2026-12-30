@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 90L34 70L48 40L62 54L80 22L98 46L116 34L136 58L154 48L180 90"/>
+    <path d="M74 90V84h6v6M82 90V82l3-3 3 3v8M90 90V85h6v5M98 90V72l2-4 2 4v18M104 90V84h7v6M113 90V83h5v7"/>
+    <path d="M120 88L114 78L122 68L117 58L122 50" stroke-width="1" stroke-dasharray="2 1.5"/>
+    <path d="M119 50h6v-4h-6z" stroke-width="1"/>
+    <path d="M14 90H186" stroke-width="1.2"/>
+    <path d="M34 97h10M60 97h12M100 97h10M134 97h12M160 97h8M46 104h10M82 104h12M122 104h10M150 104h10" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="7.5" letter-spacing="2">A PATCH OF SHORE</text>
+</svg>

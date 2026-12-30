@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- floor -->
+    <path d="M14 116h172"/>
+    <!-- tub -->
+    <path d="M58 72h112M62 72c0 22 6 34 20 34h64c14 0 20 -12 20 -34M80 106l-4 10M148 106l4 10"/>
+    <!-- tap -->
+    <path d="M160 72v-12h-12v5M156 56h8"/>
+    <!-- board across the tub with a pad -->
+    <path d="M78 68h48v4h-48z"/>
+    <path d="M88 68l4 -22h24l4 22"/>
+    <path stroke-width="1" d="M95 52h18M94.300 56h19.400M93.600 60h12"/>
+    <path d="M108 60l14 -13l2.500 2.500l-14 13l-3.500 1z"/>
+    <!-- bulb -->
+    <path d="M104 8v10M104 18a5.500 5.500 0 1 0 0.010 0M101 29h6"/>
+    <path stroke-width="1" d="M92 24h-5M116 24h5M95.500 15.500l-3.500 -3.500M112.500 15.500l3.500 -3.500M95.500 33l-3.500 3.500M112.500 33l3.500 3.500"/>
+    <!-- clock at three -->
+    <circle cx="36" cy="38" r="12"/><path d="M36 30v8h6"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.500">REQUEST FOR COMMENTS</text>
+</svg>

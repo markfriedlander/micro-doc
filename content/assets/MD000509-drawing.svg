@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 108h172"/>
+    <path d="M24 108V34h42v74M34 34v74M56 34v74" />
+    <path d="M40 50h10M40 56h10" stroke-width="1"/>
+    <path d="M82 108V34h27v74M89 34v74M102 34v74"/>
+    <path d="M125 108V34h15v74M130 34v74"/>
+    <path d="M156 108V34h5v74"/>
+    <path d="M177 108V34"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NEWSPEAK</text>
+</svg>

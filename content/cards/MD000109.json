@@ -1,0 +1,221 @@
+{
+  "id": "MD000109",
+  "subject": {
+    "title": "Meet the Beatles!",
+    "canon_ref": "canon.txt:601"
+  },
+  "kind": "work",
+  "category": "Music",
+  "date": {
+    "display": "1964",
+    "kind": "released",
+    "start": 1964,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The first album that wasn’t",
+  "turn": "Capitol had been offered the Beatles first, and said no.",
+  "body": "*Meet the Beatles!* (Capitol, January 20, 1964) called itself “The First Album by England’s Phenomenal Pop Combo.” It wasn’t the first. A smaller label, Vee-Jay, had beaten it by ten days with *Introducing… the Beatles*. Still, for most American fans it was their first Beatles album.",
+  "story": [
+    {
+      "label": "The form",
+      "text": "Late 1962. A carton of singles reaches Capitol from London. Dave Dexter, who screens foreign records, plays “Love Me Do.” John Lennon’s harmonica, he said later, was “the worst thing I ever heard.” He checks a form and airmails it back the same day.\n\nTwo years later, Capitol’s president wants a report on British records taken and refused. Dexter will attach his carbon of the rejection, “as a museum piece.”"
+    },
+    {
+      "label": "Ten days",
+      "text": "British singles had mostly flopped for Capitol; Dexter’s report lists one from 1957 with sales of minus 80.\n\nVee-Jay, in Chicago, signed the Beatles instead. Dexter kept saying no, even to “She Loves You.” By the time Capitol wanted them, Vee-Jay had an album’s worth of master recordings, and it rushed them out first. Capitol sued.\n\n*Meet the Beatles!* followed. Among the people supervising its release was Dave Dexter."
+    }
+  ],
+  "closing": "Which of your own quick no’s would you keep as a museum piece?",
+  "related": [
+    {
+      "id": "MD000201",
+      "why": "The Beatles' American breakthrough"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "sixties-records",
+      "name": "The Beatles' Decade"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Black record label that introduced the Beatles to America (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/history/the-black-record-label-that-introduced-the-beatles-to-america-180979606/"
+    },
+    {
+      "kind": "read",
+      "title": "Dexter’s memos, and a recording of him telling it (UMKC)",
+      "url": "https://libweb.umkc.edu/exhibits/beatles"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Black Record Label That Introduced the Beatles to America",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-black-record-label-that-introduced-the-beatles-to-america-180979606/",
+      "accessed": "2026-12-27",
+      "supports": "Turn; Ten days: Capitol declined; Vee-Jay signed them"
+    },
+    {
+      "title": "The Black Record Label That Introduced the Beatles to America",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-black-record-label-that-introduced-the-beatles-to-america-180979606/",
+      "accessed": "2026-12-27",
+      "supports": "Headline; Cover: Vee-Jay’s was the first US album, ten days earlier"
+    },
+    {
+      "title": "The Black Record Label That Introduced the Beatles to America",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-black-record-label-that-introduced-the-beatles-to-america-180979606/",
+      "accessed": "2026-12-27",
+      "supports": "Ten days: Vee-Jay had been sent the masters"
+    },
+    {
+      "title": "The Black Record Label That Introduced the Beatles to America",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-black-record-label-that-introduced-the-beatles-to-america-180979606/",
+      "accessed": "2026-12-27",
+      "supports": "Ten days: rushed out"
+    },
+    {
+      "title": "The Black Record Label That Introduced the Beatles to America",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-black-record-label-that-introduced-the-beatles-to-america-180979606/",
+      "accessed": "2026-12-27",
+      "supports": "Ten days: Capitol sued"
+    },
+    {
+      "title": "The Black Record Label That Introduced the Beatles to America",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-black-record-label-that-introduced-the-beatles-to-america-180979606/",
+      "accessed": "2026-12-27",
+      "supports": "Ten days: in Chicago"
+    },
+    {
+      "title": "EMI-Capitol Singles Resumé: Dave Dexter Jr.’s confidential report to Alan Livingston, October 1, 1964 (scan)",
+      "publisher": "University of Missouri–Kansas City Libraries",
+      "url": "https://libweb.umkc.edu/Content/Images/exhibits/beatles/exhibit-dexter-memo-1964-10-01-singles-report.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The form: offered first; a carton of singles"
+    },
+    {
+      "title": "EMI-Capitol Singles Resumé: Dave Dexter Jr.’s confidential report to Alan Livingston, October 1, 1964 (scan)",
+      "publisher": "University of Missouri–Kansas City Libraries",
+      "url": "https://libweb.umkc.edu/Content/Images/exhibits/beatles/exhibit-dexter-memo-1964-10-01-singles-report.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The form: the 6 x 4 form, airmailed back the same day"
+    },
+    {
+      "title": "EMI-Capitol Singles Resumé: Dave Dexter Jr.’s confidential report to Alan Livingston, October 1, 1964 (scan)",
+      "publisher": "University of Missouri–Kansas City Libraries",
+      "url": "https://libweb.umkc.edu/Content/Images/exhibits/beatles/exhibit-dexter-memo-1964-10-01-singles-report.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The form; closing: the carbon, a museum piece"
+    },
+    {
+      "title": "EMI-Capitol Singles Resumé: Dave Dexter Jr.’s confidential report to Alan Livingston, October 1, 1964 (scan)",
+      "publisher": "University of Missouri–Kansas City Libraries",
+      "url": "https://libweb.umkc.edu/Content/Images/exhibits/beatles/exhibit-dexter-memo-1964-10-01-singles-report.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Ten days: British singles were mostly losers for Capitol (1956)"
+    },
+    {
+      "title": "EMI-Capitol Singles Resumé: Dave Dexter Jr.’s confidential report to Alan Livingston, October 1, 1964 (scan)",
+      "publisher": "University of Missouri–Kansas City Libraries",
+      "url": "https://libweb.umkc.edu/Content/Images/exhibits/beatles/exhibit-dexter-memo-1964-10-01-singles-report.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Ten days: sales of minus 80 (1957 list, page 2)"
+    },
+    {
+      "title": "How the Beatles Took America: Inside the Biggest Explosion in Rock & Roll History",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/how-the-beatles-took-america-inside-the-biggest-explosion-in-rock-roll-history-244557/",
+      "accessed": "2026-12-27",
+      "supports": "The form: late 1962; Dexter’s job"
+    },
+    {
+      "title": "How the Beatles Took America: Inside the Biggest Explosion in Rock & Roll History",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/how-the-beatles-took-america-inside-the-biggest-explosion-in-rock-roll-history-244557/",
+      "accessed": "2026-12-27",
+      "supports": "Ten days: he kept refusing, “She Loves You” included"
+    },
+    {
+      "title": "Record Executive From KC Rejected the Beatles, Scrambled to Get Back",
+      "publisher": "Flatland (Kansas City PBS)",
+      "url": "https://flatlandkc.org/arts-culture/record-executive-from-kc-rejected-the-beatles-scrambled-to-get-back/",
+      "accessed": "2026-12-27",
+      "supports": "The form: Lennon’s harmonica, Dexter’s own reason"
+    },
+    {
+      "title": "Memo from Alan W. Livingston to Dave Dexter, September 21, 1964 (scan)",
+      "publisher": "University of Missouri–Kansas City Libraries",
+      "url": "https://libweb.umkc.edu/Content/Images/exhibits/beatles/exhibit-dexter-memo-1964-09-21.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The form: the president asks for a report on the records taken and turned down"
+    },
+    {
+      "title": "Record Executive From KC Rejected the Beatles, Scrambled to Get Back",
+      "publisher": "Flatland (Kansas City PBS)",
+      "url": "https://flatlandkc.org/arts-culture/record-executive-from-kc-rejected-the-beatles-scrambled-to-get-back/",
+      "accessed": "2026-12-27",
+      "supports": "Ten days: Dexter and the album"
+    },
+    {
+      "title": "Record Album, \"Meet the Beatles!,\" 1964",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/350762?AssetId=THF31877",
+      "accessed": "2026-12-27",
+      "supports": "Cover: release date"
+    },
+    {
+      "title": "Record Album, \"Meet the Beatles!,\" 1964",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/350762?AssetId=THF31877",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the tagline"
+    },
+    {
+      "title": "'Meet The Beatles': American Beatlemaniacs Couldn't Get Enough",
+      "publisher": "uDiscover Music (Universal Music Group)",
+      "url": "https://www.udiscovermusic.com/stories/beatles-meet-the-beatles-album/",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the first Beatles album for most American fans"
+    },
+    {
+      "title": "How the Beatles Took America: Inside the Biggest Explosion in Rock & Roll History",
+      "publisher": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-features/how-the-beatles-took-america-inside-the-biggest-explosion-in-rock-roll-history-244557/",
+      "accessed": "2026-12-27",
+      "supports": "Related link: their first US number one"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.udiscovermusic.com/stories/beatles-meet-the-beatles-album/",
+    "description": "Front cover of Meet the Beatles! (Capitol Records, 1964): four half-lit portraits under the tagline “The First Album by England’s Phenomenal Pop Combo”",
+    "creator": "Capitol Records",
+    "credit": "Cover courtesy of Capitol Records, via uDiscover Music",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000109-drawing.svg",
+    "description": "Four circles, each half filled in shadow, set three across and one lower right, under two thin title rules"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

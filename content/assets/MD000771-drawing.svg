@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 24C91 24 87 31 87 39C87 46 82 51 80 58C76 76 74 96 72 116H128C126 96 124 76 120 58C118 51 113 46 113 39C113 31 109 24 100 24Z"/>
+    <path d="M100 31C95 31 93 35 93 40C93 45 96 49 100 49C104 49 107 45 107 40C107 35 105 31 100 31Z" stroke-width="1.1"/>
+    <path d="M88 56C94 60 106 60 112 56" stroke-width="1.1"/>
+    <path d="M80 60C71 68 62 72 53 73M78 73C71 78 62 80 54 79"/>
+    <path d="M120 60C129 68 138 72 147 73M122 73C129 78 138 80 146 79"/>
+    <path d="M33 70H55C55 78 50 82 44 82C38 82 33 78 33 70Z"/>
+    <path d="M44 66C38 62 38 56 43 51C43 55 46 55 46 48C51 53 53 62 47 66Z"/>
+    <path d="M152 48H160M153.500 48V60C147 63 145 68 145 73C145 80 150 83 156 83C162 83 167 80 167 73C167 68 165 63 158.500 60V48"/>
+    <path d="M146 71C149 69 152 73 156 71C160 69 163 73 166 71" stroke-width="1.1"/>
+    <path d="M94 66C92 82 91 98 90 112M106 66C108 82 109 98 110 112" stroke-width="0.900"/>
+  </g>
+  <text x="101" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NEITHER</text>
+</svg>

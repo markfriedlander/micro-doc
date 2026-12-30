@@ -1,0 +1,293 @@
+{
+  "id": "MD000486",
+  "subject": {
+    "title": "Christiaan Huygens – Wave Theory of Light",
+    "canon_ref": "canon.txt:174"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1690",
+    "kind": "published",
+    "start": 1690,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Two people can look into each other’s eyes at once.",
+  "turn": "If light were a stream of tiny bullets, how could that be?",
+  "body": "In his *Treatise on Light*, read to France’s Royal Academy of Sciences in 1678 and printed in 1690, Christiaan Huygens argued that light is not matter in flight but a motion spreading in waves, as sound does. Each point a wave reaches, he proposed, makes a wave of its own.",
+  "story": [
+    {
+      "label": "No arrows",
+      "text": "Huygens starts from something ordinary: rays from opposite directions cross without hindrance. So light, he reasons, cannot be matter flying from the object, as a shot or an arrow flies through air.\n\nIt must spread some other way: like sound through air, or rings on water after a stone. Later he gives a homely example: “two persons can at the same time see one another’s eyes.”"
+    },
+    {
+      "label": "Particular waves",
+      "text": "His key move, in the invisible “ethereal matter” he imagined carrying light: each particle a wave reaches passes its motion on, straight ahead and to the neighbours that touch it and resist its movement. So around each one spreads a small wave of its own, a “particular wave.”\n\nEach is infinitely feeble beside the main wave, Huygens wrote. Together, where their edges touch, they make its next front.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000486-b2.svg",
+        "description": "Huygens’s construction, schematic: from a point source, an arc of wave; small dashed circles centred on points along it; and a bolder outer arc touching all of them, the wave’s next front."
+      }
+    },
+    {
+      "label": "Slower in glass",
+      "text": "Now a test. Picture a straight wave front meeting glass at a slant. Suppose, Huygens says, the glass passes the motion on more slowly, by a third, say.\n\nThe end that enters first spreads its little waves less far in the same time, so the new front, touching them all, tilts, and the ray bends. From speeds alone he derived the known law of refraction."
+    },
+    {
+      "label": "No rhythm",
+      "text": "He knew his limits. Colours, he wrote in 1690, he had not touched, a subject “in which no one until now can boast of having succeeded.”\n\nHis waves had no beat: they should not be supposed, he warned, to “follow one another at equal distances.” His translator notes he had no idea of interference or of ordered trains of waves, parts of the fuller theory of Young and Fresnel."
+    },
+    {
+      "label": "The long wait",
+      "text": "Newton’s *Opticks* backed a particle theory of light, and it dominated. When Thomas Young showed light behaving like waves, from 1801 to 1803, his work was attacked as contrary to Newton and, the Whipple Museum says, largely ignored for over a decade.\n\nFresnel revived the wave theory around 1816. In April 1850 Léon Foucault showed light travels slower in water than in air: as the wave theory predicted."
+    }
+  ],
+  "meaning": "Huygens did not get it all right: his waves had no rhythm and explained no colours, and light is now understood to have properties of both waves and particles. But he began from something anyone can check: beams of light cross and carry on.",
+  "closing": "What must light be, for two gazes to cross without colliding?",
+  "related": [
+    {
+      "id": "MD000057",
+      "why": "Newton’s great book. Zeal for Newton’s ideas, Huygens’s translator suggests, is perhaps why the Treatise waited two centuries for an English edition."
+    },
+    {
+      "id": "MD000058",
+      "why": "Two centuries on, Einstein’s relativity turned on light’s speed staying the same for every observer."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Huygens, Treatise on Light: the opening chapter on rays and waves (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html"
+    },
+    {
+      "kind": "read",
+      "title": "Thomas Young’s Wave Experiments (Whipple Museum, Cambridge)",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Huygens' Traité de la lumière (extract)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Huygens_lumiere/",
+      "accessed": "2026-12-19",
+      "supports": "Body: published in 1690; argues light is a wave"
+    },
+    {
+      "title": "Huygens' Traité de la lumière (extract)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Huygens_lumiere/",
+      "accessed": "2026-12-19",
+      "supports": "No arrows: like sound, spreading in spherical surfaces or waves; waves on water when a stone is thrown"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: written in France and read to the Royal Academy of Science in 1678"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline and No arrows: two persons can at the same time see one another’s eyes"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-21",
+      "supports": "No arrows and Meaning: he starts from rays crossing without hindrance, and rules out matter in flight"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "No arrows: the eyes example comes later, among the effects his waves explain"
+    },
+    {
+      "title": "Huygens' Traité de la lumière (extract)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Huygens_lumiere/",
+      "accessed": "2026-12-19",
+      "supports": "No arrows: not the transmission of matter, as a projectile or an arrow flies; rays from opposite directions interpenetrate"
+    },
+    {
+      "title": "Christiaan Huygens (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/",
+      "accessed": "2026-12-19",
+      "supports": "Body and Particular waves: each point on the wave front acts as a new source"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Particular waves: each particle passes motion to all that touch it, making its own wave"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Particular waves: the medium is what Huygens calls Ethereal matter"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Particular waves: a wave around each particle; particular or partial wave"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Particular waves: each infinitely feeble compared with the main wave, which they compose"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Slower in glass: suppose the transparent body transmits the movement less quickly, by one-third"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Slower in glass: the new front is the common tangent of the partial waves"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Slower in glass: refraction’s law of sines from velocities alone; slower in glass and water"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "No rhythm: colours untouched"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "No rhythm: waves do not follow one another at equal distances"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "No rhythm: translator Silvanus Thompson on what Huygens lacked; later doctrine of Young and Fresnel"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "No rhythm: no interference, no ordered trains of waves"
+    },
+    {
+      "title": "Treatise on Light, by Christiaan Huygens (trans. Silvanus P. Thompson, 1912)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/14725/pg14725-images.html",
+      "accessed": "2026-12-19",
+      "supports": "Related (MD000057): the translator’s suggestion about Newton’s followers"
+    },
+    {
+      "title": "Thomas Young's Wave Experiments",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments",
+      "accessed": "2026-12-19",
+      "supports": "The long wait: Young’s experiments 1801–1803 suggested light behaves like waves"
+    },
+    {
+      "title": "Thomas Young's Wave Experiments",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments",
+      "accessed": "2026-12-19",
+      "supports": "The long wait: the dominant particle theory; criticism as contrary to Newton’s Opticks"
+    },
+    {
+      "title": "Thomas Young's Wave Experiments",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments",
+      "accessed": "2026-12-19",
+      "supports": "The long wait: ignored for over a decade; Fresnel revived the wave theory around 1816"
+    },
+    {
+      "title": "Thomas Young's Wave Experiments",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments",
+      "accessed": "2026-12-19",
+      "supports": "The long wait: the idea had been suggested by Huygens"
+    },
+    {
+      "title": "Thomas Young's Wave Experiments",
+      "publisher": "Whipple Museum of the History of Science, University of Cambridge",
+      "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/models/wave-machines/thomas-youngs-wave-experiments",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: light has properties of both waves and particles"
+    },
+    {
+      "title": "Jean Bernard Léon Foucault (biography)",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Foucault/",
+      "accessed": "2026-12-19",
+      "supports": "The long wait: Foucault, April 1850, light slower in water than air, as the wave theory predicted"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000486.jpg",
+    "render": "original",
+    "description": "Christiaan Huygens, half-length, his left hand on two books: an engraving by Gerard Edelinck after Jacques-Antoine Friquet de Vauroze, made 1687–88. The Rijksmuseum notes it was used in 1690 facing the title page of the Traité de la lumière.",
+    "creator": "Gerard Edelinck, after Jacques-Antoine Friquet de Vauroze",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Portret_van_Christiaan_Huygens,_RP-P-BI-7524.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Portret_van_Christiaan_Huygens%2C_RP-P-BI-7524.jpg",
+    "license": "CC0 1.0 (public domain dedication, Rijksmuseum)",
+    "credit": "Gerard Edelinck, Portrait of Christiaan Huygens, 1687–88. Rijksmuseum, Amsterdam (RP-P-BI-7524). CC0, via Wikimedia Commons.",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 5090 × 6464 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "d90ff7d63f16a478f990f9c967cb559ca7131f009bb78b8922057f7f4fbc4c2f",
+    "width": 1575,
+    "height": 2000,
+    "bytes": 1157812
+  },
+  "drawing": {
+    "file": "MD000486-drawing.svg",
+    "description": "Two eyes facing each other across the page, with a small lamp above each: arcs of waves spread from each lamp toward the far eye, solid from one and dashed from the other, crossing in the middle without interrupting one another."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

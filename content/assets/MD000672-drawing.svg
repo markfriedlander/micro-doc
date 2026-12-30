@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="68" r="36"/>
+    <circle cx="100.0" cy="43.0" r="7"/><circle cx="100.0" cy="43.0" r="4.5" stroke-width="0.8"/>
+    <g transform="translate(100.0 18.0) rotate(0)"><rect x="-10" y="-7" width="20" height="14" rx="3"/><path d="M-10 -10.5H10"/></g>
+    <circle cx="121.7" cy="80.5" r="7"/><circle cx="121.7" cy="80.5" r="4.5" stroke-width="0.8"/>
+    <g transform="translate(143.3 93.0) rotate(120)"><rect x="-10" y="-7" width="20" height="14" rx="3"/><path d="M-10 -10.5H10"/></g>
+    <circle cx="78.3" cy="80.5" r="7"/><circle cx="78.3" cy="80.5" r="4.5" stroke-width="0.8"/>
+    <g transform="translate(56.7 93.0) rotate(240)"><rect x="-10" y="-7" width="20" height="14" rx="3"/><path d="M-10 -10.5H10"/></g>
+    <ellipse cx="100" cy="69" rx="7" ry="4.6" fill="currentColor"/>
+    <path stroke-width="1" d="M94 66C90 64 89 61 91 58M106 66C110 64 111 61 109 58M91 58l-2.500 1M91 58l1.500 -2M109 58l2.500 1M109 58l-1.500 -2M93.500 71l-5 1.500M94.500 73l-4 3.500M106.500 71l5 1.500M105.500 73l4 3.500"/>
+    <path stroke-width="1" d="M12 122C28 128 36 112 44 100M50 82C40 60 54 24 88 20M112 20C146 24 160 60 150 82M156 100C164 112 172 128 188 122"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.5">TABLE FOR THREE</text>
+</svg>

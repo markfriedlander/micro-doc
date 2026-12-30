@@ -1,0 +1,249 @@
+{
+  "id": "MD000405",
+  "subject": {
+    "title": "The Universal Declaration of Human Rights",
+    "canon_ref": "canon.txt:127 The Universal Declaration of Human Rights"
+  },
+  "kind": "idea",
+  "category": "Society",
+  "date": {
+    "display": "1948",
+    "kind": "published",
+    "start": 1948,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In Paris, in 1948, not one nation voted against it.",
+  "turn": "Confucius and Aquinas both came up while it was drafted.",
+  "body": "The Universal Declaration of Human Rights was adopted by the UN General Assembly in Paris on 10 December 1948, with eight nations abstaining and none against. Drafted in under two years by people of different legal and cultural backgrounds, it sets out rights for every person, everywhere.",
+  "story": [
+    {
+      "label": "Confucius or Aquinas",
+      "text": "February 1947. Eleanor Roosevelt, chair of the new Commission on Human Rights, has three colleagues to tea. She recalled China’s Peng-chun Chang arguing that the Declaration should reflect more than Western ideas. Lebanon’s Charles Malik countered with Thomas Aquinas.\n\nAt one point Chang suggested the Secretariat spend months studying Confucianism. Its human rights director, Canada’s John Humphrey, wrote the preliminary draft; France’s René Cassin drew on it for his own."
+    },
+    {
+      "label": "All human beings",
+      "text": "Women delegates pressed for women’s rights to be written in. India’s Hansa Mehta is widely credited with changing Article 1 from “All men are born free and equal” to “All human beings.” It now reads: “All human beings are born free and equal in dignity and rights.”\n\nIn Paris, Chile’s Hernán Santa Cruz felt “genuine solidarity and brotherhood among men and women from all latitudes.”"
+    }
+  ],
+  "meaning": "One way to read it: the drafters did not need to agree on why people have rights to agree on which. The list has travelled: translated into over 500 languages, it is widely credited with inspiring more than seventy human rights treaties.",
+  "closing": "Where do human rights begin? “In small places, close to home,” said Eleanor Roosevelt.",
+  "related": [
+    {
+      "id": "MD000237",
+      "why": "Set its “all men are created equal” beside Article 1’s “All human beings are born free and equal.”"
+    },
+    {
+      "id": "MD000220",
+      "why": "An older attempt to write down limits on power, in 1215."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "rule-of-law",
+      "name": "Law, Rights and Self-Rule"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Universal Declaration of Human Rights",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "accessed": "2026-12-19",
+      "supports": "Body: proclaimed in Paris on 10 December 1948; drafted by people of different backgrounds"
+    },
+    {
+      "title": "History of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Headline and body: adopted with eight abstentions and none dissenting"
+    },
+    {
+      "title": "History of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Body: composed in less than two years"
+    },
+    {
+      "title": "History of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Body: rights of every individual everywhere"
+    },
+    {
+      "title": "Drafters of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/drafters-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Confucius or Aquinas: Eleanor Roosevelt chaired; Chang (China), Malik (Lebanon)"
+    },
+    {
+      "title": "History of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Confucius or Aquinas: Chang said the Declaration should reflect more than Western ideas"
+    },
+    {
+      "title": "History of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Confucius or Aquinas: Malik replied with Aquinas"
+    },
+    {
+      "title": "History of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Confucius or Aquinas: Chang suggested the Secretariat study Confucianism"
+    },
+    {
+      "title": "Drafters of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/drafters-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Confucius or Aquinas: Chang of China and Malik of Lebanon on the Commission"
+    },
+    {
+      "title": "Universal Declaration of Human Rights",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "accessed": "2026-12-19",
+      "supports": "All human beings: women delegates; Hansa Mehta widely credited with the change to Article 1"
+    },
+    {
+      "title": "Universal Declaration of Human Rights",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "accessed": "2026-12-19",
+      "supports": "All human beings: women delegates played a key role in including women's rights"
+    },
+    {
+      "title": "Universal Declaration of Human Rights",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "accessed": "2026-12-19",
+      "supports": "All human beings: the text of Article 1"
+    },
+    {
+      "title": "History of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "All human beings: Santa Cruz on the atmosphere in Paris"
+    },
+    {
+      "title": "Universal Declaration of Human Rights",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: translated into over 500 languages; inspired more than seventy treaties"
+    },
+    {
+      "title": "Universal Declaration of Human Rights",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "accessed": "2026-12-19",
+      "supports": "Meaning: widely recognized as having inspired more than seventy human rights treaties"
+    },
+    {
+      "title": "In Your Hands: A Guide for Community Action",
+      "publisher": "Carnegie Council for Ethics in International Affairs",
+      "url": "https://www.carnegiecouncil.org/media/series/100-for-100/in-your-hands-a-guide-for-community-action",
+      "accessed": "2026-12-19",
+      "supports": "Closing: Eleanor Roosevelt's 'small places, close to home' (UN remarks, 27 March 1958)"
+    },
+    {
+      "title": "Quotations by Eleanor Roosevelt",
+      "publisher": "The Eleanor Roosevelt Papers Project, George Washington University",
+      "url": "https://erpapers.columbian.gwu.edu/node/848",
+      "accessed": "2026-12-19",
+      "supports": "Closing: the remark dates from her UN remarks of 27 March 1958"
+    },
+    {
+      "title": "History of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "accessed": "2026-12-19",
+      "supports": "Confucius or Aquinas: Humphrey, Director of the UN's Human Rights Division, prepared the blueprint"
+    },
+    {
+      "title": "Drafting History: First Session of the Human Rights Commission",
+      "publisher": "Columbia Center for New Media Teaching and Learning, Columbia University",
+      "url": "https://ccnmtl.columbia.edu/projects/mmt/udhr/udhr_general/drafting_history_overview_first_session_of_the_human_rights_commission_4.html",
+      "accessed": "2026-12-21",
+      "supports": "Confucius or Aquinas: Roosevelt had Chang, Malik and Humphrey to her apartment after the first session"
+    },
+    {
+      "title": "Drafting History: First Session of the Human Rights Commission",
+      "publisher": "Columbia Center for New Media Teaching and Learning, Columbia University",
+      "url": "https://ccnmtl.columbia.edu/projects/mmt/udhr/udhr_general/drafting_history_overview_first_session_of_the_human_rights_commission_4.html",
+      "accessed": "2026-12-21",
+      "supports": "Confucius or Aquinas: the meeting was in February 1947, over tea"
+    },
+    {
+      "title": "Drafters of the Declaration",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/about-us/udhr/drafters-of-the-declaration",
+      "accessed": "2026-12-21",
+      "supports": "Confucius or Aquinas: Humphrey wrote the preliminary draft"
+    },
+    {
+      "title": "René Cassin and the Daughter of Time: The First Draft of the Universal Declaration of Human Rights",
+      "publisher": "Fontanus, McGill University Library",
+      "url": "https://fontanus.library.mcgill.ca/article/view/18/17",
+      "accessed": "2026-12-21",
+      "supports": "Confucius or Aquinas: Cassin drew on Humphrey's draft for his own"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "History of the Declaration (United Nations)",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
+    },
+    {
+      "kind": "read",
+      "title": "Read the Universal Declaration of Human Rights (United Nations)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000405.jpg",
+    "render": "original",
+    "description": "Eleanor Roosevelt holds up a large poster of the Universal Declaration of Human Rights, its title printed beside the UN emblem, Lake Success, New York, November 1949.",
+    "creator": "FDR Presidential Library & Museum",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Eleanor_Roosevelt_UDHR.jpg",
+    "license": "CC BY 2.0",
+    "credit": "FDR Presidential Library & Museum, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 5912 × 4640 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "a44a8f359d80257826dba39ae09496341e73ebbc541ca15aa9513758dc114238",
+    "width": 2000,
+    "height": 1569,
+    "bytes": 488232
+  },
+  "drawing": {
+    "file": "MD000405-drawing.svg",
+    "description": "A page of text lines, the first line struck through with a caret above it where new words are inserted: an edit to Article 1."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

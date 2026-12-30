@@ -1,0 +1,211 @@
+{
+  "id": "MD000449",
+  "format": 2,
+  "subject": {
+    "title": "Azerbaijan",
+    "canon_ref": "canon.txt:1311"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": null
+  },
+  "headline": "In Azerbaijan, fire comes out of the ground.",
+  "turn": "First the ground drew pilgrims. Then it drew oil barons.",
+  "body": "Near Baku, on Azerbaijan’s Absheron Peninsula, gas seeping from deep underground has long burst into flame. Fire worshippers built a temple over it. The same ground held oil, and in the 19th century that became an industry: by 1901, the government says, more than half the world’s supply.",
+  "story": [
+    {
+      "label": "House of fire",
+      "text": "Surakhany, in greater Baku on the Absheron Peninsula. A pentagonal temple encloses an open courtyard, with an altar on four pillars at its centre. It was built in the 17th and 18th centuries, a petroleum journal says, for Hindu, Sikh and Zoroastrian worship.\n\nAzerbaijan’s entry on UNESCO’s Tentative List calls it a pilgrimage centre for fire worshippers from Multan, who also traded with the Caspian region."
+    },
+    {
+      "label": "The oil",
+      "text": "This was old oil country. Marco Polo is said to have described a spring near the Georgian border gushing enough to load a hundred ships. By the 16th century, the government says, nearly 500 wells stood around Baku; in 1846 one at Bibiheybat became the world’s first to yield oil industrially.\n\nThe Nobel brothers arrived in the 1870s. By 1901, officials say, Azerbaijan produced more than half the world’s oil.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000449-b2.jpg",
+        "description": "A 1903 halftone print captioned The Baku Oil Wells: a field of tall derricks.",
+        "creator": "Unknown author (halftone print, 1903)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:1903_Baku_Oil_Wells.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/1903_Baku_Oil_Wells.jpg",
+        "license": "Public domain (published 1903)",
+        "credit": "Unknown author, 1903, public domain, via Wikimedia Commons",
+        "accessed": "2026-12-19",
+        "modifications": "None: the Commons file as downloaded (1500 × 965).",
+        "restrictions": null,
+        "sha256": "d09a36f6600bf9017d3268552f421639418aed01b2224bc071fc40b4d5667d40",
+        "width": 1500,
+        "height": 965,
+        "bytes": 115445
+      }
+    },
+    {
+      "label": "Fire by pipe",
+      "text": "After 1883, with petroleum plants installed at Surakhany, worship at the temple ceased, the UNESCO entry records.\n\nThen the flames themselves failed. The natural seeps stopped flowing in the 1960s, and the Soviets piped gas in; a fire temple, a petroleum journal remarks, was still good for tourism. Outside Baku, at Yanar Dag, a ten-meter-long wall of fire has burned from methane seeps for decades."
+    }
+  ],
+  "closing": "What is a sacred flame worth when it comes through a pipe?",
+  "related": [
+    {
+      "id": "MD000172",
+      "why": "Edwin Drake’s 1859 well in Pennsylvania; Azerbaijan’s government dates an industrial well at Bibiheybat to 1846."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Azerbaijan: The Land of Unquenchable Fire (Journal of Petroleum Technology)",
+      "url": "https://jpt.spe.org/azerbaijan-the-land-of-unquenchable-fire"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Azerbaijan: The Land of Unquenchable Fire",
+      "publisher": "Journal of Petroleum Technology (Society of Petroleum Engineers)",
+      "url": "https://jpt.spe.org/azerbaijan-the-land-of-unquenchable-fire",
+      "accessed": "2026-12-19",
+      "supports": "Body: gas seeping from deep underground burst into flame on the Absheron Peninsula near Baku; pilgrims prayed at temples built there"
+    },
+    {
+      "title": "Azerbaijan: The Land of Unquenchable Fire",
+      "publisher": "Journal of Petroleum Technology (Society of Petroleum Engineers)",
+      "url": "https://jpt.spe.org/azerbaijan-the-land-of-unquenchable-fire",
+      "accessed": "2026-12-19",
+      "supports": "The oil: Marco Polo is said to have described a spring of oil near the Georgian border"
+    },
+    {
+      "title": "Azerbaijan: The Land of Unquenchable Fire",
+      "publisher": "Journal of Petroleum Technology (Society of Petroleum Engineers)",
+      "url": "https://jpt.spe.org/azerbaijan-the-land-of-unquenchable-fire",
+      "accessed": "2026-12-19",
+      "supports": "The oil: the Nobel brothers arrived in the 1870s"
+    },
+    {
+      "title": "Azerbaijan: The Land of Unquenchable Fire",
+      "publisher": "Journal of Petroleum Technology (Society of Petroleum Engineers)",
+      "url": "https://jpt.spe.org/azerbaijan-the-land-of-unquenchable-fire",
+      "accessed": "2026-12-19",
+      "supports": "Fire by pipe: seeps stopped in the 1960s; the Soviets piped gas in; good for tourism"
+    },
+    {
+      "title": "Azerbaijan: The Land of Unquenchable Fire",
+      "publisher": "Journal of Petroleum Technology (Society of Petroleum Engineers)",
+      "url": "https://jpt.spe.org/azerbaijan-the-land-of-unquenchable-fire",
+      "accessed": "2026-12-19",
+      "supports": "Fire by pipe: Yanar Dag’s 10-meter-long wall of fire from methane seeps, outside Baku"
+    },
+    {
+      "title": "Azerbaijan: The Land of Unquenchable Fire",
+      "publisher": "Journal of Petroleum Technology (Society of Petroleum Engineers)",
+      "url": "https://jpt.spe.org/azerbaijan-the-land-of-unquenchable-fire",
+      "accessed": "2026-12-21",
+      "supports": "House of fire: built in the 17th and 18th centuries for Hindu, Sikh and Zoroastrian worship"
+    },
+    {
+      "title": "Surakhany, Atashgyakh (Fire-worshippers, temple-museum at Surakhany), Baku",
+      "publisher": "UNESCO World Heritage Centre (Tentative List)",
+      "url": "https://whc.unesco.org/en/tentativelists/1172",
+      "accessed": "2026-12-19",
+      "supports": "House of fire: the Tentative List entry is the state’s own (Azerbaijan’s)"
+    },
+    {
+      "title": "Surakhany, Atashgyakh (Fire-worshippers, temple-museum at Surakhany), Baku",
+      "publisher": "UNESCO World Heritage Centre (Tentative List)",
+      "url": "https://whc.unesco.org/en/tentativelists/1172",
+      "accessed": "2026-12-19",
+      "supports": "House of fire: Surakhany, in greater Baku on the Absheron Peninsula"
+    },
+    {
+      "title": "Surakhany, Atashgyakh (Fire-worshippers, temple-museum at Surakhany), Baku",
+      "publisher": "UNESCO World Heritage Centre (Tentative List)",
+      "url": "https://whc.unesco.org/en/tentativelists/1172",
+      "accessed": "2026-12-19",
+      "supports": "House of fire: pentagonal complex, open courtyard, altar on four pillars; the entry dates the present buildings to the 17th century"
+    },
+    {
+      "title": "Surakhany, Atashgyakh (Fire-worshippers, temple-museum at Surakhany), Baku",
+      "publisher": "UNESCO World Heritage Centre (Tentative List)",
+      "url": "https://whc.unesco.org/en/tentativelists/1172",
+      "accessed": "2026-12-19",
+      "supports": "House of fire: pilgrimage centre for fire worshippers from Multan, who also traded with the Caspian area"
+    },
+    {
+      "title": "Surakhany, Atashgyakh (Fire-worshippers, temple-museum at Surakhany), Baku",
+      "publisher": "UNESCO World Heritage Centre (Tentative List)",
+      "url": "https://whc.unesco.org/en/tentativelists/1172",
+      "accessed": "2026-12-19",
+      "supports": "Fire by pipe: worship ceased after 1883 with petroleum plants at Surakhany"
+    },
+    {
+      "title": "History of the development of the oil industry",
+      "publisher": "Ministry of Energy of the Republic of Azerbaijan",
+      "url": "https://minenergy.gov.az/en/neft/neft-senayesinin-inkisaf-tarixi",
+      "accessed": "2026-12-19",
+      "supports": "The oil: 1846, Bibiheybat, oil first extracted industrially (the government’s claim)"
+    },
+    {
+      "title": "History of the development of the oil industry",
+      "publisher": "Ministry of Energy of the Republic of Azerbaijan",
+      "url": "https://minenergy.gov.az/en/neft/neft-senayesinin-inkisaf-tarixi",
+      "accessed": "2026-12-21",
+      "supports": "The oil: nearly 500 wells around Baku by the 16th century"
+    },
+    {
+      "title": "History of the development of the oil industry",
+      "publisher": "Ministry of Energy of the Republic of Azerbaijan",
+      "url": "https://minenergy.gov.az/en/neft/neft-senayesinin-inkisaf-tarixi",
+      "accessed": "2026-12-21",
+      "supports": "Body: the oil industry grew in the 19th century, Surakhany’s field included"
+    },
+    {
+      "title": "History of the development of the oil industry",
+      "publisher": "Ministry of Energy of the Republic of Azerbaijan",
+      "url": "https://minenergy.gov.az/en/neft/neft-senayesinin-inkisaf-tarixi",
+      "accessed": "2026-12-19",
+      "supports": "Body and The oil: by 1901, more than half the world’s oil"
+    },
+    {
+      "title": "History of the development of the oil industry",
+      "publisher": "Ministry of Energy of the Republic of Azerbaijan",
+      "url": "https://minenergy.gov.az/en/neft/neft-senayesinin-inkisaf-tarixi",
+      "accessed": "2026-12-19",
+      "supports": "The oil: the Nobel Brothers Oil Company founded in 1876"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000449.jpg",
+    "render": "original",
+    "description": "The courtyard of the Ateshgah fire temple at Surakhany, near Baku, with the altar pavilion at its centre and the enclosing walls behind.",
+    "creator": "En Merker",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Ateshgah_complex.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Interior_of_the_Ateshgah_complex.jpg",
+    "license": "CC0 1.0 (public domain dedication)",
+    "credit": "En Merker, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 4032 × 3024 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "15e77282dbcac9fe21540f74aeef7ba71f91c602f4f7e964eb8fa3678e46f40c",
+    "width": 2000,
+    "height": 1500,
+    "bytes": 893833
+  },
+  "drawing": {
+    "file": "MD000449-drawing.svg",
+    "description": "A small arched temple with a flame inside and, beside it, two oil derricks, all standing over one dashed seam of gas and oil underground."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

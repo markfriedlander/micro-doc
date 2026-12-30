@@ -1,0 +1,351 @@
+{
+  "id": "MD000882",
+  "subject": {
+    "title": "Raja Ampat Islands — Indonesia",
+    "canon_ref": "canon.txt:935"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": {
+    "display": null,
+    "kind": null,
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In one legend, Raja Ampat’s kings hatched from eggs.",
+  "turn": "Now sharks hatch there too, from eggs flown in by plane.",
+  "body": "Raja Ampat, “the four kings,” is an archipelago of some 1,500 islands off Indonesian Papua, with about three-quarters of the world’s known coral species. Protection brought most of its reef sharks back. The zebra shark needed more: a delivery of eggs from aquariums overseas.",
+  "story": [
+    {
+      "label": "Three sharks",
+      "text": "Raja Ampat’s first marine sanctuary was declared in 1993. After years of poaching and dynamite fishing, protection took hold from 2004: patrols, then a ban on fishing for sharks. By the mid-2010s, blacktip and whitetip reef sharks had rebounded.\n\nZebra sharks hadn’t. In 15,000 hours of surveys between 2001 and 2021, researchers saw three. Experts estimated that about 20 were left, and thought them unlikely to last without help.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000882-b1.jpg",
+        "description": "An adult zebra shark seen from above, gliding over a reef in New South Wales, Australia: spotted, not striped, with a tail nearly as long as its body. Only the young have stripes.",
+        "creator": "marsyd (iNaturalist)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Zebra_Shark,_New_South_Wales,_Australia_imported_from_iNaturalist_photo_462019021.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Zebra_Shark%2C_New_South_Wales%2C_Australia_imported_from_iNaturalist_photo_462019021.png",
+        "license": "CC0",
+        "credit": "Photo: marsyd, via iNaturalist and Wikimedia Commons (CC0)",
+        "accessed": "2026-12-29",
+        "modifications": "Converted from PNG to JPEG and downscaled from 2048 to 2000 px wide with sips. No crop.",
+        "restrictions": null,
+        "sha256": "cf224f1127219ffddf6de137c93cf410b32f82cc2e1a88da39fe9df9cb23be09",
+        "bytes": 591872,
+        "width": 2000,
+        "height": 1002
+      }
+    },
+    {
+      "label": "Ship on Monday",
+      "text": "Aquariums had the opposite problem. Zebra sharks laid so many eggs there that many kept the sexes apart.\n\nIn 2022 the first batch left Sydney, bagged in seawater. A clerical error held it at Jakarta customs on a Friday. Conservation International counted seven eggs: two dead, probably from lack of oxygen, two infertile, three hatched.\n\n“Now we ship the eggs on a Monday,” said Mark Erdmann, whose idea it was."
+    },
+    {
+      "label": "Shark nannies",
+      "text": "At Raja Ampat’s nurseries, young local scientists called “shark nannies” clean the eggs, then feed the pups live snails, clams and crabs so they learn to fend for themselves. At about a meter long, the sharks are let go.\n\nBy July 2026, 75 had been released, toward a goal of 500. How many survive their first months in the wild, a 2025 report said, still wasn’t known."
+    },
+    {
+      "label": "Karen",
+      "text": "Fishing hit the species so hard, one researcher says, that Indonesia’s youngest generations have no name for it.\n\nThe pups get names. In 2026 a reporter heard about a video sent in by a local fisher. A pup was swimming toward boats with baited lines, so the fisher leapt in and grabbed it. Its spots gave it away: Karen, released eight months before."
+    }
+  ],
+  "closing": "What near you has grown so rare that it’s losing its name?",
+  "related": [
+    {
+      "id": "MD000134",
+      "why": "The line that divides Indonesia’s animals divides its zebra sharks, too."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "environmental-movement",
+      "name": "The Environmental Movement"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Sharks on a Plane: the eggs’ journey from Chicago (Inside Climate News)",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/"
+    },
+    {
+      "kind": "read",
+      "title": "The first three pups, told by the team (Conservation International)",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "image": {
+    "status": "obtained",
+    "file": "MD000882.jpg",
+    "render": "original",
+    "description": "Wayag, in the north of Raja Ampat, seen from a hilltop: steep, forested limestone islands rising from a turquoise lagoon under a pale sky.",
+    "creator": "Elias Levy",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Wayag_Island,_Raja_Ampat_(14467281965).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Wayag_Island%2C_Raja_Ampat_%2814467281965%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Photo: Elias Levy, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 4032 × 2688 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "5c44661a793e8a25ecfd69cdf75653c8fd37b8b27c9a2b12476ba14a6b630e60",
+    "bytes": 525427,
+    "width": 2000,
+    "height": 1333
+  },
+  "drawing": {
+    "file": "MD000882-drawing.svg",
+    "description": "A shark’s leathery egg case, a small striped pup curled inside, with a luggage tag tied to one corner. Labelled SHIP ON A MONDAY."
+  },
+  "sources": [
+    {
+      "title": "A holistic approach to manta ray conservation in the Papuan Bird’s Head Seascape: Resounding success, ongoing challenges (Setyawan and others, PDF)",
+      "publisher": "Marine Policy, 2022",
+      "url": "https://birdsheadseascape.com/download/research/conservation/Setyawan-2022BHSmantarayconservation_2.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: the first marine sanctuary, 1993"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: protection from 2004, after poaching and dynamite fishing"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: patrols, then a ban"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: reef sharks rebounded; zebra sharks did not"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: the zebra shark was the exception"
+    },
+    {
+      "title": "Rewilding program ships eggs around the world to restore Raja Ampat zebra sharks",
+      "publisher": "Mongabay, April 2024",
+      "url": "https://news.mongabay.com/2024/04/rewilding-program-ships-eggs-around-the-world-to-restore-raja-ampat-zebra-sharks/",
+      "accessed": "2026-12-29",
+      "supports": "Body: most reef sharks are back"
+    },
+    {
+      "title": "Rewilding program ships eggs around the world to restore Raja Ampat zebra sharks",
+      "publisher": "Mongabay, April 2024",
+      "url": "https://news.mongabay.com/2024/04/rewilding-program-ships-eggs-around-the-world-to-restore-raja-ampat-zebra-sharks/",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: 15,000 hours, three animals"
+    },
+    {
+      "title": "Rewilding program ships eggs around the world to restore Raja Ampat zebra sharks",
+      "publisher": "Mongabay, April 2024",
+      "url": "https://news.mongabay.com/2024/04/rewilding-program-ships-eggs-around-the-world-to-restore-raja-ampat-zebra-sharks/",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: about 20 left"
+    },
+    {
+      "title": "Rewilding program ships eggs around the world to restore Raja Ampat zebra sharks",
+      "publisher": "Mongabay, April 2024",
+      "url": "https://news.mongabay.com/2024/04/rewilding-program-ships-eggs-around-the-world-to-restore-raja-ampat-zebra-sharks/",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: unlikely to recover without help"
+    },
+    {
+      "title": "Population Viability Analysis (PVA) Report for Population Augmentation of Zebra Sharks in Raja Ampat, Indonesia, by Kathy Traylor-Holzer, archived copy (PDF)",
+      "publisher": "IUCN SSC Conservation Planning Specialist Group, May 2021",
+      "url": "https://web.archive.org/web/20240418133903id_/https://www.cbsg.org/sites/cbsg.org/files/documents/Zebra%20Shark%20PVA%20Final%20Report_May2021.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Three sharks: the experts’ own assessment of the 20 or so left"
+    },
+    {
+      "title": "Raja Ampat",
+      "publisher": "Indonesia’s official tourism site",
+      "url": "https://www.indonesia.travel/gb-en/destination/maluku-papua/southwest-papua/raja-ampat/",
+      "accessed": "2026-12-29",
+      "supports": "Headline: the legend of the eggs"
+    },
+    {
+      "title": "Raja Ampat",
+      "publisher": "Indonesia’s official tourism site",
+      "url": "https://www.indonesia.travel/gb-en/destination/maluku-papua/southwest-papua/raja-ampat/",
+      "accessed": "2026-12-29",
+      "supports": "Body: the name, and some 1,500 islands"
+    },
+    {
+      "title": "Rewilding program ships eggs around the world to restore Raja Ampat zebra sharks",
+      "publisher": "Mongabay, April 2024",
+      "url": "https://news.mongabay.com/2024/04/rewilding-program-ships-eggs-around-the-world-to-restore-raja-ampat-zebra-sharks/",
+      "accessed": "2026-12-29",
+      "supports": "Body: three-quarters of known coral species"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: so many eggs that males and females were separated"
+    },
+    {
+      "title": "Rewilding program ships eggs around the world to restore Raja Ampat zebra sharks",
+      "publisher": "Mongabay, April 2024",
+      "url": "https://news.mongabay.com/2024/04/rewilding-program-ships-eggs-around-the-world-to-restore-raja-ampat-zebra-sharks/",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: the first shipment, August 2022, from Sydney"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: seven eggs by Conservation International’s count, bagged in seawater"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: held in Jakarta on a Friday"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: two embryos died"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: two eggs infertile, three left"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: three hatched"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: Erdmann’s line"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Ship on Monday: whose idea"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Shark nannies: who they are, and cleaning the eggs"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Shark nannies: live food"
+    },
+    {
+      "title": "How an extraordinary new effort is giving sharks a fighting chance",
+      "publisher": "Conservation International",
+      "url": "https://conservation.org/blog/how-an-extraordinary-new-effort-is-giving-sharks-a-fighting-chance",
+      "accessed": "2026-12-29",
+      "supports": "Shark nannies: released at about a meter"
+    },
+    {
+      "title": "The ReSharker, Issue 9 (PDF)",
+      "publisher": "ReShark, 2026",
+      "url": "https://birdsheadseascape.com/download/fact-sheets/TheReSharker-Issue9.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Shark nannies: 75 released by July 2026"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Shark nannies: the goal of 500"
+    },
+    {
+      "title": "Population Viability Analysis of the Indo-Pacific Leopard Shark in Thailand and Indonesia: An Addendum (PDF)",
+      "publisher": "IUCN SSC Conservation Planning Specialist Group, November 2025",
+      "url": "https://wildaid.org/wp-content/uploads/2025/12/Miller_StAR-PVA.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Shark nannies: survival after release not known"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Karen: no name for the shark (Steve Kessel, Shedd Aquarium)"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Karen: the fisher’s video"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Karen: known by her spots, eight months on"
+    },
+    {
+      "title": "Sharks on a Plane",
+      "publisher": "Inside Climate News, August 2026",
+      "url": "https://insideclimatenews.org/news/12082026/indonesia-zebra-shark-repopulation/",
+      "accessed": "2026-12-29",
+      "supports": "Link to Indonesia: the Wallace Line divides zebra sharks"
+    },
+    {
+      "title": "Rewilding program ships eggs around the world to restore Raja Ampat zebra sharks",
+      "publisher": "Mongabay, April 2024",
+      "url": "https://news.mongabay.com/2024/04/rewilding-program-ships-eggs-around-the-world-to-restore-raja-ampat-zebra-sharks/",
+      "accessed": "2026-12-29",
+      "supports": "Picture: tail nearly as long as the body"
+    },
+    {
+      "title": "Rewilding program ships eggs around the world to restore Raja Ampat zebra sharks",
+      "publisher": "Mongabay, April 2024",
+      "url": "https://news.mongabay.com/2024/04/rewilding-program-ships-eggs-around-the-world-to-restore-raja-ampat-zebra-sharks/",
+      "accessed": "2026-12-29",
+      "supports": "Picture: stripes only when young"
+    }
+  ],
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

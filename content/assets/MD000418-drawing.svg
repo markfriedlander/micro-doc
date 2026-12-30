@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="100" cy="66" rx="64" ry="46"/>
+    <circle cx="94" cy="66" r="56" stroke-dasharray="2 3" stroke-width="1"/>
+    <circle cx="55.5" cy="66" r="4" fill="currentColor"/>
+    <circle cx="100" cy="20" r="2.6" fill="currentColor"/>
+    <path d="M114 19v-9M111 19h6M111 10h6" stroke-width="1"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">EIGHT MINUTES</text>
+</svg>

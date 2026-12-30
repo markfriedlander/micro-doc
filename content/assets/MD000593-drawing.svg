@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62 52C62 28 80 16 100 16s38 12 38 36M95 16V9h10v7M100 9V3M98 5h4"/>
+    <path d="M58 52h84M64 52v34M136 52v34M20 86h44M136 86h44M20 86V68h38V52M180 86V68h-38V52"/>
+    <path d="M88 86V66M112 86V66M86 66h28M89 66c3-8 19-8 22 0"/>
+    <path d="M94 86v-8h12v8"/>
+    <path d="M64 86h72"/>
+    <path d="M95 114V94h10v20M95 103h10M90 114h20"/>
+    <path d="M94 118h12v7H94z" fill="currentColor"/>
+    <path d="M28 114V98h18v16zM52 114V98h18v16zM130 114V98h18v16zM154 114V98h18v16z" stroke-width="1"/>
+    <g fill="currentColor" stroke="none">
+      <circle cx="33" cy="103" r=".9"/><circle cx="40" cy="106" r=".9"/><circle cx="35" cy="110" r=".9"/>
+      <circle cx="57" cy="104" r=".9"/><circle cx="64" cy="102" r=".9"/><circle cx="62" cy="109" r=".9"/>
+      <circle cx="135" cy="103" r=".9"/><circle cx="142" cy="106" r=".9"/><circle cx="137" cy="110" r=".9"/>
+      <circle cx="159" cy="104" r=".9"/><circle cx="166" cy="102" r=".9"/><circle cx="164" cy="109" r=".9"/>
+    </g>
+    <path d="M100 22v40" stroke-width="1" stroke-dasharray="2 4"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">OVER ONE GRAVE</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 10V20"/><circle cx="100" cy="30" r="10"/>
+    <path d="M90 30H110M92 24.500H108M92 35.500H108M100 20C94 25 94 35 100 40M100 20C106 25 106 35 100 40" stroke-width="0.8"/>
+    <path d="M91 44L76 112M109 44L124 112" stroke-dasharray="2 5" stroke-width="1"/>
+    <g transform="translate(24 106) scale(1)"><circle cx="-6" cy="-25" r="3.6"/><circle cx="6" cy="-25" r="3.6"/><path d="M-6-21V-8L-9 4M-6-8L-3 4M6-21V-8L9 4M6-8L3 4M-6-17L5-14M6-18L-5-11"/></g><g transform="translate(52 108) scale(1)"><circle cx="-6" cy="-25" r="3.6"/><circle cx="6" cy="-25" r="3.6"/><path d="M-6-21V-8L-9 4M-6-8L-3 4M6-21V-8L9 4M6-8L3 4M-6-17L5-14M6-18L-5-11"/></g><g transform="translate(148 108) scale(1)"><circle cx="-6" cy="-25" r="3.6"/><circle cx="6" cy="-25" r="3.6"/><path d="M-6-21V-8L-9 4M-6-8L-3 4M6-21V-8L9 4M6-8L3 4M-6-17L5-14M6-18L-5-11"/></g><g transform="translate(176 106) scale(1)"><circle cx="-6" cy="-25" r="3.6"/><circle cx="6" cy="-25" r="3.6"/><path d="M-6-21V-8L-9 4M-6-8L-3 4M6-21V-8L9 4M6-8L3 4M-6-17L5-14M6-18L-5-11"/></g>
+    <circle cx="101" cy="74" r="4.200" fill="currentColor"/>
+    <path d="M100.500 79L99 95L90 110M99 95L109 103L105 113M100 83L89 77L85 67M100 83L112 85L119 76" stroke-width="2.2"/>
+  </g>
+  <text x="100" y="137" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">118 BPM</text>
+</svg>

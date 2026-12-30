@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="16" width="152" height="100"/>
+    <path d="M100 16v100M24 66h152" stroke-width="1"/>
+    <path d="M24 86q30-3 60 0t60 0 32 0" stroke-width="0.8"/>
+    <path d="M30 98q20-2 40 0M110 102q24-2 48 0" stroke-width="0.6"/>
+    <path d="M128 86q8-6 18-6t16 6"/>
+    <path d="M140 80l2-24h6l2 24"/>
+    <path d="M141 68h8" stroke-width="1"/>
+    <path d="M140 56h10l-5-5z"/>
+    <path d="M151 53l10-3M151 55l10 1" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TO THE LIGHTHOUSE</text>
+</svg>

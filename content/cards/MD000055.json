@@ -1,0 +1,242 @@
+{
+  "id": "MD000055",
+  "subject": {
+    "title": "CRISPR-Cas9 Gene Editing",
+    "canon_ref": "canon.txt:225"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "2012",
+    "kind": "published",
+    "start": 2012,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Scissors borrowed from bacteria",
+  "turn": "Why would a microbe keep pieces of its enemies?",
+  "body": "CRISPR-Cas9 comes from a defense some bacteria use against viruses: keep a scrap of a virus’s DNA, and use it to find and cut that virus when it returns. In 2012, Emmanuelle Charpentier, Jennifer Doudna and colleagues showed they could change the match, and so choose where DNA is cut.",
+  "story": [
+    {
+      "label": "The repeats",
+      "text": "Alicante, Spain, the early 1990s. Francisco Mojica is reading the DNA of a microbe from the salt flats at Santa Pola. One stretch keeps coming back, evenly spaced, with something different in every gap.\n\nHe thinks he has made a mistake. He reads it again, and the repeats are still there. He will wonder about them for ten years."
+    },
+    {
+      "label": "The gaps",
+      "text": "In 2003, on holiday by those same salt flats, he goes into the lab and looks at the gaps. One, from an *E. coli*, is identical to a piece of a virus. That strain, he learns, resists that very virus.\n\nBacteria, he says, keep a photo album of their attackers. As he tells it, he went straight to his wife: one day this would get a Nobel Prize."
+    },
+    {
+      "label": "A new photo",
+      "text": "Charpentier and Doudna work out how one bacterium uses its album. A protein, Cas9, does the cutting; RNA copied from the album shows it where. So they swap the picture. They choose five places in a gene from Doudna’s freezer, write a match for each, and the DNA is cut exactly there.\n\nThe Nobel came in 2020, for the two of them. Mojica watched the announcement from his office."
+    }
+  ],
+  "closing": "A bacterium’s defense gave scientists a new way to study genes.",
+  "related": [
+    {
+      "id": "MD000015",
+      "why": "Weapons borrowed from the microbial war: mould on bacteria, bacteria on viruses"
+    },
+    {
+      "id": "MD000154",
+      "why": "Doudna’s father left her Watson’s book about this discovery on her bed"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Mojica tells the story himself (El·lipse interview)",
+      "url": "https://ellipse.prbb.org/francisco-j-m-mojica-im-incredibly-proud-of-having-been-part-of-the-crispr-revolution/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover: a bacterial defense against viruses that keeps viral DNA"
+    },
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover, diagram: the returning virus is recognised and cut"
+    },
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Headline, cover, closing: the tool came out of studying a bacterium’s immune system"
+    },
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Closing: a new way to study genes"
+    },
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A new photo: Cas9 cuts, RNA finds the place"
+    },
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A new photo: a gene from the freezer, five chosen places"
+    },
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Cover; A new photo: they rewrite the match"
+    },
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "A new photo: cut exactly there"
+    },
+    {
+      "title": "Jennifer A. Doudna",
+      "publisher": "University of California, Berkeley",
+      "url": "https://mcb.berkeley.edu/faculty/BMB/doudnaj.html",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Charpentier, Doudna and colleagues’ 2012 paper"
+    },
+    {
+      "title": "Genetic scissors: a tool for rewriting the code of life",
+      "publisher": "Royal Swedish Academy of Sciences",
+      "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Related link: Watson’s book on her bed"
+    },
+    {
+      "title": "Francis Mojica: “The only person who was sure I wouldn’t win the Nobel Prize was me”",
+      "publisher": "Ara (interview, English edition)",
+      "url": "https://en.ara.cat/science-technology/the-only-person-who-was-sure-wouldn-t-win-the-nobel-prize-was_128_5615029.html",
+      "accessed": "2026-12-27",
+      "supports": "The repeats: a salt-flat microbe’s DNA, evenly spaced repeats, different sequences between"
+    },
+    {
+      "title": "Francis Mojica: “The only person who was sure I wouldn’t win the Nobel Prize was me”",
+      "publisher": "Ara (interview, English edition)",
+      "url": "https://en.ara.cat/science-technology/the-only-person-who-was-sure-wouldn-t-win-the-nobel-prize-was_128_5615029.html",
+      "accessed": "2026-12-27",
+      "supports": "The repeats: he suspects a mistake, early 1990s"
+    },
+    {
+      "title": "Francis Mojica: “The only person who was sure I wouldn’t win the Nobel Prize was me”",
+      "publisher": "Ara (interview, English edition)",
+      "url": "https://en.ara.cat/science-technology/the-only-person-who-was-sure-wouldn-t-win-the-nobel-prize-was_128_5615029.html",
+      "accessed": "2026-12-27",
+      "supports": "The repeats: the second reading agrees"
+    },
+    {
+      "title": "Francis Mojica: “The only person who was sure I wouldn’t win the Nobel Prize was me”",
+      "publisher": "Ara (interview, English edition)",
+      "url": "https://en.ara.cat/science-technology/the-only-person-who-was-sure-wouldn-t-win-the-nobel-prize-was_128_5615029.html",
+      "accessed": "2026-12-27",
+      "supports": "The repeats: ten years of wondering"
+    },
+    {
+      "title": "Francis Mojica: “The only person who was sure I wouldn’t win the Nobel Prize was me”",
+      "publisher": "Ara (interview, English edition)",
+      "url": "https://en.ara.cat/science-technology/the-only-person-who-was-sure-wouldn-t-win-the-nobel-prize-was_128_5615029.html",
+      "accessed": "2026-12-27",
+      "supports": "The gaps: 2003, and a gap identical to a virus"
+    },
+    {
+      "title": "Francis Mojica: “The only person who was sure I wouldn’t win the Nobel Prize was me”",
+      "publisher": "Ara (interview, English edition)",
+      "url": "https://en.ara.cat/science-technology/the-only-person-who-was-sure-wouldn-t-win-the-nobel-prize-was_128_5615029.html",
+      "accessed": "2026-12-27",
+      "supports": "The gaps: that strain was resistant to that virus"
+    },
+    {
+      "title": "Francis Mojica: “The only person who was sure I wouldn’t win the Nobel Prize was me”",
+      "publisher": "Ara (interview, English edition)",
+      "url": "https://en.ara.cat/science-technology/the-only-person-who-was-sure-wouldn-t-win-the-nobel-prize-was_128_5615029.html",
+      "accessed": "2026-12-27",
+      "supports": "A new photo: the 2020 prize, watched from his office"
+    },
+    {
+      "title": "Francis Mojica: “The only person who was sure I wouldn’t win the Nobel Prize was me”",
+      "publisher": "Ara (interview, English edition)",
+      "url": "https://en.ara.cat/science-technology/the-only-person-who-was-sure-wouldn-t-win-the-nobel-prize-was_128_5615029.html",
+      "accessed": "2026-12-27",
+      "supports": "A new photo: he watched the announcement; the prize went to Doudna and Charpentier"
+    },
+    {
+      "title": "Francisco Mojica: “I’m incredibly proud of having been part of the CRISPR revolution”",
+      "publisher": "El·lipse, Barcelona Biomedical Research Park",
+      "url": "https://ellipse.prbb.org/francisco-j-m-mojica-im-incredibly-proud-of-having-been-part-of-the-crispr-revolution/",
+      "accessed": "2026-12-27",
+      "supports": "The gaps: on holiday at Santa Pola, he goes to the lab"
+    },
+    {
+      "title": "The Heroes of CRISPR (Eric Lander, Cell 164, 2016)",
+      "publisher": "Cell (reading-list copy, MeBOP)",
+      "url": "https://mebop.github.io/MeBOP/pdfs/Lourido/Cell%202016%20Lander.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The gaps: the holiday was in August 2003"
+    },
+    {
+      "title": "Francisco Mojica: “I’m incredibly proud of having been part of the CRISPR revolution”",
+      "publisher": "El·lipse, Barcelona Biomedical Research Park",
+      "url": "https://ellipse.prbb.org/francisco-j-m-mojica-im-incredibly-proud-of-having-been-part-of-the-crispr-revolution/",
+      "accessed": "2026-12-27",
+      "supports": "The gaps: he tells his wife"
+    },
+    {
+      "title": "Francisco Mojica: “I’m incredibly proud of having been part of the CRISPR revolution”",
+      "publisher": "El·lipse, Barcelona Biomedical Research Park",
+      "url": "https://ellipse.prbb.org/francisco-j-m-mojica-im-incredibly-proud-of-having-been-part-of-the-crispr-revolution/",
+      "accessed": "2026-12-27",
+      "supports": "Turn; The gaps: the photo album"
+    },
+    {
+      "title": "CRISPR Acquired Resistance Against Viruses (2007)",
+      "publisher": "Embryo Project Encyclopedia, Arizona State University",
+      "url": "https://embryo.asu.edu/pages/crispr-acquired-resistance-against-viruses-2007",
+      "accessed": "2026-12-27",
+      "supports": "Turn; cover: a kept record of past infections"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000055.svg",
+    "render": "template",
+    "description": "Schematic: a strip of repeating diamonds with a different virus framed in each gap. One frame points down to a strand of that virus’s DNA, cut at the matching spot.",
+    "creator": "MicroDoc (original)",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original work",
+    "credit": "MicroDoc",
+    "sha256": "d9e76b1dbea2c938b8a1afe3395e7eb3c0a5d082e70fb509b2feb606a1edadae",
+    "bytes": 1566,
+    "width": 200.0,
+    "height": 150.0,
+    "accessed": null
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

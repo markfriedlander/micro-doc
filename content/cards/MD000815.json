@@ -1,0 +1,281 @@
+{
+  "id": "MD000815",
+  "subject": {
+    "title": "Taj Mahal — India",
+    "canon_ref": "canon.txt:820 50.\tTaj Mahal — India"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "1632–1653",
+    "kind": "built",
+    "start": 1632,
+    "end": 1653,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Legend gives the Taj Mahal a twin in black marble.",
+  "turn": "What was really waiting across the river?",
+  "body": "The Taj Mahal, at Agra, is the white marble tomb Shah Jahan built for his wife, Mumtaz Mahal. Legend says he planned a black one for himself across the river. Archaeologists found no foundations for it. They found a garden, with a pool that mirrored the Taj.",
+  "story": [
+    {
+      "label": "One traveller",
+      "text": "Mumtaz Mahal died in childbirth in 1631. Work on her tomb began the next year.\n\nThe tale of a second one seems to start with a French traveller, Jean-Baptiste Tavernier, who visited Agra in 1640 and 1665. Shah Jahan, he wrote, “began to build his own tomb on the other side of the river”, until war with his sons stopped him. That passage says nothing of black marble."
+    },
+    {
+      "label": "Off centre",
+      "text": "Inside the Taj, one thing seems to back him up. Mumtaz Mahal’s cenotaph, the monument above her real tomb, sits in the centre. Shah Jahan’s is crowded in at the side, like an afterthought.\n\nBut an older tomb in Agra, her grandfather’s, is lopsided in the same way, and that was the design. The emperor’s side is also the west, toward Mecca."
+    },
+    {
+      "label": "The oval",
+      "text": "A. C. L. Carlleyle of the Archaeological Survey described the far bank in his report for 1871–72. It was waste ground, but he traced a great oval on it, 250 feet across, and took it for the first foundations of the emperor’s tomb.\n\nHe even drew what he thought was meant to stand there. It would have been, he wrote, “like a Colosseum”."
+    },
+    {
+      "label": "The pool",
+      "text": "In the 1990s the Archaeological Survey dug. Under metres of silt lay an eight-sided pool with twenty-five fountains, in a garden lined up with the Taj. From here you could see the tomb twice: once across the river, once upside down in the water.\n\nThere was no trace of foundations. One archaeologist, M. C. Joshi, thinks a tomb was perhaps planned, then dropped before the Taj was begun."
+    },
+    {
+      "label": "Full moon",
+      "text": "The river had always been the garden’s trouble. In December 1652 Shah Jahan’s son Aurangzeb wrote to him that it was “completely inundated”. In time the pool was buried and forgotten.\n\nOn 24 October 1999, under a full moon, a team studying the garden got water to stand in the old pool again. There, on its surface, was the second Taj."
+    }
+  ],
+  "closing": "Why might a second tomb be easier to believe in than a reflection?",
+  "related": [
+    {
+      "id": "MD000781",
+      "why": "Another Muslim ruler’s building where water is asked to be a mirror."
+    },
+    {
+      "id": "MD000044",
+      "why": "Another royal tomb whose story changed when archaeologists dug beside it."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body, The pool: no trace of the foundations a second tomb would have needed"
+    },
+    {
+      "title": "Eight Secrets of the Taj Mahal",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/eight-secrets-taj-mahal-180962168/",
+      "accessed": "2026-12-29",
+      "supports": "Headline and body: the tale of a black marble tomb across the river"
+    },
+    {
+      "title": "Taj Mahal",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/252/",
+      "accessed": "2026-12-29",
+      "supports": "Body and date: white marble, at Agra, 1631 to 1648, for his wife"
+    },
+    {
+      "title": "Taj Mahal",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/252/",
+      "accessed": "2026-12-29",
+      "supports": "Date and One traveller: work began in 1632; tomb completed 1648, complex 1653"
+    },
+    {
+      "title": "Empress Mumtaz Mahal",
+      "publisher": "Official website of the Taj Mahal, Government of Uttar Pradesh",
+      "url": "https://tajmahal.gov.in/about-mumtaz-mahal.aspx",
+      "accessed": "2026-12-29",
+      "supports": "One traveller: Mumtaz Mahal’s death"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "One traveller: the tale seems to start with Tavernier"
+    },
+    {
+      "title": "Travels in India, by Jean-Baptiste Tavernier (trans. V. Ball, ed. William Crooke)",
+      "publisher": "Oxford University Press, via Internet Archive",
+      "url": "https://archive.org/stream/travelsinindia00tave/travelsinindia00tave_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "One traveller: his words; no colour or marble is mentioned"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Off centre: her cenotaph is central, his to the side, which seems to support the tale"
+    },
+    {
+      "title": "Taj Mahal",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/252/",
+      "accessed": "2026-12-29",
+      "supports": "Off centre: the cenotaphs are only monuments; the real graves lie below"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Off centre: the earlier tomb has the same arrangement by design"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Off centre: the earlier tomb is her grandfather’s"
+    },
+    {
+      "title": "Archaeological Survey of India, Report for the Year 1871–72: Agra, by A. C. L. Carlleyle",
+      "publisher": "Archaeological Survey of India, via Internet Archive",
+      "url": "https://archive.org/stream/archaeologicalsu04arch/archaeologicalsu04arch_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The oval: a waste piece of ground"
+    },
+    {
+      "title": "Archaeological Survey of India, Report for the Year 1871–72: Agra, by A. C. L. Carlleyle",
+      "publisher": "Archaeological Survey of India, via Internet Archive",
+      "url": "https://archive.org/stream/archaeologicalsu04arch/archaeologicalsu04arch_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The oval: 250 feet across"
+    },
+    {
+      "title": "Archaeological Survey of India, Report for the Year 1871–72: Agra, by A. C. L. Carlleyle",
+      "publisher": "Archaeological Survey of India, via Internet Archive",
+      "url": "https://archive.org/stream/archaeologicalsu04arch/archaeologicalsu04arch_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The oval: taken for the first foundations of the tomb"
+    },
+    {
+      "title": "Archaeological Survey of India, Report for the Year 1871–72: Agra, by A. C. L. Carlleyle",
+      "publisher": "Archaeological Survey of India, via Internet Archive",
+      "url": "https://archive.org/stream/archaeologicalsu04arch/archaeologicalsu04arch_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The oval: like a Colosseum"
+    },
+    {
+      "title": "Archaeological Survey of India, Report for the Year 1871–72: Agra, by A. C. L. Carlleyle",
+      "publisher": "Archaeological Survey of India, via Internet Archive",
+      "url": "https://archive.org/stream/archaeologicalsu04arch/archaeologicalsu04arch_djvu.txt",
+      "accessed": "2026-12-29",
+      "supports": "The oval: he drew it"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pool: the 1990s excavation by the Archaeological Survey"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pool: buried under silt until 1993"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pool: twenty-five fountains"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pool: aligned with the Taj"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body and The pool: a place to see the Taj twice"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "The pool: Joshi’s view"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Full moon: Aurangzeb’s letter of December 1652"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Full moon: the date of the letter"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Full moon: the pool was lost under silt"
+    },
+    {
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (ed. Elizabeth B. Moynihan, 2000)",
+      "publisher": "Arthur M. Sackler Gallery, Smithsonian Institution / University of Washington Press",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Full moon: 24 October 1999"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Moonlight Garden: New Discoveries at the Taj Mahal (Smithsonian, free PDF)",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2017/11/moonlight-garden-ar.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "The Taj Mahal’s macabre myth: did the workers lose their hands? (Dawn)",
+      "url": "https://www.dawn.com/news/1667195"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000815.jpg",
+    "render": "original",
+    "description": "The Taj Mahal seen from the north, across the Yamuna River, from the side where the Moonlight Garden lies. White grasses in the foreground, storm clouds above.",
+    "creator": "Ankur P",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_from_Mehtab_Bagh_(29813949031).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Taj_Mahal_from_Mehtab_Bagh_%2829813949031%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Ankur P, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled from 4000 × 2992 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required (CC BY 2.0).",
+    "sha256": "378d1844b73809bc29e6008b18242a9f3d59101e17b27f48318cbe3f6c99f8ba",
+    "width": 2000,
+    "height": 1496,
+    "bytes": 700480
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000815-drawing.svg",
+    "description": "The Taj Mahal in outline and, below it, an eight-sided pool holding its reflection upside down in solid black. Labelled THE SECOND TAJ."
+  }
+}

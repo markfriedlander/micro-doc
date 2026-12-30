@@ -1,0 +1,234 @@
+{
+  "id": "MD000207",
+  "subject": {
+    "title": "Composition VIII — Wassily Kandinsky",
+    "canon_ref": "canon.txt:789"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "1923",
+    "kind": "painted",
+    "start": 1923,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The weight of a circle",
+  "turn": "In 1923 its painter asked his school: what color is a circle?",
+  "body": "In Wassily Kandinsky’s *Composition VIII*, a large circle draws the eye up and left. A network of lines on the right balances it without repeating its shape. Follow that exchange for a moment and the picture feels less like geometry than like a room where things pull on one another.",
+  "story": [
+    {
+      "label": "Three shapes",
+      "text": "Weimar, 1923. Kandinsky teaches at the Bauhaus, and a printed sheet goes around the school. It shows a triangle, a square and a circle, all empty. Fill them in with yellow, red and blue, it says, one color to each shape. If possible, give a reason.\n\nChoose your own three before you turn the page.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000207-b1.svg",
+        "description": "A schematic sheet of paper with an empty triangle, square and circle, and dotted lines below for an answer. Label: WHICH COLOR?"
+      }
+    },
+    {
+      "label": "The yellow circle",
+      "text": "Kandinsky’s own: yellow triangle, red square, blue circle. Many colleagues agreed.\n\nOne Swiss man painted his circle yellow. “Yellow steps over the edge of the circle,” he wrote in German. “But circle remains circle.”\n\nModern tests haven’t settled it. In a 2002 study, students typically chose yellow for the circle too: it looked like the sun. A 2013 reaction-time test found no support for Kandinsky’s pairs."
+    },
+    {
+      "label": "On the canvas",
+      "text": "In *Composition VIII*, finished that July, he didn’t keep to his own answer. The great circle is black and purple, with a pink glow. A blue circle is ringed in pink and yellow; a yellow one has a blue halo.\n\nA clash of form and color, he had written years before, offers “new possibilities.” In 1930 he explained his love of the circle: it is “simultaneously loud and soft.”"
+    }
+  ],
+  "closing": "Cover one side and see what the other side loses.",
+  "related": [
+    {
+      "id": "MD000267",
+      "why": "Kandinsky drops by a Bauhaus studio, and decades later a chair takes his name"
+    },
+    {
+      "id": "MD000430",
+      "why": "Another plain shape asked to carry a great deal: Malevich’s square"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modern-art",
+      "name": "Modern Art"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Kandinsky’s form and color exercise: take the test yourself (Getty)",
+      "url": "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/form_color/interactive/"
+    },
+    {
+      "kind": "read",
+      "title": "Composition 8, with questions to try in front of it (Guggenheim Bilbao)",
+      "url": "https://guggenheim-bilbao.eus/en/learn/schools/teachers-guides/composition-8"
+    },
+    {
+      "kind": "see",
+      "title": "The Swiss man’s filled-in sheet, with its yellow circle (Centre Pompidou)",
+      "url": "https://artsandculture.google.com/asset/staatliches-bauhaus-weimar-basic-colour-and-shape-questionnaires-for-students-of-the-weimar-bauhaus-kandinsky-vassily/vQHNSWvtS_HqsA?hl=en"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Composition 8",
+      "publisher": "Guggenheim Museum Bilbao",
+      "url": "https://guggenheim-bilbao.eus/en/learn/schools/teachers-guides/composition-8",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: the painting, its painter and its circles"
+    },
+    {
+      "title": "Kandinsky Compositions (Magdalena Dabrowski, 1995)",
+      "publisher": "Museum of Modern Art",
+      "url": "https://assets.moma.org/documents/moma_catalogue_448_300063127.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: the eye goes to the large circle at upper left"
+    },
+    {
+      "title": "Kandinsky Compositions (Magdalena Dabrowski, 1995)",
+      "publisher": "Museum of Modern Art",
+      "url": "https://assets.moma.org/documents/moma_catalogue_448_300063127.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: the circles balanced by the lines on the right"
+    },
+    {
+      "title": "Kandinsky’s Bauhaus Questionnaire (abstract)",
+      "publisher": "Zeitschrift für Ästhetik und Allgemeine Kunstwissenschaft (Meiner)",
+      "url": "https://meiner-elibrary.de/article/1709/kandinskys-bauhaus-questionnaire",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Three shapes: the 1923 survey at the Bauhaus in Weimar"
+    },
+    {
+      "title": "The IAT shows no evidence for Kandinsky’s color-shape associations (Makin and Wuerger, 2013)",
+      "publisher": "Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00616/full",
+      "accessed": "2026-12-29",
+      "supports": "Turn, Three shapes: handed out to colleagues and students while he taught there"
+    },
+    {
+      "title": "“Staatliches Bauhaus, Weimar”, basic colour and shape questionnaires for students of the Weimar Bauhaus",
+      "publisher": "Centre Pompidou, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/staatliches-bauhaus-weimar-basic-colour-and-shape-questionnaires-for-students-of-the-weimar-bauhaus-kandinsky-vassily/vQHNSWvtS_HqsA?hl=en",
+      "accessed": "2026-12-29",
+      "supports": "Three shapes: what the sheet asks (German: fill the three drawn shapes with three colors, yellow, red and blue, one color filling each shape; add a reason if possible)"
+    },
+    {
+      "title": "Kandinsky Form and Color Exercise",
+      "publisher": "Getty Research Institute",
+      "url": "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/form_color/interactive/",
+      "accessed": "2026-12-29",
+      "supports": "Three shapes, The yellow circle: Kandinsky already believed in an answer"
+    },
+    {
+      "title": "The IAT shows no evidence for Kandinsky’s color-shape associations (Makin and Wuerger, 2013)",
+      "publisher": "Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00616/full",
+      "accessed": "2026-12-29",
+      "supports": "The yellow circle: his own three pairs"
+    },
+    {
+      "title": "The IAT shows no evidence for Kandinsky’s color-shape associations (Makin and Wuerger, 2013)",
+      "publisher": "Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00616/full",
+      "accessed": "2026-12-29",
+      "supports": "The yellow circle: many colleagues agreed"
+    },
+    {
+      "title": "“Staatliches Bauhaus, Weimar”, basic colour and shape questionnaires for students of the Weimar Bauhaus",
+      "publisher": "Centre Pompidou, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/staatliches-bauhaus-weimar-basic-colour-and-shape-questionnaires-for-students-of-the-weimar-bauhaus-kandinsky-vassily/vQHNSWvtS_HqsA?hl=en",
+      "accessed": "2026-12-29",
+      "supports": "The yellow circle: a Swiss man’s answer (our translation; checked against the photograph of the sheet, where the circle is yellow)"
+    },
+    {
+      "title": "“Staatliches Bauhaus, Weimar”, basic colour and shape questionnaires for students of the Weimar Bauhaus",
+      "publisher": "Centre Pompidou, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/staatliches-bauhaus-weimar-basic-colour-and-shape-questionnaires-for-students-of-the-weimar-bauhaus-kandinsky-vassily/vQHNSWvtS_HqsA?hl=en",
+      "accessed": "2026-12-29",
+      "supports": "The yellow circle: male, Swiss"
+    },
+    {
+      "title": "The IAT shows no evidence for Kandinsky’s color-shape associations (Makin and Wuerger, 2013)",
+      "publisher": "Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00616/full",
+      "accessed": "2026-12-29",
+      "supports": "The yellow circle: the 2002 study of students"
+    },
+    {
+      "title": "The IAT shows no evidence for Kandinsky’s color-shape associations (Makin and Wuerger, 2013)",
+      "publisher": "Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00616/full",
+      "accessed": "2026-12-29",
+      "supports": "The yellow circle: the 2013 reaction-time tests"
+    },
+    {
+      "title": "Kandinsky Compositions (Magdalena Dabrowski, 1995)",
+      "publisher": "Museum of Modern Art",
+      "url": "https://assets.moma.org/documents/moma_catalogue_448_300063127.pdf",
+      "accessed": "2026-12-29",
+      "supports": "On the canvas: finished in July 1923"
+    },
+    {
+      "title": "Kandinsky Compositions (Magdalena Dabrowski, 1995)",
+      "publisher": "Museum of Modern Art",
+      "url": "https://assets.moma.org/documents/moma_catalogue_448_300063127.pdf",
+      "accessed": "2026-12-29",
+      "supports": "On the canvas: the great circle’s colors (the scan breaks “circle” in two)"
+    },
+    {
+      "title": "Kandinsky Compositions (Magdalena Dabrowski, 1995)",
+      "publisher": "Museum of Modern Art",
+      "url": "https://assets.moma.org/documents/moma_catalogue_448_300063127.pdf",
+      "accessed": "2026-12-29",
+      "supports": "On the canvas: the blue and yellow circles"
+    },
+    {
+      "title": "Kandinsky Compositions (Magdalena Dabrowski, 1995)",
+      "publisher": "Museum of Modern Art",
+      "url": "https://assets.moma.org/documents/moma_catalogue_448_300063127.pdf",
+      "accessed": "2026-12-29",
+      "supports": "On the canvas: clashes of form and color, from On the Spiritual in Art, written over ten years earlier"
+    },
+    {
+      "title": "Kandinsky Compositions (Magdalena Dabrowski, 1995)",
+      "publisher": "Museum of Modern Art",
+      "url": "https://assets.moma.org/documents/moma_catalogue_448_300063127.pdf",
+      "accessed": "2026-12-29",
+      "supports": "On the canvas: the 1930 letter to Will Grohmann on why the circle fascinated him"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000207.jpg",
+    "render": "original",
+    "description": "Composition 8 by Vasily Kandinsky, Guggenheim Museum.",
+    "creator": "Vasily Kandinsky",
+    "source_page": "https://commons.wikimedia.org/wiki/File:37.262_ph_web-1.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/37.262_ph_web-1.jpg",
+    "license": "Public Domain Mark 1.0 as shown on Commons; jurisdictional caveat on source page",
+    "credit": "Vasily Kandinsky, Composition 8, Solomon R. Guggenheim Museum",
+    "accessed": "2026-11-30",
+    "modifications": "Original dimensions retained; no crop.",
+    "restrictions": null,
+    "sha256": "2e8b8a5b733fa8ae19067262af81042b6ed7c674f02c1c7c02aa3782f8a7425c",
+    "bytes": 582968,
+    "width": 1280,
+    "height": 891
+  },
+  "drawing": {
+    "file": "MD000207-drawing.svg",
+    "description": "A circle and a cluster of lines balancing above a fulcrum."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 3
+}

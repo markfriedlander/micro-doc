@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 112h44M30 105h40v7H30zM30 98h40v7H30zM33 94h34v4H33zM30 87h40v7H30zM30 80h40v7H30zM33 76h34v4H33zM30 69h40v7H30zM30 62h40v7H30zM33 58h34v4H33zM30 51h40v7H30zM30 44h40v7H30z"/>
+    <path d="M33 94h34v4H33zM33 76h34v4H33zM33 58h34v4H33z" fill="currentColor"/>
+    <path d="M50 44V30c0-6 6-10 14-10h20c12 0 20 10 24 62" stroke-width="1.1"/>
+    <path d="M72 109h20c10 0 16-6 19-14" stroke-width="1.1"/>
+    <path d="M112 50A56 56 0 0 1 180 72" stroke-width="1"/>
+    <path d="M116 44l2 6M130 41l1 6M144 43l-2 6M157 49l-3 5M169 57l-4 5M178 67l-5 4" stroke-width="1"/>
+    <path d="M106 84c-3 4 0 11 6 11 10 0 17-7 25-15 3-3 1-8-3-8-9 0-21 4-28 12z"/>
+    <path d="M136 73c7-1 14-8 20-16M138 79c9-3 15-10 21-18"/>
+    <path d="M156 57c1-5 3-9 7-12M159 61c5-1 9-3 13-7M158 58c5-3 8-6 12-10"/>
+    <circle cx="110" cy="89" r="1.6" fill="currentColor"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">THE METER</text>
+</svg>

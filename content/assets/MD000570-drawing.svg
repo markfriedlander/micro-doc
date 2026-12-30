@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 40h74v58H14z"/>
+    <path d="M20 46h62v46H20z" stroke-width="1"/>
+    <path d="M40 40L30 20M56 40l12-22M28 98l-5 12M74 98l5 12"/>
+    <circle cx="38" cy="59" r="4" fill="currentColor"/>
+    <path d="M38 63v15M38 78l-5 14M38 78l5 14M38 67l12 2" />
+    <path d="M50 66.500l8-1.500v7l-8-1.500z" fill="currentColor" stroke-width="1"/>
+    <path d="M60 64L188 26M60 73L188 116" stroke-dasharray="3 4" stroke-width="1"/>
+    <path d="M124 116h64"/>
+    <path d="M136 112h34M142 112c22 2 30-26 10-38" stroke-width="2"/>
+    <path d="M134 96h20"/>
+    <path d="M139 50l10-5 14 30-10 5z"/>
+    <path d="M141.500 49l-2.500-5.500 5.500-2.500 2.500 5.500M147 80l4 8 6-3-3-7"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">OFF THE SCREEN</text>
+</svg>

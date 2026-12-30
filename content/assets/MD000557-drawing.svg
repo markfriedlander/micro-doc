@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 104h152"/>
+    <path d="M57 104V62c0-8 7-9 7-17V30h10v15c0 8 7 9 7 17v42"/>
+    <path d="M62 30h14v-6H62z"/>
+    <path d="M57 72h24M57 90h24" stroke-width="1"/>
+    <path d="M62 79h14M64 84h10" stroke-width="1"/>
+    <path d="M81 104L116 104" stroke-width="1"/>
+    <g stroke-width="1" stroke-dasharray="2 3"><path d="M82 27L118 32M82 60L118 58"/></g>
+    <g fill="currentColor" stroke="none"><path d="M118 34h36c0 18-6 28-15 30v6c3 1 3 5 0 6v14c2 6 9 8 13 14h-32c4-6 11-8 13-14V76c-3-1-3-5 0-6v-6c-9-2-15-12-15-30z"/><circle cx="136" cy="24" r="6.5"/></g>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">MAN AND OFFICE</text>
+</svg>

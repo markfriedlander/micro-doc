@@ -7,9 +7,39 @@
   "kind": "place",
   "category": "Nature",
   "date": null,
+  "format": 2,
   "headline": "The smoke that thunders",
+  "turn": "How far down does the river go?",
   "body": "At Victoria Falls, the Zambezi drops between Zambia and Zimbabwe and sends spray back into the air. Mosi-oa-Tunya means the smoke that thunders. It is a name that lets you picture a place before you see it: a cloud rising while the water that made it is still falling.",
+  "story": [
+    {
+      "label": "A question",
+      "text": "“Have you smoke that sounds in your country?” the Makololo chief Sebituane asked David Livingstone. His people kept away from the falls, Livingstone wrote, and named them for what they saw and heard. An older name, he reported, was Shongwe: the rainbow, or its place.\n\nIn November 1855 he saw the smoke miles off. He took “the same liberty as the Makololo did” and renamed the place after his queen."
+    },
+    {
+      "label": "The white cloth",
+      "text": "Boatmen brought him to an island on the very lip. He crept to the edge and guessed the drop at a hundred feet.\n\nIn 1860 he came back with a line, weighted with bullets, and a strip of white cotton to watch. At 310 feet it caught on a ledge, still above the water. The cloth looked the size of a coin. The deepest point is about 354 feet."
+    }
+  ],
+  "meaning": null,
   "closing": "Look up from where the water disappears.",
+  "related": [
+    {
+      "id": "MD000139",
+      "why": "What rivers do at scale: a canyon carved, a gorge full of spray"
+    },
+    {
+      "id": "MD000433",
+      "why": "Another great place in Zimbabwe, whose African builders were long denied the credit."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Mosi-oa-Tunya / Victoria Falls (UNESCO World Heritage Centre)",
+      "url": "https://whc.unesco.org/en/list/509"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
@@ -17,17 +47,148 @@
       "title": "Mosi-oa-Tunya / Victoria Falls",
       "publisher": "UNESCO World Heritage Centre",
       "url": "https://web.archive.org/web/2024/https://whc.unesco.org/en/list/509",
-      "accessed": "2026-11-30",
-      "supports": "The Zambezi plunges down gorges and raises a mist visible from far away.",
-      "quote": "The Zambezi River, which is more than 2 km wide at this point, plunges noisily down a series of basalt gorges and raises an iridescent mist that can be seen more than 20 km away."
+      "accessed": "2026-12-29",
+      "supports": "Body: the river falls and raises a mist"
     },
     {
       "title": "Victoria Falls",
       "publisher": "Zambia Tourism",
       "url": "https://www.zambiatourism.com/destinations/waterfalls/victoria-falls/",
-      "accessed": "2026-11-30",
-      "supports": "Zambezi border between Zambia and Zimbabwe; local name means the Smoke that Thunders for spray and noise.",
-      "quote": "It was described by the Kololo tribe living in the area as ‘Mosi-oa-Tunya’ – ‘The Smoke that Thunders’ for the immense spray and incredible noise caused by the rushing water."
+      "accessed": "2026-12-29",
+      "supports": "Body: on the border of Zambia and Zimbabwe"
+    },
+    {
+      "title": "Victoria Falls",
+      "publisher": "Zambia Tourism",
+      "url": "https://www.zambiatourism.com/destinations/waterfalls/victoria-falls/",
+      "accessed": "2026-12-29",
+      "supports": "Headline, body: Mosi-oa-Tunya, the smoke that thunders"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "A question: Sebituane’s question"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "A question: Sebituane, chief of the Makololo"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "A question: they kept their distance; the name from vapor and noise"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "A question: the older name"
+    },
+    {
+      "title": "A Popular Account of Dr. Livingstone’s Expedition to the Zambesi and Its Tributaries (David Livingstone)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2519/2519.txt",
+      "accessed": "2026-12-29",
+      "supports": "A question: the older name’s meaning, as Livingstone later gave it"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "A question: the smoke seen from miles away"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "A question: his reason for renaming the falls"
+    },
+    {
+      "title": "Victoria Falls",
+      "publisher": "Zambia Tourism",
+      "url": "https://www.zambiatourism.com/destinations/waterfalls/victoria-falls/",
+      "accessed": "2026-12-29",
+      "supports": "A question: named for his queen"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: the boatmen"
+    },
+    {
+      "title": "A Popular Account of Dr. Livingstone’s Expedition to the Zambesi and Its Tributaries (David Livingstone)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2519/2519.txt",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: the island on the lip"
+    },
+    {
+      "title": "Livingstone Sees the Victoria Falls",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/livingstone-sees-victoria-falls",
+      "accessed": "2026-12-29",
+      "supports": "A question: November 1855"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: he crept to the edge"
+    },
+    {
+      "title": "Missionary Travels and Researches in South Africa (David Livingstone, 1857)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1039/1039-h/1039-h.htm",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: his guess"
+    },
+    {
+      "title": "A Popular Account of Dr. Livingstone’s Expedition to the Zambesi and Its Tributaries (David Livingstone)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2519/2519.txt",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: 9 August 1860"
+    },
+    {
+      "title": "A Popular Account of Dr. Livingstone’s Expedition to the Zambesi and Its Tributaries (David Livingstone)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2519/2519.txt",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: the line, bullets and cotton"
+    },
+    {
+      "title": "A Popular Account of Dr. Livingstone’s Expedition to the Zambesi and Its Tributaries (David Livingstone)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2519/2519.txt",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: 310 feet, a ledge, the bottom below; the coin"
+    },
+    {
+      "title": "Mosi-oa-Tunya / Victoria Falls",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://web.archive.org/web/2024/https://whc.unesco.org/en/list/509",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: the deepest point, 108 m (about 354 feet)"
+    },
+    {
+      "title": "Victoria Falls",
+      "publisher": "Zambia Tourism",
+      "url": "https://www.zambiatourism.com/destinations/waterfalls/victoria-falls/",
+      "accessed": "2026-12-29",
+      "supports": "The white cloth: 354 feet"
     }
   ],
   "experience": [],
@@ -44,28 +205,20 @@
     "accessed": "2026-11-30",
     "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
     "restrictions": null,
-    "notes": null,
     "sha256": "4bfd6909a94bd1b186307772a3d2b8422411386664915059dd0eef49d112e661",
     "bytes": 720080,
     "width": 2000,
     "height": 1333
   },
   "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli",
-    "model": "GPT-6"
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
   },
   "status": "approved",
   "drawing": {
     "file": "MD000219-drawing.svg",
     "description": "Water bends over a lip as mist rises beside it."
   },
-  "fix_notes": "Replaced the unreachable first source with the UNESCO World Heritage page (verified via archive.org); Zambia Tourism kept for the name and border.",
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-12-01",
-    "review": "content/reviews/MD000219.json",
-    "revision_notes": "Replaced the unreachable first source with the UNESCO World Heritage page (verified via archive.org); Zambia Tourism kept for the name and border."
-  },
-  "revision": 2
+  "revision": 4
 }

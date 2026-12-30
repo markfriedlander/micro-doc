@@ -1,0 +1,222 @@
+{
+  "id": "MD000639",
+  "subject": {
+    "title": "Ireland",
+    "canon_ref": "canon.txt:1381 Ireland"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": null,
+    "kind": "era",
+    "start": null,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A lamp shines from the Irish president’s upstairs window.",
+  "turn": "Who is it left on for?",
+  "body": "When Mary Robinson was elected president of Ireland in 1990, she promised a light in her Dublin residence for “our exiles and our emigrants.” It still shines. In 1841 the island held 8.2 million people. In 2022, for all its growth, it held 7.1 million.",
+  "story": [
+    {
+      "label": "The emptying",
+      "text": "In 1845 a potato blight reached Ireland. Over a million people died in the Great Famine, and even more left. By 1851 there were 6.6 million.\n\nPeople went on leaving. Fifty years later the island was down to 4.5 million, when every other European country was growing, says Northern Ireland’s public record office. It took until 2022 for a census to pass seven million again."
+    },
+    {
+      "label": "Out the back",
+      "text": "In 1995 Robinson spoke to both houses of parliament about the people who had gone. Those who leave, she said, do not always feel cherished. She quoted the poet Eavan Boland: “Like oil lamps we put them out the back.”\n\nA light in the window was her answer. It stood, she said, for “the inextinguishable nature of our love and remembrance on this island for those who leave it behind.”"
+    },
+    {
+      "label": "Still lit",
+      "text": "Robinson’s own light went to the library in Ballina, her home town. In its place came a Tilley lamp, a kind that burns kerosene, given to the next president on the day she took office. An oil lamp, back in a front window.\n\nIt follows an old Irish custom: a light to guide strangers at night. It shows from the main road through the Phoenix Park.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000639-b3.jpg",
+        "description": "A detail of the cover photograph: between two columns of the president’s house, a small yellow light glows in an upstairs window.",
+        "creator": "John Flanagan",
+        "source_page": "https://commons.wikimedia.org/wiki/File:%C3%81ras_an_Uachtar%C3%A1in_at_sunset.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%C3%81ras_an_Uachtar%C3%A1in_at_sunset.jpg",
+        "license": "CC BY 2.0",
+        "credit": "John Flanagan, CC BY 2.0, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "restrictions": "attribution required if redistributed",
+        "modifications": "cropped from the original to 1000 x 760 px around the window; no enlargement",
+        "sha256": "5147c0dcc7671197d43964b5cbd27c26c710e5ecb2d4c557732184cbfc10d6f9",
+        "width": 1000,
+        "height": 760,
+        "bytes": 146178
+      }
+    }
+  ],
+  "closing": "Who would you leave a light on for?",
+  "related": [
+    {
+      "id": "MD000247",
+      "why": "A young Dubliner starts to question the very language he speaks."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Tilley Lamp",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/explore-visit/tilley-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Headline: the light in an upstairs window"
+    },
+    {
+      "title": "Tilley Lamp",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/explore-visit/tilley-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Turn and Still lit: seen from the main road, for emigrants and their descendants"
+    },
+    {
+      "title": "Tilley Lamp",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/explore-visit/tilley-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Still lit: the old custom"
+    },
+    {
+      "title": "Tilley Lamp",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/explore-visit/tilley-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Still lit: the original, and the lamp that replaced it"
+    },
+    {
+      "title": "Tilley Lamp",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/explore-visit/tilley-lamp",
+      "accessed": "2026-12-27",
+      "supports": "Body: it still shines"
+    },
+    {
+      "title": "President Robinson's Acceptance Speech, 9 November 1990",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/media-library/speeches/president-robinsons-acceptance-speech",
+      "accessed": "2026-12-27",
+      "supports": "Body: the 1990 promise"
+    },
+    {
+      "title": "Education Leaflet 3: The Great Irish Famine",
+      "publisher": "Public Record Office of Northern Ireland",
+      "url": "https://www.proni.gov.uk/files/proni/2025-12/Education%20Leaflet%203%20-%20The%20Great%20Irish%20Famine_1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Body and The emptying: 8.2 million in 1841, 6.6 million in 1851"
+    },
+    {
+      "title": "Education Leaflet 3: The Great Irish Famine",
+      "publisher": "Public Record Office of Northern Ireland",
+      "url": "https://www.proni.gov.uk/files/proni/2025-12/Education%20Leaflet%203%20-%20The%20Great%20Irish%20Famine_1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The emptying: fifty years later, 4.5 million"
+    },
+    {
+      "title": "Education Leaflet 3: The Great Irish Famine",
+      "publisher": "Public Record Office of Northern Ireland",
+      "url": "https://www.proni.gov.uk/files/proni/2025-12/Education%20Leaflet%203%20-%20The%20Great%20Irish%20Famine_1.pdf",
+      "accessed": "2026-12-27",
+      "supports": "The emptying: people went on leaving"
+    },
+    {
+      "title": "The Great Irish Famine, by John Crowley",
+      "publisher": "RTÉ History",
+      "url": "https://www.rte.ie/history/the-great-irish-famine/2020/0629/1150367-the-great-irish-famine",
+      "accessed": "2026-12-27",
+      "supports": "The emptying: the blight, the deaths, the leaving"
+    },
+    {
+      "title": "Ireland and Northern Ireland: A Joint Census Publication 2021–2022, Key Findings",
+      "publisher": "Central Statistics Office, Ireland",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpini/irelandandnorthernireland-ajointcensuspublication2021-2022/keyfindings",
+      "accessed": "2026-12-27",
+      "supports": "Body: 7.1 million in 2022, and growing"
+    },
+    {
+      "title": "Ireland and Northern Ireland: A Joint Census Publication 2021–2022, Key Findings",
+      "publisher": "Central Statistics Office, Ireland",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpini/irelandandnorthernireland-ajointcensuspublication2021-2022/keyfindings",
+      "accessed": "2026-12-27",
+      "supports": "The emptying: the first seven million since 1851"
+    },
+    {
+      "title": "Cherishing the Irish Diaspora, address by President Mary Robinson, 2 February 1995",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/media-library/speeches/cherishing-the-irish-diaspora",
+      "accessed": "2026-12-27",
+      "supports": "Out the back: not always cherished"
+    },
+    {
+      "title": "Cherishing the Irish Diaspora, address by President Mary Robinson, 2 February 1995",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/media-library/speeches/cherishing-the-irish-diaspora",
+      "accessed": "2026-12-27",
+      "supports": "Out the back: the line by Eavan Boland"
+    },
+    {
+      "title": "Cherishing the Irish Diaspora, address by President Mary Robinson, 2 February 1995",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/media-library/speeches/cherishing-the-irish-diaspora",
+      "accessed": "2026-12-27",
+      "supports": "Out the back: both houses of parliament"
+    },
+    {
+      "title": "Cherishing the Irish Diaspora, address by President Mary Robinson, 2 February 1995",
+      "publisher": "Office of the President of Ireland",
+      "url": "https://president.ie/media-library/speeches/cherishing-the-irish-diaspora",
+      "accessed": "2026-12-27",
+      "supports": "Out the back: what the light stood for"
+    },
+    {
+      "title": "Mantle Tilley Pressure Lamp",
+      "publisher": "Shellharbour City Museum",
+      "url": "https://discover.shellharbour.nsw.gov.au/nodes/view/12471",
+      "accessed": "2026-12-27",
+      "supports": "Still lit: a Tilley pressure lamp burns kerosene"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Cherishing the Irish Diaspora: Mary Robinson’s 1995 speech",
+      "url": "https://president.ie/media-library/speeches/cherishing-the-irish-diaspora"
+    },
+    {
+      "kind": "read",
+      "title": "The Great Irish Famine, by John Crowley (RTÉ History)",
+      "url": "https://www.rte.ie/history/the-great-irish-famine/2020/0629/1150367-the-great-irish-famine"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000639.jpg",
+    "render": "original",
+    "description": "Áras an Uachtaráin, the president’s house in Dublin’s Phoenix Park, at sunset: a white columned front under the Irish flag. A tiny light shows in an upper window, left of the middle.",
+    "creator": "John Flanagan",
+    "source_page": "https://commons.wikimedia.org/wiki/File:%C3%81ras_an_Uachtar%C3%A1in_at_sunset.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%C3%81ras_an_Uachtar%C3%A1in_at_sunset.jpg",
+    "license": "CC BY 2.0",
+    "credit": "John Flanagan, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "restrictions": "attribution required if redistributed",
+    "modifications": "downscaled to 2400 px wide with sips; no crop",
+    "sha256": "417e46b851b40ebcf22c177e88fa68467e3807b2511ff24ad4d3f762bf90e1bf",
+    "width": 2400,
+    "height": 1600,
+    "bytes": 562917
+  },
+  "drawing": {
+    "file": "MD000639-drawing.svg",
+    "description": "A dark house with one upstairs window lit by a lamp. Far down the winding road toward it, a small figure with a suitcase. Labelled LEFT ON."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,250 @@
+{
+  "id": "MD000404",
+  "subject": {
+    "title": "Papyrus & Early Paper",
+    "canon_ref": "canon.txt:1202 Papyrus & Early Paper"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "3rd millennium BCE–AD 105",
+    "kind": "era",
+    "start": -3000,
+    "end": 105,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "For three thousand years, Egypt’s page was a pressed plant.",
+  "turn": "Paper begins by tearing the plant apart.",
+  "body": "Papyrus, Egypt’s writing material, is strips of a Nile plant laid crosswise and pressed until they bond. Paper, reported in China in AD 105 and probably older, works differently: plant fibres beaten to a pulp, then caught on a screen. Pulp could come from hemp, bark, even rags.",
+  "story": [
+    {
+      "label": "Crosswise",
+      "text": "To make a sheet, Egyptian makers cut the papyrus stem lengthwise into strips, laid them crossways in two layers and pressed them together. Fresh strips stick by the plant’s own sap; dry ones need paste.\n\nHold a sheet to the light and the lattice shows. Twenty sheets pasted together made a roll. The oldest surviving papyri date from the third millennium BCE.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000404-b1.svg",
+        "description": "Strips of papyrus pith laid side by side, with a second layer laid across them at right angles, forming a square lattice. Labelled TWO LAYERS."
+      }
+    },
+    {
+      "label": "Pulp",
+      "text": "The Han dynasty’s history says writing once went on bamboo, which was heavy, or silk, which was costly. Then a court official, Cai Lun, made paper from tree bark, hemp, rags and fishing nets, and in AD 105 presented the process to the emperor.\n\nThe idea was older than him. A paper fragment from a Gansu tomb, a map drawn in black ink, dates to the early 2nd century BCE."
+    },
+    {
+      "label": "Westward",
+      "text": "Pulp could be made from many fibres: mulberry, bamboo, rice straw and seaweed in Korea; flax in the Middle East; linen and cotton rags in Europe. Papermaking reached Baghdad in the 8th century and Egypt by the 10th. The last known papyrus dates from the 11th.\n\nEurope hesitated. In 1221 Emperor Frederick II declared official documents on paper invalid. The printing press changed minds."
+    }
+  ],
+  "meaning": "One view: papyrus kept the plant’s own structure, so it needed that plant, which grew along the Nile. Paper broke fibres down and rebuilt them, so a papermaker could use suitable fibres: plants such as hemp or flax, or linen and cotton rags.",
+  "closing": "Tear a sheet of paper slowly and look at the torn edge. What is it made of?",
+  "related": [
+    {
+      "id": "MD000044",
+      "why": "Among the oldest papyri ever found is the logbook of Merer, who shipped limestone by river to the site of the Great Pyramid."
+    },
+    {
+      "id": "MD000016",
+      "why": "The printing press, which the Paper Museum credits with changing European minds about paper."
+    },
+    {
+      "id": "MD000151",
+      "why": "Writing’s other early surface: clay, in Mesopotamia."
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Diversity in the Desert: Papyrus",
+      "publisher": "University of Michigan Papyrus Collection",
+      "url": "https://apps.lib.umich.edu/files/collections/papyrus/exhibits/diversity/papyrus.html",
+      "accessed": "2026-12-19",
+      "supports": "Headline: papyrus the main writing material for over 3,000 years; oldest from the third millennium BCE, last from the 11th century CE"
+    },
+    {
+      "title": "Diversity in the Desert: Papyrus",
+      "publisher": "University of Michigan Papyrus Collection",
+      "url": "https://apps.lib.umich.edu/files/collections/papyrus/exhibits/diversity/papyrus.html",
+      "accessed": "2026-12-19",
+      "supports": "Crosswise and Westward: oldest from the third millennium BCE, last from the eleventh century CE"
+    },
+    {
+      "title": "Diversity in the Desert: Papyrus",
+      "publisher": "University of Michigan Papyrus Collection",
+      "url": "https://apps.lib.umich.edu/files/collections/papyrus/exhibits/diversity/papyrus.html",
+      "accessed": "2026-12-19",
+      "supports": "Body and Crosswise: strips cut lengthwise, laid crossways in two layers, pressed; the plant's juices bond them"
+    },
+    {
+      "title": "Diversity in the Desert: Papyrus",
+      "publisher": "University of Michigan Papyrus Collection",
+      "url": "https://apps.lib.umich.edu/files/collections/papyrus/exhibits/diversity/papyrus.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: the papyrus plant grew along the Nile"
+    },
+    {
+      "title": "Diversity in the Desert: Papyrus",
+      "publisher": "University of Michigan Papyrus Collection",
+      "url": "https://apps.lib.umich.edu/files/collections/papyrus/exhibits/diversity/papyrus.html",
+      "accessed": "2026-12-19",
+      "supports": "Crosswise: twenty sheets pasted together formed a roll"
+    },
+    {
+      "title": "Papyrus",
+      "publisher": "Cornell University Library, Preservation Tutorial",
+      "url": "https://chinapreservationtutorial.library.cornell.edu/content/papyrus",
+      "accessed": "2026-12-19",
+      "supports": "Crosswise: fresh strips stick by sap; dry ones need paste"
+    },
+    {
+      "title": "Papyrus",
+      "publisher": "Cornell University Library, Preservation Tutorial",
+      "url": "https://chinapreservationtutorial.library.cornell.edu/content/papyrus",
+      "accessed": "2026-12-19",
+      "supports": "Crosswise: the cross-laminated structure shows when held to the light"
+    },
+    {
+      "title": "Early Papermaking",
+      "publisher": "Robert C. Williams Museum of Papermaking, Georgia Tech",
+      "url": "https://paper.gatech.edu/index.php/early-papermaking",
+      "accessed": "2026-12-19",
+      "supports": "Body: hemp waste beaten to a pulp"
+    },
+    {
+      "title": "Early Papermaking",
+      "publisher": "Robert C. Williams Museum of Papermaking, Georgia Tech",
+      "url": "https://paper.gatech.edu/index.php/early-papermaking",
+      "accessed": "2026-12-19",
+      "supports": "Body: the mould, a cloth sieve in a bamboo frame, catches the slurry"
+    },
+    {
+      "title": "Origins of paper",
+      "publisher": "Cabinet, University of Oxford (Global Networks of Innovation), archived by the Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.cabinet.ox.ac.uk/node/7013",
+      "accessed": "2026-12-19",
+      "supports": "Pulp: bamboo heavy, silk costly"
+    },
+    {
+      "title": "Origins of paper",
+      "publisher": "Cabinet, University of Oxford (Global Networks of Innovation), archived by the Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.cabinet.ox.ac.uk/node/7013",
+      "accessed": "2026-12-19",
+      "supports": "Pulp and body: Cai Lun's materials; presented to the emperor in 105 CE"
+    },
+    {
+      "title": "Origins of paper",
+      "publisher": "Cabinet, University of Oxford (Global Networks of Innovation), archived by the Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.cabinet.ox.ac.uk/node/7013",
+      "accessed": "2026-12-19",
+      "supports": "Pulp: the account is in the official history of the Han dynasty"
+    },
+    {
+      "title": "Origins of paper",
+      "publisher": "Cabinet, University of Oxford (Global Networks of Innovation), archived by the Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.cabinet.ox.ac.uk/node/7013",
+      "accessed": "2026-12-19",
+      "supports": "Pulp: Cai Lun was a court official (eunuch) of the Han emperor"
+    },
+    {
+      "title": "Origins of paper",
+      "publisher": "Cabinet, University of Oxford (Global Networks of Innovation), archived by the Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.cabinet.ox.ac.uk/node/7013",
+      "accessed": "2026-12-19",
+      "supports": "Pulp and body: a 1986 Gansu tomb fragment, early 2nd century BCE, a map in black ink"
+    },
+    {
+      "title": "Origins of paper",
+      "publisher": "Cabinet, University of Oxford (Global Networks of Innovation), archived by the Internet Archive",
+      "url": "https://web.archive.org/web/2024/https://www.cabinet.ox.ac.uk/node/7013",
+      "accessed": "2026-12-19",
+      "supports": "Pulp: the fragment is a map drawn in black ink"
+    },
+    {
+      "title": "Early Papermaking",
+      "publisher": "Robert C. Williams Museum of Papermaking, Georgia Tech",
+      "url": "https://paper.gatech.edu/index.php/early-papermaking",
+      "accessed": "2026-12-19",
+      "supports": "Westward: Korean pulp from many fibres"
+    },
+    {
+      "title": "Early Papermaking",
+      "publisher": "Robert C. Williams Museum of Papermaking, Georgia Tech",
+      "url": "https://paper.gatech.edu/index.php/early-papermaking",
+      "accessed": "2026-12-19",
+      "supports": "Westward: Baghdad in the 8th century, Egypt by the 10th; flax in the Middle East"
+    },
+    {
+      "title": "Early Papermaking",
+      "publisher": "Robert C. Williams Museum of Papermaking, Georgia Tech",
+      "url": "https://paper.gatech.edu/index.php/early-papermaking",
+      "accessed": "2026-12-19",
+      "supports": "Westward: European paper from cotton or linen rags"
+    },
+    {
+      "title": "Early Papermaking",
+      "publisher": "Robert C. Williams Museum of Papermaking, Georgia Tech",
+      "url": "https://paper.gatech.edu/index.php/early-papermaking",
+      "accessed": "2026-12-19",
+      "supports": "Westward: Frederick II's 1221 decree; the printing press changed attitudes"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-19",
+      "supports": "Related: the journal gives a snapshot of finishing touches on the Great Pyramid; among the oldest known papyri"
+    },
+    {
+      "title": "This ancient diary reveals how Egyptians built the Great Pyramid",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/premium/article/red-sea-scrolls-pyramids-egypt",
+      "accessed": "2026-12-21",
+      "supports": "Related: Merer's logbook; limestone from the Tura quarries brought by boat to Giza"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Early Papermaking (Robert C. Williams Museum of Papermaking)",
+      "url": "https://paper.gatech.edu/index.php/early-papermaking"
+    },
+    {
+      "kind": "read",
+      "title": "Papyrus: the ‘paper’ of the ancient world (University of Michigan Papyrus Collection)",
+      "url": "https://apps.lib.umich.edu/files/collections/papyrus/exhibits/diversity/papyrus.html"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000404.jpg",
+    "render": "original",
+    "description": "A long strip of ancient Egyptian papyrus in two pieces, its surface a fine grid of crossing fibres, the edges ragged where it has broken away.",
+    "creator": "Unknown Egyptian maker (Middle Kingdom, c. 2051–1981 BCE); photograph by The Metropolitan Museum of Art",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Blank_sheet_of_papyrus_MET_26.3.317_EGDP015983.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Blank_sheet_of_papyrus_MET_26.3.317_EGDP015983.jpg",
+    "license": "CC0 (The Metropolitan Museum of Art Open Access)",
+    "credit": "Papyrus, Middle Kingdom, The Metropolitan Museum of Art (26.3.317), CC0, via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 4000 × 2359 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "104e14f9dacdf98be857e9c81ea74e87bdff5d616e46e7bb0bc57fe190d24080",
+    "width": 2000,
+    "height": 1179,
+    "bytes": 633780
+  },
+  "drawing": {
+    "file": "MD000404-drawing.svg",
+    "description": "Two small squares side by side: on the left, strips laid in a neat crosswise grid; on the right, a loose tangle of short fibres matted together."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

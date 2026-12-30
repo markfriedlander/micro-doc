@@ -1,0 +1,301 @@
+{
+  "id": "MD000171",
+  "subject": {
+    "title": "Control of Fire",
+    "canon_ref": "canon.txt:1195 Control of Fire"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": null,
+  "format": 2,
+  "headline": "Two tiny stones beside a 400,000-year-old campfire.",
+  "turn": "Early humans used fire for ages. When is the first sign they made it?",
+  "body": "At Barnham, in Suffolk, England, archaeologists found 400,000-year-old hearths and two small fragments of pyrite, a mineral that throws sparks when struck with flint. The team says pyrite is rare there, so people probably brought it, and argues this is the earliest known evidence of people making fire.",
+  "story": [
+    {
+      "label": "Three steps",
+      "text": "Fire came into human hands in stages. The Barnham team describes a progression over a million years: harvesting natural fire, then keeping it going, and finally making it.\n\nThe early steps leave ash, not answers. At Wonderwerk Cave, in South Africa, burned bone and ash show fire inside the cave about a million years ago. But natural and human burning are hard to tell apart."
+    },
+    {
+      "label": "A lakeside camp",
+      "text": "Barnham was a clay pit in the late 1800s, dug for bricks; the diggers turned up elephant remains and flint tools. Researchers came back in the late 1980s, and in earnest from 2013.\n\nAbout 400,000 years ago the spot was the edge of a spring-fed lake. The ice sheets had not long retreated. Lions, beavers and even macaque monkeys lived nearby."
+    },
+    {
+      "label": "The hearths",
+      "text": "Among the flint left by the site’s handaxe makers, the team noticed something odd. The flakes lay in patches, not at random, and they were reddened and cracked: a sign of intense heat.\n\nThe sediment showed repeated burning. These were campfires, with people making tools around them. But a campfire alone cannot say whether lightning lit it, or a person."
+    },
+    {
+      "label": "The pyrite",
+      "text": "Then, in the same areas as the fires, two fragments of pyrite turned up, each about two centimetres long. Strike flint against pyrite and you get sparks.\n\n‘Because pyrite doesn’t occur naturally in that landscape,’ says Simon Parfitt of the Natural History Museum, ‘its presence shows they had the ability to make fire at will.’",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000171-b4.svg",
+        "description": "A flint and a small lump of pyrite side by side, with a dashed spray of sparks falling onto a tuft of tinder. Labelled STRIKE-A-LIGHT."
+      }
+    },
+    {
+      "label": "Whose fire",
+      "text": "Probably not ours. Homo sapiens was then evolving in Africa. One likely candidate is early Neanderthals: the Swanscombe skull, from a site of similar age, is ‘pretty certainly an early Neanderthal,’ says the museum’s Chris Stringer.\n\nBut no human fossil has yet been found at Barnham itself. The fire-makers’ identity is an inference, as he says."
+    },
+    {
+      "label": "What fire gave",
+      "text": "Fire at will meant warmth on cold nights, and a way to push into colder lands. It kept lions and wolves at bay. Cooked food is easier to digest, and the *Nature* paper suggests that may have mattered for the evolution of the brain.\n\nAnd it stretched the day. ‘I imagine that fires were good learning areas,’ says the museum’s Silvia Bello."
+    }
+  ],
+  "meaning": "Fire leaves ash; fire-making leaves almost nothing. Barnham’s case rests on two small stones in the right place. If the reading holds, people were making fire about 360,000 years earlier than previously known, and the makers were probably not our species.",
+  "closing": "Why does a stone that throws sparks tell us more than a pile of ash?",
+  "related": [
+    {
+      "id": "MD000065",
+      "why": "Iron smelting, one of the things people later learned to do with fire"
+    },
+    {
+      "id": "MD000090",
+      "why": "The myth of who gave humans fire."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The Natural History Museum on the Barnham discovery",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The pyrite: pyrite fragments found with 400,000-year-old hearths in Suffolk"
+    },
+    {
+      "title": "Earliest evidence of making fire",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-025-09855-6",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The hearths: fire-making on a 400,000-year-old landsurface at Barnham; pyrite used to strike sparks"
+    },
+    {
+      "title": "Earliest evidence of making fire",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-025-09855-6",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The pyrite: pyrite strikes sparks with flint"
+    },
+    {
+      "title": "Earliest evidence of making fire",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-025-09855-6",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The pyrite: pyrite locally rare, brought deliberately"
+    },
+    {
+      "title": "Earliest evidence of making fire",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-025-09855-6",
+      "accessed": "2026-12-09",
+      "supports": "Three steps: harvesting, maintaining, making fire over a million years"
+    },
+    {
+      "title": "Earliest evidence of making fire",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-025-09855-6",
+      "accessed": "2026-12-09",
+      "supports": "Three steps and The hearths: natural and human burning hard to distinguish"
+    },
+    {
+      "title": "Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave, Northern Cape province, South Africa",
+      "publisher": "University of South Florida Digital Commons (PNAS abstract)",
+      "url": "https://digitalcommons.usf.edu/kip_articles/3335/",
+      "accessed": "2026-12-09",
+      "supports": "Three steps: burning inside Wonderwerk Cave about one million years ago"
+    },
+    {
+      "title": "Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave, Northern Cape province, South Africa",
+      "publisher": "University of South Florida Digital Commons (PNAS abstract)",
+      "url": "https://digitalcommons.usf.edu/kip_articles/3335/",
+      "accessed": "2026-12-09",
+      "supports": "Three steps: burned bone and ash"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "A lakeside camp: a 19th-century clay pit for bricks; elephants and flint tools"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "A lakeside camp: elephants and flint tools found by the clay diggers"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "A lakeside camp: researchers returned in the late 1980s and from 2013"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "A lakeside camp: a spring-fed lake"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "A lakeside camp: ice sheets had not long retreated"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "A lakeside camp: lions, beavers and monkeys"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "The hearths: non-random patches of reddened, cracked flint"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "The hearths: repeated burning; campfires with toolmaking around them"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "The hearths: lightning or people could not be told apart until the pyrite"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "The pyrite: two-centimetre fragments"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "The pyrite: found in the same areas as the campfires"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "The pyrite: flint struck on pyrite makes sparks"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "The pyrite: Parfitt on pyrite not occurring naturally there and its presence showing fire-making ability"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "Whose fire: not Homo sapiens"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "Whose fire: Swanscombe skull an early Neanderthal; no human fossils at Barnham yet"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "Whose fire: no human fossils at Barnham"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "What fire gave: warmth and colder regions"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "What fire gave: predators kept at bay"
+    },
+    {
+      "title": "Earliest evidence of making fire",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-025-09855-6",
+      "accessed": "2026-12-09",
+      "supports": "What fire gave: cooking, digestibility, possibly brain evolution"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "What fire gave: learning by the fire"
+    },
+    {
+      "title": "Earliest fire-making dating back 400,000 years unearthed in Suffolk, England",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html",
+      "accessed": "2026-12-09",
+      "supports": "Meaning: about 360,000 years earlier than the known creation of fire"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "diagram",
+    "file": "MD000171.svg",
+    "render": "template",
+    "description": "A section of sediment with small embedded fragments below a faint flame outline.",
+    "creator": "OpenAI Codex",
+    "source_page": null,
+    "file_url": null,
+    "license": "Original drawing for MicroDoc",
+    "credit": "MicroDoc",
+    "accessed": "2026-12-09",
+    "modifications": "Original SVG",
+    "restrictions": null,
+    "sha256": "d50dc745f99327374cf6d7b1f19e51ccc4c348920a190532fc56baf3e3c54ded",
+    "bytes": 476,
+    "width": 200.0,
+    "height": 150.0
+  },
+  "drawing": {
+    "file": "MD000171-drawing.svg",
+    "description": "A section of sediment with small embedded fragments below a faint flame outline."
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 4
+}

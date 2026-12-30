@@ -1,0 +1,315 @@
+{
+  "id": "MD627409",
+  "format": 2,
+  "subject": {
+    "title": "Berghain"
+  },
+  "kind": "place",
+  "category": "Society",
+  "date": {
+    "display": "2004",
+    "kind": "founded",
+    "start": 2004,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A judge asks a nightclub to describe its dance moves.",
+  "turn": "Is a techno night a concert? German courts had to decide.",
+  "body": "Berghain opened in 2004 in a former power station in Berlin. In 2016 a tax court ruled that its club nights count as cultural events, like concerts, and not mere entertainment; in 2020 the federal tax court agreed. In 2024 Germany listed Berlin’s techno culture as intangible cultural heritage.",
+  "story": [
+    {
+      "label": "The club",
+      "text": "A former power station in Friedrichshain, with room for about 1,500. The music is dark, industrial techno, and club nights run from Friday evening to Monday morning.\n\nThe door is strict. By the tax office’s own count, the Berliner magazine reports, bouncers turned away more than half of those who came."
+    },
+    {
+      "label": "The bill",
+      "text": "In Germany, admission to concerts, theatres and museums is taxed at 7 percent; entertainment pays 19. In 2005 the top tax court had said a techno event can be a concert. Berlin’s tax authorities still moved club nights into the higher band and asked for back payments.\n\nTheir reasoning, as reported: no stage, dancers not facing the DJ, and no clear beginning or end at which to applaud."
+    },
+    {
+      "label": "The hearing",
+      "text": "Berghain appealed. It commissioned a report from the journalist Tobias Rapp, who argued that most visitors come for the music and compared the DJ to a conductor.\n\nThe club’s lawyer said a Mahler symphony can intoxicate much as a DJ set does. The judge, the *Guardian* reported, asked for detailed descriptions of typical dance moves and DJ routines."
+    },
+    {
+      "label": "The ruling",
+      "text": "In September 2016 the Berlin-Brandenburg fiscal court in Cottbus put Berghain’s nights in the 7 percent class. Headlines called techno “high culture.” The law, the Berliner pointed out, says only theatres, concerts, museums “and comparable performances.”\n\nThe judge stressed that the ruling was specific to Berghain. The tax office appealed. In 2020 the federal tax court upheld it: techno nights can be concerts when music is their real purpose."
+    },
+    {
+      "label": "The list",
+      "text": "On 13 March 2024 Germany’s culture ministers added techno culture in Berlin to the national inventory of intangible cultural heritage. It is the German list, not UNESCO’s international one.\n\nThe culture minister, Claudia Roth, presented the new entries as part of a wider idea of culture, one that rejects the “absurd” split between serious and entertaining."
+    }
+  ],
+  "meaning": "Two ways to see one dance floor. The tax office saw no stage, no start, no end, and dancers not facing the DJ. The courts saw a crowd that tended to turn toward the DJ, and clapped or cheered when a set ended.",
+  "closing": "What turns a dancing crowd into an audience?",
+  "related": [
+    {
+      "id": "MD639809",
+      "why": "Tresor: an earlier Berlin techno club"
+    },
+    {
+      "id": "MD627400",
+      "why": "Le Chat Noir: an earlier nightspot, whose regulars called it the “Louvre of Montmartre”"
+    },
+    {
+      "id": "MD627407",
+      "why": "The Sanctuary: where Francis Grasso blended records into one continuous night"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "nightclubs-and-music",
+      "name": "Nightclubs and Music"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Techno and taxes (The Berliner)",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/"
+    },
+    {
+      "kind": "read",
+      "title": "The Guardian’s report on the 2016 ruling",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue"
+    },
+    {
+      "kind": "see",
+      "title": "The club and its queue, pictured with the Berliner’s article",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/"
+    }
+  ],
+  "drawing": {
+    "file": "MD627409-drawing.svg",
+    "description": "On the left a DJ stands behind a table with one hand on a record; on the right a conductor raises a baton beside a music stand. An equals sign sits between them. Labelled: Club = Concert?"
+  },
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Techno and taxes",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/",
+      "accessed": "2026-12-22",
+      "supports": "Body, date: opened in 2004"
+    },
+    {
+      "title": "Techno and taxes",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/",
+      "accessed": "2026-12-22",
+      "supports": "The club: more than half turned away, by the tax office’s account"
+    },
+    {
+      "title": "Techno and taxes",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/",
+      "accessed": "2026-12-22",
+      "supports": "The bill, turn: the 2005 ruling"
+    },
+    {
+      "title": "Techno and taxes",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/",
+      "accessed": "2026-12-22",
+      "supports": "The bill: back payments"
+    },
+    {
+      "title": "Techno and taxes",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/",
+      "accessed": "2026-12-22",
+      "supports": "The bill, meaning: the tax office’s objections"
+    },
+    {
+      "title": "Techno and taxes",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/",
+      "accessed": "2026-12-22",
+      "supports": "The ruling: September 2016, Cottbus, 7 and 19 percent"
+    },
+    {
+      "title": "Techno and taxes",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/",
+      "accessed": "2026-12-22",
+      "supports": "The ruling: the headlines"
+    },
+    {
+      "title": "Techno and taxes",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/politics/techno-and-taxes/",
+      "accessed": "2026-12-22",
+      "supports": "The ruling: what the law says"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "Body, The club: the power station; Friedrichshain"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "The club: Friday to Monday"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "The club: dark, industrial techno; the strict door"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "Body: cultural events, not mere entertainment"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "The bill: the two rates; the move to the higher band"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "The bill: nowhere to applaud"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "The hearing: Rapp’s report"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "The hearing, drawing: the DJ and the conductor"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "The club, The hearing: 1,500 capacity; the Mahler argument"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "Headline, The hearing: the judge’s questions"
+    },
+    {
+      "title": "High culture club: Berghain secures same tax status as Berlin concert venues",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/music/2016/sep/12/berlins-berghain-nightclub-classed-as-culturally-significant-venue",
+      "accessed": "2026-12-22",
+      "supports": "The ruling: specific to Berghain"
+    },
+    {
+      "title": "German court deems Berghain ‘cultural’ space along with theatres and museums",
+      "publisher": "Resident Advisor",
+      "url": "https://ra.co/news/36363",
+      "accessed": "2026-12-22",
+      "supports": "The bill: 7 percent for theatres, museums and concerts"
+    },
+    {
+      "title": "German court deems Berghain ‘cultural’ space along with theatres and museums",
+      "publisher": "Resident Advisor",
+      "url": "https://ra.co/news/36363",
+      "accessed": "2026-12-22",
+      "supports": "The bill: dancers not facing the DJ"
+    },
+    {
+      "title": "Urteil vom 23. Juli 2020, V R 17/17: Ermäßigter Steuersatz für die Veranstaltung von Techno- und House-Konzerten",
+      "publisher": "Bundesfinanzhof (Federal Fiscal Court of Germany)",
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202010223/",
+      "accessed": "2026-12-22",
+      "supports": "Turn, body, The ruling: the tax office’s appeal is dismissed in 2020"
+    },
+    {
+      "title": "Urteil vom 23. Juli 2020, V R 17/17: Ermäßigter Steuersatz für die Veranstaltung von Techno- und House-Konzerten",
+      "publisher": "Bundesfinanzhof (Federal Fiscal Court of Germany)",
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202010223/",
+      "accessed": "2026-12-22",
+      "supports": "The ruling: concerts when the music is the real purpose"
+    },
+    {
+      "title": "Urteil vom 23. Juli 2020, V R 17/17: Ermäßigter Steuersatz für die Veranstaltung von Techno- und House-Konzerten",
+      "publisher": "Bundesfinanzhof (Federal Fiscal Court of Germany)",
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202010223/",
+      "accessed": "2026-12-22",
+      "supports": "The ruling: DJ nights can be concerts"
+    },
+    {
+      "title": "Urteil vom 23. Juli 2020, V R 17/17: Ermäßigter Steuersatz für die Veranstaltung von Techno- und House-Konzerten",
+      "publisher": "Bundesfinanzhof (Federal Fiscal Court of Germany)",
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202010223/",
+      "accessed": "2026-12-22",
+      "supports": "Meaning: clapping and cheering"
+    },
+    {
+      "title": "Urteil vom 23. Juli 2020, V R 17/17: Ermäßigter Steuersatz für die Veranstaltung von Techno- und House-Konzerten",
+      "publisher": "Bundesfinanzhof (Federal Fiscal Court of Germany)",
+      "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202010223/",
+      "accessed": "2026-12-22",
+      "supports": "Meaning: the crowd tends to turn toward the DJ"
+    },
+    {
+      "title": "Sechs Neuzugänge auf Deutschlands Liste des Immateriellen Kulturerbes",
+      "publisher": "Kulturministerkonferenz (KMK)",
+      "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/sechs-neuzugaenge-auf-deutschlands-liste-des-immateriellen-kulturerbes.html",
+      "accessed": "2026-12-22",
+      "supports": "Body, The list: the decision (page dated 13.03.2024)"
+    },
+    {
+      "title": "Sechs Neuzugänge auf Deutschlands Liste des Immateriellen Kulturerbes",
+      "publisher": "Kulturministerkonferenz (KMK)",
+      "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/sechs-neuzugaenge-auf-deutschlands-liste-des-immateriellen-kulturerbes.html",
+      "accessed": "2026-12-22",
+      "supports": "The list: Berlin techno culture among the entries"
+    },
+    {
+      "title": "Sechs Neuzugänge auf Deutschlands Liste des Immateriellen Kulturerbes",
+      "publisher": "Kulturministerkonferenz (KMK)",
+      "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/sechs-neuzugaenge-auf-deutschlands-liste-des-immateriellen-kulturerbes.html",
+      "accessed": "2026-12-22",
+      "supports": "The list: the German list, distinct from UNESCO’s"
+    },
+    {
+      "title": "Sechs Neuzugänge auf Deutschlands Liste des Immateriellen Kulturerbes",
+      "publisher": "Kulturministerkonferenz (KMK)",
+      "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/sechs-neuzugaenge-auf-deutschlands-liste-des-immateriellen-kulturerbes.html",
+      "accessed": "2026-12-22",
+      "supports": "The list: Claudia Roth’s wider idea of culture"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The Berliner’s article on the ruling, headed by a violet-and-black picture of the club’s tall façade, with a queue at the door.",
+    "credit": "The Berliner",
+    "link": "https://www.the-berliner.com/politics/techno-and-taxes/"
+  },
+  "revision": 2,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude.ai web app (commission prompt)",
+    "model": "Fable 5.2"
+  }
+}

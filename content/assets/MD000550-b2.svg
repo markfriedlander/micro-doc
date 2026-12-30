@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="52" cy="66" r="13"/><circle cx="52" cy="66" r="8" stroke-width="0.800"/>
+    <circle cx="52" cy="66" r="36" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M52 20v10M52 102v10M6 66h10M88 66h10" stroke-width="1"/>
+    <path d="M52 20l-3 5M52 20l3 5" stroke-width="1"/>
+    <g fill="currentColor"><circle cx="52" cy="30" r="3.500"/><circle cx="88" cy="66" r="3.500"/><circle cx="52" cy="102" r="3.500"/><circle cx="16" cy="66" r="3.500"/></g>
+    <circle cx="148" cy="66" r="13"/><circle cx="148" cy="66" r="8" stroke-width="0.800"/>
+    <circle cx="148" cy="66" r="36" stroke-width="1" stroke-dasharray="3 3"/>
+    <g fill="currentColor"><circle cx="112" cy="66" r="3.500"/><circle cx="148" cy="30" r="3.500"/></g>
+    <path d="M161 61l-5 5l5 5zM143 79l5-5l5 5z" stroke="none"/>
+    <path d="M162 61c8-1 8 11 0 10zM143 80c-1 8 11 8 10 0z"/>
+    <path d="M116 66h45M148 34v45" stroke-width="0.900" stroke-dasharray="1.500 2.500"/>
+    <path d="M118 41c3-5 7-8 12-10M130 31l-5 0M130 31l-2 5" stroke-width="1"/>
+    <path d="M178 91c-3 5-7 8-12 10M166 101l5 0M166 101l2-5" stroke-width="1"/>
+  </g>
+  <text x="100" y="132" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">TWO KINDS OF ROUND</text>
+</svg>

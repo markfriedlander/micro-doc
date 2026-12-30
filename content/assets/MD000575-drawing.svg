@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 116h164"/>
+    <path d="M36 28h66a5 5 0 0 1 5 5v27H31V33a5 5 0 0 1 5-5zM31 48h76M38 34h10v9H38zM52 34h10v9H52zM66 34h10v9H66zM80 34h10v9H80zM94 34h8v14" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <path d="M43 60a5 5 0 1 0 10 0M85 60a5 5 0 1 0 10 0" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <path d="M30 82h48c5 0 8 5 8 11s-3 11-8 11H30c-5 0-8-5-8-11s3-11 8-11z"/>
+    <path d="M40 82v22M68 82v22M50 82v-4h8v4" stroke-width="1"/>
+    <path d="M20 104h92v5H20z"/>
+    <path d="M90 104V80h12l8 11v13M94 84h7l5 8H94z"/>
+    <path d="M32 109a5 5 0 1 0 .01 0M46 109a5 5 0 1 0 .01 0M100 109a5 5 0 1 0 .01 0" stroke-width="2"/>
+    <path d="M118 94c2.500 3 2.500 7 0 10M123 90c4 5 4 13 0 18M128 86c6 7 6 19 0 26" stroke-width="1.2"/>
+    <path d="M140 84h40v32h-40zM140 105h40M151 88a6.500 6.500 0 1 0 .01 0M169 88a6.500 6.500 0 1 0 .01 0"/>
+    <path d="M151 93a1.500 1.500 0 1 0 .01 0M169 93a1.500 1.500 0 1 0 .01 0" stroke-width="1"/>
+    <path d="M146 108.500h5v4h-5zM153 108.500h5v4h-5zM160 108.500h5v4h-5zM170 110.500h5" stroke-width="1"/>
+    <path d="M160 34a9 9 0 1 0 9 13a11 11 0 0 1-9-13z"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">57TH STREET, 4 A.M.</text>
+</svg>

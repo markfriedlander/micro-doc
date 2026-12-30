@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 22h48l14 14v80H70z"/>
+    <path d="M118 22v14h14"/>
+    <path d="M80 46h42" stroke-width="2.2"/>
+    <path d="M80 60h42M80 68h42M80 76h36M80 84h42M80 92h30M80 100h38" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">NOW OR NEVER</text>
+</svg>

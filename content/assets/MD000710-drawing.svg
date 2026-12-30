@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 22h172M14 114h28M158 114h28M14 68h18M168 68h18M58 22v14M128 22v14" stroke-width="0.8"/>
+    <path d="M38 42l31-6 31 6 31-6 31 6v62l-31-6-31 6-31-6-31 6z"/>
+    <path d="M69 36v62M100 42v62M131 36v62" stroke-width="0.8"/>
+    <path d="M46 56c5-5 14-4 17 1s-3 8-2 13-6 9-9 5-10-14-6-19z"/>
+    <path d="M81 50c7-3 19-1 24 2s14 1 17 6-7 8-13 7-9 7-15 6-9-6-14-9-5-10 1-12z"/>
+    <path d="M86 80c4-2 9 0 10 4s-3 11-6 10-8-12-4-14z"/>
+    <g stroke-width="1.200">
+      <path d="M50 63a5 1.900 0 1 0 10 0a5 1.900 0 1 0-10 0M52.500 61.300a2.500 2.500 0 0 1 5 0"/>
+      <path d="M92 58a5 1.900 0 1 0 10 0a5 1.900 0 1 0-10 0M94.500 56.300a2.500 2.500 0 0 1 5 0"/>
+      <path d="M138.500 76.500a6.500 2.500 0 1 0 13 0a6.500 2.500 0 1 0-13 0M141.700 74.200a3.300 3.300 0 0 1 6.600 0"/>
+    </g>
+    <circle cx="145" cy="75" r="13"/>
+    <path d="M154.500 84l16 17" stroke-width="3"/>
+  </g>
+  <text x="100" y="133" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="1.5">LANDING SITES</text>
+</svg>

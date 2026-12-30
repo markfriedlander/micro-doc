@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 122V62a60 60 0 0 1 120 0v60"/>
+    <path d="M28 122h144"/>
+    <path d="M87 62l3-10 5 6 5-8 5 8 5-6 3 10z"/>
+    <path d="M58 36c10 4 20 12 27 22M142 36c-10 4-20 12-27 22"/>
+    <path d="M100 30v6M97 33h6" stroke-width="1"/>
+    <circle cx="100" cy="78" r="7"/>
+    <path d="M100 85c-12 4-18 14-20 24l-6 13M100 85c12 4 18 14 20 24l6 13"/>
+    <path d="M88 109h24"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ANNO 800</text>
+</svg>

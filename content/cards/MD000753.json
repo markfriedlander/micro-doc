@@ -1,0 +1,375 @@
+{
+  "id": "MD000753",
+  "subject": {
+    "title": "D-Day Invasion (1944)",
+    "canon_ref": "canon.txt:1026"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1944",
+    "kind": "event",
+    "start": 1944,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The letter was marked MOST URGENT. The place had no name.",
+  "turn": "Its sender called his own numbers a gamble. D-Day used them.",
+  "body": "In October 1943 Arthur Doodson, a British expert on tides, was asked for the sea’s height, hour by hour, at a secret “Position Z.” It stood for Normandy. His brass machines’ predictions helped fix the day and hour of D-Day, 6 June 1944, the largest amphibious invasion in history.",
+  "story": [
+    {
+      "label": "The letter",
+      "text": "9 October 1943. William Farquharson, the Admiralty’s superintendent of tides, writes three pages by hand to Doodson, 200 kilometers away in Liverpool. The Navy has little data for the place he means.\n\n“The place is nameless and the constants inferred,” he writes. “I am gambling on the inferred shallow-water constants giving something like the right answer.” Security forbids saying more. Years later, Doodson admitted that he had guessed."
+    },
+    {
+      "label": "The machines",
+      "text": "The answer came from gears. Each turned at the pace of one rhythm in the tide and tugged a wire up or down. A pen on the wire drew their sum: the sea, months ahead.\n\nDoodson kept two machines in separate rooms, in case of a bomb. His technical staff was down to six young women, who did sums by the thousand and stood fire watch in tin helmets."
+    },
+    {
+      "label": "The obstacles",
+      "text": "From February 1944 Field Marshal Erwin Rommel filled likely beaches with obstacles that the tide would hide, to rip open landing craft. “When they come, it will be at high water,” he told his troops.\n\nSo the Allies chose low water. Engineers would land just after it and blow gaps. Then the sea would climb at least a meter an hour. They had to know exactly when.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000753-b3.jpg",
+        "description": "Rows of slanting, mine-tipped posts standing half under water off the Normandy coast, about June 1944, with low pillboxes on the shore behind.",
+        "creator": "U.S. Navy",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Atlantic_Wall_beach_obstructions_in_Normandy_in_June_1944.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Atlantic_Wall_beach_obstructions_in_Normandy_in_June_1944.jpg",
+        "license": "Public domain (U.S. Navy)",
+        "credit": "Official U.S. Navy photo 208-N-28828, Naval History and Heritage Command",
+        "accessed": "2026-12-28",
+        "modifications": "none; the largest size offered (740 × 536)",
+        "restrictions": null,
+        "sha256": "cc3bba0cfd38ab1d5202724fa764a942ff615369506c4e4a5b2596151bff36ea",
+        "width": 740,
+        "height": 536,
+        "bytes": 258942
+      }
+    },
+    {
+      "label": "Three days",
+      "text": "The fleet had to cross in the dark. Paratroopers needed a late-rising moon, naval guns an hour of daylight. So low tide had to meet first light. That left three June days: the 5th, 6th and 7th.\n\nBad weather took the first. Eisenhower went on the 6th. The next chance, two weeks on, met a severe storm. “I thank the Gods of War we went when we did,” he wrote."
+    },
+    {
+      "label": "The rising tide",
+      "text": "The predictions proved quite accurate. At Utah Beach, engineers cleared the obstacles by 8 a.m.; six were killed. At Omaha they landed an hour after low water, under fire from the bluffs. About four in ten were killed, wounded or missing that day.\n\nThe National D-Day Memorial names 4,436 Allied dead for the day. The tables gave them the right hour. That was all a table could give."
+    }
+  ],
+  "closing": "When did you last say plainly: this part is a guess?",
+  "related": [
+    {
+      "id": "MD000727",
+      "why": "How the war in Europe began, with a staged attack."
+    },
+    {
+      "id": "MD000649",
+      "why": "Another calculating engine of gears, planned a century earlier and never built."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The tide predictions for D-Day, with Farquharson’s letter (Physics Today)",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day"
+    },
+    {
+      "kind": "read",
+      "title": "The tide machines, on show in Liverpool (Tide and Time)",
+      "url": "https://tide-and-time.uk/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "Headline, turn and The letter: the MOST URGENT letter, handwritten, 9 October 1943"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "Body: Position Z, hourly heights"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "Headline and The letter: the nameless place"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "Turn and The letter: the gamble"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "Turn and body: his numbers were used for D-Day"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "Body: Doodson’s standing"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "Body and The machines: brass machines"
+    },
+    {
+      "title": "How D-Day Was Delayed By A Weather Forecast",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/how-d-day-was-delayed-by-a-weather-forecast",
+      "accessed": "2026-12-28",
+      "supports": "Body: the largest amphibious invasion in history"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The letter: Farquharson’s post"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The letter: 200 kilometers apart, Bath and Liverpool"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "The letter: he could not say where"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "The letter: Doodson guessed"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The machines: one gear for each rhythm in the tide, pulling on a wire"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The machines: the pen on the wire"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The machines: two machines in separate rooms"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The machines: six young women and thousands of sums"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The machines: fire watch"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The obstacles: Rommel’s expectation"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The obstacles: from February 1944, hidden by the tide, to rip landing craft"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "The obstacles: land just after low tide to blow gaps"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "The obstacles: a meter an hour"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "The obstacles: exact times mattered"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "Three days: darkness, moon and an hour of daylight"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "Three days: the crossing in darkness"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "Body and Three days: only 5, 6 and 7 June"
+    },
+    {
+      "title": "Tidal predictions for the D-Day landings",
+      "publisher": "Tide and Time, National Oceanography Centre and National Museums Liverpool",
+      "url": "https://tide-and-time.uk/node/11",
+      "accessed": "2026-12-28",
+      "supports": "Three days: bad weather cost the 5th"
+    },
+    {
+      "title": "How D-Day Was Delayed By A Weather Forecast",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/how-d-day-was-delayed-by-a-weather-forecast",
+      "accessed": "2026-12-28",
+      "supports": "Three days: Eisenhower ordered it for 6 June"
+    },
+    {
+      "title": "How D-Day Was Delayed By A Weather Forecast",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/how-d-day-was-delayed-by-a-weather-forecast",
+      "accessed": "2026-12-28",
+      "supports": "Three days: two weeks off, and the storm of 19 June"
+    },
+    {
+      "title": "The Weather Forecast That Saved D-Day",
+      "publisher": "History",
+      "url": "https://www.history.com/news/the-weather-forecast-that-saved-d-day",
+      "accessed": "2026-12-28",
+      "supports": "Three days: Eisenhower’s note"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The rising tide: the predictions were quite accurate"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The rising tide: Utah"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The rising tide: Omaha"
+    },
+    {
+      "title": "The tide predictions for D-Day (Bruce Parker)",
+      "publisher": "Physics Today",
+      "url": "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+      "accessed": "2026-12-28",
+      "supports": "The rising tide: under fire from the bluffs"
+    },
+    {
+      "title": "Omaha Beachhead (6 June–13 June 1944)",
+      "publisher": "U.S. Army Center of Military History, via HyperWar",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-3.html",
+      "accessed": "2026-12-28",
+      "supports": "The rising tide: about four in ten of the Omaha demolition force were casualties that day"
+    },
+    {
+      "title": "Omaha Beachhead (6 June–13 June 1944)",
+      "publisher": "U.S. Army Center of Military History, via HyperWar",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-A-Omaha/USA-A-Omaha-5.html",
+      "accessed": "2026-12-28",
+      "supports": "The rising tide: what the same history counts as casualties"
+    },
+    {
+      "title": "The National D-Day Memorial Necrology Project",
+      "publisher": "National D-Day Memorial",
+      "url": "https://www.dday.org/learn/necrology-project/",
+      "accessed": "2026-12-28",
+      "supports": "The rising tide: 4,436 names"
+    },
+    {
+      "title": "The National D-Day Memorial Necrology Project",
+      "publisher": "National D-Day Memorial",
+      "url": "https://www.dday.org/learn/necrology-project/",
+      "accessed": "2026-12-28",
+      "supports": "The rising tide: killed on that one day"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000753.jpg",
+    "render": "original",
+    "description": "American troops wade ashore from a landing craft at Omaha Beach on the morning of 6 June 1944. Beach obstacles stand on the sand ahead of them, under smoke and low cloud.",
+    "creator": "Chief Photographer’s Mate Robert F. Sargent, U.S. Coast Guard",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+    "license": "Public domain (U.S. Coast Guard)",
+    "credit": "Robert F. Sargent, U.S. Coast Guard",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 2963 × 2385 to 2000 px on the long edge with sips. No crop. The Commons file is a restored edit of the original.",
+    "restrictions": null,
+    "sha256": "3082caca25f6e7ad62b08f2c06ce8d6c5f3a391afacc4a58f20348145971e224",
+    "width": 2000,
+    "height": 1610,
+    "bytes": 736143
+  },
+  "drawing": {
+    "file": "MD000753-drawing.svg",
+    "description": "A wire runs over and under five spoked wheels down to a pen, which draws a rising and falling curve on a strip of paper and rests at the bottom of a trough. A schematic of a tide-predicting machine. Labelled LOW WATER."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

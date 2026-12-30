@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="30" cy="48" r="6"/><path d="M25 45H35" stroke-width="1"/>
+    <path d="M27 54L28.5 64H31.5L33 54M30 64V108M20 112C20 107 40 107 40 112Z"/>
+    <circle cx="54" cy="48" r="6"/><path d="M49 45H59" stroke-width="1"/>
+    <path d="M51 54L52.5 64H55.5L57 54M54 64V108M44 112C44 107 64 107 64 112Z"/>
+    <circle cx="130" cy="48" r="6" fill="currentColor"/>
+    <path d="M127 54L128.5 64H131.5L133 54M130 64V108M120 112C120 107 140 107 140 112Z"/>
+    <circle cx="154" cy="48" r="6" fill="currentColor"/>
+    <path d="M151 54L152.5 64H155.5L157 54M154 64V108M144 112C144 107 164 107 164 112Z"/>
+    <circle cx="178" cy="48" r="6" fill="currentColor"/>
+    <path d="M175 54L176.5 64H179.5L181 54M178 64V108M168 112C168 107 188 107 188 112Z"/>
+    <path d="M42 36C54 14 72 10 82 16M108 18C128 12 146 18 152 34" stroke-width="1" stroke-dasharray="1.5 3.2"/>
+    <path d="M148.5 30L152.3 35L154.5 29" stroke-width="1"/>
+    <path d="M85 12L104 9L108 34L89 37Z"/>
+    <path d="M89 17.5L102 15.5M90 22.5L103 20.5M91 27.5L99 26.2" stroke-width="1"/>
+    <path d="M88 9.5V14M93 8.7V13.2M98 7.9V12.4" stroke-width="1"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">WRITTEN FOR TWO</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 58h58M10 62h58"/>
+    <path d="M132 58h58M132 62h58"/>
+    <path d="M68 60l10 8M132 60l-10 8"/>
+    <path d="M78 68l6 14M122 68l-6 14" stroke-width="1"/>
+    <path d="M84 82l4 10M116 82l-4 10" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M28 70v42M48 70v42M152 70v42M172 70v42" stroke-width="1"/>
+    <path d="M28 76l20 14M48 76l-20 14M152 76l20 14M172 76l-20 14" stroke-width="1"/>
+    <path d="M86 92c-6 8-4 16 6 22h18c10-6 12-14 4-22" stroke-width="1"/>
+    <rect x="90" y="96" width="20" height="10" rx="2" transform="rotate(24 100 101)"/>
+    <circle cx="94" cy="110" r="3" stroke-width="1"/>
+    <circle cx="105" cy="114" r="3" stroke-width="1"/>
+    <path d="M10 124c20-4 40 4 60 0s40-4 60 0 40 4 60 0" stroke-width="1"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE TAKE</text>
+</svg>

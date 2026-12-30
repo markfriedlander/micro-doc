@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 34h36v76H30zM32 52h32M48 52V20"/>
+    <path d="M22 50c-4 6 4 10 0 16s4 10 0 16M74 50c4 6-4 10 0 16s-4 10 0 16" stroke-width="1"/>
+    <path d="M134 34h36v76h-36zM136 92h32M152 92V20"/>
+    <path d="M152 108v-4M152 104l-6-6M152 104l6-6M152 104v-8M146 106l-6-2M158 106l6-2" stroke-width="1" stroke-dasharray="2 2"/>
+    <path d="M84 60c10-8 22-8 32 0M112 55l4 5-6 1"/>
+    <path d="M116 88c-10 8-22 8-32 0M88 93l-4-5 6-1"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">EVERY STROKE</text>
+</svg>

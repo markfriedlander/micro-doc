@@ -1,0 +1,289 @@
+{
+  "id": "MD000601",
+  "subject": {
+    "title": "Whitman – Leaves of Grass",
+    "canon_ref": "canon.txt:404"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "1855",
+    "kind": "published",
+    "start": 1855,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Leaves of Grass came with a portrait instead of a name.",
+  "turn": "Why would a poet leave his name for the reader to find?",
+  "body": "Walt Whitman published *Leaves of Grass* in 1855 with no author on the title page, only an engraved frontispiece of a man in an open-necked shirt, hand on hip. The name turns up on page 29, partway through a poem, in a book he would keep remaking for decades.",
+  "story": [
+    {
+      "label": "The portrait",
+      "text": "Readers were used to formal portraits of authors, usually in frock coats and ties, the Walt Whitman Archive says. This one came from a daguerreotype of July 1854.\n\nThe New York *Tribune* placed the “anonymous author” among society’s “loafers.” It noted a hat “perched jauntily on his head,” an air of “mild defiance,” and “an expression of pensive insolence.”",
+      "picture": {
+        "kind": "image",
+        "file": "MD000601-b1.jpg",
+        "description": "Title page of the first edition of Leaves of Grass. It says only: Leaves of Grass. Brooklyn, New York: 1855. No author is named.",
+        "creator": "Walt Whitman (1855); scan by the Library of Congress for the World Digital Library",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Leaves_of_Grass_WDL9683.pdf",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Leaves_of_Grass_WDL9683.pdf",
+        "license": "Public domain (per Wikimedia Commons file page)",
+        "credit": "Leaves of Grass (1855), title page; Library of Congress / World Digital Library, via Wikimedia Commons",
+        "accessed": "2026-12-27",
+        "modifications": "Page 7 of the PDF, extracted as its original embedded JPEG; no crop or resize",
+        "restrictions": null,
+        "sha256": "0bcccf945bf988f9e1399d19edfca337dd7fc644f6b52e9493da5d3822612b6a",
+        "width": 1155,
+        "height": 1800,
+        "bytes": 185360
+      }
+    },
+    {
+      "label": "Page 29",
+      "text": "The copyright notice named a “Walter Whitman.” Then, deep in the long first poem, later called *Song of Myself*, the speaker says who he is: “Walt Whitman, an American, one of the roughs, a kosmos.”\n\nIn *Putnam’s Monthly* that September, Charles Eliot Norton had already guessed the American and the rough. “But that he was a kosmos, is a piece of news we were hardly prepared for.”"
+    },
+    {
+      "label": "An unsigned review",
+      "text": "“An American bard at last!” cheered *The United States Review* that same September. “One of the roughs, large, proud, affectionate.”\n\nThe review carried no name. Whitman had written it himself. The Whitman Archive lists two more of his, from late September and October, among the notices of the book. Even so, PBS’s history says, it did not sell well."
+    },
+    {
+      "label": "No book",
+      "text": "He kept remaking it. Twelve poems in 1855 became 293 in the sixth edition, of 1881. Near the end he called it “at last complete,” after “33 y’rs of hackling at it.”\n\nFrom 1860 on, the last poem in the main text was *So Long!*, a goodbye in which the poet steps out from behind his screen: “Camerado, this is no book, / Who touches this touches a man.”"
+    }
+  ],
+  "meaning": "Norton joked that a name is “merely accidental,” while a portrait gives an idea of “the essential being.” One reading: the joke was close to the plan, and Whitman wanted you to meet a person first, and only then a book.",
+  "closing": "Start with: Song of Myself. Read its first line, then its last.",
+  "related": [
+    {
+      "id": "MD000187",
+      "why": "Emerson read the book that summer and wrote to Whitman: “I greet you at the beginning of a great career.”"
+    },
+    {
+      "id": "MD000459",
+      "why": "Another writer who made himself the matter of one book, and kept adding to it."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Leaves of Grass, the final text, with Song of Myself in Book III (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/1322"
+    },
+    {
+      "kind": "read",
+      "title": "The story of the portrait (The Walt Whitman Archive)",
+      "url": "https://web.archive.org/web/2024/https://whitmanarchive.org/item/zzz.00002"
+    }
+  ],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Leaves of Grass",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/whitman-leaves-of-grass",
+      "accessed": "2026-12-27",
+      "supports": "Headline, body: no author on the cover or title page; an image serves instead"
+    },
+    {
+      "title": "Leaves of Grass, 1855",
+      "publisher": "Lilly Library, Indiana University",
+      "url": "https://collections.libraries.indiana.edu/lilly/exhibitions/exhibits/show/whitmanlilly/walter/leaves-of-grass--1855",
+      "accessed": "2026-12-27",
+      "supports": "Body: open-necked shirt, hand on hip, engraved frontispiece"
+    },
+    {
+      "title": "Leaves of Grass, 1855",
+      "publisher": "Lilly Library, Indiana University",
+      "url": "https://collections.libraries.indiana.edu/lilly/exhibitions/exhibits/show/whitmanlilly/walter/leaves-of-grass--1855",
+      "accessed": "2026-12-27",
+      "supports": "Body: Whitman published it himself"
+    },
+    {
+      "title": "[Review of Leaves of Grass (1855)], Putnam's Monthly, September 1855",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/anc.00011.html",
+      "accessed": "2026-12-27",
+      "supports": "Body, Page 29: the name appears on p. 29, with the line"
+    },
+    {
+      "title": "Walt Whitman by Samuel Hollyer, engraving of a daguerreotype by Gabriel Harrison, 1854",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://whitmanarchive.org/item/zzz.00002",
+      "accessed": "2026-12-27",
+      "supports": "The portrait: formal portraits were usual"
+    },
+    {
+      "title": "Walt Whitman by Samuel Hollyer, engraving of a daguerreotype by Gabriel Harrison, 1854",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://whitmanarchive.org/item/zzz.00002",
+      "accessed": "2026-12-27",
+      "supports": "The portrait: from a daguerreotype, July 1854"
+    },
+    {
+      "title": "Walt Whitman by Samuel Hollyer, engraving of a daguerreotype by Gabriel Harrison, 1854",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://whitmanarchive.org/item/zzz.00002",
+      "accessed": "2026-12-27",
+      "supports": "The portrait: the Tribune on the anonymous author and loafers"
+    },
+    {
+      "title": "Walt Whitman by Samuel Hollyer, engraving of a daguerreotype by Gabriel Harrison, 1854",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://whitmanarchive.org/item/zzz.00002",
+      "accessed": "2026-12-27",
+      "supports": "The portrait: hat, defiance, insolence"
+    },
+    {
+      "title": "Leaves of Grass, 1855",
+      "publisher": "Lilly Library, Indiana University",
+      "url": "https://collections.libraries.indiana.edu/lilly/exhibitions/exhibits/show/whitmanlilly/walter/leaves-of-grass--1855",
+      "accessed": "2026-12-27",
+      "supports": "Page 29: the copyright notice"
+    },
+    {
+      "title": "Leaves of Grass",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/whitman-leaves-of-grass",
+      "accessed": "2026-12-27",
+      "supports": "Page 29: the first poem, later Song of Myself; the narrator reveals himself"
+    },
+    {
+      "title": "[Review of Leaves of Grass (1855)], Putnam's Monthly, September 1855",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/anc.00011.html",
+      "accessed": "2026-12-27",
+      "supports": "Page 29: Norton's reaction"
+    },
+    {
+      "title": "[Review of Leaves of Grass (1855)], Putnam's Monthly, September 1855",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/anc.00011.html",
+      "accessed": "2026-12-27",
+      "supports": "Page 29: Norton wrote it, in Putnam's Monthly, September 1855"
+    },
+    {
+      "title": "Walt Whitman and His Poems, The United States Review, September 1855",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/anc.00176.html",
+      "accessed": "2026-12-27",
+      "supports": "An unsigned review: the text"
+    },
+    {
+      "title": "Walt Whitman and His Poems, The United States Review, September 1855",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/anc.00176.html",
+      "accessed": "2026-12-27",
+      "supports": "An unsigned review: unsigned, by Whitman, September 1855"
+    },
+    {
+      "title": "Contemporary Reviews: Leaves of Grass (1855)",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/index.html",
+      "accessed": "2026-12-27",
+      "supports": "An unsigned review: a second self-review, 29 September"
+    },
+    {
+      "title": "Contemporary Reviews: Leaves of Grass (1855)",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/index.html",
+      "accessed": "2026-12-27",
+      "supports": "An unsigned review: a third self-review, October"
+    },
+    {
+      "title": "Leaves of Grass",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/whitman-leaves-of-grass",
+      "accessed": "2026-12-27",
+      "supports": "An unsigned review: poor sales"
+    },
+    {
+      "title": "[Review of Leaves of Grass (1855)], Putnam's Monthly, September 1855",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/anc.00011.html",
+      "accessed": "2026-12-27",
+      "supports": "No book: twelve poems in 1855"
+    },
+    {
+      "title": "Leaves of Grass, 1891–92 edition",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://whitmanarchive.org/item/encyclopedia_entry27",
+      "accessed": "2026-12-27",
+      "supports": "No book: 293 poems in the sixth edition, 1881"
+    },
+    {
+      "title": "Leaves of Grass",
+      "publisher": "American Experience, PBS",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/whitman-leaves-of-grass",
+      "accessed": "2026-12-27",
+      "supports": "No book, body: at last complete, after 33 years"
+    },
+    {
+      "title": "“So Long!” (1860)",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://whitmanarchive.org/item/encyclopedia_entry660",
+      "accessed": "2026-12-27",
+      "supports": "No book: So Long! is the final poem from 1860 on, apart from later annexes"
+    },
+    {
+      "title": "“So Long!” (1860)",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2024/https://whitmanarchive.org/item/encyclopedia_entry660",
+      "accessed": "2026-12-27",
+      "supports": "No book: the poet steps out from behind the screen"
+    },
+    {
+      "title": "Leaves of Grass",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/1322/pg1322.txt",
+      "accessed": "2026-12-27",
+      "supports": "No book: the lines from So Long!"
+    },
+    {
+      "title": "[Review of Leaves of Grass (1855)], Putnam's Monthly, September 1855",
+      "publisher": "The Walt Whitman Archive (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2022/https://whitmanarchive.org/criticism/reviews/lg1855/anc.00011.html",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: Norton's joke about name and portrait"
+    },
+    {
+      "title": "Leaves of Grass (1855), with Emerson's letter bound in",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/download/whitmanleavesofgrass/WaltWhitman-LeavesofGrass-1855_text.pdf",
+      "accessed": "2026-12-27",
+      "supports": "Related: Emerson's letter, dated 21 July 1855"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000601.jpg",
+    "render": "original",
+    "description": "Steel engraving of Walt Whitman in 1854, bearded, in a tilted wide-brimmed hat and an open-necked shirt, one hand on his hip and the other in his pocket: the frontispiece of the first Leaves of Grass.",
+    "creator": "Samuel Hollyer, after a daguerreotype by Gabriel Harrison",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Walt_Whitman,_steel_engraving,_July_1854.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Walt_Whitman%2C_steel_engraving%2C_July_1854.jpg",
+    "license": "Public domain (per Wikimedia Commons file page)",
+    "credit": "Samuel Hollyer after Gabriel Harrison, frontispiece to Leaves of Grass, 1855; via Wikimedia Commons",
+    "accessed": "2026-12-27",
+    "modifications": "Downscaled from 2329 × 3052 to 2000 px on the long edge with sips; no crop",
+    "restrictions": null,
+    "sha256": "8c6646b370aa836272518e041daaa3519340da95e7723bcf010d2b68772b8288",
+    "width": 1526,
+    "height": 2000,
+    "bytes": 1072782
+  },
+  "drawing": {
+    "file": "MD000601-drawing.svg",
+    "description": "An open book. On the left page a man in a hat, hand on hip, is stepping out over the bottom edge; on the right, a title page with a dashed blank where the author’s name would go."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

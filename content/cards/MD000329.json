@@ -1,0 +1,374 @@
+{
+  "id": "MD000329",
+  "subject": {
+    "title": "Parthenon / Acropolis of Athens — Greece",
+    "canon_ref": "canon.txt:879 Parthenon / Acropolis of Athens — Greece"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": {
+    "display": "447–432 BCE",
+    "kind": "built",
+    "start": -447,
+    "end": -432,
+    "approximate": false,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "The Parthenon looks straight. Its floor is curved.",
+  "turn": "For generations, the reason seemed settled.",
+  "body": "The Parthenon, Athena’s temple on the Acropolis of Athens, was built in 447–432 BCE. Its floor rises toward the middle; its columns swell and lean inward. A Roman architect said such curves correct tricks of the eye. The curves are measured fact. Their purpose is still argued.",
+  "story": [
+    {
+      "label": "The book test",
+      "text": "A restoration architect sets a book at one end of the stylobate, the top of the Parthenon’s stone base. From the other end, it can’t be seen.\n\nThe floor rises in the middle, about six and three-quarter centimetres, she says. The restoration team has found barely a straight line on the building: each column curves gently and leans inward.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000329-b1.jpg",
+        "description": "The Parthenon’s steps and stylobate seen along one side, curving gently upward from the corner. Photograph published in 1910.",
+        "creator": "From G. Fougères, L’Acropole d’Athènes: Le Parthénon (1910), as credited on Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Parthenon_curve.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Parthenon_curve.jpg",
+        "license": "Public domain (as tagged on Wikimedia Commons; published 1910)",
+        "credit": "G. Fougères, L’Acropole d’Athènes: Le Parthénon (1910), public domain, via Wikimedia Commons",
+        "accessed": "2026-12-17",
+        "modifications": "None: the original 1074 × 834 px file, the largest available.",
+        "restrictions": null,
+        "sha256": "1864f8694280cbb5bca020981baf39aba305fd1cb80ecf1416b603712885d2e1",
+        "width": 1074,
+        "height": 834,
+        "bytes": 988877
+      }
+    },
+    {
+      "label": "No accident",
+      "text": "The curves run through the whole building, from the base to the beams above the columns. So each of its more than 70,000 pieces is unique and fits in only one place, NOVA reported in 2008. The differences can be a tenth of a millimetre.\n\nEarly-20th-century restorers put column drums and whole blocks back in the wrong places. NOVA’s 2008 restorers first had to take much of it apart."
+    },
+    {
+      "label": "Vitruvius’s reason",
+      "text": "The oldest explanation comes from the Roman architect Vitruvius, in the first century BCE, some four centuries after the Parthenon. A temple platform, he wrote, should be highest in the middle: “For if it be set out level, it will have the appearance of having sunk in the centre.”\n\nCorner columns, with open air around them, should be slightly thicker. The eye’s “deception” must be allowed for."
+    },
+    {
+      "label": "Proof, and a story",
+      "text": "In the 19th century, surveyors measured the curves. Francis Penrose, in a book of 1851, showed them with unprecedented accuracy. In its 1888 edition he wrote that “we need have no further hesitation in accepting the reason given by Vitruvius.”\n\nTextbooks repeated it. Visitors are often taken to the temple’s corners, where the curve can be seen, and told it was built to look straight."
+    },
+    {
+      "label": "The doubt",
+      "text": "In 2025 the Oxford mathematician Alain Goriely called the optical explanation “one of the oldest and most enduring myths.” A level floor, he argues, would not look sunken; a curved one, if noticed, would look bowed upward.\n\nThe curve runs on through a foundation course mostly underground. The restorer Manolis Korres says the theory “does not hold water in most cases,” though he allows it a role in the pediment."
+    },
+    {
+      "label": "Other answers",
+      "text": "So why curve it? The neuroscientist Margaret Livingstone thinks it was for drainage, “just like on roads.” Goriely’s sums say the slope would help rainwater drain, but whether it was designed for that is unknown, and it would not explain the curved beams above.\n\nThe art historian Jeffrey Hurwit sees a body in the stone: its curves and swellings, he told NOVA, are like a human body’s."
+    }
+  ],
+  "meaning": "The curves are measured fact. Their reason is not: no record of the builders’ intentions survives. On Goriely’s account, the optical explanation, first written down four centuries later, became fact through repetition.",
+  "closing": "If the curves weren’t meant to fool the eye, what were they for?",
+  "related": [
+    {
+      "id": "MD000143",
+      "why": "The democracy that voted on every part of the building programme that raised the Parthenon."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Centuries Ago, an Architect Characterized the Parthenon’s Curves as a Clever Optical Illusion. Now, a Mathematician Begs to Differ",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/centuries-ago-an-architect-characterized-the-parthenons-curves-as-a-clever-optical-illusion-now-a-mathematician-begs-to-differ-180989520/",
+      "accessed": "2026-12-17",
+      "supports": "Turn, Cover and The doubt: Vitruvius’s optical explanation, now challenged by Goriely; a good overview for readers"
+    },
+    {
+      "title": "Acropolis, Athens",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/404/",
+      "accessed": "2026-12-17",
+      "supports": "Cover: the Parthenon by Iktinos and Kallikrates with Pheidias, 447–432 BCE"
+    },
+    {
+      "title": "Acropolis, Athens",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/404/",
+      "accessed": "2026-12-17",
+      "supports": "Cover: the Parthenon is Athena’s main temple, on the Acropolis"
+    },
+    {
+      "title": "Reading Greek Temples: The Parthenon, Refinements",
+      "publisher": "Reed College, Ancient Mediterranean Study Guides",
+      "url": "https://reed.edu/glam/studyguides/temples/parthenon-refinements.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover: the columns incline inward and swell (entasis); the floor is convex"
+    },
+    {
+      "title": "Reading Greek Temples: The Parthenon, Refinements",
+      "publisher": "Reed College, Ancient Mediterranean Study Guides",
+      "url": "https://reed.edu/glam/studyguides/temples/parthenon-refinements.html",
+      "accessed": "2026-12-17",
+      "supports": "Cover: inward tilt and entasis of the columns"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "The book test: a book at one end of the stylobate can’t be seen from the other end"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "The book test: the curve about six and three-quarter centimetres high"
+    },
+    {
+      "title": "Centuries Ago, an Architect Characterized the Parthenon’s Curves as a Clever Optical Illusion. Now, a Mathematician Begs to Differ",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/centuries-ago-an-architect-characterized-the-parthenons-curves-as-a-clever-optical-illusion-now-a-mathematician-begs-to-differ-180989520/",
+      "accessed": "2026-12-17",
+      "supports": "The book test: the stylobate is the top layer of the base"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "The book test: barely a straight line; 46 columns curve and lean inward"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "No accident: the architraves and elements above are curved too"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "No accident: each of over 70,000 pieces unique, fits in only one place"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "No accident: differences of a tenth of a millimetre"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "No accident: early restorers put drums and blocks in the wrong place; the team had to take much of it apart"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "No accident: those restorations were at the beginning of the 20th century"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Vitruvius’s reason: Vitruvius wrote in the first century BCE"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Vitruvius’s reason and Meaning: written four centuries after the Parthenon"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book III (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/3*.html",
+      "accessed": "2026-12-17",
+      "supports": "Vitruvius’s reason: the stylobate highest in the middle, else it seems to sink"
+    },
+    {
+      "title": "Vitruvius, On Architecture, Book III (Gwilt translation)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/3*.html",
+      "accessed": "2026-12-17",
+      "supports": "Vitruvius’s reason: corner columns thicker because of the air around them; the eye’s deception allowed for"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Proof, and a story: 19th-century measurements; the curvature now accepted as deliberate"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Proof, and a story: Penrose, 1851, unprecedented accuracy, then the optical-correction argument"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Proof, and a story: the date of Penrose’s book"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Proof, and a story: Penrose accepting Vitruvius’s reason (Goriely cites the 1888 edition, p. 34)"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-27",
+      "supports": "Proof, and a story: the edition Goriely quotes (his reference 34)"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Proof, and a story: textbooks spread the explanation"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Proof, and a story: visitors taken to the corners where the curve is visible and told the optical explanation"
+    },
+    {
+      "title": "Centuries Ago, an Architect Characterized the Parthenon’s Curves as a Clever Optical Illusion. Now, a Mathematician Begs to Differ",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/centuries-ago-an-architect-characterized-the-parthenons-curves-as-a-clever-optical-illusion-now-a-mathematician-begs-to-differ-180989520/",
+      "accessed": "2026-12-17",
+      "supports": "The doubt: Goriely is a mathematician at Oxford"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "The doubt: ‘one of the oldest and most enduring myths’ (arXiv, 2025)"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "The doubt: a level floor would not appear to sag; a curved one would bow upward"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "The doubt: the curve also in the euthynteria, mostly below ground"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "The doubt: Korres says the optical theory does not hold water in most cases (with an exception for the pediment)"
+    },
+    {
+      "title": "Centuries Ago, an Architect Characterized the Parthenon’s Curves as a Clever Optical Illusion. Now, a Mathematician Begs to Differ",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/centuries-ago-an-architect-characterized-the-parthenons-curves-as-a-clever-optical-illusion-now-a-mathematician-begs-to-differ-180989520/",
+      "accessed": "2026-12-17",
+      "supports": "Other answers: Livingstone on drainage"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Other answers: the slope helps water drain; design purpose unknown; doesn’t explain the architrave"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "Other answers: Hurwit, curves like the human body"
+    },
+    {
+      "title": "The illusion of illusions: There are no optical corrections in the Parthenon (Alain Goriely)",
+      "publisher": "arXiv (preprint, 19 Oct 2025)",
+      "url": "https://arxiv.org/html/2510.16831v1",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: no contemporary record of the builders’ intentions"
+    },
+    {
+      "title": "Secrets of the Parthenon (program transcript)",
+      "publisher": "NOVA, PBS (WGBH, 2008)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html",
+      "accessed": "2026-12-17",
+      "supports": "Related: every element of the building programme voted on by the democracy"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The curves, and the case against the optical explanation (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/smart-news/centuries-ago-an-architect-characterized-the-parthenons-curves-as-a-clever-optical-illusion-now-a-mathematician-begs-to-differ-180989520/"
+    },
+    {
+      "kind": "read",
+      "title": "Goriely’s paper: There are no optical corrections in the Parthenon",
+      "url": "https://arxiv.org/html/2510.16831v1"
+    },
+    {
+      "kind": "read",
+      "title": "NOVA, Secrets of the Parthenon: the restoration and its curves (transcript)",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000329.jpg",
+    "render": "original",
+    "description": "The Parthenon’s main front and one long side, its columns on the stepped base, on the rocky summit of the Acropolis. Photograph by Frédéric Boissonnas, about 1905–1910, from a printed plate titled “Le Parthénon, façade principale.”",
+    "creator": "Frédéric Boissonnas (photograph); plate made by Riffarth & Cie. Meisenbach; Rijksmuseum, RP-F-F25728-EZ",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Le_Parthenon,_facade_principale,_RP-F-F25728-EZ.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Le_Parthenon%2C_facade_principale%2C_RP-F-F25728-EZ.jpg",
+    "license": "CC0 1.0 (Rijksmuseum, via Wikimedia Commons)",
+    "credit": "Frédéric Boissonnas, c. 1905–1910; Rijksmuseum, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Cropped with Python PIL to the photographic plate (the 8266 × 5360 scan shows a full book spread); downscaled to 2000 px on the long edge with sips.",
+    "restrictions": null,
+    "sha256": "cc118886e5ed2609a614cb384117fc46c0bcc78bad63181f93170dae9ed18d25",
+    "width": 1646,
+    "height": 2000,
+    "bytes": 936734
+  },
+  "drawing": {
+    "file": "MD000329-drawing.svg",
+    "description": "A temple front drawn with its curves exaggerated: the base bows upward in the middle and the columns lean inward, beside a dashed straight line for comparison. Labelled EXAGGERATED."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

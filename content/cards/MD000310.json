@@ -1,0 +1,256 @@
+{
+  "id": "MD000310",
+  "subject": {
+    "title": "Algeria",
+    "canon_ref": "canon.txt:1303 Algeria"
+  },
+  "kind": "place",
+  "category": "Places",
+  "date": null,
+  "format": 2,
+  "headline": "Painted hippos and giraffes, deep in the Algerian Sahara.",
+  "turn": "What were water animals doing in the middle of a desert?",
+  "body": "In Algeria, Africa’s largest country, the Saharan plateau of Tassili n’Ajjer holds more than 15,000 paintings and engravings. They show hippos and giraffes, then herds of cattle, then horses and camels: a record, kept over thousands of years, of a green land turning to desert.",
+  "story": [
+    {
+      "label": "Rock forests",
+      "text": "Tassili n’Ajjer is a sandstone plateau of 72,000 square kilometres in Algeria’s far south-east, on the borders of Libya, Niger and Mali. UNESCO calls it a strange lunar landscape of eroded sandstone ‘forests of rock’; it is thought to hold over 300 natural arches.\n\nUNESCO says the plateau was carved by water and softened by wind. Water, in the Sahara. That is the first clue."
+    },
+    {
+      "label": "A green Sahara",
+      "text": "Between about 11,700 and 5,500 years ago, paleoclimatologists think, shifts in Earth’s tilt and orbit brought longer, stronger summer monsoons. Lakes and wetlands filled the basins. Grassland spread.\n\nLarge animals moved north into it, and Tassili’s artists carved them: elephants, giraffes, rhinos, hippos. UNESCO notes species that have been extinct in the region for thousands of years."
+    },
+    {
+      "label": "The herders",
+      "text": "Then come the cattle. Beneath rock overhangs, herds of piebald cows, patched in irregular colours, are painted with a naturalism UNESCO places among the most famous prehistoric art. They show daily and social life, as people turned from hunting to herding.\n\nMany of these pictures, National Geographic reports, are drawn in a red paint of crushed stone mixed with cow’s blood."
+    },
+    {
+      "label": "The crying cows",
+      "text": "On a lone outcrop near the road from the oasis of Djanet, one engraving shows a group of cattle in sweeping lines, heads turned toward the viewer. Under one eye of each cow wells a large tear.\n\nLocal legend says the herd stands for the herders’ anxiety as the rains dried up. That is a story, not a record of why it was made. But it fits what came next."
+    },
+    {
+      "label": "Horses, then camels",
+      "text": "The last pictures change animal again. UNESCO says they show the taming of horses and camels.\n\nAs the land dried, National Geographic writes, the elegant cattle gave way to hurried scrawls of camels, left by people always on the move. Read the walls in order and you are reading a climate record: wetland, grassland, pasture, desert.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000310-b5.svg",
+        "description": "A row of small animals walking left to right along one ground line: a hippo, a giraffe, a cow, a horse and a camel, with the ground turning into dunes under the camel. Labelled WET TO DRY."
+      }
+    },
+    {
+      "label": "Found and harmed",
+      "text": "UNESCO dates the art’s world fame to 1933. In the 1950s the French archaeologist Henri Lhote documented much of it, calling Tassili ‘the greatest museum of prehistoric art in the whole world.’ He was later denounced for vandalising it as he worked.\n\nToday UNESCO lists climate and visitors as threats. Every tour group goes with an official guide."
+    }
+  ],
+  "meaning": "Tassili’s walls are a climate archive kept by the people who lived through the change. Around 6,000 years ago parts of the Sahara still held grasslands and wetlands; the art records some of the animals people saw as the region dried.",
+  "closing": "How does a painted herd of cows become a record of climate?",
+  "related": [
+    {
+      "id": "MD000215",
+      "why": "Libya, Algeria’s Saharan neighbour, where Tassili’s plateau runs to the border; an oasis town built against the heat"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "National Geographic: the rock art of Tassili n’Ajjer, in photographs",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs"
+    },
+    {
+      "kind": "see",
+      "title": "A painted cattle scene at Tassili n’Ajjer (photograph, CC BY-SA)",
+      "url": "https://commons.wikimedia.org/wiki/File:Daily_scene_with_cattle.jpg"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Rock forests: a vast plateau in south-east Algeria, 72,000 sq km, on the borders of Libya, Niger and Mali"
+    },
+    {
+      "title": "Algeria Overview",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/country/algeria/overview",
+      "accessed": "2026-12-09",
+      "supports": "Cover: Algeria is the largest African country"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Rock forests: more than 15,000 drawings and engravings; a lunar landscape with forests of rock"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Rock forests: eroded sandstone forming forests of rock, a strange lunar landscape"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "Rock forests: over 300 natural arches"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Rock forests: a plateau carved by water and softened by wind"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "A green Sahara: the African Humid Period, 11.7 to 5.5 thousand years ago, and its causes"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "A green Sahara: monsoons, lakes, wetlands, grasslands"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "Cover and A green Sahara: engravings of elephants, giraffes, rhinos and hippos"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Cover and A green Sahara: hippopotamus and species long extinct in the region"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "The herders: piebald cattle beneath overhangs; transition to pastoralism; paint of crushed stone and cow’s blood"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "The herders: carmine paint from crushed stone mixed with cow’s blood"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "The herders: Cattle Period art of daily and social life, among the most famous prehistoric parietal art"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "The crying cows: a lone outcrop near the road from Djanet; cattle in sweeping lines"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "The crying cows: heads toward the viewer, a tear under one eye"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "The crying cows: the local legend"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Horses, then camels: the last images show the taming of horses and camels"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "Horses, then camels: elegant glyphs gave way to hurried camel scrawls of people on the move"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Horses, then camels and Meaning: the art testifies to climate change"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Found and harmed: the art made Tassili world famous from 1933"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "Found and harmed: Henri Lhote documented the art in the 1950s, was later denounced, and called it the greatest museum"
+    },
+    {
+      "title": "It’s been called ‘the greatest museum of prehistoric art’—but few tourists know it exists",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/algeria-rock-art-prehistoric-sahara-petroglyphs",
+      "accessed": "2026-12-09",
+      "supports": "Found and harmed: Lhote’s phrase"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Found and harmed: threats from climate and visitors"
+    },
+    {
+      "title": "Tassili n’Ajjer",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/179",
+      "accessed": "2026-12-09",
+      "supports": "Found and harmed: groups always accompanied by an official guide"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://whc.unesco.org/en/list/179",
+    "description": "UNESCO gallery of Tassili n’Ajjer and its rock art",
+    "credit": "UNESCO World Heritage Centre and credited photographers"
+  },
+  "drawing": {
+    "file": "MD000310-drawing.svg",
+    "description": "A small herd under a long sandstone overhang."
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

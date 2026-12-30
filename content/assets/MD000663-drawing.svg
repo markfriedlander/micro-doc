@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="0.8" stroke-linecap="round">
+    <path d="M20 40H180M20 50H180M20 60H180M20 70H180M20 80H180"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <ellipse cx="62" cy="45" rx="6.2" ry="4.4" transform="rotate(-20 62 45)"/>
+    <ellipse cx="111" cy="45" rx="6.2" ry="4.4" transform="rotate(-20 111 45)"/>
+    <ellipse cx="151" cy="55" rx="6.2" ry="4.4" transform="rotate(-20 151 55)"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M56.5 47V80M105.5 47V80M145.5 57V90"/>
+    <path d="M62 92V106M111 92V106M151 97V106" stroke-width="1" stroke-dasharray="1.5 3"/>
+  </g>
+  <text x="101" y="120" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="8" letter-spacing="5.2">THANK YOU GOD</text>
+</svg>

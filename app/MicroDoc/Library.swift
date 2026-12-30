@@ -10,12 +10,14 @@ struct Card: Codable, Identifiable, Hashable {
     struct Source: Codable, Hashable { let title: String?; let url: String }
     struct Experience: Codable, Hashable { let type: String; let url: String; let label: String? }
     struct Image: Codable, Hashable {
-        let status: String            // obtained | diagram | missing
+        let status: String            // obtained | diagram | missing | linked (we link to it, not keep it)
         let file: String?
         let render: String?           // original | template
         let description: String?
         let credit: String?
         let license: String?
+        /// For "linked" images: the page where you can see it (we don't keep a copy).
+        let link: String?
     }
 
     let id: String
@@ -29,7 +31,9 @@ struct Card: Codable, Identifiable, Hashable {
     let spoiler: Bool?
     let evidence_label: String?
     let sources: [Source]
-    let experience: [Experience]
+    /// Listen / Watch links. Optional in the file: a card without any is still a card
+    /// (2026-12-21: 19 cards without the key made the whole built-in library fail to load).
+    let experience: [Experience]?
     let image: Image
     let revision: Int?
     /// House-style drawing shown in Drawings mode (optional).
@@ -56,11 +60,32 @@ struct Card: Codable, Identifiable, Hashable {
     let related: [Related]?
     let format: Int?
     var isDeep: Bool { !(story ?? []).isEmpty || meaning != nil }
+    /// Hand-picked links for the reader: a little further reading, a trailer, an image.
+    struct Link: Codable, Hashable { let kind: String; let title: String?; let url: String }   // read | watch | listen | see
+    let links: [Link]?
+    /// Constellations this subject belongs to, by stable id ("apollo-11"). Any pack can
+    /// join an existing constellation just by naming it; membership is merged across
+    /// packs when the library loads, so older cards never need editing.
+    struct ConstellationRef: Codable, Hashable { let id: String; let name: String; let hub: Bool? }
+    let constellations: [ConstellationRef]?
 
-    /// "CATEGORY / DATE", or just the category when no date is meaningful.
-    var headerLine: String {
-        if let d = date?.display, !d.isEmpty { return "\(category) / \(d)".uppercased() }
-        return category.uppercased()
+    /// Everything the Sources button offers, in the order Read, Watch, Listen, See:
+    /// the card's own picks, plus the best source, the Listen/Watch link and the
+    /// "see it" link for an image we link to rather than keep.
+    var readerLinks: [Link] {
+        var out = (links ?? []).filter { URL(string: $0.url) != nil }
+        if !out.contains(where: { $0.kind == "read" }), let s = sources.first {
+            out.append(Link(kind: "read", title: s.title, url: s.url))
+        }
+        for x in experience ?? [] where !out.contains(where: { $0.url == x.url }) {
+            out.append(Link(kind: x.type == "youtube" ? "watch" : x.type == "apple_music" ? "listen" : "read",
+                            title: x.label, url: x.url))
+        }
+        if image.status == "linked", let l = image.link, !out.contains(where: { $0.url == l }) {
+            out.append(Link(kind: "see", title: image.description, url: l))
+        }
+        let order = ["read": 0, "watch": 1, "listen": 2, "see": 3]
+        return out.enumerated().sorted { (order[$0.element.kind] ?? 9, $0.offset) < (order[$1.element.kind] ?? 9, $1.offset) }.map(\.element)
     }
 
     /// Footer number: the digits of the card ID, at least three wide ("MD0001" → "001").
@@ -76,7 +101,7 @@ struct Card: Codable, Identifiable, Hashable {
     }
 
     var sourceURL: URL? { sources.first.flatMap { URL(string: $0.url) } }
-    var primaryExperience: Experience? { experience.first }
+    var primaryExperience: Experience? { experience?.first }
 }
 
 // ==== LEGO END: 2 Card Model (Decoded Library Format) ====
@@ -84,6 +109,8 @@ struct Card: Codable, Identifiable, Hashable {
 // ==== LEGO START: 3 Library Loader (Seed Pack, Installed Packs, Images) ====
 
 enum Library {
+    /// The built-in library's pack ID (tools/build_pack.py: uuid5 of its original title).
+    static let seedPackID = "d3538c56-3e40-5d79-8f64-b96cfd2e3c64"
     /// The library that ships inside the app is a normal pack, installed through the
     /// same importer as every expansion (founding requirement). Newer seed versions
     /// install automatically on launch; nothing already installed is overwritten.
@@ -95,13 +122,14 @@ enum Library {
         do {
             let preview = try PackStore.stage(url, against: PackStore.loadCards())
             if preview.alreadyInstalled { PackStore.discard(preview); return }
-            try PackStore.commit(preview, applyRevisions: true)
+            try PackStore.commit(preview, applyRevisions: true, keepOriginal: false)
             NSLog("MicroDoc: installed seed %@ v%d", preview.manifest.title, preview.manifest.pack_version)
         } catch {
             NSLog("MicroDoc: seed install failed — %@", error.localizedDescription)
         }
     }
 
+    static func hasImage(named file: String) -> Bool { PackStore.imageURLs[file] != nil }
     static func image(named file: String) -> UIImage? {
         guard let url = PackStore.imageURLs[file] else { return nil }
         return UIImage(contentsOfFile: url.path)

@@ -14,9 +14,44 @@
     "approximate": false,
     "era": "CE"
   },
+  "format": 2,
   "headline": "A star can keep time",
+  "turn": "In 1925 someone wrote to her about a Nobel Prize.",
   "body": "Working from photographic plates, Henrietta Swan Leavitt found that Cepheid stars with longer brightness cycles are intrinsically brighter. Her 1912 report described the pattern in stars in the Small Magellanic Cloud. Once calibrated, that pattern gave astronomers a way to turn the rhythm of a star into a distance.",
+  "story": [
+    {
+      "label": "Thirty cents",
+      "text": "At the Harvard College Observatory, women known as “computers” catalogued the sky from glass photographs. In 1902 the director offered Leavitt thirty cents an hour. The usual rate was twenty-five.\n\nHer variable stars in the Small Magellanic Cloud were, she wrote, probably all at nearly the same distance from us. So the ones that looked brighter really were brighter. And those were the slow ones."
+    },
+    {
+      "label": "Andromeda",
+      "text": "October 1923, Mount Wilson, California. Edwin Hubble photographs Andromeda, which many astronomers take for a cloud inside our own galaxy. Comparing his plates, he finds one of Leavitt’s kind of star. Its cycle lasts 31.4 days.\n\nThe period gave its true brightness, and that gave its distance: about a million light-years by his reckoning. Andromeda lay outside the Milky Way."
+    },
+    {
+      "label": "The letter",
+      "text": "In 1925 the mathematician Gösta Mittag-Leffler wrote to “Honoured Miss Leavitt.” Her discovery had so impressed him that he felt “seriously inclined” to nominate her for the Nobel Prize in physics.\n\nShe had died in December 1921. The letter went to Harlow Shapley, now observatory director. One researcher says his reply expressed respect for her work. Her biographers at St Andrews say it tried to take much of the credit."
+    }
+  ],
+  "meaning": "Harvard’s Center for Astrophysics says Leavitt was not permitted to do the theoretical work that would put her discovery to use. She made the ruler. Others did the measuring.",
   "closing": "A pulse can be a ruler.",
+  "constellations": [
+    {
+      "id": "space",
+      "name": "Space"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Her life, with her letters (University of St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leavitt/"
+    },
+    {
+      "kind": "read",
+      "title": "Hubble’s star in Andromeda (NASA)",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/"
+    }
+  ],
   "spoiler": false,
   "evidence_label": null,
   "sources": [
@@ -24,41 +59,169 @@
       "title": "Remembering Astronomer Henrietta Swan Leavitt",
       "publisher": "Center for Astrophysics | Harvard & Smithsonian",
       "url": "https://www.cfa.harvard.edu/news/remembering-astronomer-henrietta-swan-leavitt",
-      "accessed": "2026-11-30",
-      "supports": "She worked from photographic plates",
-      "quote": "Leavitt had to compare pairs of photographs, recorded on plates of glass, taken of the same part of the sky on different nights."
+      "accessed": "2026-12-29",
+      "supports": "Cover: she worked from photographic plates"
     },
     {
       "title": "Remembering Astronomer Henrietta Swan Leavitt",
       "publisher": "Center for Astrophysics | Harvard & Smithsonian",
       "url": "https://www.cfa.harvard.edu/news/remembering-astronomer-henrietta-swan-leavitt",
-      "accessed": "2026-11-30",
-      "supports": "Longer-period Cepheids are intrinsically brighter",
-      "quote": "She determined there was a direct relationship between the period of a star's dimming and the star's intrinsic brightness."
+      "accessed": "2026-12-29",
+      "supports": "Cover: longer-period Cepheids are intrinsically brighter"
     },
     {
       "title": "Remembering Astronomer Henrietta Swan Leavitt",
       "publisher": "Center for Astrophysics | Harvard & Smithsonian",
       "url": "https://www.cfa.harvard.edu/news/remembering-astronomer-henrietta-swan-leavitt",
-      "accessed": "2026-11-30",
-      "supports": "Known brightness lets astronomers work out distance",
-      "quote": "Once a star's intrinsic brightness is known, astronomers can calculate how far away the star is by knowing how light dims the further it travels."
+      "accessed": "2026-12-29",
+      "supports": "Cover: from brightness to distance; Closing"
     },
     {
       "title": "Henrietta Swan Leavitt (1868 - 1921) - Biography",
       "publisher": "MacTutor History of Mathematics, University of St Andrews",
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leavitt/",
-      "accessed": "2026-11-30",
-      "supports": "Her 1912 Harvard Circular reported the relation for variables in the Small Magellanic Cloud",
-      "quote": "she was able to continue to work on the variable stars in the Small Magellanic Cloud. Her work is reported on in a Harvard Circular of 1912"
+      "accessed": "2026-12-29",
+      "supports": "Cover: the 1912 report; the Small Magellanic Cloud"
     },
     {
       "title": "Henrietta Swan Leavitt (1868 - 1921) - Biography",
       "publisher": "MacTutor History of Mathematics, University of St Andrews",
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leavitt/",
-      "accessed": "2026-11-30",
-      "supports": "The relation needed calibration before it gave distances",
-      "quote": "the relation that she discovered only allowed relative distances to be determined while other techniques were required to determine the distance to at least one such variable star to calibrate the scale."
+      "accessed": "2026-12-29",
+      "supports": "Cover: the relation needed calibrating"
+    },
+    {
+      "title": "Remembering Astronomer Henrietta Swan Leavitt",
+      "publisher": "Center for Astrophysics | Harvard & Smithsonian",
+      "url": "https://www.cfa.harvard.edu/news/remembering-astronomer-henrietta-swan-leavitt",
+      "accessed": "2026-12-29",
+      "supports": "Thirty cents: the women computers at Harvard"
+    },
+    {
+      "title": "Remembering Astronomer Henrietta Swan Leavitt",
+      "publisher": "Center for Astrophysics | Harvard & Smithsonian",
+      "url": "https://www.cfa.harvard.edu/news/remembering-astronomer-henrietta-swan-leavitt",
+      "accessed": "2026-12-29",
+      "supports": "Thirty cents: known as computers"
+    },
+    {
+      "title": "Henrietta Swan Leavitt (1868 - 1921) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leavitt/",
+      "accessed": "2026-12-29",
+      "supports": "Thirty cents: the year of the offer"
+    },
+    {
+      "title": "Henrietta Swan Leavitt (1868 - 1921) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leavitt/",
+      "accessed": "2026-12-29",
+      "supports": "Thirty cents: the 1902 offer and the usual rate"
+    },
+    {
+      "title": "Henrietta Swan Leavitt",
+      "publisher": "National Women’s History Museum",
+      "url": "https://www.womenshistory.org/education-resources/biographies/henrietta-swan-leavitt",
+      "accessed": "2026-12-29",
+      "supports": "Thirty cents: her 1912 words on distance"
+    },
+    {
+      "title": "Henrietta Swan Leavitt",
+      "publisher": "National Women’s History Museum",
+      "url": "https://www.womenshistory.org/education-resources/biographies/henrietta-swan-leavitt",
+      "accessed": "2026-12-29",
+      "supports": "Body and Thirty cents: the brighter ones are the slower ones"
+    },
+    {
+      "title": "Hubble Views the Star that Changed the Universe",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/",
+      "accessed": "2026-12-29",
+      "supports": "Andromeda: October 1923"
+    },
+    {
+      "title": "Hubble Views the Star that Changed the Universe",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/",
+      "accessed": "2026-12-29",
+      "supports": "Andromeda: Mount Wilson, California"
+    },
+    {
+      "title": "Hubble Views the Star that Changed the Universe",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/",
+      "accessed": "2026-12-29",
+      "supports": "Andromeda: many astronomers placed it inside the Milky Way"
+    },
+    {
+      "title": "Hubble Views the Star that Changed the Universe",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/",
+      "accessed": "2026-12-29",
+      "supports": "Andromeda: 31.4 days; period gives brightness gives distance"
+    },
+    {
+      "title": "Hubble Views the Star that Changed the Universe",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/",
+      "accessed": "2026-12-29",
+      "supports": "Andromeda: a million light-years by his reckoning"
+    },
+    {
+      "title": "Hubble Views the Star that Changed the Universe",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/",
+      "accessed": "2026-12-29",
+      "supports": "Andromeda: beyond our galaxy"
+    },
+    {
+      "title": "Henrietta Swan Leavitt (1868 - 1921) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leavitt/",
+      "accessed": "2026-12-29",
+      "supports": "Turn and The letter: 1925; she had died"
+    },
+    {
+      "title": "Henrietta Swan Leavitt",
+      "publisher": "National Women’s History Museum",
+      "url": "https://www.womenshistory.org/education-resources/biographies/henrietta-swan-leavitt",
+      "accessed": "2026-12-29",
+      "supports": "The letter: “seriously inclined to nominate you”; a Swedish mathematician"
+    },
+    {
+      "title": "Remembering Astronomer Henrietta Swan Leavitt",
+      "publisher": "Center for Astrophysics | Harvard & Smithsonian",
+      "url": "https://www.cfa.harvard.edu/news/remembering-astronomer-henrietta-swan-leavitt",
+      "accessed": "2026-12-29",
+      "supports": "The letter: she died in December 1921"
+    },
+    {
+      "title": "Henrietta Swan Leavitt (1868 - 1921) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leavitt/",
+      "accessed": "2026-12-29",
+      "supports": "The letter: Shapley was now director"
+    },
+    {
+      "title": "Henrietta Leavitt (1868 - 1921): Unsung Heroine of Astronomy",
+      "publisher": "American Astronomical Society (P. Papacosta, 204th Meeting abstract, 2004)",
+      "url": "https://aasarchives.blob.core.windows.net/archives/BAAS/v36n2/aas204/63.htm",
+      "accessed": "2026-12-29",
+      "supports": "The letter: Shapley’s reply, as a researcher who worked at the Harvard Archives describes it"
+    },
+    {
+      "title": "Henrietta Swan Leavitt (1868 - 1921) - Biography",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leavitt/",
+      "accessed": "2026-12-29",
+      "supports": "The letter: Shapley’s reply, as her St Andrews biographers read it"
+    },
+    {
+      "title": "Remembering Astronomer Henrietta Swan Leavitt",
+      "publisher": "Center for Astrophysics | Harvard & Smithsonian",
+      "url": "https://www.cfa.harvard.edu/news/remembering-astronomer-henrietta-swan-leavitt",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: not permitted the theoretical work"
     }
   ],
   "experience": [],
@@ -67,37 +230,28 @@
     "file": "MD810202.jpg",
     "render": "original",
     "description": "Henrietta Swan Leavitt, age 30 (July 4, 1868 – December 12, 1921)",
-    "creator": "Unknown author Unknown author",
+    "creator": "Unknown",
     "source_page": "https://commons.wikimedia.org/wiki/File:Henrietta_Swan_Leavitt.jpg",
     "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Henrietta_Swan_Leavitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "license": "Public domain",
-    "credit": "Unknown author Unknown author / Wikimedia Commons",
+    "credit": "Photographer unknown / Wikimedia Commons",
     "accessed": "2026-11-30",
     "modifications": "Wikimedia 2000 px rendition of the 2388x3171 original; no crop",
     "restrictions": null,
     "sha256": "170bad4ff86d4d139786a0de6bae706c88404fb0d89c8fe7ea51d4c453852276",
     "width": 1506,
     "height": 2000,
-    "bytes": 872783,
-    "notes": null
+    "bytes": 872783
   },
-  "revision": 3,
-  "status": "approved",
-  "producer": {
-    "vendor": "openai",
-    "agent": "codex-cli (commission prompt, no repo access)",
-    "model": "GPT-6"
-  },
-  "notes": "Imported from the commissioned Space pack (installed on device as revision 1). Studio pass required: verbatim quotes, full image provenance, fact-check, drawing.",
   "drawing": {
     "file": "MD810202-drawing.svg",
     "description": "Two sawtooth light curves: a bright star pulsing slowly above a faint star pulsing quickly, over a ruler, labelled SLOWER IS BRIGHTER."
   },
-  "fix_notes": "Studio pass (Claude, cross-vendor fact-check): every body claim confirmed against the Harvard & Smithsonian CfA and MacTutor (St Andrews), including the 1912 Harvard Circular and the need for calibration; body text unchanged. Verbatim quotes added. Image identified as the Commons public-domain portrait (c. 1898; Popular Astronomy 1922); pack file kept with provenance completed, re-download pending (Wikimedia rate limit). Drawing added.",
-  "coordinator": {
-    "approved_by": "claude-code (opus 5.5)",
-    "date": "2026-12-01",
-    "review": "content/reports/space-studio-progress.jsonl",
-    "revision_notes": "Studio pass (Claude, cross-vendor fact-check): every body claim confirmed against the Harvard & Smithsonian CfA and MacTutor (St Andrews), including the 1912 Harvard Circular and the need for calibration; body text unchanged. Verbatim quotes added. Image identified as the Commons public-domain portrait (c. 1898; Popular Astronomy 1922); pack file kept with provenance completed, re-download pending (Wikimedia rate limit). Drawing added."
+  "revision": 5,
+  "status": "approved",
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
   }
 }

@@ -1,0 +1,373 @@
+{
+  "id": "MD000044",
+  "subject": {
+    "title": "Great Pyramid of Giza — Egypt",
+    "canon_ref": "canon.txt:811 Great Pyramid of Giza — Egypt"
+  },
+  "kind": "place",
+  "category": "Architecture",
+  "date": {
+    "display": "c. 2570 BCE",
+    "kind": "built",
+    "start": -2570,
+    "end": null,
+    "approximate": true,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "The Great Pyramid once gleamed, smooth and white.",
+  "turn": "A logbook tracks deliveries of the stone used for its white skin.",
+  "body": "The Great Pyramid of Giza, King Khufu’s tomb, was the world’s tallest structure for 3,800 years. Its core is local stone, cased in fine white Tura limestone, polished smooth. In 2013 the oldest known written papyri turned up: the log of a crew carrying Tura stone to Giza.",
+  "story": [
+    {
+      "label": "Khufu’s mountain",
+      "text": "Khufu ruled Egypt in the 2500s BCE. His tomb rose 146.5 meters and, Egypt’s antiquities ministry says, stayed the tallest structure in the world for 3,800 years. It is the last of the Seven Wonders still standing.\n\nNational Museums Scotland puts the materials at around 5.5 million tonnes of limestone, plus 8,000 tonnes of granite brought 800 km from Aswan."
+    },
+    {
+      "label": "The white skin",
+      "text": "What we see today is the core: rough-hewn local stone, rising in steps. Over it lay a casing of fine white limestone, the blocks angled to make one smooth slope.\n\nIt was polished until it shone, so the pyramid would have gleamed in the sun. The casing stone came from quarries at Tura, about 15 km upriver, by ship."
+    },
+    {
+      "label": "Merer’s diary",
+      "text": "2013, sealed caves near the Red Sea. The archaeologist Pierre Tallet finds rolls of papyrus, the oldest known with writing on them.\n\nOne is the logbook of Merer, an official with a crew of about 200 men. He counts his time in half-days. He records stopping at Tura, filling his boat with stone and carrying it to Giza, reporting to Ankh-haf, Khufu’s half-brother.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000044-b3.svg",
+        "description": "A river running down the page, with a small boat carrying a block from a quarry on one bank, along a dotted route and into a channel that ends at a pyramid on the far bank. Labelled TURA TO GIZA."
+      }
+    },
+    {
+      "label": "The last year",
+      "text": "The date on the papyri seems to be the last one known for Khufu’s reign, his 27th year. So the log may catch the pyramid near its finish.\n\nTallet thinks the crew closed up their caves and buried their archive as they left, perhaps because the king had died. Mark Lehner compares the papyri’s orderly writing to “Excel spreadsheets of the ancient world.”"
+    },
+    {
+      "label": "A harbor at Giza",
+      "text": "Today the Nile is miles from the pyramids. So how did Merer unload there?\n\nLehner had long argued that the Egyptians, masters of canals, built a harbor right by the pyramid complex. Merer’s log, which carries stone to the “horizon of Khufu,” generally taken to mean the pyramid itself, gave him important support. Tallet thinks boats could reach it perhaps six months a year, when the Nile flooded."
+    },
+    {
+      "label": "The builders’ town",
+      "text": "Who did the work? A few hundred yards from the pyramids, Lehner’s team uncovered a town, with apartment blocks that may have housed as many as 20,000 people.\n\nThe workers were paid in food, chiefly bread and beer, and many seem to have eaten well. Cattle bones outnumber pig bones six to one, a clue, archaeologists say, that the state supplied them."
+    },
+    {
+      "label": "Stripped",
+      "text": "By the 19th century most of the casing was gone, taken for other building. A few blocks remain at the pyramid’s foot.\n\nIn 1872 the engineer Waynman Dixon found one loose in the rubble, “just in time to save its being broken up.” It went to Edinburgh, and is now the only pyramid casing stone on display outside Egypt."
+    }
+  ],
+  "meaning": "The pyramid we see is a skeleton. The finished building was a white, gleaming slope, fed by boats, quarries and, perhaps, a town of thousands. Merer’s log turns that machine back into people: a crew, a boat, a load of stone, counted in half-days.",
+  "closing": "How would the pyramid look to you if its white skin were still on?",
+  "related": [
+    {
+      "id": "MD000137",
+      "why": "Carved straight from the Giza bedrock nearby, it shows the same limestone the builders had to work."
+    },
+    {
+      "id": "MD000232",
+      "why": "How Egyptians steered the Nile flood with basins and canals: the skill behind a harbor at the foot of the pyramid."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The world’s oldest papyrus and the Great Pyramid (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/"
+    },
+    {
+      "kind": "read",
+      "title": "A surviving casing stone (National Museums Scotland)",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "Turn, Cover and Merer’s diary: written by men who took part in building the Great Pyramid"
+    },
+    {
+      "title": "Papyrus in Ancient Egypt (archived copy)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://web.archive.org/web/2024/https://www.metmuseum.org/toah/hd/papy/hd_papy.htm",
+      "accessed": "2026-12-27",
+      "supports": "Cover and Merer’s diary: the oldest papyri with writing; an older roll, from Hemaka’s tomb, is blank"
+    },
+    {
+      "title": "The Great Pyramid",
+      "publisher": "Egyptian Ministry of Tourism and Antiquities",
+      "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Khufu’s mountain: Khufu’s tomb, 146.5 m, tallest for 3,800 years, last Wonder"
+    },
+    {
+      "title": "The Great Pyramid",
+      "publisher": "Egyptian Ministry of Tourism and Antiquities",
+      "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+      "accessed": "2026-12-09",
+      "supports": "Khufu’s mountain: the last surviving Wonder"
+    },
+    {
+      "title": "Inside the Great Pyramid",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/inside-the-great-pyramid-75164298/",
+      "accessed": "2026-12-09",
+      "supports": "Date: about 2570 BC"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "Khufu’s mountain: limestone and granite tonnages"
+    },
+    {
+      "title": "The Great Pyramid",
+      "publisher": "Egyptian Ministry of Tourism and Antiquities",
+      "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The white skin: local limestone core, fine limestone casing from Turah by ship"
+    },
+    {
+      "title": "Pyramid of Khufu",
+      "publisher": "Smarthistory (Internet Archive copy, January 2025)",
+      "url": "https://web.archive.org/web/20250113023251/https://smarthistory.org/pyramid-of-khufu/",
+      "accessed": "2026-12-09",
+      "supports": "The white skin: rough-hewn local core, all we see today; angled casing blocks"
+    },
+    {
+      "title": "Pyramid of Khufu",
+      "publisher": "Smarthistory (Internet Archive copy, January 2025)",
+      "url": "https://web.archive.org/web/20250113023251/https://smarthistory.org/pyramid-of-khufu/",
+      "accessed": "2026-12-09",
+      "supports": "The white skin: white Tura limestone, smooth and reflective"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "Headline and The white skin: smooth sides, polished to gleam"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "The white skin: Tura 15 km upriver"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Merer’s diary: 2013, Tallet, entire rolls of papyrus"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "Merer’s diary: caves sealed near the Red Sea"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "Merer’s diary: Merer, crew of some 200, half-days, Tura stone to Giza"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "Merer’s diary: half-day increments; Tura; filling his boat; to Giza"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "Merer’s diary: Ankh-haf, Khufu’s half-brother"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The last year: Tura limestone for the casing; last known year of Khufu; finishing touches"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The last year: the 27th year of Khufu’s reign"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The last year: closing the galleries and burying the archives, perhaps after the king’s death"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The last year: Lehner’s spreadsheets"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "A harbor at Giza: the Nile is miles away; Lehner’s harbor hypothesis"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "A harbor at Giza: a major harbor near the complex"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "A harbor at Giza: the horizon of Khufu"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "A harbor at Giza: Tallet on the flood, perhaps six months a year"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The builders’ town: Lehner’s residential area; up to 20,000 people"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The builders’ town: apartment blocks for as many as 20,000"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The builders’ town: well fed; cattle to pig 6:1"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The builders’ town: the ratio as a sign of central supply"
+    },
+    {
+      "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+      "accessed": "2026-12-09",
+      "supports": "The builders’ town: alien and Atlantis theories"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "Stripped: most casing removed by the 19th century; some at the foot"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "Stripped: found among the rubble in 1872"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "Stripped: Dixon, structural engineer"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "Stripped: just in time to save its being broken up"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "Stripped: transported to Edinburgh"
+    },
+    {
+      "title": "Casing stone from the Great Pyramid of Giza",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza",
+      "accessed": "2026-12-09",
+      "supports": "Stripped: the only casing stone on display outside Egypt"
+    },
+    {
+      "title": "Digital Giza | Frequently Asked Questions",
+      "publisher": "Harvard University Digital Giza",
+      "url": "https://giza.fas.harvard.edu/faq/",
+      "supports": "The builders’ town: workers paid in food, chiefly bread and beer",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Digital Giza | Frequently Asked Questions",
+      "publisher": "Harvard University Digital Giza",
+      "url": "https://giza.fas.harvard.edu/faq/",
+      "supports": "The builders’ town: the town and tombs of the pyramid builders",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000044.jpg",
+    "render": "original",
+    "description": "The Great Pyramid at Giza today, its core courses exposed where the white casing has gone.",
+    "creator": "Warren LeMay",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(47902782131).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Great_Pyramid_%28Pyramid_of_Cheops_Khufu%29%2C_Giza%2C_GG%2C_EGY_%2847902782131%29.jpg",
+    "license": "CC0 1.0",
+    "credit": "Warren LeMay, CC0, via Wikimedia Commons",
+    "accessed": "2026-12-09",
+    "modifications": "Downscaled to 2,000 px on the long edge with sips. No crop.",
+    "restrictions": null,
+    "sha256": "558ec16c3c0090cbc36c79a96639c940561f4a8866ee5c6e57cd0c18815ade3b",
+    "bytes": 1220560,
+    "width": 1500,
+    "height": 2000
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000044-drawing.svg",
+    "description": "A pyramid profile, with a smooth slope on one side and a stepped core on the other."
+  },
+  "revision": 5
+}

@@ -1,0 +1,221 @@
+{
+  "id": "MD000358",
+  "format": 2,
+  "subject": {
+    "title": "Schindler’s List (1993)",
+    "canon_ref": "canon.txt:473"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1993",
+    "kind": "released",
+    "start": 1993,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "It began with a novelist buying a briefcase.",
+  "turn": "How does a story told in a shop become an archive of voices?",
+  "body": "*Schindler’s List* (1993), Steven Spielberg’s film of Oskar Schindler, who saved more than 1,100 Jews, began in a Beverly Hills luggage store, where a survivor told his story to a novelist. Making the film led Spielberg to found an archive of survivors’ testimony.",
+  "story": [
+    {
+      "label": "The luggage store",
+      "text": "Beverly Hills, 1980. The Australian novelist Thomas Keneally is buying a briefcase. His credit card takes so long to clear that the owner, Poldek Pfefferberg, finds out he is a writer.\n\nPfefferberg had been one of Schindler’s prisoners. He has an extraordinary story, he says, and boxes of Schindler memorabilia in the back. Keneally leaves with more than a briefcase."
+    },
+    {
+      "label": "Checked by witnesses",
+      "text": "Pfefferberg knew the other survivors; he had written to them all after the war. Keneally interviewed them from California to Kraków and Israel.\n\nBecause former prisoners would read it, he said, even the dialogue had to be validated. They feared deniers would seize on any mistake. *Schindler’s Ark* won the 1982 Booker Prize; in the United States it was called *Schindler’s List*."
+    },
+    {
+      "label": "Let me tell you",
+      "text": "During the shooting and after, Spielberg said in 1995, countless survivors came up to him and said, “Let me tell you my story.”\n\nInspired by making the film, he had founded the Survivors of the Shoah Visual History Foundation in 1994 to videotape them. Each survivor got a free tape. The archive, now at USC, holds 60,394 testimonies, from the Holocaust and other atrocities."
+    }
+  ],
+  "meaning": null,
+  "closing": "Why might survivors want, decades later, to tell a stranger their story?",
+  "related": [],
+  "constellations": [],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Thomas Keneally on how he wrote Schindler’s Ark (The Booker Prizes)",
+      "url": "https://thebookerprizes.com/the-booker-library/features/thomas-keneally-on-how-he-wrote-schindlers-ark-i-knew-where-the-good"
+    },
+    {
+      "kind": "read",
+      "title": "About the USC Shoah Foundation and its testimonies",
+      "url": "https://sfi.usc.edu/about"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schindler’s List",
+      "publisher": "Universal Pictures Home Entertainment",
+      "url": "https://www.uphe.com/movies/schindlers-list",
+      "accessed": "2026-12-19",
+      "supports": "Body: the film follows Oskar Schindler, who saved more than 1,100 Jews"
+    },
+    {
+      "title": "Thomas Keneally on how he wrote Schindler’s Ark: ‘I knew where the good stuff was’",
+      "publisher": "The Booker Prizes",
+      "url": "https://thebookerprizes.com/the-booker-library/features/thomas-keneally-on-how-he-wrote-schindlers-ark-i-knew-where-the-good",
+      "accessed": "2026-12-19",
+      "supports": "Body: Spielberg’s 1993 film"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "The luggage store: a Beverly Hills luggage store, a new briefcase"
+    },
+    {
+      "title": "Thomas Keneally on how he wrote Schindler’s Ark: ‘I knew where the good stuff was’",
+      "publisher": "The Booker Prizes",
+      "url": "https://thebookerprizes.com/the-booker-library/features/thomas-keneally-on-how-he-wrote-schindlers-ark-i-knew-where-the-good",
+      "accessed": "2026-12-19",
+      "supports": "The luggage store: Keneally met Pfefferberg at his luggage shop in Beverly Hills"
+    },
+    {
+      "title": "Thomas Keneally on how he wrote Schindler’s Ark: ‘I knew where the good stuff was’",
+      "publisher": "The Booker Prizes",
+      "url": "https://thebookerprizes.com/the-booker-library/features/thomas-keneally-on-how-he-wrote-schindlers-ark-i-knew-where-the-good",
+      "accessed": "2026-12-19",
+      "supports": "The luggage store: research began in December 1980"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "The luggage store: the slow credit card; one of Oskar’s prisoners; an extraordinary story"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "The luggage store: boxes of Schindleriana in the back"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "Checked by witnesses: Pfefferberg had written to all the prisoners"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "Checked by witnesses: interviews from California to Krakow"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "Checked by witnesses: interviews in Israel"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "Checked by witnesses: even the dialogue had to be validated"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "Checked by witnesses: prisoners feared deniers would use inaccuracies"
+    },
+    {
+      "title": "Australian Writer Tells Story Behind the Story",
+      "publisher": "The Christian Science Monitor (1993)",
+      "url": "https://csmonitor.com/1993/1215/15162.html",
+      "accessed": "2026-12-19",
+      "supports": "Checked by witnesses: former prisoners would be reading it"
+    },
+    {
+      "title": "Schindler’s Ark",
+      "publisher": "The Booker Prizes",
+      "url": "https://thebookerprizes.com/the-booker-library/books/schindlers-ark",
+      "accessed": "2026-12-19",
+      "supports": "Checked by witnesses: 1982 Booker Prize; published as Schindler’s List in the US"
+    },
+    {
+      "title": "Thomas Keneally on how he wrote Schindler’s Ark: ‘I knew where the good stuff was’",
+      "publisher": "The Booker Prizes",
+      "url": "https://thebookerprizes.com/the-booker-library/features/thomas-keneally-on-how-he-wrote-schindlers-ark-i-knew-where-the-good",
+      "accessed": "2026-12-19",
+      "supports": "Checked by witnesses: winner of the 1982 Booker Prize"
+    },
+    {
+      "title": "Spielberg goes high tech for Holocaust education (1995)",
+      "publisher": "JTA (Jewish Telegraphic Agency)",
+      "url": "https://www.jta.org/archive/spielberg-goes-high-tech-for-holocaust-education",
+      "accessed": "2026-12-19",
+      "supports": "Let me tell you: survivors came up to Spielberg during the shooting"
+    },
+    {
+      "title": "History of the Institute",
+      "publisher": "USC Shoah Foundation",
+      "url": "https://sfi.usc.edu/node/651",
+      "accessed": "2026-12-19",
+      "supports": "Body and Let me tell you: inspired by making the film, founded in 1994 to gather testimonies"
+    },
+    {
+      "title": "About USC Shoah Foundation",
+      "publisher": "USC Shoah Foundation",
+      "url": "https://sfi.usc.edu/about",
+      "accessed": "2026-12-19",
+      "supports": "Let me tell you: founded to videotape survivors"
+    },
+    {
+      "title": "Spielberg goes high tech for Holocaust education (1995)",
+      "publisher": "JTA (Jewish Telegraphic Agency)",
+      "url": "https://www.jta.org/archive/spielberg-goes-high-tech-for-holocaust-education",
+      "accessed": "2026-12-19",
+      "supports": "Let me tell you: every survivor receives a free tape"
+    },
+    {
+      "title": "About USC Shoah Foundation",
+      "publisher": "USC Shoah Foundation",
+      "url": "https://sfi.usc.edu/about",
+      "accessed": "2026-12-19",
+      "supports": "Let me tell you: 60,394 testimonies, including other genocides"
+    },
+    {
+      "title": "About USC Shoah Foundation",
+      "publisher": "USC Shoah Foundation",
+      "url": "https://sfi.usc.edu/about",
+      "accessed": "2026-12-19",
+      "supports": "Let me tell you: now at USC"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "render": "original",
+    "description": "The poster and key art for Schindler’s List (1993), on Universal Pictures’ page for the film.",
+    "credit": "Universal Pictures",
+    "link": "https://www.uphe.com/movies/schindlers-list"
+  },
+  "drawing": {
+    "file": "MD000358-drawing.svg",
+    "description": "A briefcase on the left; a dotted arrow leads to a tall stack of labelled video tapes on the right: one story told in a shop, then thousands recorded."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved"
+}

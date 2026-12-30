@@ -1,0 +1,387 @@
+{
+  "id": "MD000275",
+  "subject": {
+    "title": "Yellowstone National Park",
+    "canon_ref": "canon.txt:918 42.\tYellowstone National Park — USA"
+  },
+  "kind": "place",
+  "category": "Nature",
+  "date": {
+    "display": "1872",
+    "kind": "founded",
+    "start": 1872,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Most of the world’s active geysers are in Yellowstone.",
+  "turn": "They are the plumbing of a volcano that is still alive.",
+  "body": "Yellowstone, America’s first national park, holds more than 10,000 hot springs, geysers, mudpots and steam vents; over 500 are geysers. Their heat comes from a volcano. Magma may lie 3 to 8 miles down, beneath a caldera left by its latest massive eruption, 631,000 years ago.",
+  "story": [
+    {
+      "label": "The hotspot",
+      "text": "About 16.5 million years ago, eruptions began near where Nevada, Oregon and Idaho meet. As the North American plate drifted southwest over a shallow body of magma, they left a 500-mile trail of more than 100 calderas across Idaho.\n\nAbout 2.1 million years ago came Yellowstone’s turn: one of the largest eruptions known. The last massive one, 631,000 years ago, left the caldera, 30 by 45 miles.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000275-b1.svg",
+        "description": "A chain of overlapping caldera rings running across the page, oldest and faintest at one end, newest at Yellowstone, with an arrow showing the continent drifting the other way over a fixed hot spot. Labelled THE HOTSPOT TRAIL."
+      }
+    },
+    {
+      "label": "The ground breathes",
+      "text": "The caldera is not still. Two domes inside it swell and sink as magma or hot fluids move beneath. By 1985 surveys showed the whole caldera had risen more than a meter. The tilting has left trees standing in water on Yellowstone Lake’s southern shore.\n\nWill it erupt again? The Park Service answers: over thousands to millions of years, probably; in the next few hundred, not likely."
+    },
+    {
+      "label": "How a geyser works",
+      "text": "Rain and snow seep more than a kilometer down and are heated. In most hot springs the water circulates freely and the heat escapes. A geyser has a constriction near the surface. Below it, pressure keeps the water from boiling, until rising steam lifts water out of the vent, the pressure drops, and violent boiling begins.\n\nOld Faithful averages 90 minutes between eruptions, ranging from 50 to 127.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000275-b3.svg",
+        "description": "A cutaway of a geyser: a long crooked channel down into hot rock, pinched by a narrow constriction just below the vent, with steam bubbles gathering under the pinch and a jet above. Labelled THE CONSTRICTION."
+      }
+    },
+    {
+      "label": "Life at the boil",
+      "text": "The brightest colours in the hot springs are alive: mats of trillions of thermophiles, heat-loving microbes, each kind confined to its own band of temperature.\n\nIn 1964 a bacteriologist, Thomas Brock, stopped at Yellowstone to break up a long drive and caught a ranger’s talk by a thermal pool. Sampling for years, he found microbes in every hot place he tried, including a new species, Thermus aquaticus."
+    },
+    {
+      "label": "Mushroom Pool",
+      "text": "Brock deposited his sample, from Mushroom Pool, in the American Type Culture Collection. In 1967 he wrote in Science that it was “impossible to conclude that there is any ‘upper temperature of life.’”\n\nScientists later isolated the microbe’s heat-tolerant DNA-copying enzyme, Taq. It became the basis for PCR, now one of the most common tools in biology and medicine. Kary Mullis won the 1993 Nobel Prize for inventing PCR."
+    },
+    {
+      "label": "A good story",
+      "text": "How did it become a park? The legend: explorers camped at Madison Junction in 1870 and decided Yellowstone should be set aside. The Park Service calls it a wonderful story that isn’t true. People had camped there at least 10,000 years ago.\n\nIn 1871 Ferdinand Hayden surveyed the region, then lobbied Congress with William Jackson’s photographs. On March 1, 1872, President Grant signed the act."
+    }
+  ],
+  "meaning": "Yellowstone looks like scenery, but it is a process: a continent drifting over a hot spot, heat rising through rock, water boiling up through that rock, life thriving in the boil. The park protects one moment of something far longer.",
+  "closing": "How does deep heat become a column of water every 90 minutes, on average?",
+  "related": [
+    {
+      "id": "MD810206",
+      "why": "Geysers beyond Earth: jets of water vapor spraying from fractures on Saturn’s moon Enceladus."
+    },
+    {
+      "id": "MD000139",
+      "why": "Another western landscape where the rocks lay deep time open to view."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Hydrothermal Features",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "accessed": "2026-12-17",
+      "supports": "Body: more than 10,000 hydrothermal features, more than 500 geysers"
+    },
+    {
+      "title": "Old Faithful Geyser",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/places/old-faithful-geyser.htm",
+      "accessed": "2026-12-17",
+      "supports": "Headline: most of the world’s active geysers"
+    },
+    {
+      "title": "Old Faithful Geyser",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/places/old-faithful-geyser.htm",
+      "accessed": "2026-12-17",
+      "supports": "Body and turn: the heat comes from the volcano; magma 3–8 miles down"
+    },
+    {
+      "title": "Old Faithful Geyser",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/places/old-faithful-geyser.htm",
+      "accessed": "2026-12-17",
+      "supports": "How a geyser works: rain and snow seep more than a kilometer down"
+    },
+    {
+      "title": "Old Faithful Geyser",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/places/old-faithful-geyser.htm",
+      "accessed": "2026-12-17",
+      "supports": "How a geyser works: about every 90 minutes"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "Turn: the volcano is still active, shown by the hydrothermal features"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "Turn: hydrothermal systems are the visible expression of the volcano"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "Body and The hotspot: the 631,000-year eruption and the 30 by 45 mile caldera"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The hotspot: 16.5 million years ago, near Nevada, Oregon and Idaho"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The hotspot: a 500-mile trail of more than 100 calderas as the plate moved southwest"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The hotspot: across Idaho’s Snake River Plain"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The hotspot: 2.1 million years ago the plate brought Yellowstone over the magma"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The hotspot: 2.1 million years ago, among the largest eruptions known"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The ground breathes: domes swell and sink as magma or fluids move"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The ground breathes: by 1985, uplift of more than a meter"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The ground breathes: trees standing in water on the southern shore"
+    },
+    {
+      "title": "Volcano",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+      "accessed": "2026-12-17",
+      "supports": "The ground breathes: will it erupt again"
+    },
+    {
+      "title": "Hydrothermal Features",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "accessed": "2026-12-17",
+      "supports": "How a geyser works: in hot springs the water circulates freely"
+    },
+    {
+      "title": "Hydrothermal Features",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "accessed": "2026-12-17",
+      "supports": "How a geyser works: constrictions near the surface"
+    },
+    {
+      "title": "Hydrothermal Features",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "accessed": "2026-12-17",
+      "supports": "How a geyser works: pressure keeps the water from boiling"
+    },
+    {
+      "title": "Hydrothermal Features",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "accessed": "2026-12-17",
+      "supports": "How a geyser works: steam lifts water out, pressure drops, violent boiling"
+    },
+    {
+      "title": "Hydrothermal Features",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "accessed": "2026-12-17",
+      "supports": "Life at the boil: trillions of thermophiles appear as mats of colour"
+    },
+    {
+      "title": "Hydrothermal Features",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "accessed": "2026-12-17",
+      "supports": "Life at the boil: each kind in its own temperature band"
+    },
+    {
+      "title": "Discovering Life in Yellowstone Where Nobody Thought it Could Exist",
+      "publisher": "U.S. National Park Service (Parks in Science History)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm",
+      "accessed": "2026-12-17",
+      "supports": "Life at the boil: Brock, a vacationing bacteriologist, broke up a long car trip"
+    },
+    {
+      "title": "Discovering Life in Yellowstone Where Nobody Thought it Could Exist",
+      "publisher": "U.S. National Park Service (Parks in Science History)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm",
+      "accessed": "2026-12-17",
+      "supports": "Life at the boil: the ranger’s talk by a thermal pool, 1964"
+    },
+    {
+      "title": "Discovering Life in Yellowstone Where Nobody Thought it Could Exist",
+      "publisher": "U.S. National Park Service (Parks in Science History)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm",
+      "accessed": "2026-12-17",
+      "supports": "Life at the boil: years of sampling; microbes everywhere; Thermus aquaticus"
+    },
+    {
+      "title": "Discovering Life in Yellowstone Where Nobody Thought it Could Exist",
+      "publisher": "U.S. National Park Service (Parks in Science History)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm",
+      "accessed": "2026-12-17",
+      "supports": "Life at the boil: a new species, Thermus aquaticus"
+    },
+    {
+      "title": "Discovering Life in Yellowstone Where Nobody Thought it Could Exist",
+      "publisher": "U.S. National Park Service (Parks in Science History)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm",
+      "accessed": "2026-12-17",
+      "supports": "Mushroom Pool: deposited in the American Type Culture Collection"
+    },
+    {
+      "title": "Discovering Life in Yellowstone Where Nobody Thought it Could Exist",
+      "publisher": "U.S. National Park Service (Parks in Science History)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm",
+      "accessed": "2026-12-17",
+      "supports": "Mushroom Pool: his 1967 paper in Science"
+    },
+    {
+      "title": "Discovering Life in Yellowstone Where Nobody Thought it Could Exist",
+      "publisher": "U.S. National Park Service (Parks in Science History)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm",
+      "accessed": "2026-12-17",
+      "supports": "Mushroom Pool: the 1967 Science paper"
+    },
+    {
+      "title": "Discovering Life in Yellowstone Where Nobody Thought it Could Exist",
+      "publisher": "U.S. National Park Service (Parks in Science History)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm",
+      "accessed": "2026-12-17",
+      "supports": "Mushroom Pool: Mullis won the 1993 Nobel for inventing PCR"
+    },
+    {
+      "title": "PCR: The Technology That Launched Biotechnology",
+      "publisher": "U.S. National Science Foundation",
+      "url": "https://www.nsf.gov/impacts/polymerase-chain-reaction",
+      "accessed": "2026-12-17",
+      "supports": "Mushroom Pool: Taq isolated later and became the basis for PCR"
+    },
+    {
+      "title": "PCR: The Technology That Launched Biotechnology",
+      "publisher": "U.S. National Science Foundation",
+      "url": "https://www.nsf.gov/impacts/polymerase-chain-reaction",
+      "accessed": "2026-12-17",
+      "supports": "Mushroom Pool: one of the most common tools in biology and medicine"
+    },
+    {
+      "title": "Madison Junction",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/places/000/madison-junction.htm",
+      "accessed": "2026-12-17",
+      "supports": "A good story: the legend and the Park Service’s verdict"
+    },
+    {
+      "title": "Madison Junction",
+      "publisher": "U.S. National Park Service, Yellowstone",
+      "url": "https://www.nps.gov/places/000/madison-junction.htm",
+      "accessed": "2026-12-17",
+      "supports": "A good story: people camped there at least 10,000 years"
+    },
+    {
+      "title": "Act Establishing Yellowstone National Park (1872)",
+      "publisher": "National Archives (Milestone Documents)",
+      "url": "https://www.archives.gov/milestone-documents/act-establishing-yellowstone-national-park",
+      "accessed": "2026-12-17",
+      "supports": "A good story: Hayden surveyed in 1871"
+    },
+    {
+      "title": "Act Establishing Yellowstone National Park (1872)",
+      "publisher": "National Archives (Milestone Documents)",
+      "url": "https://www.archives.gov/milestone-documents/act-establishing-yellowstone-national-park",
+      "accessed": "2026-12-17",
+      "supports": "A good story: Hayden lobbied Congress with Jackson’s photographs"
+    },
+    {
+      "title": "A Tour Through Yellowstone: Tracing the Park’s Legislative History on Its 150th Anniversary",
+      "publisher": "Library of Congress, In Custodia Legis",
+      "url": "https://blogs.loc.gov/law/2022/03/a-tour-through-yellowstone-tracing-the-parks-legislative-history-on-its-150th-anniversary/",
+      "accessed": "2026-12-17",
+      "supports": "Body and The campfire story: Grant signed on March 1, 1872, the first national park"
+    },
+    {
+      "title": "Act Establishing Yellowstone National Park (1872)",
+      "publisher": "National Archives (Milestone Documents)",
+      "url": "https://www.archives.gov/milestone-documents/act-establishing-yellowstone-national-park",
+      "accessed": "2026-12-17",
+      "supports": "Body: first federally protected national park"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "How a hot-spring microbe led to PCR (National Park Service)",
+      "url": "https://www.nps.gov/articles/thermophile-yell.htm"
+    },
+    {
+      "kind": "read",
+      "title": "The act that created the first national park (National Archives)",
+      "url": "https://www.archives.gov/milestone-documents/act-establishing-yellowstone-national-park"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000275.jpg",
+    "render": "original",
+    "accessed": "2026-11-30",
+    "description": "Old Faithful erupting at Yellowstone National Park.",
+    "creator": "Jacob W. Frank",
+    "source_page": "https://www.nps.gov/places/old-faithful-geyser.htm",
+    "file_url": "https://www.nps.gov/common/uploads/cropped_image/primary/C90D1E17-F0EE-A8B6-DA00D5CD53B65DF2.jpg?width=1600&quality=90&mode=crop",
+    "license": "Public domain, National Park Service photograph",
+    "credit": "NPS / Jacob W. Frank",
+    "modifications": "Park-provided web crop, no local edits.",
+    "restrictions": null,
+    "sha256": "aca2b9114f8a6ddf62b4b2310ef3a48d8c9e14906cb94dc946709e7db1f53bdf",
+    "bytes": 378043,
+    "width": 1600,
+    "height": 900
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000275-drawing.svg",
+    "description": "A geyser jet rising from the floor of a wide caldera, with a magma chamber drawn deep below it. Labelled YELLOWSTONE."
+  }
+}

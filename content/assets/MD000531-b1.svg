@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 14v98M180 14v98" stroke-width="1"/>
+    <path d="M20 112h160"/>
+    <path d="M30 112V62a20 20 0 0 1 40 0 30 30 0 0 1 60 0 20 20 0 0 1 40 0v50"/>
+    <path d="M67 62h6M67 62v13l1.500 5 2-3 1 6 1.500-8V62M65 62h10"/>
+    <path d="M127 62v9l1.500 6 1.500-4 1.500 3 1.500-5v-9M125 62h10"/>
+    <path d="M66 112l1-5 2 2 2-4 2 5 1 2M126 112l1.500-4 2 1 2-3 2 6"/>
+    <path d="M28 24l6-6M46 32l6-6M66 24l6-6M92 20l6-6M114 24l6-6M138 30l6-6M160 24l6-6M26 44l5-5M168 44l5-5" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="130" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">STILL STANDING</text>
+</svg>

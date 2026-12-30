@@ -1,0 +1,326 @@
+{
+  "id": "MD000452",
+  "subject": {
+    "title": "Francis Bacon – Scientific Method",
+    "canon_ref": "canon.txt:172 Francis Bacon – Scientific Method"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1620",
+    "kind": "published",
+    "start": 1620,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A temple displays tablets from sailors saved from shipwreck.",
+  "turn": "One visitor asks: where are those who drowned despite their vows?",
+  "body": "Francis Bacon retold this story in his *Novum Organum* (1620): the mind counts what confirms it and passes over what doesn’t. His remedy was a method, tables that record where a thing is absent as well as present, so that ordinary minds could reason soundly.",
+  "story": [
+    {
+      "label": "Idols",
+      "text": "Bacon called the mind’s built-in distortions idols, and named four. Idols of the Tribe come with human nature: the senses, he held, are like an enchanted glass. Idols of the Cave are each person’s own. Idols of the Market come from words; Idols of the Theatre, from philosophers’ systems.\n\nThe temple story belongs to the first kind. We are moved, he wrote, more by affirmatives than negatives."
+    },
+    {
+      "label": "A ruler for the mind",
+      "text": "Against the idols, Bacon offered a procedure. His method, he wrote, leaves “little to the acuteness and strength of wit.” A true circle drawn by hand needs a steady, practised hand; with a compass, hardly any.\n\nHe pictured the right worker as a bee. Empirics, like ants, only heap up their store; dogmatists, like spiders, spin webs out of themselves. The bee gathers, then transforms."
+    },
+    {
+      "label": "Tables of heat",
+      "text": "Book Two puts the method to work on heat. First, list what is hot: the sun’s rays, flame, damp hay that catches fire, fresh horse dung. Next, near misses: the moon’s rays give light but no warmth, so light cannot be what heat is. Then a table of degrees, where heat rises and falls.\n\nWhatever fails a test is struck off.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000452-b3.svg",
+        "description": "Three columns side by side: a sun with a tick, for the table of presence; a crescent moon with a cross, for the table of absence; and a rising stair, for the table of degrees. Labelled THREE TABLES."
+      }
+    },
+    {
+      "label": "The first vintage",
+      "text": "What survived? “The very essence of heat,” Bacon wrote, is “motion and nothing else.” He pointed to flame, always moving; to boiling liquids; to bellows that make a fire hotter.\n\nThen he added limits: heat is “an expansive motion restrained, and striving to exert itself in the smaller particles.” He did not call it proof. He called it the “first vintage,” the commencement of interpretation."
+    },
+    {
+      "label": "The verdict",
+      "text": "When the Royal Society was founded in 1660, the Stanford Encyclopedia of Philosophy says, Bacon’s reputation was at its peak. Later in the 1800s it waned: he was no longer seen as having given science its method. Many twentieth-century thinkers stressed that he was “a champion of what science has never been and will never be.”\n\nRecent scholarship again gives him a central place."
+    }
+  ],
+  "meaning": null,
+  "closing": "What would your own table of absences show about something you believe?",
+  "related": [
+    {
+      "id": "MD0004",
+      "why": "Bacon’s Idols of the Cave: each of us, he said, lives as it were in a cave of our own."
+    },
+    {
+      "id": "MD000157",
+      "why": "Bacon’s Novum Organum took its name from Aristotle’s logic, the Organon, and set out to replace it."
+    },
+    {
+      "id": "MD000057",
+      "why": "Bacon was invoked to justify Newton, and Newton’s science was soon used to vindicate Bacon."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "scientific-revolution",
+      "name": "The Scientific Revolution"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "links": [
+    {
+      "kind": "read",
+      "title": "Francis Bacon (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/"
+    },
+    {
+      "kind": "read",
+      "title": "Novum Organum, the full text (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/45988"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Body and date: the Instauratio magna, containing the Novum organum, came out in October 1620"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Idols: four idols; the senses like an enchanted glass; Idols of the Tribe founded in human nature"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Idols: Idols of the Cave are each person’s own; related: each lives as it were in their own cave"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Idols: Idols of the Market come from words"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Idols: Idols of the Theatre come from philosophers’ dogmas"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Tables of heat: the moon’s rays as a negative instance, so light is excluded"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Tables of heat: whatever fails a test is excluded"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: Royal Society 1660 marked the peak of Bacon’s reputation; related: Newton"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: his reputation waned after the early 1800s; twentieth-century criticism; recent scholarship"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: “a champion of what science has never been and will never be”"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "The verdict: recent scholarship gives him a central place"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Related: the Novum organum was named after Aristotle’s Organon and meant to replace it; Newton"
+    },
+    {
+      "title": "Francis Bacon",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "accessed": "2026-12-19",
+      "supports": "Related: Bacon invoked to justify Newton"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "Headline, turn and body: the votive tablets and the question about those who perished (aphorism XLVI)"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and Idols: the mind notes what confirms and passes over the rest; moved more by affirmatives than negatives"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body: believers observe the hits and pass over the misses"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and A ruler for the mind: the method levels wits, like a ruler or compass"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "A ruler for the mind: ants, spiders and the bee (aphorism XCV)"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "The first vintage: heat is motion, shown in flame, boiling liquids and bellows"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "The first vintage: “motion and nothing else”, with limits added next"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-21",
+      "supports": "The first vintage: his result, once the limits are added"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "The first vintage: he called it the first vintage, the commencement of interpretation"
+    },
+    {
+      "title": "Francis Bacon (1561-1626): excerpts from Novum Organum (1620), on the nature of heat",
+      "publisher": "Le Moyne College (Classic Chemistry, Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/GIUNTA/bacon.html",
+      "accessed": "2026-12-19",
+      "supports": "Tables of heat: the sun’s rays in the first table"
+    },
+    {
+      "title": "Francis Bacon (1561-1626): excerpts from Novum Organum (1620), on the nature of heat",
+      "publisher": "Le Moyne College (Classic Chemistry, Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/GIUNTA/bacon.html",
+      "accessed": "2026-12-19",
+      "supports": "Tables of heat: damp hay that catches fire"
+    },
+    {
+      "title": "Francis Bacon (1561-1626): excerpts from Novum Organum (1620), on the nature of heat",
+      "publisher": "Le Moyne College (Classic Chemistry, Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/GIUNTA/bacon.html",
+      "accessed": "2026-12-19",
+      "supports": "Tables of heat: fresh horse dung"
+    },
+    {
+      "title": "Francis Bacon (1561-1626): excerpts from Novum Organum (1620), on the nature of heat",
+      "publisher": "Le Moyne College (Classic Chemistry, Carmen Giunta)",
+      "url": "https://web.lemoyne.edu/GIUNTA/bacon.html",
+      "accessed": "2026-12-19",
+      "supports": "Tables of heat: the moon’s rays are not warm, so light is rejected"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and Tables of heat: the table of presence"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "Body and Tables of heat: the table of absence, for near misses"
+    },
+    {
+      "title": "Novum Organum (ed. Joseph Devey, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/45988/pg45988.txt",
+      "accessed": "2026-12-19",
+      "supports": "Tables of heat: the table of degrees, where heat rises and falls"
+    },
+    {
+      "title": "Bacon, Instauratio Magna [Novum Organum], 1620 (Property from the Collection of Robert S. Pirie, lot 39)",
+      "publisher": "Sotheby’s",
+      "url": "https://www.sothebys.com/en/auctions/ecatalogue/2015/property-collection-robert-s-pirie-books-manuscripts-n09391/lot.39.html",
+      "accessed": "2026-12-21",
+      "supports": "Cover image: the engraver of the title page"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000452.jpg",
+    "render": "original",
+    "description": "The engraved title page of Bacon’s Instauratio magna (London, 1620), the volume that carried the Novum Organum: a ship sails out to sea between two tall columns, with a smaller ship beyond.",
+    "creator": "Simon van de Passe (engraver); title page of Francis Bacon’s Instauratio magna (London: John Bill, 1620)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Novum_Organum.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Novum_Organum.jpg",
+    "license": "Public domain (published 1620)",
+    "credit": "Simon van de Passe, title page of the Instauratio magna, 1620, via Wikimedia Commons (public domain)",
+    "accessed": "2026-12-19",
+    "modifications": "None: the original 1119 × 1614 file, the largest offered.",
+    "restrictions": null,
+    "sha256": "d803a358f1e9a97ea08b597c9552fbd7c599efb651a3a13f6e8b0905a9b11382",
+    "width": 1119,
+    "height": 1614,
+    "bytes": 836367
+  },
+  "drawing": {
+    "file": "MD000452-drawing.svg",
+    "description": "A temple wall hung with three small framed pictures of ships, beside three empty frames drawn in dashes: the votive tablets of the saved, and the missing ones of the drowned. Labelled ABSENCES."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

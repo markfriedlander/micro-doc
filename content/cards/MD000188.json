@@ -1,0 +1,187 @@
+{
+  "id": "MD000188",
+  "format": 2,
+  "subject": {
+    "title": "Marcel Proust – In Search of Lost Time",
+    "canon_ref": "canon.txt:421"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": null,
+  "headline": "A town in a cup",
+  "turn": "The cake began as stale bread. The town ended up on the map.",
+  "body": "In Marcel Proust’s *In Search of Lost Time*, the taste of a madeleine dipped in tea brings back Sunday mornings with Aunt Léonie. Then the whole remembered town of Combray rises from the cup. There’s a particular tenderness in giving such a small sensation the room to unfold.",
+  "story": [
+    {
+      "label": "Toast",
+      "text": "In one draft at France’s national library, the narrator’s old cook offers him tea, which he never drinks. Chance has it that she brings a few slices of toast.\n\nIn the drafts, the library says, the cake was first stale bread, then toast, then a rusk. Seven handwritten versions are known. A chance taste, but no chance scene: Proust was still changing it on the 1913 proofs.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000188-b1.svg",
+        "description": "Four things in a row, joined by arrows: a torn piece of bread, a slice of toast, a dotted rusk and a shell-shaped madeleine. Labelled BREAD TO MADELEINE."
+      }
+    },
+    {
+      "label": "Four a week",
+      "text": "Combray grew partly from Illiers, the small town southwest of Paris where Proust spent childhood holidays. In 1971, a century after his birth, an admirer named Philibert-Louis Larcher got a reluctant council to rename it Illiers-Combray.\n\nThat summer a baker there, Madame Benoist, told *TIME* that ten years earlier she sold four madeleines a week. In the past three weeks she had sold 1,000."
+    }
+  ],
+  "closing": "What taste still knows the way back to a place you lived?",
+  "links": [
+    {
+      "kind": "read",
+      "title": "Illiers-Combray, place by place (Proust Ink)",
+      "url": "https://www.proust-ink.com/illiers"
+    },
+    {
+      "kind": "read",
+      "title": "TIME visits the newly renamed town, July 1971",
+      "url": "https://time.com/archive/6839142/france-a-la-recherche-de-marcel-proust"
+    }
+  ],
+  "constellations": [
+    {
+      "id": "modernist-novel",
+      "name": "The Modernist Novel"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Swann’s Way",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/7178/7178-h/7178-h.htm",
+      "accessed": "2026-12-28",
+      "supports": "Body: the taste of the madeleine brings back Sunday mornings with Aunt Léonie"
+    },
+    {
+      "title": "Swann’s Way",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/7178/7178-h/7178-h.htm",
+      "accessed": "2026-12-28",
+      "supports": "Headline, body: the whole of Combray rises from the cup"
+    },
+    {
+      "title": "Marcel Proust, la fabrique de l’œuvre (press kit)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/sites/default/files/2022-09/dp_Proust_la_fabrique_de_l_oeuvre.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Toast: the draft with the old cook, tea he never drinks, and toast by chance"
+    },
+    {
+      "title": "Marcel Proust, la fabrique de l’œuvre (press kit)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/sites/default/files/2022-09/dp_Proust_la_fabrique_de_l_oeuvre.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Toast: she brings a few slices of toast"
+    },
+    {
+      "title": "Marcel Proust, la fabrique de l’œuvre (press kit)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/sites/default/files/2022-09/dp_Proust_la_fabrique_de_l_oeuvre.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Toast, drawing: toast and rusk in the 1907-1909 drafts"
+    },
+    {
+      "title": "Marcel Proust, la fabrique de l’œuvre (press kit)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/sites/default/files/2022-09/dp_Proust_la_fabrique_de_l_oeuvre.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Turn, Toast, drawing: at the very start, stale bread; seven manuscript versions known"
+    },
+    {
+      "title": "Proust's memory-laden madeleine cakes started life as toast, manuscripts reveal",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2015/oct/19/proust-madeleine-cakes-started-as-toast-in-search-of-lost-time-manuscripts-reveal",
+      "accessed": "2026-12-28",
+      "supports": "Toast, drawing: the order, toast then biscotto then madeleine"
+    },
+    {
+      "title": "Marcel Proust, la fabrique de l’œuvre (press kit)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/sites/default/files/2022-09/dp_Proust_la_fabrique_de_l_oeuvre.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Toast: still changing the scene on the 1913 proofs"
+    },
+    {
+      "title": "Marcel Proust, la fabrique de l’œuvre (press kit)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/sites/default/files/2022-09/dp_Proust_la_fabrique_de_l_oeuvre.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Toast: in the novel the taste is met by chance"
+    },
+    {
+      "title": "Illiers-Combray",
+      "publisher": "Proust Ink",
+      "url": "https://www.proust-ink.com/illiers",
+      "accessed": "2026-12-28",
+      "supports": "Four a week: Combray partly drawn from Illiers"
+    },
+    {
+      "title": "France: A la Recherche de Marcel Proust",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6839142/france-a-la-recherche-de-marcel-proust",
+      "accessed": "2026-12-28",
+      "supports": "Four a week: where Illiers is; Proust’s childhood holidays; it became Combray"
+    },
+    {
+      "title": "Antoine Compagnon, La Recherche du temps perdu, lieu de mémoire",
+      "publisher": "Collège de France",
+      "url": "https://www.college-de-france.fr/media/antoine-compagnon/UPL18784_1_A.Compagnon_Lieu_de_m_moire.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Turn, Four a week: Larcher obtained the renaming from a reluctant council, for the 1971 centenary"
+    },
+    {
+      "title": "Illiers-Combray",
+      "publisher": "Proust Ink",
+      "url": "https://www.proust-ink.com/illiers",
+      "accessed": "2026-12-28",
+      "supports": "Turn, Four a week: the renaming marked the centennial of Proust’s birth"
+    },
+    {
+      "title": "France: A la Recherche de Marcel Proust",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6839142/france-a-la-recherche-de-marcel-proust",
+      "accessed": "2026-12-28",
+      "supports": "Four a week: the baker’s four madeleines a week ten years earlier"
+    },
+    {
+      "title": "France: A la Recherche de Marcel Proust",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6839142/france-a-la-recherche-de-marcel-proust",
+      "accessed": "2026-12-28",
+      "supports": "Four a week: 1,000 in the past three weeks"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000188.jpg",
+    "render": "original",
+    "description": "1917 Nouvelle Revue Française edition of Du côté de chez Swann, the first volume of In Search of Lost Time.",
+    "creator": "Cover designer uncredited; Nouvelle Revue Française (publisher)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Proust_1917.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Proust_1917.jpg",
+    "license": "Public domain (Wikimedia Commons)",
+    "credit": "Nouvelle Revue Française edition, via Sotheby’s / Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "None. Original file retained.",
+    "restrictions": null,
+    "sha256": "391a9afc843731135cff87687f9c5f15ebdf3abe6b6e0baf30a2141096032cf5",
+    "bytes": 1115779,
+    "width": 1084,
+    "height": 1683
+  },
+  "drawing": {
+    "file": "MD000188-drawing.svg",
+    "description": "A small town suspended over a teacup."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 4
+}

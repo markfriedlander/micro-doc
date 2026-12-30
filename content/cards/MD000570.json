@@ -1,0 +1,264 @@
+{
+  "id": "MD000570",
+  "subject": {
+    "title": "The X-Files",
+    "canon_ref": "canon.txt:24"
+  },
+  "kind": "work",
+  "category": "Television",
+  "date": {
+    "display": "1993",
+    "kind": "premiered",
+    "start": 1993,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Mulder wanted to believe. Scully wanted evidence.",
+  "turn": "Did a made-up scientist help make real ones?",
+  "body": "*The X-Files*, which began in 1993, sent two FBI agents after the paranormal: Fox Mulder, who wanted to believe, and Dana Scully, a medical doctor and a skeptic. Its creator, Chris Carter, calls it Scully’s show. Many women have said she inspired them to go into science.",
+  "story": [
+    {
+      "label": "The anchor",
+      "text": "Chris Carter says he thinks of *The X-Files* as a science show before a science-fiction show. Scully is “the anchor to which the sometimes-untethered Mulder is affixed.”\n\nHe wasn’t consciously overturning a stereotype, he has said. “It just made sense to me in an instinctive way, that she would be the scientist.” And when a script needed scientific fact, he called on a real one, the virologist Anne Simon."
+    },
+    {
+      "label": "A show of hands",
+      "text": "Around 1999, Simon asked her class whether *The X-Files* had influenced anyone to be there. As she remembers it, two-thirds of the hands went up.\n\nGillian Anderson, who played Scully, was hearing it too. Girls heading into medicine, science or the FBI told her it was because of the character. It came to be called the Scully effect."
+    },
+    {
+      "label": "The evidence",
+      "text": "A 2018 online study of American women 25 and older recruited extra viewers and STEM workers, then weighted results. Of those working in STEM, 63 percent called Scully a role model. Having seen eight or more episodes went with STEM work: 24 percent against 16.\n\nBut the show aired on Fox, and 21st Century Fox helped run it. Women interested in science, *Mental Floss* noted, might be likelier to watch."
+    }
+  ],
+  "closing": "What evidence would Scully need before she believed in the Scully effect?",
+  "related": [
+    {
+      "id": "MD000336",
+      "why": "Another fictional officer, another real career that began to look possible."
+    },
+    {
+      "id": "MD000031",
+      "why": "Carl Sagan’s series: wonder that answers to evidence."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The scientist behind the science of The X-Files (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/i-want-believe-science-x-files-180958249/"
+    },
+    {
+      "kind": "read",
+      "title": "The “Scully Effect” study, in full (Geena Davis Institute, PDF)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Chris Carter on belief, doubt and Scully (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/as-interview/interview-chris-carter-180958438/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "I Want to Believe (In the Science of “The X-Files”)",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/i-want-believe-science-x-files-180958249/",
+      "accessed": "2026-12-21",
+      "supports": "The anchor: Carter called on Anne Simon for scientific fact"
+    },
+    {
+      "title": "I Want to Believe (In the Science of “The X-Files”)",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/i-want-believe-science-x-files-180958249/",
+      "accessed": "2026-12-21",
+      "supports": "A show of hands: Simon’s class, about 1999"
+    },
+    {
+      "title": "I Want to Believe (In the Science of “The X-Files”)",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/i-want-believe-science-x-files-180958249/",
+      "accessed": "2026-12-21",
+      "supports": "A show of hands: two-thirds of the hands"
+    },
+    {
+      "title": "I Want to Believe (In the Science of “The X-Files”)",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/i-want-believe-science-x-files-180958249/",
+      "accessed": "2026-12-21",
+      "supports": "A show of hands: the name “Scully effect”"
+    },
+    {
+      "title": "For Chris Carter, the Truth is Still Out There",
+      "publisher": "Smithsonian / Air & Space",
+      "url": "https://www.smithsonianmag.com/as-interview/interview-chris-carter-180958438/",
+      "accessed": "2026-12-21",
+      "supports": "Body: two FBI agents who investigate the paranormal; began in 1993"
+    },
+    {
+      "title": "For Chris Carter, the Truth is Still Out There",
+      "publisher": "Smithsonian / Air & Space",
+      "url": "https://www.smithsonianmag.com/as-interview/interview-chris-carter-180958438/",
+      "accessed": "2026-12-21",
+      "supports": "Headline and body: Mulder and “I want to believe”"
+    },
+    {
+      "title": "For Chris Carter, the Truth is Still Out There",
+      "publisher": "Smithsonian / Air & Space",
+      "url": "https://www.smithsonianmag.com/as-interview/interview-chris-carter-180958438/",
+      "accessed": "2026-12-21",
+      "supports": "The anchor: a science show before a science-fiction show"
+    },
+    {
+      "title": "For Chris Carter, the Truth is Still Out There",
+      "publisher": "Smithsonian / Air & Space",
+      "url": "https://www.smithsonianmag.com/as-interview/interview-chris-carter-180958438/",
+      "accessed": "2026-12-21",
+      "supports": "Body and The anchor: Scully’s show; the anchor"
+    },
+    {
+      "title": "22 Truths About The X-Files",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/74233/20-truths-about-x-files",
+      "accessed": "2026-12-21",
+      "supports": "The anchor: not a conscious plan to subvert stereotypes"
+    },
+    {
+      "title": "Study on female fans of The X-Files backs up “Scully Effect”",
+      "publisher": "Big Think",
+      "url": "https://bigthink.com/stephen-johnson/study-on-female-fans-of-the-the-x-files-backs-up-scully-effect",
+      "accessed": "2026-12-21",
+      "supports": "Body: many women cite Scully as inspiration"
+    },
+    {
+      "title": "Study on female fans of The X-Files backs up “Scully Effect”",
+      "publisher": "Big Think",
+      "url": "https://bigthink.com/stephen-johnson/study-on-female-fans-of-the-the-x-files-backs-up-scully-effect",
+      "accessed": "2026-12-21",
+      "supports": "A show of hands: what girls told Gillian Anderson"
+    },
+    {
+      "title": "Study on female fans of The X-Files backs up “Scully Effect”",
+      "publisher": "Big Think",
+      "url": "https://bigthink.com/stephen-johnson/study-on-female-fans-of-the-the-x-files-backs-up-scully-effect",
+      "accessed": "2026-12-21",
+      "supports": "A show of hands: because of the character"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Body: Scully a medical doctor"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "Headline and body: Scully the skeptic"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: 2018 online survey"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: women in the United States"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: extra STEM workers and fans, weighted down"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: aged 25 and up"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: 63 percent role model"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: 24 percent against 16"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: eight or more episodes"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: aired on Fox"
+    },
+    {
+      "title": "The “Scully Effect”: I Want to Believe… in STEM",
+      "publisher": "Geena Davis Institute on Gender in Media (2018)",
+      "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: Fox helped conduct the study"
+    },
+    {
+      "title": "The “Scully Effect” Is Real: Female X-Files Fans More Likely to Go Into STEM",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/540530/scully-effect-female-x-files-viewers-stem-careers",
+      "accessed": "2026-12-21",
+      "supports": "The evidence: the other explanation"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000570.jpg",
+    "render": "original",
+    "description": "Mulder’s office from The X-Files, on display behind a rope: a lit desk, filing cabinets, a pinboard and the “I want to believe” poster, partly hidden.",
+    "creator": "Marcin Wichary",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_X-Files_Office.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/The_X-Files_Office.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Marcin Wichary, CC BY 2.0, via Wikimedia Commons",
+    "accessed": "2026-12-21",
+    "modifications": "Downscaled from 2272 × 1704 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Attribution required if redistributed.",
+    "sha256": "5416cb60b29f59ed66427f5c20d1bda0475c7b787bf18cd0ebe3f3881db63dcf",
+    "bytes": 575698,
+    "width": 2000,
+    "height": 1500
+  },
+  "drawing": {
+    "file": "MD000570-drawing.svg",
+    "description": "A television set on which a small figure holds a flashlight. The beam leaves the screen and lights a real microscope on a bench outside it. Labelled OFF THE SCREEN."
+  },
+  "spoiler": false,
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "evidence_label": null
+}

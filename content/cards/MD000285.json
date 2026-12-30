@@ -1,0 +1,408 @@
+{
+  "id": "MD000285",
+  "subject": {
+    "title": "The Talmud",
+    "canon_ref": "canon.txt:1140 2.\tThe Talmud (Judaism)"
+  },
+  "kind": "idea",
+  "category": "Religion",
+  "date": {
+    "display": "c. 200–600 CE",
+    "kind": "created",
+    "start": 200,
+    "end": 600,
+    "approximate": true,
+    "era": "CE"
+  },
+  "headline": "A heavenly voice took sides. The rabbis overruled it.",
+  "body": "The Talmud is a vast record of ancient rabbinic debate about Jewish law. In one famous story, a voice from heaven backs a lone rabbi. The sages answer, “It is not in heaven”: the Torah was already given at Sinai, and the majority decides.",
+  "closing": "Why would a sacred book keep the arguments its own sages lost?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Talmud 101",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/talmud-101/",
+      "accessed": "2026-12-17",
+      "supports": "Links and Two Torahs: the Mishnah, published around 200 CE by Rabbi Judah the Prince"
+    },
+    {
+      "title": "Daf Yomi",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/daf-yomi/",
+      "accessed": "2026-12-17",
+      "supports": "Body: a vast record of rabbinic debates"
+    },
+    {
+      "title": "The formation and character of the Babylonian Talmud",
+      "publisher": "The Cambridge History of Judaism (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/formation-and-character-of-the-babylonian-talmud/3AB1E6460141120778DE91131A50EAB4",
+      "accessed": "2026-12-17",
+      "supports": "Date: the Bavli composed by rabbis from the third to the sixth or seventh centuries CE; the Mishnah c. 200 (Talmud 101)"
+    },
+    {
+      "title": "The Oral Torah",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-formation-of-the-oral-torah/",
+      "accessed": "2026-12-17",
+      "supports": "Two Torahs: traditional view, both revealed at Sinai; oral until the Second Temple’s destruction; written for fear of loss"
+    },
+    {
+      "title": "The Oral Torah",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-formation-of-the-oral-torah/",
+      "accessed": "2026-12-17",
+      "supports": "Two Torahs: fear of it being lost led to its being written down"
+    },
+    {
+      "title": "Talmud 101",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/talmud-101/",
+      "accessed": "2026-12-17",
+      "supports": "Two Torahs: sages of Israel and Babylonia worked out the Mishnah’s logic"
+    },
+    {
+      "title": "Talmud 101",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/talmud-101/",
+      "accessed": "2026-12-17",
+      "supports": "Two Torahs: each community produced its own Gemara; two Talmuds"
+    },
+    {
+      "title": "Eruvin 13b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Eruvin.13b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "These and these: three years, both the words of the living God, law follows Hillel"
+    },
+    {
+      "title": "Eruvin 13b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Eruvin.13b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "These and these: the heavenly voice"
+    },
+    {
+      "title": "Eruvin 13b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Eruvin.13b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "These and these: why Hillel; agreeable, forbearing, taught both"
+    },
+    {
+      "title": "Eruvin 13b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Eruvin.13b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "These and these: cited Shammai first"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Not in heaven: Eliezer gave every answer; the rabbis did not accept"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Not in heaven: the carob tree"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Not in heaven: the stream"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Not in heaven and drawing: the walls still leaning"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Headline, body and Not in heaven: the Divine Voice sides with Eliezer"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Body and Not in heaven: It is not in heaven; given at Sinai; after a majority"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Body and Not in heaven: the Torah already given at Sinai; follow the majority"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Turn and The cost: Elijah reports God smiled"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "The cost: burned his rulings and ostracized him"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "The cost: Akiva, his beloved disciple, in black"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "The cost: Rabbi Akiva his beloved disciple"
+    },
+    {
+      "title": "Bava Metzia 59b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Bava_Metzia.59b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "The cost: Gamliel acted so that disputes would not proliferate"
+    },
+    {
+      "title": "Menachot 29b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Menachot.29b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Moses in class: God tying crowns on the letters, for Akiva"
+    },
+    {
+      "title": "Menachot 29b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Menachot.29b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Moses in class: Akiva will derive heaps of laws"
+    },
+    {
+      "title": "Menachot 29b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Menachot.29b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Moses in class: the eighth row; did not understand"
+    },
+    {
+      "title": "Menachot 29b (William Davidson Edition, English, with Steinsaltz commentary)",
+      "publisher": "Sefaria",
+      "url": "https://www.sefaria.org/api/v3/texts/Menachot.29b?version=english",
+      "accessed": "2026-12-17",
+      "supports": "Moses in class: a law given to Moses at Sinai; his mind put at ease"
+    },
+    {
+      "title": "The Oral Torah",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-formation-of-the-oral-torah/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: the Sadducees; the tiny Karaite community today"
+    },
+    {
+      "title": "The Karaites: A Medieval Jewish Sect (from Eli Barnavi, A Historical Atlas of the Jewish People)",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-karaites-a-medieval-jewish-sect/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: first mentioned in the late eighth century"
+    },
+    {
+      "title": "The Karaites: A Medieval Jewish Sect (from Eli Barnavi, A Historical Atlas of the Jewish People)",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-karaites-a-medieval-jewish-sect/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Scriptures the exclusive source of religious law"
+    },
+    {
+      "title": "The Karaites: A Medieval Jewish Sect (from Eli Barnavi, A Historical Atlas of the Jewish People)",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-karaites-a-medieval-jewish-sect/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: breached the walls, did not demolish"
+    },
+    {
+      "title": "The Karaites: A Medieval Jewish Sect (from Eli Barnavi, A Historical Atlas of the Jewish People)",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-karaites-a-medieval-jewish-sect/",
+      "accessed": "2026-12-17",
+      "supports": "The objection: Eli Barnavi as author"
+    },
+    {
+      "title": "13th Century Entanglements: Judaism, Christianity & Islam (Becoming Tosafot, by Rami Reiner)",
+      "publisher": "University of Pennsylvania, Herbert D. Katz Center",
+      "url": "https://exhibits.judaicadhpenn.org/13th-century-entanglements/",
+      "accessed": "2026-12-17",
+      "supports": "The page: Bomberg’s press in Venice, 1520–1523, first complete edition"
+    },
+    {
+      "title": "13th Century Entanglements: Judaism, Christianity & Islam (Becoming Tosafot, by Rami Reiner)",
+      "publisher": "University of Pennsylvania, Herbert D. Katz Center",
+      "url": "https://exhibits.judaicadhpenn.org/13th-century-entanglements/",
+      "accessed": "2026-12-17",
+      "supports": "The page: layout preserved in virtually every later printing"
+    },
+    {
+      "title": "13th Century Entanglements: Judaism, Christianity & Islam (Becoming Tosafot, by Rami Reiner)",
+      "publisher": "University of Pennsylvania, Herbert D. Katz Center",
+      "url": "https://exhibits.judaicadhpenn.org/13th-century-entanglements/",
+      "accessed": "2026-12-17",
+      "supports": "The page: Rashi on the inner margin, Tosafot on the outer"
+    },
+    {
+      "title": "13th Century Entanglements: Judaism, Christianity & Islam (Becoming Tosafot, by Rami Reiner)",
+      "publisher": "University of Pennsylvania, Herbert D. Katz Center",
+      "url": "https://exhibits.judaicadhpenn.org/13th-century-entanglements/",
+      "accessed": "2026-12-17",
+      "supports": "The page: page numbers the universal standard"
+    },
+    {
+      "title": "Daf Yomi",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/daf-yomi/",
+      "accessed": "2026-12-17",
+      "supports": "The page: Daf Yomi, the same page each day, 2,711 pages, about seven and a half years"
+    },
+    {
+      "title": "Talmud 101",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/talmud-101/",
+      "accessed": "2026-12-17",
+      "supports": "Meaning: in some ways never completed"
+    },
+    {
+      "title": "The Oral Torah",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-formation-of-the-oral-torah/",
+      "accessed": "2026-12-17",
+      "supports": "Related (MD000160): Maimonides on commandments given with their explanation"
+    },
+    {
+      "title": "The Oral Torah",
+      "publisher": "My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/article/the-formation-of-the-oral-torah/",
+      "accessed": "2026-12-17",
+      "supports": "Related (MD000163): the Written Torah is the Hebrew Bible"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000285.jpg",
+    "render": "original",
+    "description": "Berakhot 2a, the first page of the Babylonian Talmud in the Vilna edition printed by the Widow and Brothers Romm: the Gemara in the centre, commentaries around it.",
+    "creator": "Widow and Brothers Romm, Vilna (19th century)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Berakhot2a.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Berakhot2a.jpg",
+    "license": "Public domain",
+    "credit": "Widow and Brothers Romm, Vilna; scan via e-daf.com and Wikimedia Commons",
+    "accessed": "2026-12-17",
+    "modifications": "Source JPEG (1022 × 1658), no local edits.",
+    "restrictions": null,
+    "sha256": "30d49c1126e567a6fa074495aa80420b2cb1187a0563fcec4326153e0dd443a3",
+    "bytes": 574067,
+    "width": 1022,
+    "height": 1658
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000285-drawing.svg",
+    "description": "A small study hall with a tree beside it; above, a dashed line falls from a cloud and stops short of the roof. Labelled NOT IN HEAVEN."
+  },
+  "format": 2,
+  "turn": "In the story, God smiles: “My children have triumphed over Me.”",
+  "story": [
+    {
+      "label": "Two Torahs",
+      "text": "Tradition holds that two Torahs were revealed at Sinai: the written one, and an oral one handed down by word of mouth. In that telling, after the Second Temple fell, fear of losing it led to its being written down.\n\nAround 200 CE Rabbi Judah the Prince published the Mishnah. Sages in the Land of Israel and in Babylonia then worked out its logic, each producing a Gemara: two Talmuds."
+    },
+    {
+      "label": "These and these",
+      "text": "For three years, the Talmud says, the schools of Hillel and Shammai disagreed, each claiming the law. Then a heavenly voice: “Both these and those are the words of the living God.” But the law follows Hillel.\n\nWhy Hillel? Because his school was agreeable and forbearing. They taught Shammai’s rulings alongside their own, and even cited Shammai’s first."
+    },
+    {
+      "label": "Not in heaven",
+      "text": "Another dispute, over an oven, as the Talmud tells it. Rabbi Eliezer stands alone. If I am right, he says, let this carob tree prove it. The tree is uprooted. A stream flows backward. The study hall’s walls lean in, and still lean.\n\nThen a heavenly voice takes his side. Rabbi Yehoshua stands up: “It is not in heaven.” The Torah, given at Sinai, says to follow the majority.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000285-b3.svg",
+        "description": "Two walls of a study hall leaning inward, with short dashed marks where upright would be: neither fallen nor straight. Labelled STILL LEANING."
+      }
+    },
+    {
+      "label": "The cost",
+      "text": "Years later, the story goes, Elijah told what God did then: He smiled. “My children have triumphed over Me.”\n\nThe Talmud does not leave it there. The sages burned everything Eliezer’s oven ruling had declared pure, and ostracized him. Akiva, his beloved student, went to tell him, dressed in black. Rabban Gamliel, who led them, pleaded that he acted so disputes would not multiply in Israel."
+    },
+    {
+      "label": "Moses in class",
+      "text": "Another story turns the argument back on its source. Moses, gone up on high, finds God tying crowns on the Torah’s letters, for a man named Akiva who will draw heaps of laws from each one.\n\nMoses sits at the end of the eighth row in Akiva’s class and cannot follow. A student asks Akiva his source: “A law given to Moses at Sinai.” Moses is put at ease."
+    },
+    {
+      "label": "The objection",
+      "text": "Not every Jew accepted the oral law. In ancient times the Sadducees rejected its authority. The Karaites, first mentioned in the late eighth century, made the Bible the only source of religious law.\n\nTheir attack, the historian Eli Barnavi writes, breached the rabbinic walls but could not demolish them. A tiny Karaite community still relies solely on the Written Torah."
+    },
+    {
+      "label": "The page",
+      "text": "Between 1520 and 1523, Daniel Bomberg’s press in Venice printed the first complete Talmud. Its page layout survives in virtually every printing since: Rashi’s commentary on the inner margin, the Tosafot on the outer, and its page numbers became the universal standard.\n\nToday, in Daf Yomi, Jews around the world study the same page each day: all 2,711, in about seven and a half years.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000285-b7.svg",
+        "description": "Schematic of a printed Talmud page: a block of text in the middle, a narrower column on the inner side and another wrapping the outer side. Labelled ONE PAGE, MANY CENTURIES."
+      }
+    }
+  ],
+  "meaning": "One reading: the Talmud keeps the argument, not just the verdict. Heaven’s own vote can be outvoted, the losing side is still taught, and Moses himself sits in the back row. In some ways, as one introduction puts it, the Talmud was never completed.",
+  "related": [
+    {
+      "id": "MD000163",
+      "why": "The Written Torah and the rest of the Hebrew Bible, which the oral tradition expounds."
+    },
+    {
+      "id": "MD000286",
+      "why": "Moses, who in the Talmud’s story sits in the eighth row of Akiva’s class."
+    },
+    {
+      "id": "MD000160",
+      "why": "Maimonides, who wrote that every commandment came to Moses with its explanation."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "abrahamic-faiths",
+      "name": "The Abrahamic Faiths"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Talmud 101 (My Jewish Learning)",
+      "url": "https://www.myjewishlearning.com/article/talmud-101/"
+    },
+    {
+      "kind": "read",
+      "title": "The oven of Akhnai, Bava Metzia 59b (Sefaria)",
+      "url": "https://www.sefaria.org/Bava_Metzia.59b"
+    }
+  ]
+}

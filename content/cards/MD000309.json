@@ -1,0 +1,290 @@
+{
+  "id": "MD000309",
+  "subject": {
+    "title": "Barcelona Chair — Mies van der Rohe & Lilly Reich",
+    "canon_ref": "canon.txt:834 Barcelona Chair — Mies van der Rohe & Lilly Reich"
+  },
+  "kind": "work",
+  "category": "Design",
+  "date": {
+    "display": "1929",
+    "kind": "designed",
+    "start": 1929,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A chair made for a king who reportedly never sat in it.",
+  "turn": "Its famous crossed legs echo ancient Rome.",
+  "body": "The Barcelona Chair was designed by Ludwig Mies van der Rohe with Lilly Reich for Germany’s pavilion at the 1929 Barcelona exposition, as a seat for Spain’s king and queen. Its X-shaped frame recalls the Roman folding chair called the curule. It is still made today.",
+  "story": [
+    {
+      "label": "The pavilion",
+      "text": "Barcelona, 1929. At the International Exposition, the German pavilion holds the opening reception. Its neighbours wear historical styles. Mies van der Rohe’s building is simple and unadorned, with a flat roof.\n\nThe materials do the talking: glass and chrome-plated columns beside Roman travertine, green Alpine marble and golden onyx from the Atlas Mountains."
+    },
+    {
+      "label": "Fit for a king",
+      "text": "Inside the pavilion, Mies placed chairs and stools conceived, Knoll says, as a resting place for the King and Queen of Spain.\n\nHe wanted a chair worthy of royalty. What he made was leather cushions on a metal frame. The king and queen, Knoll adds, reportedly never sat in them."
+    },
+    {
+      "label": "The Roman X",
+      "text": "Look at it from the side. Under the cushions, the frame sweeps into a crossing X.\n\nThe Guggenheim’s teaching notes say the chair was adapted from the curule, the Roman folding chair, and that the pavilion’s furniture borrowed its X-shape in new materials. “I feel that it must be possible to harmonize the old and new in our civilization,” Mies said.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000309-b3.svg",
+        "description": "Two seats side by side: a Roman folding stool with crossed legs, and the Barcelona Chair in profile, its back and front legs crossing in the same X. Labelled THE SAME X."
+      }
+    },
+    {
+      "label": "Two names",
+      "text": "Mies did not design it alone. The Guggenheim credits the industrial designer Lilly Reich as his collaborator on the chair, and the two were artistic directors of Germany’s section at the exposition.\n\nThe Birmingham Museum of Art’s label names both. But as *AnOther* magazine notes, Reich has often been left out of the credits entirely."
+    },
+    {
+      "label": "Seven months",
+      "text": "The pavilion stood for only seven months. When the exposition closed in 1930, it was taken apart.\n\nIt was not forgotten. In 1983 a foundation was set up in Barcelona expressly to rebuild it, as close to the original materials as possible. Since 1986 it has stood again on its original site, open to visitors."
+    },
+    {
+      "label": "Forty squares",
+      "text": "The chair outlived its building. In 1953 Mies formally granted Knoll the production rights, and it has been made ever since.\n\nOn Knoll’s leather version, the cushions take 40 squares, all cut from a single cowhide, welted and tufted by hand. Mies’s signature is stamped into the leg."
+    }
+  ],
+  "meaning": "Mies wanted to harmonize the old and the new. The Barcelona Chair does it in a single line: an X that recalls ancient Rome, remade in modern metal and leather for a king, and still being made.",
+  "closing": "Why would a chair meant to look modern echo a shape from ancient Rome?",
+  "related": [
+    {
+      "id": "MD000128",
+      "why": "Another modern classic that sets polished metal against stone: Arco’s arm swings from a marble base, as Mies set chrome beside marble in the pavilion."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The chair’s history (Knoll)",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair"
+    },
+    {
+      "kind": "read",
+      "title": "Chaos and Classicism: the pavilion and the curule (Guggenheim)",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf#page=10"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Barcelona Chair",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair",
+      "accessed": "2026-12-09",
+      "supports": "Headline and Fit for a king: conceived for the King and Queen of Spain"
+    },
+    {
+      "title": "Barcelona Chair",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair",
+      "accessed": "2026-12-09",
+      "supports": "Headline and Fit for a king: the King and Queen reportedly never sat in them"
+    },
+    {
+      "title": "Barcelona Pavilion Chair",
+      "publisher": "Birmingham Museum of Art",
+      "url": "https://www.artsbma.org/collection/barcelona-chair/",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Two names: designed by Mies van der Rohe and Lilly Reich"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "Cover, The Roman X and Two names: designed with Reich for the pavilion; adapted from the curule"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "Cover and The Roman X: adapted from the Roman curule"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Forty squares: still manufactured today"
+    },
+    {
+      "title": "Barcelona Chair",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair",
+      "accessed": "2026-12-09",
+      "supports": "Date and The pavilion: the 1929 International Exposition in Barcelona"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "The pavilion: the German pavilion held the opening reception"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "The pavilion: simple, flat roof, unlike neighbours referencing past styles"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "The pavilion: glass and chrome-plated columns"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "The pavilion: travertine, Alpine marble, golden onyx"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "The pavilion: golden onyx from the Atlas Mountains"
+    },
+    {
+      "title": "Barcelona Chair",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair",
+      "accessed": "2026-12-09",
+      "supports": "Fit for a king: a chair worthy of royalty; crisscross frames from Roman campaign chairs"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "Fit for a king: a leather-upholstered metal chair"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "The Roman X: furniture borrowed the curule’s X-shape in new materials"
+    },
+    {
+      "title": "Barcelona Chair",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair",
+      "accessed": "2026-12-09",
+      "supports": "The Roman X and Meaning: Mies on harmonizing old and new"
+    },
+    {
+      "title": "Overlooked: The Female Modernist Behind Iconic Bauhaus Designs",
+      "publisher": "AnOther Magazine",
+      "url": "https://anothermag.com/design-living/11873/female-bauhaus-modernist-designer-lilly-reich-barcelona-brno-weibenhof-chair",
+      "accessed": "2026-12-09",
+      "supports": "Two names: Reich and Mies as artistic directors of the German section"
+    },
+    {
+      "title": "Overlooked: The Female Modernist Behind Iconic Bauhaus Designs",
+      "publisher": "AnOther Magazine",
+      "url": "https://anothermag.com/design-living/11873/female-bauhaus-modernist-designer-lilly-reich-barcelona-brno-weibenhof-chair",
+      "accessed": "2026-12-09",
+      "supports": "Two names: Reich often left out of credits"
+    },
+    {
+      "title": "Overlooked: The Female Modernist Behind Iconic Bauhaus Designs",
+      "publisher": "AnOther Magazine",
+      "url": "https://anothermag.com/design-living/11873/female-bauhaus-modernist-designer-lilly-reich-barcelona-brno-weibenhof-chair",
+      "accessed": "2026-12-09",
+      "supports": "Two names: often unmentioned"
+    },
+    {
+      "title": "Barcelona Chair",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair",
+      "accessed": "2026-12-09",
+      "supports": "Seven months: the pavilion stood for seven months"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "Seven months: disassembled in 1930"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "Seven months: the foundation founded in 1983 to rebuild it"
+    },
+    {
+      "title": "Chaos and Classicism: Art in France, Italy, and Germany, 1918–1936 (teaching materials)",
+      "publisher": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-chaos-and-classicism.pdf",
+      "accessed": "2026-12-09",
+      "supports": "Seven months: original materials; completed 1986 on the original site"
+    },
+    {
+      "title": "Barcelona Chair",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair",
+      "accessed": "2026-12-09",
+      "supports": "Forty squares: production rights granted to Knoll in 1953"
+    },
+    {
+      "title": "Barcelona Chair (shop page)",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/product/barcelona-chair",
+      "accessed": "2026-12-27",
+      "supports": "Forty squares: 40 squares for the cushions, hand-welted and hand-tufted"
+    },
+    {
+      "title": "Barcelona Chair (shop page)",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/product/barcelona-chair",
+      "accessed": "2026-12-27",
+      "supports": "Forty squares: in leather, all from a single cowhide"
+    },
+    {
+      "title": "Barcelona Chair",
+      "publisher": "Knoll",
+      "url": "https://www.knoll.com/design-plan/product/barcelona-chair",
+      "accessed": "2026-12-09",
+      "supports": "Forty squares: signature stamped into the leg"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.moma.org/collection/works/4369?locale=en",
+    "description": "The Barcelona Chair in MoMA’s collection (designed 1929; this example 1953)",
+    "credit": "Museum of Modern Art / Knoll"
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000309-drawing.svg",
+    "description": "Two bowed supports cross under a short line representing the seat."
+  },
+  "constellations": [
+    {
+      "id": "design-icons",
+      "name": "Design Icons"
+    }
+  ],
+  "revision": 2
+}

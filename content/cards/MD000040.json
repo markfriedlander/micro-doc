@@ -1,0 +1,213 @@
+{
+  "id": "MD000040",
+  "subject": {
+    "title": "Guernica — Pablo Picasso",
+    "canon_ref": "canon.txt:784"
+  },
+  "kind": "work",
+  "category": "Art",
+  "date": {
+    "display": "1937",
+    "kind": "painted",
+    "start": 1937,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "A town’s terror in grey",
+  "turn": "Picasso did try it in colour. What went wrong?",
+  "body": "Pablo Picasso painted *Guernica* after the bombing of the Basque town during the Spanish Civil War. The enormous canvas uses only black, white and grey. That restricted palette strips the scene of colour and leaves the contorted figures to carry the terror.",
+  "story": [
+    {
+      "label": "The disguise",
+      "text": "The painting looks finished when Picasso decides it needs colour. His friends are dismayed. Cut out coloured paper instead, they suggest, and lay it over the figures. No paint need be risked.\n\nEveryone helps to cut, the writer José Bergamín recalled in 1979, and Picasso puts the pieces here and there. The result, Bergamín said, was an indecent masquerade that made the picture disappear."
+    },
+    {
+      "label": "The tear",
+      "text": "Nobody speaks, as Bergamín tells it, while Picasso takes the papers off again. One is left: a red tear, which he pins to the eye of one figure after another.\n\nHe gives it to Bergamín. Once the painting is on show in Paris, he is to move it every Friday, but always to an eye. Accounts differ on whether he ever did. The Instituto Cervantes says the tear was lost.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000040-b2.svg",
+        "description": "A wide-open eye with a single cut-out tear fixed below it by a round-headed pin. Labelled THE ONE RED PIECE."
+      }
+    }
+  ],
+  "closing": "Look at the eyes. Where would you pin one red tear?",
+  "constellations": [
+    {
+      "id": "modern-art",
+      "name": "Modern Art"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Rethinking Guernica: the canvas up close, and under X-ray",
+      "url": "https://guernica.museoreinasofia.es/gigapixel/en"
+    },
+    {
+      "kind": "read",
+      "title": "The Art Newspaper: painting Guernica",
+      "url": "https://www.theartnewspaper.com/2017/04/04/death-destruction-and-deity-painting-guernica"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Museo Reina Sofía: General Information (Guernica passage)",
+      "publisher": "Museo Reina Sofía",
+      "url": "https://recursos.museoreinasofia.es/descargas/Documento/general_information.pdf#page=8",
+      "accessed": "2026-12-27",
+      "supports": "Cover: inspired by the bombing of 26 April 1937"
+    },
+    {
+      "title": "Museo Reina Sofía: General Information (Guernica passage)",
+      "publisher": "Museo Reina Sofía",
+      "url": "https://recursos.museoreinasofia.es/descargas/Documento/general_information.pdf#page=8",
+      "accessed": "2026-12-27",
+      "supports": "Cover: only white, black and grey"
+    },
+    {
+      "title": "Museo Reina Sofía: General Information (Guernica passage)",
+      "publisher": "Museo Reina Sofía",
+      "url": "https://recursos.museoreinasofia.es/descargas/Documento/general_information.pdf#page=8",
+      "accessed": "2026-12-27",
+      "supports": "Cover: enormous"
+    },
+    {
+      "title": "Spanish War and Occupation",
+      "publisher": "Musée national Picasso-Paris",
+      "url": "https://www.museepicassoparis.fr/en/spanish-war-and-occupation",
+      "accessed": "2026-12-27",
+      "supports": "Cover: Picasso turned to the bombing as his subject"
+    },
+    {
+      "title": "Ruta José Bergamín (Wayback copy)",
+      "publisher": "Instituto Cervantes, Rutas Cervantes",
+      "url": "https://web.archive.org/web/2020/http://paris.rutascervantes.es/ruta/bergamin",
+      "accessed": "2026-12-27",
+      "supports": "Turn, The disguise: he wanted to add colour (Spanish)"
+    },
+    {
+      "title": "Ruta José Bergamín (Wayback copy)",
+      "publisher": "Instituto Cervantes, Rutas Cervantes",
+      "url": "https://web.archive.org/web/2020/http://paris.rutascervantes.es/ruta/bergamin",
+      "accessed": "2026-12-27",
+      "supports": "The disguise: dismayed friends suggest coloured paper over the figures (Spanish)"
+    },
+    {
+      "title": "Death, destruction and deity: painting Guernica",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2017/04/04/death-destruction-and-deity-painting-guernica",
+      "accessed": "2026-12-27",
+      "supports": "The disguise: paper instead of paint, which could not be undone"
+    },
+    {
+      "title": "El ‘Guernica’ de colors (box in a feature on Guernica, no. 902, 2001)",
+      "publisher": "El Temps",
+      "url": "https://www.eltemps.cat/documents/el-temps_2001_10_0902_0085_0091.pdf#page=6",
+      "accessed": "2026-12-27",
+      "supports": "The disguise, The tear: Bergamín’s account is from an unpublished 1979 interview (Catalan)"
+    },
+    {
+      "title": "El ‘Guernica’ de colors (box in a feature on Guernica, no. 902, 2001)",
+      "publisher": "El Temps",
+      "url": "https://www.eltemps.cat/documents/el-temps_2001_10_0902_0085_0091.pdf#page=6",
+      "accessed": "2026-12-27",
+      "supports": "The disguise: the painting looked finished to them (Catalan; Bergamín’s words)"
+    },
+    {
+      "title": "El ‘Guernica’ de colors (box in a feature on Guernica, no. 902, 2001)",
+      "publisher": "El Temps",
+      "url": "https://www.eltemps.cat/documents/el-temps_2001_10_0902_0085_0091.pdf#page=6",
+      "accessed": "2026-12-27",
+      "supports": "The disguise: everyone cut paper, Picasso placed it (Catalan; Bergamín’s words)"
+    },
+    {
+      "title": "El ‘Guernica’ de colors (box in a feature on Guernica, no. 902, 2001)",
+      "publisher": "El Temps",
+      "url": "https://www.eltemps.cat/documents/el-temps_2001_10_0902_0085_0091.pdf#page=6",
+      "accessed": "2026-12-27",
+      "supports": "Turn, The disguise: an indecent masquerade that made the picture disappear (Catalan; Bergamín’s words)"
+    },
+    {
+      "title": "The Travels of Guernica",
+      "publisher": "Museo Reina Sofía",
+      "url": "https://recursos.museoreinasofia.es/the_travels_of_guernica.pdf#page=291",
+      "accessed": "2026-12-27",
+      "supports": "Turn, The disguise: colour falsified the picture (Bergamín’s own article, 1981)"
+    },
+    {
+      "title": "El ‘Guernica’ de colors (box in a feature on Guernica, no. 902, 2001)",
+      "publisher": "El Temps",
+      "url": "https://www.eltemps.cat/documents/el-temps_2001_10_0902_0085_0091.pdf#page=6",
+      "accessed": "2026-12-27",
+      "supports": "The tear: silence as the papers came off (Catalan; Bergamín’s words)"
+    },
+    {
+      "title": "El ‘Guernica’ de colors (box in a feature on Guernica, no. 902, 2001)",
+      "publisher": "El Temps",
+      "url": "https://www.eltemps.cat/documents/el-temps_2001_10_0902_0085_0091.pdf#page=6",
+      "accessed": "2026-12-27",
+      "supports": "The tear: one left, red, placed on the eye of all the figures (Catalan; Bergamín’s words)"
+    },
+    {
+      "title": "Sobre Picasso, Bergamín y el Guernica",
+      "publisher": "La poesía muda (blog; conversation with Bergamín’s son Fernando)",
+      "url": "https://lapoesiamuda.wordpress.com/2013/04/29/sobre-picasso-bergamin-y-el-guernica/",
+      "accessed": "2026-12-27",
+      "supports": "The tear, picture, closing: fixed with a little pin (Spanish; Bergamín’s words, as the blog prints them)"
+    },
+    {
+      "title": "El ‘Guernica’ de colors (box in a feature on Guernica, no. 902, 2001)",
+      "publisher": "El Temps",
+      "url": "https://www.eltemps.cat/documents/el-temps_2001_10_0902_0085_0091.pdf#page=6",
+      "accessed": "2026-12-27",
+      "supports": "The tear, closing: every Friday, always on the eye of one of the figures (Catalan; Bergamín’s words)"
+    },
+    {
+      "title": "Death, destruction and deity: painting Guernica",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2017/04/04/death-destruction-and-deity-painting-guernica",
+      "accessed": "2026-12-27",
+      "supports": "The tear: handed to Bergamín, to be placed every Friday while on show"
+    },
+    {
+      "title": "Sobre Picasso, Bergamín y el Guernica",
+      "publisher": "La poesía muda (blog; conversation with Bergamín’s son Fernando)",
+      "url": "https://lapoesiamuda.wordpress.com/2013/04/29/sobre-picasso-bergamin-y-el-guernica/",
+      "accessed": "2026-12-27",
+      "supports": "The tear: one account, from Bergamín’s son: worn only on the pavilion’s opening day (Spanish)"
+    },
+    {
+      "title": "Ruta José Bergamín (Wayback copy)",
+      "publisher": "Instituto Cervantes, Rutas Cervantes",
+      "url": "https://web.archive.org/web/2020/http://paris.rutascervantes.es/ruta/bergamin",
+      "accessed": "2026-12-27",
+      "supports": "The tear: another account: the errand was never carried out and the tear was lost (Spanish)"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.cultura.gob.es/cultura/mc/bellasartes/historia/proyectos-web-bellas-artes/exposicion-virtual-centenario/1bellas-artes-y-patrimonio-cultural/5guernica.html",
+    "description": "Guernica (1937), Museo Nacional Centro de Arte Reina Sofía",
+    "creator": "Pablo Picasso; photograph credited to Sucesión Pablo Picasso",
+    "credit": "Pablo Picasso. Photograph: Sucesión Pablo Picasso, via Spain’s Ministerio de Cultura.",
+    "accessed": "2026-11-30"
+  },
+  "drawing": {
+    "file": "MD000040-drawing.svg",
+    "description": "A painter's palette holding only three wells, black, grey and white, with empty dashed wells where colours would go."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "revision": 5
+}

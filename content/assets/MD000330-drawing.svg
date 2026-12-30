@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 104H64M24 104V84H30V80H34V84H40V88H46V84H50V80H54V84H60V104M140 104H184M146 104V86H178V104M150 86Q162 66 174 86M162 72V66M160 68H164M152 104V94H156V104M168 104V94H172V104M88 35H112V25L106 31L100 19L94 31L88 25Z"/>
+    <path d="M46 78Q100 8 156 62" stroke-dasharray="0.1 5" stroke-width="2"/>
+    <path d="M150 58L156 62L155 55"/>
+    <circle cx="100" cy="18" r="1.4" fill="currentColor" stroke="none"/><circle cx="88" cy="24" r="1.2" fill="currentColor" stroke="none"/><circle cx="112" cy="24" r="1.2" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">SENT EAST</text>
+</svg>

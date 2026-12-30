@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M66.0 98.0 L54.0 98.0"/>
+<path d="M68.1 86.4 L56.8 82.3"/>
+<path d="M74.0 76.1 L64.8 68.4"/>
+<path d="M83.0 68.6 L77.0 58.2"/>
+<path d="M94.1 64.5 L92.0 52.7"/>
+<path d="M105.9 64.5 L108.0 52.7"/>
+<path d="M117.0 68.6 L123.0 58.2"/>
+<path d="M126.0 76.1 L135.2 68.4"/>
+<path d="M131.9 86.4 L143.2 82.3"/>
+<path d="M134.0 98.0 L146.0 98.0"/>
+<path d="M66.0 98.0 A34 34 0 0 1 94.1 64.5"/>
+<path d="M105.9 64.5 A34 34 0 0 1 134.0 98.0"/>
+<path d="M54.0 98.0 A46 46 0 0 1 92.0 52.7"/>
+<path d="M108.0 52.7 A46 46 0 0 1 146.0 98.0"/>
+<path d="M94.1 47.5 L92.0 35.7 L108.0 35.7 L105.9 47.5 Z" fill="currentColor"/>
+<circle cx="36" cy="54" r="7"/><path d="M36 61 V98 M36 98 L29 116 M36 98 L43 116"/><path d="M36 70 L62 56 L88 40"/>
+<circle cx="164" cy="54" r="7"/><path d="M164 61 V98 M164 98 L171 116 M164 98 L157 116"/><path d="M164 70 L138 56 L112 40"/>
+<path d="M20 116 H180 M54 98 V116 M66 98 V116 M54 98 H66 M134 98 V116 M146 98 V116 M134 98 H146"/>
+</g>
+<text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">BETWEEN US</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 40h140v4H30z"/>
+    <path d="M38 44v70M162 44v70"/>
+    <path d="M30 114h140"/>
+    <path d="M38 44c18 10 18 30 10 46M162 44c-18 10-18 30-10 46"/>
+    <path d="M60 114V98h22v16M71 98v-6"/>
+    <circle cx="112" cy="94" r="3"/><path d="M112 97v11m0-6-4 4m4-4 4 4m-4 6-3 6m3-6 3 6"/>
+    <circle cx="128" cy="88" r="4"/><path d="M128 92v14m0-8-5 5m5-5 5 5m-5 3-4 8m4-8 4 8"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PLAY-NOVELETTE</text>
+</svg>

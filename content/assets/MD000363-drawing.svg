@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 52c10 2 18 10 26 22s20 30 40 34c22 4 40-4 60-14"/>
+    <path d="M40 58c9 2 16 9 23 20s20 30 40 34c22 4 40-4 58-13"/>
+    <path d="M34 50c-4-6 2-12 8-8" stroke-width="1.2"/>
+    <path d="M66 122l14-14M80 108h60M140 108l14 14"/>
+    <path d="M70 122h-8M150 122h8"/>
+    <path d="M84 108v-6M136 108v-6" stroke-width="2.5"/>
+  </g>
+  <text x="100" y="140" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">RESTING MACHINE</text>
+</svg>

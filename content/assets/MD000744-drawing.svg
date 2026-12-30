@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 118H92V126H184"/>
+    <circle cx="66" cy="58" r="7"/>
+    <path d="M66 65V94M66 94L59 118M66 94L73 118M66 73L80 80L86 74M66 73L54 82L50 74"/>
+    <path d="M78 84L94 78M84 82V118M80 118H90"/>
+    <path d="M50 74C46 62 42 55 39 45.500" stroke-width="1"/>
+    <path d="M24 42C16 40 16 28 25 28C25 18 40 16 43 23C52 19 60 28 54 34C58 42 48 46 43 42C38 47 27 47 24 42Z"/>
+    <path d="M26 36C30 28 34 42 38 32C41 25 44 40 49 32M29 40C34 34 38 41 44 37M31 27C36 23 40 30 46 27" stroke-width="1.2"/>
+    <circle cx="122" cy="98" r="5"/><path d="M114 126V114C114 106 130 106 130 114V126"/>
+    <circle cx="146" cy="98" r="5"/><path d="M138 126V114C138 106 154 106 154 114V126"/>
+    <circle cx="170" cy="98" r="5"/><path d="M162 126V114C162 106 178 106 178 114V126"/>
+  </g>
+  <text x="100" y="142" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">IT CAME ALONG</text>
+</svg>

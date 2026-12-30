@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 26C24 18 28 18 34 22S44 26 50 18S62 14 68 20S80 24 88 14S102 12 108 19S122 23 130 13S146 13 152 19S170 22 182 12" stroke-width="0.9"/>
+    <path d="M48 76L54 40H146L152 76"/>
+    <path d="M44 76H156V112H44Z"/>
+    <circle cx="66" cy="52" r="5"/><circle cx="84" cy="52" r="5"/><circle cx="102" cy="52" r="5"/><circle cx="120" cy="52" r="5"/><circle cx="136" cy="52" r="5"/>
+    <path d="M66 52L63 48M84 52V47M102 52L106 49M120 52L116 50M136 52L139 48" stroke-width="1"/>
+    <path d="M62 66H92M100 66H140" stroke-width="1"/>
+    <path d="M72 63V69M118 63V69" stroke-width="1.5"/>
+    <path d="M58 84V112M69 84V112M80 84V112M91 84V112M102 84V112M113 84V112M124 84V112M135 84V112M146 84V112M58 84H156" stroke-width="0.9"/>
+    <path d="M49 79V84M49 79H53V109H49Z" stroke-width="0.9"/>
+    <path d="M14 126C30 114 46 114 62 126S94 138 110 126S142 114 158 126S180 136 188 128" stroke-width="2.4"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <path d="M66 84H72V101H66ZM77 84H83V101H77ZM99 84H105V101H99ZM110 84H116V101H110ZM121 84H127V101H121ZM143 84H149V101H143Z"/>
+  </g>
+  <text x="101" y="147" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">PLAYED BY HAND</text>
+</svg>

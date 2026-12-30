@@ -1,0 +1,344 @@
+{
+  "id": "MD000873",
+  "subject": {
+    "title": "Virgil – The Aeneid",
+    "canon_ref": "canon.txt:131"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "19 BCE",
+    "kind": "created",
+    "start": -19,
+    "end": null,
+    "approximate": false,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "The Aeneid has 58 lines that stop short.",
+  "turn": "Virgil wanted it burned, the story goes. Are the gaps mistakes?",
+  "body": "In Virgil’s *Aeneid*, Aeneas leaves burning Troy with his father on his back and his small son by the hand. He is looking for a new home, in Italy. Virgil died in 19 BCE, before the poem was finished.",
+  "story": [
+    {
+      "label": "The book-boxes",
+      "text": "His ancient *Life*, written in the 300s CE from an older one, says Virgil planned three more years of improvements. Before a journey he asked his friend Varius to burn the poem if anything happened. Varius refused.\n\nDying, Virgil kept calling for his book-boxes, to burn it himself. Nobody brought them. He left it to two friends, asking them to publish nothing he wouldn’t have. (Some scholars doubt the story.)"
+    },
+    {
+      "label": "Half a line",
+      "text": "Pliny the Elder, in a book of 77 CE, tells it another way: Virgil’s will asked for the burning, and the emperor Augustus forbade it.\n\nVarius published the poem, says the *Life*, with a few light corrections, and left the unfinished lines as they were. The Oxford edition has 58; manuscripts vary. Many tried to complete them and failed: nearly all already made sense. The *Life* names one that doesn’t."
+    },
+    {
+      "label": "Andromache",
+      "text": "On his way, Aeneas finds Hector’s widow, Andromache, at an altar, calling her husband’s name. After Troy fell she was carried off as a slave. Is your boy alive? she asks. Then: *quem tibi iam Troia*, “Whom Troy to you now . . .”\n\nThe line stops. In the next she asks whether he misses his lost mother. John Dryden’s English version runs straight over the gap.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000873-b3.jpg",
+        "description": "Andromache, crowned and with one hand raised, meets Aeneas and his soldiers in a grove beside an altar hung with wreaths. Behind them, a procession comes out of a city gate. An etching with Virgil’s Latin below it.",
+        "creator": "Wenceslaus Hollar, after Francis Cleyn",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Aeneas_meets_Andromache_(State_3).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Wenceslas_Hollar_-_Aeneas_meets_Andromache_%28State_3%29.jpg",
+        "license": "Public domain",
+        "credit": "Wenceslaus Hollar, 17th century. University of Toronto, Wenceslaus Hollar Digital Collection, via Wikimedia Commons",
+        "accessed": "2026-12-29",
+        "modifications": "Downscaled to 2000 px with sips; no crop.",
+        "restrictions": null,
+        "sha256": "ee8c8dba5f5ad13242e17020197d9964ad41850f443b7092a37b01368028d3ac",
+        "width": 1304,
+        "height": 2000,
+        "bytes": 1247229
+      }
+    }
+  ],
+  "meaning": "It may just be a gap. Or, the scholar John Sparrow suggested, Virgil may have meant it: Andromache stops because she remembers that the boy’s mother is dead. An unfinished line and a voice breaking look the same on the page.",
+  "closing": "Would you have brought him the box?",
+  "related": [
+    {
+      "id": "MD000176",
+      "why": "Homer’s poem of the war before this. It ends with the funeral of Hector, Andromache’s husband."
+    },
+    {
+      "id": "MD000422",
+      "why": "A later poet’s journey, through Hell, Purgatory and Paradise, written in exile."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The ancient Life of Virgil, with the book-boxes (Fordham)",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp"
+    },
+    {
+      "kind": "read",
+      "title": "The Aeneid, Book 3: Andromache, in Dryden’s translation (MIT)",
+      "url": "https://classics.mit.edu/Virgil/aeneid.3.iii.html"
+    },
+    {
+      "kind": "read",
+      "title": "Why the half-lines might be deliberate, by Victoria Fendel (PDF)",
+      "url": "https://rosetta.bham.ac.uk/wp-content/uploads/Fendel_Switchpoints_Rosetta30.pdf"
+    },
+    {
+      "kind": "see",
+      "title": "A 5th-century manuscript of Virgil, with his portrait on folio 14r (Vatican Library)",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.lat.3867"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Switchpoints: Half-lines in Vergil’s Aeneid from an attention perspective, by Victoria Fendel",
+      "publisher": "Rosetta 30, University of Birmingham",
+      "url": "https://rosetta.bham.ac.uk/wp-content/uploads/Fendel_Switchpoints_Rosetta30.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline, Half a line: 58, in the Oxford text"
+    },
+    {
+      "title": "Switchpoints: Half-lines in Vergil’s Aeneid from an attention perspective, by Victoria Fendel",
+      "publisher": "Rosetta 30, University of Birmingham",
+      "url": "https://rosetta.bham.ac.uk/wp-content/uploads/Fendel_Switchpoints_Rosetta30.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Half a line: other counts are possible"
+    },
+    {
+      "title": "Switchpoints: Half-lines in Vergil’s Aeneid from an attention perspective, by Victoria Fendel",
+      "publisher": "Rosetta 30, University of Birmingham",
+      "url": "https://rosetta.bham.ac.uk/wp-content/uploads/Fendel_Switchpoints_Rosetta30.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Headline: what a half-line is"
+    },
+    {
+      "title": "Virgil",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/virgil",
+      "accessed": "2026-12-29",
+      "supports": "Turn: the wish, and doubt about it"
+    },
+    {
+      "title": "Virgil",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/virgil",
+      "accessed": "2026-12-29",
+      "supports": "Body: died in 19 BCE, unfinished"
+    },
+    {
+      "title": "The Aeneid, Book II, translated by John Dryden",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Virgil/aeneid.2.ii.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: his father on his back"
+    },
+    {
+      "title": "The Aeneid, Book II, translated by John Dryden",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Virgil/aeneid.2.ii.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: his son beside him"
+    },
+    {
+      "title": "The Aeneid, Book II, translated by John Dryden",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Virgil/aeneid.2.ii.html",
+      "accessed": "2026-12-29",
+      "supports": "Body: the ruin of Troy"
+    },
+    {
+      "title": "Switchpoints: Half-lines in Vergil’s Aeneid from an attention perspective, by Victoria Fendel",
+      "publisher": "Rosetta 30, University of Birmingham",
+      "url": "https://rosetta.bham.ac.uk/wp-content/uploads/Fendel_Switchpoints_Rosetta30.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Body: bound for Italy, to found a city"
+    },
+    {
+      "title": "Virgil: A Guide to Selected Sources",
+      "publisher": "Living Poets, Durham University",
+      "url": "https://livingpoets.dur.ac.uk/w/index.php/Virgil:_A_Guide_to_Selected_Sources",
+      "accessed": "2026-12-29",
+      "supports": "The book-boxes: the Life, from the 300s"
+    },
+    {
+      "title": "Virgil: A Guide to Selected Sources",
+      "publisher": "Living Poets, Durham University",
+      "url": "https://livingpoets.dur.ac.uk/w/index.php/Virgil:_A_Guide_to_Selected_Sources",
+      "accessed": "2026-12-29",
+      "supports": "The book-boxes: from an older Life"
+    },
+    {
+      "title": "Suetonius: The Life of Vergil (Loeb translation, 1913)",
+      "publisher": "Internet History Sourcebooks, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+      "accessed": "2026-12-29",
+      "supports": "The book-boxes: three years of improving"
+    },
+    {
+      "title": "Suetonius: The Life of Vergil (Loeb translation, 1913)",
+      "publisher": "Internet History Sourcebooks, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+      "accessed": "2026-12-29",
+      "supports": "Turn, The book-boxes: Varius asked, and refusing"
+    },
+    {
+      "title": "Suetonius: The Life of Vergil (Loeb translation, 1913)",
+      "publisher": "Internet History Sourcebooks, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+      "accessed": "2026-12-29",
+      "supports": "The book-boxes: the refusal"
+    },
+    {
+      "title": "Suetonius: The Life of Vergil (Loeb translation, 1913)",
+      "publisher": "Internet History Sourcebooks, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+      "accessed": "2026-12-29",
+      "supports": "The book-boxes: calling for the boxes"
+    },
+    {
+      "title": "Suetonius: The Life of Vergil (Loeb translation, 1913)",
+      "publisher": "Internet History Sourcebooks, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+      "accessed": "2026-12-29",
+      "supports": "The book-boxes: the two friends, Varius and Tucca, and what he asked of them, in the Life"
+    },
+    {
+      "title": "Pliny the Elder, The Natural History, 7.31, translated by John Bostock and H. T. Riley",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D7%3Achapter%3D31",
+      "accessed": "2026-12-29",
+      "supports": "Half a line: Pliny on Augustus"
+    },
+    {
+      "title": "Pliny the Elder, The Natural History, 7.31, translated by John Bostock and H. T. Riley",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D7%3Achapter%3D31",
+      "accessed": "2026-12-29",
+      "supports": "Half a line: Pliny on the will"
+    },
+    {
+      "title": "Pliny the Elder (2)",
+      "publisher": "Livius.org",
+      "url": "https://livius.org/articles/person/pliny-the-elder/pliny-the-elder-2",
+      "accessed": "2026-12-29",
+      "supports": "Half a line: when Pliny wrote (the Natural History came out in 77)"
+    },
+    {
+      "title": "Virgil",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/virgil",
+      "accessed": "2026-12-29",
+      "supports": "The book-boxes, Half a line: the ancient accounts disagree"
+    },
+    {
+      "title": "Suetonius: The Life of Vergil (Loeb translation, 1913)",
+      "publisher": "Internet History Sourcebooks, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+      "accessed": "2026-12-29",
+      "supports": "Half a line: Varius publishes"
+    },
+    {
+      "title": "Suetonius: The Life of Vergil (Loeb translation, 1913)",
+      "publisher": "Internet History Sourcebooks, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+      "accessed": "2026-12-29",
+      "supports": "Half a line: others tried to finish them"
+    },
+    {
+      "title": "Suetonius: The Life of Vergil (Loeb translation, 1913)",
+      "publisher": "Internet History Sourcebooks, Fordham University",
+      "url": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+      "accessed": "2026-12-29",
+      "supports": "Half a line: the one exception"
+    },
+    {
+      "title": "The Aeneid, Book III, translated by John Dryden",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Virgil/aeneid.3.iii.html",
+      "accessed": "2026-12-29",
+      "supports": "Andromache: at Hector’s altars"
+    },
+    {
+      "title": "The Aeneid, Book III, translated by John Dryden",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Virgil/aeneid.3.iii.html",
+      "accessed": "2026-12-29",
+      "supports": "Andromache: slavery"
+    },
+    {
+      "title": "The Aeneid, Book III, translated by John Dryden",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Virgil/aeneid.3.iii.html",
+      "accessed": "2026-12-29",
+      "supports": "Andromache: her question about the boy, and Dryden’s joined-up version"
+    },
+    {
+      "title": "Aelius Donatus, Life of Virgil, translated by David Wilson-Okamura",
+      "publisher": "virgil.org (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2015/http://www.virgil.org/vitae/",
+      "accessed": "2026-12-29",
+      "supports": "Andromache: the half-line in English"
+    },
+    {
+      "title": "The Aeneid, Book III, translated by John Dryden",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Virgil/aeneid.3.iii.html",
+      "accessed": "2026-12-29",
+      "supports": "Andromache: the next question"
+    },
+    {
+      "title": "The Aeneid, Book II, translated by John Dryden",
+      "publisher": "The Internet Classics Archive, MIT",
+      "url": "https://classics.mit.edu/Virgil/aeneid.2.ii.html",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Creusa lost in the escape"
+    },
+    {
+      "title": "Andromaca esule a Butroto (in Italian)",
+      "publisher": "ClassicoContemporaneo 12 (2026)",
+      "url": "https://classicocontemporaneo.eu/PDF/1454.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Andromache: a modern scholar agrees it is the only one"
+    },
+    {
+      "title": "Andromaca esule a Butroto (in Italian)",
+      "publisher": "ClassicoContemporaneo 12 (2026)",
+      "url": "https://classicocontemporaneo.eu/PDF/1454.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Sparrow’s suggestion (1977, p. 43), as reported in Italian in a footnote to this article; Sparrow’s own book was not seen"
+    },
+    {
+      "title": "Andromaca esule a Butroto (in Italian)",
+      "publisher": "ClassicoContemporaneo 12 (2026)",
+      "url": "https://classicocontemporaneo.eu/PDF/1454.pdf",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: the caution (in Italian): the poem’s editing history"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000873.jpg",
+    "render": "original",
+    "description": "Aeneas, in a helmet, carries his old father Anchises out of burning Troy. His small son Ascanius clings to his side with a hand to his ear; his wife Creusa follows behind. An engraving of 1595.",
+    "creator": "Agostino Carracci, after Federico Barocci",
+    "source_page": "https://www.clevelandart.org/art/1963.456",
+    "file_url": "https://openaccess-cdn.clevelandart.org/1963.456/1963.456_print.jpg",
+    "license": "CC0 (Cleveland Museum of Art Open Access)",
+    "credit": "Agostino Carracci after Federico Barocci, Aeneas and His Family Fleeing Troy, 1595. The Cleveland Museum of Art, 1963.456, gift of Mr. and Mrs. H. Austin Hauxhurst",
+    "accessed": "2026-12-29",
+    "modifications": "Downscaled to 2000 px with sips; no crop.",
+    "restrictions": null,
+    "sha256": "01cfedc3e1161e0fc0046ff429d133f28ccfa2d24b03da05fa9ca5e1137816c3",
+    "width": 2000,
+    "height": 1534,
+    "bytes": 1172530
+  },
+  "drawing": {
+    "file": "MD000873-drawing.svg",
+    "description": "An open scroll with eight lines of writing. The fifth has only four words, then blank space. Label: THE LINE STOPS THERE. A schematic scroll, not a real manuscript."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 98h180"/>
+    <circle cx="34" cy="86" r="12"/><circle cx="34" cy="86" r="2.5"/><circle cx="92" cy="86" r="12"/><circle cx="92" cy="86" r="2.5"/>
+    <path d="M22 72h82v5H22z"/><path d="M78 72V60h18v12M58 72L50 52M44 54l12-4"/>
+    <path d="M104 74L158 74"/>
+    <circle cx="164" cy="80" r="8"/><circle cx="164" cy="80" r="2"/><path d="M154 98l10-18 10 18"/>
+    <path d="M112 98v-6h7v6M119 98v-6h7v6M115.500 92v-6h7v6M134 98l4-7 4 7z" stroke-width="1.2"/>
+  </g>
+  <text x="100" y="122" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ROPE AND WINDLASS</text>
+</svg>

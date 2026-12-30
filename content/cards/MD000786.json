@@ -1,0 +1,310 @@
+{
+  "id": "MD000786",
+  "subject": {
+    "title": "Heinrich Hertz – Radio Waves",
+    "canon_ref": "canon.txt:201"
+  },
+  "kind": "discovery",
+  "category": "Science",
+  "date": {
+    "display": "1888",
+    "kind": "discovered",
+    "start": 1888,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "“If you could construct a mirror as large as a continent…”",
+  "turn": "He had found radio waves. Why did he think a voice wouldn’t fit?",
+  "body": "In 1888 Heinrich Hertz showed that invisible electric waves travel and reflect as light does. We call them radio. The next year, answering a Herr Huber, he ruled out the vibrations of a telephone. They were far too slow: their waves would be 300 kilometers long.",
+  "story": [
+    {
+      "label": "The big mirror",
+      "text": "Karlsruhe, March 1888. If his waves are like light, a curved mirror should gather them into a beam. Hertz builds one four meters high. It makes the effect weaker.\n\nHis waves, he concludes, are too long for the mirror. Then chance puts him on the track of much shorter ones, less than a tenth the length. He makes a smaller mirror, and tries again."
+    },
+    {
+      "label": "The ray",
+      "text": "This time it works “remarkably well.” Sparks jump before one sheet of curved zinc; across the room, behind a second, tiny sparks answer.\n\nAn assistant walks between them, and the far sparks go out. But the ray passes straight through a wooden door. It is “not without astonishment,” Hertz writes, that one sees sparks appear inside a closed room.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000786-b2.jpg",
+        "description": "Hertz’s own figures of his sending apparatus: the two metal spheres where the spark jumps, and the tall curved zinc mirror with its coil on a table behind, seen from the side and from above. The scale is in centimeters.",
+        "creator": "Heinrich Hertz",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hertz_spark_gap_transmitter_and_parabolic_antenna.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hertz_spark_gap_transmitter_and_parabolic_antenna.png",
+        "license": "Public domain",
+        "credit": "Heinrich Hertz, Electric Waves (1893), figs. 35 and 36; public domain, via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Converted from PNG to JPEG with sips; no crop or resizing by us (the Commons file combines two figures).",
+        "restrictions": null,
+        "sha256": "22651dc77480c575dd38783186161ced4d0289701a8f45a1a2c05d2a405eef0a",
+        "width": 816,
+        "height": 926,
+        "bytes": 127321
+      }
+    },
+    {
+      "label": "The letter",
+      "text": "December 3, 1889. Hertz, now in Bonn, answers Huber. At a thousand vibrations a second, the wave is 300 kilometers long, and the mirror must match. Make one as large as a continent, and “you might succeed.”\n\nA 1927 translation made his “telephone” a “telegraph,” proof, it was said, that he foresaw no wireless messages. A 1939 editorial caught the slip, though it too doubted he had."
+    },
+    {
+      "label": "The fast wave",
+      "text": "Hertz’s sum was right. What was missing was a go-between: a fast wave to carry the slow one.\n\nIn 1899 Reginald Fessenden heard his spark apparatus wailing in a receiver. Make the sparks much faster than a voice, he thought, and they could carry one. On December 23, 1900, in Maryland, he asked an assistant 1.5 kilometers away: “Is it snowing where you are, Mr. Thiessen?” Thiessen telegraphed: yes.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000786-b4.svg",
+        "description": "Three waves, one above another, schematic: a slow, wide one; a fast, tight one; and below an arrow, the fast one swelling and shrinking in the shape of the slow one. Label: THE FAST CARRIES THE SLOW."
+      }
+    }
+  ],
+  "meaning": "Hertz is often quoted calling his waves “of no use whatsoever.” Wikiquote traces the line only to a book of 2000. The letter shows something else: a careful man giving the right answer to what, it seems, he was asked.",
+  "closing": "What question might be hiding behind the last one you were asked?",
+  "related": [
+    {
+      "id": "MD000696",
+      "why": "The equations that said such waves should exist, and a jar that gave their speed."
+    },
+    {
+      "id": "MD000655",
+      "why": "Marconi, three dots, and how the waves got around the Earth."
+    },
+    {
+      "id": "MD000583",
+      "why": "The telephone Hertz ruled out, and the ear that inspired it."
+    }
+  ],
+  "constellations": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Hertz tells how he found the waves: the introduction to Electric Waves",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt"
+    },
+    {
+      "kind": "read",
+      "title": "Reginald Fessenden, who sent the voice",
+      "url": "https://ewh.ieee.org/reg/7/millennium/radio/radio_unsung.html"
+    },
+    {
+      "kind": "read",
+      "title": "Hertz’s letter to Huber, with a facsimile (PDF, p. 76)",
+      "url": "https://www.worldradiohistory.com/Archive-Company-Publications/Archive-ITT/20s/ITT-Vol-06-1927-02.pdf"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "Body: waves that behave like light (paper of December 13, 1888)"
+    },
+    {
+      "title": "Editorial (The Wireless Engineer, February 1939, PDF)",
+      "publisher": "Iliffe, via World Radio History",
+      "url": "https://worldradiohistory.com/UK/Experimental-Wireless/30s/Wireless-Engineer-1939-02.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body, The letter, Meaning: the exchange was about telephone currents, not telegraph signals, as the editorial infers from the reply"
+    },
+    {
+      "title": "Pioneers of Electrical Communication: Heinrich Rudolf Hertz, by Rollo Appleyard (Electrical Communication, October 1927, PDF)",
+      "publisher": "International Standard Electric Corporation, via World Radio History",
+      "url": "https://www.worldradiohistory.com/Archive-Company-Publications/Archive-ITT/20s/ITT-Vol-06-1927-02.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Body, The letter: far too slow; a thousand a second; 300 kilometres; the mirror must match"
+    },
+    {
+      "title": "Pioneers of Electrical Communication: Heinrich Rudolf Hertz, by Rollo Appleyard (Electrical Communication, October 1927, PDF)",
+      "publisher": "International Standard Electric Corporation, via World Radio History",
+      "url": "https://www.worldradiohistory.com/Archive-Company-Publications/Archive-ITT/20s/ITT-Vol-06-1927-02.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Headline, The letter: the mirror"
+    },
+    {
+      "title": "Pioneers of Electrical Communication: Heinrich Rudolf Hertz, by Rollo Appleyard (Electrical Communication, October 1927, PDF)",
+      "publisher": "International Standard Electric Corporation, via World Radio History",
+      "url": "https://www.worldradiohistory.com/Archive-Company-Publications/Archive-ITT/20s/ITT-Vol-06-1927-02.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The letter: from Bonn, December 3, 1889"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The big mirror: Karlsruhe"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The big mirror: March 1888"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The big mirror: four metres high, and weaker"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The big mirror: the waves were too long for it"
+    },
+    {
+      "title": "AM Radio (HyperPhysics)",
+      "publisher": "Georgia State University",
+      "url": "https://hyperphysics.gsu.edu/hbase/Electronic/amtran.html",
+      "accessed": "2026-12-28",
+      "supports": "The fast wave: a voice signal is a low frequency"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The big mirror: chance and the short waves"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The big mirror: less than a tenth the length"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The big mirror, The ray: the smaller mirror"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The ray: curved zinc; the second mirror"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The ray: across the room"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The ray: the assistant"
+    },
+    {
+      "title": "Electric Waves, by Heinrich Hertz, translated by D. E. Jones (1893)",
+      "publisher": "Internet Archive (Wellcome Library)",
+      "url": "https://archive.org/stream/b2172457x/b2172457x_djvu.txt",
+      "accessed": "2026-12-28",
+      "supports": "The ray: the door and the closed room"
+    },
+    {
+      "title": "Editorial (The Wireless Engineer, February 1939, PDF)",
+      "publisher": "Iliffe, via World Radio History",
+      "url": "https://worldradiohistory.com/UK/Experimental-Wireless/30s/Wireless-Engineer-1939-02.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The letter: telephone became telegraph"
+    },
+    {
+      "title": "Editorial (The Wireless Engineer, February 1939, PDF)",
+      "publisher": "Iliffe, via World Radio History",
+      "url": "https://worldradiohistory.com/UK/Experimental-Wireless/30s/Wireless-Engineer-1939-02.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The letter: the editorial too doubted that he foresaw its uses"
+    },
+    {
+      "title": "Editorial (The Wireless Engineer, February 1939, PDF)",
+      "publisher": "Iliffe, via World Radio History",
+      "url": "https://worldradiohistory.com/UK/Experimental-Wireless/30s/Wireless-Engineer-1939-02.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The letter: what Hertz’s German says"
+    },
+    {
+      "title": "Pioneers of Electrical Communication: Heinrich Rudolf Hertz, by Rollo Appleyard (Electrical Communication, October 1927, PDF)",
+      "publisher": "International Standard Electric Corporation, via World Radio History",
+      "url": "https://www.worldradiohistory.com/Archive-Company-Publications/Archive-ITT/20s/ITT-Vol-06-1927-02.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The letter: offered as proof that he foresaw no wireless"
+    },
+    {
+      "title": "Fessenden and Marconi: Their Differing Technologies and Transatlantic Experiments, by John S. Belrose",
+      "publisher": "IEEE Canada",
+      "url": "https://ewh.ieee.org/reg/7/millennium/radio/radio_differences.html",
+      "accessed": "2026-12-28",
+      "supports": "The fast wave: the wailing sound, 1899"
+    },
+    {
+      "title": "Fessenden and Marconi: Their Differing Technologies and Transatlantic Experiments, by John S. Belrose",
+      "publisher": "IEEE Canada",
+      "url": "https://ewh.ieee.org/reg/7/millennium/radio/radio_differences.html",
+      "accessed": "2026-12-28",
+      "supports": "The fast wave: sparks faster than the voice; Cobb Island, December 23, 1900"
+    },
+    {
+      "title": "An Unsung Hero: Reginald Fessenden, the Canadian Inventor of Radio Telephony",
+      "publisher": "IEEE Canada",
+      "url": "https://ewh.ieee.org/reg/7/millennium/radio/radio_unsung.html",
+      "accessed": "2026-12-28",
+      "supports": "The fast wave: what he said, and the answer"
+    },
+    {
+      "title": "AM Radio (HyperPhysics)",
+      "publisher": "Georgia State University",
+      "url": "https://hyperphysics.gsu.edu/hbase/Electronic/amtran.html",
+      "accessed": "2026-12-28",
+      "supports": "The fast wave: a slow signal on a fast carrier"
+    },
+    {
+      "title": "Heinrich Hertz",
+      "publisher": "Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Heinrich_Hertz",
+      "accessed": "2026-12-28",
+      "supports": "Meaning: the popular quotation and the only source given"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000786.jpg",
+    "render": "original",
+    "description": "Portrait photograph of Heinrich Hertz, about 1890, around the time of his letter to Huber: a bearded man in a buttoned jacket and high white collar, turned a little to one side, in an oval frame.",
+    "creator": "Adolf Plesser, Bonn (as printed under the portrait); credited in 1894 and 1895 to Robert Krewaldt, Bonn",
+    "source_page": "https://commons.wikimedia.org/wiki/File:HEINRICH_HERTZ.JPG",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/HEINRICH_HERTZ.JPG",
+    "license": "Public domain",
+    "credit": "Heinrich Hertz, c. 1890. Photograph marked Adolf Plesser, Bonn; credited in 1895 to Robert Krewaldt, Bonn. Public domain, via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 3952 × 5168 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": null,
+    "sha256": "30f214a0f159d681d52e14acef23df62380945629dcb39c6a716814cd3d240fa",
+    "width": 1529,
+    "height": 2000,
+    "bytes": 551108
+  },
+  "drawing": {
+    "file": "MD000786-drawing.svg",
+    "description": "A tiny figure with a telephone stands on the curve of the Earth. A long, slow wave leaves them and meets an enormous curved mirror that towers over everything. Not to scale. Label: 300 KILOMETERS."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

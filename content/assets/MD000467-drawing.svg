@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 116C52 102 72 72 86 42h28c14 30 34 60 68 74"/>
+    <ellipse cx="100" cy="41" rx="19" ry="5" stroke-width="1" stroke-dasharray="1.5 2.5"/>
+    <path d="M84 114l8-8-6-8 9-7-7-8 9-7-6-8 8-7-5-7 6-7 2-6" stroke-width="1" stroke-dasharray="1.5 3"/>
+    <path d="M12 116h176" stroke-width="1"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="83" cy="40" r="1.3"/><circle cx="112" cy="45.5" r="1.3"/><circle cx="117" cy="38.5" r="1.3"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">AROUND THE BOWL</text>
+</svg>

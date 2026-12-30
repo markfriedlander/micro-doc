@@ -1,0 +1,249 @@
+{
+  "id": "MD000222",
+  "subject": {
+    "title": "Cuban Missile Crisis (1962)",
+    "canon_ref": "canon.txt:1038"
+  },
+  "kind": "moment",
+  "category": "History",
+  "date": {
+    "display": "1962",
+    "kind": "event",
+    "start": 1962,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The private part of the deal",
+  "turn": "How was that part kept out of the record?",
+  "body": "During the Cuban Missile Crisis, the Soviet Union agreed to remove its missiles from Cuba. The night before, in a private meeting, Robert Kennedy had told Soviet ambassador Anatoly Dobrynin that U.S. Jupiter missiles would soon leave Turkey too. That part, he said, could not be made public.",
+  "story": [
+    {
+      "label": "The crossed-out line",
+      "text": "October 30, 1962, three days after the meeting. Robert Kennedy writes it up for Secretary of State Dean Rusk. On trading the missiles in Turkey, his memo is firm: “no deal of this kind could be made.”\n\nOne more typed sentence follows. It says he mentioned “four or five months,” and was sure these matters could be resolved.\n\nThat sentence is crossed out."
+    },
+    {
+      "label": "The letter",
+      "text": "The same day, he hands Dobrynin back a letter. In it Khrushchev has put the understanding about Turkey in writing.\n\nBy Dobrynin’s account, cabled to Moscow, Kennedy confirms the promise but won’t have it on paper. Such a letter might surface one day and do “irreparable harm to my political career.”\n\nDobrynin takes it back. The Jupiters leave Turkey the next April."
+    },
+    {
+      "label": "The editor",
+      "text": "Kennedy was assassinated in 1968. His memoir, *Thirteen Days*, came out the next year. It has him refuse Dobrynin a quid pro quo, though the missiles in Turkey will soon be gone.\n\nMoscow, January 1989. At a conference with Dobrynin, John Kennedy’s speechwriter Theodore Sorensen has “a confession to make.” He edited the book. The diary was “very explicit that this was part of the deal.” He cut that."
+    }
+  ],
+  "meaning": "McGeorge Bundy, Kennedy’s national security adviser, later recalled two worries: the cost of a public bargain struck under pressure, and that to some even a private promise might seem to betray an ally. So the public terms said nothing about Turkey.",
+  "closing": "Why might a promise be easier to keep when no one may mention it?",
+  "related": [
+    {
+      "id": "MD000017",
+      "why": "Sorensen confessed in Moscow in January 1989. That November, the Berlin Wall opened."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "cold-war",
+      "name": "The Cold War"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "The editor: Sorensen’s confession"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "The editor: the diary was explicit, and he took it out"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "The editor: he took it out"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "The editor: the Moscow conference of January 1989, with Dobrynin; Sorensen was John Kennedy’s speechwriter"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "The editor: Sorensen, speechwriter, admitted it after prodding from Dobrynin"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "The editor: Thirteen Days published in 1969, a year after the assassination"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "The editor: the book’s version, no quid pro quo"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "The editor: the book does say the missiles would soon be gone"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Bundy’s reason for the secrecy"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: it might appear to betray an ally"
+    },
+    {
+      "title": "Anatomy of a Controversy: Anatoly F. Dobrynin’s Meeting With Robert F. Kennedy, Saturday, 27 October 1962 (Jim Hershberg)",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+      "accessed": "2026-12-29",
+      "supports": "Meaning: Bundy was national security adviser; officials denied an explicit promise"
+    },
+    {
+      "title": "The Cuban Missile Crisis, October 1962",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      "accessed": "2026-12-29",
+      "supports": "Body: the private meeting; the Jupiters would leave Turkey soon. Meaning: not part of the public settlement"
+    },
+    {
+      "title": "The Cuban Missile Crisis, October 1962",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      "accessed": "2026-12-29",
+      "supports": "Body: the next morning Khrushchev announced the missiles would leave Cuba"
+    },
+    {
+      "title": "The Cuban Missile Crisis, October 1962",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      "accessed": "2026-12-29",
+      "supports": "The letter: the Jupiters left Turkey in April 1963"
+    },
+    {
+      "title": "Memorandum From Attorney General Kennedy to Secretary of State Rusk, October 30, 1962 (FRUS 1961–1963, vol. XI, doc. 96)",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96",
+      "accessed": "2026-12-29",
+      "supports": "The crossed-out line: “no deal of this kind could be made”"
+    },
+    {
+      "title": "Memorandum From Attorney General Kennedy to Secretary of State Rusk, October 30, 1962 (FRUS 1961–1963, vol. XI, doc. 96)",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96",
+      "accessed": "2026-12-29",
+      "supports": "The crossed-out line: the typed sentence, crossed out"
+    },
+    {
+      "title": "Letter From Chairman Khrushchev to President Kennedy, October 28, 1962 (FRUS 1961–1963, vol. VI, doc. 70)",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d70",
+      "accessed": "2026-12-29",
+      "supports": "The letter: Kennedy had Dobrynin take it back on October 30"
+    },
+    {
+      "title": "Letter From Chairman Khrushchev to President Kennedy, October 28, 1962 (FRUS 1961–1963, vol. VI, doc. 70)",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d70",
+      "accessed": "2026-12-29",
+      "supports": "The letter: Khrushchev wrote the Turkish understanding down"
+    },
+    {
+      "title": "Russian Documents on the Cuban Missile Crisis (Dobrynin’s telegram of 30 October 1962)",
+      "publisher": "Cold War International History Project, via North Carolina State University",
+      "url": "https://faculty.chass.ncsu.edu/slatta/hi216/sovietscuba.htm",
+      "accessed": "2026-12-29",
+      "supports": "The letter: Kennedy confirmed the understanding"
+    },
+    {
+      "title": "Russian Documents on the Cuban Missile Crisis (Dobrynin’s telegram of 30 October 1962)",
+      "publisher": "Cold War International History Project, via North Carolina State University",
+      "url": "https://faculty.chass.ncsu.edu/slatta/hi216/sovietscuba.htm",
+      "accessed": "2026-12-29",
+      "supports": "The letter: it might surface and harm his career"
+    },
+    {
+      "title": "Russian Documents on the Cuban Missile Crisis (Dobrynin’s telegram of 30 October 1962)",
+      "publisher": "Cold War International History Project, via North Carolina State University",
+      "url": "https://faculty.chass.ncsu.edu/slatta/hi216/sovietscuba.htm",
+      "accessed": "2026-12-29",
+      "supports": "The letter: such letters might surface"
+    },
+    {
+      "title": "Russian Documents on the Cuban Missile Crisis (Dobrynin’s telegram of 30 October 1962)",
+      "publisher": "Cold War International History Project, via North Carolina State University",
+      "url": "https://faculty.chass.ncsu.edu/slatta/hi216/sovietscuba.htm",
+      "accessed": "2026-12-29",
+      "supports": "The letter: Dobrynin took it back"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Khrushchev’s letter, the one handed back (FRUS)",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v06/d70"
+    },
+    {
+      "kind": "read",
+      "title": "Robert Kennedy’s memo and its crossed-out line (FRUS)",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000222.jpg",
+    "render": "original",
+    "description": "Adlai Stevenson presents aerial photographs of Soviet missile sites in Cuba to the UN Security Council in October 1962.",
+    "creator": "U.S. Government (photographer unknown)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Adlai_Stevenson_shows_missiles_to_UN_Security_Council_with_David_Parker_standing.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Adlai_Stevenson_shows_missiles_to_UN_Security_Council_with_David_Parker_standing.jpg",
+    "license": "Public domain (U.S. government work, Wikimedia Commons)",
+    "credit": "U.S. Government / Wikimedia Commons",
+    "accessed": "2026-11-30",
+    "modifications": "Downscaled to a 2000 px long edge with sips. No crop or retouching.",
+    "restrictions": null,
+    "sha256": "f2b6375020c447e294966c2cfde500c19febac64a8b9c1acfc07a9a62df1c11c",
+    "bytes": 932372,
+    "width": 2000,
+    "height": 1375
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000222-drawing.svg",
+    "description": "A single closed envelope standing for the private exchange."
+  },
+  "revision": 4
+}

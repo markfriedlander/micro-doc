@@ -1,0 +1,192 @@
+{
+  "id": "MD000021",
+  "subject": {
+    "title": "Silent Spring",
+    "canon_ref": "canon.txt:1268 Rachel Carson’s Silent Spring (1962)"
+  },
+  "kind": "work",
+  "category": "Nature",
+  "date": {
+    "display": "1962",
+    "kind": "published",
+    "start": 1962,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "The sound of an absence",
+  "turn": "Where did Rachel Carson find a spring going quiet?",
+  "body": "In *Silent Spring*, Rachel Carson made the indiscriminate use of pesticides tangible through the prospect of spring without birdsong. The 1962 book shifted public opinion and helped inspire the modern environmental movement. Behind its quiet image were real birds, collected on a college campus.",
+  "story": [
+    {
+      "label": "The elms",
+      "text": "Michigan State had over 2,000 elms and a disease to fight. In 1954 it began spraying DDT. The next spring, robins were trembling and dying.\n\nThe suspected path: leaves fell, earthworms ate them, robins ate the worms. Before the spraying, by estimate, a 184-acre stretch of campus had at least one robin pair per acre. In late June 1957, counts there found 15 adults and one young bird.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000021-b1.svg",
+        "description": "An elm drops a leaf; the leaf lies on the ground above an earthworm; a robin tugs at the worm. A dotted line follows the leaf down. Labelled LEAF, WORM, ROBIN."
+      }
+    }
+  ],
+  "meaning": "George Wallace, who studied the dying robins, teased Carson about her title. After seven years of spraying, he wrote, his campus was “hardly silent”: it had plenty of noisy grackles and starlings. Perhaps a silence comes like that, one song at a time.",
+  "closing": "What would you notice first if the birds fell quiet?",
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "The Robins of MSU",
+      "publisher": "Spartan Magazine, Michigan State University",
+      "url": "https://spartan.msu.edu/spartan-story-hub/news/2012/01/feature-the-robins-of-msu",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the robins of Michigan State are the book’s most prominent case"
+    },
+    {
+      "title": "The Robins of MSU",
+      "publisher": "Spartan Magazine, Michigan State University",
+      "url": "https://spartan.msu.edu/spartan-story-hub/news/2012/01/feature-the-robins-of-msu",
+      "accessed": "2026-12-27",
+      "supports": "Cover, Meaning: Wallace and students collected the birds"
+    },
+    {
+      "title": "The Robins of MSU",
+      "publisher": "Spartan Magazine, Michigan State University",
+      "url": "https://spartan.msu.edu/spartan-story-hub/news/2012/01/feature-the-robins-of-msu",
+      "accessed": "2026-12-27",
+      "supports": "The elms: 2,000 elms"
+    },
+    {
+      "title": "The Robins of MSU",
+      "publisher": "Spartan Magazine, Michigan State University",
+      "url": "https://spartan.msu.edu/spartan-story-hub/news/2012/01/feature-the-robins-of-msu",
+      "accessed": "2026-12-27",
+      "supports": "The elms: DDT was used against the disease’s beetles"
+    },
+    {
+      "title": "The Robins of MSU",
+      "publisher": "Spartan Magazine, Michigan State University",
+      "url": "https://spartan.msu.edu/spartan-story-hub/news/2012/01/feature-the-robins-of-msu",
+      "accessed": "2026-12-27",
+      "supports": "The elms: leaf, soil, worm, robin"
+    },
+    {
+      "title": "The Robins of MSU",
+      "publisher": "Spartan Magazine, Michigan State University",
+      "url": "https://spartan.msu.edu/spartan-story-hub/news/2012/01/feature-the-robins-of-msu",
+      "accessed": "2026-12-27",
+      "supports": "Meaning: ‘hardly silent’ after seven years of spraying"
+    },
+    {
+      "title": "A Survey of Robin Populations in Relation to Dutch Elm Disease Control (G. C. Kettunen, thesis, 1961)",
+      "publisher": "Michigan State University Libraries",
+      "url": "https://d.lib.msu.edu/etd/10621/FULL_TEXT/view",
+      "accessed": "2026-12-27",
+      "supports": "The elms: spraying began in 1954"
+    },
+    {
+      "title": "A Survey of Robin Populations in Relation to Dutch Elm Disease Control (G. C. Kettunen, thesis, 1961)",
+      "publisher": "Michigan State University Libraries",
+      "url": "https://d.lib.msu.edu/etd/10621/FULL_TEXT/view",
+      "accessed": "2026-12-27",
+      "supports": "The elms: the next spring, dying robins"
+    },
+    {
+      "title": "A Survey of Robin Populations in Relation to Dutch Elm Disease Control (G. C. Kettunen, thesis, 1961)",
+      "publisher": "Michigan State University Libraries",
+      "url": "https://d.lib.msu.edu/etd/10621/FULL_TEXT/view",
+      "accessed": "2026-12-27",
+      "supports": "The elms: tremors"
+    },
+    {
+      "title": "A Survey of Robin Populations in Relation to Dutch Elm Disease Control (G. C. Kettunen, thesis, 1961)",
+      "publisher": "Michigan State University Libraries",
+      "url": "https://d.lib.msu.edu/etd/10621/FULL_TEXT/view",
+      "accessed": "2026-12-27",
+      "supports": "The elms: worms suspected"
+    },
+    {
+      "title": "A Survey of Robin Populations in Relation to Dutch Elm Disease Control (G. C. Kettunen, thesis, 1961)",
+      "publisher": "Michigan State University Libraries",
+      "url": "https://d.lib.msu.edu/etd/10621/FULL_TEXT/view",
+      "accessed": "2026-12-27",
+      "supports": "The elms: worms fed on contaminated leaves"
+    },
+    {
+      "title": "A Survey of Robin Populations in Relation to Dutch Elm Disease Control (G. C. Kettunen, thesis, 1961)",
+      "publisher": "Michigan State University Libraries",
+      "url": "https://d.lib.msu.edu/etd/10621/FULL_TEXT/view",
+      "accessed": "2026-12-27",
+      "supports": "The elms: the late June 1957 counts in the study area"
+    },
+    {
+      "title": "Field and Laboratory Studies on the Effects of DDT on Birds (R. F. Bernard, thesis, 1962)",
+      "publisher": "Michigan State University Libraries",
+      "url": "https://d.lib.msu.edu/etd/29439/FULL_TEXT/download",
+      "accessed": "2026-12-27",
+      "supports": "The elms: an estimated pair per acre in 1954, over a 184-acre study area"
+    },
+    {
+      "title": "The Birth of EPA",
+      "publisher": "United States Environmental Protection Agency",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/birth-epa.html",
+      "accessed": "2026-12-27",
+      "supports": "Cover: indiscriminate pesticides; public opinion"
+    },
+    {
+      "title": "The Birth of EPA",
+      "publisher": "United States Environmental Protection Agency",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/birth-epa.html",
+      "accessed": "2026-12-27",
+      "supports": "Cover: spring without birdsong"
+    },
+    {
+      "title": "Silent Spring",
+      "publisher": "RachelCarson.org",
+      "url": "https://www.rachelcarson.org/silent-spring",
+      "accessed": "2026-12-27",
+      "supports": "Cover: the environmental movement"
+    },
+    {
+      "title": "Silent Spring",
+      "publisher": "RachelCarson.org",
+      "url": "https://www.rachelcarson.org/silent-spring",
+      "accessed": "2026-12-27",
+      "supports": "Cover, date: published 1962"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://online-exhibitions.library.columbia.edu/exhibits/show/global-revolutions/item/11704",
+    "description": "Front cover of the 1962 edition of Silent Spring, shelf mark B812C2391 W 1962",
+    "creator": "Rachel Carson (author); cover artist uncredited by the repository",
+    "credit": "Rachel Carson (author); cover artist uncredited by the repository — Front cover of the 1962 edition of Silent Spring, shelf mark B812C2391 W 1962",
+    "accessed": "2026-11-30"
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000021-drawing.svg",
+    "description": "A spring branch with only a dashed outline where a bird should be, and above it a musical staff holding nothing but rests."
+  },
+  "revision": 5,
+  "constellations": [
+    {
+      "id": "environmental-movement",
+      "name": "The Environmental Movement",
+      "hub": true
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "The robins of Michigan State, and Wallace’s letters to Carson (MSU)",
+      "url": "https://spartan.msu.edu/spartan-story-hub/news/2012/01/feature-the-robins-of-msu"
+    }
+  ]
+}

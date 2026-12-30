@@ -1,0 +1,303 @@
+{
+  "id": "MD000772",
+  "subject": {
+    "title": "Video Game Consoles (Atari, Nintendo)",
+    "canon_ref": "canon.txt:1236"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1983–85",
+    "kind": "event",
+    "start": 1983,
+    "end": 1985,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "In 1983 Atari buried its games in the New Mexico desert.",
+  "turn": "Two years later, Nintendo sold a game machine in disguise.",
+  "body": "Atari’s consoles were in millions of homes when the American market crashed in 1983. Stores had been burned, and were wary of video games. So Nintendo called its machine an Entertainment System, made it load like a video recorder, and sent a toy robot along with it.",
+  "story": [
+    {
+      "label": "The dump",
+      "text": "James Heller says his job was to dump 728,000 Atari cartridges cheaply. They went to a landfill in Alamogordo. When kids began scavenging, he says, he had concrete poured on top.\n\nLegend said the hole held millions of copies of one flop, *E.T.* In 2014 a team dug. *E.T.* was there, but so were *Centipede*, *Pac-Man*, *Space Invaders* and more. “They dumped the lot,” the archaeologists wrote."
+    },
+    {
+      "label": "The 23rd floor",
+      "text": "In Japan, Nintendo reported 2.5 million consoles sold in 18 months. In America, its head of sales, Bruce Lowry, showed the new version to a Woolworth’s buyer.\n\nThe bad news, as Lowry tells it: the man wanted to throw him out the window. “The good news is you won’t feel it when you hit the ground from the 23rd floor.” He was laughing, “but he was also serious.”"
+    },
+    {
+      "label": "The disguise",
+      "text": "“We can’t say anything about it being a video game console,” Lowry remembers telling his colleagues. It became the Nintendo Entertainment System. Games slid in at the front, like a tape into a video recorder. Ads called them “game paks.”\n\nNintendo added a small robot, R.O.B., and sold it all as a toy, first in New York in October 1985. By Christmas 1986 it was a must-have.",
+      "picture": {
+        "kind": "image",
+        "file": "MD000772-b3.jpg",
+        "description": "R.O.B., the Robotic Operating Buddy, on display at an exhibition: a pale gray plastic robot with two big lens eyes on a tall ridged neck, and two arms ending in black grippers.",
+        "creator": "Chapuisat",
+        "source_page": "https://commons.wikimedia.org/wiki/File:R.O.B._(8560768398).jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/R.O.B._%288560768398%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Chapuisat (CC BY 2.0), via Wikimedia Commons",
+        "accessed": "2026-12-28",
+        "modifications": "Downscaled from 3000 × 4000 to 1400 px on the long edge with sips; no crop.",
+        "restrictions": "attribution required if redistributed",
+        "sha256": "d2a738a0dfadf4fe389bb244643c736166d72696d3965eb88c6112767fe317df",
+        "width": 1050,
+        "height": 1400,
+        "bytes": 299921
+      }
+    },
+    {
+      "label": "The lock",
+      "text": "Why had Atari failed? As Nintendo saw it, says the historian Frank Cifaldi, other companies had flooded the market with games of uneven quality, and some of Atari’s own weren’t good either.\n\nSo the new machine had a lock-out chip, to stop unofficial games. Consoles, he says, “have been this way ever since.” He thinks such control probably saved the industry, “even if it might have stifled some creative freedoms.”"
+    }
+  ],
+  "closing": "What else came back because someone gave it another name?",
+  "related": [
+    {
+      "id": "MD000757",
+      "why": "The other box that came home in those years, with no screen at first."
+    },
+    {
+      "id": "MD000742",
+      "why": "A chip that began with a calculator, not a game."
+    },
+    {
+      "id": "MD000671",
+      "why": "The television all of this was plugged into, and the boy who drew its camera on a blackboard."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Why We Dug Atari, by the archaeologists (The Atlantic, PDF)",
+      "url": "https://zenodo.org/record/571518/files/Why%20We%20Dug%20Atari%20-%20The%20Atlantic.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "The man who had to sell the NES, in his own words",
+      "url": "https://www.timeextension.com/features/interview-we-cant-say-anything-about-it-being-a-video-game-console-meet-the-sales-genius-who-helped-launch-the-nes"
+    },
+    {
+      "kind": "read",
+      "title": "The NES launch in documents (Video Game History Foundation)",
+      "url": "https://gamehistory.org/nes/"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Why We Dug Atari, by Raiford Guins, Andrew Reinhard and colleagues (The Atlantic, 2014; PDF)",
+      "publisher": "Zenodo",
+      "url": "https://zenodo.org/record/571518/files/Why%20We%20Dug%20Atari%20-%20The%20Atlantic.pdf",
+      "accessed": "2026-12-28",
+      "supports": "Headline, The dump: 1983, and other titles beside E.T."
+    },
+    {
+      "title": "Why We Dug Atari, by Raiford Guins, Andrew Reinhard and colleagues (The Atlantic, 2014; PDF)",
+      "publisher": "Zenodo",
+      "url": "https://zenodo.org/record/571518/files/Why%20We%20Dug%20Atari%20-%20The%20Atlantic.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The dump: they dumped the lot"
+    },
+    {
+      "title": "Why We Dug Atari, by Raiford Guins, Andrew Reinhard and colleagues (The Atlantic, 2014; PDF)",
+      "publisher": "Zenodo",
+      "url": "https://zenodo.org/record/571518/files/Why%20We%20Dug%20Atari%20-%20The%20Atlantic.pdf",
+      "accessed": "2026-12-28",
+      "supports": "The dump: Pac-Man and Space Invaders"
+    },
+    {
+      "title": "Unearthing the Atari Tomb: How E.T. Found a Home at The Henry Ford",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/explore/blog/atari-tomb/",
+      "accessed": "2026-12-28",
+      "supports": "The dump: Centipede"
+    },
+    {
+      "title": "Diggers find Atari’s E.T. games in landfill (AP)",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/diggers-find-ataris-et-games-in-landfill",
+      "accessed": "2026-12-28",
+      "supports": "Headline, The dump: the New Mexico desert"
+    },
+    {
+      "title": "Diggers find Atari’s E.T. games in landfill (AP)",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/diggers-find-ataris-et-games-in-landfill",
+      "accessed": "2026-12-28",
+      "supports": "The dump: Heller and the 728,000 cartridges"
+    },
+    {
+      "title": "Diggers find Atari’s E.T. games in landfill (AP)",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/diggers-find-ataris-et-games-in-landfill",
+      "accessed": "2026-12-28",
+      "supports": "The dump: scavenging and concrete"
+    },
+    {
+      "title": "The Video Game Graveyard, by Andrew Reinhard",
+      "publisher": "Archaeology Magazine",
+      "url": "https://archaeology.org/issues/online/collection/new-mexico-atari-dump-site-excavation/",
+      "accessed": "2026-12-28",
+      "supports": "The dump: the legend of millions"
+    },
+    {
+      "title": "The Video Game Graveyard, by Andrew Reinhard",
+      "publisher": "Archaeology Magazine",
+      "url": "https://archaeology.org/issues/online/collection/new-mexico-atari-dump-site-excavation/",
+      "accessed": "2026-12-28",
+      "supports": "The dump: the 2014 dig at Alamogordo"
+    },
+    {
+      "title": "The Video Game Graveyard, by Andrew Reinhard",
+      "publisher": "Archaeology Magazine",
+      "url": "https://archaeology.org/issues/online/collection/new-mexico-atari-dump-site-excavation/",
+      "accessed": "2026-12-28",
+      "supports": "Body: millions of homes"
+    },
+    {
+      "title": "The Video Game Graveyard, by Andrew Reinhard",
+      "publisher": "Archaeology Magazine",
+      "url": "https://archaeology.org/issues/online/collection/new-mexico-atari-dump-site-excavation/",
+      "accessed": "2026-12-28",
+      "supports": "Body: the 1983 crash; turn: two years later"
+    },
+    {
+      "title": "Diggers find Atari’s E.T. games in landfill (AP)",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/diggers-find-ataris-et-games-in-landfill",
+      "accessed": "2026-12-28",
+      "supports": "Body: an American crash"
+    },
+    {
+      "title": "The NES Launch Collection, by Frank Cifaldi",
+      "publisher": "Video Game History Foundation",
+      "url": "https://gamehistory.org/nes/",
+      "accessed": "2026-12-28",
+      "supports": "Body: stores had been burned"
+    },
+    {
+      "title": "The NES Launch Collection, by Frank Cifaldi",
+      "publisher": "Video Game History Foundation",
+      "url": "https://gamehistory.org/nes/",
+      "accessed": "2026-12-28",
+      "supports": "Body, The disguise: the robot and the toy"
+    },
+    {
+      "title": "The NES Launch Collection, by Frank Cifaldi",
+      "publisher": "Video Game History Foundation",
+      "url": "https://gamehistory.org/nes/",
+      "accessed": "2026-12-28",
+      "supports": "The 23rd floor: 2.5 million in 18 months"
+    },
+    {
+      "title": "The NES celebrates its 40th anniversary this week",
+      "publisher": "GamesBeat",
+      "url": "https://gamesbeat.com/the-nes-celebrates-its-40th-anniversary-this-week-frank-cifaldi-interview/",
+      "accessed": "2026-12-28",
+      "supports": "The 23rd floor: a version of the Japanese console; turn, The disguise: New York, October 1985"
+    },
+    {
+      "title": "The NES celebrates its 40th anniversary this week",
+      "publisher": "GamesBeat",
+      "url": "https://gamesbeat.com/the-nes-celebrates-its-40th-anniversary-this-week-frank-cifaldi-interview/",
+      "accessed": "2026-12-28",
+      "supports": "Turn, The disguise: New York, October 1985"
+    },
+    {
+      "title": "“We Can’t Say Anything About It Being A Video Game Console”: Meet the Sales Genius Who Helped Launch the NES",
+      "publisher": "Time Extension",
+      "url": "https://www.timeextension.com/features/interview-we-cant-say-anything-about-it-being-a-video-game-console-meet-the-sales-genius-who-helped-launch-the-nes",
+      "accessed": "2026-12-28",
+      "supports": "The 23rd floor: the window"
+    },
+    {
+      "title": "“We Can’t Say Anything About It Being A Video Game Console”: Meet the Sales Genius Who Helped Launch the NES",
+      "publisher": "Time Extension",
+      "url": "https://www.timeextension.com/features/interview-we-cant-say-anything-about-it-being-a-video-game-console-meet-the-sales-genius-who-helped-launch-the-nes",
+      "accessed": "2026-12-28",
+      "supports": "The 23rd floor: Lowry’s job"
+    },
+    {
+      "title": "“We Can’t Say Anything About It Being A Video Game Console”: Meet the Sales Genius Who Helped Launch the NES",
+      "publisher": "Time Extension",
+      "url": "https://www.timeextension.com/features/interview-we-cant-say-anything-about-it-being-a-video-game-console-meet-the-sales-genius-who-helped-launch-the-nes",
+      "accessed": "2026-12-28",
+      "supports": "Turn, The disguise: not a video game console"
+    },
+    {
+      "title": "“We Can’t Say Anything About It Being A Video Game Console”: Meet the Sales Genius Who Helped Launch the NES",
+      "publisher": "Time Extension",
+      "url": "https://www.timeextension.com/features/interview-we-cant-say-anything-about-it-being-a-video-game-console-meet-the-sales-genius-who-helped-launch-the-nes",
+      "accessed": "2026-12-28",
+      "supports": "The disguise: Christmas 1986"
+    },
+    {
+      "title": "How Nintendo Made The NES (And Why They Gave It A Gun)",
+      "publisher": "Kotaku",
+      "url": "https://kotaku.com/an-insiders-memories-of-making-the-nintendo-entertainme-1737014878",
+      "accessed": "2026-12-28",
+      "supports": "Body, The disguise: front loading like a video recorder"
+    },
+    {
+      "title": "How Nintendo Conquered Manhattan in 1985",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/62232/how-nintendo-conquered-manhattan-1985",
+      "accessed": "2026-12-28",
+      "supports": "The disguise: game paks"
+    },
+    {
+      "title": "NES at 40: The Console That Saved—and Controlled—Video Games. An Interview with VGHF Founder Frank Cifaldi",
+      "publisher": "Wccftech",
+      "url": "https://wccftech.com/nes-40th-anniversary-interview-with-video-game-history-foundation-founder-frank-cifald-the-console-that-saved-and-controlled-video-games/amp/",
+      "accessed": "2026-12-28",
+      "supports": "The lock: why Atari failed"
+    },
+    {
+      "title": "NES at 40: The Console That Saved—and Controlled—Video Games. An Interview with VGHF Founder Frank Cifaldi",
+      "publisher": "Wccftech",
+      "url": "https://wccftech.com/nes-40th-anniversary-interview-with-video-game-history-foundation-founder-frank-cifald-the-console-that-saved-and-controlled-video-games/amp/",
+      "accessed": "2026-12-28",
+      "supports": "The lock: the chip"
+    },
+    {
+      "title": "NES at 40: The Console That Saved—and Controlled—Video Games. An Interview with VGHF Founder Frank Cifaldi",
+      "publisher": "Wccftech",
+      "url": "https://wccftech.com/nes-40th-anniversary-interview-with-video-game-history-foundation-founder-frank-cifald-the-console-that-saved-and-controlled-video-games/amp/",
+      "accessed": "2026-12-28",
+      "supports": "The lock: ever since; probably saved the industry"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "obtained",
+    "file": "MD000772.jpg",
+    "render": "original",
+    "description": "Atari game boxes lying in dirt and rubble at the Alamogordo landfill in 2014: Centipede, still in a clouded plastic wrapper, and below it a crushed, torn stack of E.T. boxes.",
+    "creator": "Taylor Hatmaker",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14036097792).jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Atari_E.T._Dig-_Alamogordo%2C_New_Mexico_%2814036097792%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Taylor Hatmaker (CC BY 2.0), via Wikimedia Commons",
+    "accessed": "2026-12-28",
+    "modifications": "Downscaled from 4912 × 3264 to 2000 px on the long edge with sips; no crop.",
+    "restrictions": "attribution required if redistributed",
+    "sha256": "55453a27a7d494c6f36333f1e8ffde15d6715501559c2bc87396b2aab1c60d6e",
+    "width": 2000,
+    "height": 1329,
+    "bytes": 793206
+  },
+  "drawing": {
+    "file": "MD000772-drawing.svg",
+    "description": "A plain box with a slot-like vent wears joke glasses, a false nose and a mustache. A game controller trails from it on a cord, giving it away. Label: NOT A GAME."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-6"
+  },
+  "status": "approved"
+}

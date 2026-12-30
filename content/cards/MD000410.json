@@ -1,0 +1,203 @@
+{
+  "id": "MD000410",
+  "format": 2,
+  "subject": {
+    "title": "City Lights (1931)",
+    "canon_ref": "canon.txt:476"
+  },
+  "kind": "work",
+  "category": "Film",
+  "date": {
+    "display": "1931",
+    "kind": "premiered",
+    "start": 1931,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "headline": "A blind flower girl takes a tramp for a rich man.",
+  "turn": "With no spoken words, how do you make an audience believe it?",
+  "body": "*City Lights* (1931) premiered four years into the talkies; Chaplin made it silent, with only a score, mostly his, and a sound effect or two. Its story turns on a misunderstanding told by action alone: a car door slams, and the blind girl takes the Tramp for a rich man.",
+  "story": [
+    {
+      "label": "No voice",
+      "text": "Sound was a bigger threat to Chaplin than to other silent stars, the historian David Robinson writes. The Tramp’s mime was understood in every part of the world. If he spoke English, that audience would shrink, and everyone had already imagined his voice.\n\nSo Chaplin ignored speech. By then, Jeffrey Vance notes, silent film had become a curiosity."
+    },
+    {
+      "label": "The car door",
+      "text": "Then there was the first meeting. Chaplin, Vance writes, couldn’t find a plausible reason for her to think the Tramp was rich. He spent weeks on it. To play blind, Virginia Cherrill was told to “look inwardly and not to see me.”\n\nOn screen, what convinces her is a sound: the chance slam of a car door. By Vance’s account, the scene was filmed hundreds of times."
+    }
+  ],
+  "closing": "Why might a story about a girl who cannot see work best without words?",
+  "related": [
+    {
+      "id": "MD000253",
+      "why": "Five years later, in Modern Times, Chaplin still kept the Tramp from speaking; his only words are a song in gibberish."
+    },
+    {
+      "id": "MD000304",
+      "why": "Hollywood’s comedy about the lurch into sound that Chaplin held out against."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "classic-hollywood",
+      "name": "Classic Hollywood"
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "City Lights, by Jeffrey Vance (Library of Congress, National Film Registry)",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/city_lights.pdf"
+    },
+    {
+      "kind": "read",
+      "title": "Filming City Lights, by David Robinson (Chaplin official site, archived)",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "City Lights, by Jeffrey Vance (National Film Registry essay)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/city_lights.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Body: premiered four years into the era of talking pictures"
+    },
+    {
+      "title": "City Lights, by Jeffrey Vance (National Film Registry essay)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/city_lights.pdf",
+      "accessed": "2026-12-19",
+      "supports": "Headline: the flower girl mistakes him for a rich man"
+    },
+    {
+      "title": "City Lights (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-city-lights",
+      "accessed": "2026-12-19",
+      "supports": "Headline: a blind flower girl mistakes the Tramp for a rich man"
+    },
+    {
+      "title": "City Lights, by Jeffrey Vance (National Film Registry essay)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/city_lights.pdf",
+      "accessed": "2026-12-19",
+      "supports": "No voice: silent film had become a curiosity"
+    },
+    {
+      "title": "City Lights, by Jeffrey Vance (National Film Registry essay)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/city_lights.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The car door: Chaplin could not craft a plausible reason for her to think him rich"
+    },
+    {
+      "title": "City Lights, by Jeffrey Vance (National Film Registry essay)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/city_lights.pdf",
+      "accessed": "2026-12-19",
+      "supports": "The car door: the first meeting filmed hundreds of times"
+    },
+    {
+      "title": "Filming City Lights, by David Robinson (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights",
+      "accessed": "2026-12-19",
+      "supports": "No voice: the Tramp’s mime understood worldwide; English speech would shrink the audience"
+    },
+    {
+      "title": "Filming City Lights, by David Robinson (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights",
+      "accessed": "2026-12-19",
+      "supports": "No voice: everyone had imagined the Tramp’s voice"
+    },
+    {
+      "title": "Filming City Lights, by David Robinson (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights",
+      "accessed": "2026-12-19",
+      "supports": "No voice: sound was a bigger challenge to Chaplin than to other silent stars"
+    },
+    {
+      "title": "Filming City Lights, by David Robinson (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights",
+      "accessed": "2026-12-19",
+      "supports": "Body and No voice: Chaplin ignored speech and made it as a silent film"
+    },
+    {
+      "title": "Filming City Lights, by David Robinson (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights",
+      "accessed": "2026-12-19",
+      "supports": "Body: only a synchronised score and one or two sound effects"
+    },
+    {
+      "title": "Filming City Lights, by David Robinson (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights",
+      "accessed": "2026-12-19",
+      "supports": "The car door: many laborious weeks on the first meeting, told through action alone"
+    },
+    {
+      "title": "Filming City Lights, by David Robinson (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights",
+      "accessed": "2026-12-19",
+      "supports": "Body: through action alone, the girl’s misconception"
+    },
+    {
+      "title": "Filming City Lights, by David Robinson (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/4-Filming-City-Lights",
+      "accessed": "2026-12-19",
+      "supports": "The car door: Chaplin told Virginia Cherrill to look inwardly"
+    },
+    {
+      "title": "City Lights Synopsis (archived copy)",
+      "publisher": "Charlie Chaplin official website (Roy Export), via the Internet Archive",
+      "url": "https://web.archive.org/web/20241209093603/https://www.charliechaplin.com/en/films/5-City-Lights/articles/18-City-Lights-Synopsis",
+      "accessed": "2026-12-19",
+      "supports": "Body and The car door: the chance slamming of a car door makes her believe he is rich"
+    },
+    {
+      "title": "Chaplin as a Composer",
+      "publisher": "Charlie Chaplin official website (Roy Export)",
+      "url": "https://www.charliechaplin.com/en/films/4-The-Circus/articles/205-Chaplin-as-a-Composer",
+      "accessed": "2026-12-27",
+      "supports": "Body: the score was mostly, not wholly, Chaplin’s own"
+    },
+    {
+      "title": "Chaplin as a Composer",
+      "publisher": "Charlie Chaplin official website (Roy Export)",
+      "url": "https://www.charliechaplin.com/en/films/4-The-Circus/articles/205-Chaplin-as-a-Composer",
+      "accessed": "2026-12-27",
+      "supports": "Body: a borrowed tune, the flower girl’s theme"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:City_Lights_promo_still.jpg",
+    "description": "A promotional still from City Lights: Charlie Chaplin as the Tramp stands before Virginia Cherrill as the blind flower girl, seated with her baskets, in the scene of their first meeting.",
+    "credit": "United Artists publicity still, 1931; via Wikimedia Commons"
+  },
+  "drawing": {
+    "file": "MD000410-drawing.svg",
+    "description": "A car with its door flung open, a few sound lines, and a figure seated on a bench beside a basket of flowers, listening: the slam that makes her think him rich."
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "revision": 2
+}

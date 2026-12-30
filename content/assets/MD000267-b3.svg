@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 114V40Q46 26 60 26H66Q78 26 78 40V58H138Q154 58 154 72V114Z" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M56 114H146Q150 114 150 110V68Q150 64 146 64H68" stroke-width="1.2"/>
+    <path d="M60 114L52 34" stroke-width="1.2"/>
+    <path d="M68 64V90H140" stroke-width="1.2"/>
+    <path d="M58 92L54 44" stroke-width="2.5"/>
+    <path d="M70 86L142 82" stroke-width="2.5"/>
+    <path d="M74 66H144" stroke-width="2.5"/>
+  </g>
+  <text x="100" y="136" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">CLUB CHAIR, REDUCED</text>
+</svg>

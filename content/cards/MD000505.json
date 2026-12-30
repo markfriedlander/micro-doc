@@ -1,0 +1,250 @@
+{
+  "id": "MD000505",
+  "subject": {
+    "title": "Steam Engine (James Watt)",
+    "canon_ref": "canon.txt:1214 Steam Engine (James Watt)"
+  },
+  "kind": "discovery",
+  "category": "Technology",
+  "date": {
+    "display": "1765",
+    "kind": "discovered",
+    "start": 1765,
+    "end": null,
+    "approximate": false,
+    "era": "CE"
+  },
+  "format": 2,
+  "headline": "Newcomen’s engine cooled its cylinder on every stroke.",
+  "turn": "Watt said the fix came to him on a Sunday walk.",
+  "body": "Repairing the University of Glasgow’s model Newcomen engine in 1763–64, James Watt saw how much steam it wasted. In 1765 he conceived a separate condenser, so the working cylinder could stay hot. Built with Matthew Boulton from 1776, his engines spread from mines into mills.",
+  "story": [
+    {
+      "label": "The waste",
+      "text": "Newcomen engines had pumped water from mines for half a century. Steam filled a cylinder, a jet condensed it, and the vacuum it left let the air’s pressure push the piston down.\n\nBut one cylinder did both jobs, so it was heated, then cooled, on every cycle. Watt concluded that the heat lost this way was the engine’s worst defect.",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000505-b1.svg",
+        "description": "The same cylinder drawn twice: on the left, hot, with its piston raised and heat rising from its walls; on the right, a cold spray inside it and the piston pulled down. Arrows run between them. Labelled EVERY STROKE."
+      }
+    },
+    {
+      "label": "The Sunday walk",
+      "text": "1765. “I had gone to take a walk on a fine Sabbath afternoon,” Watt said nearly fifty years later, as Robert Hart of Glasgow recalled it.\n\nOn Glasgow Green, it struck him that steam “would rush into a vacuum.” Connect the cylinder to a separate, emptied vessel, and it could be condensed there “without cooling the cylinder.” He patented it in 1769. A stone there marks the traditional spot."
+    }
+  ],
+  "closing": "Why might the fix have come on a walk, away from the engine?",
+  "related": [
+    {
+      "id": "MD000453",
+      "why": "Adam Smith was among Watt’s friends, the Linda Hall Library notes."
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Model steam engine which inspired James Watt receives Engineering Heritage Award",
+      "publisher": "University of Glasgow news, 2019 (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.gla.ac.uk/news/archiveofnews/2019/august/headline_666141_en.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: Watt, instrument maker at the University of Glasgow, asked to repair the model Newcomen engine in winter 1763-64"
+    },
+    {
+      "title": "Model steam engine which inspired James Watt receives Engineering Heritage Award",
+      "publisher": "University of Glasgow news, 2019 (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.gla.ac.uk/news/archiveofnews/2019/august/headline_666141_en.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: the condenser made engines more efficient and cheaper to run"
+    },
+    {
+      "title": "Model steam engine which inspired James Watt receives Engineering Heritage Award",
+      "publisher": "University of Glasgow news, 2019 (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.gla.ac.uk/news/archiveofnews/2019/august/headline_666141_en.html",
+      "accessed": "2026-12-19",
+      "supports": "Body: adopted in cotton and paper mills as well as by Cornish mine owners"
+    },
+    {
+      "title": "Model steam engine which inspired James Watt receives Engineering Heritage Award",
+      "publisher": "University of Glasgow news, 2019 (Internet Archive copy)",
+      "url": "https://web.archive.org/web/2023/https://www.gla.ac.uk/news/archiveofnews/2019/august/headline_666141_en.html",
+      "accessed": "2026-12-19",
+      "supports": "The Sunday walk: first patent, January 1769"
+    },
+    {
+      "title": "James Watt",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/James-Watt",
+      "accessed": "2026-12-19",
+      "supports": "Body: repairing a model Newcomen engine, impressed by its waste of steam; May 1765 the separate condenser"
+    },
+    {
+      "title": "James Watt",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/James-Watt",
+      "accessed": "2026-12-19",
+      "supports": "The waste: loss of latent heat the worst defect; condensation in a separate chamber"
+    },
+    {
+      "title": "James Watt",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/James-Watt",
+      "accessed": "2026-12-19",
+      "supports": "Body: partnership with Boulton from 1775; two engines installed in 1776"
+    },
+    {
+      "title": "James Watt",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/James-Watt",
+      "accessed": "2026-12-19",
+      "supports": "Body: 1776, the first two engines installed"
+    },
+    {
+      "title": "James Watt",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/James-Watt",
+      "accessed": "2026-12-19",
+      "supports": "The Sunday walk: the 1769 patent"
+    },
+    {
+      "title": "Thomas Newcomen",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Thomas-Newcomen",
+      "accessed": "2026-12-19",
+      "supports": "The waste: atmospheric pressure pushed the piston down after condensing steam made a vacuum"
+    },
+    {
+      "title": "Thomas Newcomen",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Thomas-Newcomen",
+      "accessed": "2026-12-19",
+      "supports": "The waste: the internal condensing jet"
+    },
+    {
+      "title": "Thomas Newcomen",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Thomas-Newcomen",
+      "accessed": "2026-12-19",
+      "supports": "The waste: Newcomen engines drained mines"
+    },
+    {
+      "title": "James Watt (Scientist of the Day, by William B. Ashworth Jr.)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/james-watt/",
+      "accessed": "2026-12-19",
+      "supports": "The waste: half a century pumping water out of mines"
+    },
+    {
+      "title": "James Watt (Scientist of the Day, by William B. Ashworth Jr.)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/james-watt/",
+      "accessed": "2026-12-19",
+      "supports": "Headline and The waste: the same cylinder worked and condensed, heated and cooled every cycle"
+    },
+    {
+      "title": "James Watt (Scientist of the Day, by William B. Ashworth Jr.)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/james-watt/",
+      "accessed": "2026-12-19",
+      "supports": "Body: a separate condenser so the working cylinder could stay hot"
+    },
+    {
+      "title": "James Watt (Scientist of the Day, by William B. Ashworth Jr.)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/james-watt/",
+      "accessed": "2026-12-19",
+      "supports": "Body: steam engines moved out of the mines into the factories and mills"
+    },
+    {
+      "title": "James Watt (Scientist of the Day, by William B. Ashworth Jr.)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/james-watt/",
+      "accessed": "2026-12-19",
+      "supports": "The Sunday walk: Watt supposedly had his Eureka moment on Glasgow Green in 1765; a stone there marks the place of inspiration"
+    },
+    {
+      "title": "James Watt (Scientist of the Day, by William B. Ashworth Jr.)",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/james-watt/",
+      "accessed": "2026-12-19",
+      "supports": "Related (Adam Smith): Watt befriended by Joseph Black and Adam Smith"
+    },
+    {
+      "title": "James Watt (1736–1819)",
+      "publisher": "BBC History",
+      "url": "https://www.bbc.co.uk/history/historic_figures/watt_james.shtml",
+      "accessed": "2026-12-19",
+      "supports": "Body: around 1764 given a model Newcomen engine to repair; a separate condensing chamber; first patent 1769"
+    },
+    {
+      "title": "James Watt (1736–1819)",
+      "publisher": "BBC History",
+      "url": "https://www.bbc.co.uk/history/historic_figures/watt_james.shtml",
+      "accessed": "2026-12-19",
+      "supports": "Body: Boulton and Watt manufactured engines; demand from mines, then mills"
+    },
+    {
+      "title": "Reminiscences of James Watt, by Robert Hart (read 2 November 1857)",
+      "publisher": "Transactions of the Glasgow Archaeological Society (Hopkin Thomas Project)",
+      "url": "https://www.thehopkinthomasproject.com/TheHopkinThomasProject/TimeLine/Wales/Steam/URochesterCollection/Hart/Rem.htm",
+      "accessed": "2026-12-21",
+      "supports": "Turn and The Sunday walk: Watt's account of the walk, as Hart recalled it"
+    },
+    {
+      "title": "Reminiscences of James Watt, by Robert Hart (read 2 November 1857)",
+      "publisher": "Transactions of the Glasgow Archaeological Society (Hopkin Thomas Project)",
+      "url": "https://www.thehopkinthomasproject.com/TheHopkinThomasProject/TimeLine/Wales/Steam/URochesterCollection/Hart/Rem.htm",
+      "accessed": "2026-12-21",
+      "supports": "The Sunday walk: Hart wrote in 1857 of meetings forty-three years earlier, so about 1814, nearly fifty years after 1765"
+    },
+    {
+      "title": "Reminiscences of James Watt, by Robert Hart (read 2 November 1857)",
+      "publisher": "Transactions of the Glasgow Archaeological Society (Hopkin Thomas Project)",
+      "url": "https://www.thehopkinthomasproject.com/TheHopkinThomasProject/TimeLine/Wales/Steam/URochesterCollection/Hart/Rem.htm",
+      "accessed": "2026-12-21",
+      "supports": "The Sunday walk: steam elastic, would rush into a vacuum, condensed without cooling the cylinder"
+    }
+  ],
+  "experience": [],
+  "links": [
+    {
+      "kind": "read",
+      "title": "James Watt, Scientist of the Day (Linda Hall Library)",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/james-watt/"
+    },
+    {
+      "kind": "see",
+      "title": "The Hunterian’s model Newcomen engine, the one Watt repaired (photo, Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Newcomen_engine_model_(Hunterian_museum).jpg"
+    }
+  ],
+  "image": {
+    "status": "obtained",
+    "file": "MD000505.jpg",
+    "render": "original",
+    "description": "James Watt, painted by Carl Frederik von Breda in 1792: seated, chin on hand, with technical drawings spread on the table beside him.",
+    "creator": "Carl Frederik von Breda",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Watt_James_von_Breda.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Watt_James_von_Breda.jpg",
+    "license": "Public domain (painting of 1792; artist died 1818)",
+    "credit": "Carl Frederik von Breda, James Watt (1792), via Wikimedia Commons",
+    "accessed": "2026-12-19",
+    "modifications": "Downscaled from 2400 × 3011 to 2000 px on the long edge with sips. No crop.",
+    "restrictions": "Commons notes that third parties have made copyright claims over some reproductions of the work; the painting itself is public domain.",
+    "sha256": "abf0d13337bf3e733430fa9f119dcc55498e7507510e20c3b91d6e29622fddbc",
+    "width": 1594,
+    "height": 2000,
+    "bytes": 564183
+  },
+  "producer": {
+    "vendor": "anthropic",
+    "agent": "claude-code-subagent",
+    "model": "claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000505-drawing.svg",
+    "description": "A steam cylinder with its piston, heat wavering at its sides, joined by a pipe to a small separate vessel sunk in a tank of cold water. Labelled HOT HERE, COLD THERE."
+  },
+  "revision": 2
+}

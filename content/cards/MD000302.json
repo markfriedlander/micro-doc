@@ -1,0 +1,361 @@
+{
+  "id": "MD000302",
+  "subject": {
+    "title": "Euripides – Medea",
+    "canon_ref": "canon.txt:368 Euripides – Medea"
+  },
+  "kind": "work",
+  "category": "Literature",
+  "date": {
+    "display": "431 BCE",
+    "kind": "premiered",
+    "start": -431,
+    "end": null,
+    "approximate": false,
+    "era": "BCE"
+  },
+  "format": 2,
+  "headline": "Ordered into exile, Medea asks for one more day.",
+  "turn": "The king grants it, though he says he can see it's a mistake.",
+  "body": "In Euripides’ *Medea*, first staged in Athens in 431 BCE, Jason leaves Medea to marry the Corinthian king’s daughter, and the king orders her into exile. She begs one day. Creon grants it: in one day, he says, she can do nothing he fears. The whole tragedy fits inside it.",
+  "story": [
+    {
+      "label": "Before the play",
+      "text": "The play opens with a wish. Medea’s old nurse stands outside the house in Corinth and wishes the ship Argo had never sailed.\n\nMedea, a princess of Colchis at the edge of the Greek world, helped Jason steal the Golden Fleece and left her family for him. Now he has married the daughter of Creon, king of Corinth. Inside, Medea lies fasting, eyes on the ground."
+    },
+    {
+      "label": "Three times in battle",
+      "text": "Then Medea comes out and speaks to the women of Corinth about all of them.\n\nA wife must buy a husband at a great price, she says, and take a master with him; divorce brings her no honour. Men say women live safe at home while they go to war. She would rather stand in battle three times than give birth once.\n\nShe asks the women one thing: their silence."
+    },
+    {
+      "label": "One day",
+      "text": "Creon arrives and orders her out at once, with her children. She begs one day, to plan for them.\n\nHe gives in, saying he can see his error. If tomorrow’s sunrise finds her in his land, she dies. In one day, he reasons, she “canst not do any of the fearful deeds I dread.”\n\nHe leaves. Did the women think, Medea asks, she would fawn on him without a purpose?",
+      "picture": {
+        "kind": "drawing",
+        "file": "MD000302-b3.svg",
+        "description": "A night arc from a setting sun to a rising one over a city wall, with a small figure at the gate partway along. Labelled UNTIL SUNRISE."
+      }
+    },
+    {
+      "label": "Jason’s case",
+      "text": "Jason comes to reason with her. Medea lists what she did for him: saved his life, killed the dragon guarding the fleece, left her father.\n\nHe answers that she got more than she gave. She lives in Greece now, not a “barbarian land,” under law instead of force, and she is famous. At the edge of the earth, he says, no one would ever have heard of her."
+    },
+    {
+      "label": "A place to go",
+      "text": "Medea still has no refuge. Then Aegeus, king of Athens, passes through, childless, back from asking Apollo’s oracle how to have a child.\n\nShe offers a trade. Her arts will end his childlessness; he will shelter her in Athens. He agrees, if she gets there on her own. She makes him swear by the Earth and the Sun, her grandfather.\n\nNow she has a day and a destination."
+    },
+    {
+      "label": "Third place",
+      "text": "Athens saw the play in the spring of 431 BCE, a few weeks before a Spartan army invaded Attica.\n\nThe festival judges placed it third. Euripides won only four victories in his life. His plays grew more popular after his death, and *Medea* is now among his most performed, and most argued over."
+    }
+  ],
+  "meaning": "Medea changes her appeal with each listener: pity for Creon, solidarity for the women, and a child for Aegeus. Euripides lets us watch the method and still feel her grief. That doubleness may be why the play stays argued over.",
+  "closing": "Why does Creon grant the day, even as he says he can see his mistake?",
+  "related": [
+    {
+      "id": "MD000244",
+      "why": "Another Athenian tragedy from the same few years: where Medea plans in plain sight, Oedipus hunts a truth he cannot see."
+    },
+    {
+      "id": "MD000090",
+      "why": "Another Greek tragedy about what a gift costs its giver: Prometheus gave humans fire, as Medea gave everything up for Jason."
+    },
+    {
+      "id": "MD000185",
+      "why": "Aristotle’s account of how tragedy works, drawn from plays like this one about a century later."
+    }
+  ],
+  "links": [
+    {
+      "kind": "read",
+      "title": "Read the play (E. P. Coleridge translation)",
+      "url": "https://classics.mit.edu/Euripides/medea.html"
+    },
+    {
+      "kind": "read",
+      "title": "The play in Greek and English, with an introduction",
+      "url": "https://adfonteslibrary.org/work-euripides-medea"
+    }
+  ],
+  "spoiler": false,
+  "evidence_label": null,
+  "sources": [
+    {
+      "title": "Medea the Refugee",
+      "publisher": "Cambridge University Press (The Review of Politics)",
+      "url": "https://www.cambridge.org/core/journals/review-of-politics/article/medea-the-refugee/14587D45D179C8A5BF4F875C6A08B2DB/share/f6ee22f8afb28216647975a22c27217e78b85a54",
+      "accessed": "2026-12-09",
+      "supports": "Cover and the story: the tragedy takes place over Medea’s last day in Corinth"
+    },
+    {
+      "title": "Euripides, Medea",
+      "publisher": "Ad Fontes Library",
+      "url": "https://adfonteslibrary.org/work-euripides-medea",
+      "accessed": "2026-12-09",
+      "supports": "Date and Cover: first produced in 431 BC"
+    },
+    {
+      "title": "Euripides, Medea",
+      "publisher": "Ad Fontes Library",
+      "url": "https://adfonteslibrary.org/work-euripides-medea",
+      "accessed": "2026-12-09",
+      "supports": "Cover and Before the play: Medea from Colchis, the Golden Fleece, Jason’s new marriage to the Corinthian king’s daughter"
+    },
+    {
+      "title": "Euripides, Medea",
+      "publisher": "Ad Fontes Library",
+      "url": "https://adfonteslibrary.org/work-euripides-medea",
+      "accessed": "2026-12-09",
+      "supports": "Cover and One day: Medea is given one day before exile"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Before the play: the nurse’s opening wish about the Argo"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Before the play: Jason has married Creon’s daughter"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Before the play: Medea lies fasting, eyes on the ground"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Before the play: Medea lies fasting, eyes on the ground"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Three times in battle: a husband bought at a great price, a master over her"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Three times in battle: divorce brings women no honour"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Three times in battle: men say women live safe at home; three times in battle rather than one birth"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Three times in battle: she asks the women for their silence"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "One day: she begs to stay a single day to plan for her children"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Turn and One day: Creon sees his error but grants the request"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "One day: the sunrise deadline"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover and One day: Creon’s reasoning"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "One day: Medea on why she fawned on Creon"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Jason’s case: what Medea says she did for him"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Jason’s case: she killed the dragon and left her father"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Jason’s case: Jason says she gained Greece, law and fame"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Jason’s case: at the edge of the earth no one would have heard of her"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "A place to go: Medea offers to end Aegeus’s childlessness"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "A place to go: Aegeus will shelter her only if she reaches Athens herself"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "A place to go: the oath by Earth and the Sun, her grandfather"
+    },
+    {
+      "title": "Medea the Refugee",
+      "publisher": "Cambridge University Press (The Review of Politics)",
+      "url": "https://www.cambridge.org/core/journals/review-of-politics/article/medea-the-refugee/14587D45D179C8A5BF4F875C6A08B2DB/share/f6ee22f8afb28216647975a22c27217e78b85a54",
+      "accessed": "2026-12-09",
+      "supports": "A place to go: securing time and a haven in Athens"
+    },
+    {
+      "title": "Guide to the classics: Euripides' Medea and her terrible revenge against the patriarchy",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-euripides-medea-and-her-terrible-revenge-against-the-patriarchy-106151",
+      "accessed": "2026-12-09",
+      "supports": "Third place: spring 431 BC, weeks before the Spartan invasion of Attica"
+    },
+    {
+      "title": "Guide to the classics: Euripides' Medea and her terrible revenge against the patriarchy",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-euripides-medea-and-her-terrible-revenge-against-the-patriarchy-106151",
+      "accessed": "2026-12-09",
+      "supports": "Third place: the judges placed it third"
+    },
+    {
+      "title": "Guide to the classics: Euripides' Medea and her terrible revenge against the patriarchy",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-euripides-medea-and-her-terrible-revenge-against-the-patriarchy-106151",
+      "accessed": "2026-12-09",
+      "supports": "Third place: only four festival victories"
+    },
+    {
+      "title": "Guide to the classics: Euripides' Medea and her terrible revenge against the patriarchy",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/guide-to-the-classics-euripides-medea-and-her-terrible-revenge-against-the-patriarchy-106151",
+      "accessed": "2026-12-09",
+      "supports": "Third place: popularity after his death"
+    },
+    {
+      "title": "Euripides, Medea",
+      "publisher": "Ad Fontes Library",
+      "url": "https://adfonteslibrary.org/work-euripides-medea",
+      "accessed": "2026-12-09",
+      "supports": "Third place and Meaning: among his most performed and argued-over plays"
+    },
+    {
+      "title": "Euripides, Medea",
+      "publisher": "Ad Fontes Library",
+      "url": "https://adfonteslibrary.org/work-euripides-medea",
+      "accessed": "2026-12-09",
+      "supports": "Meaning: she tells each listener what they need to hear"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Cover and One day: Creon orders Medea and her children into exile at once"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Jason’s case: she left her father and home for him"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "A place to go: Aegeus comes from Apollo’s oracle, asking how to have a child"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "A place to go: Aegeus comes from Apollo’s oracle, asking how to have a child"
+    },
+    {
+      "title": "Medea by Euripides, translated by E. P. Coleridge",
+      "publisher": "The Internet Classics Archive (MIT)",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "accessed": "2026-12-09",
+      "supports": "Meaning: Medea asks Creon’s pity for her children"
+    }
+  ],
+  "experience": [],
+  "image": {
+    "status": "linked",
+    "file": null,
+    "link": "https://www.penguinrandomhouse.com/books/286348/medea-and-other-plays-by-euripides-translated-with-an-introduction-by-philip-vellacott/9780140441291/",
+    "description": "Cover of the Penguin Classics edition of Medea and Other Plays",
+    "credit": "Penguin Classics"
+  },
+  "producer": {
+    "vendor": "openai+anthropic",
+    "agent": "codex-cli draft; claude-code-subagent edit",
+    "model": "GPT-6 + claude-opus-5-5"
+  },
+  "status": "approved",
+  "drawing": {
+    "file": "MD000302-drawing.svg",
+    "description": "An hourglass beside an open city gate: one day before exile."
+  },
+  "constellations": [
+    {
+      "id": "ancient-greece",
+      "name": "Ancient Greece"
+    }
+  ],
+  "revision": 2
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 108h160"/>
+    <path d="M40 98h104l14-4-14-4H40z"/>
+    <path d="M40 86v16M34 94h6"/>
+    <path d="M22 94h12"/>
+    <path d="M60 86c12-8 28-8 40-2 12-6 28-6 40 2v-26c-12-8-28-8-40-2-12-6-28-6-40 2z" />
+    <path d="M100 58v28"/>
+    <path d="M68 66c8-3 16-3 24 0M68 72c8-3 16-3 24 0M108 66c8-3 16-3 24 0M108 72c8-3 16-3 24 0" stroke-width="0.8"/>
+  </g>
+  <text x="100" y="134" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7" letter-spacing="2">WHY WAIT?</text>
+</svg>

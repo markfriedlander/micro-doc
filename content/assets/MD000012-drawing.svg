@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="52" cy="68" r="24" stroke-width="1" stroke-dasharray="1.5 3"/>
+    <path d="M42.8 80L50.8 44A24 24 0 0 1 72.8 80Z"/>
+    <path d="M51.8 71L58.8 45A24 24 0 0 1 75.8 71Z"/>
+    <path d="M59.6 63.6L64.6 47.6A24 24 0 0 1 75.6 63.6Z"/>
+    <path d="M84 68h16l-4-3.5m4 3.5-4 3.5" stroke-width="1.2"/>
+    <path d="M118 96L126 60A24 24 0 0 1 148 96Z"/>
+    <path d="M142 96L149 70A24 24 0 0 1 166 96Z"/>
+    <path d="M162 96L167 80A24 24 0 0 1 178 96Z"/>
+    <path d="M106 96H186M110 101H182" />
+  </g>
+  <text x="100" y="123" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">ONE SPHERE</text>
+</svg>

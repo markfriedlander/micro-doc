@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 36q0-10 9-10t9 10v10l3 4H35l3-4z"/>
+    <path d="M44 50a3 3 0 0 0 6 0"/>
+    <path d="M62 30q4 6 0 12M67 26q7 10 0 20" stroke-width="1"/>
+    <path d="M24 96H176"/>
+    <path d="M28 92v8M37 92v8M46 92v8M55 92v8M64 92v8M73 92v8M82 92v8M91 92v8M100 92v8M109 92v8M118 92v8M127 92v8M136 92v8M145 92v8M154 92v8M163 92v8" stroke-width="1"/>
+    <circle cx="126" cy="50" r="7"/><path d="M126 57v16M126 73l-6 12M126 73l6 12M117 64h18"/>
+    <path d="M90 30h26q4 0 4 4v8q0 4-4 4h-16l-6 5v-5h-4q-4 0-4-4v-8q0-4 4-4z" stroke-width="1"/>
+  </g>
+  <text x="100" y="124" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="7.5" letter-spacing="2">EVERY 15 SECONDS</text>
+</svg>
