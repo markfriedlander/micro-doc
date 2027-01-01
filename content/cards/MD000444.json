@@ -254,22 +254,12 @@
   ],
   "experience": [],
   "image": {
-    "status": "obtained",
-    "file": "MD000444.png",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock%27s_Psycho_trailer.png",
     "description": "Frame from the 1960 trailer for Psycho: Alfred Hitchcock, in a dark suit, points back over his shoulder at the house on the hill on the film’s set.",
-    "creator": "Paramount Pictures (trailer, 1960); screenshot uploaded to Wikimedia Commons",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock%27s_Psycho_trailer.png",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Alfred_Hitchcock%27s_Psycho_trailer.png",
-    "license": "Public domain (per the Wikimedia Commons file page)",
-    "credit": "Psycho trailer, 1960. Public domain, via Wikimedia Commons",
-    "accessed": "2026-12-19",
-    "modifications": "None; the only file offered is 644 × 480, kept as downloaded.",
-    "restrictions": null,
-    "sha256": "140293dd06808baa0c660546e25845e9b6d310d3f8d838b18503e541efb3c7f9",
-    "width": 644,
-    "height": 480,
-    "bytes": 380963
+    "credit": "Psycho trailer, 1960. Public domain, via Wikimedia Commons"
   },
   "drawing": {
     "file": "MD000444-drawing.svg",

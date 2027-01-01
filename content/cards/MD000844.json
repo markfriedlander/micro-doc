@@ -292,22 +292,12 @@
   ],
   "experience": [],
   "image": {
-    "status": "obtained",
-    "file": "MD000844.jpg",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Hepburn-FC-Stage-1939.jpg",
     "description": "The cover of Stage magazine, March 15, 1939: Katharine Hepburn in a red-and-white striped dress, laughing, dressed for the Broadway production of The Philadelphia Story.",
-    "creator": "Vandamm Studio, for Stage Publishing Company",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Hepburn-FC-Stage-1939.jpg",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hepburn-FC-Stage-1939.jpg",
-    "license": "Public domain",
-    "credit": "Vandamm, Stage magazine, 1939. Public domain, via Wikimedia Commons",
-    "accessed": "2026-12-29",
-    "modifications": "Commons’ own 1280-pixel-wide rendering. No crop.",
-    "restrictions": null,
-    "sha256": "0ddf106f10d61a95f8d58700fb18f647edbf973bd672725ab6f835bf58707112",
-    "width": 1280,
-    "height": 1702,
-    "bytes": 984256
+    "credit": "Vandamm, Stage magazine, 1939. Public domain, via Wikimedia Commons"
   },
   "drawing": {
     "file": "MD000844-drawing.svg",

@@ -243,22 +243,12 @@
   ],
   "experience": [],
   "image": {
-    "status": "obtained",
-    "file": "MD000775.jpg",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Garcia_marquez_y_hector_yanovar_en_bs_as_1967.jpg",
     "description": "Gabriel García Márquez signs a copy of One Hundred Years of Solitude at the Librería Norte in Buenos Aires in 1967. Beside him, among racks of books, stands the shop’s owner, Héctor Yánover.",
-    "creator": "Unknown photographer",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Garcia_marquez_y_hector_yanovar_en_bs_as_1967.jpg",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Garcia_marquez_y_hector_yanovar_en_bs_as_1967.jpg",
-    "license": "Public domain (Argentina and the United States, per Wikimedia Commons)",
-    "credit": "Unknown photographer, 1967, via Wikimedia Commons",
-    "accessed": "2026-12-28",
-    "modifications": "Downscaled from 2048 × 922 to 2000 px on the long edge with sips; no crop.",
-    "restrictions": null,
-    "sha256": "8ca942645dd8793a0f6f54fe4526648643ca332f126979170b40ed714d230576",
-    "bytes": 597500,
-    "width": 2000,
-    "height": 900
+    "credit": "Unknown photographer, 1967, via Wikimedia Commons"
   },
   "drawing": {
     "file": "MD000775-drawing.svg",

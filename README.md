@@ -10,7 +10,7 @@ MicroDoc is an offline iPhone reader of illustrated cards, one subject to a card
 
 One card, one subject: a film, an album, a painting, a discovery, a moment in history, an idea, a practice. Each card opens on a cover you can read in a moment; most have a story behind it, one idea to a page, with an original house-style line drawing and often a photograph. One switch sets the whole library to Drawings (how it starts) or Photographs. There are no streaks, points, feed, accounts or analytics, and no network is needed to read. A read card is marked *seen*, never *learned*, and anything can be marked unread again.
 
-MicroDoc was built by its owner for himself, and the library shows his taste: more than 900 cards, all here. We keep copies only of photographs that are in the public domain or freely licensed; album covers, posters and the like are links. Two things in our own copy are left out: photographs that are clearly free only in the United States, and the passages quoted from sources while checking the cards (every source is still named and linked).
+MicroDoc was built by its owner for himself, and the library shows his taste: more than 900 cards, all here. We keep copies only of photographs that are in the public domain or freely licensed; album covers, posters and the like are links. Two things in our own copy are left out: photographs we know to be free only in some countries, and the passages quoted from sources while checking the cards (every source is still named and linked).
 
 ## Build it
 

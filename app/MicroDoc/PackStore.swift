@@ -4,6 +4,7 @@
 //  The bundled library is itself a pack, installed through the same path.
 
 import Foundation
+import os
 import UniformTypeIdentifiers
 
 // ==== LEGO START: 15 Pack Format (Manifest, Stored-ZIP Reader) ====
@@ -266,14 +267,17 @@ enum PackStore {
 
     // MARK: Stage (validate everything; change nothing)
 
-    static func stage(_ source: URL, against library: [Card]) throws -> ImportPreview {
+    /// `builtIn`: the library inside the app. iOS has already checked the app's signature, so
+    /// it is read where it lies, neither copied nor hashed again (on the iPhone XR that took
+    /// most of 18 s at the first opening, and 7 s at every one after; 2026-12-31).
+    static func stage(_ source: URL, against library: [Card], builtIn: Bool = false) throws -> ImportPreview {
         let fm = FileManager.default
         let stagingDir = root.appendingPathComponent("staging", isDirectory: true)
         try? fm.createDirectory(at: stagingDir, withIntermediateDirectories: true)
-        let staged = stagingDir.appendingPathComponent(UUID().uuidString + ".microdoc")
+        let staged = builtIn ? source : stagingDir.appendingPathComponent(UUID().uuidString + ".microdoc")
         let scoped = source.startAccessingSecurityScopedResource()
         defer { if scoped { source.stopAccessingSecurityScopedResource() } }
-        do { try fm.copyItem(at: source, to: staged) } catch { throw PackError.unreadable }
+        if !builtIn { do { try fm.copyItem(at: source, to: staged) } catch { throw PackError.unreadable } }
 
         let zip = try StoredZip(url: staged)
         guard let mdata = zip.bytes("manifest.json"),
@@ -283,8 +287,9 @@ enum PackStore {
         // Every listed file present and intact; nothing unlisted besides the manifest.
         for (name, entry) in manifest.files {
             guard StoredZip.isSafe(name) else { throw PackError.unsafePath(name) }
-            guard let b = zip.bytes(name) else { throw PackError.missing(name) }
-            guard b.count == entry.bytes, Hash.sha256(b) == entry.sha256 else { throw PackError.checksum(name) }
+            guard let r = zip.entries[name] else { throw PackError.missing(name) }
+            guard r.count == entry.bytes else { throw PackError.checksum(name) }
+            guard builtIn || zip.bytes(name).map(Hash.sha256) == entry.sha256 else { throw PackError.checksum(name) }
         }
         for name in zip.entries.keys where name != "manifest.json" && manifest.files[name] == nil {
             throw PackError.unsafePath("unlisted \(name)")
@@ -295,7 +300,8 @@ enum PackStore {
         catch { throw PackError.schema("cards.json: \(error.localizedDescription)") }
         try validate(cards, files: Set(manifest.files.keys))
 
-        let fileSHA = Hash.sha256(try Data(contentsOf: staged, options: .alwaysMapped))
+        // The manifest lists every file's checksum, so its own stands for the whole library.
+        let fileSHA = Hash.sha256(builtIn ? mdata : try Data(contentsOf: staged, options: .alwaysMapped))
         let packKey = "\(manifest.pack_id)@\(manifest.pack_version)"
         if let existing = installed().first(where: { $0.id == packKey }) {
             if existing.fileSHA256 == fileSHA {
@@ -310,6 +316,9 @@ enum PackStore {
             guard let old = current[c.id] else { new.append(c); continue }
             if Hash.content(old) == Hash.content(c) { same.append(c) }
             else if (c.revision ?? 1) > (old.revision ?? 1) { rev.append(c) }
+            // The built-in library replaces its own earlier cards whatever they said. Calling that a conflict
+            // skipped them, and with the old library gone they vanished (216 cards, found 2026-12-31).
+            else if manifest.pack_id == Library.seedPackID, addedPack[c.id] == nil { same.append(c) }
             else { conflict.append(c) }
         }
         return ImportPreview(manifest: manifest, stagedFile: staged, fileSHA256: fileSHA, cards: cards,
@@ -344,7 +353,7 @@ enum PackStore {
     /// built-in library passes false: the app already carries it, and a second copy
     /// doubled MicroDoc's storage (owner, 2026-12-07).
     static func commit(_ p: ImportPreview, applyRevisions: Bool, keepOriginal: Bool = true) throws {
-        if p.alreadyInstalled { try? FileManager.default.removeItem(at: p.stagedFile); return }
+        if p.alreadyInstalled { discard(p); return }
         let fm = FileManager.default
         let key = "\(p.manifest.pack_id)@\(p.manifest.pack_version)"
         let packDst = packFile(key), dir = contentDir(key)
@@ -353,12 +362,17 @@ enum PackStore {
         try? fm.removeItem(at: partial); try? fm.removeItem(at: dir); try? fm.removeItem(at: packDst)
         try fm.createDirectory(at: partial.appendingPathComponent("assets"), withIntermediateDirectories: true)
         let zip = try StoredZip(url: p.stagedFile)
-        for name in p.manifest.files.keys {
-            guard let b = zip.bytes(name) else { throw PackError.missing(name) }
-            try b.write(to: partial.appendingPathComponent(name), options: .atomic)
+        // Several files at once. Nothing counts until the whole folder is moved into place below.
+        let names = Array(p.manifest.files.keys), failed = OSAllocatedUnfairLock<Error?>(initialState: nil)
+        DispatchQueue.concurrentPerform(iterations: names.count) { i in
+            do {
+                guard let b = zip.bytes(names[i]) else { throw PackError.missing(names[i]) }
+                try b.write(to: partial.appendingPathComponent(names[i]))
+            } catch { failed.withLock { $0 = error } }
         }
+        if let error = failed.withLock({ $0 }) { try? fm.removeItem(at: partial); throw error }
         try fm.moveItem(at: partial, to: dir)
-        if keepOriginal { try fm.moveItem(at: p.stagedFile, to: packDst) } else { try? fm.removeItem(at: p.stagedFile) }
+        if keepOriginal { try fm.moveItem(at: p.stagedFile, to: packDst) } else { discard(p) }
         var ledger = installed()
         ledger.append(InstalledPack(packID: p.manifest.pack_id, version: p.manifest.pack_version, title: p.manifest.title,
                                     fileSHA256: p.fileSHA256, installedAt: Date(), cardIDs: p.cards.map(\.id),
@@ -369,7 +383,16 @@ enum PackStore {
     }
 
 
-    static func discard(_ p: ImportPreview) { try? FileManager.default.removeItem(at: p.stagedFile) }
+    /// Let go of the working copy; never the library inside the app, which has none.
+    static func discard(_ p: ImportPreview) {
+        guard !p.stagedFile.path.hasPrefix(Bundle.main.bundlePath) else { return }
+        try? FileManager.default.removeItem(at: p.stagedFile)
+    }
+
+    /// The pack's name and version, without opening anything else in it.
+    static func manifest(of url: URL) -> PackManifest? {
+        (try? StoredZip(url: url))?.bytes("manifest.json").flatMap { try? JSONDecoder().decode(PackManifest.self, from: $0) }
+    }
 }
 
 enum Hash {

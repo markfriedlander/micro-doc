@@ -229,22 +229,12 @@
     }
   ],
   "image": {
-    "status": "obtained",
-    "file": "MD000527.jpg",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Velvet_Underground_%26_Nico_publicity_photo_(retouched).jpg",
     "description": "A black-and-white publicity photograph of the band around a Vox amplifier, about 1966. Clockwise from top left: Lou Reed, Sterling Morrison, John Cale, Maureen Tucker and Nico.",
-    "creator": "Unknown photographer, for Verve Records",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Velvet_Underground_%26_Nico_publicity_photo_(retouched).jpg",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Velvet_Underground_%26_Nico_publicity_photo_%28retouched%29.jpg",
-    "license": "Public domain (as stated on Wikimedia Commons)",
-    "credit": "Verve Records publicity photo, c. 1966, public domain, via Wikimedia Commons",
-    "accessed": "2026-12-21",
-    "modifications": "None by us: original 1498 × 1850 px kept. The Commons uploader cropped, straightened and retouched the scan.",
-    "restrictions": null,
-    "sha256": "da92400922978120b199c056d59320edc7264748b1a429a4c0da18d78b789e14",
-    "bytes": 583953,
-    "width": 1498,
-    "height": 1850
+    "credit": "Verve Records publicity photo, c. 1966, public domain, via Wikimedia Commons"
   },
   "drawing": {
     "file": "MD000527-drawing.svg",

@@ -11,7 +11,7 @@ import UIKit
 enum BrowseTarget: Hashable, Identifiable {
     case canon
     case category(String)
-    case era(Int)            // century start, e.g. 1900, or -400 for 400s BCE
+    case era(Int)            // from Card.centuryStart: 1900, or -400 for the 400s BCE
     case pack(String)        // installed pack key "<uuid>@<version>"
     case packs               // the list of installed packs
     case guide               // How MicroDoc works
@@ -32,7 +32,11 @@ enum BrowseTarget: Hashable, Identifiable {
     }
 
     static func eraLabel(_ start: Int) -> String {
-        start < 0 ? "\(-start)s BCE" : "\(start)s"
+        switch start {
+        case 0: return "1st century CE"
+        case -1: return "1st century BCE"
+        default: return start < 0 ? "\(-start)s BCE" : "\(start)s"
+        }
     }
 }
 

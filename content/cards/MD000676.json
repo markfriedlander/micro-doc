@@ -185,22 +185,12 @@
     }
   ],
   "image": {
-    "status": "obtained",
-    "file": "MD000676.jpg",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:SamSpadeMaltFalc1941Trailer.jpg",
     "description": "Humphrey Bogart as Sam Spade, in a dark overcoat, looking down and to the side in a dim room. A frame from the film’s 1941 trailer.",
-    "creator": "Warner Bros.",
-    "source_page": "https://commons.wikimedia.org/wiki/File:SamSpadeMaltFalc1941Trailer.jpg",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/SamSpadeMaltFalc1941Trailer.jpg",
-    "license": "Public domain (per Wikimedia Commons file page: frame from the 1941 trailer)",
-    "credit": "Warner Bros. trailer, 1941, via Wikimedia Commons",
-    "accessed": "2026-12-27",
-    "modifications": "none",
-    "restrictions": null,
-    "sha256": "f214580a12007776e9f115cbbab51163f1be1e3d6a1c0103a2070d25ad6262c2",
-    "width": 1054,
-    "height": 768,
-    "bytes": 108856
+    "credit": "Warner Bros. trailer, 1941, via Wikimedia Commons"
   },
   "drawing": {
     "file": "MD000676-drawing.svg",

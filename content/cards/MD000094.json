@@ -224,22 +224,12 @@
   ],
   "experience": [],
   "image": {
-    "status": "obtained",
-    "file": "MD000094.jpg",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:James_Joyce_by_Alex_Ehrenzweig,_1915.jpg",
     "description": "Portrait of James Joyce, 1915, carte-de-visite print (Beinecke Library, Yale)",
-    "creator": "Alex Ehrenzweig",
-    "source_page": "https://commons.wikimedia.org/wiki/File:James_Joyce_by_Alex_Ehrenzweig,_1915.jpg",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/James_Joyce_by_Alex_Ehrenzweig%2C_1915.jpg",
-    "license": "Public domain (per Wikimedia Commons file page)",
-    "credit": "Alex Ehrenzweig, James Joyce, 1915. Beinecke Rare Book & Manuscript Library, Yale.",
-    "accessed": "2026-11-30",
-    "modifications": "None; original file as downloaded (946 px wide, the largest Commons offers); no crop",
-    "restrictions": null,
-    "sha256": "c7be215fc17891f3ca4db44c8e0972fd84bf0202058c60823f9b8abed42c5392",
-    "bytes": 243422,
-    "width": 946,
-    "height": 1536
+    "credit": "Alex Ehrenzweig, James Joyce, 1915. Beinecke Rare Book & Manuscript Library, Yale."
   },
   "drawing": {
     "file": "MD000094-drawing.svg",

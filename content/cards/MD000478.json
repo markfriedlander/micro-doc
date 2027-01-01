@@ -235,22 +235,12 @@
     }
   ],
   "image": {
-    "status": "obtained",
-    "file": "MD000478.jpg",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Buster_Keaton_on_the_cow-catcher_in_The_General.jpg",
     "description": "Buster Keaton crouched on the cow-catcher of a locomotive, holding a railroad tie: a still from The General (1926).",
-    "creator": "Buster Keaton Productions",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Buster_Keaton_on_the_cow-catcher_in_The_General.jpg",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Buster_Keaton_on_the_cow-catcher_in_The_General.jpg",
-    "license": "Public domain (per Wikimedia Commons)",
-    "credit": "Buster Keaton Productions; Performing Arts Special Collections, UCLA Library Digital Collections, via Wikimedia Commons",
-    "accessed": "2026-12-19",
-    "modifications": "None; kept at the original 1781×1322.",
-    "restrictions": null,
-    "sha256": "0da20db817aa5fd2a02e07268aed7e0c3a35c832f469ee1821b90036902a7147",
-    "width": 1781,
-    "height": 1322,
-    "bytes": 914560
+    "credit": "Buster Keaton Productions; Performing Arts Special Collections, UCLA Library Digital Collections, via Wikimedia Commons"
   },
   "drawing": {
     "file": "MD000478-drawing.svg",

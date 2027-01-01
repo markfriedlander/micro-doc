@@ -267,22 +267,12 @@
     }
   ],
   "image": {
-    "status": "obtained",
-    "file": "MD000651.jpg",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Jean-paul_Sartre_e_Simone_de_Beauvoir_desembarcam_no_Brasil.tif",
     "description": "Simone de Beauvoir, in a headscarf and carrying her own bags, comes down the steps of an airliner in Brazil in 1960. Jean-Paul Sartre follows a few steps behind.",
-    "creator": "Unknown photographer, Correio da Manhã newspaper",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Jean-paul_Sartre_e_Simone_de_Beauvoir_desembarcam_no_Brasil.tif",
-    "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jean-paul_Sartre_e_Simone_de_Beauvoir_desembarcam_no_Brasil.tif/lossy-page1-1920px-Jean-paul_Sartre_e_Simone_de_Beauvoir_desembarcam_no_Brasil.tif.jpg",
-    "license": "Public domain (per Wikimedia Commons file page)",
-    "credit": "Correio da Manhã collection, Arquivo Nacional (Brazil), via Wikimedia Commons",
-    "accessed": "2026-12-27",
-    "modifications": "Commons’ 1920-pixel-wide JPEG rendering of the original TIFF, downscaled with sips to 2400 px on the long edge; no crop",
-    "restrictions": null,
-    "sha256": "b5aad1f2da1b0de7dab83e093a17e68e1420893bef1940b8726bc3d1c2962d2f",
-    "width": 1585,
-    "height": 2400,
-    "bytes": 660691
+    "credit": "Correio da Manhã collection, Arquivo Nacional (Brazil), via Wikimedia Commons"
   },
   "drawing": {
     "file": "MD000651-drawing.svg",

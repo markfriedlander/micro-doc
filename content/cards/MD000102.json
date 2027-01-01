@@ -156,22 +156,12 @@
   ],
   "experience": [],
   "image": {
-    "status": "obtained",
+    "status": "linked",
+    "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:Sound_of_music.jpg",
     "description": "This is a poster for The Sound of Music .",
-    "creator": "20th Century Fox, the publisher of the film or the graphic artist",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Sound_of_music.jpg",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Sound_of_music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "license": "Public domain",
-    "credit": "20th Century Fox, the publisher of the film or the graphic artist / Wikimedia Commons",
-    "accessed": "2026-11-30",
-    "modifications": "Original 1200x1800, unmodified",
-    "restrictions": null,
-    "sha256": "b0bff5566688da76d6970a2781475dd67cf7d11ae1253ba9f52b8e062cdd3f01",
-    "bytes": 436704,
-    "width": 1200,
-    "height": 1800,
-    "file": "MD000102.jpg",
-    "render": "original"
+    "credit": "20th Century Fox, the publisher of the film or the graphic artist / Wikimedia Commons"
   },
   "producer": {
     "vendor": "anthropic",

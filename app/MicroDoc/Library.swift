@@ -94,10 +94,11 @@ struct Card: Codable, Identifiable, Hashable {
         return String(format: "%03d", Int(digits) ?? 0)
     }
 
-    /// Century bucket for era browsing (1942 → 1900, -380 → -400); nil when undated.
+    /// Century bucket for era browsing (1942 → 1900, -380 → -300, the 300s BCE); nil when
+    /// undated. The two centuries beside year 1 have no hundreds: 0 is 1–99 CE, -1 is 1–99 BCE.
     var centuryStart: Int? {
         guard let y = date?.start, date?.display != nil else { return nil }
-        return y >= 0 ? (y / 100) * 100 : -(((-y) + 99) / 100) * 100
+        return y > -100 && y < 0 ? -1 : (y / 100) * 100      // Swift rounds toward zero: -447 → -400
     }
 
     var sourceURL: URL? { sources.first.flatMap { URL(string: $0.url) } }
@@ -119,8 +120,10 @@ enum Library {
                 ?? Bundle.main.url(forResource: "seed", withExtension: "microdoc", subdirectory: "Library") else {
             NSLog("MicroDoc: no bundled seed pack"); return
         }
+        // Already unpacked, as at nearly every opening: nothing to do.
+        if let m = PackStore.manifest(of: url), PackStore.installed().contains(where: { $0.id == "\(m.pack_id)@\(m.pack_version)" }) { return }
         do {
-            let preview = try PackStore.stage(url, against: PackStore.loadCards())
+            let preview = try PackStore.stage(url, against: PackStore.loadCards(), builtIn: true)
             if preview.alreadyInstalled { PackStore.discard(preview); return }
             try PackStore.commit(preview, applyRevisions: true, keepOriginal: false)
             NSLog("MicroDoc: installed seed %@ v%d", preview.manifest.title, preview.manifest.pack_version)

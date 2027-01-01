@@ -201,22 +201,12 @@
     }
   ],
   "image": {
-    "status": "obtained",
-    "file": "MD000635.jpg",
+    "status": "linked",
     "render": "original",
+    "file": null,
+    "link": "https://commons.wikimedia.org/wiki/File:The_Jackson_5_in_1971.jpg",
     "description": "The Jackson 5 on stage in 1971, two years after I Want You Back: a boy in yellow trousers dances at the front, with his four brothers spread out behind him. From an advertisement in Billboard.",
-    "creator": "Motown",
-    "source_page": "https://commons.wikimedia.org/wiki/File:The_Jackson_5_in_1971.jpg",
-    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_Jackson_5_in_1971.jpg",
-    "license": "Public domain",
-    "credit": "Motown, in Billboard, April 17, 1971. Public domain, via Wikimedia Commons",
-    "accessed": "2026-12-27",
-    "modifications": "None by us. The Commons file (736 × 331) is itself a crop of a wider photograph that includes Diana Ross.",
-    "restrictions": null,
-    "sha256": "a94e4645d57aea8e0cad7d3991a7a96cefd81cc42c7bd24127ad85f74d815a7e",
-    "width": 736,
-    "height": 331,
-    "bytes": 203901
+    "credit": "Motown, in Billboard, April 17, 1971. Public domain, via Wikimedia Commons"
   },
   "drawing": {
     "file": "MD000635-drawing.svg",
