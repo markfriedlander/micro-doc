@@ -60,6 +60,7 @@ struct ReaderView: View {
                 if position != p { position = p }
             }
             .ignoresSafeArea()
+            .modifier(WelcomeOver(safeArea: safe))
         }
         .background(palette.background.ignoresSafeArea())
         .preferredColorScheme(model.appearance == .system ? nil : scheme)
@@ -177,13 +178,13 @@ struct EndPage: View {
         VStack(alignment: .leading, spacing: 16) {
             Spacer()
             Text("You\u{2019}ve reached the end of the library.")
-                .font(Typeface.endTitle).foregroundStyle(p.headline)
+                .pageTitle(p)
                 .fixedSize(horizontal: false, vertical: true)
             Text("\(read) of \(total) subjects read. The library is finite on purpose; new subjects arrive with updates and packs.")
                 .font(Typeface.body).foregroundStyle(p.body)
                 .fixedSize(horizontal: false, vertical: true)
             Button { model.startOver() } label: {
-                Text("Start again from the beginning ›")
+                Text.onward("Start again from the beginning")
                     .font(Typeface.body).foregroundStyle(p.headline)
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.vertical, 10)

@@ -12,6 +12,7 @@ struct RecallView: View {
     let safeArea: EdgeInsets
     @Environment(AppModel.self) private var model
     @Environment(\.palette) private var p
+    @Environment(\.dynamicTypeSize) private var type
 
     var body: some View {
         if model.revealedRecalls.contains(card.id) {
@@ -32,7 +33,7 @@ struct RecallView: View {
                 // idea), or the picture when there is no drawing.
                 CardImage(card: card, preferDrawing: true)
                     .frame(maxWidth: .infinity)
-                    .frame(height: min(geo.size.width * 0.75, (geo.size.height - safeArea.top - safeArea.bottom) * 0.34))
+                    .frame(height: min(geo.size.width * 0.75, (geo.size.height - safeArea.top - safeArea.bottom) * (type.isAccessibilitySize ? 0.22 : 0.34)))
                 Text(card.subject.title)
                     .font(Typeface.headline).foregroundStyle(p.headline)
                     .multilineTextAlignment(.center)
@@ -41,6 +42,7 @@ struct RecallView: View {
                     .padding(.top, 28)
                 Text("Think it over, then tap to see it again.")
                     .font(Typeface.closing).foregroundStyle(p.secondary)
+                    .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity)
                     .padding(.top, 14)
                 Spacer(minLength: PageMetrics.airMin)
@@ -53,7 +55,7 @@ struct RecallView: View {
             .onTapGesture { Motion.fade(0.35) { model.revealRecall(card) } }
             .accessibilityElement(children: .combine)
             .accessibilityHint("Shows the subject again")
-            .accessibilityAddTraits(.isButton)
+            .accessibilityAddTraits(.isButton).accessibilityInputLabels(["Tap to see"])
         }
         .background(p.background)
     }

@@ -45,8 +45,8 @@ struct DrawingWall: View {
     var body: some View {
         ScrollViewReader { reader in
             VStack(alignment: .leading, spacing: 0) {
-                Text("By drawing.").font(Typeface.endTitle).foregroundStyle(p.headline)
-                    .accessibilityAddTraits(.isHeader).padding(.top, 8).padding(.bottom, 20)
+                Text("By drawing.").pageTitle(p)
+                    .padding(.top, 8).padding(.bottom, 20)
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 20), count: type.isAccessibilitySize ? 1 : 2), spacing: 28) {
                     ForEach(cards) { DrawingDoor(card: $0).id($0.id) }
                 }

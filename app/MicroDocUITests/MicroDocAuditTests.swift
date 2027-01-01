@@ -40,6 +40,9 @@ final class MicroDocAuditTests: XCTestCase {
     enum Marker: CustomStringConvertible {
         case button(String), buttonPrefix(String), buttonSuffix(String), buttonContains(String)
         case text(String), textPrefix(String), textMatches(String), anyLabel(String)
+        case buttonMatches(String)      // a button whose name fits a pattern
+        case field                      // the one box to type in on this screen
+        case tallButton                 // a button at least 110 pt high: on a cover, only the picture
 
         var description: String {
             switch self {
@@ -51,6 +54,9 @@ final class MicroDocAuditTests: XCTestCase {
             case .textPrefix(let s): return "text starting \"\(s)\""
             case .textMatches(let s): return "text matching /\(s)/"
             case .anyLabel(let s): return "element \"\(s)\""
+            case .buttonMatches(let s): return "button matching /\(s)/"
+            case .field: return "the box to type in"
+            case .tallButton: return "the picture (a button at least 110 pt high)"
             }
         }
 
@@ -60,10 +66,17 @@ final class MicroDocAuditTests: XCTestCase {
             case .buttonPrefix(let s): return app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", s))
             case .buttonSuffix(let s): return app.buttons.matching(NSPredicate(format: "label ENDSWITH[c] %@", s))
             case .buttonContains(let s): return app.buttons.matching(NSPredicate(format: "label CONTAINS %@", s))
+            // The page count is one element of its own kind (a stack with a spoken name), not a plain text.
+            case .text(let s) where s.hasPrefix("Page "), .textPrefix(let s) where s.hasPrefix("Page "):
+                return app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", s))
             case .text(let s): return app.staticTexts.matching(NSPredicate(format: "label == %@", s))
             case .textPrefix(let s): return app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", s))
             case .textMatches(let s): return app.staticTexts.matching(NSPredicate(format: "label MATCHES %@", s))
             case .anyLabel(let s): return app.descendants(matching: .any).matching(NSPredicate(format: "label == %@", s))
+            case .buttonMatches(let s): return app.buttons.matching(NSPredicate(format: "label MATCHES %@", s))
+            case .field: return app.descendants(matching: .any).matching(NSPredicate(format: "elementType == %d OR elementType == %d",
+                                    XCUIElement.ElementType.textField.rawValue, XCUIElement.ElementType.textView.rawValue))
+            case .tallButton: return app.buttons
             }
         }
 
@@ -73,6 +86,7 @@ final class MicroDocAuditTests: XCTestCase {
             let screen = app.frame
             for el in query(in: app).allElementsBoundByIndex.prefix(40) {
                 let f = el.frame
+                if case .tallButton = self, f.height < 110 { continue }
                 if !f.isEmpty, screen.contains(CGPoint(x: f.midX, y: f.midY)) { return el }
             }
             return nil
@@ -86,14 +100,16 @@ final class MicroDocAuditTests: XCTestCase {
     enum Direction: String { case left, right, up, down }
 
     /// One step a person takes: one tap on a named element, or one swipe across the page, after which `arrives`
-    /// (something the swipe must bring on screen) shows whether it moved.
+    /// (something the swipe must bring on screen) shows whether it moved. Or some words typed into a box.
     enum Step: CustomStringConvertible {
         case tap(Marker)
         case swipe(Direction, arrives: Marker)
+        case type(String, into: Marker)
         var description: String {
             switch self {
             case .tap(let m): return "tap \(m)"
             case .swipe(let d, let m): return "swipe \(d.rawValue) (to bring \(m) on screen)"
+            case .type(let s, let m): return "type \"\(s)\" into \(m)"
             }
         }
     }
@@ -111,6 +127,10 @@ final class MicroDocAuditTests: XCTestCase {
         /// afresh at every launch (2026-12-17: the last subject was MD000331, MD000055, MD810202 on three launches), so
         /// the last subject can be chosen only in the running app, which the runner prepares just before.
         var attach = false
+        /// Settings for this launch only (never saved): `-key value`, which UserDefaults reads before anything stored.
+        var arguments: [String] = []
+        /// Run only when asked for by name: it leaves something behind, or the runner must prepare it.
+        var onRequest = false
     }
 
     /// The canon button in a subject's footer (and on the end page). CardView names it "MicroDoc NNN, My Canon"; the
@@ -127,12 +147,12 @@ final class MicroDocAuditTests: XCTestCase {
                                     .swipe(.left, arrives: .textPrefix("Page 3 of "))],
               proof: [.textPrefix("Page 3 of ")]),
         Route(tag: "closing", steps: [], proof: [], toLastPage: true),
-        Route(tag: "sources", steps: [.tap(.button("Sources"))], proof: [.text("SOURCES"), .text("FURTHER")]),
+        Route(tag: "sources", steps: [.tap(.button("Sources"))], proof: [.text("SOURCES"), .text("Further")]),
         Route(tag: "canon", steps: [.tap(canonButton)], proof: [.text("My Canon.")]),
         Route(tag: "canon-category", steps: [.tap(canonButton), .tap(.buttonPrefix("Science,"))],
               proof: [.text("Science"), listCount]),
         Route(tag: "guide", steps: [.tap(canonButton), .tap(.buttonPrefix("How MicroDoc works"))],
-              proof: [.text("How MicroDoc works"), .text("READING")]),
+              proof: [.text("How MicroDoc works"), .buttonPrefix("Show me the swipes again")]),
         Route(tag: "packs", steps: [.tap(canonButton), .tap(.buttonContains(" cards from "))], proof: [.text("Packs")]),
         Route(tag: "commission", steps: [.tap(canonButton), .tap(.buttonPrefix("Commission a pack"))],
               proof: [.text("COMMISSION A PACK"), .text("What would you like to learn about?")]),
@@ -140,9 +160,40 @@ final class MicroDocAuditTests: XCTestCase {
         Route(tag: "browse-era", steps: [.tap(.button("1831"))], proof: [.text("1800s"), listCount]),
         // Needs the LAST subject as the starting point (the runner's second pass): one swipe up past it.
         Route(tag: "end", steps: [.swipe(.up, arrives: .text("END OF THE LIBRARY"))],
-              proof: [.text("END OF THE LIBRARY"), .button("Start again from the beginning ›")], attach: true),
+              proof: [.text("END OF THE LIBRARY"), .textPrefix("You\u{2019}ve reached the end")], attach: true),
+
+        // Added 2026-12-31: the screens no audit had reached. Not run yet.
+        Route(tag: "welcome-1", steps: toWelcome, proof: [.text("WELCOME"), .text("Page 1 of 3")]),
+        Route(tag: "welcome-2", steps: toWelcome + [.swipe(.left, arrives: .text("Page 2 of 3"))],
+              proof: [.text("WELCOME"), .text("Page 2 of 3")]),
+        Route(tag: "welcome-3", steps: toWelcome + [.swipe(.left, arrives: .text("Page 2 of 3")), .swipe(.left, arrives: .text("Page 3 of 3"))],
+              proof: [.text("WELCOME"), .text("Page 3 of 3")]),
+        Route(tag: "drawings", steps: [.tap(canonButton), .tap(.buttonPrefix("Browse by drawing"))], proof: [.text("By drawing.")]),
+        Route(tag: "picture", steps: [.tap(.tallButton)], proof: [.buttonMatches("(?i)done")]),   // the test still lists the card behind it; VoiceOver doesn't
+        Route(tag: "your-ais", steps: [.tap(canonButton), .tap(.buttonPrefix("Your AIs"))], proof: [.text("Your AIs.")]),
+        // The page for a key. Nothing is ever typed here.
+        Route(tag: "claude-key", steps: [.tap(canonButton), .tap(.buttonPrefix("Your AIs")), .tap(.buttonMatches("(Add a|Replace the) key"))],
+              proof: [.text("Your Claude key.")]),
+        // The question before sending. It must NEVER be answered "Send": that starts real work on a paid plan. The
+        // launch setting makes MicroDoc forget, for this launch only, that Send was ever agreed to, so the row can only
+        // ask. The next screen starts MicroDoc afresh, which closes the question unanswered. ChatGPT's row, because it
+        // asks before any sign-in; Claude's is the same alert.
+        Route(tag: "before-sending", steps: toTopic + [.tap(.buttonPrefix("ChatGPT"))],
+              proof: [.text("Send to ChatGPT?"), .button("Not now")],
+              arguments: ["-sending.ok.writing.ChatGPT", "NO"], onRequest: true),
+        // A pack's own page, waiting for another AI: free. Leaves a pack under "In the making" and a prompt on the clipboard.
+        Route(tag: "pack-page", steps: toTopic + [.tap(.buttonMatches("(ChatGPT or a|A)nother AI.*"))], proof: [.text("Being written.")],
+              onRequest: true),
+        // The runner opens these three in the running app first.
+        Route(tag: "import", steps: [], proof: [.text("NEW PACK")], attach: true, onRequest: true),
+        Route(tag: "pack-check", steps: [], proof: [.textMatches("Your \\d+ cards are here\\.|Ask another AI\\?|Ready to read\\.")],
+              attach: true, onRequest: true),
+        Route(tag: "returning", steps: [.swipe(.up, arrives: .buttonContains("WHAT DO YOU REMEMBER?"))],
+              proof: [.buttonContains("WHAT DO YOU REMEMBER?")], attach: true, onRequest: true),
     ]
-    static let defaultScreens = routes.map(\.tag).filter { $0 != "end" }
+    static let toWelcome: [Step] = [.tap(canonButton), .tap(.buttonPrefix("How MicroDoc works")), .tap(.button("Show me the swipes again"))]
+    static let toTopic: [Step] = [.tap(canonButton), .tap(.buttonPrefix("Commission a pack")), .type("lighthouses", into: .field)]
+    static let defaultScreens = routes.filter { $0.tag != "end" && !$0.onRequest }.map(\.tag)
 
     /// What happened on one screen, attached as `summary-<tag>.json` the moment the screen is done.
     struct Outcome {
@@ -237,6 +288,7 @@ final class MicroDocAuditTests: XCTestCase {
             guard app.state != .notRunning else { return fail("unreachable", "MicroDoc is not running to attach to") }
             app.activate()   // the running app the runner prepared (see Route.attach)
         } else {
+            app.launchArguments += route.arguments
             app.launch()   // a fresh start, as a person opens the app (each screen starts clean)
         }
         guard app.wait(for: .runningForeground, timeout: 15) else {
@@ -247,6 +299,8 @@ final class MicroDocAuditTests: XCTestCase {
         var footer: XCUIElement?
         while Date().timeIntervalSince(start) < 15 {
             footer = Self.canonButton.onScreen(in: app)
+            // A page the runner opened over the reader hides the footer: its own proof will do.
+            if footer == nil, route.attach, route.steps.isEmpty { footer = route.proof.first?.onScreen(in: app) }
             if footer != nil { break }
             RunLoop.current.run(until: Date().addingTimeInterval(0.25))
         }
@@ -307,6 +361,13 @@ final class MicroDocAuditTests: XCTestCase {
                 guard let el = target else { return fail("unreachable", "\(marker) is not on screen") }
                 el.tap()
                 acted = Date()
+            case .type(let words, let marker):
+                guard marker.query(in: app).firstMatch.waitForExistence(timeout: 5), let box = marker.onScreen(in: app) else {
+                    return fail("unreachable", "no \(marker) on screen to type in")
+                }
+                box.tap()
+                box.typeText(words)
+                acted = Date()
             case .swipe(let dir, _):
                 switch dir {
                 case .left: app.swipeLeft()
@@ -322,7 +383,10 @@ final class MicroDocAuditTests: XCTestCase {
             let moved: () -> Bool = {
                 if case .swipe(_, let arrives) = step { return arrives.isOnScreen(in: app) }
                 if isLast { return self.proofHolds(route, in: app) }
-                if case .tap(let next) = steps[i + 1] { return next.exists(in: app) }
+                switch steps[i + 1] {
+                case .tap(let next), .type(_, let next): return next.exists(in: app)
+                case .swipe: break
+                }
                 return self.screenNames(app) != before
             }
             let waitLimit: TimeInterval = 10
@@ -349,7 +413,12 @@ final class MicroDocAuditTests: XCTestCase {
             out.stepSeconds.append((Date().timeIntervalSince(acted) * 100).rounded() / 100)
             // A paging swipe is proven as soon as the new page's number is on screen; let the page come to rest
             // before the next step, as a person's eye does.
-            if case .swipe = step { RunLoop.current.run(until: Date().addingTimeInterval(0.8)) }
+            // The same after a tap that closes a page, when a swipe comes next, and after typing.
+            var rest = false
+            if case .swipe = step { rest = true }
+            if case .type = step { rest = true }
+            if !isLast, case .swipe = steps[i + 1] { rest = true }
+            if rest { RunLoop.current.run(until: Date().addingTimeInterval(0.8)) }
         }
 
         guard waitForProof(route, in: app, timeout: 5) else {
@@ -373,8 +442,44 @@ final class MicroDocAuditTests: XCTestCase {
         // Still the same screen after the audit? (An audit that moved the screen would have read two screens.)
         out.proofAfterAudit = proofHolds(route, in: app)
         if out.proofAfterAudit != true { return fail("wrong-screen", "the proof no longer held after the audit") }
+        if ProcessInfo.processInfo.environment["MICRODOC_VOICEOVER"] == "1" {
+            try? attachJSON(voiceOverWalk(limit: route.tag == "drawings" ? 40 : 300).merging(["screen": route.tag]) { a, _ in a }, named: "voiceover-\(route.tag).json")
+        }
         out.status = "reached"
         return out
+    }
+
+    /// What VoiceOver says at each stop of the screen now showing, to its last item. Switched off again after.
+    @MainActor
+    private func voiceOverWalk(limit: Int) -> [String: Any] {
+        guard #available(iOS 27.0, *) else { return ["error": "XCUIVoiceOverService needs iOS 27"] }
+        let service = XCUIDevice.shared.voiceOverService
+        func pause(_ s: Double) { RunLoop.current.run(until: Date().addingTimeInterval(s)) }
+        do {
+            try service.enable()
+            defer { try? service.disable() }
+            pause(2)
+            var first = try service.currentSpeech().utterance
+            if first.hasPrefix("VoiceOver on") { pause(2); first = try service.currentSpeech().utterance }
+            var stops = [first], ended = false
+            for index in 1...limit {
+                var said = try service.moveForward().utterance
+                // A long page is built as it scrolls: give it a moment, step back and on again (twice, then believe it).
+                var tries = 0
+                while said.hasPrefix("Vertical scroll bar"), !said.contains("100%"), tries < 2 {
+                    tries += 1; pause(1)
+                    _ = try service.moveBackward()
+                    said = try service.moveForward().utterance
+                }
+                // The end: the last item again. Two neighbours can say the same words, so only a second repeat counts.
+                if said == stops.last { said = try service.moveForward().utterance }
+                if said == stops.last || (said == first && index > 1) { ended = true; break }
+                stops.append(said)
+            }
+            return ["count": stops.count, "stops": stops, "endReached": ended]
+        } catch {
+            return ["error": "\(error)"]
+        }
     }
 
     /// The names of what is on screen now (texts and buttons whose centre is on screen), to tell a step that moved
@@ -415,10 +520,11 @@ final class MicroDocAuditTests: XCTestCase {
     /// at its top, and a downward drag at the top of a sheet would pull the sheet closed. Every drag counts.
     @MainActor
     private func scrollUntilOnScreen(_ marker: Marker, in app: XCUIApplication, outcome: inout Outcome) -> String? {
-        for _ in 0..<15 {
+        for _ in 0..<50 {
             let before = marker.query(in: app).firstMatch.frame
-            let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.03, dy: 0.75))
-            let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.03, dy: 0.40))
+            let keys = app.keyboards.firstMatch.exists      // a drag that starts on the keyboard moves nothing
+            let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.03, dy: keys ? 0.55 : 0.75))
+            let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.03, dy: keys ? 0.25 : 0.40))
             start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .slow, thenHoldForDuration: 0.1)
             outcome.scrolls += 1
             guard marker.exists(in: app) else { return "it disappeared while scrolling (the page closed or changed)" }
@@ -427,7 +533,7 @@ final class MicroDocAuditTests: XCTestCase {
                 return "the page stopped moving (its end) with the element still off screen"
             }
         }
-        return "still off screen after 15 drags down the page"
+        return "still off screen after 50 drags down the page"
     }
 
     @MainActor
@@ -497,13 +603,17 @@ final class MicroDocAuditTests: XCTestCase {
         log["focused"] = focused
         log["focusedMentionsActions"] = focused.lowercased().contains("action")
         // One flick down: with an element's actions, VoiceOver's rotor is on Actions and a flick down picks the first.
-        let mid = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
-        mid.press(forDuration: 0.02, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.72)),
-                  withVelocity: .fast, thenHoldForDuration: 0)
-        RunLoop.current.run(until: Date().addingTimeInterval(1.5))
-        log["afterFlick"] = (try? service.currentSpeech().utterance) ?? "(no speech read)"
+        // The actions in the order they are offered, until "Next page".
+        var offered: [String] = []
+        for _ in 0..<6 {
+            target.swipeDown(velocity: .fast)
+            RunLoop.current.run(until: Date().addingTimeInterval(1.5))
+            offered.append((try? service.currentSpeech().utterance) ?? "(no speech read)")
+            if offered.last?.contains("Next page") == true { break }
+        }
+        log["afterFlick"] = offered
         // One double-tap: performs the chosen action.
-        mid.doubleTap()
+        target.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).doubleTap()
         let page2 = Marker.text("Page 2 of \(n)")
         let t0 = Date()
         while !page2.isOnScreen(in: app) && Date().timeIntervalSince(t0) < 5 {
@@ -768,5 +878,27 @@ extension MicroDocAuditTests {
         attachScreenshot(named: "tap-after.png")
         if hold { app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.05)).tap(); sleep(1) }
         log["result"] = "touched"
+    }
+
+    /// The movements the app makes by itself, one after the other, for a film: does Reduce Motion change them?
+    /// It waits for each page; something outside opens them in turn and films the screen.
+    @MainActor func testMotion() throws {
+        let app = Self.microdoc()
+        guard app.state != .notRunning else { XCTFail("not running"); return }
+        app.activate()
+        let middle = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.42))
+        func button(_ start: String) -> XCUIElement {
+            app.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] %@", start)).firstMatch
+        }
+        XCTAssert(button("Done").waitForExistence(timeout: 30), "no full-screen picture"); sleep(1)
+        middle.doubleTap(); sleep(2); middle.doubleTap(); sleep(2)
+        button("Done").tap()
+        let all = button("All sources checked")
+        XCTAssert(all.waitForExistence(timeout: 30), "no sources page"); sleep(2)
+        all.tap(); sleep(2); all.tap(); sleep(2)
+        button("Done").tap()
+        let veil = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] %@", "Think it over")).firstMatch
+        XCTAssert(veil.waitForExistence(timeout: 30), "no returning subject"); sleep(2)
+        middle.tap(); sleep(2)
     }
 }

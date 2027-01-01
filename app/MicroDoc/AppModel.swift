@@ -38,11 +38,13 @@ final class AppModel {
     var appearance: AppearanceChoice = AppearanceChoice(rawValue: UserDefaults.standard.string(forKey: "appearance") ?? "") ?? .system {
         didSet { UserDefaults.standard.set(appearance.rawValue, forKey: "appearance") }
     }
-    /// Photographs (the real thing) or house-style Drawings, library-wide.
-    var pictureMode: PictureMode = PictureMode(rawValue: UserDefaults.standard.string(forKey: "pictureMode") ?? "") ?? .photos {
+    /// House-style Drawings or Photographs (the real thing), library-wide. Drawings until you choose (owner, 2026-12-31:
+    /// every card has one, photographs are fewer); a choice once made is kept.
+    var pictureMode: PictureMode = PictureMode(rawValue: UserDefaults.standard.string(forKey: "pictureMode") ?? "") ?? .drawings {
         didSet { UserDefaults.standard.set(pictureMode.rawValue, forKey: "pictureMode") }
     }
-    var drawingCount: Int { cards.filter { $0.drawing != nil }.count }
+    /// Cards with a drawing of ours, as its own or as the card's main picture (the 28 early diagrams).
+    var drawingCount: Int { cards.filter { $0.drawnPicture != nil }.count }
     /// Testing override for text size; nil = follow the system setting.
     var dynamicTypeOverride: DynamicTypeSize?
     var browserURL: URL?
@@ -94,7 +96,7 @@ final class AppModel {
         let item = currentItem, pages = item.flatMap { pageCounts[$0.card.id] } ?? 1
         return RatingAsk.Facts(
             storeBuild: store, appInFront: inFront,
-            onLastPage: item != nil && item?.isRecall == false && pages > 1 && currentSubPage == pages - 1,
+            onLastPage: welcomePage == nil && item != nil && item?.isRecall == false && pages > 1 && currentSubPage == pages - 1,
             somethingOpen: browse != nil || browserURL != nil || linksCardID != nil || enlargedImageCardID != nil
                 || openMaking != nil || pendingImport != nil || importMessage != nil,
             packBusy: !asking.isEmpty || making.contains { $0.stage == .lookingUp },
@@ -114,6 +116,8 @@ final class AppModel {
     /// Corrected cards waiting for you to leave the old one on screen.
     var held: [String: Card] = [:]
     var pendingImport: ImportPreview?
+    /// The first-time lesson's page while it is up; nil from then on (Welcome.swift).
+    var welcomePage: Int?
     var importMessage: String?
 
     init() {
@@ -132,6 +136,7 @@ final class AppModel {
         if let last = reading.lastCardID, let i = cards.firstIndex(where: { $0.id == last }) {
             page = i
         }
+        if Welcome.isDue(state) { welcomePage = 0 }
         bringBackUpdated()
         listenForAnswers()
     }
@@ -144,18 +149,32 @@ final class AppModel {
 
     // MARK: Actions (thumb and test alike)
 
-    func next() { if page < deck.count { Motion.animate { page += 1 } } }
-    func previous() { if page > 0 { Motion.animate { page -= 1 } } }
+    func next() {
+        if welcomePage != nil { return Motion.animate { endWelcome() } }
+        if page < deck.count { Motion.animate { page += 1 } }
+    }
+    func previous() { if welcomePage == nil, page > 0 { Motion.animate { page -= 1 } } }
     /// Sideways within the current subject: right goes deeper, left comes back out.
     func right() {
+        if let n = welcomePage { if n + 1 < Welcome.pages { Motion.animate { welcomePage = n + 1 } }; return }
         guard let c = currentCard else { return }
         let n = subPages[c.id] ?? 0
         if n + 1 < (pageCounts[c.id] ?? 1) { Motion.animate { setSubPage(c.id, n + 1) } }
     }
     func left() {
+        if let n = welcomePage { if n > 0 { Motion.animate { welcomePage = n - 1 } }; return }
         guard let c = currentCard else { return }
         let n = subPages[c.id] ?? 0
         if n > 0 { Motion.animate { setSubPage(c.id, n - 1) } }
+    }
+    /// The Guide's "Show me the swipes again": the lesson, over the card you were reading.
+    func showWelcome() { browse = nil; welcomePage = 0 }
+    /// The lesson is over; it opens by itself only once. The first subject's time on screen starts now.
+    func endWelcome() {
+        guard welcomePage != nil else { return }
+        welcomePage = nil; Welcome.done = true
+        pageShownAt = Date(); lastActivity = Date()
+        if let c = currentCard { reading.lastCardID = c.id; reading.save() }
     }
     var currentSubPage: Int { currentCard.map { subPages[$0.id] ?? 0 } ?? 0 }
     var currentPageCount: Int { currentCard.map { pageCounts[$0.id] ?? 1 } ?? 1 }
@@ -578,6 +597,7 @@ final class AppModel {
     func completePendingJump() {
         guard let id = pendingJumpID else { return }
         pendingJumpID = nil
+        endWelcome()          // you found your own way
         _ = go(to: id, animated: false)
     }
 
@@ -643,7 +663,7 @@ final class AppModel {
     /// read; a deep one is seen (it becomes read when you reach its last page).
     func commitDwell(force: Bool = false) {
         noteActivity(ending: true)
-        guard let card = currentCard else { reading.save(); return }
+        guard welcomePage == nil, let card = currentCard else { reading.save(); return }
         recordDwell(card, force: force)
         reading.save()
     }

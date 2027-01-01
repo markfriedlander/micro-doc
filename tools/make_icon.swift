@@ -1,6 +1,7 @@
 // Turn the supplied rounded, white-bordered icon render into full-bleed square
 // iOS artwork: paint black, then draw the source clipped to a rounded rect inset
 // inside its own border (iOS applies the corner mask itself).
+// The app's icon since 2026-12-31 was made another way; this script made the one before it.
 // Usage: swift tools/make_icon.swift design/icon-source.webp out.png
 import AppKit
 let a = CommandLine.arguments

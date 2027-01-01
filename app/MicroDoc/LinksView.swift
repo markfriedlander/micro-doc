@@ -24,7 +24,7 @@ struct LinksView: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text("SOURCES").smallCaps(p)
                     .padding(.top, 20)
-                Text(card.subject.title).font(Typeface.endTitle).foregroundStyle(p.headline)
+                Text(card.subject.title).pageTitle(p)
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.top, 8)
 
@@ -44,7 +44,7 @@ struct LinksView: View {
                 .padding(.top, 22)
 
                 // Every hand-picked link, described.
-                Text("FURTHER").smallCaps(p).padding(.top, 30)
+                Text("FURTHER").smallCaps(p).accessibilityLabel("Further").accessibilityAddTraits(.isHeader).padding(.top, 30)
                 ForEach(Array(links.enumerated()), id: \.offset) { _, l in
                     Button { open(l) } label: {
                         VStack(alignment: .leading, spacing: 3) {
@@ -104,8 +104,8 @@ struct LinksView: View {
         .onAppear { standing = model.standing(ofCard: card.id) }
         .overlay(alignment: .topTrailing) {
             Button("Done") { dismiss() }
-                .smallCaps(p).textCase(.uppercase).buttonStyle(.plain)
-                .padding(.horizontal, 24).padding(.top, 20).frame(minHeight: 44)
+                .smallCaps(p).textCase(.uppercase).buttonStyle(RoomyButton())
+                .padding(.horizontal, 24).padding(.top, 10)
         }
     }
 

@@ -62,6 +62,10 @@
 //   37  Browse by Drawing (Strip, Wall)
 //  RatingAsk.swift
 //   38  Rating Request (When to Ask)
+//  Welcome.swift
+//   39  Welcome (The First Card, Once)
+//  BeforeSending.swift
+//   40  Before Sending (What Goes Where, Asked Once)
 //  (11 to 13 are not in this copy.)
 
 import SwiftUI

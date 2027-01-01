@@ -38,6 +38,7 @@ enum BrowseTarget: Hashable, Identifiable {
 
 struct BrowseView: View {
     let target: BrowseTarget
+    @Environment(\.dynamicTypeSize) private var type
     @Environment(AppModel.self) private var model
     @Environment(\.palette) private var p
     @Environment(\.colorScheme) private var scheme
@@ -110,12 +111,12 @@ struct BrowseView: View {
 
     static func standing(_ s: PackInTheMaking.Stage) -> String {
         switch s {
-        case .beingWritten, .writing: return "being written ›"
-        case .lookingUp: return "looking things up ›"
-        case .secondOpinion: return "second opinion ›"
-        case .outForChecking: return "out for checking ›"
-        case .asking: return "being checked ›"
-        case .ready: return "ready ›"
+        case .beingWritten, .writing: return "being written"
+        case .lookingUp: return "looking things up"
+        case .secondOpinion: return "second opinion"
+        case .outForChecking: return "out for checking"
+        case .asking: return "being checked"
+        case .ready: return "ready"
         }
     }
 
@@ -124,24 +125,29 @@ struct BrowseView: View {
     @ViewBuilder
     private func canon(_ p: Palette) -> some View {
         let s = model.canonStats
-        Text("My Canon.").font(Typeface.endTitle).foregroundStyle(p.headline).padding(.top, 8).padding(.bottom, 16)
-        row(p) { Text("\(s.cardsRead) \(s.cardsRead == 1 ? "card" : "cards") read") ; Spacer(); Text("of \(s.cards)").foregroundStyle(p.secondary) }
-        row(p) { Text("\(s.subjectsExplored) \(s.subjectsExplored == 1 ? "subject" : "subjects") explored"); Spacer(); Text("of \(s.subjects)").foregroundStyle(p.secondary) }
+        Text("My Canon.").pageTitle(p).padding(.top, 8).padding(.bottom, 16)
+        row(p) { Text("\(s.cardsRead) \(s.cardsRead == 1 ? "card" : "cards") read") ; Spacer(); Text("of \(s.cards)").foregroundStyle(p.secondary) }.accessibilityElement(children: .combine)
+        row(p) { Text("\(s.subjectsExplored) \(s.subjectsExplored == 1 ? "subject" : "subjects") explored"); Spacer(); Text("of \(s.subjects)").foregroundStyle(p.secondary) }.accessibilityElement(children: .combine)
         if s.cardsSeen > 0 {
             row(p) { Text("\(s.cardsSeen) seen but not finished"); Spacer() }
         }
         let t = model.readingTime
         row(p) {
-            Text("Time reading")
-            Spacer()
-            Text("\(Self.duration(t.week)) this week · \(Self.duration(t.total)) since you began")
-                .foregroundStyle(p.secondary).multilineTextAlignment(.trailing)
+            let big = type.isAccessibilitySize      // the largest text: one under the other
+            let box = big ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4)) : AnyLayout(HStackLayout())
+            box {
+                Text("Time reading")
+                if !big { Spacer() }
+                Text("\(Self.duration(t.week)) this week · \(Self.duration(t.total)) since you began")
+                    .foregroundStyle(p.secondary).multilineTextAlignment(big ? .leading : .trailing)
+            }
         }
+        .accessibilityElement(children: .combine)
 
         sectionLabel("By drawing", p)
         DrawingStrip().padding(.top, 8)
         Button { path.append(.drawings) } label: {
-            row(p) { Text("Browse by drawing"); Spacer(); Text("›").foregroundStyle(p.secondary) }.contentShape(Rectangle())
+            row(p) { Text("Browse by drawing"); Spacer(); Text.onward().foregroundStyle(p.secondary) }.contentShape(Rectangle())
         }
         .buttonStyle(.plain)
 
@@ -167,7 +173,7 @@ struct BrowseView: View {
             .smallNote(p).padding(.top, 20)
 
         Button { path.append(.guide) } label: {
-            row(p) { Text("How MicroDoc works"); Spacer(); Text("›").foregroundStyle(p.secondary) }
+            row(p) { Text("How MicroDoc works"); Spacer(); Text.onward().foregroundStyle(p.secondary) }
                 .contentShape(Rectangle())
         }
         .buttonStyle(.plain).padding(.top, 8)
@@ -177,7 +183,7 @@ struct BrowseView: View {
         Button { path.append(.packs) } label: {
             row(p) {
                 Text("\(model.cards.count) cards from \(packs.count) \(packs.count == 1 ? "pack" : "packs")")
-                Spacer(); Text("›").foregroundStyle(p.secondary)
+                Spacer(); Text.onward().foregroundStyle(p.secondary)
             }
             .contentShape(Rectangle())
         }
@@ -185,13 +191,15 @@ struct BrowseView: View {
 
         sectionLabel("Pictures", p)
         Picker("Pictures", selection: Binding(get: { model.pictureMode }, set: { model.pictureMode = $0 })) {
-            Text("Photographs").tag(PictureMode.photos)
             Text("Drawings").tag(PictureMode.drawings)
+            Text("Photographs").tag(PictureMode.photos)
         }
-        .pickerStyle(.segmented).padding(.vertical, 8)
+        .modifier(Segments()).padding(.vertical, 8)
         Text(model.pictureMode == .drawings
-             ? "House-style drawings where a card has one (\(model.drawingCount) of \(model.cards.count) so far); the photograph otherwise."
-             : "The real thing: artworks, covers, places and people.")
+             ? (model.drawingCount == model.cards.count
+                ? "A line drawing for every subject, made for MicroDoc."
+                : "A line drawing for \(model.drawingCount) of your \(model.cards.count) subjects; the others show what they have.")
+             : "The real thing where there's one to show: artworks, places and people. The drawing otherwise.")
             .smallNote(p)
         sectionLabel("Sources", p)
         Toggle(isOn: Binding(get: { model.sourcesInReader }, set: { model.sourcesInReader = $0 })) {
@@ -209,7 +217,7 @@ struct BrowseView: View {
             sectionLabel("In the making", p)
             ForEach(unfinished) { m in
                 Button { openMaking = m } label: {
-                    row(p) { Text(m.topic); Spacer(); Text(Self.standing(m.stage)).foregroundStyle(p.secondary) }
+                    row(p) { Text(m.topic); Spacer(); Text.onward(Self.standing(m.stage)).foregroundStyle(p.secondary) }
                 }
                 .buttonStyle(.plain)
                 .contextMenu { Button("Remove from this list") { model.takeOffList(m) } }
@@ -229,7 +237,7 @@ struct BrowseView: View {
         }
         .buttonStyle(.plain)
         Button { path.append(.ais) } label: {
-            row(p) { Text("Your AIs"); Spacer(); Text((AI.allCases.filter(\.isReady).map(\.rawValue).joined(separator: ", ") + " ›")).foregroundStyle(p.secondary) }
+            row(p) { Text("Your AIs"); Spacer(); Text.onward(AI.allCases.filter(\.isReady).map(\.rawValue).joined(separator: ", ")).foregroundStyle(p.secondary) }
                 .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
@@ -253,7 +261,7 @@ struct BrowseView: View {
 
     @ViewBuilder
     private func packsList(_ p: Palette) -> some View {
-        Text("Packs").font(Typeface.endTitle).foregroundStyle(p.headline).padding(.top, 8).padding(.bottom, 12)
+        Text("Packs").pageTitle(p).padding(.top, 8).padding(.bottom, 12)
         ForEach(PackStore.installed().reversed()) { pack in
             Button { path.append(.pack(pack.id)) } label: {
                 row(p) { Text(pack.title); Spacer(); Text("\(pack.cardIDs.count)").foregroundStyle(p.secondary) }
@@ -267,13 +275,13 @@ struct BrowseView: View {
 
     @ViewBuilder
     private func list(title: String, cards: [Card], showYear: Bool, about: String? = nil, _ p: Palette, ask: @escaping () -> Void = {}) -> some View {
-        Text(title).font(Typeface.endTitle).foregroundStyle(p.headline).padding(.top, 8)
+        Text(title).pageTitle(p).padding(.top, 8)
         Text("\(cards.filter { model.reading.read[$0.id] != nil }.count) of \(cards.count) read")
             .smallCaps(p).textCase(.uppercase)
             .padding(.top, 4).padding(.bottom, 12)
         if let about {
             Text(about).font(Typeface.body).foregroundStyle(p.body).padding(.bottom, 4)
-            Button(action: ask) { row(p) { Text("Ask an AI to check it"); Spacer(); Text("›").foregroundStyle(p.secondary) }.contentShape(Rectangle()) }
+            Button(action: ask) { row(p) { Text("Ask an AI to check it"); Spacer(); Text.onward().foregroundStyle(p.secondary) }.contentShape(Rectangle()) }
                 .buttonStyle(.plain).padding(.bottom, 12)
         }
         ForEach(cards) { card in cardRow(card, p, showYear: showYear) }
@@ -323,10 +331,12 @@ struct BrowseView: View {
         HStack { c() }.font(Typeface.body).foregroundStyle(p.body)
             .padding(.vertical, 12)
             .underline(p)
+            .contentShape(Rectangle())      // the gap in the middle answers a finger too
     }
 
     private func sectionLabel(_ s: String, _ p: Palette) -> some View {
-        Text(s).smallCaps(p).textCase(.uppercase)
+        Text(s.uppercased()).smallCaps(p)
+            .accessibilityLabel(s).accessibilityAddTraits(.isHeader)
             .padding(.top, 28).padding(.bottom, 4)
     }
 }

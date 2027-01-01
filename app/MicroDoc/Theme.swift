@@ -48,6 +48,37 @@ private struct HitTarget: ViewModifier {
     }
 }
 
+/// A words-only button whose whole 44 pt box answers a finger (`wide`: the whole row). The size must be inside the
+/// button: a frame or shape put around a finished button only looks bigger (2026-12-31: "Add a key" answered on its
+/// words alone, though its line runs across the page).
+struct RoomyButton: ButtonStyle {
+    var wide = false
+    @Environment(\.isEnabled) private var enabled
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .frame(minWidth: 44, maxWidth: wide ? .infinity : nil, minHeight: 44, alignment: .leading)
+            .contentShape(Rectangle())
+            .opacity(!enabled ? 0.35 : configuration.isPressed ? 0.5 : 1)
+    }
+}
+
+/// A few choices side by side. Apple's segments never grow with the text, so at the accessibility sizes it is a menu.
+struct Segments: ViewModifier {
+    @Environment(\.dynamicTypeSize) private var type
+    @Environment(\.palette) private var p
+    func body(content: Content) -> some View {
+        if type.isAccessibilitySize { content.pickerStyle(.menu).tint(p.headline).font(Typeface.body).padding(.leading, -12) }
+        else { content.pickerStyle(.segmented) }
+    }
+}
+
+extension Text {
+    /// "Words ›": the sign shows there's a page behind; VoiceOver hears the words only.
+    static func onward(_ words: String = "") -> some View {
+        Text(words.isEmpty ? "›" : words + " ›").accessibilityLabel(words).accessibilityHidden(words.isEmpty)
+    }
+}
+
 /// Tells VoiceOver, once, about something a sighted person sees happen ("Copied",
 /// "Coming up next"). The one place the app announces anything (Studio standard, rule 10).
 enum Announce {
@@ -113,8 +144,12 @@ enum InlineMarkdown {
     static func plain(_ s: String) -> String { String(attributed(s).characters) }
 }
 
-/// The two small grey styles, defined once.
+/// The title of a page and the two small grey styles, defined once.
 extension View {
+    /// A page's title. A heading, so VoiceOver can jump to it.
+    func pageTitle(_ p: Palette) -> some View {
+        font(Typeface.endTitle).foregroundStyle(p.headline).accessibilityAddTraits(.isHeader)
+    }
     /// Small grey capitals: page bars, kickers, section labels. Callers write the text
     /// in capitals themselves, so VoiceOver can be given the ordinary word.
     func smallCaps(_ p: Palette, tracking: CGFloat = Typeface.labelTracking) -> some View {

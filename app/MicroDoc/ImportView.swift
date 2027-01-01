@@ -18,7 +18,7 @@ struct ImportView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 0) {
                     Text("NEW PACK").smallCaps(p).padding(.top, 24)
-                    Text(preview.manifest.title).font(Typeface.endTitle).foregroundStyle(p.headline)
+                    Text(preview.manifest.title).pageTitle(p)
                         .fixedSize(horizontal: false, vertical: true)
                         .padding(.top, 6).padding(.bottom, 16)
 
@@ -46,13 +46,12 @@ struct ImportView: View {
             }
             .scrollBounceBehavior(.basedOnSize)
             FitBar {
-                Button("Cancel") { model.cancelImport() }
-                    .frame(minHeight: 44).contentShape(Rectangle())
+                Button("Cancel") { model.cancelImport() }.buttonStyle(RoomyButton())
             } trailing: {
                 Button(preview.alreadyInstalled ? "Done" : "Add to library") {
                     model.confirmImport(applyRevisions: applyRevisions)
                 }
-                .fontWeight(.semibold).frame(minHeight: 44).contentShape(Rectangle())
+                .fontWeight(.semibold).buttonStyle(RoomyButton())
             }
             .font(Typeface.body).foregroundStyle(p.headline).buttonStyle(.plain)
             .padding(.horizontal, 24).padding(.top, 12).padding(.bottom, 24)

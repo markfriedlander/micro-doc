@@ -252,6 +252,7 @@ extension View {
 /// Who should write it: an AI MicroDoc can ask, or any other, the last one used first.
 struct WriterChoice: View {
     @State private var addingKey = false
+    @State private var sending: Sending?
     @Environment(\.palette) private var p
     let cards: Int
     let busy: String?
@@ -265,7 +266,7 @@ struct WriterChoice: View {
                 Group { switch who {
                 case AI.claude.rawValue:
                     ChoiceRow(name: "Claude", what: ClaudeAccount.shared.hasKey ? "\(ModelChoice.shared.model(.claude).name), with your key.\(cost)\(time(.claude))" : "Add your own key first.") {
-                        if ClaudeAccount.shared.hasKey { write(.claude) } else { addingKey = true }
+                        if ClaudeAccount.shared.hasKey { $sending.ask(.claude, .writing) { write(.claude) } } else { addingKey = true }
                     }
                 default: ChoiceRow(name: AI.another, what: "Copy the prompt, bring back the file.", act: copy)
                 } }
@@ -273,6 +274,7 @@ struct WriterChoice: View {
             }
         }
         .sheet(isPresented: $addingKey) { ClaudeKeyView().environment(\.palette, p) }
+        .asksBeforeSending($sending)
     }
     private func time(_ ai: AI) -> String {
         guard AskTimes.perCard(.seconds, ai, writing: true) > 0 else { return "" }

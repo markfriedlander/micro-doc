@@ -67,10 +67,11 @@ struct ReaderActions: ViewModifier {
     let model: AppModel
     func body(content: Content) -> some View {
         content
-            .accessibilityAction(named: "Next page") { model.right() }
+            // VoiceOver offers the LAST one added first (heard in the simulator, 2026-12-31): Next page, Next subject…
+            .accessibilityAction(named: "Previous subject") { model.previous() }
             .accessibilityAction(named: "Previous page") { model.left() }
             .accessibilityAction(named: "Next subject") { model.next() }
-            .accessibilityAction(named: "Previous subject") { model.previous() }
+            .accessibilityAction(named: "Next page") { model.right() }
     }
 }
 
@@ -200,8 +201,8 @@ struct PageView: View {
             .foregroundStyle(p.headline)
             .lineSpacing(1).fixedSize(horizontal: false, vertical: true)
             .accessibilityAddTraits(.isHeader)
-            .modifier(ReaderActions(model: model))
             .modifier(ReadMark(model: model, id: card.id))
+            .modifier(ReaderActions(model: model))      // after ReadMark: VoiceOver offers "Next page" first
     }
 
     private var text: some View {
@@ -272,7 +273,7 @@ struct MoreLikeThis: View {
                 Announce.say("Coming up next. Swipe up.")
             } label: {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("More like this \u{203A}").font(Typeface.body).foregroundStyle(p.headline)
+                    Text.onward("More like this").font(Typeface.body).foregroundStyle(p.headline)
                     if let name = model.constellationName(for: card) {
                         Text(name.uppercased()).smallCaps(p).accessibilityLabel(name)
                     }
@@ -381,6 +382,7 @@ struct PageFooter: View {
             if wraps {
                 VStack(alignment: .leading, spacing: 4) { canonButton; sourcesButton }
                     .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
             } else {
                 HStack(spacing: 20) { canonButton; Spacer(); sourcesButton }
                     .lineLimit(1)
@@ -520,6 +522,8 @@ struct ImageViewer: View {
     @State private var lastScale: CGFloat = 1
     @State private var offset: CGSize = .zero
     @State private var lastOffset: CGSize = .zero
+    @State private var tall: CGFloat = 0          // the picture's height for each point of width
+    @State private var wordsHeight: CGFloat = 0
 
     /// A story page's own picture, when that's what was tapped.
     private var beatPicture: Card.Picture? {
@@ -531,11 +535,51 @@ struct ImageViewer: View {
         return CardImage.source(card, mode: model.pictureMode)
     }
 
+    /// A tall picture, or large text: in the middle of the screen the picture would reach under its own words.
+    private func collide(_ s: CGSize) -> Bool {
+        let drawn = min(s.height, s.width * tall)
+        return wordsHeight > 0 && (s.height + drawn) / 2 > s.height - wordsHeight
+    }
+
     var body: some View {
-        ZStack(alignment: .bottom) {
-            p.background.ignoresSafeArea()
+        GeometryReader { geo in
+            ZStack(alignment: .bottom) {
+                if collide(geo.size) {
+                    // The words get their own part of the screen, which scrolls if it must, below the picture.
+                    VStack(spacing: 12) {
+                        picture.padding(.top, 60)
+                        ScrollView { words }.scrollBounceBehavior(.basedOnSize)
+                            .frame(height: min(wordsHeight, geo.size.height * 0.38))
+                            .background(p.background)
+                    }
+                } else {
+                    picture
+                    words
+                }
+            }
+            .frame(width: geo.size.width, height: geo.size.height, alignment: .bottom)
+        }
+        .background(p.background.ignoresSafeArea())
+        .overlay(alignment: .topTrailing) {
+            Button("Done") { model.closeImage() }
+                .smallCaps(p).textCase(.uppercase).buttonStyle(RoomyButton())
+                .padding(.horizontal, 24).padding(.top, 6)
+        }
+    }
+
+    private var words: some View {
+        caption
+            .font(Typeface.label)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 24).padding(.bottom, 12)
+            .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { wordsHeight = $0 }
+    }
+
+    @ViewBuilder private var picture: some View {
             if let src = shown {
                 PictureView(source: src, fallbackLabel: card.subject.title, framed: false)
+                    .onGeometryChange(for: CGFloat.self) { $0.size.width > 0 ? $0.size.height / $0.size.width : 0 } action: { tall = $0 }
                     .scaleEffect(scale).offset(offset)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                     .gesture(MagnificationGesture()
@@ -556,33 +600,24 @@ struct ImageViewer: View {
                         }
                     }
             }
-            caption
-                .font(Typeface.label)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, 24).padding(.bottom, 12)
-        }
-        .overlay(alignment: .topTrailing) {
-            Button("Done") { model.closeImage() }
-                .smallCaps(p).textCase(.uppercase).buttonStyle(.plain)
-                .padding(.horizontal, 24).padding(.top, 12).frame(minHeight: 44)
-        }
     }
 
     /// What the picture shows, and whose it is.
     @ViewBuilder private var caption: some View {
         if let pic = beatPicture {
             VStack(alignment: .leading, spacing: 4) {
-                if let d = pic.description { Text(pic.isDrawing ? d + " · Drawing for MicroDoc" : d).foregroundStyle(p.body) }
+                if let d = pic.description { Text(pic.isDrawing ? d + " · Drawing for MicroDoc" : d).foregroundStyle(p.body)
+                    .accessibilityLabel(pic.isDrawing ? "Drawing for MicroDoc" : d).accessibilityHidden(!pic.isDrawing) }
                 let credit = [pic.credit, pic.license].compactMap { $0 }.joined(separator: " · ")
                 if !credit.isEmpty { Text(credit).foregroundStyle(p.secondary) }
             }
-        } else if model.pictureMode == .drawings, let d = card.drawing {
+        } else if let d = card.drawing, shown?.file == d.file {       // what is showing, in either mode: never words about a picture we don't keep
             Text([d.description, "Drawing for MicroDoc"].compactMap { $0 }.joined(separator: " · "))
-                .foregroundStyle(p.secondary)
+                .foregroundStyle(p.secondary).accessibilityLabel("Drawing for MicroDoc")
         } else {
             VStack(alignment: .leading, spacing: 4) {
                 if let d = card.image.description, !(card.image.credit ?? "").contains(d) {
-                    Text(d).foregroundStyle(p.body)
+                    Text(d).foregroundStyle(p.body).accessibilityHidden(d == shown?.label)   // the picture itself says it
                 }
                 Text([card.image.credit, card.image.license].compactMap { $0 }.joined(separator: " · "))
                     .foregroundStyle(p.secondary)

@@ -15,7 +15,7 @@ struct YourAIsView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("Your AIs.").font(Typeface.endTitle).foregroundStyle(p.headline).padding(.top, 8)
+            Text("Your AIs.").pageTitle(p).padding(.top, 8)
             Text("MicroDoc can ask Claude for you, with no copying. ChatGPT and any other AI work by copying and pasting.").font(Typeface.body).foregroundStyle(p.body)
             Text("Claude").font(Typeface.body).fontWeight(.semibold).foregroundStyle(p.headline)
                 .accessibilityAddTraits(.isHeader).padding(.top, 22)
@@ -56,7 +56,7 @@ struct YourAIsView: View {
                 ForEach(c.offered[ai] ?? [], id: \.id) { Text($0.name).tag(String?.some($0.id)) }
             }
         } label: {
-            HStack { Text("Model"); Spacer(); Text(c.model(ai).name + " ›").foregroundStyle(p.secondary) }
+            HStack { Text("Model"); Spacer(); Text.onward(c.model(ai).name).foregroundStyle(p.secondary) }
                 .font(Typeface.body).foregroundStyle(p.headline)
                 .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading).underline(p).contentShape(Rectangle())
         }
@@ -64,9 +64,9 @@ struct YourAIsView: View {
     }
 
     private func action(_ s: String, strong: Bool = false, _ act: @escaping () -> Void) -> some View {
-        Button(s, action: act).buttonStyle(.plain)
+        Button(s, action: act).buttonStyle(RoomyButton(wide: true))
             .font(Typeface.body).fontWeight(strong ? .semibold : .regular).foregroundStyle(p.headline)
-            .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading).underline(p).contentShape(Rectangle())
+            .underline(p)
     }
 
 }
@@ -85,25 +85,25 @@ struct ClaudeKeyView: View {
         VStack(alignment: .leading, spacing: 14) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    Text("Your Claude key.").font(Typeface.endTitle).foregroundStyle(p.headline).padding(.top, 28)
+                    Text("Your Claude key.").pageTitle(p).padding(.top, 28)
                     Text("Paste the key you made at Anthropic. MicroDoc tries it, which is free, and keeps it in this phone\u{2019}s Keychain.")
                         .font(Typeface.body).foregroundStyle(p.body)
-                    SecureField("Key", text: $typed)
+                    SecureField("Key", text: $typed, prompt: Text("Key").foregroundStyle(p.hint)).accessibilityLabel("Key")
                         .font(Typeface.body).foregroundStyle(p.headline)
                         .textInputAutocapitalization(.never).autocorrectionDisabled().focused($focused)
                         .submitLabel(.done).onSubmit(save)
                         .padding(.vertical, 12).underline(p)
                     if let note { Text(note).font(Typeface.body).foregroundStyle(p.body) }
                     Button("Make a key at Anthropic") { openURL(ClaudeAccount.keysURL) }
-                        .smallNote(p).underline().frame(minHeight: 44)
+                        .smallNote(p).underline().buttonStyle(RoomyButton())
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
             .scrollBounceBehavior(.basedOnSize)
             FitBar {
-                Button("Cancel") { dismiss() }.frame(minHeight: 44)
+                Button("Cancel") { dismiss() }.buttonStyle(RoomyButton())
             } trailing: {
-                Button(busy ? "Trying it\u{2026}" : "Save", action: save).fontWeight(.semibold).frame(minHeight: 44)
+                Button(busy ? "Trying it\u{2026}" : "Save", action: save).fontWeight(.semibold).buttonStyle(RoomyButton())
                     .disabled(busy || typed.isEmpty)
             }
             .font(Typeface.body).foregroundStyle(p.headline).padding(.bottom, 16)

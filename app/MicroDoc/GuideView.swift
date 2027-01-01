@@ -15,6 +15,7 @@ enum Guide {
 }
 
 struct GuideView: View {
+    @Environment(AppModel.self) private var model
     @Environment(\.palette) private var p
 
     var body: some View {
@@ -33,9 +34,14 @@ struct GuideView: View {
     private func row(_ line: String, _ p: Palette) -> some View {
         let t = line.trimmingCharacters(in: .whitespaces)
         if t.hasPrefix("# ") {
-            Text(String(t.dropFirst(2))).font(Typeface.endTitle).foregroundStyle(p.headline).padding(.bottom, 4)
+            Text(String(t.dropFirst(2))).pageTitle(p).padding(.bottom, 4)
+            Button("Show me the swipes again \u{203A}") { model.showWelcome() }
+                .buttonStyle(.plain).font(Typeface.body).foregroundStyle(p.headline)
+                .hitTarget().accessibilityLabel("Show me the swipes again")
+                .padding(.bottom, 8)
         } else if t.hasPrefix("## ") {
             Text(String(t.dropFirst(3)).uppercased()).smallCaps(p)
+                .accessibilityLabel(String(t.dropFirst(3))).accessibilityAddTraits(.isHeader)
                 .padding(.top, 18)
         } else if t.hasPrefix("- ") {
             HStack(alignment: .firstTextBaseline, spacing: 10) {

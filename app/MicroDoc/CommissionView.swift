@@ -266,8 +266,9 @@ struct CommissionView: View {
         ScrollView {
         VStack(alignment: .leading, spacing: 16) {
             Text("COMMISSION A PACK").smallCaps(p).padding(.top, 24)
-            Text("What would you like to learn about?").font(Typeface.endTitle).foregroundStyle(p.headline)
-            TextField("Space, jazz, the Renaissance…", text: $topic, axis: .vertical)
+            Text("What would you like to learn about?").pageTitle(p)
+            TextField("Topic", text: $topic, prompt: Text("Space, jazz, the Renaissance…").foregroundStyle(p.hint), axis: .vertical)
+                .accessibilityLabel("Topic")
                 .font(Typeface.body).foregroundStyle(p.body)
                 .frame(minHeight: 44)
                 .padding(.vertical, 4)
@@ -275,9 +276,9 @@ struct CommissionView: View {
             Picker("Cards", selection: $count) {
                 ForEach([10, 25, 50], id: \.self) { Text("\($0) cards").tag($0) }
             }
-            .pickerStyle(.segmented).controlSize(.large)
+            .modifier(Segments()).controlSize(.large)
             VStack(alignment: .leading, spacing: 0) {
-                Text("Who should write it?").smallNote(p)
+                Text("Who should write it?").smallNote(p).accessibilityAddTraits(.isHeader)
                 WriterChoice(cards: count, busy: model.busy()) { ai in
                     let id = model.startWriting(topic: topic, count: count)
                     done(id)
@@ -292,7 +293,7 @@ struct CommissionView: View {
             }
             .padding(.top, 8)
             HStack {
-                Button("Cancel") { dismiss() }.frame(minHeight: 44).contentShape(Rectangle())
+                Button("Cancel") { dismiss() }.buttonStyle(RoomyButton())
                 Spacer()
             }
             .font(Typeface.body).foregroundStyle(p.headline).buttonStyle(.plain)
@@ -324,6 +325,7 @@ struct MakingView: View {
     @State private var last: PackRecord.Check?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var addingKey = false
+    @State private var sending: Sending?
     @Environment(\.openURL) private var openURL
 
     private var asking: Asking? { model.asking[packID] }
@@ -361,6 +363,7 @@ struct MakingView: View {
             if case .success(let url) = result { dismiss(); model.beginImport(url) }
         }
         .sheet(isPresented: $addingKey) { ClaudeKeyView().environment(\.palette, p) }
+        .asksBeforeSending($sending)
         .task(id: pack?.stage) {
             guard pack?.stage == .lookingUp else { return }
             await model.lookUpQuotes(packID) { done, of in Task { @MainActor in looked = (done, of) } }
@@ -380,7 +383,7 @@ struct MakingView: View {
         return model.cards.filter { ids.contains($0.id) }.sorted { $0.id < $1.id }.compactMap { $0.drawnPicture?.file }
     }
 
-    private func title(_ s: String) -> some View { Text(s).font(Typeface.endTitle).foregroundStyle(p.headline) }
+    private func title(_ s: String) -> some View { Text(s).pageTitle(p) }
     private func text(_ s: String) -> some View { Text(s).font(Typeface.body).foregroundStyle(p.body) }
 
     /// The check as a list that ticks itself off. Each step comes from what the AI sent back.
@@ -471,7 +474,7 @@ struct MakingView: View {
                     Group { switch who {
                     case AI.claude.rawValue where ClaudeAccount.shared.hasKey:
                         ChoiceRow(name: "Ask Claude", what: "\(ModelChoice.shared.model(.claude).name), with your key. \(capital(AskTimes.cost(cards: pack.count, .claude))), \(AskTimes.time(cards: pack.count, .claude)).\(wrote(pack, .claude) ? " Claude wrote these." : "")") {
-                            Task { await model.ask(.claude, about: packID) }
+                            $sending.ask(.claude, .checking) { Task { await model.ask(.claude, about: packID) } }
                         }
                     case AI.claude.rawValue: ChoiceRow(name: "Ask Claude", what: "Add your own key first.") { addingKey = true }
                     default: ChoiceRow(name: AI.another, what: "Copy the cards, paste back its answer.") { LastChoice.checker.value = LastChoice.other; send(pack) }
@@ -575,7 +578,7 @@ struct MakingView: View {
     }
 
     private func button(_ s: String, strong: Bool = false, _ act: @escaping () -> Void) -> some View {
-        Button(s, action: act).fontWeight(strong ? .semibold : .regular).frame(minHeight: 44).contentShape(Rectangle())
+        Button(s, action: act).fontWeight(strong ? .semibold : .regular).buttonStyle(RoomyButton())
     }
 
     @ViewBuilder private func left(_ pack: PackInTheMaking) -> some View {
