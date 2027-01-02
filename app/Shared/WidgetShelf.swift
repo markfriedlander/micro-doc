@@ -1,10 +1,10 @@
 //  WidgetShelf.swift — the few pictures the app sets out for the widget, and the link back.
 //
-//  A widget can't read the app's own storage. The app puts small copies of drawings
+//  A widget can't read the app's own storage. The app puts copies of drawings
 //  from subjects you haven't read in a folder both can open (an App Group), with a
 //  list; the widget only reads it. A tap sends microdoc://card/<ID> to the app.
 
-import Foundation
+import UIKit
 
 // ==== LEGO START: 24 Widget Shelf (Shared Folder, Picture List, Card Link) ====
 
@@ -24,6 +24,12 @@ enum WidgetShelf {
     }
     private static var listURL: URL? { folder?.appendingPathComponent("pictures.json") }
     static func imageURL(_ p: WidgetPicture) -> URL? { folder?.appendingPathComponent(p.file) }
+
+    enum Art { case drawing(LineDrawing), picture(UIImage) }
+    static func art(_ p: WidgetPicture) -> Art? {
+        guard let url = imageURL(p) else { return nil }
+        return url.pathExtension == "svg" ? LineDrawing(file: url).map(Art.drawing) : UIImage(contentsOfFile: url.path).map(Art.picture)
+    }
 
     static func load() -> [WidgetPicture] {
         guard let url = listURL, let d = try? Data(contentsOf: url) else { return [] }

@@ -16,6 +16,7 @@ enum BrowseTarget: Hashable, Identifiable {
     case packs               // the list of installed packs
     case guide               // How MicroDoc works
     case ais                 // Your AIs
+    case cloud               // iCloud: the switch and its state
     case drawings            // every drawing, in a new order each time
 
     var id: String {
@@ -27,6 +28,7 @@ enum BrowseTarget: Hashable, Identifiable {
         case .packs: return "packs"
         case .guide: return "guide"
         case .ais: return "ais"
+        case .cloud: return "cloud"
         case .drawings: return "drawings"
         }
     }
@@ -47,6 +49,7 @@ struct BrowseView: View {
     @Environment(\.palette) private var p
     @Environment(\.colorScheme) private var scheme
     @State private var path: [BrowseTarget] = []
+    @State private var width: CGFloat = 0
     @State private var pickingFile = false
     @State private var commissioning = false
     @State private var openMaking: PackInTheMaking?
@@ -60,6 +63,16 @@ struct BrowseView: View {
                 .navigationDestination(for: BrowseTarget.self) { page($0, p) }
         }
         .tint(p.secondary)
+        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
+        .fileImporter(isPresented: $pickingFile, allowedContentTypes: [.microdocPack]) { result in
+            if case .success(let url) = result { model.beginImport(url) }
+        }
+    }
+
+    /// In My Canon, and on the Packs page beside the packs you can save and remove (owner, 2027-01-01).
+    private func addFromFile(_ p: Palette) -> some View {
+        Button { pickingFile = true } label: { row(p) { Text("Add cards from a file…"); Spacer() }.contentShape(Rectangle()) }
+            .buttonStyle(.plain)
     }
 
     @ViewBuilder
@@ -73,6 +86,7 @@ struct BrowseView: View {
                     }
                 }
         } else {
+        ScrollViewReader { scroller in
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
                 switch t {
@@ -82,27 +96,32 @@ struct BrowseView: View {
                 case .packs: packsList(p)
                 case .guide: EmptyView()
                 case .ais: YourAIsView()
+                case .cloud: CloudView()
                 case .drawings: DrawingWall()
                 case .pack(let k):
                     let pack = PackStore.installed(k)
-                    list(title: pack?.title ?? "Pack", cards: model.cards(inPack: k), showYear: true, about: pack.flatMap(model.standing), p) {
+                    list(title: pack?.title ?? "Pack", cards: model.cards(inPack: k), showYear: true, about: pack.flatMap(model.standing), added: pack.flatMap { $0.packID == Library.seedPackID ? nil : $0 }, p) {
                         openMaking = pack.flatMap(model.reopen)
                     }
-                    .sheet(item: $openMaking) { m in
+                    .popUp(item: $openMaking) { m in
                         MakingView(packID: m.packID).environment(model).environment(\.colorScheme, scheme).environment(\.palette, p)
                     }
                 }
             }
+            .pageColumn(t == .canon || t == .drawings ? .infinity : 640)
             .padding(.horizontal, 24).padding(.bottom, 32)
         }
+        // Another text size moves everything: the slider stays where you can reach it.
+        .onChange(of: TextSize.shared.steps) { scroller.scrollTo("text size", anchor: .center) }
+        }
         .background(p.background.ignoresSafeArea())
+        .softTop(p)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 Button("Done") { model.browse = nil }
                     .smallCaps(p).textCase(.uppercase)
             }
         }
-        .toolbarBackground(p.background, for: .navigationBar)
         }
     }
 
@@ -126,8 +145,22 @@ struct BrowseView: View {
 
     // MARK: My Canon
 
+    /// On a wide screen your numbers stand on the left, the categories on the right.
     @ViewBuilder
     private func canon(_ p: Palette) -> some View {
+        if width >= 680, !type.isAccessibilitySize {
+            HStack(alignment: .top, spacing: 54) {
+                VStack(alignment: .leading, spacing: 0) { canonNumbers(p); canonRest(p) }.frame(maxWidth: .infinity, alignment: .leading)
+                VStack(alignment: .leading, spacing: 0) { canonCategories(p) }.frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .pageColumn(1100)           // in the middle of a wide Mac window
+        } else {
+            VStack(alignment: .leading, spacing: 0) { canonNumbers(p); canonCategories(p); canonRest(p) }.pageColumn()
+        }
+    }
+
+    @ViewBuilder
+    private func canonNumbers(_ p: Palette) -> some View {
         let s = model.canonStats
         Text("My Canon.").pageTitle(p).padding(.top, 8).padding(.bottom, 16)
         row(p) { Text("\(s.cardsRead) \(s.cardsRead == 1 ? "card" : "cards") read") ; Spacer(); Text("of \(s.cards)").foregroundStyle(p.secondary) }.accessibilityElement(children: .combine)
@@ -155,6 +188,11 @@ struct BrowseView: View {
         }
         .buttonStyle(.plain)
 
+    }
+
+    @ViewBuilder
+    private func canonCategories(_ p: Palette) -> some View {
+        let s = model.canonStats
         sectionLabel("By category", p)
         ForEach(s.categories, id: \.name) { c in
             Button { path.append(.category(c.name)) } label: {
@@ -168,7 +206,11 @@ struct BrowseView: View {
             }
             .buttonStyle(.plain)
         }
+    }
 
+    @ViewBuilder
+    private func canonRest(_ p: Palette) -> some View {
+        let s = model.canonStats
         if !s.recent.isEmpty {
             sectionLabel("Recently read", p)
             ForEach(s.recent) { card in cardRow(card, p) }
@@ -192,6 +234,19 @@ struct BrowseView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
+
+        if CloudCopy.isOffered {
+            Button { path.append(.cloud) } label: {
+                row(p) { Text("iCloud"); Spacer(); Text.onward(CloudCopy.shared.isOn ? "on" : "off").foregroundStyle(p.secondary) }.contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+        }
+
+        sectionLabel("Text size", p)
+        TextSizeSlider().id("text size")
+
+        sectionLabel("Listening", p)
+        ListeningControls(sample: model.fewLines)
 
         sectionLabel("Pictures", p)
         Picker("Pictures", selection: Binding(get: { model.pictureMode }, set: { model.pictureMode = $0 })) {
@@ -229,13 +284,7 @@ struct BrowseView: View {
             }
         }
         sectionLabel("Add to your library", p)
-        Button { pickingFile = true } label: {
-            row(p) { Text("Add cards from a file…"); Spacer() }
-        }
-        .buttonStyle(.plain)
-        .fileImporter(isPresented: $pickingFile, allowedContentTypes: [.microdocPack]) { result in
-            if case .success(let url) = result { model.beginImport(url) }
-        }
+        addFromFile(p)
         Button { commissioning = true } label: {
             row(p) { Text("Commission a pack…"); Spacer() }
         }
@@ -252,10 +301,10 @@ struct BrowseView: View {
         .confirmationDialog("Mark all \(model.cards.count) cards as unread?", isPresented: $confirmFreshStart, titleVisibility: .visible) {
             Button("Mark everything unread", role: .destructive) { model.resetReading() }
         } message: { Text("Your past reading is kept in your history; only the read marks are cleared.") }
-        .sheet(item: $openMaking) { m in
+        .popUp(item: $openMaking) { m in
             MakingView(packID: m.packID).environment(model).environment(\.colorScheme, scheme).environment(\.palette, p)
         }
-        .sheet(isPresented: $commissioning, onDismiss: {
+        .popUp(isPresented: $commissioning, onDismiss: {
             openMaking = model.making.first { $0.packID == startedPack }; startedPack = nil
         }) {
             CommissionView { startedPack = $0 }.environment(model).environment(\.colorScheme, scheme).environment(\.palette, p)
@@ -266,6 +315,8 @@ struct BrowseView: View {
     @ViewBuilder
     private func packsList(_ p: Palette) -> some View {
         Text("Packs").pageTitle(p).padding(.top, 8).padding(.bottom, 12)
+        addFromFile(p)
+        Text("Tap a pack you added to save its file or remove it.").smallNote(p).padding(.top, 8).padding(.bottom, 16)
         ForEach(PackStore.installed().reversed()) { pack in
             Button { path.append(.pack(pack.id)) } label: {
                 row(p) { Text(pack.title); Spacer(); Text("\(pack.cardIDs.count)").foregroundStyle(p.secondary) }
@@ -278,7 +329,7 @@ struct BrowseView: View {
     // MARK: Lists
 
     @ViewBuilder
-    private func list(title: String, cards: [Card], showYear: Bool, about: String? = nil, _ p: Palette, ask: @escaping () -> Void = {}) -> some View {
+    private func list(title: String, cards: [Card], showYear: Bool, about: String? = nil, added: InstalledPack? = nil, _ p: Palette, ask: @escaping () -> Void = {}) -> some View {
         Text(title).pageTitle(p).padding(.top, 8)
         Text("\(cards.filter { model.reading.read[$0.id] != nil }.count) of \(cards.count) read")
             .smallCaps(p).textCase(.uppercase)
@@ -286,8 +337,9 @@ struct BrowseView: View {
         if let about {
             Text(about).font(Typeface.body).foregroundStyle(p.body).padding(.bottom, 4)
             Button(action: ask) { row(p) { Text("Ask an AI to check it"); Spacer(); Text.onward().foregroundStyle(p.secondary) }.contentShape(Rectangle()) }
-                .buttonStyle(.plain).padding(.bottom, 12)
+                .buttonStyle(.plain)
         }
+        if let added { PackOut(pack: added) { if path.isEmpty { model.browse = nil } else { path.removeLast() } } }
         ForEach(cards) { card in cardRow(card, p, showYear: showYear) }
         let readIDs = cards.map(\.id).filter { model.reading.read[$0] != nil }
         HStack(spacing: 24) {

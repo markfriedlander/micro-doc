@@ -782,7 +782,7 @@ extension AppModel {
         replace(new, except: open == nil ? nil : page)
         if let open { held[open] = new[open] }
         for id in new.keys where id != open && reading.read[id] != nil { returnUpdated(id) }
-        reading.save()
+        saveReading()
         bringBackUpdated()
     }
 
@@ -795,7 +795,7 @@ extension AppModel {
 
     private func returnUpdated(_ id: String) {
         reading.markUnread(id)
-        reading.updated = (reading.updated ?? []).union([id])
+        reading.setUpdated(id, true)
     }
 
     /// Updated cards are dealt again, spaced out, soon after the one you're on.

@@ -13,6 +13,8 @@ struct RecallView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.palette) private var p
     @Environment(\.dynamicTypeSize) private var type
+    @Environment(\.legibilityWeight) private var legibility
+    @Environment(\.fold) private var fold
 
     var body: some View {
         if model.revealedRecalls.contains(card.id) {
@@ -24,28 +26,24 @@ struct RecallView: View {
 
     private var veil: some View {
         GeometryReader { geo in
+            let m = PageMetrics.of(geo.size, safeArea, type, legibility, fold: fold)
             PageFrame(safeArea: safeArea) {
                 FitBar { Text("WHAT DO YOU REMEMBER?") } trailing: { Text(card.category.uppercased()) }
                     .frame(minHeight: PageMetrics.headerMin)
             } middle: {
-                Spacer(minLength: PageMetrics.airMin)
                 // The recall cue: the house drawing (made to carry the subject's central
                 // idea), or the picture when there is no drawing.
-                CardImage(card: card, preferDrawing: true)
-                    .frame(maxWidth: .infinity)
-                    .frame(height: min(geo.size.width * 0.75, (geo.size.height - safeArea.top - safeArea.bottom) * (type.isAccessibilitySize ? 0.22 : 0.34)))
-                Text(card.subject.title)
-                    .font(Typeface.headline).foregroundStyle(p.headline)
-                    .multilineTextAlignment(.center)
-                    .frame(maxWidth: .infinity)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .padding(.top, 28)
-                Text("Think it over, then tap to see it again.")
-                    .font(Typeface.closing).foregroundStyle(p.secondary)
-                    .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: .infinity)
-                    .padding(.top, 14)
-                Spacer(minLength: PageMetrics.airMin)
+                if m.isWide {
+                    SeeAndRead(metrics: m) { CardImage(card: card, preferDrawing: true) } read: { cue(m, .leading) }
+                } else {
+                    Spacer(minLength: PageMetrics.airMin)
+                    CardImage(card: card, preferDrawing: true)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: m.pictureHeight(share: type.isAccessibilitySize ? 0.22 : 0.34))
+                        .padding(.bottom, 28)
+                    cue(m, .center)
+                    Spacer(minLength: PageMetrics.airMin)
+                }
             } footer: {
                 FitBar { Text("MICRODOC / \(card.number)") } trailing: { Text("TAP TO SEE") }
                     .frame(minHeight: PageMetrics.footerMin)
@@ -58,6 +56,16 @@ struct RecallView: View {
             .accessibilityAddTraits(.isButton).accessibilityInputLabels(["Tap to see"])
         }
         .background(p.background)
+    }
+
+    @ViewBuilder private func cue(_ m: PageMetrics, _ side: HorizontalAlignment) -> some View {
+        VStack(alignment: side, spacing: 14) {
+            Text(card.subject.title).font(m.headlineFont).foregroundStyle(p.headline)
+            Text("Think it over, then tap to see it again.").font(Typeface.closing).foregroundStyle(p.secondary)
+        }
+        .multilineTextAlignment(side == .center ? .center : .leading)
+        .fixedSize(horizontal: false, vertical: true)
+        .frame(maxWidth: .infinity, alignment: side == .center ? .center : .leading)
     }
 }
 

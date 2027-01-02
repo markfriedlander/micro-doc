@@ -163,11 +163,18 @@ final class MicroDocAuditTests: XCTestCase {
               proof: [.text("END OF THE LIBRARY"), .textPrefix("You\u{2019}ve reached the end")], attach: true),
 
         // Added 2026-12-31: the screens no audit had reached. Not run yet.
-        Route(tag: "welcome-1", steps: toWelcome, proof: [.text("WELCOME"), .text("Page 1 of 3")]),
-        Route(tag: "welcome-2", steps: toWelcome + [.swipe(.left, arrives: .text("Page 2 of 3"))],
-              proof: [.text("WELCOME"), .text("Page 2 of 3")]),
-        Route(tag: "welcome-3", steps: toWelcome + [.swipe(.left, arrives: .text("Page 2 of 3")), .swipe(.left, arrives: .text("Page 3 of 3"))],
-              proof: [.text("WELCOME"), .text("Page 3 of 3")]),
+        Route(tag: "welcome-1", steps: toWelcome, proof: [.text("WELCOME"), .text("Page 1 of 4")]),
+        Route(tag: "welcome-2", steps: toWelcome + [.swipe(.left, arrives: .text("Page 2 of 4"))],
+              proof: [.text("WELCOME"), .text("Page 2 of 4")]),
+        Route(tag: "welcome-3", steps: toWelcome + [.swipe(.left, arrives: .text("Page 2 of 4")), .swipe(.left, arrives: .text("Page 3 of 4"))],
+              proof: [.text("WELCOME"), .text("Page 3 of 4")]),
+        Route(tag: "welcome-4", steps: toWelcome + [.swipe(.left, arrives: .text("Page 2 of 4")), .swipe(.left, arrives: .text("Page 3 of 4")), .swipe(.left, arrives: .text("Page 4 of 4"))],
+              proof: [.text("WELCOME"), .text("Page 4 of 4")]),
+        // The switch itself is never tapped: on the phone that would start a real copy.
+        Route(tag: "icloud", steps: [.tap(canonButton), .tap(.buttonPrefix("iCloud"))], proof: [.text("iCloud.")]),
+        // An added pack's page. Needs that pack in the library: run "import" or "pack-check" first.
+        Route(tag: "added-pack", steps: [.tap(canonButton), .tap(.buttonContains(" cards from ")), .tap(.buttonPrefix("Machines"))],
+              proof: [.buttonPrefix("Ask an AI to check it"), listCount], onRequest: true),
         Route(tag: "drawings", steps: [.tap(canonButton), .tap(.buttonPrefix("Browse by drawing"))], proof: [.text("By drawing.")]),
         Route(tag: "picture", steps: [.tap(.tallButton)], proof: [.buttonMatches("(?i)done")]),   // the test still lists the card behind it; VoiceOver doesn't
         Route(tag: "your-ais", steps: [.tap(canonButton), .tap(.buttonPrefix("Your AIs"))], proof: [.text("Your AIs.")]),

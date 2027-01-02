@@ -21,7 +21,7 @@ enum PictureMode: String, CaseIterable { case photos, drawings }
 @Observable
 final class AppModel {
     /// Cards in reading order (varied mix; see ReadingOrder).
-    private(set) var cards: [Card] { didSet { cardIDs = Set(cards.map(\.id)); deck = cards.map(DeckItem.subject); buildRelatives() } }
+    private(set) var cards: [Card] { didSet { cardIDs = Set(cards.map(\.id)); deck = cards.map(DeckItem.subject); buildRelatives(); WatchLink.shared.cardsChanged() } }
     /// What the vertical pager shows: the reading order, with returning subjects
     /// slipped in now and then. `page` indexes this.
     private(set) var deck: [DeckItem] = []
@@ -46,7 +46,9 @@ final class AppModel {
     /// Cards with a drawing of ours, as its own or as the card's main picture (the 28 early diagrams).
     var drawingCount: Int { cards.filter { $0.drawnPicture != nil }.count }
     /// Testing override for text size; nil = follow the system setting.
-    var dynamicTypeOverride: DynamicTypeSize?
+    var dynamicTypeOverride: DynamicTypeSize? {
+        get { TextSize.shared.fixed } set { TextSize.shared.fixed = newValue }
+    }
     var browserURL: URL?
     /// Image pages ("See") open without Reader, which would strip the picture.
     var browserAllowsReader = true
@@ -86,6 +88,7 @@ final class AppModel {
     var effectiveColorScheme: ColorScheme = .light
 
     private var pageShownAt = Date()
+    private var startedLocked = false
     /// Reading time: the last moment you turned a page (nil while the app is in the background).
     private var lastActivity: Date? = Date()
 
@@ -98,7 +101,7 @@ final class AppModel {
             storeBuild: store, appInFront: inFront,
             onLastPage: welcomePage == nil && item != nil && item?.isRecall == false && pages > 1 && currentSubPage == pages - 1,
             somethingOpen: browse != nil || browserURL != nil || linksCardID != nil || enlargedImageCardID != nil
-                || openMaking != nil || pendingImport != nil || importMessage != nil,
+                || openMaking != nil || pendingImport != nil || importMessage != nil || Listener.shared.isPlaying,
             packBusy: !asking.isEmpty || making.contains { $0.stage == .lookingUp },
             voiceOver: UIAccessibility.isVoiceOverRunning,
             finished: finished,
@@ -109,6 +112,14 @@ final class AppModel {
     var making: [PackInTheMaking] = Making.all()
     /// The pack whose page is open over the reader.
     var openMaking: String?
+    /// The room the reader's pages have now, and the text size, for testing.
+    @ObservationIgnored var pageMetrics: PageMetrics? { didSet { if oldValue != pageMetrics { Listener.shared.pagesRecut() } } }
+    /// The listening controls, over the page (press and hold LISTEN or PAUSE).
+    var listeningControls = false
+    /// Something you read or do lies over the page, so MicroDoc stops reading to you meanwhile.
+    var isCovered: Bool {
+        browse != nil || browserURL != nil || linksCardID != nil || openMaking != nil || pendingImport != nil || importMessage != nil || welcomePage != nil
+    }
     private var arrivedMaking: String?
     let pageReader = PageReader()
     /// Questions out with an AI, by pack (DirectLine.swift).
@@ -119,12 +130,14 @@ final class AppModel {
     /// The first-time lesson's page while it is up; nil from then on (Welcome.swift).
     var welcomePage: Int?
     var importMessage: String?
+    /// The first card of a pack just added, offered with the message.
+    var importedFirst: String?
 
 
     init() {
+        PackStore.letGoOfOldCopy()
         PackStore.sweepOrphans()
         PackStore.pruneSuperseded()
-        Library.installSeedIfNeeded()
         let library = PackStore.loadCards()
         var state = ReadingState.load()
         if state.orderSeed == nil { state.orderSeed = UInt64.random(in: 1...UInt64.max); state.save() }
@@ -140,11 +153,53 @@ final class AppModel {
         if Welcome.isDue(state) { welcomePage = 0 }
         bringBackUpdated()
         listenForAnswers()
+        CloudCopy.shared.start(self)
+        Listener.shared.model = self
+        WatchLink.shared.start(self)
+        startedLocked = KeptFile.anyUnopened
+        guard startedLocked else { return }
+        NotificationCenter.default.addObserver(forName: UIApplication.protectedDataDidBecomeAvailableNotification, object: nil, queue: .main) { [weak self] _ in
+            MainActor.assumeIsolated { self?.readAgain() }
+        }
     }
+
+    /// iCloud can start MicroDoc in the background after the iPhone was restarted and before it is
+    /// first unlocked, when nothing that is yours can be opened. Nothing was written over
+    /// (KeptFile); here it is read after all, before you see the app.
+    func readAgain() {
+        guard startedLocked, UIApplication.shared.isProtectedDataAvailable else { return }
+        PackStore.letGoOfOldCopy(); PackStore.sweepOrphans(); PackStore.pruneSuperseded()
+        let library = PackStore.loadCards(), waiting = Making.all()
+        var state = ReadingState.load()
+        guard !KeptFile.isUnopened(ReadingState.fileURL) else { return }
+        startedLocked = false
+        if state.orderSeed == nil { state.orderSeed = UInt64.random(in: 1...UInt64.max); state.save() }
+        let kept = UserDefaults.standard
+        if let a = kept.string(forKey: "appearance").flatMap(AppearanceChoice.init) { appearance = a }
+        if let m = kept.string(forKey: "pictureMode").flatMap(PictureMode.init) { pictureMode = m }
+        if let r = kept.object(forKey: "sourcesInReader") as? Bool { sourcesInReader = r }
+        if let d = kept.object(forKey: "sourcesDark") as? Bool { sourcesDark = d }
+        reading = state; making = waiting
+        pageShownAt = Date(); lastActivity = Date()      // what was on screen until now wasn't read
+        cards = ReadingOrder.arrange(library, seed: state.orderSeed!, unreadFirst: Self.orderPrefersUnread ? Set(state.read.keys) : nil)
+        if let last = state.lastCardID, let i = deck.firstIndex(where: { !$0.isRecall && $0.card.id == last }) { page = i }
+        welcomePage = Welcome.isDue(state) ? 0 : nil
+        bringBackUpdated()
+        CloudCopy.shared.start(self)
+    }
+
+    /// Your marks, kept at once; and, if iCloud is on, for your other devices a little later. The Watch hears too.
+    func saveReading() { reading.save(); CloudCopy.shared.soon(); WatchLink.shared.soon() }
 
     var currentItem: DeckItem? { deck.indices.contains(page) ? deck[page] : nil }
     var currentCard: Card? { currentItem?.card }
     var isAtEnd: Bool { page == deck.count }
+    /// The opening of the subject you are on, to hear the voice with: whole sentences, at least 120 characters.
+    var fewLines: String {
+        let words = (currentCard ?? cards.first)?.body ?? ""
+        let end = Sentences.split(words).first { words.distance(from: words.startIndex, to: $0.upperBound) >= 120 }?.upperBound ?? words.endIndex
+        return String(words[..<end])
+    }
     var readCount: Int { cards.filter { reading.read[$0.id] != nil }.count }
     var enlargedCard: Card? { cards.first { $0.id == enlargedImageCardID } }
 
@@ -175,7 +230,7 @@ final class AppModel {
         guard welcomePage != nil else { return }
         welcomePage = nil; Welcome.done = true
         pageShownAt = Date(); lastActivity = Date()
-        if let c = currentCard { reading.lastCardID = c.id; reading.save() }
+        if let c = currentCard { reading.lastCardID = c.id; saveReading() }
     }
     var currentSubPage: Int { currentCard.map { subPages[$0.id] ?? 0 } ?? 0 }
     var currentPageCount: Int { currentCard.map { pageCounts[$0.id] ?? 1 } ?? 1 }
@@ -186,9 +241,10 @@ final class AppModel {
         subPages[id] = n
         noteActivity()
         let count = pageCounts[id] ?? 1
-        if count > 1, n == count - 1, reading.read[id] == nil {
-            reading.markRead(id); reading.save()
+        if count > 1, n == count - 1, reading.read[id] == nil, !Listener.shared.withholdsMarks {
+            reading.markRead(id); saveReading()
         }
+        if id == currentCard?.id { Listener.shared.moved() }
     }
     func closeImage() { enlargedImageCardID = nil; enlargedBeat = nil }
     /// From the end page: back to the first subject (same order; nothing is reset).
@@ -281,7 +337,7 @@ final class AppModel {
         if let last = lastActivity {
             let gap = min(max(0, now.timeIntervalSince(last)), ReadingState.longestCountedPause)
             var all = reading.readingSeconds ?? [:]
-            all[Self.dayKey(now), default: 0] += gap
+            if !Listener.shared.withholdsMarks { all[Self.dayKey(now), default: 0] += gap }
             reading.readingSeconds = all
         }
         lastActivity = ending ? nil : now
@@ -355,24 +411,19 @@ final class AppModel {
         guard !revealedRecalls.contains(c.id) else { return }
         noteActivity()
         revealedRecalls.insert(c.id)
-        var all = reading.recall ?? [:]
-        all[c.id] = .init(step: (all[c.id]?.step ?? 0) + 1, last: Date())
-        reading.recall = all
-        reading.save()
+        reading.markReturned(c.id)
+        saveReading()
     }
     func go(to id: String, animated: Bool = true) -> Bool {
         guard let i = deck.firstIndex(where: { !$0.isRecall && $0.card.id == id }) else { return false }
         if animated { Motion.animate { page = i } } else { page = i }
         return true
     }
-    /// The Sources button: straight to the one link, or the links page when there are several.
-    /// A card from an added pack always gets the page: it says who wrote and checked it.
+    /// The Sources button: always the page with everything the card was checked against (owner,
+    /// 2026-12-31: 94 cards with a single link used to skip it).
     @discardableResult
     func openSource(_ card: Card? = nil) -> Bool {
-        guard let c = card ?? currentCard else { return false }
-        let links = c.readerLinks
-        if links.count == 1, PackStore.addedPack[c.id] == nil { open(links[0]); return true }
-        if links.isEmpty { return false }
+        guard let c = card ?? currentCard, !c.readerLinks.isEmpty else { return false }
         linksCardID = c.id
         return true
     }
@@ -401,12 +452,18 @@ final class AppModel {
 
     /// Something opened the app: a tap on the widget (a card), or a pack file.
     func receive(_ url: URL) {
+        clearTheWay()
         if let id = WidgetShelf.cardID(in: url) { jump(to: id) } else { beginImport(url) }
+    }
+    /// Closes whatever lies over the reader, so that what was tapped outside MicroDoc isn't hidden behind it.
+    private func clearTheWay() {
+        openMaking = nil; linksCardID = nil; browserURL = nil
+        if enlargedImageCardID != nil { closeImage() }
     }
 
     func beginImport(_ url: URL) {
         browse = nil
-        importMessage = nil
+        importMessage = nil; importedFirst = nil
         if let old = pendingImport { PackStore.discard(old); pendingImport = nil }
         do { pendingImport = try PackStore.stage(url, against: cards) }
         catch { importMessage = error.localizedDescription }
@@ -415,12 +472,17 @@ final class AppModel {
     func confirmImport(applyRevisions: Bool) {
         guard let p = pendingImport else { return }
         pendingImport = nil
+        // A newer file of a pack you have, with the very same cards (only its pictures are new):
+        // nothing in it needs checking again, and what is known about it stays.
+        let sameCards = installedPack(p.manifest.pack_id.lowercased()) != nil && p.identical.count == p.cards.count
         do {
             try PackStore.commit(p, applyRevisions: applyRevisions)
             reloadLibrary()
+            if sameCards, !p.alreadyInstalled { importMessage = "“\(p.manifest.title)” is up to date. Its cards are the same."; return }
             if !p.alreadyInstalled, packArrived(p) { return }   // its own page takes over
             importMessage = p.alreadyInstalled ? "“\(p.manifest.title)” is already in your library."
                 : "Added \(p.newCards.count) new \(p.newCards.count == 1 ? "card" : "cards") from “\(p.manifest.title)”."
+            importedFirst = p.cards.first { c in p.newCards.contains { $0.id == c.id } }?.id
         } catch {
             importMessage = "Nothing was changed. \(error.localizedDescription)"
         }
@@ -434,9 +496,33 @@ final class AppModel {
     /// Re-read installed packs; keep your place by card ID.
     func reloadLibrary() {
         let here = currentCard?.id
+        // The card on screen gets its time now; the page number is about to mean another one.
+        if welcomePage == nil, case .subject(let c)? = currentItem { recordDwell(c) }
+        pageShownAt = Date()
         cards = ReadingOrder.arrange(PackStore.loadCards(), seed: reading.orderSeed ?? 1,
                                      unreadFirst: Self.orderPrefersUnread ? Set(reading.read.keys) : nil)
-        if let here, let i = deck.firstIndex(where: { !$0.isRecall && $0.card.id == here }) { page = i }
+        if let here, let i = deck.firstIndex(where: { !$0.isRecall && $0.card.id == here }) { page = i } else { page = min(page, deck.count) }
+    }
+
+    /// Packs came or went through iCloud. New versions of cards go in where they are; the one on
+    /// screen waits until you leave it.
+    func packsArrived() {
+        let new = PackStore.loadCards(), old = Dictionary(cards.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        guard Set(new.map(\.id)) == cardIDs else { return reloadLibrary() }
+        let changed = Dictionary(new.filter { Hash.content($0) != old[$0.id].map(Hash.content) }.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        guard !changed.isEmpty else { return }
+        let open = currentItem.flatMap { $0.isRecall ? nil : $0.card.id }.flatMap { changed[$0] != nil ? $0 : nil }
+        replace(changed, except: open == nil ? nil : page)
+        if let open { held[open] = changed[open] }
+    }
+
+    /// A new device starts where the last one was.
+    func start(at card: String, order: UInt64) {
+        pageShownAt = Date()                             // the time so far belongs to another order
+        reading.orderSeed = order; reading.lastCardID = card
+        cards = ReadingOrder.arrange(PackStore.loadCards(), seed: order, unreadFirst: nil)
+        if let i = deck.firstIndex(where: { !$0.isRecall && $0.card.id == card }) { page = i }
+        saveReading()
     }
 
     // MARK: Commission
@@ -474,10 +560,31 @@ final class AppModel {
         let m = making.first { $0.packID == pack.packID.lowercased() }, record = PackRecord.load(pack.packID)
         guard pack.packID != Library.seedPackID else { return nil }
         guard m != nil || record != nil else { return "Added from a file. MicroDoc has no record of who wrote or checked it." }
-        var names: [String] = []
-        for c in record?.checks ?? [] { if let n = c.checkedBy, !names.contains(n) { names.append(n) } }
-        let checked = names.isEmpty ? "Not checked by a second AI." : "Checked by \(names.formatted(.list(type: .and)))."
-        return [m?.writtenBy.map { "Written by \($0)." }, checked].compactMap { $0 }.joined(separator: " ")
+        let c = credits(pack)
+        let checked = c.checkedBy.isEmpty ? "Not checked by a second AI." : "Checked by \(c.checkedBy.formatted(.list(type: .and)))."
+        let said = [c.writtenBy.map { "Written by \($0)." }, checked].compactMap { $0 }.joined(separator: " ")
+        return c.saidByFile == true && record?.checks.isEmpty == true ? "Added from a file, which says: \(said.prefix(1).lowercased() + said.dropFirst())" : said
+    }
+    /// The names alone: from here, and from the file it came in.
+    func credits(_ pack: InstalledPack) -> PackCredits {
+        let record = PackRecord.load(pack.packID)
+        var c = record?.credits ?? PackCredits()
+        c.writtenBy = making.first { $0.packID == pack.packID.lowercased() }?.writtenBy ?? c.writtenBy
+        for n in (record?.checks ?? []).compactMap(\.checkedBy) where !c.checkedBy.contains(n) { c.checkedBy.append(n) }
+        return c
+    }
+
+    /// Take a pack out of the library. Your reading history stays, and should the pack come
+    /// back, so do its read marks.
+    func remove(_ pack: InstalledPack) {
+        let id = pack.packID.lowercased()
+        guard asking[id] == nil else { return }
+        CloudCopy.shared.packRemoved(id)
+        PackStore.remove(packID: pack.packID)
+        forgetMaking(id)
+        let gone = Set(pack.cardIDs)
+        returnStack.removeAll(where: gone.contains); held = held.filter { !gone.contains($0.key) }
+        reloadLibrary()
     }
     /// The same for one card, at the foot of its Sources page (owner, 2026-12-29: there, not on the card).
     func standing(ofCard id: String) -> String? { PackStore.addedPack[id].flatMap { standing($0) } }
@@ -511,6 +618,13 @@ final class AppModel {
     private func packArrived(_ p: ImportPreview) -> Bool {
         let id = p.manifest.pack_id.lowercased()
         let asked = making.first { $0.packID == id }
+        // Written and checked before it was given to you: nothing to wait for.
+        if asked == nil, let c = p.manifest.credits, !c.checkedBy.isEmpty {
+            var record = PackRecord.load(p.manifest.pack_id) ?? PackRecord(packID: p.manifest.pack_id, title: p.manifest.title)
+            record.credits = PackCredits(writtenBy: c.writtenBy.map { String($0.prefix(40)) }, checkedBy: c.checkedBy.prefix(4).map { String($0.prefix(40)) }, saidByFile: true)
+            try? record.save()
+            return false
+        }
         let quotes = Making.installed(p.manifest.pack_id)?.cards.contains { c in
             (c["sources"] as? [[String: Any]] ?? []).contains { $0["quote"] != nil } } ?? false
         guard asked != nil || quotes else { return false }
@@ -630,10 +744,11 @@ final class AppModel {
                           categories: cats, recent: Array(recent))
     }
 
-    /// Clears every read mark (testing). Order and position are kept.
+    /// Start fresh: clears every read mark. Order and position are kept.
     func resetReading() {
         for id in Array(reading.read.keys) { reading.markUnread(id) }
-        reading.save()
+        reading.startedFresh = Date().wholeSecond
+        saveReading()
     }
 
     /// Set out fresh pictures for the widget: subjects you haven't read.
@@ -642,7 +757,7 @@ final class AppModel {
     /// Mark any set of cards read or unread (card, category, era, pack — or everything).
     func setRead(_ ids: [String], _ isRead: Bool) {
         for id in ids { isRead ? reading.markRead(id) : reading.markUnread(id) }
-        reading.save()
+        saveReading()
     }
 
     func cards(inPack packKey: String) -> [Card] {
@@ -656,7 +771,7 @@ final class AppModel {
         let id = currentCard?.id
         reading.orderSeed = UInt64.random(in: 1...UInt64.max)
         cards = ReadingOrder.arrange(cards, seed: reading.orderSeed!, unreadFirst: nil)
-        reading.save()
+        saveReading()
         if let id, let i = deck.firstIndex(where: { !$0.isRecall && $0.card.id == id }) { page = i } else { page = 0 }
     }
 
@@ -664,12 +779,13 @@ final class AppModel {
     /// read; a deep one is seen (it becomes read when you reach its last page).
     func commitDwell(force: Bool = false) {
         noteActivity(ending: true)
-        guard welcomePage == nil, let card = currentCard else { reading.save(); return }
+        guard welcomePage == nil, let card = currentCard else { saveReading(); return }
         recordDwell(card, force: force)
-        reading.save()
+        saveReading()
     }
 
     private func recordDwell(_ card: Card, force: Bool = false) {
+        guard !Listener.shared.withholdsMarks else { return }       // heard on the way to sleep
         let dwell = Date().timeIntervalSince(pageShownAt)
         if !card.isDeep {
             // A one-card subject (cover + its closing thought) is read after a few
@@ -686,7 +802,7 @@ final class AppModel {
         if deck.indices.contains(old), case .subject(let c) = deck[old] {
             recordDwell(c)
             // Seen once is enough for "Updated".
-            if Date().timeIntervalSince(pageShownAt) >= ReadingState.seenAfterSeconds { reading.updated?.remove(c.id) }
+            if Date().timeIntervalSince(pageShownAt) >= ReadingState.seenAfterSeconds { reading.setUpdated(c.id, false) }
             letGo(c.id)
         }
         noteActivity()
@@ -700,7 +816,8 @@ final class AppModel {
         if page > old { maybeSlipInRecall() }
         pageShownAt = Date()
         if let card = currentCard { reading.lastCardID = card.id }
-        reading.save()
+        saveReading()
+        Listener.shared.moved(forward: page > old)
     }
 }
 

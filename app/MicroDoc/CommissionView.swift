@@ -8,6 +8,13 @@ import UIKit
 // ==== LEGO START: 18 Commission a Pack (Prompt Builder, Sheet) ====
 
 enum CommissionPrompt {
+    /// How every drawing is made, whichever way the cards come.
+    private static let lineArt = """
+        - Style: black line art with generous empty space, simple enough to read at a glance and carefully built from real shapes: <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'>. Fill only small accents (fill='currentColor'). Every card's drawing carries one short UPPERCASE caption near the bottom, one to four words that add something to the picture ("ONLY ONE LOOKED", "NINE WORDS"), not the subject's name: <text x='100' y='142' text-anchor='middle' font-size='7.5' letter-spacing='2' fill='currentColor' stroke='none'>.
+        - Size, the same for every drawing: always that 200 × 150 frame. The drawing itself sits in the middle of x 15 to 185 and y 15 to 120, usually about 150 wide or 90 tall, so that one drawing isn't tiny beside the next. Nothing but the caption goes below y 125. Main lines are 1.5 wide, finer detail 1.
+        - Use only path, line, polyline, polygon, circle, ellipse, rect, text and g. No styles, colours, gradients, images, clips or definitions.
+        """
+
     /// A free block of 100 IDs in the commissioned range (MD500000–MD999999), avoiding
     /// anything installed. Studio cards use MD000001+, so the ranges never meet.
     static func reserveBlock(avoiding ids: Set<String>) -> Int {
@@ -74,16 +81,17 @@ enum CommissionPrompt {
         - Research every card. Use at least 2 credible sources from 2 different sites, at least one primary or institutional (museum, agency, the original paper, the author, the official site). Wikipedia may help you find sources but never counts.
         - Every factual claim must be supported by a page you actually loaded. Never invent facts, quotes, URLs or IDs. If you can't verify something, leave it out.
         - After writing all the cards, do a separate fact-check pass as a skeptical reviewer. Re-open the sources, check every claim, and fix or drop anything unsupported.
-        - sources: [{"title": "<real page title>", "url": "https://...", "supports": "<the claim in your card this backs>", "quote": "<the exact words on that page that back it, copied character for character; five to fifteen words are enough>"}]. One entry per claim: a page that backs three claims appears three times, each time with its own words from the page; "quoted above" is not a quote, and an entry without one can't be checked. Every factual statement in the headline, turn, body, story, meaning and date needs its own entry. My app opens each page and looks for the quote, so copy it, never retype or tidy it; "…" may mark words you left out. The first source is the "Source" link I'll tap to read further, so make it the best page for a curious reader. HTTPS only.
+        - sources: [{"title": "<real page title>", "url": "https://...", "supports": "<the claim in your card this backs>", "quote": "<the exact words on that page that back it, copied character for character; five to fifteen words are enough>"}]. One entry per claim: a page that backs three claims appears three times, each time with its own words from the page; "quoted above" is not a quote, and an entry without one can't be checked. Every factual statement in the headline, turn, body, story, meaning and date needs its own entry. My app opens each page and looks for the quote, so copy it, never retype or tidy it; "…" may mark words you left out. The first source is the one I'll tap to read further, so make it the best page for a curious reader. HTTPS only.
         - experience (optional): [{"type": "apple_music" | "youtube" | "web", "url": "https://...", "label": "Listen to …"}]. Only add a link you confirmed is the exact album, track or clip. For Apple Music, use the iTunes Search API `collectionViewUrl` or `trackViewUrl`.
 
         ## 4. Images (one per card): keep only what's free, link the rest
         - Keep a copy ONLY of images that are public domain, CC0, CC BY/BY-SA or US-government works (old masters from museum open-access collections, Wikimedia Commons files with such a licence, NASA, the Library of Congress). Download the original file (Wikimedia: https://commons.wikimedia.org/wiki/Special:FilePath/<File_name>), JPG or PNG, ≤ 2400 px on the long edge (downscale if larger). **Never upscale.** Save it as assets/<ID>.jpg or .png.
         - Everything else (album and book covers, film and TV posters, modern photographs): do NOT download it. Link to it instead: "image": {"status": "linked", "file": null, "link": "https://<a stable page showing it: the Apple Music album page, the studio's page, the Wikipedia file page>", "description": "...", "credit": "..."}.
-        - A story beat may carry its own picture when seeing it carries that beat's idea (at most two or three per card), same rule: only free images are kept. "picture": {"kind": "image" | "drawing", "file": "<ID>-b<N>.jpg or .png", "description", "credit", "license"}. Drawings are PNG line art as below.
-        - EVERY card also gets an original drawing, its "drawing" (I read in a drawings mode, and it's the only picture when the image is linked). Draw it yourself with Python (Pillow): black lines on a transparent background, 1200×900 px, strokes about 8 px, rounded ends, generous empty space, no fill except small accents, and one short UPPERCASE caption in a monospace font near the bottom: one to four words that add something to the picture ("ONLY ONE LOOKED", "NINE WORDS"), not the subject's name. It should explain the card's central idea (the structure, the moment, the gesture), not decorate, and never pass as a copy of a real work. Save it as assets/<ID>-drawing.png and add "drawing": {"file": "<ID>-drawing.png", "description": "<what it shows>"}.
-        - For ideas and practices you may also draw an original diagram as the image itself: monochrome black line art on a transparent background, saved as PNG, with "render": "template" so the app tints it for light and dark mode. Never draw something to stand in for a real work, place or person.
-        - image: {"status": "obtained" | "diagram" | "linked" | "missing", "file": "<ID>.jpg" or null, "render": "original" | "template", "description": "...", "credit": "<creator · source>", "license": "<license as stated on the file page>", "link": "<for linked>"}.
+        - A story beat may carry its own picture when seeing it carries that beat's idea (at most two or three per card), same rule: only free images are kept. "picture": {"kind": "image" | "drawing", "file": "<ID>-b<N>.jpg, .png or, for a drawing, .svg", "description", "credit", "license"}. Drawings are SVG line art as below.
+        - EVERY card also gets an original drawing, its "drawing" (I read in a drawings mode, and it's the only picture when the image is linked). Write it yourself as an SVG file; my app draws it live, sharp at any size. It should explain the card's central idea (the structure, the moment, the gesture), not decorate, and never pass as a copy of a real work. Save it as assets/<ID>-drawing.svg and add "drawing": {"file": "<ID>-drawing.svg", "description": "<what it shows>"}.
+        \(lineArt)
+        - For ideas and practices you may also draw an original diagram as the image itself: the same SVG line art, saved as assets/<ID>.svg, with "render": "template" so the app tints it for light and dark mode. Never draw something to stand in for a real work, place or person.
+        - image: {"status": "obtained" | "diagram" | "linked" | "missing", "file": "<ID>.jpg", "<ID>.svg" for a diagram, or null, "render": "original" | "template", "description": "...", "credit": "<creator · source>", "license": "<license as stated on the file page>", "link": "<for linked>"}.
         - links (optional): [{"kind": "read" | "watch" | "see", "title": "...", "url": "https://..."}], the 1–3 best places for me to go further (an article, a trailer); not every source you used.
 
         ## 5. IDs and fields
@@ -97,10 +105,11 @@ enum CommissionPrompt {
         Put the cards in `cards.json` as {"cards": [...]} and the images in `assets/`. Then run this script exactly. It writes the manifest with checksums and stores the files uncompressed, which my app requires:
 
         ```python
-        import hashlib, json, os, zipfile, datetime
+        import hashlib, json, os, zipfile, datetime, xml.dom.minidom
         files = {"cards.json": open("cards.json", "rb").read()}
         for f in sorted(os.listdir("assets")):
             files["assets/" + f] = open(os.path.join("assets", f), "rb").read()
+            if f.endswith(".svg"): assert xml.dom.minidom.parseString(files["assets/" + f]).documentElement.getAttribute("viewBox"), f"{f}: no viewBox"
         cards = json.loads(files["cards.json"])["cards"]
         for c in cards:
             f = (c.get("image") or {}).get("file")
@@ -131,8 +140,7 @@ enum CommissionPrompt {
 
         ## 4. Pictures: one drawing per card, described as SVG
         - EVERY card gets an original drawing: "drawing": {"svg": "<svg ...>...</svg>", "description": "<what it shows>"}. It should explain the card's central idea (the structure, the moment, the gesture), not decorate, and never pass as a copy of a real work.
-        - Style: black line art with generous empty space, simple enough to read at a glance and carefully built from real shapes: <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'>. Fill only small accents (fill='currentColor'). Every card's drawing carries one short UPPERCASE caption near the bottom, one to four words that add something to the picture ("ONLY ONE LOOKED", "NINE WORDS"), not the subject's name; keep the space under y='130' clear for it: <text x='100' y='142' text-anchor='middle' font-size='7' letter-spacing='1.5' fill='currentColor' stroke='none'>.
-        - Use only path, line, polyline, polygon, circle, ellipse, rect, text and g. No styles, colours, gradients, images, clips or definitions. Use single quotes inside the SVG, so it sits safely in JSON.
+        \(lineArt) Use single quotes inside the SVG, so it sits safely in JSON.
         - A story beat may carry its own drawing when seeing it carries that beat's idea (at most two per card): "picture": {"kind": "drawing", "svg": "...", "description": "..."}.
         - image: if a real picture of the subject is worth seeing, link to a stable page that shows it: {"status": "linked", "file": null, "link": "https://...", "description": "...", "credit": "..."}. Otherwise {"status": "missing"}. Never give a file name.
         - links (optional): [{"kind": "read" | "watch" | "see", "title": "...", "url": "https://..."}], the 1–3 best places for me to go further.
@@ -299,7 +307,7 @@ struct CommissionView: View {
             .font(Typeface.body).foregroundStyle(p.headline).buttonStyle(.plain)
             .padding(.bottom, 24).frame(minHeight: 44)
         }
-        .padding(.horizontal, 24)
+        .pageColumn().padding(.horizontal, 24)
         }
         .scrollBounceBehavior(.basedOnSize)
         .background(p.background.ignoresSafeArea())
@@ -348,13 +356,13 @@ struct MakingView: View {
                 }
                 .fixedSize(horizontal: false, vertical: true)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, 24)
+                .pageColumn().padding(.horizontal, 24)
             }
             .scrollBounceBehavior(.basedOnSize)
             if let pack {
                 FitBar { left(pack) } trailing: { right(pack) }
                     .font(Typeface.body).foregroundStyle(p.headline).buttonStyle(.plain)
-                    .padding(.horizontal, 24).padding(.top, 12).padding(.bottom, 24)
+                    .pageColumn().padding(.horizontal, 24).padding(.top, 12).padding(.bottom, 24)
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
@@ -362,7 +370,7 @@ struct MakingView: View {
         .fileImporter(isPresented: $pickingFile, allowedContentTypes: [.microdocPack]) { result in
             if case .success(let url) = result { dismiss(); model.beginImport(url) }
         }
-        .sheet(isPresented: $addingKey) { ClaudeKeyView().environment(\.palette, p) }
+        .popUp(isPresented: $addingKey) { ClaudeKeyView().environment(\.palette, p) }
         .asksBeforeSending($sending)
         .task(id: pack?.stage) {
             guard pack?.stage == .lookingUp else { return }
@@ -451,7 +459,7 @@ struct MakingView: View {
                     }
                 }
             }
-            Text(asking?.carried == true ? "You can read something or lock the phone. It carries on without you."
+            Text(asking?.carried == true ? "You can read something or lock the \(Device.name). It carries on without you."
                                          : "You can read something meanwhile, but keep MicroDoc open until it\u{2019}s done.").smallNote(p)
         case .lookingUp:
             title("\(pack.count) cards are here.")
@@ -495,7 +503,7 @@ struct MakingView: View {
                     }
                 }
             }
-            Text(asking?.carried == true ? "You can read something or lock the phone. It carries on without you."
+            Text(asking?.carried == true ? "You can read something or lock the \(Device.name). It carries on without you."
                                          : "You can read something meanwhile, but keep MicroDoc open until it\u{2019}s done.").smallNote(p)
         case .outForChecking:
             title(working ? "Got it." : "Out for checking.")

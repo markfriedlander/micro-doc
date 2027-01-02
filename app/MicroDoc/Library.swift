@@ -110,29 +110,21 @@ struct Card: Codable, Identifiable, Hashable {
 // ==== LEGO START: 3 Library Loader (Seed Pack, Installed Packs, Images) ====
 
 enum Library {
-    /// The built-in library's pack ID (tools/build_pack.py: uuid5 of its original title).
+    /// The pack ID of the library that comes with the app (tools/build_pack.py: uuid5 of its
+    /// original title). PackStore.builtIn reads it where it lies.
     static let seedPackID = "d3538c56-3e40-5d79-8f64-b96cfd2e3c64"
-    /// The library that ships inside the app is a normal pack, installed through the
-    /// same importer as every expansion (founding requirement). Newer seed versions
-    /// install automatically on launch; nothing already installed is overwritten.
-    static func installSeedIfNeeded() {
-        guard let url = Bundle.main.url(forResource: "seed", withExtension: "microdoc")
-                ?? Bundle.main.url(forResource: "seed", withExtension: "microdoc", subdirectory: "Library") else {
-            NSLog("MicroDoc: no bundled seed pack"); return
-        }
-        // Already unpacked, as at nearly every opening: nothing to do.
-        if let m = PackStore.manifest(of: url), PackStore.installed().contains(where: { $0.id == "\(m.pack_id)@\(m.pack_version)" }) { return }
-        do {
-            let preview = try PackStore.stage(url, against: PackStore.loadCards(), builtIn: true)
-            if preview.alreadyInstalled { PackStore.discard(preview); return }
-            try PackStore.commit(preview, applyRevisions: true, keepOriginal: false)
-            NSLog("MicroDoc: installed seed %@ v%d", preview.manifest.title, preview.manifest.pack_version)
-        } catch {
-            NSLog("MicroDoc: seed install failed — %@", error.localizedDescription)
-        }
-    }
 
     static func hasImage(named file: String) -> Bool { PackStore.imageURLs[file] != nil }
+    /// A drawing kept as SVG, read once and remembered while there is room.
+    static func drawing(named file: String) -> LineDrawing? {
+        guard file.hasSuffix(".svg"), let url = PackStore.imageURLs[file] else { return nil }
+        if let have = drawings.object(forKey: url as NSURL) { return have }
+        guard let d = LineDrawing(file: url) else { return nil }
+        drawings.setObject(d, forKey: url as NSURL)
+        return d
+    }
+    private static let drawings: NSCache<NSURL, LineDrawing> = { let c = NSCache<NSURL, LineDrawing>(); c.countLimit = 60; return c }()
+    /// A photograph, or a drawing from an older pack that carries it as a picture.
     static func image(named file: String) -> UIImage? {
         guard let url = PackStore.imageURLs[file] else { return nil }
         return UIImage(contentsOfFile: url.path)

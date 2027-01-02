@@ -16,6 +16,7 @@ struct CardView: View {
     @Environment(\.palette) private var p
     @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(\.legibilityWeight) private var legibility
+    @Environment(\.fold) private var fold
     /// The sideways pager's own position, handed to the model once a swipe settles
     /// (same reason as the vertical pager in ReaderView).
     @State private var position: Int?
@@ -23,8 +24,7 @@ struct CardView: View {
 
     var body: some View {
         GeometryReader { geo in
-            let inner = CGSize(width: geo.size.width, height: geo.size.height - safeArea.top - safeArea.bottom)
-            let m = PageMetrics(size: PageMetrics.sane(inner, safeArea: safeArea), typeSize: typeSize, bold: legibility == .bold)
+            let m = PageMetrics.of(geo.size, safeArea, typeSize, legibility, fold: fold)
             let pages = Paginator.pages(for: card, metrics: m, model: model)
             let bars = Paginator.bars(for: card, m, model: model)
             ScrollView(.horizontal) {
@@ -50,13 +50,19 @@ struct CardView: View {
                 if (position ?? 0) != n { position = n }      // a jump / reset to cover
             }
             .onAppear { model.pageCounts[card.id] = pages.count }
+            .onChange(of: m, initial: true) { old, new in
+                model.pageMetrics = new
+                guard old != new, let n = model.subPages[card.id], n > 0 else { return }
+                let place = Paginator.samePlace(n, from: Paginator.pages(for: card, metrics: old, model: model), to: pages)
+                if place != n { model.setSubPage(card.id, place); position = place }
+            }
             .onChange(of: pages.count) { _, n in model.pageCounts[card.id] = n }
         }
         .background(p.background)
         // VoiceOver (rotor → Actions) and Voice Control ("Next page") can move without
         // swiping. The swipe gestures stay the main way for everyone else.
         // Only the subject on screen is read; neighbours the pager keeps loaded stay silent.
-        .accessibilityHidden(model.currentCard?.id != card.id)
+        .accessibilityHidden(model.currentCard?.id != card.id || Listener.shared.isResting)
     }
 }
 
@@ -102,7 +108,7 @@ struct PageView: View {
                 // off (owner, 2026-12-17: never depend on it fitting).
                 ViewThatFits(in: .vertical) {
                     middle
-                    ScrollView { middle.padding(.bottom, PageMetrics.gap) }
+                    ScrollView { middle.padding(.bottom, metrics.gap) }
                         .scrollBounceBehavior(.basedOnSize)
                         .onAppear { model.pageScrolls.insert("\(card.id)#\(page.index)") }
                 }
@@ -122,7 +128,7 @@ struct PageView: View {
         // VoiceOver reads the page on screen, top to bottom; the pages beside it stay
         // silent (the audit found it reading every page's header in a row, 2026-12-17).
         .accessibilityElement(children: .contain)
-        .accessibilityHidden(page.index != (model.subPages[card.id] ?? 0))
+        .accessibilityHidden(page.index != (model.subPages[card.id] ?? 0) || Listener.shared.isResting)
         .coordinateSpace(.named("page"))
         .environment(\.openURL, OpenURLAction { url in
             let s = url.absoluteString
@@ -140,40 +146,73 @@ struct PageView: View {
     }
 
     /// Picture, headline and gist (cover), or label, picture and words (story pages).
-    private var middle: some View {
+    @ViewBuilder private var middle: some View {
+        if metrics.isWide, page.kind == .cover || page.picture != nil {
+            wide
+        } else {
+            tall.frame(maxWidth: metrics.columnWidth, alignment: .leading).frame(maxWidth: .infinity, alignment: metrics.isSplit ? .trailing : .center)
+        }
+    }
+
+    /// A wide page: the picture on the left, the words on the right.
+    private var wide: some View {
+        SeeAndRead(metrics: metrics) {
+            if !measuring {
+                Group {
+                    if page.kind == .cover { CardImage(card: card) } else if let pic = page.picture { PictureView(source: PictureSource(pic)) }
+                }
+                .contentShape(Rectangle())
+                .onTapGesture(perform: enlarge)
+                .accessibilityAddTraits(page.kind == .cover && card.image.file != nil ? .isButton : [])
+                .accessibilityHint(page.kind == .cover && card.image.file != nil ? "Shows the image full screen" : "")
+            }
+        } read: {
+            if page.kind == .cover { coverLine; if !page.text.isEmpty { text } } else { label; text }
+        }
+    }
+
+    private func enlarge() {
+        if page.kind == .cover {
+            if CardImage.source(card, mode: model.pictureMode) != nil { model.enlargedBeat = nil; model.enlargedImageCardID = card.id }
+        } else if let bi = page.beatIndex { model.enlargedBeat = bi; model.enlargedImageCardID = card.id }
+    }
+
+    @ViewBuilder private var label: some View {
+        if page.kind == .beat, let label = page.label {
+            Text(label.uppercased()).smallCaps(p, tracking: 1.5)
+                .accessibilityLabel(label).accessibilityAddTraits(.isHeader)
+                .modifier(ReaderActions(model: model))
+        }
+    }
+
+    private var tall: some View {
         VStack(alignment: .leading, spacing: 0) {
             if page.kind == .cover {
+                // With room to spare (an iPad held upright) the cover stands in the middle of it.
+                if metrics.room > .phone { Spacer(minLength: 0) }
                 // The cover reads top-down: picture, cover line, the gist.
                 picture(height: metrics.pictureHeight(share: page.pictureShare)) {
                     CardImage(card: card)
-                } tap: {
-                    if CardImage.source(card, mode: model.pictureMode) != nil { model.enlargedBeat = nil; model.enlargedImageCardID = card.id }
-                }
+                } tap: { enlarge() }
                 .accessibilityAddTraits(card.image.file != nil ? .isButton : [])
                 .accessibilityHint(card.image.file != nil ? "Shows the image full screen" : "")
-                .padding(.top, PageMetrics.gap)
-                coverLine.padding(.top, PageMetrics.gap)
-                text.padding(.top, PageMetrics.gap)
-                Spacer(minLength: PageMetrics.gap)
+                .padding(.top, metrics.gap)
+                coverLine.padding(.top, metrics.gap)
+                text.padding(.top, metrics.gap)
+                Spacer(minLength: metrics.gap)
             } else {
                 // Story pages: the words sit centred between header and footer, with air.
-                Spacer(minLength: PageMetrics.airMin)
-                VStack(alignment: .leading, spacing: PageMetrics.gap) {
-                    if page.kind == .beat, let label = page.label {
-                        Text(label.uppercased()).smallCaps(p, tracking: 1.5)
-                            .accessibilityLabel(label).accessibilityAddTraits(.isHeader)
-                            .modifier(ReaderActions(model: model))
-                    }
-                    if let pic = page.picture, let bi = page.beatIndex {
+                Spacer(minLength: metrics.air)
+                VStack(alignment: .leading, spacing: metrics.gap) {
+                    label
+                    if let pic = page.picture {
                         picture(height: metrics.pictureHeight(share: PageMetrics.beatPictureShare)) {
                             PictureView(source: PictureSource(pic))
-                        } tap: {
-                            model.enlargedBeat = bi; model.enlargedImageCardID = card.id
-                        }
+                        } tap: { enlarge() }
                     }
                     text
                 }
-                Spacer(minLength: PageMetrics.airMin)
+                Spacer(minLength: metrics.air)
             }
         }
     }
@@ -197,7 +236,7 @@ struct PageView: View {
     /// The headline. Press and hold to mark the subject read or unread.
     private var coverLine: some View {
         Text(InlineMarkdown.plain(card.headline))
-            .font(Typeface.headline)
+            .font(metrics.headlineFont)
             .foregroundStyle(p.headline)
             .lineSpacing(1).fixedSize(horizontal: false, vertical: true)
             .accessibilityAddTraits(.isHeader)
@@ -210,7 +249,7 @@ struct PageView: View {
             if page.kind == .turn {
                 // The turn, alone: the question the story is about to answer.
                 Text(InlineMarkdown.plain(page.text))
-                    .font(Typeface.turn).foregroundStyle(p.headline)
+                    .font(metrics.turnFont).foregroundStyle(p.headline)
                     .lineSpacing(2).fixedSize(horizontal: false, vertical: true)
                     .modifier(ReaderActions(model: model))
             } else if !page.text.isEmpty {
@@ -219,13 +258,33 @@ struct PageView: View {
             if let closing = page.closing {
                 // The closing thought, alone on the last page: a beat to turn it over.
                 Text(closing)
-                    .font(Typeface.closingAlone).foregroundStyle(p.body)
+                    .font(metrics.closingFont).foregroundStyle(p.body)
                     .lineSpacing(3).fixedSize(horizontal: false, vertical: true)
                     .modifier(ReaderActions(model: model))
                 if !measuring { MoreLikeThis(card: card) }
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
+/// The two halves of a wide page: what you look at, and beside it what you read, both in the
+/// middle of the height. The picture takes the room there is and never asks for any, so only
+/// the words decide whether a page fits.
+struct SeeAndRead<See: View, Read: View>: View {
+    let metrics: PageMetrics
+    @ViewBuilder let see: See
+    @ViewBuilder let read: Read
+    var body: some View {
+        HStack(spacing: metrics.halvesGap) {
+            Color.clear.frame(minHeight: 80, idealHeight: 80, maxHeight: .infinity)
+                .overlay { see }
+                .frame(width: metrics.seeWidth)
+            VStack(alignment: .leading, spacing: metrics.gap) { read }
+                .frame(width: metrics.readWidth, alignment: .leading)
+        }
+        .padding(.vertical, metrics.gap)
+        .frame(maxHeight: .infinity)
     }
 }
 
@@ -308,9 +367,10 @@ struct PageHeader: View {
                 VStack(alignment: .leading, spacing: 4) {
                     categoryButton
                     yearItem
-                    HStack(spacing: 0) { Spacer(minLength: 0); backAndCount }
+                    HStack(spacing: 0) { backAndCount }       // flush left, like SOURCES below (owner, 2027-01-01)
                 }
                 .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
             } else {
                 HStack(spacing: 0) {
                     categoryButton
@@ -370,7 +430,7 @@ struct PageHeader: View {
     }
 }
 
-/// MICRODOC / number (to My Canon) and Sources. `worstCase` always shows SOURCES.
+/// MICRODOC / number (to My Canon), Listen and Sources. `worstCase` always shows SOURCES.
 struct PageFooter: View {
     let card: Card
     let wraps: Bool
@@ -380,11 +440,11 @@ struct PageFooter: View {
     var body: some View {
         Group {
             if wraps {
-                VStack(alignment: .leading, spacing: 4) { canonButton; sourcesButton }
+                VStack(alignment: .leading, spacing: 4) { canonButton; ListenButton(alignment: .leading); sourcesButton }
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, alignment: .leading)
             } else {
-                HStack(spacing: 20) { canonButton; Spacer(); sourcesButton }
+                HStack(spacing: 12) { canonButton; Spacer(minLength: 0); ListenButton(); Spacer(minLength: 0); sourcesButton }
                     .lineLimit(1)
                     .frame(minHeight: PageMetrics.footerMin)   // comfortable tap target without visual chrome
             }
@@ -401,13 +461,9 @@ struct PageFooter: View {
     }
 
     @ViewBuilder private var sourcesButton: some View {
-        let links = card.readerLinks
-        if worstCase || !links.isEmpty {
-            // One place to go: say what it is. Several, or a card from an added pack: the links page.
-            let label = links.count != 1 || PackStore.addedPack[card.id] != nil ? "Sources"
-                : ["watch": "Watch", "listen": "Listen", "see": "See"][links[0].kind] ?? "Source"
-            Button(label.uppercased()) { model.openSource(card) }.hitTarget()
-                .accessibilityLabel(label)
+        if worstCase || !card.readerLinks.isEmpty {
+            Button("SOURCES") { model.openSource(card) }.hitTarget()
+                .accessibilityLabel("Sources")
                 .accessibilityShowsLargeContentViewer()
         }
     }
@@ -438,7 +494,10 @@ struct PictureView: View {
     @Environment(\.palette) private var p
 
     var body: some View {
-        if let ui = Library.image(named: source.file) {
+        if let d = Library.drawing(named: source.file) {
+            DrawingView(drawing: d, ink: p.headline)
+                .accessibilityLabel(source.label ?? fallbackLabel ?? "Drawing")
+        } else if let ui = Library.image(named: source.file) {
             Group {
                 if source.isDrawing {
                     Image(uiImage: ui).renderingMode(.template).resizable().scaledToFit().foregroundStyle(p.headline)
@@ -512,7 +571,7 @@ struct CardImage: View {
     }
 }
 
-/// Tap an image to see it full screen at its stored resolution; pinch to zoom,
+/// Tap an image to see it full screen (a drawing is drawn again at every size); pinch to zoom,
 /// double-tap to toggle 2×, tap Done (or swipe down) to return. Credit underneath.
 struct ImageViewer: View {
     let card: Card
@@ -578,9 +637,16 @@ struct ImageViewer: View {
 
     @ViewBuilder private var picture: some View {
             if let src = shown {
-                PictureView(source: src, fallbackLabel: card.subject.title, framed: false)
-                    .onGeometryChange(for: CGFloat.self) { $0.size.width > 0 ? $0.size.height / $0.size.width : 0 } action: { tall = $0 }
-                    .scaleEffect(scale).offset(offset)
+                Group {
+                    if let d = Library.drawing(named: src.file) {
+                        ZoomedDrawing(drawing: d, ink: p.headline, label: src.label ?? card.subject.title, zoom: scale, shift: offset)
+                            .onAppear { tall = 1 / d.aspect }
+                    } else {
+                        PictureView(source: src, fallbackLabel: card.subject.title, framed: false)
+                            .onGeometryChange(for: CGFloat.self) { $0.size.width > 0 ? $0.size.height / $0.size.width : 0 } action: { tall = $0 }
+                            .scaleEffect(scale).offset(offset)
+                    }
+                }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                     .gesture(MagnificationGesture()
                         .onChanged { scale = max(1, min(6, lastScale * $0)) }

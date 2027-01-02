@@ -431,20 +431,35 @@ struct PackRecord: Codable {
     var title: String
     var quotes: QuoteCheck?
     var checks: [Check] = []
+    /// What the file said about itself, when the pack was written and checked elsewhere.
+    var credits: PackCredits?
 
     static func folder(_ packID: String) -> URL { PackStore.root.appendingPathComponent("records/\(packID)", isDirectory: true) }
     static func load(_ packID: String) -> PackRecord? {
-        (try? Data(contentsOf: folder(packID).appendingPathComponent("record.json"))).flatMap { try? JSONDecoder.iso.decode(PackRecord.self, from: $0) }
+        KeptFile.load(PackRecord.self, folder(packID).appendingPathComponent("record.json"))
     }
     func save() throws {
         let dir = Self.folder(packID)
         try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         let e = JSONEncoder.iso; e.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
-        try e.encode(self).write(to: dir.appendingPathComponent("record.json"), options: .atomic)
+        try KeptFile.save(e.encode(self), dir.appendingPathComponent("record.json"))
+        Task { @MainActor in PackStore.changed?() }
     }
+    /// Two records of one pack, from two devices: every check of both, each once.
+    static func joined(_ a: PackRecord, _ b: PackRecord) -> PackRecord {
+        var out = a
+        func name(_ c: Check) -> String { "\(Int(c.date.timeIntervalSince1970)) \(c.checkedBy ?? "")" }
+        let have = Set(a.checks.map(name))
+        out.checks = (a.checks + b.checks.filter { !have.contains(name($0)) }).sorted { name($0) < name($1) }
+        if (b.quotes?.items.count ?? -1) > (a.quotes?.items.count ?? -1) { out.quotes = b.quotes }
+        out.credits = a.credits ?? b.credits
+        return out
+    }
+    static func originalURL(_ packID: String) -> URL { folder(packID).appendingPathComponent("cards-as-written.json") }
+
     /// The cards exactly as they arrived, kept once, before the first correction.
     static func keepOriginal(_ cards: Data, packID: String) throws {
-        let f = folder(packID).appendingPathComponent("cards-as-written.json")
+        let f = originalURL(packID)
         guard !FileManager.default.fileExists(atPath: f.path) else { return }
         try FileManager.default.createDirectory(at: folder(packID), withIntermediateDirectories: true)
         try cards.write(to: f, options: .atomic)
@@ -454,9 +469,9 @@ struct PackRecord: Codable {
 enum Making {
     private static var url: URL { PackStore.root.appendingPathComponent("making.json") }
     static func all() -> [PackInTheMaking] {
-        (try? Data(contentsOf: url)).flatMap { try? JSONDecoder.iso.decode([PackInTheMaking].self, from: $0) } ?? []
+        KeptFile.load([PackInTheMaking].self, url) ?? []
     }
-    static func save(_ packs: [PackInTheMaking]) { try? JSONEncoder.iso.encode(packs).write(to: url, options: .atomic) }
+    static func save(_ packs: [PackInTheMaking]) { try? KeptFile.save(JSONEncoder.iso.encode(packs), url) }
 
     /// The newest installed version of a pack, and its cards as plain JSON.
     static func installed(_ packID: String) -> (pack: InstalledPack, cards: [[String: Any]], raw: Data)? {

@@ -8,7 +8,8 @@ import WidgetKit
 enum WidgetPublisher {
     /// Enough for more than a week of hourly pictures without opening the app.
     private static let shelfSize = 200
-    /// Small copies: a widget has little memory, and draws at most about 360 points wide.
+    /// Drawings go as they are, and the widget draws them. A picture from an older pack goes as
+    /// a small copy: a widget has little memory, and shows at most about 360 points.
     private static let pixelWidth: CGFloat = 640
 
     /// Keeps the pictures still unread where they are and fills the gaps with others you
@@ -20,7 +21,7 @@ enum WidgetPublisher {
         for c in unread.isEmpty ? cards : unread {
             guard let art = c.drawnPicture, let source = PackStore.imageURLs[art.file] else { continue }
             // The revision is part of the name, so a redrawn picture replaces the old copy.
-            pool[c.id] = (WidgetPicture(id: c.id, headline: c.headline, file: "\(c.id)-r\(c.revision ?? 1).png",
+            pool[c.id] = (WidgetPicture(id: c.id, headline: c.headline, file: "\(c.id)-r\(c.revision ?? 1).\(source.pathExtension == "svg" ? "svg" : "png")",
                                         description: art.description), source)
         }
         let staying = WidgetShelf.load().map(\.id).filter { pool[$0] != nil }.prefix(shelfSize)
@@ -44,8 +45,10 @@ enum WidgetPublisher {
         var ready: [WidgetPicture] = []
         for (picture, source) in chosen {
             guard let to = WidgetShelf.imageURL(picture) else { continue }
-            if !fm.fileExists(atPath: to.path) {
-                guard let small = smallCopy(of: source), (try? small.write(to: to, options: .atomic)) != nil else { continue }
+            // A drawing is a few hundred bytes: always the current one. A PNG is made once.
+            let drawing = source.pathExtension == "svg"
+            if drawing || !fm.fileExists(atPath: to.path) {
+                guard let small = drawing ? try? Data(contentsOf: source) : smallCopy(of: source), (try? small.write(to: to, options: .atomic)) != nil else { continue }
             }
             ready.append(picture)
         }

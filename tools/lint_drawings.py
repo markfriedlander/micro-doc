@@ -45,6 +45,8 @@ for p in sorted(FILES | diagram_files):
     if re.search(r"<script|<image|foreignObject|href\s*=\s*['\"]http|\son\w+\s*=", s, re.I):
         probs.append("active/external content")
     widths = [float(w) for w in re.findall(r'stroke-width\s*[:=]\s*"?([0-9.]+)', s)]
+    scales = re.findall(r'scale\(([0-9.]+)\)', s)      # one scaled group: the lines are as wide as they're drawn
+    if len(scales) == 1: widths = [round(w * float(scales[0]), 2) for w in widths]
     if widths and (min(widths) < 0.6 or max(widths) > 2.5):
         probs.append(f"stroke-width range {min(widths)}–{max(widths)}")
     texts = re.findall(r"<text\b[^>]*>", s)

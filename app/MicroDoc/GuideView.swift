@@ -25,9 +25,11 @@ struct GuideView: View {
                     row(line, p)
                 }
             }
+            .pageColumn()
             .padding(.horizontal, 24).padding(.vertical, 16)
         }
         .background(p.background.ignoresSafeArea())
+        .softTop(p)
     }
 
     @ViewBuilder

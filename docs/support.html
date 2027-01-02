@@ -32,18 +32,18 @@
       <div><p class="app-name"><a href="index.html">MicroDoc</a></p><h1 class="page-title">Support</h1></div>
     </header>
     <div class="doc">
-      <p>MicroDoc is not on the App Store. You build it yourself, which takes a Mac with Xcode and an iPhone on iOS 18 or later.</p>
-      <h2>Build it</h2>
-      <p>Clone the repository, build the library, then open the project in Xcode:</p>
+      <p>If something isn't working, or a card has a mistake in it, please <a href="mailto:appsbymarkf@gmail.com">write</a>.</p>
+      <h2>How it works</h2>
+      <p>The app explains itself in My Canon → How MicroDoc works. It covers reading, listening, iCloud, the Watch and packs.</p>
+      <h2>More cards</h2>
+      <p>Open My Canon and tap <em>Commission a pack</em>. You can copy its prompt into ChatGPT or any other AI that can browse the web and bring back what it makes, or let the app ask Claude for you with your own Anthropic key. If an AI hands you a <code>.microdoc</code> file instead, open it with MicroDoc to add it. The repository's <code>authoring/</code> folder has the full rulebook and the runbook for making packs at the studio's standard, cross-checked by a second AI.</p>
+      <h2>Build it yourself</h2>
+      <p>MicroDoc is open source. With a Mac and Xcode you can build your own copy for iOS 18 or later. Clone the repository, build the library, then open the project in Xcode:</p>
 <pre>git clone https://github.com/markfriedlander/micro-doc.git
 cd micro-doc
 python3 tools/build_library.py
 open app/MicroDoc.xcodeproj</pre>
-      <p>In Xcode, choose your own team under Signing &amp; Capabilities, change the bundle identifier to one of yours, pick your iPhone and press Run. The library installs on first launch.</p>
-      <h2>More cards</h2>
-      <p>Open My Canon and tap <em>Commission a pack</em>. You can copy its prompt into ChatGPT or any other AI that can browse the web and bring back what it makes, or let the app ask Claude for you with your own Anthropic key. If an AI hands you a <code>.microdoc</code> file instead, AirDrop it to your phone and use Share → MicroDoc to add it. The repository's <code>authoring/</code> folder has the full rulebook and the runbook for making packs at the studio's standard, cross-checked by a second AI.</p>
-      <h2>How it works</h2>
-      <p>The app explains itself in My Canon → How MicroDoc works. That guide is the source of truth for how it behaves.</p>
+      <p>In Xcode, choose your own team under Signing &amp; Capabilities, change the bundle identifier to one of yours, pick your iPhone and press Run. iCloud is off in a copy you build, as it needs a container of your own.</p>
       <h2>Contact</h2>
       <p>Questions and bugs: write, or open an issue on <a href="https://github.com/markfriedlander/micro-doc/issues">GitHub</a>.</p>
       <p>Mark Friedlander<br><a href="mailto:appsbymarkf@gmail.com">appsbymarkf@gmail.com</a></p>

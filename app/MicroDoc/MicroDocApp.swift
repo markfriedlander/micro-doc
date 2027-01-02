@@ -22,8 +22,9 @@
 //   10  Source Browser (In-App Safari)
 //  CanonView.swift
 //   14  My Canon & Browse (Index, Category, Era, Lists)
-//  PackStore.swift
+//  Shared/PackFormat.swift        (app and preview)
 //   15  Pack Format (Manifest, Stored-ZIP Reader)
+//  PackStore.swift
 //   16  Pack Store (Installed Ledger, Load, Stage, Commit)
 //  ImportView.swift
 //   17  Import Preview (Counts, Consent, Result)
@@ -37,8 +38,8 @@
 //   21  What Do You Remember (Returning Subjects)
 //  LinksView.swift
 //   22  Sources & Links (Read, Watch, Listen, See)
-//  Shared/Palette.swift           (app and widget)
-//   23  Palette (Paper / Dark, Shared with the Widget)
+//  Shared/Palette.swift           (app, widget, preview)
+//   23  Palette and Type (Paper / Dark, Shared)
 //  Shared/WidgetShelf.swift       (app and widget)
 //   24  Widget Shelf (Shared Folder, Picture List, Card Link)
 //  WidgetPublisher.swift
@@ -57,7 +58,7 @@
 //   33  Asking From the App (Ask, Wait, Take the Answer)
 //  YourAIsView.swift
 //   34  Your AIs Page (Sign In, Key, Change, Remove)
-//   35  Line Drawings (SVG Text to PNG)
+//   35  Line Drawings (SVG Text, Drawn Live)
 //   36  A Pack Written Directly (Last Choices, Reading the Cards, Building the Pack)
 //   37  Browse by Drawing (Strip, Wall)
 //  RatingAsk.swift
@@ -66,6 +67,34 @@
 //   39  Welcome (The First Card, Once)
 //  BeforeSending.swift
 //   40  Before Sending (What Goes Where, Asked Once)
+//  Combining.swift
+//   41  Combining (Dated Notes, One Rule for All Devices)
+//  PackOut.swift
+//   42  A Pack's File, and Removing a Pack
+//  CloudCopy.swift
+//   43  The iCloud Copy (Off Until You Turn It On)
+//  CloudView.swift
+//   44  iCloud's Own Page (Switch, State, Delete)
+//  MicroDocPreview/PackPreview.swift
+//   45  A Pack's Preview (Title, One Drawing, How to Add It)
+//  TextSize.swift
+//   46  Text Size (Steps From the Device's Own, Slider)
+//  Voice.swift
+//   47  Voice (Speed, Hearing a Few Lines)
+//  Sentences.swift
+//   48  Sentences (What Is Spoken and Lit, One at a Time)
+//  Listener.swift
+//   49  Listener (What Is Said, Where It Is, Pages That Follow)
+//   50  Listening Controls (Listen/Pause, Speed, Name, Bedtime)
+//   51  Watch App (The Library on the Wrist, and Your Place in It)         MicroDocWatch/MicroDocWatchApp.swift
+//   52  Watch Link (Your Marks Both Ways, Your Packs to the Watch)  WatchLink.swift
+//   53  Watch Pages (Whole Sentences, Even Pages)                            MicroDocWatch/WatchPages.swift
+//   54  Watch Reader (Swipes, the Crown, Cover and Pages)                    MicroDocWatch/WatchReader.swift
+//   55  Swipe Drawing (The First Lesson's Pictures)                         Shared/SwipeDrawing.swift
+//   56  Watch Welcome (The First Lesson, Once)                              MicroDocWatch/WatchWelcome.swift
+//   57  Watch Marks (What You Read on the Watch, Until the Phone Has It)    Shared/WatchMarks.swift
+//   58  Watch Phone (Sends Your Marks, Hears the Phone's)                   MicroDocWatch/WatchPhone.swift
+//   59  Watch Card (What Travels to the Wrist)                             Shared/WatchCard.swift
 //  (11 to 13 are not in this copy.)
 
 import SwiftUI

@@ -73,7 +73,7 @@ struct Draft {
         }
     }
 
-    /// One card made safe to keep, with its drawings as pictures; nil if it can't stand as a card.
+    /// One card made safe to keep, with its drawings as files of their own; nil if it can't stand as a card.
     /// The AI's words are never changed here, only dropped where they can't be used.
     static func finish(_ given: [String: Any], id: String, known: Set<String>, categories: Set<String>) -> (card: [String: Any], files: [(name: String, data: Data)])? {
         var c = given, files: [(name: String, data: Data)] = []
@@ -81,8 +81,8 @@ struct Draft {
         func https(_ v: Any?) -> Bool { (v as? String)?.hasPrefix("https://") == true && (v as? String).flatMap(URL.init(string:)) != nil }
         func only(_ key: String, _ ok: ([String: Any]) -> Bool) { c[key] = (c[key] as? [[String: Any]] ?? []).filter(ok) }
         func draw(_ d: [String: Any]?, _ name: String) -> [String: Any]? {
-            guard let d, let svg = d["svg"] as? String, let png = LineDrawing.png(svg) else { return nil }
-            files.append(("assets/\(name)", png))
+            guard let d, let svg = (d["svg"] as? String).flatMap(LineDrawing.text), LineDrawing(svg) != nil else { return nil }
+            files.append(("assets/\(name)", Data(svg.utf8)))
             return ["file": name, "description": d["description"] as? String ?? ""]
         }
         only("sources") { https($0["url"]) }
@@ -93,11 +93,11 @@ struct Draft {
         guard let from = c["sources"] as? [[String: Any]], !from.isEmpty else { return nil }
         if !categories.contains(c["category"] as? String ?? "") { c["category"] = "Society" }
 
-        c["drawing"] = draw(c["drawing"] as? [String: Any], "\(id)-drawing.png")
+        c["drawing"] = draw(c["drawing"] as? [String: Any], "\(id)-drawing.svg")
         let beats = c["story"] as? [[String: Any]] ?? []
         c["story"] = beats.enumerated().map { i, b -> [String: Any] in
             var b = b
-            if var p = draw(b["picture"] as? [String: Any], "\(id)-b\(i + 1).png") { p["kind"] = "drawing"; b["picture"] = p } else { b["picture"] = nil }
+            if var p = draw(b["picture"] as? [String: Any], "\(id)-b\(i + 1).svg") { p["kind"] = "drawing"; b["picture"] = p } else { b["picture"] = nil }
             return b
         }
         // No photographs come this way: an image is linked, or there is only the drawing.
@@ -273,7 +273,7 @@ struct WriterChoice: View {
                 .resting(busy != nil && who != LastChoice.other)
             }
         }
-        .sheet(isPresented: $addingKey) { ClaudeKeyView().environment(\.palette, p) }
+        .popUp(isPresented: $addingKey) { ClaudeKeyView().environment(\.palette, p) }
         .asksBeforeSending($sending)
     }
     private func time(_ ai: AI) -> String {

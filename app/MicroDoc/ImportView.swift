@@ -17,7 +17,7 @@ struct ImportView: View {
             // two buttons stay at the bottom, always reachable.
             ScrollView {
                 VStack(alignment: .leading, spacing: 0) {
-                    Text("NEW PACK").smallCaps(p).padding(.top, 24)
+                    Text(preview.alreadyInstalled ? "IN YOUR LIBRARY" : "NEW PACK").smallCaps(p).padding(.top, 24)
                     Text(preview.manifest.title).pageTitle(p)
                         .fixedSize(horizontal: false, vertical: true)
                         .padding(.top, 6).padding(.bottom, 16)
@@ -42,19 +42,20 @@ struct ImportView: View {
                             .smallNote(p).fixedSize(horizontal: false, vertical: true).padding(.top, 14)
                     }
                 }
-                .padding(.horizontal, 24)
+                .pageColumn().padding(.horizontal, 24)
             }
             .scrollBounceBehavior(.basedOnSize)
             FitBar {
-                Button("Cancel") { model.cancelImport() }.buttonStyle(RoomyButton())
+                // Nothing to call off when nothing will change: Done alone.
+                if !preview.alreadyInstalled { Button("Cancel") { model.cancelImport() }.buttonStyle(RoomyButton()) }
             } trailing: {
                 Button(preview.alreadyInstalled ? "Done" : "Add to library") {
-                    model.confirmImport(applyRevisions: applyRevisions)
+                    if preview.alreadyInstalled { model.cancelImport() } else { model.confirmImport(applyRevisions: applyRevisions) }
                 }
                 .fontWeight(.semibold).buttonStyle(RoomyButton())
             }
             .font(Typeface.body).foregroundStyle(p.headline).buttonStyle(.plain)
-            .padding(.horizontal, 24).padding(.top, 12).padding(.bottom, 24)
+            .pageColumn().padding(.horizontal, 24).padding(.top, 12).padding(.bottom, 24)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .background(p.background.ignoresSafeArea())

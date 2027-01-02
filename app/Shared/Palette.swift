@@ -1,8 +1,8 @@
-//  Palette.swift — the approved colours (DESIGN_SYSTEM.md), shared by the app and its widget.
+//  Palette.swift — the approved colours (DESIGN_SYSTEM.md), and the type, shared by the app, its widget and the preview of a pack.
 
 import SwiftUI
 
-// ==== LEGO START: 23 Palette (Paper / Dark, Shared with the Widget) ====
+// ==== LEGO START: 23 Palette and Type (Paper / Dark, Shared) ====
 
 struct Palette {
     let background, headline, body, secondary, hairline: Color
@@ -34,6 +34,25 @@ struct Palette {
     }
 }
 
+enum Typeface {
+    // Editorial serif display (Georgia, as in the approved proof) + system text body.
+    // All sizes scale with Dynamic Type via relativeTo:.
+    // The cover line: headline (bold) then the turn (italic), one size. 27 pt holds a
+    // 60-character headline plus a 70-character turn comfortably (FORMAT_V2).
+    static let headlineName = "Georgia-Bold", turnName = "Georgia-Italic", headlineSize: CGFloat = 27
+    static let headline = Font.custom(headlineName, size: headlineSize, relativeTo: .largeTitle)
+    static let turn     = Font.custom(turnName, size: headlineSize, relativeTo: .largeTitle)
+    static let meaning  = Font.custom("Georgia-Italic", size: 19, relativeTo: .body)
+    static let closing  = Font.custom("Georgia-Italic", size: 16, relativeTo: .callout)
+    /// The closing thought on a page of its own.
+    static let closingAlone = Font.custom("Georgia-Italic", size: 23, relativeTo: .title2)
+    static let body     = Font.system(.body)        // 17 pt at the default size; scales
+    static let label    = Font.system(.caption2)    // 11 pt at the default size; scales
+    /// Letter spacing of the small capitals (bars, kickers, section labels).
+    static let labelTracking: CGFloat = 1
+    static let endTitle = Font.custom("Georgia-Bold", size: 29, relativeTo: .title)
+}
+
 extension EnvironmentValues {
     /// The current palette (see Palette.of). Set by ReaderView and handed to every sheet.
     @Entry var palette: Palette = .paper
@@ -46,4 +65,4 @@ extension Color {
     }
 }
 
-// ==== LEGO END: 23 Palette (Paper / Dark, Shared with the Widget) ====
+// ==== LEGO END: 23 Palette and Type (Paper / Dark, Shared) ====

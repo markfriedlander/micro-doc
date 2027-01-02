@@ -35,14 +35,14 @@ struct YourAIsView: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .disabled(busy)
-        .sheet(isPresented: $addingKey) { ClaudeKeyView().environment(\.palette, p) }
+        .popUp(isPresented: $addingKey) { ClaudeKeyView().environment(\.palette, p) }
         .confirmationDialog("Remove your Claude key?", isPresented: $removing, titleVisibility: .visible) {
             Button("Remove the key", role: .destructive) { claude.remove() }
         } message: { Text("MicroDoc forgets it. The key itself goes on working until you delete it at Anthropic.") }
     }
 
     private var keeps: String {
-        var s = "What MicroDoc keeps stays in this phone\u{2019}s Keychain."
+        var s = "What MicroDoc keeps stays in this \(Device.name)\u{2019}s Keychain."
         s += " Copying and pasting works without any of this."
         return s
     }
@@ -86,7 +86,7 @@ struct ClaudeKeyView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     Text("Your Claude key.").pageTitle(p).padding(.top, 28)
-                    Text("Paste the key you made at Anthropic. MicroDoc tries it, which is free, and keeps it in this phone\u{2019}s Keychain.")
+                    Text("Paste the key you made at Anthropic. MicroDoc tries it, which is free, and keeps it in this \(Device.name)\u{2019}s Keychain.")
                         .font(Typeface.body).foregroundStyle(p.body)
                     SecureField("Key", text: $typed, prompt: Text("Key").foregroundStyle(p.hint)).accessibilityLabel("Key")
                         .font(Typeface.body).foregroundStyle(p.headline)
@@ -108,7 +108,7 @@ struct ClaudeKeyView: View {
             }
             .font(Typeface.body).foregroundStyle(p.headline).padding(.bottom, 16)
         }
-        .buttonStyle(.plain).padding(.horizontal, 24)
+        .buttonStyle(.plain).pageColumn().padding(.horizontal, 24)
         .background(p.background.ignoresSafeArea())
         .onAppear { focused = true }
     }

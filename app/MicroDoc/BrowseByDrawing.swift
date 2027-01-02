@@ -47,7 +47,7 @@ struct DrawingWall: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text("By drawing.").pageTitle(p)
                     .padding(.top, 8).padding(.bottom, 20)
-                LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 20), count: type.isAccessibilitySize ? 1 : 2), spacing: 28) {
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: type.isAccessibilitySize ? 300 : 150), spacing: 20)], spacing: 28) {
                     ForEach(cards) { DrawingDoor(card: $0).id($0.id) }
                 }
             }
@@ -56,27 +56,35 @@ struct DrawingWall: View {
     }
 }
 
-/// A drawing at a size for lists. Lets go of its picture when it scrolls away: a wall of
-/// hundreds would otherwise fill the phone's memory.
+/// A drawing at a size for lists. Lets go of it when it scrolls away: a wall of hundreds
+/// would otherwise fill the phone's memory.
 struct SmallDrawing: View {
     let file: String
     @Environment(\.palette) private var p
-    @State private var image: UIImage?
+    private enum Shown { case drawing(LineDrawing), picture(UIImage) }        // a picture: from an older pack
+    @State private var shown: Shown?
     var body: some View {
         Color.clear.aspectRatio(4 / 3, contentMode: .fit)
-            .overlay { if let image { Image(uiImage: image).renderingMode(.template).resizable().scaledToFit().foregroundStyle(p.headline) } }
+            .overlay {
+                switch shown {
+                case .drawing(let d): DrawingView(drawing: d, ink: p.headline, aside: true)
+                case .picture(let i): Image(uiImage: i).renderingMode(.template).resizable().scaledToFit().foregroundStyle(p.headline)
+                case nil: EmptyView()
+                }
+            }
             .task {
-                guard image == nil, let path = PackStore.imageURLs[file]?.path else { return }
-                let small = await Task.detached { () -> UIImage? in
-                    guard let full = UIImage(contentsOfFile: path), full.size.width > 0 else { return nil }
-                    return full.preparingThumbnail(of: CGSize(width: 520, height: 520 * full.size.height / full.size.width))
+                guard shown == nil, let url = PackStore.imageURLs[file] else { return }
+                let small = await Task.detached { () -> Shown? in
+                    if url.pathExtension == "svg" { return LineDrawing(file: url).map(Shown.drawing) }
+                    guard let full = UIImage(contentsOfFile: url.path), full.size.width > 0 else { return nil }
+                    return full.preparingThumbnail(of: CGSize(width: 520, height: 520 * full.size.height / full.size.width)).map(Shown.picture)
                 }.value
                 if !Task.isCancelled { set(small) }
             }
             .onDisappear { set(nil) }
     }
-    private func set(_ new: UIImage?) {
-        image = new
+    private func set(_ new: Shown?) {
+        shown = new
     }
 }
 

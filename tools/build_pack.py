@@ -9,13 +9,12 @@ containing:
   manifest.json   schema, pack_id (UUID, stable per title), pack_version, title, created_at,
                   producer, counts, and SHA-256 + byte length of every other file
   cards.json      the cards (reader fields only; evidence stays in the repo)
-  assets/<file>   one image per card (SVG diagrams rasterised to PNG masks)
+  assets/<file>   pictures, and drawings as SVG
 
 Only status 'approved' or 'reference' cards are packed; the validator must pass.
 The same pack (same id + version) always has the same content; re-importing it is a no-op.
 """
-import argparse, datetime, hashlib, json, os, subprocess, sys, uuid, zipfile
-from concurrent.futures import ThreadPoolExecutor
+import argparse, datetime, hashlib, json, os, re, subprocess, sys, uuid, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARDS, ASSETS = os.path.join(ROOT, "content/cards"), os.path.join(ROOT, "content/assets")
@@ -26,35 +25,25 @@ SCHEMA = "microdoc-pack-1"
 NAMESPACE = uuid.UUID("6f1c6a52-2d0e-4c5b-9a7e-6d1f3b0c8e21")   # pack_id = uuid5(NAMESPACE, title)
 
 
-# Drawings become PNG masks once: each is kept in .drawing-cache under a hash of the SVG and
-# of the converter, so an unchanged drawing is never drawn again and a changed one always is.
-DRAWN = os.path.join(ROOT, ".drawing-cache")
-CONVERTER = os.path.join(ROOT, "tools/svg2png.swift")
+# Drawings travel as SVG and the phone draws them (owner, 2026-12-31). Before one is packed, the
+# app's own drawing code must be able to read it: compiled once, kept in .drawing-cache.
+CHECK = [os.path.join(ROOT, p) for p in ("tools/check_drawings.swift", "app/Shared/LineDrawing.swift")]
 
 
-def digest(*parts):
-    return hashlib.sha256(b"".join(parts)).hexdigest()[:32]
-
-
-def png_path(svg):
-    return os.path.join(DRAWN, digest(open(CONVERTER, "rb").read(), open(svg, "rb").read()) + ".png")
-
-
-def draw_all(svgs):
-    """Convert every SVG not converted yet, a few at a time, with the converter compiled once."""
-    os.makedirs(DRAWN, exist_ok=True)
-    todo = {out: svg for svg in svgs if not os.path.isfile(out := png_path(svg))}
-    if not todo: return
-    tool = os.path.join(DRAWN, "svg2png-" + digest(open(CONVERTER, "rb").read()))
+def check_drawings(svgs):
+    cache = os.path.join(ROOT, ".drawing-cache")
+    os.makedirs(cache, exist_ok=True)
+    tool = os.path.join(cache, "check-" + hashlib.sha256(b"".join(open(p, "rb").read() for p in CHECK)).hexdigest()[:32])
     if not os.path.isfile(tool):
-        subprocess.run(["swiftc", "-O", CONVERTER, "-o", tool + ".new"], check=True, capture_output=True)
+        subprocess.run(["swiftc", "-O", "-parse-as-library", *CHECK, "-o", tool + ".new"], check=True)
         os.replace(tool + ".new", tool)
-    def draw(item):
-        out, svg = item
-        subprocess.run([tool, svg, out + ".new"], check=True, capture_output=True)
-        os.replace(out + ".new", out)      # never leaves a half-written picture behind
-    with ThreadPoolExecutor(4) as pool: list(pool.map(draw, todo.items()))
-    print(f"drew {len(todo)} drawings")
+    if svgs: subprocess.run([tool, *sorted(svgs)], check=True)
+
+
+def same_drawing(text):
+    """A card's text for the registry: a drawing is the same whether the pack carries it as SVG or,
+    as it did until 2026-12-31, as a PNG, so the change gave no card a new revision."""
+    return re.sub(r'("file": "[^"]+)\.svg"', r'\1.png"', text)
 
 
 def id_range(spec):
@@ -90,7 +79,6 @@ def main():
         drafts = [f for f in sorted(os.listdir(draft_dir)) if f.endswith(".json")]
         entries = [e for e in entries if e[1] not in drafts] + [(draft_dir, f) for f in drafts]
         print(f"TEST BUILD: {len(drafts)} draft cards from {os.path.relpath(draft_dir, ROOT)}")
-    def drawn(svg): return open(png_path(svg), "rb").read()
     svgs = set()
     for cdir, f in entries:
         c = json.load(open(os.path.join(cdir, f), encoding="utf-8"))
@@ -100,7 +88,7 @@ def main():
             for d in (os.path.join(os.path.dirname(cdir), "assets"), ASSETS):
                 if name.endswith(".svg") and os.path.isfile(os.path.join(d, name)):
                     svgs.add(os.path.join(d, name)); break
-    draw_all(svgs)
+    check_drawings(svgs)
     for cdir, f in entries:
         is_draft = cdir == draft_dir
         adir = os.path.join(os.path.dirname(cdir), "assets")
@@ -116,19 +104,13 @@ def main():
         img = dict(card["image"] or {})
         src = img.get("file")
         if src and img.get("status") in ("obtained", "diagram"):
-            if src.endswith(".svg"):
-                png = src[:-4] + ".png"
-                files[f"assets/{png}"] = drawn(asset(src))
-                img["file"] = png
-            else:
-                files[f"assets/{src}"] = open(asset(src), "rb").read()
+            files[f"assets/{src}"] = open(asset(src), "rb").read()
         card["image"] = {k: img.get(k) for k in ("status", "file", "render", "description", "credit", "license")}
         if img.get("link"): card["image"]["link"] = img["link"]      # linked images (packed only when present)
         dr = c.get("drawing")
         if dr and dr.get("file", "").endswith(".svg") and os.path.isfile(asset(dr["file"])):
-            png = dr["file"][:-4] + ".png"
-            files[f"assets/{png}"] = drawn(asset(dr["file"]))
-            card["drawing"] = {"file": png, "description": dr.get("description")}
+            files[f"assets/{dr['file']}"] = open(asset(dr["file"]), "rb").read()
+            card["drawing"] = {"file": dr["file"], "description": dr.get("description")}
         else:
             card["drawing"] = None
         for k in V2:
@@ -140,12 +122,7 @@ def main():
                 pic = b.get("picture")
                 if pic:
                     pf = pic["file"]
-                    if pf.endswith(".svg"):
-                        png = pf[:-4] + ".png"
-                        files[f"assets/{png}"] = drawn(asset(pf))
-                        pf = png
-                    else:
-                        files[f"assets/{pf}"] = open(asset(pf), "rb").read()
+                    files[f"assets/{pf}"] = open(asset(pf), "rb").read()
                     b["picture"] = {"kind": pic.get("kind", "image"), "file": pf, "description": pic.get("description"),
                                     "credit": pic.get("credit"), "license": pic.get("license")}
                 beats.append(b)
@@ -155,7 +132,7 @@ def main():
         # gets revision + 1 (written back to the card file), so importers see an
         # explicit revision rather than a conflict. Same content keeps its revision.
         body = {k: v for k, v in card.items() if k != "revision"}
-        h = hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+        h = hashlib.sha256(same_drawing(json.dumps(body, sort_keys=True, ensure_ascii=False)).encode()).hexdigest()
         prev = registry.get(c["id"])
         rev = c.get("revision", 1)
         if prev and prev["hash"] != h:

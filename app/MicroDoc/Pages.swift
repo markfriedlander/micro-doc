@@ -43,6 +43,8 @@ struct PageMetrics: Hashable {
     let size: CGSize               // the page, inside the safe area
     let typeSize: DynamicTypeSize
     let bold: Bool
+    /// Where the words must not go: the fold of a half-open iPhone Duo, across the text's width.
+    var fold: ClosedRange<CGFloat>? = nil
 
     static let hPad: CGFloat = 24, topPad: CGFloat = 12, bottomPad: CGFloat = 8, gap: CGFloat = 14
     /// The bars: their least height, and the gap between the bottom hairline and the footer.
@@ -70,8 +72,68 @@ struct PageMetrics: Hashable {
         return lastGood ?? size
     }
 
+    /// The one way from a window to a page: the whole window, less its safe area.
+    static func of(_ window: CGSize, _ safe: EdgeInsets, _ type: DynamicTypeSize, _ legibility: LegibilityWeight?, fold: ClosedRange<CGFloat>? = nil) -> PageMetrics {
+        let inner = CGSize(width: window.width - safe.leading - safe.trailing, height: window.height - safe.top - safe.bottom)
+        return PageMetrics(size: sane(inner, safeArea: safe), typeSize: type, bold: legibility == .bold, fold: fold)
+    }
+
+    // MARK: The shape of the window (owner, 2027-01-01: one app for every screen, "less words per
+    // page and more open space"). Never the device, only the room there is, so a folded phone, an
+    // iPad beside another app and a Mac window being dragged all follow the same rules.
+
+    /// Wider than tall, with room for two halves: what you look at on the left, what you read on the right.
+    var isWide: Bool { size.width >= 600 && size.width > size.height }
+    /// How much room: 0 a phone, 1 an open iPhone Duo, 2 an iPad or a large window.
+    enum Room: Int, Comparable { case phone, open, large; static func < (a: Room, b: Room) -> Bool { a.rawValue < b.rawValue } }
+    static func room(_ s: CGSize) -> Room { let least = min(s.width, s.height); return least >= 680 ? .large : least >= 560 ? .open : .phone }
+    var room: Room { Self.room(size) }
+    /// An iPad is read from further away: words a step larger, unless you chose one of the
+    /// accessibility sizes yourself. Those are taken as they are.
+    static func readingSize(_ t: DynamicTypeSize, _ room: Room) -> DynamicTypeSize {
+        guard room == .large else { return t }
+        switch t {
+        case .xSmall: return .large
+        case .small, .medium: return .xLarge
+        case .large: return .xxLarge
+        case .xLarge, .xxLarge: return .xxxLarge
+        case .xxxLarge: return .accessibility1
+        default: return t
+        }
+    }
+    /// The large lines grow with the room.
+    private func larger(_ phone: CGFloat, _ open: CGFloat, _ large: CGFloat) -> CGFloat { room == .large ? large : room == .open ? open : phone }
+    var headlineFont: Font { .custom(Typeface.headlineName, size: larger(Typeface.headlineSize, typeSize.isAccessibilitySize ? 30 : 34, 38), relativeTo: .largeTitle) }
+    var turnFont: Font { .custom(Typeface.turnName, size: larger(Typeface.headlineSize, 30, 33), relativeTo: .largeTitle) }
+    var closingFont: Font { .custom(Typeface.turnName, size: larger(23, 27, 30), relativeTo: .title2) }
+
     var textWidth: CGFloat { max(100, size.width - 2 * Self.hPad) }
-    func pictureHeight(share: CGFloat) -> CGFloat { min(size.width * 0.75, size.height * share) }
+    /// Words alone on a page: a line no longer than is comfortable to read, about 34 times the letter size.
+    var columnWidth: CGFloat { split.map { min($0.read, 34 * bodyPoints) } ?? min(textWidth, 34 * bodyPoints) }
+    /// Half open, the fold parts the page: the picture on its left, all words on its right.
+    /// Not at the accessibility sizes: half a page is too narrow for them, they keep the whole width.
+    private var split: (see: CGFloat, gap: CGFloat, read: CGFloat)? {
+        guard isWide, !typeSize.isAccessibilitySize, let fold else { return nil }
+        let see = fold.lowerBound - Self.foldAir, read = textWidth - fold.upperBound - Self.foldAir
+        return see >= 200 && read >= 200 ? (see, textWidth - see - read, read) : nil
+    }
+    var isSplit: Bool { split != nil }
+    private static let foldAir: CGFloat = 20
+    private var bodyPoints: CGFloat {
+        UIFont.preferredFont(forTextStyle: .body, compatibleWith: UITraitCollection(preferredContentSizeCategory: typeSize.uiCategory)).pointSize
+    }
+    /// The two halves of a wide page. Very large words get more than half.
+    private static let gapBetween: CGFloat = 44
+    var halvesGap: CGFloat { split?.gap ?? Self.gapBetween }
+    var readWidth: CGFloat { split?.read ?? min(columnWidth, (textWidth - Self.gapBetween) * (typeSize.isAccessibilitySize ? 0.58 : 0.5)) }
+    var seeWidth: CGFloat { split?.see ?? textWidth - Self.gapBetween - readWidth }
+
+    func pictureHeight(share: CGFloat) -> CGFloat { min((isWide ? seeWidth : min(size.width, columnWidth + 2 * Self.hPad)) * 0.75, size.height * share) }
+    /// Between a picture, a headline and the words.
+    var gap: CGFloat { room == .large ? 26 : room == .open ? 18 : Self.gap }
+    /// Air above and below the words; less where there is little height to give: a phone
+    /// on its side, or the largest words on a small screen.
+    var air: CGFloat { size.height < 500 ? 20 : size.height < 680 && typeSize.isAccessibilitySize ? 14 : Self.airMin }
 
     /// One line of the body (or meaning) font at this text size, from the font itself.
     func lineHeight(meaning: Bool = false) -> CGFloat {
@@ -88,7 +150,22 @@ struct PageMetrics: Hashable {
     /// A cover keeps its summary only with this much room to spare. It began as a guard
     /// against the old measuring error; the owner kept it as design (2026-12-21:
     /// "negative space is a good thing").
-    var coverSpare: CGFloat { 8 + 2 * (lineHeight() + Self.bodyLineSpacing) }
+    var coverSpare: CGFloat { isWide ? 8 : 8 + 2 * (lineHeight() + Self.bodyLineSpacing) }
+}
+
+extension EnvironmentValues {
+    /// The fold of a half-open iPhone Duo (PageMetrics.fold), or nil: closed, flat, or any other device.
+    @Entry var fold: ClosedRange<CGFloat>? = nil
+}
+
+extension GeometryProxy {
+    /// Where iOS says the screen is folded, measured along the text; only while it is half open.
+    func fold(_ page: EdgeInsets) -> ClosedRange<CGFloat>? {
+        guard #available(iOS 27.1, *) else { return nil }
+        guard let f = reservedRegions(kind: .division).first(where: { $0.isActive && $0.frame.height > $0.frame.width })?.frame else { return nil }
+        let x = f.minX + safeAreaInsets.leading - page.leading - PageMetrics.hPad
+        return x...(x + f.width)
+    }
 }
 
 /// Measures a view by laying it out, offscreen, exactly as the reader would.
@@ -182,10 +259,13 @@ enum Paginator {
         func cover(_ share: CGFloat, _ text: String) -> SubjectPage {
             SubjectPage(index: 0, kind: .cover, text: text, pictureShare: share)
         }
-        for s in PageMetrics.coverShares where fits(card, cover(s, card.body), m, model, spare: m.coverSpare) {
+        // On a wide page the picture has its own half: its size takes nothing from the words.
+        let shares = m.isWide ? [PageMetrics.coverShares[0]] : PageMetrics.coverShares
+        for s in shares where fits(card, cover(s, card.body), m, model, spare: m.coverSpare) {
             return cover(s, card.body)
         }
-        let s = PageMetrics.coverShares.first { fits(card, cover($0, ""), m, model) } ?? PageMetrics.coverShares.last!
+        // The largest words on a small screen (a closed iPhone Duo): a small picture before a page that scrolls.
+        let s = (shares + (m.typeSize.isAccessibilitySize ? [0.18, 0.12] : [])).first { fits(card, cover($0, ""), m, model) } ?? shares.last!
         return cover(s, "")
     }
 
@@ -278,7 +358,7 @@ enum Paginator {
         // stranded line: move sentences forward while the last page stays no fuller
         // than the one before it.
         if chunks.count >= 2 {
-            let textWidth = m.textWidth
+            let textWidth = m.columnWidth
             func textHeight(_ c: [Unit]) -> CGFloat {
                 Measure.height(PageParagraphs(text: render(c), isMeaning: meaning), width: textWidth, m: m, model: model)
             }
@@ -293,6 +373,18 @@ enum Paginator {
             chunks[chunks.count - 2] = prev; chunks[chunks.count - 1] = last
         }
         return chunks.map(render)
+    }
+
+    /// The same place after the pages were cut anew (the phone was turned, unfolded, the text size
+    /// changed): the page that now holds the first words of the one you were on.
+    static func samePlace(_ n: Int, from old: [SubjectPage], to new: [SubjectPage]) -> Int {
+        guard old.indices.contains(n) else { return min(n, max(0, new.count - 1)) }
+        let here = old[n]
+        func same(_ p: SubjectPage) -> Bool { p.kind == here.kind && p.beatIndex == here.beatIndex }
+        let before = old[..<n].filter(same).map(\.text.count).reduce(0, +)
+        var at = 0, found: Int?
+        for p in new where same(p) { if at <= before { found = p.index }; at += p.text.count }
+        return found ?? 0          // the summary went back to the cover
     }
 
     static func sentences(in text: String) -> [String] {

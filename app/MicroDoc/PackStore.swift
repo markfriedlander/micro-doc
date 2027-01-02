@@ -1,131 +1,11 @@
 //  PackStore.swift — installed content lives here, separate from reading state.
 //  Every pack the owner ever imported is kept unchanged (the ledger), extracted
 //  beside it, and recorded in installed.json — the single atomic commit point.
-//  The bundled library is itself a pack, installed through the same path.
+//  The library that comes with the app is a pack too, but it is never copied out: it is
+//  read where it lies, inside the app (owner, 2026-12-31).
 
 import Foundation
 import os
-import UniformTypeIdentifiers
-
-// ==== LEGO START: 15 Pack Format (Manifest, Stored-ZIP Reader) ====
-
-extension UTType {
-    static let microdocPack = UTType(exportedAs: "com.markfriedlander.microdoc.pack")
-}
-
-struct PackManifest: Codable {
-    struct FileEntry: Codable { let sha256: String; let bytes: Int }
-    let schema: String
-    let pack_id: String
-    let pack_version: Int
-    let title: String
-    let created_at: String
-    let producer: String?
-    let counts: [String: Int]?
-    let files: [String: FileEntry]
-}
-
-enum PackError: LocalizedError {
-    case unreadable, notZip, unsupported(String), unsafePath(String), missing(String)
-    case checksum(String), tooLarge, schema(String), invalidCard(String, String), changedSameVersion
-    var errorDescription: String? {
-        switch self {
-        case .unreadable: return "The file couldn't be read."
-        case .notZip: return "This isn't a MicroDoc pack (not a valid archive)."
-        case .unsupported(let s): return "Unsupported pack: \(s)."
-        case .unsafePath(let p): return "The pack contains an unsafe file path (\(p)), so it was refused."
-        case .missing(let f): return "The pack is incomplete: \(f) is missing."
-        case .checksum(let f): return "The pack is damaged: \(f) doesn't match its checksum."
-        case .tooLarge: return "The pack is larger than this app accepts."
-        case .schema(let s): return "Unsupported pack format (\(s))."
-        case .invalidCard(let id, let why): return "Card \(id) is invalid: \(why)."
-        case .changedSameVersion: return "A different pack with this same name and version is already installed. It was refused rather than overwrite anything."
-        }
-    }
-}
-
-/// Minimal, strict reader for the pack format: a ZIP whose entries are *stored*
-/// (uncompressed — images are already compressed). Anything else is refused.
-struct StoredZip {
-    let data: Data
-    private(set) var entries: [String: Range<Int>] = [:]
-
-    static let maxEntries = 5000
-    static let maxBytes = 1_500_000_000
-
-    init(url: URL) throws {
-        guard let d = try? Data(contentsOf: url, options: .alwaysMapped) else { throw PackError.unreadable }
-        guard d.count <= Self.maxBytes else { throw PackError.tooLarge }
-        data = d
-        try parse()
-    }
-
-    private func u16(_ o: Int) -> Int { Int(data[o]) | Int(data[o + 1]) << 8 }
-    private func u32(_ o: Int) -> Int { u16(o) | u16(o + 2) << 16 }
-
-    private mutating func parse() throws {
-        let n = data.count
-        guard n >= 22 else { throw PackError.notZip }
-        var eocd = -1
-        var i = n - 22
-        while i >= max(0, n - 65_557) { if u32(i) == 0x06054b50 { eocd = i; break }; i -= 1 }
-        guard eocd >= 0 else { throw PackError.notZip }
-        let count = u16(eocd + 10), cdOffset = u32(eocd + 16)
-        guard count <= Self.maxEntries, cdOffset < n else { throw PackError.unsupported("too many entries or ZIP64") }
-        var p = cdOffset
-        for _ in 0..<count {
-            guard p + 46 <= n, u32(p) == 0x02014b50 else { throw PackError.notZip }
-            let method = u16(p + 10), csize = u32(p + 20), usize = u32(p + 24)
-            let nlen = u16(p + 28), elen = u16(p + 30), clen = u16(p + 32), local = u32(p + 42)
-            guard p + 46 + nlen <= n, let name = String(data: data[(p + 46)..<(p + 46 + nlen)], encoding: .utf8)
-            else { throw PackError.notZip }
-            guard method == 0, csize == usize else { throw PackError.unsupported("compressed entries") }
-            guard Self.isSafe(name) else { throw PackError.unsafePath(name) }
-            guard local + 30 <= n, u32(local) == 0x04034b50 else { throw PackError.notZip }
-            let start = local + 30 + u16(local + 26) + u16(local + 28)
-            guard start + usize <= n else { throw PackError.notZip }
-            guard entries[name] == nil else { throw PackError.unsafePath("duplicate \(name)") }
-            entries[name] = start..<(start + usize)
-            p += 46 + nlen + elen + clen
-        }
-    }
-
-    /// Only manifest.json, cards.json and assets/<plain name>.<jpg|jpeg|png> are allowed.
-    static func isSafe(_ name: String) -> Bool {
-        if name == "manifest.json" || name == "cards.json" { return true }
-        guard name.hasPrefix("assets/") else { return false }
-        let file = String(name.dropFirst(7))
-        return file.range(of: #"^[A-Za-z0-9._-]{1,120}\.(jpg|jpeg|png)$"#, options: .regularExpression) != nil
-            && !file.hasPrefix(".")
-    }
-
-    func bytes(_ name: String) -> Data? { entries[name].map { data.subdata(in: $0) } }
-
-    /// Write a pack this reader accepts: every entry stored, nothing compressed.
-    static func write(_ files: [(name: String, data: Data)], to url: URL) throws {
-        var out = Data(), directory = Data()
-        func le(_ v: Int, _ bytes: Int) -> Data { Data((0..<bytes).map { UInt8(truncatingIfNeeded: v >> (8 * $0)) }) }
-        for f in files {
-            let name = Data(f.name.utf8), crc = Int(crc32(f.data)), offset = out.count
-            // version, UTF-8 names, stored, 1 January 1980 00:00, checksum, sizes, lengths
-            let common = le(20, 2) + le(0x0800, 2) + le(0, 2) + le(0, 2) + le(0x21, 2) + le(crc, 4)
-                       + le(f.data.count, 4) + le(f.data.count, 4) + le(name.count, 2) + le(0, 2)
-            out += le(0x04034b50, 4) + common + name + f.data
-            directory += le(0x02014b50, 4) + le(20, 2) + common + le(0, 2) + le(0, 2) + le(0, 2) + le(0, 4) + le(offset, 4) + name
-        }
-        let start = out.count
-        out += directory
-        out += le(0x06054b50, 4) + le(0, 2) + le(0, 2) + le(files.count, 2) + le(files.count, 2) + le(directory.count, 4) + le(start, 4) + le(0, 2)
-        try out.write(to: url, options: .atomic)
-    }
-
-    private static let crcTable: [UInt32] = (0..<256).map { i in (0..<8).reduce(UInt32(i)) { c, _ in c & 1 == 1 ? 0xEDB88320 ^ (c >> 1) : c >> 1 } }
-    private static func crc32(_ d: Data) -> UInt32 {
-        ~d.reduce(~UInt32(0)) { crcTable[Int(($0 ^ UInt32($1)) & 0xFF)] ^ ($0 >> 8) }
-    }
-}
-
-// ==== LEGO END: 15 Pack Format (Manifest, Stored-ZIP Reader) ====
 
 // ==== LEGO START: 16 Pack Store (Installed Ledger, Load, Stage, Commit) ====
 
@@ -164,7 +44,25 @@ enum PackStore {
     }
     static var ledgerURL: URL { root.appendingPathComponent("installed.json") }
     static func packFile(_ id: String) -> URL { root.appendingPathComponent("packs/\(id).microdoc") }
-    static func contentDir(_ id: String) -> URL { root.appendingPathComponent("content/\(id)", isDirectory: true) }
+    static func contentDir(_ id: String) -> URL {
+        if let b = builtIn, b.pack.id == id { return b.folder }
+        return root.appendingPathComponent("content/\(id)", isDirectory: true)
+    }
+
+    /// The library that comes with the app: a folder inside it, made by tools/build_library.py.
+    /// Nothing of it is stored on the phone a second time or goes into a backup, and a new
+    /// version of the app simply brings a new one.
+    static let builtIn: (pack: InstalledPack, cards: [Card], folder: URL)? = {
+        guard let folder = Bundle.main.url(forResource: "Library", withExtension: nil),
+              let md = try? Data(contentsOf: folder.appendingPathComponent("manifest.json")),
+              let m = try? JSONDecoder().decode(PackManifest.self, from: md),
+              let cd = try? Data(contentsOf: folder.appendingPathComponent("cards.json")),
+              let cards = try? JSONDecoder().decode(CardsFile.self, from: cd).cards else {
+            NSLog("MicroDoc: no library in the app"); return nil
+        }
+        return (InstalledPack(packID: m.pack_id, version: m.pack_version, title: m.title, fileSHA256: "", installedAt: .distantPast,
+                              cardIDs: cards.map(\.id), acceptedRevisions: [], skipped: []), cards, folder)
+    }()
 
     /// By its key; a corrected pack has a new version, so an old key still finds it.
     static func installed(_ key: String) -> InstalledPack? {
@@ -172,38 +70,73 @@ enum PackStore {
         return all.first { $0.id == key } ?? all.filter { $0.packID == id }.max { $0.version < $1.version }
     }
 
-    static func installed() -> [InstalledPack] {
-        guard let d = try? Data(contentsOf: ledgerURL) else { return [] }
-        return (try? JSONDecoder.iso.decode([InstalledPack].self, from: d)) ?? []
+    /// Every pack there is: the added ones in the order they came, then the library itself,
+    /// so that it wins when a card is the same in both.
+    static func installed() -> [InstalledPack] { added() + (builtIn.map { [$0.pack] } ?? []) }
+
+    /// The packs you added. Only these are stored and listed in installed.json.
+    private static func added() -> [InstalledPack] { ledger().filter { $0.packID != Library.seedPackID } }
+
+    private static func ledger() -> [InstalledPack] {
+        if let list = KeptFile.load([InstalledPack].self, ledgerURL) { return list }
+        // No list, or a damaged one, now set aside: the packs themselves say what was there.
+        let found = packsFound()
+        if !found.isEmpty { try? saveLedger(found) }
+        return found
+    }
+
+    /// The added packs that lie complete on the phone: the untouched file and its unpacked
+    /// cards. An interrupted import never gets that far (see commit).
+    private static func packsFound() -> [InstalledPack] {
+        let fm = FileManager.default
+        let files = (try? fm.contentsOfDirectory(at: root.appendingPathComponent("packs"), includingPropertiesForKeys: nil)) ?? []
+        return files.compactMap { file -> InstalledPack? in
+            let key = file.deletingPathExtension().lastPathComponent
+            guard file.pathExtension == "microdoc", let md = (try? StoredZip(url: file))?.bytes("manifest.json"),
+                  let m = try? JSONDecoder().decode(PackManifest.self, from: md), key == "\(m.pack_id)@\(m.pack_version)", m.pack_id != Library.seedPackID,
+                  let cd = try? Data(contentsOf: contentDir(key).appendingPathComponent("cards.json")),
+                  let cards = try? JSONDecoder().decode(CardsFile.self, from: cd).cards,
+                  let whole = try? Data(contentsOf: file, options: .alwaysMapped) else { return nil }
+            let when = (try? fm.attributesOfItem(atPath: file.path)[.creationDate]) as? Date
+            return InstalledPack(packID: m.pack_id, version: m.pack_version, title: m.title, fileSHA256: Hash.sha256(whole),
+                                 installedAt: when ?? Date(), cardIDs: cards.map(\.id), acceptedRevisions: [], skipped: [])
+        }.sorted { $0.installedAt < $1.installedAt }
     }
 
     private static func saveLedger(_ packs: [InstalledPack]) throws {
-        try JSONEncoder.iso.encode(packs).write(to: ledgerURL, options: .atomic)
+        try KeptFile.save(JSONEncoder.iso.encode(packs), ledgerURL)
     }
 
     /// The cards an installed pack brings: those it holds minus the ones declined or in
     /// conflict when it was added. Nil if its content can't be read.
     private static func cards(of pack: InstalledPack) -> [Card]? {
+        if let b = builtIn, b.pack.id == pack.id { return b.cards }
         guard let d = try? Data(contentsOf: contentDir(pack.id).appendingPathComponent("cards.json")),
               let cards = try? JSONDecoder().decode(CardsFile.self, from: d).cards else { return nil }
         let skipped = Set(pack.skipped)
         return cards.filter { !skipped.contains($0.id) }
     }
 
-    /// Keep only the newest installed version of each pack (the library ships as one
-    /// pack whose every update used to stay installed beside the last), and let go of an
-    /// added pack once the built-in library carries every one of its cards, at the same
-    /// revision or newer (owner, 2026-12-27: his commissioned packs become part of the whole).
+    /// Until 2026-12-31 the library was unpacked beside the added packs, a second copy of some
+    /// 500 MB. Strike it from the list; the sweep that follows takes the files. Reading marks
+    /// and added packs are kept elsewhere and are not touched.
+    static func letGoOfOldCopy() {
+        guard builtIn != nil, ledger().count > added().count else { return }
+        try? saveLedger(added())
+    }
+
+    /// Keep only the newest version of each added pack, and let go of one once the library
+    /// carries every one of its cards, at the same revision or newer (owner, 2026-12-27: his
+    /// commissioned packs become part of the whole).
     static func pruneSuperseded() {
-        let all = installed()
+        let all = added()
         var newest: [String: InstalledPack] = [:]
         for p in all where (newest[p.packID]?.version ?? Int.min) <= p.version { newest[p.packID] = p }
         var keep = all.filter { newest[$0.packID]?.id == $0.id }
-        if keep.contains(where: { $0.packID != Library.seedPackID }),
-           let seed = newest[Library.seedPackID], let builtIn = cards(of: seed) {
-            let revision = Dictionary(builtIn.map { ($0.id, $0.revision ?? 1) }, uniquingKeysWith: max)
+        if !keep.isEmpty, let builtIn {
+            let revision = Dictionary(builtIn.cards.map { ($0.id, $0.revision ?? 1) }, uniquingKeysWith: max)
             keep.removeAll { p in
-                guard p.packID != Library.seedPackID, let own = cards(of: p) else { return false }
+                guard let own = cards(of: p) else { return false }
                 return own.allSatisfy { (revision[$0.id] ?? 0) >= ($0.revision ?? 1) }
             }
         }
@@ -212,20 +145,22 @@ enum PackStore {
         sweepOrphans()
     }
 
-    /// Remove anything an interrupted import left behind (not in the ledger).
+    /// Remove whatever is not in the list: what an interrupted import left behind, and the
+    /// library's old copy. Everything is first moved out of the way, which is instant, and
+    /// then deleted in the background; what a closed app leaves of that goes the next time.
     static func sweepOrphans() {
-        // The built-in library's original no longer needs keeping (the app carries it).
-        for p in installed() where p.packID == Library.seedPackID { try? FileManager.default.removeItem(at: packFile(p.id)) }
-        let keep = Set(installed().map(\.id))
-        let fm = FileManager.default
-        for sub in ["content", "packs"] {
-            let dir = root.appendingPathComponent(sub)
-            for name in (try? fm.contentsOfDirectory(atPath: dir.path)) ?? [] {
-                let base = name.replacingOccurrences(of: ".microdoc", with: "")
-                if !keep.contains(base) { try? fm.removeItem(at: dir.appendingPathComponent(name)) }
-            }
+        let keep = Set(ledger().map(\.id)), fm = FileManager.default, tmp = fm.temporaryDirectory, mark = "letting-go-"
+        guard !KeptFile.isUnopened(ledgerURL) else { return }        // without the list, nothing is known to be left over
+        func inside(_ d: URL) -> [URL] { (try? fm.contentsOfDirectory(at: d, includingPropertiesForKeys: nil)) ?? [] }
+        var going = inside(tmp).filter { $0.lastPathComponent.hasPrefix(mark) }
+        let orphans = ["content", "packs"].flatMap { inside(root.appendingPathComponent($0)) }
+            .filter { !keep.contains($0.lastPathComponent.replacingOccurrences(of: ".microdoc", with: "")) }
+        for url in orphans + inside(root.appendingPathComponent("staging")) {
+            let aside = tmp.appendingPathComponent(mark + UUID().uuidString)
+            do { try fm.moveItem(at: url, to: aside); going.append(aside) } catch { try? fm.removeItem(at: url) }
         }
-        try? fm.removeItem(at: root.appendingPathComponent("staging"))
+        guard !going.isEmpty else { return }
+        DispatchQueue.global(qos: .utility).async { [going] in for url in going { try? FileManager.default.removeItem(at: url) } }
     }
 
     // MARK: Load (merge installed packs in install order)
@@ -267,29 +202,28 @@ enum PackStore {
 
     // MARK: Stage (validate everything; change nothing)
 
-    /// `builtIn`: the library inside the app. iOS has already checked the app's signature, so
-    /// it is read where it lies, neither copied nor hashed again (on the iPhone XR that took
-    /// most of 18 s at the first opening, and 7 s at every one after; 2026-12-31).
-    static func stage(_ source: URL, against library: [Card], builtIn: Bool = false) throws -> ImportPreview {
+    /// `replacing`: a pack from your own iCloud may take the place of one with the same number.
+    static func stage(_ source: URL, against library: [Card], replacing: Bool = false) throws -> ImportPreview {
         let fm = FileManager.default
         let stagingDir = root.appendingPathComponent("staging", isDirectory: true)
         try? fm.createDirectory(at: stagingDir, withIntermediateDirectories: true)
-        let staged = builtIn ? source : stagingDir.appendingPathComponent(UUID().uuidString + ".microdoc")
+        let staged = stagingDir.appendingPathComponent(UUID().uuidString + ".microdoc")
         let scoped = source.startAccessingSecurityScopedResource()
         defer { if scoped { source.stopAccessingSecurityScopedResource() } }
-        if !builtIn { do { try fm.copyItem(at: source, to: staged) } catch { throw PackError.unreadable } }
+        do { try fm.copyItem(at: source, to: staged) } catch { throw PackError.unreadable }
 
         let zip = try StoredZip(url: staged)
         guard let mdata = zip.bytes("manifest.json"),
               let manifest = try? JSONDecoder().decode(PackManifest.self, from: mdata) else { throw PackError.missing("manifest.json") }
         guard manifest.schema == "microdoc-pack-1" else { throw PackError.schema(manifest.schema) }
         guard UUID(uuidString: manifest.pack_id) != nil, manifest.pack_version > 0 else { throw PackError.unsupported("bad pack id or version") }
+        guard manifest.pack_id != Library.seedPackID else { throw PackError.unsupported("this is MicroDoc's own library, which comes with the app") }
         // Every listed file present and intact; nothing unlisted besides the manifest.
         for (name, entry) in manifest.files {
             guard StoredZip.isSafe(name) else { throw PackError.unsafePath(name) }
-            guard let r = zip.entries[name] else { throw PackError.missing(name) }
-            guard r.count == entry.bytes else { throw PackError.checksum(name) }
-            guard builtIn || zip.bytes(name).map(Hash.sha256) == entry.sha256 else { throw PackError.checksum(name) }
+            guard let b = zip.bytes(name) else { throw PackError.missing(name) }
+            guard b.count == entry.bytes, Hash.sha256(b) == entry.sha256 else { throw PackError.checksum(name) }
+            if name.hasSuffix(".svg"), LineDrawing(String(decoding: b, as: UTF8.self)) == nil { throw PackError.unsupported("\(name.dropFirst(7)) isn\u{2019}t a drawing MicroDoc can read") }
         }
         for name in zip.entries.keys where name != "manifest.json" && manifest.files[name] == nil {
             throw PackError.unsafePath("unlisted \(name)")
@@ -300,25 +234,23 @@ enum PackStore {
         catch { throw PackError.schema("cards.json: \(error.localizedDescription)") }
         try validate(cards, files: Set(manifest.files.keys))
 
-        // The manifest lists every file's checksum, so its own stands for the whole library.
-        let fileSHA = Hash.sha256(builtIn ? mdata : try Data(contentsOf: staged, options: .alwaysMapped))
+        let fileSHA = Hash.sha256(try Data(contentsOf: staged, options: .alwaysMapped))
         let packKey = "\(manifest.pack_id)@\(manifest.pack_version)"
-        if let existing = installed().first(where: { $0.id == packKey }) {
-            if existing.fileSHA256 == fileSHA {
+        if let existing = installed().first(where: { $0.id == packKey }), !replacing {
+            if existing.fileSHA256 == fileSHA || sameContent(existing, manifest) {
                 return ImportPreview(manifest: manifest, stagedFile: staged, fileSHA256: fileSHA, cards: cards,
                                      newCards: [], identical: cards, revisions: [], conflicts: [], alreadyInstalled: true)
             }
             throw PackError.changedSameVersion
         }
-        let current = Dictionary(uniqueKeysWithValues: library.map { ($0.id, $0) })
+        // What a replaced pack brought itself is no conflict: it goes.
+        let staying = replacing ? library.filter { addedPack[$0.id]?.packID.lowercased() != manifest.pack_id.lowercased() } : library
+        let current = Dictionary(uniqueKeysWithValues: staying.map { ($0.id, $0) })
         var new: [Card] = [], same: [Card] = [], rev: [Card] = [], conflict: [Card] = []
         for c in cards {
             guard let old = current[c.id] else { new.append(c); continue }
             if Hash.content(old) == Hash.content(c) { same.append(c) }
             else if (c.revision ?? 1) > (old.revision ?? 1) { rev.append(c) }
-            // The built-in library replaces its own earlier cards whatever they said. Calling that a conflict
-            // skipped them, and with the old library gone they vanished (216 cards, found 2026-12-31).
-            else if manifest.pack_id == Library.seedPackID, addedPack[c.id] == nil { same.append(c) }
             else { conflict.append(c) }
         }
         return ImportPreview(manifest: manifest, stagedFile: staged, fileSHA256: fileSHA, cards: cards,
@@ -349,17 +281,17 @@ enum PackStore {
 
     // MARK: Commit (atomic: the ledger write is the moment it becomes real)
 
-    /// `keepOriginal`: keep the untouched .microdoc beside its unpacked content. The
-    /// built-in library passes false: the app already carries it, and a second copy
-    /// doubled MicroDoc's storage (owner, 2026-12-07).
-    static func commit(_ p: ImportPreview, applyRevisions: Bool, keepOriginal: Bool = true) throws {
+    /// The untouched .microdoc is kept beside its unpacked content.
+    /// `replacing`: this file takes the place of whatever is here of the same pack, a higher number included.
+    static func commit(_ p: ImportPreview, applyRevisions: Bool, replacing: Bool = false) throws {
         if p.alreadyInstalled { discard(p); return }
+        guard !KeptFile.isUnopened(ledgerURL) else { throw PackError.unreadable }
         let fm = FileManager.default
         let key = "\(p.manifest.pack_id)@\(p.manifest.pack_version)"
         let packDst = packFile(key), dir = contentDir(key)
         let partial = dir.deletingLastPathComponent().appendingPathComponent(key + ".partial", isDirectory: true)
         try fm.createDirectory(at: packDst.deletingLastPathComponent(), withIntermediateDirectories: true)
-        try? fm.removeItem(at: partial); try? fm.removeItem(at: dir); try? fm.removeItem(at: packDst)
+        try? fm.removeItem(at: partial)
         try fm.createDirectory(at: partial.appendingPathComponent("assets"), withIntermediateDirectories: true)
         let zip = try StoredZip(url: p.stagedFile)
         // Several files at once. Nothing counts until the whole folder is moved into place below.
@@ -371,38 +303,73 @@ enum PackStore {
             } catch { failed.withLock { $0 = error } }
         }
         if let error = failed.withLock({ $0 }) { try? fm.removeItem(at: partial); throw error }
-        try fm.moveItem(at: partial, to: dir)
-        if keepOriginal { try fm.moveItem(at: p.stagedFile, to: packDst) } else { discard(p) }
-        var ledger = installed()
-        ledger.append(InstalledPack(packID: p.manifest.pack_id, version: p.manifest.pack_version, title: p.manifest.title,
-                                    fileSHA256: p.fileSHA256, installedAt: Date(), cardIDs: p.cards.map(\.id),
-                                    acceptedRevisions: applyRevisions ? p.revisions.map(\.id) : [],
-                                    skipped: p.conflicts.map(\.id) + (applyRevisions ? [] : p.revisions.map(\.id))))
-        try saveLedger(ledger)   // ← commit point
+        // Everything is written. What was here under the same key goes only now, each in one exchange.
+        func put(_ new: URL, at place: URL) throws {
+            if fm.fileExists(atPath: place.path) { _ = try fm.replaceItemAt(place, withItemAt: new) } else { try fm.moveItem(at: new, to: place) }
+        }
+        do { try put(partial, at: dir); try put(p.stagedFile, at: packDst) } catch { try? fm.removeItem(at: partial); throw error }
+        var packs = added().filter { $0.id != key && !(replacing && $0.packID.lowercased() == p.manifest.pack_id.lowercased()) }
+        packs.append(InstalledPack(packID: p.manifest.pack_id, version: p.manifest.pack_version, title: p.manifest.title,
+                                   fileSHA256: p.fileSHA256, installedAt: Date(), cardIDs: p.cards.map(\.id),
+                                   acceptedRevisions: applyRevisions ? p.revisions.map(\.id) : [],
+                                   skipped: p.conflicts.map(\.id) + (applyRevisions ? [] : p.revisions.map(\.id))))
+        try saveLedger(packs)   // ← commit point
         pruneSuperseded()
+        if replacing { sweepOrphans() }
+        Task { @MainActor in changed?() }
     }
 
+    /// Called when an added pack or its record has changed (CloudCopy listens).
+    @MainActor static var changed: (() -> Void)?
 
-    /// Let go of the working copy; never the library inside the app, which has none.
-    static func discard(_ p: ImportPreview) {
-        guard !p.stagedFile.path.hasPrefix(Bundle.main.bundlePath) else { return }
-        try? FileManager.default.removeItem(at: p.stagedFile)
+    /// Take an added pack out, with its record. Never the built-in library.
+    static func remove(packID: String) {
+        guard packID != Library.seedPackID, !KeptFile.isUnopened(ledgerURL) else { return }
+        do { try saveLedger(added().filter { $0.packID != packID }) } catch { return }
+        try? FileManager.default.removeItem(at: PackRecord.folder(packID))
+        sweepOrphans()
     }
 
-    /// The pack's name and version, without opening anything else in it.
-    static func manifest(of url: URL) -> PackManifest? {
-        (try? StoredZip(url: url))?.bytes("manifest.json").flatMap { try? JSONDecoder().decode(PackManifest.self, from: $0) }
+    /// The very same files inside, whatever the manifest around them says.
+    private static func sameContent(_ have: InstalledPack, _ m: PackManifest) -> Bool {
+        guard let own = manifest(of: have) else { return false }
+        return own.files.count == m.files.count && own.files.allSatisfy { m.files[$0.key]?.sha256 == $0.value.sha256 }
     }
+    private static func manifest(of pack: InstalledPack) -> PackManifest? {
+        (try? StoredZip(url: packFile(pack.id)))?.bytes("manifest.json").flatMap { try? JSONDecoder().decode(PackManifest.self, from: $0) }
+    }
+
+    /// The pack as a file of its own, named after it: the same cards and pictures, and the names
+    /// of who wrote and checked it.
+    static func fileToKeep(_ pack: InstalledPack, credits: PackCredits) throws -> URL {
+        let zip = try StoredZip(url: packFile(pack.id))
+        guard var m = manifest(of: pack) else { throw PackError.missing("manifest.json") }
+        m.credits = credits
+        var files: [(name: String, data: Data)] = [("manifest.json", try JSONEncoder().encode(m))]
+        for name in m.files.keys.sorted() { guard let b = zip.bytes(name) else { throw PackError.missing(name) }; files.append((name, b)) }
+        let dir = FileManager.default.temporaryDirectory.appendingPathComponent("pack-to-keep", isDirectory: true)
+        try? FileManager.default.removeItem(at: dir)
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        let name = pack.title.components(separatedBy: CharacterSet(charactersIn: "/:\\").union(.controlCharacters)).joined(separator: "-").prefix(80)
+        let out = dir.appendingPathComponent((name.isEmpty ? "Pack" : String(name)) + ".microdoc")
+        try StoredZip.write(files, to: out)
+        return out
+    }
+
+    /// Let go of the working copy.
+    static func discard(_ p: ImportPreview) { try? FileManager.default.removeItem(at: p.stagedFile) }
 }
 
 enum Hash {
     static func sha256(_ d: Data) -> String {
         SHA256Digest.hex(of: d)
     }
-    /// Content identity for duplicate/revision detection (stable key order).
+    /// Content identity for duplicate/revision detection (stable key order). A drawing kept as
+    /// SVG is the same drawing as the PNG an older pack made of it.
     static func content(_ c: Card) -> String {
         let e = JSONEncoder(); e.outputFormatting = [.sortedKeys]
-        return sha256((try? e.encode(c)) ?? Data())
+        let text = String(decoding: (try? e.encode(c)) ?? Data(), as: UTF8.self)
+        return sha256(Data(text.replacingOccurrences(of: #"("file":"[^"]+)\.svg""#, with: "$1.png\"", options: .regularExpression).utf8))
     }
 }
 

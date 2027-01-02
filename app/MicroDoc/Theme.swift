@@ -4,26 +4,7 @@ import SwiftUI
 
 // ==== LEGO START: 6 Theme (Paper / Dark Palette, Type) ====
 
-// The palette itself is in Shared/Palette.swift: the widget draws with the same colours.
-
-enum Typeface {
-    // Editorial serif display (Georgia, as in the approved proof) + system text body.
-    // All sizes scale with Dynamic Type via relativeTo:.
-    // The cover line: headline (bold) then the turn (italic), one size. 27 pt holds a
-    // 60-character headline plus a 70-character turn comfortably (FORMAT_V2).
-    static let headlineName = "Georgia-Bold", turnName = "Georgia-Italic", headlineSize: CGFloat = 27
-    static let headline = Font.custom(headlineName, size: headlineSize, relativeTo: .largeTitle)
-    static let turn     = Font.custom(turnName, size: headlineSize, relativeTo: .largeTitle)
-    static let meaning  = Font.custom("Georgia-Italic", size: 19, relativeTo: .body)
-    static let closing  = Font.custom("Georgia-Italic", size: 16, relativeTo: .callout)
-    /// The closing thought on a page of its own.
-    static let closingAlone = Font.custom("Georgia-Italic", size: 23, relativeTo: .title2)
-    static let body     = Font.system(.body)        // 17 pt at the default size; scales
-    static let label    = Font.system(.caption2)    // 11 pt at the default size; scales
-    /// Letter spacing of the small capitals (bars, kickers, section labels).
-    static let labelTracking: CGFloat = 1
-    static let endTitle = Font.custom("Georgia-Bold", size: 29, relativeTo: .title)
-}
+// The palette and the type are in Shared/Palette.swift: the widget and a pack's preview use them too.
 
 /// Accessibility helpers shared by every view (2026-12-17 pass against Apple's
 /// Accessibility Nutrition Label criteria; see docs/ACCESSIBILITY_CHECKLIST.md).
@@ -158,6 +139,7 @@ extension View {
     /// Small grey notes: explanations under a setting, credits, footnotes.
     func smallNote(_ p: Palette) -> some View {
         font(Typeface.label).foregroundStyle(p.secondary)
+            .fixedSize(horizontal: false, vertical: true)      // or in two columns a long one is cut to a line (seen on the Mac)
     }
     /// A full-width hairline under a row.
     func underline(_ p: Palette) -> some View {
@@ -184,9 +166,61 @@ struct PageFrame<Header: View, Middle: View, Footer: View>: View {
                 footer.smallCaps(p)
             }
         }
-        .padding(.horizontal, PageMetrics.hPad)
+        .padding(.leading, safeArea.leading + PageMetrics.hPad)
+        .padding(.trailing, safeArea.trailing + PageMetrics.hPad)
         .padding(.top, safeArea.top + PageMetrics.topPad)
         .padding(.bottom, safeArea.bottom + PageMetrics.bottomPad)
+    }
+}
+
+extension View {
+    /// The words of a pop-up page: on a wide screen a column in the middle, no wider than is comfortable to read.
+    func pageColumn(_ widest: CGFloat = 640) -> some View {
+        frame(maxWidth: widest, alignment: .leading).frame(maxWidth: .infinity)
+    }
+
+    /// Words fade out as they slide under the top row, instead of being cut off at a line (owner, 2027-01-01).
+    /// The fade ends 8 points under the row and starts `reach` above its lower edge: the page's first words begin below it.
+    /// Our own, not Apple's scroll edge effect: that one starts with iOS 26, and this looks the same on iOS 18.
+    @ViewBuilder
+    func softTop(_ p: Palette, reach: CGFloat = 24) -> some View {
+        let faded = overlay {
+            GeometryReader { g in
+                let bar = g.safeAreaInsets.top, height = bar + 8
+                LinearGradient(stops: [.init(color: p.background, location: 0),
+                                       .init(color: p.background, location: max(0, bar - reach) / height),
+                                       .init(color: p.background.opacity(0), location: 1)],
+                               startPoint: .top, endPoint: .bottom)
+                    .frame(height: height).offset(y: -bar)
+            }
+            .allowsHitTesting(false).accessibilityHidden(true)
+        }
+        .toolbarBackground(.hidden, for: .navigationBar)
+        if #available(iOS 26, *) { faded.scrollEdgeEffectHidden(true, for: .top) } else { faded }
+    }
+
+    /// A pop-up page. On a Mac a sheet is a card of fixed size that ignores the window; a cover
+    /// fills it and follows when it is resized (found in Hal, 2026-08-05). Which of the two never
+    /// changes while MicroDoc runs. On an iPad a page-sized sheet, not the small card.
+    @ViewBuilder func popUp<C: View>(isPresented: Binding<Bool>, onDismiss: (() -> Void)? = nil, @ViewBuilder content: @escaping () -> C) -> some View {
+        if Device.isMac { fullScreenCover(isPresented: isPresented, onDismiss: onDismiss) { content().modifier(AppTextSize()) } }
+        else { sheet(isPresented: isPresented, onDismiss: onDismiss) { content().modifier(AppTextSize()).presentationSizing(.page) } }
+    }
+    @ViewBuilder func popUp<I: Identifiable, C: View>(item: Binding<I?>, onDismiss: (() -> Void)? = nil, @ViewBuilder content: @escaping (I) -> C) -> some View {
+        if Device.isMac { fullScreenCover(item: item, onDismiss: onDismiss) { content($0).modifier(AppTextSize()) } }
+        else { sheet(item: item, onDismiss: onDismiss) { content($0).modifier(AppTextSize()).presentationSizing(.page) } }
+    }
+}
+
+extension GeometryProxy {
+    /// The safe area (on an iPhone Duo the camera and the clock take more of one side), and on an
+    /// iPad or a large window wider margins, clear of the window's own buttons at the top.
+    var pageInsets: EdgeInsets {
+        var s = safeAreaInsets
+        guard PageMetrics.room(size) == .large else { return s }
+        if #available(iOS 26, *) { s.top = max(s.top, containerCornerInsets.topLeading.height - PageMetrics.topPad) }
+        s.leading += 32; s.trailing += 32
+        return s
     }
 }
 

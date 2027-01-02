@@ -1,6 +1,6 @@
 //  ReaderView.swift — opens straight onto a subject. Swipe up for the next subject,
 //  down for the previous one; sideways moves through a subject's own pages
-//  (CardView). No feed, no autoplay. The library has an explicit end.
+//  (CardView). No feed, and nothing plays unless you ask (Listener). The library has an explicit end.
 
 import StoreKit
 import SwiftUI
@@ -13,6 +13,7 @@ struct ReaderView: View {
     @Environment(\.colorScheme) private var systemScheme
     @Environment(\.colorSchemeContrast) private var contrast
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.dynamicTypeSize) private var deviceType
 
     /// The vertical pager's own position. Changes are handed to the model only once a
     /// swipe has settled: updating reading state mid-swipe re-rendered the pages and
@@ -26,7 +27,7 @@ struct ReaderView: View {
         // The one palette, chosen here and handed to every screen and sheet.
         let palette = Palette.of(scheme, contrast)
         GeometryReader { outer in
-            let safe = outer.safeAreaInsets
+            let safe = outer.pageInsets
             ScrollView(.vertical) {
                 LazyVStack(spacing: 0) {
                     ForEach(0...model.deck.count, id: \.self) { i in
@@ -60,13 +61,18 @@ struct ReaderView: View {
                 if position != p { position = p }
             }
             .ignoresSafeArea()
+            .modifier(ListeningRest())
             .modifier(WelcomeOver(safeArea: safe))
+            .modifier(ReadingSize(room: PageMetrics.room(outer.size)))
+            .environment(\.fold, outer.fold(safe))
+            .background { ArrowKeys() }
         }
         .background(palette.background.ignoresSafeArea())
         .preferredColorScheme(model.appearance == .system ? nil : scheme)
         .environment(\.colorScheme, scheme)
         .environment(\.palette, palette)
-        .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
+        .modifier(AppTextSize())
+        .onChange(of: deviceType, initial: true) { _, t in TextSize.shared.device = t }
         .fullScreenCover(item: Binding(get: { model.browserURL.map(IdentifiedURL.init) },
                                        set: { model.browserURL = $0?.url })) { item in
             SourceBrowser(url: item.url, reader: model.sourcesInReader && model.browserAllowsReader,
@@ -77,49 +83,55 @@ struct ReaderView: View {
                                               set: { if !$0 { model.closeImage() } })) {
             if let card = model.enlargedCard {
                 ImageViewer(card: card)
+                    .modifier(AppTextSize())
                     .environment(model)
                     .environment(\.colorScheme, scheme)
                     .environment(\.palette, palette)
             }
         }
-        .sheet(isPresented: Binding(get: { model.linksCardID != nil }, set: { if !$0 { model.linksCardID = nil } }),
+        .popUp(isPresented: Binding(get: { model.linksCardID != nil }, set: { if !$0 { model.linksCardID = nil } }),
                onDismiss: { model.openPendingLink() }) {
             if let c = model.cards.first(where: { $0.id == model.linksCardID }) {
                 LinksView(card: c).environment(model).environment(\.colorScheme, scheme).environment(\.palette, palette)
-                    .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
             }
         }
-        .sheet(isPresented: Binding(get: { model.openMaking != nil }, set: { if !$0 { model.openMaking = nil } })) {
+        .popUp(isPresented: Binding(get: { model.openMaking != nil }, set: { if !$0 { model.openMaking = nil } })) {
             if let id = model.openMaking {
                 MakingView(packID: id).environment(model).environment(\.colorScheme, scheme).environment(\.palette, palette)
-                    .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
             }
         }
-        .sheet(item: $model.pendingImport, onDismiss: { model.openArrived() }) { preview in
+        .popUp(item: $model.pendingImport, onDismiss: { model.openArrived() }) { preview in
             ImportView(preview: preview)
                 .environment(model)
                 .environment(\.colorScheme, scheme)
                 .environment(\.palette, palette)
-                .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
                 .interactiveDismissDisabled()
         }
         .alert(model.importMessage ?? "", isPresented: Binding(get: { model.importMessage != nil },
                                                              set: { if !$0 { model.importMessage = nil } })) {
-            Button("OK", role: .cancel) { model.importMessage = nil }
+            if let first = model.importedFirst {
+                Button("Start reading") { model.importMessage = nil; model.importedFirst = nil; model.jump(to: first) }
+                Button("Later", role: .cancel) { model.importMessage = nil; model.importedFirst = nil }
+            } else {
+                Button("OK", role: .cancel) { model.importMessage = nil }
+            }
         }
         .onOpenURL { url in model.receive(url) }
-        .sheet(item: $model.browse, onDismiss: { model.completePendingJump() }) { target in
+        .popUp(item: $model.browse, onDismiss: { model.completePendingJump() }) { target in
             BrowseView(target: target)
                 .environment(model)
                 .environment(\.colorScheme, scheme)
                 .environment(\.palette, palette)
-                .modifier(DynamicTypeOverride(size: model.dynamicTypeOverride))
         }
         .onChange(of: scheme, initial: true) { _, s in model.effectiveColorScheme = s }
         .onChange(of: scenePhase) { _, phase in
-            if phase == .background { model.commitDwell(); model.publishWidgetPictures() }
-            if phase == .active { model.resumeActivity(); Task { await model.resumeAsking() } }
+            if phase == .background { model.commitDwell(); model.publishWidgetPictures(); CloudCopy.shared.leaving() }
+            if phase == .active { model.readAgain(); model.resumeActivity(); CloudCopy.shared.opened(); Task { await model.resumeAsking() } }
         }
+        .sheet(isPresented: $model.listeningControls) {
+            ListeningSheet().modifier(AppTextSize()).environment(model).environment(\.colorScheme, scheme).environment(\.palette, palette)
+        }
+        .onChange(of: model.isCovered) { _, now in Listener.shared.covered(now) }
         .statusBarHidden(false)
         .modifier(RatingWhenDue())
     }
@@ -133,10 +145,31 @@ struct ReaderView: View {
     }
 }
 
-private struct DynamicTypeOverride: ViewModifier {
-    let size: DynamicTypeSize?
+/// The cards' words: a step larger where there is an iPad's room, and as set in My Canon.
+private struct ReadingSize: ViewModifier {
+    let room: PageMetrics.Room
     func body(content: Content) -> some View {
-        if let size { content.dynamicTypeSize(size) } else { content }
+        content.dynamicTypeSize(TextSize.shared.reading())
+            .onChange(of: room, initial: true) { _, r in TextSize.shared.room = r }
+    }
+}
+
+/// With a keyboard (a Mac, an iPad) the arrow keys turn the pages as the swipes do: right for the
+/// next page, down for the next subject. The space bar starts and pauses the reading aloud.
+private struct ArrowKeys: View {
+    @Environment(AppModel.self) private var model
+    var body: some View {
+        Group {
+            key(.rightArrow) { model.right() }
+            key(.leftArrow) { model.left() }
+            key(.downArrow) { model.next() }
+            key(.upArrow) { model.previous() }
+            key(.space) { Listener.shared.toggle() }
+        }
+        .opacity(0).accessibilityHidden(true)
+    }
+    private func key(_ k: KeyEquivalent, _ turn: @escaping () -> Void) -> some View {
+        Button("", action: turn).keyboardShortcut(k, modifiers: [])
     }
 }
 
@@ -175,6 +208,9 @@ struct EndPage: View {
     }
 
     private var content: some View {
+        words.frame(maxWidth: 560, alignment: .leading).frame(maxWidth: .infinity)
+    }
+    private var words: some View {
         VStack(alignment: .leading, spacing: 16) {
             Spacer()
             Text("You\u{2019}ve reached the end of the library.")

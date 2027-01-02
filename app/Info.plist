@@ -36,6 +36,13 @@
 	<false/>
 	<key>LSSupportsOpeningDocumentsInPlace</key>
 	<false/>
+	<key>MDCloudContainer</key>
+	<string>$(MD_CLOUD_CONTAINER)</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+		<string>audio</string>
+	</array>
 	<key>MDBuildStamp</key>
 	<string>$(MD_BUILD_STAMP)</string>
 	<key>UILaunchScreen</key>

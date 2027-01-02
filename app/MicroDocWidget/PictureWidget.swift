@@ -70,10 +70,14 @@ struct PictureView: View {
     var body: some View {
         let p = Palette.of(scheme, contrast)
         Group {
-            if let picture = entry.picture, let url = WidgetShelf.imageURL(picture), let image = UIImage(contentsOfFile: url.path) {
+            if let picture = entry.picture, let art = WidgetShelf.art(picture) {
                 HStack(spacing: 12) {
-                    Image(uiImage: image).renderingMode(.template).resizable().scaledToFit()
-                        .foregroundStyle(p.headline)
+                    Group {
+                        switch art {
+                        case .drawing(let d): DrawingView(drawing: d, ink: p.headline)
+                        case .picture(let i): Image(uiImage: i).renderingMode(.template).resizable().scaledToFit().foregroundStyle(p.headline)
+                        }
+                    }
                         .accessibilityLabel(picture.description ?? picture.headline)
                     if family == .systemMedium && entry.showsHeadline {
                         Text(picture.headline).font(.custom("Georgia", size: 18, relativeTo: .headline))

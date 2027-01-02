@@ -1,8 +1,6 @@
-//  LinksView.swift — where Sources leads when a subject has more than one place to
-//  go. On top, one button per thing to do (Read, Watch, Listen, See); then a little
+//  LinksView.swift — where Sources leads. On top, one button per thing to do (Read, Watch, Listen, See); then a little
 //  further reading; then, folded away, every source the card was checked against,
 //  for transparency. A card from a pack you added also says who wrote and checked it.
-//  With a single link, a library card's Sources goes straight there instead.
 
 import SwiftUI
 
@@ -22,8 +20,6 @@ struct LinksView: View {
         let links = card.readerLinks
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                Text("SOURCES").smallCaps(p)
-                    .padding(.top, 20)
                 Text(card.subject.title).pageTitle(p)
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.top, 8)
@@ -98,15 +94,21 @@ struct LinksView: View {
                     .smallNote(p)
                     .padding(.top, 18).padding(.bottom, 30)
             }
-            .padding(.horizontal, 24)
+            .pageColumn().padding(.horizontal, 24)
+        }
+        .softTop(p, reach: 8)
+        // The top row stays where it is; the words fade out under it.
+        .safeAreaInset(edge: .top, spacing: 0) {
+            HStack {
+                Text("SOURCES").smallCaps(p)
+                Spacer()
+                Button("Done") { dismiss() }.smallCaps(p).textCase(.uppercase).buttonStyle(RoomyButton())
+                    .padding(.vertical, -13)        // room for a finger without a taller row
+            }
+            .pageColumn().padding(.horizontal, 24).padding(.top, 20).padding(.bottom, 6)
         }
         .background(p.background.ignoresSafeArea())
         .onAppear { standing = model.standing(ofCard: card.id) }
-        .overlay(alignment: .topTrailing) {
-            Button("Done") { dismiss() }
-                .smallCaps(p).textCase(.uppercase).buttonStyle(RoomyButton())
-                .padding(.horizontal, 24).padding(.top, 10)
-        }
     }
 
     /// The link opens once this sheet has finished closing (ReaderView's onDismiss),

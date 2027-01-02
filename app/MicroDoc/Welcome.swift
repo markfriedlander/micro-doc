@@ -7,7 +7,9 @@ import SwiftUI
 
 /// Whether the lesson is still to come. Anyone who has read anything already knows.
 enum Welcome {
-    static let pages = 3
+    /// The two swipes, the question about iCloud (not in a build without it), and on to the first subject.
+    @MainActor static let pages = CloudCopy.isOffered ? 4 : 3
+    @MainActor static func isCloud(_ n: Int) -> Bool { CloudCopy.isOffered && n == 2 }
     private static let key = "welcome.done"
     static var done: Bool {
         get { UserDefaults.standard.bool(forKey: key) }
@@ -45,6 +47,9 @@ private struct WelcomeCard: View {
     @Binding var lift: CGFloat
     @Environment(AppModel.self) private var model
     @Environment(\.palette) private var p
+    @Environment(\.dynamicTypeSize) private var type
+    @Environment(\.legibilityWeight) private var legibility
+    @Environment(\.fold) private var fold
     @State private var across: Int?
     @State private var acrossIdle = true
     @State private var down: Int?
@@ -121,34 +126,59 @@ private struct WelcomeCard: View {
     }
 
     @ViewBuilder private func lesson(_ n: Int) -> some View {
-        VStack(alignment: .leading, spacing: PageMetrics.gap) {
-            if n > 0 { Spacer(minLength: PageMetrics.gap) }
-            SwipeDrawing(page: n, ink: p.headline, paper: p.background)
-                .frame(maxWidth: .infinity)
-                .frame(height: size.height * 0.27)
-                .padding(.top, PageMetrics.gap)
-                .accessibilityHidden(true)
-            switch n {
-            case 0:
-                Text("There\u{2019}s a story behind every cover.")
-                    .font(Typeface.headline).foregroundStyle(p.headline).lineSpacing(1)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityAddTraits(.isHeader).modifier(ReaderActions(model: model))
-                words("Each subject opens on one page, like this one. If you\u{2019}re curious, swipe left.")
-            case 1:
-                words("One idea to a page, for as long as you like. Swipe right to go back.")
-                words("Swipe left once more.")
-            default:
-                Text("Now swipe up.\nThat\u{2019}s the next subject.")
-                    .font(Typeface.closingAlone).foregroundStyle(p.body).lineSpacing(3)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityAddTraits(.isHeader).modifier(ReaderActions(model: model))
-                words("Tap MicroDoc, below, for everything else. You\u{2019}ll find this again in the Guide.", p.secondary)
+        let m = PageMetrics.of(size, safeArea, type, legibility, fold: fold)
+        if m.isWide {
+            SeeAndRead(metrics: m) { drawing(n).frame(maxHeight: 260) } read: { says(n, m) }
+        } else {
+            VStack(alignment: .leading, spacing: PageMetrics.gap) {
+                if n > 0 || m.room > .phone { Spacer(minLength: PageMetrics.gap) }
+                drawing(n).frame(height: size.height * 0.27).padding(.top, PageMetrics.gap)
+                says(n, m)
+                Spacer(minLength: PageMetrics.gap)
+                if n > 0 { Spacer(minLength: PageMetrics.gap) }
             }
-            Spacer(minLength: PageMetrics.gap)
-            if n > 0 { Spacer(minLength: PageMetrics.gap) }
+            .frame(maxWidth: m.columnWidth, alignment: .leading).frame(maxWidth: .infinity)
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private func drawing(_ n: Int) -> some View {
+        SwipeDrawing(page: Welcome.isCloud(n) ? 9 : n, ink: p.headline, paper: p.background)
+            .frame(maxWidth: .infinity)
+            .accessibilityHidden(true)
+    }
+
+    /// A Mac always has a keyboard, so there the keys are named beside the swipes (Mark, 2027-01-01).
+    private func key(_ way: String) -> String { Device.isMac ? ", or press the \(way) arrow key" : "" }
+
+    @ViewBuilder private func says(_ n: Int, _ m: PageMetrics) -> some View {
+        switch n {
+        case 0:
+            Text("There\u{2019}s a story behind every cover.")
+                .font(m.headlineFont).foregroundStyle(p.headline).lineSpacing(1)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityAddTraits(.isHeader).modifier(ReaderActions(model: model))
+            words("Each subject opens on one page, like this one. If you\u{2019}re curious, swipe left\(key("right")).")
+        case 1:
+            words("One idea to a page, for as long as you like. Swipe right\(key("left"))\(Device.isMac ? "," : "") to go back.")
+            words("Swipe left once more.")
+        case 2 where Welcome.isCloud(n):
+            Text("Reading on more than one device?")
+                .font(m.closingFont).foregroundStyle(p.headline).lineSpacing(3)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityAddTraits(.isHeader).modifier(ReaderActions(model: model))
+            words("MicroDoc can keep your reading history, and packs you add, in your own iCloud. Then a second device, or a new one, knows what you\u{2019}ve read.")
+            CloudSwitch()
+            let cloud = CloudCopy.shared
+            if cloud.isOn, !cloud.signedIn || cloud.full { words(CloudWords.status(cloud), p.secondary) }
+            words(cloud.isOn ? "Swipe left to go on. You can change it any time in My Canon." : "Or swipe left to leave it off. You can change it any time in My Canon.", p.secondary)
+        default:
+            Text("Now swipe up.\nThat\u{2019}s the next subject.")
+                .font(m.closingFont).foregroundStyle(p.body).lineSpacing(3)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityAddTraits(.isHeader).modifier(ReaderActions(model: model))
+            if Device.isMac { words("Or press the down arrow key.") }
+            words("Tap MicroDoc, below, for everything else. You\u{2019}ll find this again in the Guide.", p.secondary)
+        }
     }
 
     private func words(_ s: String, _ ink: Color? = nil) -> some View {
@@ -157,76 +187,6 @@ private struct WelcomeCard: View {
             .fixedSize(horizontal: false, vertical: true)
             .accessibilityHint("With VoiceOver, swipe up or down with one finger to choose Next page or Next subject.")
             .modifier(ReaderActions(model: model))
-    }
-}
-
-/// The lesson's three drawings, in the house line: a page and the one behind it, three
-/// pages in a row, a subject and the one below. Drawn in a 200 by 150 box.
-private struct SwipeDrawing: View {
-    let page: Int
-    let ink: Color, paper: Color
-
-    var body: some View {
-        Canvas { c, size in
-            let k = min(size.width / 200, size.height / 150)
-            c.translateBy(x: (size.width - 200 * k) / 2, y: (size.height - 150 * k) / 2)
-            c.scaleBy(x: k, y: k)
-            switch page {
-            case 0:
-                sheet(c, 42, 22, 54, 78); dot(c, 69, 42, 9); lines(c, 52, 64, 4, 34)
-                sheet(c, 112, 22, 54, 78, dashed: true)
-                arrow(c, from: CGPoint(x: 142, y: 113), to: CGPoint(x: 84, y: 113))
-                finger(c, 152, 80)
-            case 1:
-                for i in 0..<3 { sheet(c, 18 + CGFloat(i) * 58, 40, 46, 66) }
-                dot(c, 41, 58, 8); lines(c, 26, 78, 3, 28); lines(c, 84, 56, 6, 28)
-                stroke(c, Path { $0.move(to: CGPoint(x: 147, y: 73)); $0.addLine(to: CGPoint(x: 167, y: 73)) })
-            default:
-                sheet(c, 48, 10, 66, 50); dot(c, 81, 28, 8); lines(c, 62, 44, 2, 38)
-                sheet(c, 48, 70, 66, 50, dashed: true)
-                arrow(c, from: CGPoint(x: 146, y: 78), to: CGPoint(x: 146, y: 34))
-                finger(c, 146, 78)
-            }
-        }
-    }
-
-    private func stroke(_ c: GraphicsContext, _ path: Path, _ w: CGFloat = 1.5, dash: [CGFloat] = []) {
-        c.stroke(path, with: .color(ink), style: StrokeStyle(lineWidth: w, lineCap: .round, lineJoin: .round, dash: dash))
-    }
-    private func sheet(_ c: GraphicsContext, _ x: CGFloat, _ y: CGFloat, _ w: CGFloat, _ h: CGFloat, dashed: Bool = false) {
-        stroke(c, Path(roundedRect: CGRect(x: x, y: y, width: w, height: h), cornerRadius: 5), dash: dashed ? [3, 4] : [])
-    }
-    private func dot(_ c: GraphicsContext, _ x: CGFloat, _ y: CGFloat, _ r: CGFloat) {
-        stroke(c, Path(ellipseIn: CGRect(x: x - r, y: y - r, width: 2 * r, height: 2 * r)))
-    }
-    private func lines(_ c: GraphicsContext, _ x: CGFloat, _ y: CGFloat, _ n: Int, _ w: CGFloat) {
-        for i in 0..<n {
-            let at = y + CGFloat(i) * 8
-            stroke(c, Path { $0.move(to: CGPoint(x: x, y: at)); $0.addLine(to: CGPoint(x: x + (i < n - 1 ? w : w * 0.6), y: at)) }, 1)
-        }
-    }
-    private func arrow(_ c: GraphicsContext, from a: CGPoint, to b: CGPoint) {
-        let l = hypot(b.x - a.x, b.y - a.y), u = CGPoint(x: (b.x - a.x) / l, y: (b.y - a.y) / l)
-        stroke(c, Path {
-            $0.move(to: a); $0.addLine(to: b)
-            for side in [CGFloat(1), -1] {
-                $0.move(to: CGPoint(x: b.x - 8 * u.x - side * 7 * u.y, y: b.y - 8 * u.y + side * 7 * u.x)); $0.addLine(to: b)
-            }
-        })
-    }
-    /// A fingertip pointing up, its top at (x, y).
-    private func finger(_ c: GraphicsContext, _ x: CGFloat, _ y: CGFloat) {
-        var body = Path()
-        body.move(to: CGPoint(x: x - 9, y: y + 46)); body.addLine(to: CGPoint(x: x - 9, y: y + 9))
-        body.addArc(center: CGPoint(x: x, y: y + 9), radius: 9, startAngle: .degrees(180), endAngle: .degrees(0), clockwise: false)
-        body.addLine(to: CGPoint(x: x + 9, y: y + 46))
-        c.fill(body, with: .color(paper)); stroke(c, body)
-        var nail = Path()
-        nail.move(to: CGPoint(x: x - 5, y: y + 14)); nail.addLine(to: CGPoint(x: x - 5, y: y + 9))
-        nail.addArc(center: CGPoint(x: x, y: y + 9), radius: 5, startAngle: .degrees(180), endAngle: .degrees(0), clockwise: false)
-        nail.addLine(to: CGPoint(x: x + 5, y: y + 14)); nail.closeSubpath()
-        stroke(c, nail, 1)
-        stroke(c, Path { $0.move(to: CGPoint(x: x - 5, y: y + 30)); $0.addLine(to: CGPoint(x: x + 5, y: y + 30)) }, 0.8)
     }
 }
 
